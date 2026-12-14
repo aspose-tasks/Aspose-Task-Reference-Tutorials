@@ -1,30 +1,32 @@
 ---
-date: 2026-08-08
-description: Dowiedz się, jak ustawić kalendarz ms project, ustawić dzienne godziny
-  pracy oraz dodać dni robocze w weekendy przy użyciu Aspose.Tasks dla Java. Zapisz
-  projekt jako XML w kilku linijkach kodu.
+date: 2026-12-14
+description: Dowiedz się, jak ustawić calendar w MS Project, ustawić daily working
+  hours i dodać weekend working days przy użyciu Aspose.Tasks for Java. Zapisz projekt
+  jako XML w kilku linijkach kodu.
+images:
+- /java/calendars/define-weekdays/og-image.png
 keywords:
-- set calendar ms project
-- set daily working hours
-- add weekend working days
-- java create msproject file
-- aspose.tasks calendar
-lastmod: 2026-08-08
-linktitle: Jak ustawić kalendarz ms project i zdefiniować dni robocze
-og_description: Ustaw kalendarz ms project, zdefiniuj dni robocze i dodaj dni robocze
-  w weekendy przy użyciu Aspose.Tasks dla Java. Postępuj zgodnie z tym samouczkiem
-  krok po kroku i zapisz jako XML.
+- how to set calendar
+- set non working days
+- ms project xml export
+- set daily hours
+- define weekdays ms project
+lastmod: 2026-12-14
+linktitle: Jak ustawić calendar w MS Project i zdefiniować weekdays
+og_description: Dowiedz się, jak ustawić calendar w MS Project, zdefiniować weekdays
+  i dodać weekend working days przy użyciu Aspose.Tasks for Java. Postępuj zgodnie
+  z przewodnikiem krok po kroku i zapisz jako XML.
 og_image_alt: Screenshot of Java code configuring MS Project calendar with Aspose.Tasks
-og_title: Ustaw kalendarz ms project za pomocą Aspose.Tasks – przewodnik Java
+og_title: Jak ustawić calendar w MS Project – przewodnik Java
 schemas:
 - author: Aspose
-  dateModified: '2026-08-08'
-  description: Learn how to set calendar ms project, set daily working hours, and
+  dateModified: '2026-12-14'
+  description: Learn how to set calendar in MS Project, set daily working hours, and
     add weekend working days using Aspose.Tasks for Java. Save the project as XML
     in just a few lines of code.
   headline: How to set calendar ms project and define weekdays
   type: TechArticle
-- description: Learn how to set calendar ms project, set daily working hours, and
+- description: Learn how to set calendar in MS Project, set daily working hours, and
     add weekend working days using Aspose.Tasks for Java. Save the project as XML
     in just a few lines of code.
   name: How to set calendar ms project and define weekdays
@@ -69,7 +71,7 @@ tags:
 - set calendar ms project
 - aspose.tasks
 - java project management
-title: Jak ustawić kalendarz ms project i zdefiniować dni robocze
+title: Jak ustawić calendar w MS Project i zdefiniować weekdays
 url: /pl/java/calendars/define-weekdays/
 weight: 12
 ---
@@ -78,30 +80,30 @@ weight: 12
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Jak ustawić kalendarz ms project i zdefiniować dni robocze
+# Jak ustawić kalendarz w MS Project i zdefiniować dni robocze
 
-W tym samouczku dowiesz się, **jak ustawić kalendarz ms project** programowo, zdefiniować dni robocze i skonfigurować niestandardowe dni pracy przy użyciu biblioteki Aspose.Tasks dla Javy. Niezależnie od tego, czy tworzysz silnik harmonogramowania, integrujesz się z systemami ERP, czy po prostu potrzebujesz wygenerować plan projektu bez otwierania Microsoft Project, poniższe kroki pokażą, jak utworzyć kalendarz, ustawić dzienne godziny pracy i dodać dni pracy w weekendy w kilku linijkach kodu.
+W tym samouczku dowiesz się **jak ustawić kalendarz** w pliku MS Project programowo, zdefiniować dni robocze oraz skonfigurować niestandardowe dni pracy przy użyciu biblioteki Aspose.Tasks dla Java. Niezależnie od tego, czy tworzysz silnik planowania, integrujesz się z systemami ERP, czy potrzebujesz wygenerować plan projektu bez otwierania Microsoft Project, poniższe kroki pokażą, jak utworzyć kalendarz, ustawić dzienne godziny pracy i dodać weekendowe dni pracy w kilku linijkach kodu.
 
 ## Szybkie odpowiedzi
 - **Jakiej biblioteki wymaga?** Aspose.Tasks for Java.  
-- **Czy mogę dodać dni pracy w weekendy?** Tak – wystarczy oznaczyć sobotę i niedzielę jako dni robocze.  
+- **Czy mogę dodać weekendowe dni robocze?** Tak – po prostu oznacz sobotę i niedzielę jako dni robocze.  
 - **Jak zapisać projekt?** Wywołaj `prj.save(..., SaveFileFormat.Xml)`.  
-- **Czy potrzebna jest licencja?** Darmowa wersja próbna działa w ocenie; licencja jest wymagana w środowisku produkcyjnym.  
-- **Jaką wersję Javy obsługiwano?** Java 8 lub wyższa.
+- **Czy wymagana jest licencja?** Darmowa wersja próbna działa w ocenie; licencja jest wymagana w produkcji.  
+- **Która wersja Java jest wspierana?** Java 8 lub nowsza.
 
-## Co to jest ustawianie kalendarza ms project?
-Ustawienie kalendarza w MS Project określa, które dni są uznawane za dni robocze, liczbę godzin pracy każdego dnia oraz wszelkie specjalne wyjątki, takie jak święta lub zamknięcia całej firmy. Informacje te wpływają na planowanie zadań, przydział zasobów i ogólne terminy projektu, zapewniając, że obliczenia respektują rzeczywiste wzorce pracy organizacji.
+## Co to jest ustawianie kalendarza w MS Project?
+Ustawianie kalendarza w MS Project określa, które dni liczą się jako dni robocze, ile godzin zawiera każdy dzień oraz wszelkie specjalne wyjątki, takie jak święta. Informacje te sterują harmonogramowaniem zadań, przydziałem zasobów i ogólnymi terminami projektu, zapewniając, że obliczenia odzwierciedlają rzeczywiste wzorce pracy organizacji.
 
 ## Dlaczego używać Aspose.Tasks do manipulacji kalendarzem?
-Aspose.Tasks zapewnia programistyczną kontrolę nad kalendarzami bez uruchamiania interfejsu Microsoft Project. Działa na każdym systemie operacyjnym obsługującym Javę, obsługuje ponad 50 formatów wejściowych i wyjściowych oraz może przetwarzać projekty liczące setki stron bez wczytywania całego pliku do pamięci, co czyni go idealnym do automatyzacji po stronie serwera.
+Aspose.Tasks daje programistyczną kontrolę nad kalendarzami bez uruchamiania interfejsu Microsoft Project. Działa na każdym systemie operacyjnym obsługującym Javę, obsługuje **ponad 50 formatów wejścia i wyjścia** oraz może przetwarzać **projekty wielostronicowe bez ładowania całego pliku do pamięci**, co czyni go idealnym do automatyzacji po stronie serwera.
 
 ## Wymagania wstępne
-- **Java Development Kit (JDK) 8+** – pobierz ze [strony Oracle](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html).  
-- **Aspose.Tasks for Java** – pobierz najnowszy plik JAR ze [strony pobierania Aspose.Tasks](https://releases.aspose.com/tasks/java/).  
-- IDE lub narzędzie budujące (Maven/Gradle), aby dodać plik JAR Aspose.Tasks do ścieżki klas.
+- **Java Development Kit (JDK) 8+** – pobierz ze strony [Oracle website](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html).  
+- **Aspose.Tasks for Java** – pobierz najnowszy JAR ze [Aspose.Tasks download page](https://releases.aspose.com/tasks/java/).  
+- IDE lub narzędzie budujące (Maven/Gradle), aby dodać JAR Aspose.Tasks do classpath.
 
 ## Importowanie pakietów
-Importuj klasy, które zapewniają dostęp do projektów, kalendarzy i obiektów czasu pracy.
+`Project`, `Calendar`, `WeekDay` i powiązane klasy znajdują się w przestrzeni nazw `com.aspose.tasks`. Zaimportuj je przed rozpoczęciem kodowania. Klasa `Project` reprezentuje plik MS Project, natomiast `Calendar` definiuje zasady czasu pracy, a `WeekDay` określa dzienne okresy pracy.
 
 ```java
 import com.aspose.tasks.*;
@@ -111,7 +113,7 @@ import java.util.GregorianCalendar;
 ## Przewodnik krok po kroku
 
 ### Krok 1: utwórz instancję projektu
-Utwórz obiekt `Project`, który reprezentuje plik MS Project, który będziesz modyfikować.
+Klasa `Project` jest obiektem najwyższego poziomu, który przechowuje wszystkie dane projektu, w tym kalendarze i zadania.
 
 ```java
 // The path to the documents directory.
@@ -120,14 +122,14 @@ Project prj = new Project();
 ```
 
 ### Krok 2: zdefiniuj nowy kalendarz
-`Calendar` reprezentuje zestaw godzin pracy, wyjątków i świąt dla projektu.  
+Obiekt `Calendar` przechowuje godziny pracy, wyjątki i święta dla projektu.
 
 ```java
 Calendar cal = prj.getCalendars().add("Calendar1");
 ```
 
 ### Krok 3: dodaj standardowe dni robocze (poniedziałek‑czwartek)
-`WeekDay` definiuje czas pracy dla konkretnego dnia tygodnia.  
+`WeekDay` definiuje godziny pracy dla konkretnego dnia tygodnia.
 
 ```java
 cal.getWeekDays().add(WeekDay.createDefaultWorkingDay(DayType.Monday));
@@ -136,16 +138,16 @@ cal.getWeekDays().add(WeekDay.createDefaultWorkingDay(DayType.Wednesday));
 cal.getWeekDays().add(WeekDay.createDefaultWorkingDay(DayType.Thursday));
 ```
 
-### Krok 4: dodaj dni pracy w weekend
-Jeśli Twój projekt działa w weekendy, dodaj sobotę i niedzielę jako regularne dni robocze. To demonstruje **add weekend working days**.
+### Krok 4: dodaj weekendowe dni robocze
+Jeśli Twój projekt działa w weekendy, dodaj sobotę i niedzielę jako regularne dni robocze. To demonstruje **dodawanie weekendowych dni roboczych**.
 
 ```java
 cal.getWeekDays().add(new WeekDay(DayType.Saturday));
 cal.getWeekDays().add(new WeekDay(DayType.Sunday));
 ```
 
-### Krok 5: ustaw niestandardowy krótki dzień pracy (piątek)
-Skonfiguruj piątek z poranną zmianą (9 – 12) i popołudniową zmianą (13 – 16), aby zilustrować **set daily working hours** oraz niestandardowy krótki dzień pracy.
+### Krok 5: ustaw niestandardowy krótki dzień roboczy (piątek)
+Skonfiguruj piątek z poranną zmianą (9 – 12) i popołudniową zmianą (13 – 16), aby zilustrować **ustawianie dziennych godzin pracy** i niestandardowy krótki dzień pracy.
 
 ```java
 WeekDay myWeekDay = new WeekDay(DayType.Friday);
@@ -164,56 +166,54 @@ cal.getWeekDays().add(myWeekDay);
 ```
 
 ### Krok 6: zapisz projekt jako XML
-`SaveFileFormat` wymienia obsługiwane formaty plików przy zapisywaniu projektu, takie jak XML lub MPP.  
+Enum `SaveFileFormat` określa format pliku używany przy zapisywaniu projektu.
 
 ```java
 prj.save(dataDir + "project.xml", SaveFileFormat.Xml);
 ```
 
-## Częste problemy i rozwiązania
+## Typowe problemy i rozwiązania
 | Problem | Rozwiązanie |
 |-------|----------|
-| **Working times not applied** | Upewnij się, że `setDayWorking(true)` jest wywoływane dla każdego niestandardowego `WeekDay`. |
-| **File not found when saving** | Sprawdź, czy `dataDir` wskazuje istniejący folder i czy aplikacja ma uprawnienia do zapisu. |
-| **Calendar not reflected in tasks** | Przypisz nowo utworzony kalendarz do zasobów lub zadań przy użyciu `task.setCalendar(cal)`. |
+| **Czasy pracy nie zastosowane** | Upewnij się, że `setDayWorking(true)` jest wywoływane dla każdego niestandardowego `WeekDay`. |
+| **Plik nie znaleziony podczas zapisywania** | Sprawdź, czy `dataDir` wskazuje istniejący folder i czy aplikacja ma uprawnienia do zapisu. |
+| **Kalendarz nie odzwierciedlony w zadaniach** | Przypisz nowo utworzony kalendarz do zasobów lub zadań przy użyciu `task.setCalendar(cal)`. |
 
 ## Najczęściej zadawane pytania
 
-**P: Czy mogę zdefiniować niestandardowe dni wolne od pracy przy użyciu Aspose.Tasks dla Javy?**  
-O: Tak. Ustaw właściwość `DayWorking` na `false` dla dowolnego `WeekDay`, który chcesz traktować jako dzień wolny od pracy.
+**Q: Czy mogę zdefiniować niestandardowe dni wolne od pracy przy użyciu Aspose.Tasks dla Java?**  
+A: Tak. Ustaw właściwość `DayWorking` na `false` dla dowolnego `WeekDay`, który ma być dniem wolnym od pracy.
 
-**P: Jak dodać święta lub wyjątki obejmujące całą firmę?**  
-O: Utwórz obiekty `CalendarException`, określ daty wyjątków i dodaj je do `cal.getExceptions()`.
+**Q: Jak mogę dodać święta lub ogólne wyjątki firmowe?**  
+A: Utwórz obiekty `CalendarException`, określ daty wyjątków i dodaj je do `cal.getExceptions()`.
 
-**P: Czy biblioteka jest kompatybilna ze starszymi wersjami MS Project?**  
-O: Zdecydowanie tak. Aspose.Tasks obsługuje formaty MPP, MPT i XML w wielu wersjach Project.
+**Q: Czy biblioteka jest kompatybilna ze starszymi wersjami MS Project?**  
+A: Zdecydowanie. Aspose.Tasks obsługuje formaty MPP, MPT i XML w wielu wersjach Project.
 
-**P: Czy mogę zmodyfikować istniejący kalendarz w zaimportowanym projekcie?**  
-O: Załaduj projekt przy użyciu `new Project("existing.mpp")`, pobierz żądany kalendarz, wprowadź zmiany i zapisz.
+**Q: Czy mogę zmodyfikować istniejący kalendarz w zaimportowanym projekcie?**  
+A: Załaduj projekt przy użyciu `new Project("existing.mpp")`, pobierz żądany kalendarz, wprowadź zmiany i zapisz.
 
-**P: Czy Aspose.Tasks obsługuje również zadania cykliczne?**  
-O: Tak, możesz tworzyć i edytować zadania cykliczne przy użyciu klasy `RecurringTask`.
+**Q: Czy Aspose.Tasks obsługuje także zadania cykliczne?**  
+A: Tak, możesz tworzyć i edytować zadania cykliczne przy użyciu klasy `RecurringTask`.
 
-## Zakończenie
-Teraz wiesz, **jak ustawić kalendarz ms project**, zdefiniować dni robocze, dodać dni pracy w weekendy i skonfigurować krótki harmonogram na piątek — wszystko przy użyciu Aspose.Tasks dla Javy. Zapisz wynik jako XML i zintegrować logikę kalendarza z dowolnym rozwiązaniem do zarządzania projektami opartym na Javie.
+## Podsumowanie
+Teraz wiesz **jak ustawić kalendarz** w MS Project, definiować dni robocze, dodawać weekendowe dni pracy i konfigurować krótki harmonogram piątku — wszystko przy użyciu Aspose.Tasks dla Java. Zapisz wynik jako XML i zintegrować logikę kalendarza w dowolnym rozwiązaniu do zarządzania projektami opartym na Javie.
 
 ---
 
-**Ostatnia aktualizacja:** 2026-08-08  
-**Testowano z:** Aspose.Tasks for Java 24.11  
-**Autor:** Aspose
+**Last Updated:** 2026-12-14  
+**Tested With:** Aspose.Tasks for Java 24.11  
+**Author:** Aspose
 
 ## Powiązane samouczki
 
-- [Dodaj kalendarz do projektu przy użyciu Aspose.Tasks dla Javy](/tasks/java/calendars/create/)
+- [Dodaj kalendarz do projektu przy użyciu Aspose.Tasks dla Java](/tasks/java/calendars/create/)
 - [Określ dni robocze i godziny pracy przy użyciu Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [Dodaj święta do kalendarza i zapisz jako MPP przy użyciu Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
+{{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

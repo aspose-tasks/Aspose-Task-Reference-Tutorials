@@ -1,30 +1,32 @@
 ---
-date: 2026-08-08
-description: Tanulja meg, hogyan állíthatja be a ms project naptárát, határozhatja
-  meg a napi munkaórákat, és adhat hozzá hétvégi munkanapokat az Aspose.Tasks for
-  Java használatával. Mentse a projektet XML formátumban néhány kódsorral.
+date: 2026-12-14
+description: Tanulja meg, hogyan állítsa be a calendar-t az MS Projectben, állítsa
+  be a daily working hours-t, és adjon hozzá weekend working days-t az Aspose.Tasks
+  for Java segítségével. Mentse a projektet XML-ként néhány kódsorral.
+images:
+- /java/calendars/define-weekdays/og-image.png
 keywords:
-- set calendar ms project
-- set daily working hours
-- add weekend working days
-- java create msproject file
-- aspose.tasks calendar
-lastmod: 2026-08-08
-linktitle: Hogyan állítsuk be a ms project naptárát és definiáljuk a hétköznapokat
-og_description: Állítsa be a ms project naptárát, definiálja a hétköznapokat, és adjon
-  hozzá hétvégi munkanapokat az Aspose.Tasks for Java használatával. Kövesse ezt a
-  lépésről‑lépésre útmutatót, és mentse el XML formátumban.
+- how to set calendar
+- set non working days
+- ms project xml export
+- set daily hours
+- define weekdays ms project
+lastmod: 2026-12-14
+linktitle: Hogyan állítsuk be a calendar-t az MS Projectben és határozzuk meg a hétköznapokat
+og_description: Tanulja meg, hogyan állítsa be a calendar-t az MS Projectben, határozza
+  meg a weekdays-et, és adjon hozzá weekend working days-t az Aspose.Tasks for Java
+  segítségével. Kövesse a lépésről‑lépésre útmutatót és mentse XML-ként.
 og_image_alt: Screenshot of Java code configuring MS Project calendar with Aspose.Tasks
-og_title: ms project naptár beállítása az Aspose.Tasks segítségével – Java útmutató
+og_title: Hogyan állítsuk be a calendar-t az MS Projectben – Java útmutató
 schemas:
 - author: Aspose
-  dateModified: '2026-08-08'
-  description: Learn how to set calendar ms project, set daily working hours, and
+  dateModified: '2026-12-14'
+  description: Learn how to set calendar in MS Project, set daily working hours, and
     add weekend working days using Aspose.Tasks for Java. Save the project as XML
     in just a few lines of code.
   headline: How to set calendar ms project and define weekdays
   type: TechArticle
-- description: Learn how to set calendar ms project, set daily working hours, and
+- description: Learn how to set calendar in MS Project, set daily working hours, and
     add weekend working days using Aspose.Tasks for Java. Save the project as XML
     in just a few lines of code.
   name: How to set calendar ms project and define weekdays
@@ -69,7 +71,7 @@ tags:
 - set calendar ms project
 - aspose.tasks
 - java project management
-title: Hogyan állítsuk be a ms project naptárát és definiáljuk a hétköznapokat
+title: Hogyan állítsuk be a calendar-t az MS Projectben és határozzuk meg a hétköznapokat
 url: /hu/java/calendars/define-weekdays/
 weight: 12
 ---
@@ -80,28 +82,28 @@ weight: 12
 
 # Hogyan állítsuk be a naptárat az MS Projectben és definiáljuk a hétköznapokat
 
-Ebben az oktatóanyagban megtanulja, **hogyan állítsuk be a naptárat az MS Projectben** programozott módon, definiálja a hétköznapokat, és testreszabott munkanapokat konfiguráljon az Aspose.Tasks Java könyvtár segítségével. Akár ütemező motorral dolgozik, ERP rendszerekkel integrál, vagy egyszerűen csak projekttervet kell generálnia a Microsoft Project megnyitása nélkül, az alábbi lépések megmutatják, hogyan hozhat létre egy naptárat, állíthat be napi munkaórákat, és adhat hozzá hétvégi munkanapokat néhány kódsorral.
+Ebben az útmutatóban megtanulja, hogyan állítsa be a naptárat egy MS Project fájlban programozott módon, definiálja a hétköznapokat, és testreszabott munkanapokat konfiguráljon az Aspose.Tasks Java könyvtár segítségével. Akár ütemező motor fejlesztésén dolgozik, ERP rendszerekkel integrál, vagy projekttervet kell generálnia a Microsoft Project megnyitása nélkül, az alábbi lépések megmutatják, hogyan hozhat létre egy naptárat, állíthat be napi munkaórákat, és adhat hozzá hétvégi munkanapokat néhány kódsorral.
 
 ## Gyors válaszok
 - **Melyik könyvtár szükséges?** Aspose.Tasks for Java.  
-- **Hozzáadhatok hétvégi munkanapokat?** Igen – egyszerűen jelölje meg a szombatot és vasárnapot munkanapként.  
-- **Hogyan menthetjük a projektet?** Hívja a `prj.save(..., SaveFileFormat.Xml)` metódust.  
-- **Szükséges licenc?** Egy ingyenes próba verzió elegendő értékeléshez; a licenc kötelező a termelésben való használathoz.  
+- **Hozzáadhatok hétvégi munkanapokat?** Igen – egyszerűen jelölje meg a szombatot és a vasárnapot munkanapként.  
+- **Hogyan menthetem a projektet?** Hívja meg a `prj.save(..., SaveFileFormat.Xml)` metódust.  
+- **Szükséges licenc?** Egy ingyenes próbaverzió elegendő értékeléshez; a termeléshez licenc szükséges.  
 - **Melyik Java verzió támogatott?** Java 8 vagy újabb.
 
-## Mi az a naptár beállítása az MS Projectben?
-Az MS Project naptárának beállítása meghatározza, mely napok tekinthetők munkanapnak, a napi munkaórák számát, valamint bármilyen különleges kivételt, például ünnepnapokat vagy vállalati leállásokat. Ez az információ irányítja a feladatok ütemezését, az erőforrások elosztását és a projekt teljes idővonalát, biztosítva, hogy a számítások a szervezet valós munkarendjét tükrözzék.
+## Mi az a naptár beállítása MS Projectben?
+A naptár beállítása az MS Projectben meghatározza, mely napok számítanak munkanapnak, hány órát tartalmaz egy nap, és milyen különleges kivételek (például ünnepnapok) vannak. Ez az információ irányítja a feladatok ütemezését, az erőforrások kiosztását és a projekt teljes idővonalát, biztosítva, hogy a számítások a szervezet tényleges munkarendjét tükrözzék.
 
-## Miért használjuk az Aspose.Tasks-et a naptárkezeléshez?
-Az Aspose.Tasks lehetővé teszi a naptárak programozott vezérlését a Microsoft Project felhasználói felületének indítása nélkül. Bármely, Java‑t támogató operációs rendszeren fut, több mint 50 bemeneti és kimeneti formátumot támogat, és több száz oldalas projekteket képes feldolgozni anélkül, hogy a teljes fájlt a memóriába töltené, így ideális szerveroldali automatizáláshoz.
+## Miért használja az Aspose.Tasks-et a naptárkezeléshez?
+Az Aspose.Tasks lehetővé teszi a naptárak programozott vezérlését a Microsoft Project felhasználói felületének indítása nélkül. Bármely, Java-t támogató operációs rendszeren fut, **több mint 50 bemeneti és kimeneti formátumot** támogat, és **több száz oldalas projekteket** képes feldolgozni a teljes fájl memóriába töltése nélkül, így ideális szerveroldali automatizáláshoz.
 
 ## Előfeltételek
-- **Java Development Kit (JDK) 8+** – letölthető a [Oracle weboldaláról](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html).  
-- **Aspose.Tasks for Java** – a legújabb JAR letölthető a [Aspose.Tasks letöltési oldaláról](https://releases.aspose.com/tasks/java/).  
-- IDE vagy build eszköz (Maven/Gradle) az Aspose.Tasks JAR hozzáadásához a classpath‑hoz.
+- **Java Development Kit (JDK) 8+** – töltsd le az [Oracle weboldaláról](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html).  
+- **Aspose.Tasks for Java** – szerezd be a legújabb JAR-t az [Aspose.Tasks letöltési oldalról](https://releases.aspose.com/tasks/java/).  
+- Egy IDE vagy build eszköz (Maven/Gradle), amellyel hozzáadhatod az Aspose.Tasks JAR-t az osztályútvonaladhoz.
 
 ## Csomagok importálása
-Importálja az osztályokat, amelyek hozzáférést biztosítanak projektekhez, naptárakhoz és munkavégzési idő objektumokhoz.
+A `Project`, `Calendar`, `WeekDay` és a kapcsolódó osztályok a `com.aspose.tasks` névtérben találhatók. Importáld őket a kódolás megkezdése előtt. A `Project` osztály egy MS Project fájlt képvisel, míg a `Calendar` a munkavégzési szabályokat definiálja, és a `WeekDay` a napi munkaperiodeket határozza meg.
 
 ```java
 import com.aspose.tasks.*;
@@ -111,7 +113,7 @@ import java.util.GregorianCalendar;
 ## Lépésről‑lépésre útmutató
 
 ### 1. lépés: projektpéldány létrehozása
-Hozzon létre egy `Project` objektumot, amely a manipulálandó MS Project fájlt képviseli.
+A `Project` osztály a legfelső szintű objektum, amely az összes projektadatot tartalmazza, beleértve a naptárakat és a feladatokat.
 
 ```java
 // The path to the documents directory.
@@ -120,14 +122,14 @@ Project prj = new Project();
 ```
 
 ### 2. lépés: új naptár definiálása
-A `Calendar` egy munkavégzési időket, kivételeket és ünnepnapokat tartalmazó halmazt jelent egy projekthez.  
+A `Calendar` objektum tárolja a munkavégzési időket, kivételeket és ünnepnapokat a projekthez.
 
 ```java
 Calendar cal = prj.getCalendars().add("Calendar1");
 ```
 
 ### 3. lépés: szabványos munkanapok hozzáadása (hétfő‑csütörtök)
-A `WeekDay` meghatározza egy adott hét napjának munkavégzési idejét.  
+Egy `WeekDay` határozza meg egy adott hét napjának munkavégzési óráit.
 
 ```java
 cal.getWeekDays().add(WeekDay.createDefaultWorkingDay(DayType.Monday));
@@ -137,7 +139,7 @@ cal.getWeekDays().add(WeekDay.createDefaultWorkingDay(DayType.Thursday));
 ```
 
 ### 4. lépés: hétvégi munkanapok hozzáadása
-Ha a projekt hétvégén is fut, adja hozzá a szombatot és vasárnapot szabályos munkanapként. Ez demonstrálja a **hétvégi munkanapok hozzáadását**.
+Ha a projekt a hétvégén is fut, adja hozzá a szombatot és a vasárnapot szabályos munkanapként. Ez bemutatja a **hétvégi munkanapok hozzáadása**.
 
 ```java
 cal.getWeekDays().add(new WeekDay(DayType.Saturday));
@@ -145,7 +147,7 @@ cal.getWeekDays().add(new WeekDay(DayType.Sunday));
 ```
 
 ### 5. lépés: egyedi rövid munkanap beállítása (péntek)
-Állítsa be a pénteket egy reggeli műszakkal (9 am‑12 pm) és egy délutáni műszakkal (1 pm‑4 pm), hogy bemutassa a **napi munkaórák beállítását** és egy egyedi rövid munkanapot.
+Állítsa be a pénteket reggeli műszakkal (9‑12) és délutáni műszakkal (13‑16), hogy bemutassa a **napi munkaórák beállítása** és egy egyedi rövid munkanap.
 
 ```java
 WeekDay myWeekDay = new WeekDay(DayType.Friday);
@@ -163,8 +165,8 @@ myWeekDay.setDayWorking(true);
 cal.getWeekDays().add(myWeekDay);
 ```
 
-### 6. lépés: projekt mentése XML‑ként
-A `SaveFileFormat` felsorolja a projekt mentésekor támogatott fájlformátumokat, például XML vagy MPP.  
+### 6. lépés: projekt mentése XML-ként
+A `SaveFileFormat` felsorolt típus határozza meg a projekt mentésekor használt fájlformátumot.
 
 ```java
 prj.save(dataDir + "project.xml", SaveFileFormat.Xml);
@@ -173,47 +175,45 @@ prj.save(dataDir + "project.xml", SaveFileFormat.Xml);
 ## Gyakori problémák és megoldások
 | Probléma | Megoldás |
 |----------|----------|
-| **A munkavégzési idők nem alkalmazódnak** | Győződjön meg róla, hogy a `setDayWorking(true)` minden egyedi `WeekDay`‑nél meghívásra került. |
-| **Fájl nem található mentéskor** | Ellenőrizze, hogy a `dataDir` egy létező mappára mutat, és az alkalmazásnak van írási jogosultsága. |
-| **A naptár nem jelenik meg a feladatokban** | Rendelje hozzá az újonnan létrehozott naptárat erőforrásokhoz vagy feladatokhoz a `task.setCalendar(cal)` használatával. |
+| **A munkavégzési idők nincsenek alkalmazva** | Győződjön meg róla, hogy a `setDayWorking(true)` minden egyedi `WeekDay`-nél meghívásra kerül. |
+| **Fájl nem található mentéskor** | Ellenőrizze, hogy a `dataDir` egy létező mappára mutat, és hogy az alkalmazásnak írási jogosultsága van. |
+| **A naptár nem jelenik meg a feladatokban** | Rendelje hozzá az újonnan létrehozott naptárat az erőforrásokhoz vagy feladatokhoz a `task.setCalendar(cal)` használatával. |
 
 ## Gyakran feltett kérdések
 
-**K: Definiálhatok egyedi nem munkanapokat az Aspose.Tasks for Java használatával?**  
-V: Igen. Állítsa a `DayWorking` tulajdonságot `false`‑ra bármelyik `WeekDay`‑nél, amelyet nem munkanapként kíván kezelni.
+**Q: Definiálhatok egyedi nem‑munkanapokat az Aspose.Tasks for Java használatával?**  
+A: Igen. Állítsa a `DayWorking` tulajdonságot `false`-ra bármely `WeekDay` esetén, amelyet nem munkanapként kíván kezelni.
 
-**K: Hogyan adhatok hozzá ünnepnapokat vagy vállalati szintű kivételeket?**  
-V: Hozzon létre `CalendarException` objektumokat, adja meg a kivétel dátumait, és adja hozzá a `cal.getExceptions()`‑hez.
+**Q: Hogyan adhatok hozzá ünnepnapokat vagy vállalati szintű kivételeket?**  
+A: Hozzon létre `CalendarException` objektumokat, adja meg a kivétel dátumait, és adja hozzá őket a `cal.getExceptions()`-hez.
 
-**K: Kompatibilis a könyvtár a régebbi MS Project verziókkal?**  
-V: Teljesen. Az Aspose.Tasks támogatja az MPP, MPT és XML formátumokat több Project verzióban.
+**Q: Kompatibilis a könyvtár a régebbi MS Project verziókkal?**  
+A: Teljes mértékben. Az Aspose.Tasks támogatja az MPP, MPT és XML formátumokat több Project verzióban.
 
-**K: Módosíthatok egy meglévő naptárat egy importált projektben?**  
-V: Töltsük be a projektet a `new Project("existing.mpp")`‑vel, szerezze meg a kívánt naptárat, végezze el a módosításokat, majd mentse.
+**Q: Módosíthatok egy meglévő naptárat egy importált projektben?**  
+A: Töltse be a projektet a `new Project("existing.mpp")` paranccsal, szerezze meg a kívánt naptárat, végezze el a módosításokat, majd mentse.
 
-**K: Az Aspose.Tasks kezeli a visszatérő feladatokat is?**  
-V: Igen, létrehozhat és szerkeszthet visszatérő feladatokat a `RecurringTask` osztály használatával.
+**Q: Kezeli az Aspose.Tasks a visszatérő feladatokat is?**  
+A: Igen, visszatérő feladatokat hozhat létre és szerkeszthet a `RecurringTask` osztály használatával.
 
-## Összegzés
-Most már tudja, **hogyan állítsuk be a naptárat az MS Projectben**, hogyan definiáljon hétköznapokat, adjon hozzá hétvégi munkanapokat, és konfiguráljon egy rövid pénteki ütemezést – mindezt az Aspose.Tasks for Java segítségével. Mentse az eredményt XML‑ként, és integrálja a naptárlogikát bármely Java‑alapú projekt‑menedzsment megoldásba.
+## Következtetés
+Most már tudja, **hogyan állítsa be a naptárat** az MS Projectben, definiálja a hétköznapokat, adjon hozzá hétvégi munkanapokat, és konfiguráljon egy rövid pénteki ütemezést – mindezt az Aspose.Tasks for Java segítségével. Mentse az eredményt XML formátumban, és integrálja a naptárlogikát bármely Java‑alapú projektmenedzsment megoldásba.
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-12-14  
+**Tesztelve ezzel:** Aspose.Tasks for Java 24.11  
+**Szerző:** Aspose
 
-## Kapcsolódó oktatóanyagok
+## Kapcsolódó útmutatók
 
-- [Add calendar to project with Aspose.Tasks for Java](/tasks/java/calendars/create/)
-- [Determine Working Days & Working Hours with Aspose.Tasks](/tasks/java/calendars/working-hours/)
-- [Add Holidays to Calendar and Save as MPP with Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
-
+- [Naptár hozzáadása projekthez az Aspose.Tasks for Java használatával](/tasks/java/calendars/create/)
+- [Munkanapok és munkaórák meghatározása az Aspose.Tasks segítségével](/tasks/java/calendars/working-hours/)
+- [Ünnepnapok hozzáadása a naptárhoz és mentés MPP formátumban az Aspose.Tasks használatával](/tasks/java/calendars/update-to-mpp/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
+{{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -1,30 +1,32 @@
 ---
-date: 2026-08-08
-description: Pelajari cara mengatur kalender ms project, mengatur jam kerja harian,
+date: 2026-12-14
+description: Pelajari cara mengatur calendar di MS Project, mengatur jam kerja harian,
   dan menambahkan hari kerja akhir pekan menggunakan Aspose.Tasks for Java. Simpan
   proyek sebagai XML dalam beberapa baris kode.
+images:
+- /java/calendars/define-weekdays/og-image.png
 keywords:
-- set calendar ms project
-- set daily working hours
-- add weekend working days
-- java create msproject file
-- aspose.tasks calendar
-lastmod: 2026-08-08
-linktitle: Cara mengatur kalender ms project dan menentukan hari kerja
-og_description: Atur kalender ms project, tentukan hari kerja, dan tambahkan hari
-  kerja akhir pekan menggunakan Aspose.Tasks for Java. Ikuti tutorial langkah demi
-  langkah ini dan simpan sebagai XML.
+- how to set calendar
+- set non working days
+- ms project xml export
+- set daily hours
+- define weekdays ms project
+lastmod: 2026-12-14
+linktitle: Cara mengatur calendar MS Project dan menentukan weekdays
+og_description: Pelajari cara mengatur calendar di MS Project, menentukan weekdays,
+  dan menambahkan hari kerja akhir pekan menggunakan Aspose.Tasks for Java. Ikuti
+  panduan langkah demi langkah dan simpan sebagai XML.
 og_image_alt: Screenshot of Java code configuring MS Project calendar with Aspose.Tasks
-og_title: Atur kalender ms project dengan Aspose.Tasks – Panduan Java
+og_title: Cara mengatur calendar di MS Project – panduan Java
 schemas:
 - author: Aspose
-  dateModified: '2026-08-08'
-  description: Learn how to set calendar ms project, set daily working hours, and
+  dateModified: '2026-12-14'
+  description: Learn how to set calendar in MS Project, set daily working hours, and
     add weekend working days using Aspose.Tasks for Java. Save the project as XML
     in just a few lines of code.
   headline: How to set calendar ms project and define weekdays
   type: TechArticle
-- description: Learn how to set calendar ms project, set daily working hours, and
+- description: Learn how to set calendar in MS Project, set daily working hours, and
     add weekend working days using Aspose.Tasks for Java. Save the project as XML
     in just a few lines of code.
   name: How to set calendar ms project and define weekdays
@@ -69,7 +71,7 @@ tags:
 - set calendar ms project
 - aspose.tasks
 - java project management
-title: Cara mengatur kalender ms project dan menentukan hari kerja
+title: Cara mengatur calendar MS Project dan menentukan weekdays
 url: /id/java/calendars/define-weekdays/
 weight: 12
 ---
@@ -80,38 +82,38 @@ weight: 12
 
 # Cara mengatur kalender ms project dan menentukan hari kerja
 
-Dalam tutorial ini Anda akan belajar **cara mengatur kalender ms project** secara programatis, menentukan hari kerja, dan mengonfigurasi hari kerja khusus menggunakan pustaka Aspose.Tasks untuk Java. Baik Anda membangun mesin penjadwalan, mengintegrasikan dengan sistem ERP, atau hanya perlu menghasilkan rencana proyek tanpa membuka Microsoft Project, langkah‑langkah di bawah ini menunjukkan cara membuat kalender, mengatur jam kerja harian, dan menambahkan hari kerja akhir pekan dalam beberapa baris kode.
+Dalam tutorial ini Anda akan belajar **cara mengatur kalender** dalam file MS Project secara programatik, mendefinisikan hari kerja, dan mengonfigurasi hari kerja khusus menggunakan pustaka Aspose.Tasks untuk Java. Baik Anda membangun mesin penjadwalan, mengintegrasikan dengan sistem ERP, atau perlu menghasilkan rencana proyek tanpa membuka Microsoft Project, langkah‑langkah di bawah ini menunjukkan cara membuat kalender, mengatur jam kerja harian, dan menambahkan hari kerja akhir pekan hanya dalam beberapa baris kode.
 
 ## Jawaban Cepat
-- **Library apa yang dibutuhkan?** Aspose.Tasks for Java.  
+- **Perpustakaan apa yang diperlukan?** Aspose.Tasks for Java.  
 - **Bisakah saya menambahkan hari kerja akhir pekan?** Ya – cukup tandai Sabtu dan Minggu sebagai hari kerja.  
 - **Bagaimana cara menyimpan proyek?** Panggil `prj.save(..., SaveFileFormat.Xml)`.  
 - **Apakah lisensi diperlukan?** Versi percobaan gratis dapat digunakan untuk evaluasi; lisensi diperlukan untuk penggunaan produksi.  
 - **Versi Java mana yang didukung?** Java 8 atau lebih tinggi.
 
-## Apa itu set calendar ms project?
-Mengatur kalender di MS Project menentukan hari mana yang dianggap hari kerja, jumlah jam kerja setiap hari, dan pengecualian khusus seperti libur atau penutupan perusahaan secara menyeluruh. Informasi ini mengarahkan penjadwalan tugas, alokasi sumber daya, dan keseluruhan jadwal proyek, memastikan perhitungan menghormati pola kerja sebenarnya di organisasi.
+## Apa itu mengatur kalender ms project?
+Mengatur kalender di MS Project menentukan hari mana yang dihitung sebagai hari kerja, berapa jam setiap harinya, dan pengecualian khusus seperti hari libur. Informasi ini mengarahkan penjadwalan tugas, alokasi sumber daya, dan keseluruhan garis waktu proyek, memastikan perhitungan menghormati pola kerja sebenarnya di organisasi.
 
 ## Mengapa menggunakan Aspose.Tasks untuk manipulasi kalender?
-Aspose.Tasks memberi Anda kontrol programatis atas kalender tanpa meluncurkan UI Microsoft Project. Ia berjalan di sistem operasi apa pun yang mendukung Java, mendukung lebih dari 50 format input dan output, serta dapat memproses proyek ratusan halaman tanpa memuat seluruh file ke memori, menjadikannya ideal untuk otomasi sisi server.
+Aspose.Tasks memberi Anda kontrol programatik atas kalender tanpa meluncurkan UI Microsoft Project. Ia berjalan pada sistem operasi apa pun yang mendukung Java, mendukung **lebih dari 50 format input dan output**, dan dapat memproses **proyek ratusan halaman tanpa memuat seluruh file ke memori**, menjadikannya ideal untuk otomatisasi sisi server.
 
 ## Prasyarat
 - **Java Development Kit (JDK) 8+** – unduh dari [Oracle website](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html).  
 - **Aspose.Tasks for Java** – dapatkan JAR terbaru dari [Aspose.Tasks download page](https://releases.aspose.com/tasks/java/).  
-- Sebuah IDE atau alat build (Maven/Gradle) untuk menambahkan JAR Aspose.Tasks ke classpath Anda.
+- IDE atau alat build (Maven/Gradle) untuk menambahkan JAR Aspose.Tasks ke classpath Anda.
 
 ## Impor paket
-Impor kelas-kelas yang menyediakan akses ke proyek, kalender, dan objek waktu kerja.
+`Project`, `Calendar`, `WeekDay`, dan kelas terkait berada di namespace `com.aspose.tasks`. Impor mereka sebelum mulai menulis kode. Kelas `Project` mewakili file MS Project, sementara `Calendar` mendefinisikan aturan waktu kerja, dan `WeekDay` menentukan periode kerja harian.
 
 ```java
 import com.aspose.tasks.*;
 import java.util.GregorianCalendar;
 ```
 
-## Panduan langkah‑demi‑langkah
+## Panduan langkah demi langkah
 
 ### Langkah 1: buat instance proyek
-Instansiasi objek `Project`, yang mewakili file MS Project yang akan Anda manipulasi.
+Kelas `Project` adalah objek tingkat atas yang menyimpan semua data proyek, termasuk kalender dan tugas.
 
 ```java
 // The path to the documents directory.
@@ -120,14 +122,14 @@ Project prj = new Project();
 ```
 
 ### Langkah 2: definisikan kalender baru
-`Calendar` mewakili sekumpulan waktu kerja, pengecualian, dan libur untuk sebuah proyek.  
+Objek `Calendar` menyimpan waktu kerja, pengecualian, dan hari libur untuk proyek.
 
 ```java
 Calendar cal = prj.getCalendars().add("Calendar1");
 ```
 
 ### Langkah 3: tambahkan hari kerja standar (Senin‑Kamis)
-`WeekDay` mendefinisikan waktu kerja untuk hari tertentu dalam seminggu.  
+`WeekDay` mendefinisikan jam kerja untuk hari tertentu dalam seminggu.
 
 ```java
 cal.getWeekDays().add(WeekDay.createDefaultWorkingDay(DayType.Monday));
@@ -137,7 +139,7 @@ cal.getWeekDays().add(WeekDay.createDefaultWorkingDay(DayType.Thursday));
 ```
 
 ### Langkah 4: tambahkan hari kerja akhir pekan
-Jika proyek Anda berjalan pada akhir pekan, tambahkan Sabtu dan Minggu sebagai hari kerja reguler. Ini menunjukkan **add weekend working days**.
+Jika proyek Anda berjalan pada akhir pekan, tambahkan Sabtu dan Minggu sebagai hari kerja reguler. Ini menunjukkan **menambahkan hari kerja akhir pekan**.
 
 ```java
 cal.getWeekDays().add(new WeekDay(DayType.Saturday));
@@ -145,7 +147,7 @@ cal.getWeekDays().add(new WeekDay(DayType.Sunday));
 ```
 
 ### Langkah 5: atur hari kerja pendek khusus (Jumat)
-Konfigurasikan Jumat dengan shift pagi (09.00‑12.00) dan shift sore (13.00‑16.00) untuk menggambarkan **set daily working hours** dan hari kerja pendek khusus.
+Konfigurasikan Jumat dengan shift pagi (9 am‑12 pm) dan shift sore (1 pm‑4 pm) untuk mengilustrasikan **atur jam kerja harian** dan hari kerja pendek khusus.
 
 ```java
 WeekDay myWeekDay = new WeekDay(DayType.Friday);
@@ -164,7 +166,7 @@ cal.getWeekDays().add(myWeekDay);
 ```
 
 ### Langkah 6: simpan proyek sebagai XML
-`SaveFileFormat` menenumerasikan format file yang didukung saat menyimpan proyek, seperti XML atau MPP.  
+Enum `SaveFileFormat` menentukan format file yang digunakan saat menyimpan proyek.
 
 ```java
 prj.save(dataDir + "project.xml", SaveFileFormat.Xml);
@@ -180,9 +182,9 @@ prj.save(dataDir + "project.xml", SaveFileFormat.Xml);
 ## Pertanyaan yang sering diajukan
 
 **Q: Bisakah saya mendefinisikan hari non‑kerja khusus menggunakan Aspose.Tasks untuk Java?**  
-A: Ya. Atur properti `DayWorking` menjadi `false` untuk setiap `WeekDay` yang ingin Anda perlakukan sebagai hari non‑kerja.
+A: Ya. Atur properti `DayWorking` menjadi `false` untuk `WeekDay` mana pun yang ingin Anda perlakukan sebagai hari non‑kerja.
 
-**Q: Bagaimana cara menambahkan libur atau pengecualian perusahaan secara menyeluruh?**  
+**Q: Bagaimana cara menambahkan hari libur atau pengecualian perusahaan?**  
 A: Buat objek `CalendarException`, tentukan tanggal pengecualian, dan tambahkan ke `cal.getExceptions()`.
 
 **Q: Apakah pustaka ini kompatibel dengan versi MS Project yang lebih lama?**  
@@ -195,25 +197,23 @@ A: Muat proyek dengan `new Project("existing.mpp")`, ambil kalender yang diingin
 A: Ya, Anda dapat membuat dan mengedit tugas berulang menggunakan kelas `RecurringTask`.
 
 ## Kesimpulan
-Anda sekarang tahu **cara mengatur kalender ms project**, menentukan hari kerja, menambahkan hari kerja akhir pekan, dan mengonfigurasi jadwal Jumat pendek — semuanya dengan Aspose.Tasks untuk Java. Simpan hasilnya sebagai XML dan integrasikan logika kalender ke dalam solusi manajemen proyek berbasis Java apa pun.
+Anda kini tahu **cara mengatur kalender** di MS Project, mendefinisikan hari kerja, menambahkan hari kerja akhir pekan, dan mengonfigurasi jadwal Jumat pendek—semua dengan Aspose.Tasks untuk Java. Simpan hasilnya sebagai XML dan integrasikan logika kalender ke dalam solusi manajemen proyek berbasis Java apa pun.
 
 ---
 
-**Terakhir Diperbarui:** 2026-08-08  
-**Diuji Dengan:** Aspose.Tasks for Java 24.11  
-**Penulis:** Aspose
+**Last Updated:** 2026-12-14  
+**Tested With:** Aspose.Tasks for Java 24.11  
+**Author:** Aspose
 
-## Tutorial Terkait
+## Tutorial terkait
 
 - [Tambahkan kalender ke proyek dengan Aspose.Tasks untuk Java](/tasks/java/calendars/create/)
 - [Tentukan Hari Kerja & Jam Kerja dengan Aspose.Tasks](/tasks/java/calendars/working-hours/)
-- [Tambahkan Libur ke Kalender dan Simpan sebagai MPP dengan Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
-
+- [Tambahkan Hari Libur ke Kalender dan Simpan sebagai MPP dengan Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
+{{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -1,28 +1,30 @@
 ---
-date: 2026-08-08
-description: 學習如何設定 MS Project 行事曆、設定每日工作時數，並使用 Aspose.Tasks for Java 新增週末工作日。只需幾行程式碼即可將專案儲存為
+date: 2026-12-14
+description: 了解如何在 MS Project 設定行事曆、設定每日工作時數，並使用 Aspose.Tasks for Java 新增週末工作日。只需幾行程式碼即可將專案儲存為
   XML。
+images:
+- /java/calendars/define-weekdays/og-image.png
 keywords:
-- set calendar ms project
-- set daily working hours
-- add weekend working days
-- java create msproject file
-- aspose.tasks calendar
-lastmod: 2026-08-08
-linktitle: 如何設定 MS Project 行事曆並定義工作日
-og_description: 設定 MS Project 行事曆、定義工作日，並使用 Aspose.Tasks for Java 新增週末工作日。遵循此步驟教學並儲存為
+- how to set calendar
+- set non working days
+- ms project xml export
+- set daily hours
+- define weekdays ms project
+lastmod: 2026-12-14
+linktitle: 如何在 MS Project 設定行事曆並定義工作日
+og_description: 了解如何在 MS Project 設定行事曆、定義工作日，並使用 Aspose.Tasks for Java 新增週末工作日。遵循步驟說明並儲存為
   XML。
 og_image_alt: Screenshot of Java code configuring MS Project calendar with Aspose.Tasks
-og_title: 使用 Aspose.Tasks 設定 MS Project 行事曆 – Java 指南
+og_title: 如何在 MS Project 設定行事曆 – Java 指南
 schemas:
 - author: Aspose
-  dateModified: '2026-08-08'
-  description: Learn how to set calendar ms project, set daily working hours, and
+  dateModified: '2026-12-14'
+  description: Learn how to set calendar in MS Project, set daily working hours, and
     add weekend working days using Aspose.Tasks for Java. Save the project as XML
     in just a few lines of code.
   headline: How to set calendar ms project and define weekdays
   type: TechArticle
-- description: Learn how to set calendar ms project, set daily working hours, and
+- description: Learn how to set calendar in MS Project, set daily working hours, and
     add weekend working days using Aspose.Tasks for Java. Save the project as XML
     in just a few lines of code.
   name: How to set calendar ms project and define weekdays
@@ -67,7 +69,7 @@ tags:
 - set calendar ms project
 - aspose.tasks
 - java project management
-title: 如何設定 MS Project 行事曆並定義工作日
+title: 如何在 MS Project 設定行事曆並定義工作日
 url: /zh-hant/java/calendars/define-weekdays/
 weight: 12
 ---
@@ -78,38 +80,38 @@ weight: 12
 
 # 如何設定 MS Project 行事曆並定義工作日
 
-在本教學中，您將學習 **如何設定 MS Project 行事曆**（以程式方式），定義工作日，並使用 Aspose.Tasks for Java 庫設定自訂工作日。無論您是建立排程引擎、與 ERP 系統整合，或只是需要在不開啟 Microsoft Project 的情況下產生專案計畫，以下步驟將示範如何建立行事曆、設定每日工作時數，以及以少量程式碼新增週末工作日。
+在本教學中，您將學習**如何在 MS Project 檔案中以程式方式設定行事曆**、定義工作日，並使用 Aspose.Tasks for Java 設定自訂的工作天數。無論您是建立排程引擎、與 ERP 系統整合，或是需要在不開啟 Microsoft Project 的情況下產生專案計畫，以下步驟將示範如何建立行事曆、設定每日工作時數，並在幾行程式碼內加入週末工作日。
 
 ## 快速解答
-- **需要哪個函式庫？** Aspose.Tasks for Java.  
-- **我可以新增週末工作日嗎？** 可以 – 只需將星期六和星期日標記為工作日。  
-- **如何儲存專案？** 呼叫 `prj.save(..., SaveFileFormat.Xml)`.  
-- **是否需要授權？** 免費試用可用於評估；正式使用需購買授權。  
-- **支援哪個 Java 版本？** Java 8 或更高。
+- **需要的函式庫是什麼？** Aspose.Tasks for Java。  
+- **可以新增週末工作日嗎？** 可以——只要將星期六與星期日標記為工作日即可。  
+- **如何儲存專案？** 呼叫 `prj.save(..., SaveFileFormat.Xml)`。  
+- **是否需要授權？** 免費試用可用於評估；正式環境需購買授權。  
+- **支援哪個 Java 版本？** Java 8 或更高版本。
 
 ## 什麼是設定 MS Project 行事曆？
-在 MS Project 中設定行事曆會決定哪些天算作工作日、每天的工作時數，以及任何特殊例外（例如假日或全公司停工）。此資訊會影響工作排程、資源分配與整體專案時程，確保計算符合組織的實際工作模式。
+在 MS Project 中設定行事曆會決定哪些天算作工作日、每天的工作時數，以及任何例外（例如假期）。此資訊會影響工作排程、資源分配與整體專案時程，確保計算符合組織的實際工作模式。
 
-## 為何使用 Aspose.Tasks 進行行事曆操作？
-Aspose.Tasks 讓您在不啟動 Microsoft Project 介面的情況下，以程式方式控制行事曆。它可在任何支援 Java 的作業系統上執行，支援超過 50 種輸入與輸出格式，且能在不將整個檔案載入記憶體的情況下處理數百頁的專案，十分適合伺服器端自動化。
+## 為什麼使用 Aspose.Tasks 進行行事曆操作？
+Aspose.Tasks 讓您在不啟動 Microsoft Project UI 的情況下，以程式方式控制行事曆。它可在任何支援 Java 的作業系統上執行，支援**超過 50 種輸入與輸出格式**，且能在**不將整個檔案載入記憶體**的情況下處理**數百頁的專案**，非常適合伺服器端自動化。
 
-## 前置條件
+## 先決條件
 - **Java Development Kit (JDK) 8+** – 從 [Oracle website](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html) 下載。  
-- **Aspose.Tasks for Java** – 從 [Aspose.Tasks download page](https://releases.aspose.com/tasks/java/) 取得最新的 JAR。  
-- 開發環境或建置工具（Maven/Gradle），將 Aspose.Tasks JAR 加入 classpath。
+- **Aspose.Tasks for Java** – 從 [Aspose.Tasks download page](https://releases.aspose.com/tasks/java/) 取得最新 JAR。  
+- 具備 IDE 或建置工具（Maven/Gradle），以將 Aspose.Tasks JAR 加入 classpath。
 
 ## 匯入套件
-匯入提供專案、行事曆與工作時間物件存取的類別。
+`Project`、`Calendar`、`WeekDay` 以及相關類別位於 `com.aspose.tasks` 命名空間。開始編寫程式碼前先匯入它們。`Project` 類別代表 MS Project 檔案，`Calendar` 定義工作時間規則，`WeekDay` 指定每日工作時段。
 
 ```java
 import com.aspose.tasks.*;
 import java.util.GregorianCalendar;
 ```
 
-## 步驟說明
+## 逐步指南
 
 ### 步驟 1：建立專案實例
-建立一個 `Project` 物件，代表您將要操作的 MS Project 檔案。
+`Project` 類別是頂層物件，負責保存所有專案資料，包括行事曆與工作項。
 
 ```java
 // The path to the documents directory.
@@ -118,14 +120,14 @@ Project prj = new Project();
 ```
 
 ### 步驟 2：定義新行事曆
-`Calendar` 代表專案的一組工作時間、例外與假日。
+`Calendar` 物件儲存專案的工作時間、例外與假期。
 
 ```java
 Calendar cal = prj.getCalendars().add("Calendar1");
 ```
 
 ### 步驟 3：新增標準工作日（星期一至星期四）
-`WeekDay` 定義特定星期幾的工作時間。
+`WeekDay` 定義特定星期幾的工作時數。
 
 ```java
 cal.getWeekDays().add(WeekDay.createDefaultWorkingDay(DayType.Monday));
@@ -135,15 +137,15 @@ cal.getWeekDays().add(WeekDay.createDefaultWorkingDay(DayType.Thursday));
 ```
 
 ### 步驟 4：新增週末工作日
-如果您的專案在週末也執行，請將星期六與星期日加入為一般工作日。此範例示範 **新增週末工作日**。
+如果您的專案需要在週末執行，將星期六與星期日加入為一般工作日。此範例示範**新增週末工作日**。
 
 ```java
 cal.getWeekDays().add(new WeekDay(DayType.Saturday));
 cal.getWeekDays().add(new WeekDay(DayType.Sunday));
 ```
 
-### 步驟 5：設定自訂短工作日（星期五）
-將星期五設定為上午班（上午 9 時至 12 時）與下午班（下午 1 時至 4 時），以示範 **設定每日工作時數** 與自訂短工作日。
+### 步驟 5：設定自訂的短工作日（星期五）
+將星期五設定為上午 9 點至 12 點、下午 1 點至 4 點的班次，以說明**設定每日工作時數**與自訂短工作日。
 
 ```java
 WeekDay myWeekDay = new WeekDay(DayType.Friday);
@@ -162,7 +164,7 @@ cal.getWeekDays().add(myWeekDay);
 ```
 
 ### 步驟 6：將專案儲存為 XML
-`SaveFileFormat` 列舉儲存專案時支援的檔案格式，例如 XML 或 MPP。
+`SaveFileFormat` 列舉指定儲存專案時使用的檔案格式。
 
 ```java
 prj.save(dataDir + "project.xml", SaveFileFormat.Xml);
@@ -171,47 +173,45 @@ prj.save(dataDir + "project.xml", SaveFileFormat.Xml);
 ## 常見問題與解決方案
 | 問題 | 解決方案 |
 |-------|----------|
-| **工作時間未套用** | 確保在每個自訂的 `WeekDay` 上呼叫 `setDayWorking(true)`。 |
-| **儲存時找不到檔案** | 確認 `dataDir` 指向已存在的資料夾，且應用程式具有寫入權限。 |
-| **行事曆未在工作項目中反映** | 使用 `task.setCalendar(cal)` 將新建立的行事曆指派給資源或工作項目。 |
+| **工作時間未套用** | 確認已對每個自訂 `WeekDay` 呼叫 `setDayWorking(true)`。 |
+| **儲存時找不到檔案** | 確認 `dataDir` 指向已存在的資料夾，且程式具有寫入權限。 |
+| **行事曆未反映在工作項上** | 使用 `task.setCalendar(cal)` 將新建立的行事曆指派給資源或工作項。 |
 
 ## 常見問答
 
-**Q: 我可以使用 Aspose.Tasks for Java 定義自訂非工作日嗎？**  
+**Q: 可以使用 Aspose.Tasks for Java 定義自訂的非工作日嗎？**  
 A: 可以。將任意 `WeekDay` 的 `DayWorking` 屬性設為 `false` 即可將其視為非工作日。
 
-**Q: 我該如何新增假日或全公司例外？**  
-A: 建立 `CalendarException` 物件，指定例外日期，並將其加入 `cal.getExceptions()`。
+**Q: 如何加入假期或全公司例外？**  
+A: 建立 `CalendarException` 物件，設定例外日期，然後加入 `cal.getExceptions()`。
 
-**Q: 此函式庫是否相容於較舊的 MS Project 版本？**  
-A: 完全相容。Aspose.Tasks 支援多個版本的 MPP、MPT 與 XML 格式。
+**Q: 此函式庫是否相容舊版的 MS Project？**  
+A: 完全相容。Aspose.Tasks 支援 MPP、MPT 與 XML 格式，涵蓋多個 Project 版本。
 
-**Q: 我可以在匯入的專案中修改現有的行事曆嗎？**  
-A: 使用 `new Project("existing.mpp")` 載入專案，取得目標行事曆，進行修改後儲存。
+**Q: 能否修改已匯入專案中的既有行事曆？**  
+A: 可以。使用 `new Project("existing.mpp")` 載入專案，取得目標行事曆後進行變更，最後儲存。
 
-**Q: Aspose.Tasks 也能處理週期性工作項目嗎？**  
-A: 可以，您可以使用 `RecurringTask` 類別建立與編輯週期性工作項目。
+**Q: Aspose.Tasks 也能處理週期性工作項嗎？**  
+A: 能，您可以使用 `RecurringTask` 類別建立與編輯週期性工作項。
 
 ## 結論
-現在您已了解 **如何設定 MS Project 行事曆**、定義工作日、加入週末工作日，以及設定短星期五排程——全部透過 Aspose.Tasks for Java 完成。將結果儲存為 XML，並將行事曆邏輯整合至任何基於 Java 的專案管理解決方案中。
+現在您已掌握**如何在 MS Project 中設定行事曆**、定義工作日、加入週末工作日，以及設定短星期五排程——全部透過 Aspose.Tasks for Java 完成。將結果儲存為 XML，並將行事曆邏輯整合至任何基於 Java 的專案管理解決方案。
 
 ---
 
-**最後更新：** 2026-08-08  
-**測試環境：** Aspose.Tasks for Java 24.11  
+**最後更新：** 2026-12-14  
+**測試版本：** Aspose.Tasks for Java 24.11  
 **作者：** Aspose
 
 ## 相關教學
 
 - [使用 Aspose.Tasks for Java 為專案新增行事曆](/tasks/java/calendars/create/)
 - [使用 Aspose.Tasks 判斷工作日與工作時數](/tasks/java/calendars/working-hours/)
-- [使用 Aspose.Tasks 新增假日至行事曆並儲存為 MPP](/tasks/java/calendars/update-to-mpp/)
-
+- [使用 Aspose.Tasks 為行事曆新增假期並儲存為 MPP](/tasks/java/calendars/update-to-mpp/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
+{{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
