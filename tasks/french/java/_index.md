@@ -1,32 +1,30 @@
 ---
-date: 2026-10-05
-description: Apprenez à créer un calendrier de projet java et à configurer le diagramme
-  de Gantt java avec Aspose.Tasks for Java. Tutoriels complets, exemples et meilleures
-  pratiques.
+date: 2026-12-14
+description: Apprenez à créer gantt chart java et à configurer les calendriers de
+  projet avec Aspose.Tasks for Java. Guide étape par étape, exemples sans code et
+  meilleures pratiques pour les développeurs.
 keywords:
-- create project calendar java
+- create gantt chart java
 - configure gantt chart java
 - aspose tasks java
-- retrieve calendar data java
-lastmod: 2026-10-05
+- project calendar java
+lastmod: 2026-12-14
 linktitle: Tutoriels Aspose.Tasks for Java
-og_description: Apprenez à créer un calendrier de projet java et à configurer le diagramme
-  de Gantt java avec Aspose.Tasks for Java. Guide étape par étape, exemples sans code
-  et meilleures pratiques pour les développeurs.
-og_image_alt: Screenshot of a Java project calendar created with Aspose.Tasks
-og_title: Créer un calendrier de projet java – tutoriel Aspose.Tasks for Java
+og_description: Apprenez à créer gantt chart java et à configurer les calendriers
+  de projet avec Aspose.Tasks for Java. Guide détaillé, exemples et meilleures pratiques
+  pour les développeurs.
+og_image_alt: Screenshot of a Java Gantt chart created with Aspose.Tasks
+og_title: Créer gantt chart java avec le guide Aspose.Tasks for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-05'
-  description: Learn how to create project calendar java and configure Gantt chart
-    java using Aspose.Tasks for Java. Comprehensive tutorials, examples, and best
-    practices.
-  headline: Create project calendar java – Aspose.Tasks for Java guide
+  dateModified: '2026-12-14'
+  description: Learn how to create gantt chart java and configure project calendars
+    using Aspose.Tasks for Java. Comprehensive tutorials, examples, and best practices.
+  headline: Create gantt chart java with Aspose.Tasks for Java guide
   type: TechArticle
-- description: Learn how to create project calendar java and configure Gantt chart
-    java using Aspose.Tasks for Java. Comprehensive tutorials, examples, and best
-    practices.
-  name: Create project calendar java – Aspose.Tasks for Java guide
+- description: Learn how to create gantt chart java and configure project calendars
+    using Aspose.Tasks for Java. Comprehensive tutorials, examples, and best practices.
+  name: Create gantt chart java with Aspose.Tasks for Java guide
   steps:
   - name: '**Create or load a Project** – instantiate `Project` with a file path or
       an empty constructor.'
@@ -64,11 +62,10 @@ schemas:
     question: Where can I find the latest API documentation?
   type: FAQPage
 tags:
-- project calendar
+- create gantt chart java
 - Aspose.Tasks
 - Java scheduling
-- Gantt chart customization
-title: Créer un calendrier de projet java – guide Aspose.Tasks for Java
+title: Créer gantt chart java avec le guide Aspose.Tasks for Java
 url: /fr/java/
 weight: 10
 ---
@@ -77,165 +74,152 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Créer un calendrier de projet java – Guide Aspose.Tasks pour Java
+# Créer un diagramme de Gantt Java avec Aspose.Tasks pour Java – guide
 
-Dans ce guide complet, vous apprendrez comment **create project calendar java** en utilisant Aspose.Tasks pour Java. Que vous construisiez une toute nouvelle solution de gestion de projet ou que vous étendiez une application existante, l'API vous permet de définir les jours ouvrés, les jours fériés et les exceptions de calendrier de manière programmatique. Vous verrez également comment **configure Gantt chart java** afin que les parties prenantes obtiennent immédiatement une chronologie visuelle claire.
+Dans ce guide complet, vous apprendrez comment **créer un diagramme de Gantt Java** et également comment gérer les calendriers de projet à l'aide d'Aspose.Tasks pour Java. Que vous construisiez une toute nouvelle solution de gestion de projet ou que vous étendiez une application existante, l'API vous permet de définir les jours ouvrés, les jours fériés, les exceptions et les paramètres visuels du diagramme de Gantt de manière programmatique. Vous terminerez le tutoriel avec un diagramme de Gantt entièrement fonctionnel qui peut être rendu ou exporté en quelques secondes.
 
 ## Réponses rapides
-- **What does “create project calendar java” mean?** Il s'agit d'utiliser Aspose.Tasks pour Java afin de définir, modifier et récupérer les données de calendrier dans les fichiers Microsoft Project.  
-- **Do I need a license?** Un essai gratuit est disponible, mais une licence commerciale est requise pour une utilisation en production.  
-- **Which Java version is supported?** Aspose.Tasks prend en charge Java 8 et versions ultérieures.  
-- **Can I configure Gantt chart java settings?** Oui—Aspose.Tasks vous permet de configurer programmétiquement les propriétés du diagramme de Gantt, telles que les styles de barres et les échelles de temps.  
-- **Where can I find sample code?** Chaque tutoriel lié ci‑dessous contient des exemples prêts à l'exécution que vous pouvez adapter.
+- **Que signifie « create gantt chart java » ?** Il s'agit d'utiliser Aspose.Tasks pour Java afin de générer un diagramme de Gantt visuel à partir d'un fichier Microsoft Project, incluant des styles de barres personnalisés, des échelles de temps et la mise en évidence du chemin critique.  
+- **Ai-je besoin d'une licence ?** Un essai gratuit est disponible, mais une licence commerciale est requise pour une utilisation en production.  
+- **Quelle version de Java est prise en charge ?** Aspose.Tasks prend en charge Java 8 et les versions ultérieures.  
+- **Puis-je configurer les paramètres du diagramme de Gantt Java ?** Oui—Aspose.Tasks vous permet de définir programmatique les couleurs des barres, les motifs, les échelles de temps et de nombreux autres attributs visuels.  
+- **Où puis-je trouver du code d'exemple ?** Chaque tutoriel lié ci‑dessous contient des exemples prêts à l'exécution que vous pouvez adapter.
 
-## Qu'est-ce que “create project calendar java” ?
-Créer un calendrier de projet en Java signifie définir de manière programmatique les jours ouvrés, les jours non ouvrés et les exceptions afin que le planning reflète la disponibilité réelle de votre organisation. Aspose.Tasks fournit une API fluide qui abstrait la structure XML sous‑jacente des fichiers Microsoft Project, vous permettant de vous concentrer sur la logique métier.
+## Qu’est‑ce que « create gantt chart java » ?
+L'expression décrit le processus de création programmatique d'un diagramme de Gantt dans une application Java en utilisant Aspose.Tasks. Elle implique la création d'un objet `Project`, la définition de calendriers, l'ajout de tâches, la configuration de propriétés visuelles telles que les styles de barres et les échelles de temps, puis le rendu du diagramme avec `GanttChartView`. En suivant les étapes ci‑dessous, vous pouvez générer un diagramme entièrement stylisé qui peut être exporté au format PDF, PNG ou autres.
 
 ## Pourquoi utiliser Aspose.Tasks pour Java afin de gérer les calendriers de projet ?
-Aspose.Tasks vous offre **full control** sur les jours de la semaine, les jours fériés et les exceptions personnalisées sans édition manuelle de fichiers, un support **cross‑platform** (Windows, Linux, macOS), et une **rich Gantt chart customization** qui visualise les chronologies instantanément. La bibliothèque prend en charge **50+ input and output formats** et peut traiter des **multi‑hundred‑page projects** sans charger le fichier complet en mémoire, offrant des performances prévisibles même sur des serveurs modestes.
+Aspose.Tasks vous offre **un contrôle total** sur les jours ouvrés, les jours fériés et les exceptions personnalisées sans édition manuelle de fichiers, **une prise en charge multiplateforme** (Windows, Linux, macOS) et **une personnalisation riche des diagrammes de Gantt** qui visualise les chronologies instantanément. La bibliothèque prend en charge **plus de 50 formats d'entrée et de sortie** et peut traiter **des projets de jusqu'à 500 pages** sans charger le fichier complet en mémoire, offrant des performances prévisibles même sur des serveurs modestes.
 
-## Comment créer un calendrier de projet java
-La classe `Project` représente un fichier Microsoft Project et donne accès à ses calendriers, tâches et ressources. Chargez un projet, ajoutez un nouveau calendrier, définissez ses jours ouvrés, puis affectez‑le aux tâches.  
-**Direct answer:** Utilisez la classe `Project` pour ouvrir ou créer un fichier, appelez `project.getCalendars().add("MyCalendar")` pour ajouter un calendrier, configurez sa collection `WeekDays`, et enfin définissez `task.setCalendar(myCalendar)`. Cette séquence crée un calendrier pleinement fonctionnel en quelques lignes de code Java.
+## Comment créer un calendrier de projet Java
+La classe `Project` représente un fichier Microsoft Project en mémoire, offrant un accès aux calendriers, aux tâches et aux ressources. Chargez un projet, ajoutez un nouveau calendrier, configurez ses jours ouvrés, puis affectez‑le aux tâches. **Réponse directe :** utilisez la classe `Project` pour ouvrir ou créer un fichier, appelez `project.getCalendars().add("MyCalendar")` pour ajouter un calendrier, configurez sa collection `WeekDays`, puis définissez `task.setCalendar(myCalendar)`. Cela crée un calendrier fonctionnel en quelques lignes de code Java.
 
 ### Plan étape par étape
-Un objet `WeekDay` définit le statut ouvré ou non ouvré pour un jour spécifique de la semaine.
-1. **Create or load a Project** – instanciez `Project` avec un chemin de fichier ou un constructeur vide.  
-2. **Add a new Calendar** – appelez `project.getCalendars().add("MyCalendar")`.  
-3. **Configure weekdays** – utilisez les objets `WeekDay` pour marquer du lundi au vendredi comme ouvrés et le samedi‑dimanche comme non ouvrés.  
-4. **Add exceptions** – créez des objets `CalendarException` pour les jours fériés ou les périodes de travail spéciales.  
-5. **Assign the calendar to tasks** – définissez `task.setCalendar(myCalendar)` pour toutes les tâches qui doivent suivre le nouveau planning.
+Un objet `WeekDay` définit le statut ouvré ou non ouvré d'un jour spécifique de la semaine.  
 
-## Comment configurer Gantt chart java avec Aspose.Tasks
-La classe `GanttChartView` contrôle l'apparence visuelle du diagramme de Gantt lorsqu'un projet est rendu. Ajustez les aspects visuels du diagramme de Gantt directement depuis Java afin que le planning rendu corresponde à votre guide de style d'entreprise.  
-**Direct answer:** Récupérez le `GanttChartView` à partir de l'instance `Project`, puis définissez des propriétés telles que `setBarStyle`, `setTimescale` et `setShowCriticalTasks(true)`. Ces appels modifient les couleurs des barres, les motifs de ligne et la granularité de l'échelle de temps en une seule chaîne d'appels d'API.
+1. **Créer ou charger un projet** – instanciez `Project` avec un chemin de fichier ou le constructeur vide.  
+2. **Ajouter un nouveau calendrier** – appelez `project.getCalendars().add("MyCalendar")`.  
+3. **Configurer les jours ouvrés** – utilisez les objets `WeekDay` pour marquer du lundi au vendredi comme ouvrés et le week‑end comme non ouvré.  
+4. **Ajouter des exceptions** – créez des objets `CalendarException` pour les jours fériés ou les périodes de travail spéciales.  
+5. **Affecter le calendrier aux tâches** – définissez `task.setCalendar(myCalendar)` pour toutes les tâches qui doivent suivre le nouvel horaire.
+
+## Comment configurer le diagramme de Gantt Java avec Aspose.Tasks
+`GanttChartView` est l'objet Aspose.Tasks qui contrôle le rendu visuel du diagramme de Gantt lorsqu'un projet est exporté ou affiché. **Réponse directe :** récupérez le `GanttChartView` depuis l'instance `Project`, puis définissez des propriétés telles que `setBarStyle`, `setTimescale` et `setShowCriticalTasks(true)`. Ces appels modifient les couleurs des barres, les motifs de ligne et la granularité de l’échelle de temps en une seule chaîne d’appels API.
 
 ### Personnalisations typiques
-- **Bar styles** – changez les couleurs pour les tâches critiques, terminées et les jalons.  
-- **Timescale** – basculez entre les jours, semaines ou mois selon la durée du projet.  
-- **Gridlines and fonts** – ajustez l'épaisseur, la couleur et la taille de la police pour une meilleure lisibilité.
+- **Styles de barres** – modifiez les couleurs pour les tâches critiques, terminées et les jalons.  
+- **Échelle de temps** – basculez entre jours, semaines ou mois selon la durée du projet.  
+- **Grilles et polices** – ajustez l'épaisseur, la couleur et la taille de police pour une meilleure lisibilité.
+
+## Comment créer un diagramme de Gantt Java avec Aspose.Tasks
+L'objet `GanttChartView` constitue le point d’entrée pour le rendu d’un diagramme de Gantt, et l'objet `Project` fournit les données d’échéancier sous‑jacentes. **Réponse directe :** après avoir défini les calendriers et les tâches, appelez `project.save("output.pdf", SaveFormat.Pdf)` avec le `GanttChartView` configuré comme souhaité ; la bibliothèque génère automatiquement un diagramme de Gantt entièrement stylisé dans le PDF résultant. Vous pouvez également exporter en PNG, JPEG ou SVG en modifiant la valeur de `SaveFormat`.
 
 ## Tutoriel sur les exceptions de calendrier
-Gérez, définissez, traitez et récupérez facilement les exceptions de calendrier dans les projets Java en utilisant Aspose.Tasks. Nos tutoriels étape par étape vous permettent d'optimiser les flux de travail du projet, assurant une gestion efficace. En savoir plus [ici](./calendar-exceptions/).
+Gérez, définissez, traitez et récupérez sans effort les exceptions de calendrier dans les projets Java à l'aide d'Aspose.Tasks. Nos tutoriels étape par étape vous permettent d’optimiser les flux de travail du projet, assurant une gestion efficace. En savoir plus [ici](./calendar-exceptions/).
 
 ## Tutoriel sur les calendriers
-Améliorez vos compétences en gestion de projets Java avec les tutoriels Aspose.Tasks. Maîtrisez la gestion des calendriers, créez, définissez les jours ouvrés et mettez à jour les calendriers avec facilité. Faites passer votre gestion de projet au niveau supérieur [ici](./calendars/).
+Améliorez vos compétences en gestion de projet Java avec les tutoriels Aspose.Tasks. Maîtrisez la gestion des calendriers, créez, définissez les jours ouvrés et mettez à jour les calendriers en toute simplicité. Passez au niveau supérieur [ici](./calendars/).
 
-## Tutoriel sur la devise
-Gérez facilement les codes de devise, les chiffres et les symboles dans les fichiers MS Project avec Aspose.Tasks pour Java. Optimisez la gestion des projets grâce à des tutoriels faciles à suivre. Plongez dans le monde de la gestion des devises [ici](./currency/).
+## Tutoriel sur la monnaie
+Gérez sans effort les codes monétaires, les décimales et les symboles dans les fichiers MS Project avec Aspose.Tasks pour Java. Simplifiez la gestion de projet grâce à des tutoriels faciles à suivre. Plongez dans la gestion des devises [ici](./currency/).
 
 ## Tutoriel sur les formules
-Élevez vos compétences en gestion de projet avec Aspose.Tasks pour Java. Maîtrisez les formules MS Project, augmentez la productivité et écrivez/lisez efficacement les formules avec aisance. Explorez la puissance des formules [ici](./formulas/).
+Élevez vos compétences en gestion de projet avec Aspose.Tasks pour Java. Maîtrisez les formules MS Project, augmentez votre productivité et écrivez/lisez les formules efficacement. Explorez la puissance des formules [ici](./formulas/).
 
 ## Tutoriel sur les propriétés du projet
-Débloquez le potentiel d'Aspose.Tasks pour Java avec nos tutoriels sur les propriétés du projet. Extrayez, exploitez et manipulez les informations Microsoft Project facilement. En savoir plus sur les propriétés du projet [ici](./project-properties/).
+Débloquez le potentiel d'Aspose.Tasks pour Java avec nos tutoriels sur les propriétés du projet. Extrayez, exploitez et manipulez les informations de Microsoft Project sans effort. En savoir plus sur les propriétés du projet [ici](./project-properties/).
 
-## Tutoriel sur les propriétés de la devise
-Débloquez la puissance des tutoriels Aspose.Tasks pour Java. Découvrez des guides étape par étape pour lire et définir les propriétés de devise dans les fichiers MS Project sans effort. Explorez les propriétés de la devise [ici](./currency-properties/).
+## Tutoriel sur les propriétés monétaires
+Débloquez la puissance des tutoriels Aspose.Tasks pour Java. Découvrez des guides pas à pas pour lire et définir les propriétés monétaires dans les fichiers MS Project sans effort. Explorez les propriétés monétaires [ici](./currency-properties/).
 
 ## Tutoriel sur la configuration du projet
-Découvrez la puissance d'Aspose.Tasks pour Java avec nos tutoriels complets. Configurez les diagrammes de Gantt, créez des fichiers MS Project et optimisez la gestion de projet. Plongez dans la configuration du projet [ici](./project-configuration/).
+Découvrez la puissance d'Aspose.Tasks pour Java grâce à nos tutoriels complets. Configurez les diagrammes de Gantt, créez des fichiers MS Project et optimisez la gestion de projet. Plongez dans la configuration du projet [ici](./project-configuration/).
 
 ## Tutoriel sur la gestion de projet
-Explorez Aspose.Tasks Java avec nos tutoriels complets sur la gestion de projet. Des calculs de chemin critique aux propriétés de l'exercice fiscal, optimisez votre flux de travail. En savoir plus sur la gestion de projet [ici](./project-management/).
+Explorez Aspose.Tasks Java avec nos tutoriels complets sur la gestion de projet. Des calculs de chemin critique aux propriétés d'année fiscale, rationalisez votre flux de travail. En savoir plus sur la gestion de projet [ici](./project-management/).
 
 ## Tutoriel sur la lecture des données du projet
-Débloquez la puissance d'Aspose.Tasks pour Java avec nos tutoriels ! De la lecture des définitions de groupe à l'extraction des données du diagramme de Gantt, maîtrisez une intégration fluide. Plongez dans la lecture des données du projet [ici](./project-data-reading/).
+Débloquez la puissance d'Aspose.Tasks pour Java avec nos tutoriels ! De la lecture des définitions de groupe à l'extraction des données du diagramme de Gantt, maîtrisez l'intégration fluide. Plongez dans la lecture des données du projet [ici](./project-data-reading/).
 
 ## Tutoriel sur les opérations de fichiers de projet
-Optimisez facilement les mises en page MS Project avec Aspose.Tasks pour Java. Apprenez grâce à des tutoriels étape par étape à réduire les espaces, rendre les données, remplacer les calendriers, et plus encore. Explorez les opérations de fichiers de projet [ici](./project-file-operations/).
+Optimisez sans effort les mises en page MS Project avec Aspose.Tasks pour Java. Apprenez des tutoriels pas à pas pour réduire les espaces, rendre les données, remplacer les calendriers, et plus encore. Explorez les opérations de fichiers de projet [ici](./project-file-operations/).
 
 ## Tutoriel sur les affectations de ressources
-Maîtrisez facilement Aspose.Tasks pour Java avec nos tutoriels sur les affectations de ressources. Gérez la manipulation de MS Project, les budgets d'affectation, les coûts, et plus encore. Plongez dans les affectations de ressources [ici](./resource-assignments/).
+Maîtrisez sans effort Aspose.Tasks pour Java avec nos tutoriels sur les affectations de ressources. Gérez la manipulation de MS Project, les budgets d’affectation, les coûts, et plus encore. Plongez dans les affectations de ressources [ici](./resource-assignments/).
 
 ## Tutoriel sur la gestion des ressources
 Maîtrisez la gestion des ressources dans MS Project avec Aspose.Tasks pour Java. Apprenez à créer, itérer, gérer les coûts, et plus encore. Optimisez le développement avec nos tutoriels sur la gestion des ressources [ici](./resource-management/).
 
-## Tutoriel sur les repères de tâche
-Explorez Aspose.Tasks Java avec nos tutoriels sur les repères de tâche. Optimisez la planification des tâches, créez des repères de tâche MS Project et maîtrisez la gestion de la durée des repères. Découvrez les repères de tâche [ici](./task-baselines/).
+## Tutoriel sur les lignes de base des tâches
+Explorez Aspose.Tasks Java avec nos tutoriels sur les lignes de base des tâches. Rationalisez la planification des tâches, créez des lignes de base MS Project et maîtrisez la gestion de la durée des lignes de base. Découvrez les lignes de base des tâches [ici](./task-baselines/).
 
-## Tutoriel sur les liens de tâche
-Explorez Aspose.Tasks Java avec nos tutoriels sur les repères de tâche. Optimisez la planification des tâches, créez des repères de tâche MS Project et maîtrisez la gestion de la durée des repères. Plongez dans les liens de tâche [ici](./task-links/).
+## Tutoriel sur les liens de tâches
+Explorez Aspose.Tasks Java avec nos tutoriels sur les liens de tâches. Rationalisez la planification des tâches, créez des lignes de base MS Project et maîtrisez la gestion de la durée des lignes de base. Plongez dans les liens de tâches [ici](./task-links/).
 
 ## Tutoriel sur les propriétés des tâches
-Améliorez la gestion de projet Java avec Aspose.Tasks. Explorez les tutoriels sur les propriétés des tâches, de la gestion des priorités à la gestion des coûts. Optimisez votre projet dès aujourd'hui ! [ici](./task-properties/).
+Améliorez la gestion de projet Java avec Aspose.Tasks. Explorez les tutoriels sur les propriétés des tâches, de la gestion des priorités aux coûts. Optimisez votre projet dès aujourd’hui ! [ici](./task-properties/).
 
-## Tutoriel d'intégration VBA
-Explorez Aspose.Tasks Java avec l'intégration VBA. Optimisez les flux de travail du projet et améliorez le suivi des tâches. Explorez des tutoriels complets pour une intégration VBA fluide ! [ici](./vba-integration/).
+## Tutoriel sur l’intégration VBA
+Explorez Aspose.Tasks Java avec l’intégration VBA. Rationalisez les flux de travail du projet et améliorez le suivi des tâches. Découvrez des tutoriels complets pour une intégration VBA transparente [ici](./vba-integration/).
 
-Débloquez tout le potentiel d'Aspose.Tasks pour Java avec nos tutoriels détaillés et exemples. Que vous soyez débutant ou développeur expérimenté, nos ressources vous permettent de naviguer facilement dans les complexités de la gestion de projet. Plongez-y et optimisez vos projets Java dès aujourd'hui !
+Débloquez tout le potentiel d'Aspose.Tasks pour Java grâce à nos tutoriels détaillés et exemples. Que vous soyez débutant ou développeur expérimenté, nos ressources vous permettent de naviguer aisément dans les complexités de la gestion de projet. Plongez‑y et optimisez vos projets Java dès aujourd’hui !
 
 ## Tutoriels Aspose.Tasks pour Java
 ### [Exceptions de calendrier](./calendar-exceptions/)
-Gérez, définissez, traitez et récupérez facilement les exceptions de calendrier dans les projets Java avec Aspose.Tasks. Optimisez les flux de travail du projet pour une gestion efficace.
-
+Gérez, définissez, traitez et récupérez sans effort les exceptions de calendrier dans les projets Java avec Aspose.Tasks. Rationalisez les flux de travail du projet pour une gestion efficace.
 ### [Calendriers](./calendars/)
-Améliorez vos compétences en gestion de projet Java avec les tutoriels Aspose.Tasks. Maîtrisez la gestion des calendriers, créez, définissez les jours ouvrés et mettez à jour les calendriers avec aisance.
-
-### [Devise](./currency/)
-Gérez facilement les codes de devise, les chiffres et les symboles dans les fichiers MS Project avec Aspose.Tasks pour Java. Optimisez la gestion de projet grâce à des tutoriels faciles à suivre.
-
+Améliorez vos compétences en gestion de projet Java avec les tutoriels Aspose.Tasks. Maîtrisez la gestion des calendriers, créez, définissez les jours ouvrés et mettez à jour les calendriers en toute simplicité.
+### [Monnaie](./currency/)
+Gérez sans effort les codes monétaires, les décimales et les symboles dans les fichiers MS Project avec Aspose.Tasks pour Java. Simplifiez la gestion de projet grâce à des tutoriels faciles à suivre.
 ### [Formules](./formulas/)
-Élevez vos compétences en gestion de projet avec Aspose.Tasks pour Java. Maîtrisez les formules MS Project, augmentez la productivité et écrivez/lisez efficacement les formules avec aisance.
-
+Élevez vos compétences en gestion de projet avec Aspose.Tasks pour Java. Maîtrisez les formules MS Project, augmentez votre productivité et écrivez/lisez les formules efficacement.
 ### [Propriétés du projet](./project-properties/)
-Débloquez le potentiel d'Aspose.Tasks pour Java avec nos tutoriels sur les propriétés du projet. Extrayez, exploitez et manipulez les informations Microsoft Project facilement.
-
-### [Propriétés de la devise](./currency-properties/)
-Débloquez la puissance des tutoriels Aspose.Tasks pour Java. Découvrez des guides étape par étape pour lire et définir les propriétés de devise dans les fichiers MS Project sans effort.
-
+Débloquez le potentiel d'Aspose.Tasks pour Java avec nos tutoriels sur les propriétés du projet. Extrayez, exploitez et manipulez les informations de Microsoft Project sans effort.
+### [Propriétés monétaires](./currency-properties/)
+Débloquez la puissance des tutoriels Aspose.Tasks pour Java. Découvrez des guides pas à pas pour lire et définir les propriétés monétaires dans les fichiers MS Project sans effort.
 ### [Configuration du projet](./project-configuration/)
-Découvrez la puissance d'Aspose.Tasks pour Java avec nos tutoriels complets. Configurez les diagrammes de Gantt, créez des fichiers MS Project et optimisez la gestion de projet.
-
+Découvrez la puissance d'Aspose.Tasks pour Java grâce à nos tutoriels complets. Configurez les diagrammes de Gantt, créez des fichiers MS Project et rationalisez la gestion de projet.
 ### [Gestion de projet](./project-management/)
-Explorez Aspose.Tasks Java avec nos tutoriels complets sur la gestion de projet. Des calculs de chemin critique aux propriétés de l'exercice fiscal, optimisez votre flux de travail.
-
+Explorez Aspose.Tasks Java avec nos tutoriels complets sur la gestion de projet. Des calculs de chemin critique aux propriétés d'année fiscale, rationalisez votre flux de travail.
 ### [Lecture des données du projet](./project-data-reading/)
-Débloquez la puissance d'Aspose.Tasks pour Java avec nos tutoriels ! De la lecture des définitions de groupe à l'extraction des données du diagramme de Gantt, maîtrisez une intégration fluide.
-
-### [Opérations de fichiers de projet](./project-file-operations/)
-Optimisez facilement les mises en page MS Project avec Aspose.Tasks pour Java. Apprenez grâce à des tutoriels étape par étape à réduire les espaces, rendre les données, remplacer les calendriers, et plus encore.
-
+Débloquez la puissance d'Aspose.Tasks pour Java avec nos tutoriels ! De la lecture des définitions de groupe à l'extraction des données du diagramme de Gantt, maîtrisez l'intégration fluide.
+### [Opérations sur les fichiers de projet](./project-file-operations/)
+Optimisez sans effort les mises en page MS Project avec Aspose.Tasks pour Java. Apprenez des tutoriels pas à pas pour réduire les espaces, rendre les données, remplacer les calendriers, et plus encore.
 ### [Affectations de ressources](./resource-assignments/)
-Maîtrisez facilement Aspose.Tasks pour Java avec nos tutoriels sur les affectations de ressources. Gérez la manipulation de MS Project, les budgets d'affectation, les coûts, et plus encore.
-
+Maîtrisez sans effort Aspose.Tasks pour Java avec nos tutoriels sur les affectations de ressources. Gérez la manipulation de MS Project, les budgets d’affectation, les coûts, et plus encore.
 ### [Gestion des ressources](./resource-management/)
 Maîtrisez la gestion des ressources dans MS Project avec Aspose.Tasks pour Java. Apprenez à créer, itérer, gérer les coûts, et plus encore. Optimisez le développement avec nos tutoriels.
-
-### [Repères de tâche](./task-baselines/)
-Explorez Aspose.Tasks Java avec nos tutoriels sur les repères de tâche. Optimisez la planification des tâches, créez des repères de tâche MS Project et maîtrisez la gestion de la durée des repères.
-
-### [Liens de tâche](./task-links/)
-Explorez Aspose.Tasks Java avec nos tutoriels sur les repères de tâche. Optimisez la planification des tâches, créez des repères de tâche MS Project et maîtrisez la gestion de la durée des repères.
-
+### [Lignes de base des tâches](./task-baselines/)
+Explorez Aspose.Tasks Java avec nos tutoriels sur les lignes de base des tâches. Rationalisez la planification des tâches, créez des lignes de base MS Project et maîtrisez la gestion de la durée des lignes de base.
+### [Liens de tâches](./task-links/)
+Explorez Aspose.Tasks Java avec nos tutoriels sur les liens de tâches. Rationalisez la planification des tâches, créez des lignes de base MS Project et maîtrisez la gestion de la durée des lignes de base.
 ### [Propriétés des tâches](./task-properties/)
-Améliorez la gestion de projet Java avec Aspose.Tasks. Explorez les tutoriels sur les propriétés des tâches, de la gestion des priorités à la gestion des coûts. Optimisez votre projet dès aujourd'hui !
-
+Améliorez la gestion de projet Java avec Aspose.Tasks. Explorez les tutoriels sur les propriétés des tâches, de la gestion des priorités aux coûts. Optimisez votre projet dès aujourd’hui !
 ### [Intégration VBA](./vba-integration/)
-Explorez Aspose.Tasks Java avec l'intégration VBA. Optimisez les flux de travail du projet et améliorez le suivi des tâches. Explorez des tutoriels complets pour une intégration VBA fluide !
+Explorez Aspose.Tasks Java avec l’intégration VBA. Rationalisez les flux de travail du projet et améliorez le suivi des tâches. Découvrez des tutoriels complets pour une intégration VBA transparente !
 
 ## Questions fréquemment posées
 
-**Q: Puis-je utiliser Aspose.Tasks pour Java dans une application commerciale ?**  
-A: Oui, vous pouvez l'utiliser commercialement avec une licence Aspose valide. Un essai gratuit est disponible pour évaluation.
+**Q : Puis-je utiliser Aspose.Tasks pour Java dans une application commerciale ?**  
+R : Oui, vous pouvez l’utiliser commercialement avec une licence Aspose valide. Un essai gratuit est disponible pour l’évaluation.
 
-**Q: Quelles versions de Java sont prises en charge ?**  
-A: Aspose.Tasks pour Java prend en charge Java 8, 11 et les versions ultérieures.
+**Q : Quelles versions de Java sont prises en charge ?**  
+R : Aspose.Tasks pour Java prend en charge Java 8, 11 et les versions ultérieures.
 
-**Q: Comment ajouter une exception de calendrier programmatique ?**  
-A: Utilisez la classe `Calendar` pour créer un objet `Exception`, définissez ses dates de début/fin, et ajoutez‑le à la collection de calendriers du projet.
+**Q : Comment ajouter une exception de calendrier de façon programmatique ?**  
+R : Utilisez la classe `Calendar` pour créer un objet `Exception`, définissez ses dates de début/fin, puis ajoutez‑le à la collection de calendriers du projet.
 
-**Q: Est-il possible de personnaliser les styles de barre du diagramme de Gantt via le code ?**  
-A: Absolument—Aspose.Tasks fournit l'objet `GanttChartView` où vous pouvez définir les couleurs des barres, les motifs et d'autres attributs visuels.
+**Q : Est‑il possible de personnaliser les styles de barres du diagramme de Gantt via le code ?**  
+R : Absolument—Aspose.Tasks fournit l’objet `GanttChartView` où vous pouvez définir les couleurs des barres, les motifs et d’autres attributs visuels.
 
-**Q: Où puis-je trouver la documentation API la plus récente ?**  
-A: La documentation officielle est hébergée sur le site d'Aspose dans la section Aspose.Tasks pour Java.
+**Q : Où puis‑je trouver la documentation API la plus récente ?**  
+R : La documentation officielle est hébergée sur le site d’Aspose dans la section Aspose.Tasks pour Java.
 
 ---
 
-**Last Updated:** 2026-10-05  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-12-14  
+**Testé avec :** Aspose.Tasks pour Java 24.12 (dernière version au moment de la rédaction)  
+**Auteur :** Aspose  
 
 ---
 
@@ -246,6 +230,7 @@ A: La documentation officielle est hébergée sur le site d'Aspose dans la secti
 - [Créer une nouvelle activité et définir le répertoire de données avec Aspose.Tasks pour Java](/tasks/java/project-configuration/configure-gantt-chart/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 
