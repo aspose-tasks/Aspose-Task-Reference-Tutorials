@@ -1,27 +1,33 @@
 ---
-date: 2026-08-03
-description: Aprenda cómo crear un calendario de ms project, agregar el calendar a
-  un proyecto y guardar el proyecto como XML usando Aspose.Tasks for Java.
+date: 2026-12-14
+description: Aprenda cómo agregar un calendario a MS Project de forma programática
+  con Aspose.Tasks para Java, personalice los cronogramas y exporte el proyecto como
+  XML.
+images:
+- /java/calendars/create/og-image.png
 keywords:
+- how to add calendar
 - create ms project calendar
-- Aspose.Tasks Java
-- project calendar automation
-lastmod: 2026-08-03
-linktitle: Agregar Calendar a Project usando Aspose.Tasks
-og_description: Crear calendario de ms project programáticamente usando Aspose.Tasks
-  for Java. Add calendars, personalizar schedules y exportar a XML en minutos.
+- save project as xml
+- ms project calendar tutorial
+- export ms project xml
+lastmod: 2026-12-14
+linktitle: Agregar calendario a Project usando Aspose.Tasks
+og_description: Aprenda cómo agregar un calendario a MS Project de forma programática
+  con Aspose.Tasks para Java, personalice los cronogramas y exporte el proyecto como
+  XML.
 og_image_alt: Guide to creating MS Project calendar with Aspose.Tasks Java API
-og_title: Crear calendario de ms project con Aspose.Tasks for Java
+og_title: Cómo agregar un calendario a MS Project con Aspose.Tasks para Java
 schemas:
 - author: Aspose
-  dateModified: '2026-08-03'
-  description: Learn how to create ms project calendar, add calendar to a project,
-    and save the project as XML using Aspose.Tasks for Java.
-  headline: Create ms project calendar with Aspose.Tasks for Java
+  dateModified: '2026-12-14'
+  description: Learn how to add calendar to MS Project programmatically with Aspose.Tasks
+    for Java, customize schedules, and export the project as XML.
+  headline: How to add calendar to MS Project with Aspose.Tasks for Java
   type: TechArticle
-- description: Learn how to create ms project calendar, add calendar to a project,
-    and save the project as XML using Aspose.Tasks for Java.
-  name: Create ms project calendar with Aspose.Tasks for Java
+- description: Learn how to add calendar to MS Project programmatically with Aspose.Tasks
+    for Java, customize schedules, and export the project as XML.
+  name: How to add calendar to MS Project with Aspose.Tasks for Java
   steps:
   - name: import the required Aspose.Tasks package
     text: First, bring the Aspose.Tasks classes into scope so you can work with projects
@@ -30,7 +36,7 @@ schemas:
     text: Define where the generated project file will be written. Replace the placeholder
       with an absolute or relative path on your machine.
   - name: create a new Project instance
-    text: '`Project` is the core class that represents a Microsoft Project file in
+    text: '`Project` is the core object that represents a Microsoft Project file in
       memory.'
   - name: define the calendars you want to add
     text: '`Calendar` defines a schedule with working days, exceptions, and working
@@ -46,10 +52,13 @@ schemas:
   type: HowTo
 - questions:
   - answer: Yes – after adding a calendar you can define exceptions, working hours,
-      and non‑working days using the `WeekDay` and `Exception` classes.
+      and non‑working days using the `WeekDay` class (represents a single day of the
+      week with its working time) and the `Exception` class (represents a date‑specific
+      calendar exception).
     question: Can Aspose.Tasks handle complex calendars with multiple exceptions?
   - answer: Absolutely. Retrieve a task via `prj.getRootTask().getChildren().add("Task
-      Name")` and set `task.set(Tsk.CALENDAR, cal3);`.
+      Name")` and set `task.set(Tsk.CALENDAR, cal3);`. `Tsk.CALENDAR` is a task property
+      key that assigns a calendar to a task.
     question: Is it possible to assign the new calendar to specific tasks?
   - answer: Yes. Replace `SaveFileFormat.Xml` with `SaveFileFormat.Mpp` or `SaveFileFormat.P6`
       as needed; Aspose.Tasks supports **12** output formats.
@@ -63,10 +72,10 @@ schemas:
   type: FAQPage
 second_title: Aspose.Tasks Java API
 tags:
-- create ms project calendar
+- add calendar
 - Aspose.Tasks
 - Java project management
-title: Crear calendario de ms project con Aspose.Tasks for Java
+title: Cómo agregar un calendario a MS Project con Aspose.Tasks para Java
 url: /es/java/calendars/create/
 weight: 11
 ---
@@ -75,38 +84,38 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Crear calendario de MS Project con Aspose.Tasks para Java
+# Cómo agregar un calendario a MS Project con Aspose.Tasks para Java
 
 ## Introducción
-En los flujos de trabajo modernos de gestión de proyectos, la capacidad de **crear calendario de MS Project** programáticamente puede ahorrar horas de edición manual. Aspose.Tasks para Java le brinda una API limpia y segura en tiempo de compilación para manipular archivos de Microsoft Project sin necesidad de abrir el cliente de escritorio. En este tutorial aprenderá cómo agregar un calendario, cómo crear un calendario de MS Project y cómo guardar el proyecto como XML, todo con solo unas pocas líneas de código Java.
+En los flujos de trabajo modernos de gestión de proyectos, **cómo agregar un calendario** programáticamente es un requisito frecuente que puede eliminar horas de edición manual. Aspose.Tasks para Java ofrece una API limpia y segura en tiempo de compilación que le permite manipular archivos de Microsoft Project sin necesidad de lanzar el cliente de escritorio. En este tutorial aprenderá cómo agregar un calendario, personalizar sus días laborables y guardar el proyecto como XML, todo con unas pocas instrucciones Java sencillas.
 
 ## Respuestas rápidas
-- **¿Qué significa “crear calendario de MS Project”?**  
+- **¿Qué significa “add calendar” en MS Project?**  
   Significa insertar una nueva definición de tiempo de trabajo (calendario) en un archivo de Microsoft Project mediante código.  
-- **¿Qué biblioteca maneja esto?**  
-  Aspose.Tasks para Java proporciona la clase `Calendar` y el contenedor `Project` para gestionar calendarios.  
-- **¿Necesito una licencia?**  
+- **¿Qué biblioteca proporciona esta capacidad?**  
+  Aspose.Tasks para Java suministra la clase `Calendar` y el contenedor `Project` para gestionar calendarios.  
+- **¿Necesito una licencia para desarrollo?**  
   Una licencia de evaluación temporal funciona para pruebas; se requiere una licencia completa para uso en producción.  
-- **¿Puedo guardar el archivo como XML?**  
-  Sí—utilice `SaveFileFormat.Xml` para exportar el proyecto como un archivo XML.  
-- **¿Cuáles son los requisitos previos?**  
+- **¿Puedo exportar el resultado como XML?**  
+  Sí—use `SaveFileFormat.Xml` para generar una representación XML del proyecto.  
+- **¿Cuáles son los requisitos básicos?**  
   Java JDK 8+ y el JAR de Aspose.Tasks para Java en su classpath.
 
-## ¿Qué es crear calendario de MS Project?
-Crear un calendario de MS Project significa agregar programáticamente una nueva definición de calendario a un archivo de Project, especificando días laborables, excepciones y horas de trabajo diarias, y luego asignar ese calendario a tareas, recursos o al proyecto completo para que los cálculos de programación respeten el tiempo de trabajo definido.
+## ¿Qué es crear un calendario en MS Project?
+Crear un calendario en MS Project significa agregar programáticamente una nueva definición de calendario a un archivo de Project, especificando días laborables, excepciones y horas de trabajo diarias, y luego asignar ese calendario a tareas, recursos o a todo el proyecto para que los cálculos de programación respeten el tiempo de trabajo definido.
 
 ## ¿Por qué usar Aspose.Tasks para Java para agregar un calendario al proyecto?
-Debería usar Aspose.Tasks para Java porque proporciona una API totalmente segura en tiempo de compilación que funciona sin necesidad de instalar Microsoft Project, admite todas las versiones principales de Project (2007‑2021, cubriendo más de 5 versiones) y puede exportar a XML, MPP y **más de 10** formatos adicionales, lo que permite la creación automatizada masiva de calendarios en cualquier servidor.
+Aspose.Tasks para Java le permite agregar un calendario sin instalar Microsoft Project, admite todas las versiones de Project desde 2007‑2021 (más de 5 lanzamientos) y puede exportar a **12** formatos diferentes, incluidos XML, MPP y P6, lo que hace factible la automatización masiva de calendarios en cualquier servidor. También proporciona un conjunto amplio de API para manejar recursos, tareas y campos personalizados, lo que permite a los desarrolladores crear soluciones de gestión de proyectos de extremo a extremo sin intervención manual.
 
 ## Requisitos previos
-- **Java Development Kit (JDK) 8 o más reciente** instalado y configurado.  
-- **Aspose.Tasks for Java** library – descargue desde el [sitio web oficial](https://releases.aspose.com/tasks/java/) y añada el JAR al classpath de su proyecto.  
+- **Java Development Kit (JDK) 8 o superior** instalado y configurado.  
+- **Aspose.Tasks para Java** library – descargue desde el [sitio web oficial](https://releases.aspose.com/tasks/java/) y agregue el JAR al classpath de su proyecto.  
 - Un IDE o herramienta de compilación (Maven/Gradle) de su elección.
 
 ## Guía paso a paso
 
 ### Paso 1: importar el paquete Aspose.Tasks requerido
-Primero, importe las clases de Aspose.Tasks al alcance para que pueda trabajar con proyectos y calendarios.
+`import com.aspose.tasks.*;` trae las clases de Aspose.Tasks al alcance para que pueda trabajar con proyectos y calendarios.
 
 ```java
 import com.aspose.tasks.*;
@@ -120,14 +129,14 @@ String dataDir = "Your Data Directory";
 ```
 
 ### Paso 3: crear una nueva instancia de Project
-`Project` es la clase principal que representa un archivo de Microsoft Project en memoria.
+La clase `Project` es el objeto central que representa un archivo de Microsoft Project en memoria.
 
 ```java
 Project prj = new Project();
 ```
 
 ### Paso 4: definir los calendarios que desea agregar
-`Calendar` define un horario con días laborables, excepciones y horarios de trabajo para un proyecto.
+La clase `Calendar` define un cronograma con días laborables, excepciones y horarios de trabajo para un proyecto.
 
 ```java
 Calendar cal1 = prj.getCalendars().add("no info");
@@ -151,47 +160,48 @@ Informe al usuario que la operación se completó con éxito.
 System.out.println("Process completed Successfully");
 ```
 
-Al seguir estos seis pasos concisos, ha agregado correctamente **un calendario a un proyecto** y guardado el resultado como un archivo XML.
+Al seguir estos seis pasos concisos, ha **agregado un calendario a un proyecto** y guardado el resultado como un archivo XML.
 
 ## Problemas comunes y soluciones
 | Problema | Razón | Solución |
 |----------|-------|----------|
 | **`NullPointerException` en `prj.getCalendars()`** | Objeto Project no inicializado correctamente. | Asegúrese de que se llame a `new Project()` antes de acceder a los calendarios. |
-| **Archivo no encontrado al guardar** | `dataDir` apunta a una carpeta que no existe. | Cree el directorio primero o use una ruta absoluta. |
-| **El nombre del calendario aparece como “no info”** | Se usaron nombres de marcador de posición en el ejemplo. | Reemplace con nombres significativos que reflejen el horario (p. ej., “Calendario de vacaciones de EE. UU.”). |
+| **Archivo no encontrado al guardar** | `dataDir` apunta a una carpeta inexistente. | Cree el directorio primero o use una ruta absoluta. |
+| **El nombre del calendario aparece como “no info”** | Se usaron nombres de marcador de posición en el ejemplo. | Reemplace con nombres significativos que reflejen el horario (p. ej., “Calendario de vacaciones de EE. UU.”). |
 | **El XML guardado no se puede abrir en MS Project** | Uso de una versión desactualizada de Aspose.Tasks. | Actualice a la última versión de Aspose.Tasks para Java. |
 
 ## Preguntas frecuentes
 
 **P: ¿Puede Aspose.Tasks manejar calendarios complejos con múltiples excepciones?**  
-R: Sí – después de agregar un calendario puede definir excepciones, horas de trabajo y días no laborables usando las clases `WeekDay` y `Exception`.
+R: Sí – después de agregar un calendario puede definir excepciones, horas de trabajo y días no laborables usando la clase `WeekDay` (representa un día de la semana con su tiempo de trabajo) y la clase `Exception` (representa una excepción de calendario específica de una fecha).
 
 **P: ¿Es posible asignar el nuevo calendario a tareas específicas?**  
-R: Absolutamente. Obtenga una tarea mediante `prj.getRootTask().getChildren().add("Task Name")` y establezca `task.set(Tsk.CALENDAR, cal3);`.
+R: Absolutamente. Obtenga una tarea mediante `prj.getRootTask().getChildren().add("Task Name")` y establezca `task.set(Tsk.CALENDAR, cal3);`. `Tsk.CALENDAR` es una clave de propiedad de tarea que asigna un calendario a una tarea.
 
 **P: ¿La biblioteca admite guardar en otros formatos como MPP?**  
 R: Sí. Reemplace `SaveFileFormat.Xml` por `SaveFileFormat.Mpp` o `SaveFileFormat.P6` según sea necesario; Aspose.Tasks admite **12** formatos de salida.
 
 **P: ¿Necesito una licencia para compilaciones de desarrollo?**  
-R: Una licencia de evaluación temporal es suficiente para pruebas; se requiere una licencia completa para implementaciones en producción.
+R: Una licencia de evaluación temporal es suficiente para pruebas; se requiere una licencia completa para despliegues en producción.
 
 **P: ¿Dónde puedo obtener ayuda si encuentro problemas?**  
-R: El foro de la comunidad de Aspose.Tasks es un recurso excelente: [Foro de Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
+R: El foro de la comunidad de Aspose.Tasks es un excelente recurso: [foro de Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 
 ---
 
-**Última actualización:** 2026-08-03  
+**Última actualización:** 2026-12-14  
 **Probado con:** Aspose.Tasks for Java 24.12 (última versión al momento de escribir)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
-- [Cómo definir los días de la semana en calendarios de MS Project – Aspose.Tasks Java](/tasks/java/calendars/)
+- [Cómo definir días de la semana en calendarios de MS Project – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Cómo establecer el calendario del proyecto en Java con Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Crear excepciones de calendario personalizadas con Aspose.Tasks para Java](/tasks/java/calendar-exceptions/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

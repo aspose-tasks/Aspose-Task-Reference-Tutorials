@@ -1,28 +1,33 @@
 ---
-date: 2026-08-03
-description: Ismerje meg, hogyan hozhat létre ms project calendar-t, adhat hozzá calendar-t
-  egy projecthez, és mentheti a projectet XML-ként az Aspose.Tasks for Java használatával.
+date: 2026-12-14
+description: Ismerje meg, hogyan adhat hozzá naptárat az MS Projecthez programozottan
+  az Aspose.Tasks for Java segítségével, testreszabhatja az ütemezéseket, és exportálhatja
+  a projektet XML formátumban.
+images:
+- /java/calendars/create/og-image.png
 keywords:
+- how to add calendar
 - create ms project calendar
-- Aspose.Tasks Java
-- project calendar automation
-lastmod: 2026-08-03
-linktitle: Calendar hozzáadása a Projecthez az Aspose.Tasks használatával
-og_description: Programozottan hozza létre a ms project calendar-t az Aspose.Tasks
-  for Java segítségével. Adjon hozzá calendar-okat, testreszabja a schedules-okat,
-  és percek alatt exportálja XML-be.
+- save project as xml
+- ms project calendar tutorial
+- export ms project xml
+lastmod: 2026-12-14
+linktitle: Naptár hozzáadása a projekthez az Aspose.Tasks használatával
+og_description: Ismerje meg, hogyan adhat hozzá naptárat az MS Projecthez programozottan
+  az Aspose.Tasks for Java segítségével, testreszabhatja az ütemezéseket, és exportálhatja
+  a projektet XML formátumban.
 og_image_alt: Guide to creating MS Project calendar with Aspose.Tasks Java API
-og_title: ms project calendar létrehozása az Aspose.Tasks for Java segítségével
+og_title: Hogyan adjon hozzá naptárat az MS Projecthez az Aspose.Tasks for Java segítségével
 schemas:
 - author: Aspose
-  dateModified: '2026-08-03'
-  description: Learn how to create ms project calendar, add calendar to a project,
-    and save the project as XML using Aspose.Tasks for Java.
-  headline: Create ms project calendar with Aspose.Tasks for Java
+  dateModified: '2026-12-14'
+  description: Learn how to add calendar to MS Project programmatically with Aspose.Tasks
+    for Java, customize schedules, and export the project as XML.
+  headline: How to add calendar to MS Project with Aspose.Tasks for Java
   type: TechArticle
-- description: Learn how to create ms project calendar, add calendar to a project,
-    and save the project as XML using Aspose.Tasks for Java.
-  name: Create ms project calendar with Aspose.Tasks for Java
+- description: Learn how to add calendar to MS Project programmatically with Aspose.Tasks
+    for Java, customize schedules, and export the project as XML.
+  name: How to add calendar to MS Project with Aspose.Tasks for Java
   steps:
   - name: import the required Aspose.Tasks package
     text: First, bring the Aspose.Tasks classes into scope so you can work with projects
@@ -31,7 +36,7 @@ schemas:
     text: Define where the generated project file will be written. Replace the placeholder
       with an absolute or relative path on your machine.
   - name: create a new Project instance
-    text: '`Project` is the core class that represents a Microsoft Project file in
+    text: '`Project` is the core object that represents a Microsoft Project file in
       memory.'
   - name: define the calendars you want to add
     text: '`Calendar` defines a schedule with working days, exceptions, and working
@@ -47,10 +52,13 @@ schemas:
   type: HowTo
 - questions:
   - answer: Yes – after adding a calendar you can define exceptions, working hours,
-      and non‑working days using the `WeekDay` and `Exception` classes.
+      and non‑working days using the `WeekDay` class (represents a single day of the
+      week with its working time) and the `Exception` class (represents a date‑specific
+      calendar exception).
     question: Can Aspose.Tasks handle complex calendars with multiple exceptions?
   - answer: Absolutely. Retrieve a task via `prj.getRootTask().getChildren().add("Task
-      Name")` and set `task.set(Tsk.CALENDAR, cal3);`.
+      Name")` and set `task.set(Tsk.CALENDAR, cal3);`. `Tsk.CALENDAR` is a task property
+      key that assigns a calendar to a task.
     question: Is it possible to assign the new calendar to specific tasks?
   - answer: Yes. Replace `SaveFileFormat.Xml` with `SaveFileFormat.Mpp` or `SaveFileFormat.P6`
       as needed; Aspose.Tasks supports **12** output formats.
@@ -64,10 +72,10 @@ schemas:
   type: FAQPage
 second_title: Aspose.Tasks Java API
 tags:
-- create ms project calendar
+- add calendar
 - Aspose.Tasks
 - Java project management
-title: ms project calendar létrehozása az Aspose.Tasks for Java segítségével
+title: Hogyan adjon hozzá naptárat az MS Projecthez az Aspose.Tasks for Java segítségével
 url: /hu/java/calendars/create/
 weight: 11
 ---
@@ -76,59 +84,59 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# MS Project naptár létrehozása az Aspose.Tasks for Java segítségével
+# Hogyan adjon hozzá naptárat az MS Projecthez az Aspose.Tasks for Java segítségével
 
 ## Bevezetés
-A modern projektmenedzsment munkafolyamatokban a **MS Project naptár létrehozása** programozott módon órákat takaríthat meg a kézi szerkesztésből. Az Aspose.Tasks for Java tiszta, típusbiztos API-t biztosít a Microsoft Project fájlok manipulálásához anélkül, hogy a asztali klienst megnyitnánk. Ebben az útmutatóban megtanulja, hogyan adjon hozzá egy naptárat, hogyan hozza létre az MS Project naptárat, és hogyan mentse a projektet XML formátumban – mindezt csak néhány Java sorral.
+A modern projektmenedzsment munkafolyamatokban a **naptár hozzáadása** programozott módon gyakori követelmény, amely órákat takaríthat meg a kézi szerkesztésből. Az Aspose.Tasks for Java tiszta, típusbiztos API-t kínál, amely lehetővé teszi a Microsoft Project fájlok manipulálását anélkül, hogy elindítaná az asztali klienst. Ebben az útmutatóban megtanulja, hogyan adjon hozzá egy naptárat, testreszabja a munkanapokat, és mentse a projektet XML formátumban – mindezt néhány egyszerű Java utasítással.
 
 ## Gyors válaszok
-- **Mi jelent a “create ms project calendar”?**  
+- **Mi jelent a “naptár hozzáadása” az MS Projectben?**  
   Ez azt jelenti, hogy egy új munkaidő‑definíciót (naptárat) szúr be egy Microsoft Project fájlba kóddal.  
-- **Melyik könyvtár kezeli ezt?**  
+- **Melyik könyvtár biztosítja ezt a képességet?**  
   Az Aspose.Tasks for Java biztosítja a `Calendar` osztályt és a `Project` konténert a naptárak kezeléséhez.  
-- **Szükségem van licencre?**  
+- **Szükségem van licencre a fejlesztéshez?**  
   Egy ideiglenes értékelő licenc elegendő a teszteléshez; a teljes licenc szükséges a termelésben való használathoz.  
-- **Menthetem a fájlt XML‑ként?**  
-  Igen – használja a `SaveFileFormat.Xml` értéket a projekt XML fájlként történő exportálásához.  
-- **Mik a előfeltételek?**  
+- **Exportálhatom az eredményt XML‑ként?**  
+  Igen – használja a `SaveFileFormat.Xml` értéket az XML reprezentáció generálásához.  
+- **Mik a alapvető előfeltételek?**  
   Java JDK 8+ és az Aspose.Tasks for Java JAR a classpath‑on.
 
 ## Mi az MS Project naptár létrehozása?
-Az MS Project naptár létrehozása azt jelenti, hogy programozott módon új naptárdefiníciót adunk hozzá egy Project fájlhoz, megadva a munkanapokat, kivételeket és a napi munkaórákat, majd ezt a naptárat feladatokhoz, erőforrásokhoz vagy az egész projekthez rendeljük, hogy az ütemezési számítások a meghatározott munkaidőt vegyék figyelembe.
+Az MS Project naptár létrehozása azt jelenti, hogy programozott módon hozzáad egy új naptárdefiníciót egy Project fájlhoz, megadja a munkanapokat, kivételeket és napi munkaórákat, majd ezt a naptárat felhasználja feladatokhoz, erőforrásokhoz vagy az egész projekthez, hogy az ütemezési számítások a meghatározott munkaidőt vegyék figyelembe.
 
-## Miért használjuk az Aspose.Tasks for Java‑t a naptár projekthez hozzáadásához?
-Az Aspose.Tasks for Java használata ajánlott, mert teljesen típusbiztos API-t biztosít, amely Microsoft Project telepítése nélkül működik, támogatja az összes fő Project verziót (2007‑2021, több mint 5 kiadás), és képes exportálni XML, MPP és **10+** egyéb formátumba, lehetővé téve a naptárak automatizált tömeges létrehozását bármely szerveren.
+## Miért használja az Aspose.Tasks for Java‑t a naptár hozzáadásához a projekthez?
+Az Aspose.Tasks for Java lehetővé teszi a naptár hozzáadását anélkül, hogy telepítené a Microsoft Projectet, támogatja a 2007‑2021‑es Project verziókat (több mint 5 kiadás), és **12** különböző formátumba exportál – köztük XML, MPP és P6 – így a tömeges naptár‑automatizálás bármely szerveren megvalósítható. Emellett gazdag API‑készletet kínál erőforrások, feladatok és egyéni mezők kezeléséhez, lehetővé téve a fejlesztők számára, hogy vég‑től‑végig projektmenedzsment megoldásokat építsenek manuális beavatkozás nélkül.
 
 ## Előfeltételek
 - **Java Development Kit (JDK) 8 vagy újabb** telepítve és konfigurálva.  
-- **Aspose.Tasks for Java** könyvtár – töltse le a [hivatalos weboldalról](https://releases.aspose.com/tasks/java/) és adja hozzá a JAR‑t a projekt classpath‑jához.  
-- Egy IDE vagy a választott build eszköz (Maven/Gradle).
+- **Aspose.Tasks for Java** könyvtár – letölthető a [hivatalos weboldalról](https://releases.aspose.com/tasks/java/), és adja hozzá a JAR‑t a projekt classpath‑ához.  
+- Egy IDE vagy build eszköz (Maven/Gradle) a választása szerint.
 
 ## Lépésről‑lépésre útmutató
 
 ### 1. lépés: importálja a szükséges Aspose.Tasks csomagot
-Először hozza be az Aspose.Tasks osztályokat a láthatóságba, hogy a projektekkel és naptárakkal dolgozhasson.
+`import com.aspose.tasks.*;` hozza be az Aspose.Tasks osztályokat, hogy a projektekkel és naptárakkal dolgozhasson.
 
 ```java
 import com.aspose.tasks.*;
 ```
 
-### 2. lépés: állítsa be az adatkönyvtár útvonalát
-Adja meg, hogy hová kerül a generált projektfájl. Cserélje le a helyőrzőt egy abszolút vagy relatív útvonalra a gépén.
+### 2. lépés: adja meg az adatkönyvtár útvonalát
+Határozza meg, hová lesz írva a generált projektfájl. Cserélje le a helyőrzőt egy abszolút vagy relatív útvonalra a gépén.
 
 ```java
 String dataDir = "Your Data Directory";
 ```
 
 ### 3. lépés: hozzon létre egy új Project példányt
-A `Project` az a központi osztály, amely egy Microsoft Project fájlt reprezentál a memóriában.
+A `Project` osztály az a központi objektum, amely egy Microsoft Project fájlt reprezentál a memóriában.
 
 ```java
 Project prj = new Project();
 ```
 
 ### 4. lépés: határozza meg a hozzáadni kívánt naptárakat
-A `Calendar` egy ütemtervet definiál munkanapokkal, kivételekkel és munkaidőkkel egy projekthez.
+A `Calendar` osztály egy ütemtervet definiál munkanapokkal, kivételekkel és munkaidőkkel egy projekthez.
 
 ```java
 Calendar cal1 = prj.getCalendars().add("no info");
@@ -138,62 +146,62 @@ Calendar cal3 = prj.getCalendars().add("cal3");
 
 > **Pro tipp:** A naptár hozzáadása után testreszabhatja a munkanapokat a `cal1.getWeekDays().add(...)` segítségével, és beállíthatja a napi munkaórákat a `cal1.getBaseCalendar().setWorkingTime(...)` használatával.
 
-### 5. lépés: mentse a projektet (projekt mentése XML‑ként)
-A `SaveFileFormat.Xml` azt jelzi az Aspose.Tasks‑nek, hogy XML formátumban írja ki a projektet.
+### 5. lépés: mentse a projektet (mentse a projektet XML‑ként)
+`SaveFileFormat.Xml` azt mondja az Aspose.Tasks‑nek, hogy XML formátumban írja ki a projektet.
 
 ```java
 prj.save(dataDir + "project.xml", SaveFileFormat.Xml);
 ```
 
 ### 6. lépés: jelenítse meg a befejezési üzenetet
-Tudassa a felhasználóval, hogy a művelet sikeresen befejeződött.
+Tájékoztassa a felhasználót, hogy a művelet sikeresen befejeződött.
 
 ```java
 System.out.println("Process completed Successfully");
 ```
 
-Ezeknek a hat tömör lépésnek a követésével sikeresen **hozzáadott egy naptárat egy projekthez**, és elmentette az eredményt XML fájlként.
+Ezeknek a hat tömör lépésnek a követésével sikeresen **naptárat adott hozzá egy projekthez**, és elmentette az eredményt XML fájlként.
 
 ## Gyakori problémák és megoldások
-
 | Probléma | Ok | Megoldás |
-|-------|--------|-----|
+|----------|----|----------|
 | **`NullPointerException` on `prj.getCalendars()`** | A Project objektum nincs megfelelően inicializálva. | Győződjön meg arról, hogy a `new Project()` hívás megtörtént a naptárak elérése előtt. |
-| **File not found when saving** | A `dataDir` egy nem létező mappára mutat. | Hozza létre a könyvtárat először, vagy használjon abszolút útvonalat. |
-| **Calendar name appears as “no info”** | A példában helyőrző neveket használtak. | Cserélje le értelmes nevekre, amelyek tükrözik a menetrendet (pl. „US Holiday Calendar”). |
-| **Saved XML cannot be opened in MS Project** | Elavult Aspose.Tasks verzió használata. | Frissítse a legújabb Aspose.Tasks for Java kiadásra. |
+| **File not found when saving** | `dataDir` egy nem létező mappára mutat. | Hozza létre a könyvtárat előbb, vagy használjon abszolút útvonalat. |
+| **Calendar name appears as “no info”** | A mintában helyőrző neveket használtak. | Cserélje le őket jelentőségteljes nevekre, amelyek tükrözik az ütemtervet (pl. “US Holiday Calendar”). |
+| **Saved XML cannot be opened in MS Project** | Elavult Aspose.Tasks verziót használ. | Frissítsen a legújabb Aspose.Tasks for Java kiadásra. |
 
-## Gyakran ismételt kérdések
+## Gyakran feltett kérdések
 
 **Q: Kezelni tudja az Aspose.Tasks a komplex naptárakat több kivétellel?**  
-A: Igen – a naptár hozzáadása után meghatározhatja a kivételeket, munkaórákat és a nem munkanapokat a `WeekDay` és `Exception` osztályok használatával.
+A: Igen – a naptár hozzáadása után definiálhat kivételeket, munkaidőket és nem munkanapokat a `WeekDay` osztály (a hét egy napját és annak munkaidejét reprezentálja) és az `Exception` osztály (dátum‑specifikus naptárkivételt reprezentál) segítségével.
 
-**Q: Lehetőség van a új naptárat konkrét feladatokhoz rendelni?**  
-A: Természetesen. Szerezzen be egy feladatot a `prj.getRootTask().getChildren().add("Task Name")` segítségével, és állítsa be `task.set(Tsk.CALENDAR, cal3);`.
+**Q: Lehet-e a új naptárat konkrét feladatokhoz rendelni?**  
+A: Természetesen. Szerezzen be egy feladatot a `prj.getRootTask().getChildren().add("Task Name")` hívással, majd állítsa be `task.set(Tsk.CALENDAR, cal3);`. A `Tsk.CALENDAR` egy feladat‑tulajdonság‑kulcs, amely naptárat rendel a feladathoz.
 
-**Q: Támogatja a könyvtár a mentést más formátumokba, például MPP?**  
-A: Igen. Cserélje a `SaveFileFormat.Xml` értéket `SaveFileFormat.Mpp` vagy `SaveFileFormat.P6` értékre, ahogy szükséges; az Aspose.Tasks **12** kimeneti formátumot támogat.
+**Q: Támogatja a könyvtár más formátumokba, például MPP‑be való mentést?**  
+A: Igen. Cserélje a `SaveFileFormat.Xml` értéket `SaveFileFormat.Mpp`‑re vagy `SaveFileFormat.P6`‑ra igény szerint; az Aspose.Tasks **12** kimeneti formátumot támogat.
 
-**Q: Szükségem van licencre a fejlesztői buildhez?**  
-A: Egy ideiglenes értékelő licenc elegendő a teszteléshez; a teljes licenc szükséges a termelési környezethez.
+**Q: Szükség van licencre a fejlesztői build‑ekhez?**  
+A: Egy ideiglenes értékelő licenc elegendő a teszteléshez; a teljes licenc szükséges a termelési környezetben való telepítéshez.
 
-**Q: Hol kaphatok segítséget, ha problémákba ütközöm?**  
+**Q: Hol kaphatok segítséget, ha problémába ütközöm?**  
 A: Az Aspose.Tasks közösségi fórum kiváló forrás: [Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15).
 
 ---
 
-**Utoljára frissítve:** 2026-08-03  
-**Tesztelve a következővel:** Aspose.Tasks for Java 24.12 (a legújabb a írás időpontjában)  
+**Utolsó frissítés:** 2026-12-14  
+**Tesztelve a következővel:** Aspose.Tasks for Java 24.12 (a cikk írásakor legújabb)  
 **Szerző:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Kapcsolódó útmutatók
 
-- [Hogyan definiáljunk hétköznapokat MS Project naptárakban – Aspose.Tasks Java](/tasks/java/calendars/)
-- [Hogyan állítsuk be a projekt naptárat Java-ban az Aspose.Tasks segítségével](/tasks/java/calendars/properties/)
-- [Egyéni naptárkivétel létrehozása az Aspose.Tasks for Java segítségével](/tasks/java/calendar-exceptions/)
+- [Hogyan definiáljon hétköznapokat az MS Project naptárakban – Aspose.Tasks Java](/tasks/java/calendars/)
+- [Hogyan állítson be projekt‑naptárat Java‑ban az Aspose.Tasks‑el](/tasks/java/calendars/properties/)
+- [Egyéni naptárkivétel létrehozása az Aspose.Tasks for Java‑val](/tasks/java/calendar-exceptions/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

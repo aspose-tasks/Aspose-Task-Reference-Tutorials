@@ -1,28 +1,32 @@
 ---
-date: 2026-08-03
-description: Aspose.Tasks for Java का उपयोग करके MS Project कैलेंडर बनाना, प्रोजेक्ट
-  में कैलेंडर जोड़ना, और प्रोजेक्ट को XML के रूप में सहेजना सीखें।
+date: 2026-12-14
+description: Aspose.Tasks for Java के साथ प्रोग्रामेटिकली MS Project में कैलेंडर जोड़ना
+  सीखें, शेड्यूल को कस्टमाइज़ करें, और प्रोजेक्ट को XML के रूप में एक्सपोर्ट करें।
+images:
+- /java/calendars/create/og-image.png
 keywords:
+- how to add calendar
 - create ms project calendar
-- Aspose.Tasks Java
-- project calendar automation
-lastmod: 2026-08-03
+- save project as xml
+- ms project calendar tutorial
+- export ms project xml
+lastmod: 2026-12-14
 linktitle: Aspose.Tasks का उपयोग करके प्रोजेक्ट में कैलेंडर जोड़ें
-og_description: Aspose.Tasks for Java का उपयोग करके प्रोग्रामेटिक रूप से MS Project
-  कैलेंडर बनाएं। कैलेंडर जोड़ें, शेड्यूल को कस्टमाइज़ करें, और मिनटों में XML में
-  निर्यात करें।
+og_description: Aspose.Tasks for Java के साथ प्रोग्रामेटिकली MS Project में कैलेंडर
+  जोड़ना सीखें, शेड्यूल को कस्टमाइज़ करें, और प्रोजेक्ट को XML के रूप में एक्सपोर्ट
+  करें।
 og_image_alt: Guide to creating MS Project calendar with Aspose.Tasks Java API
-og_title: Aspose.Tasks for Java के साथ MS Project कैलेंडर बनाएं
+og_title: MS Project में Aspose.Tasks for Java के साथ कैलेंडर कैसे जोड़ें
 schemas:
 - author: Aspose
-  dateModified: '2026-08-03'
-  description: Learn how to create ms project calendar, add calendar to a project,
-    and save the project as XML using Aspose.Tasks for Java.
-  headline: Create ms project calendar with Aspose.Tasks for Java
+  dateModified: '2026-12-14'
+  description: Learn how to add calendar to MS Project programmatically with Aspose.Tasks
+    for Java, customize schedules, and export the project as XML.
+  headline: How to add calendar to MS Project with Aspose.Tasks for Java
   type: TechArticle
-- description: Learn how to create ms project calendar, add calendar to a project,
-    and save the project as XML using Aspose.Tasks for Java.
-  name: Create ms project calendar with Aspose.Tasks for Java
+- description: Learn how to add calendar to MS Project programmatically with Aspose.Tasks
+    for Java, customize schedules, and export the project as XML.
+  name: How to add calendar to MS Project with Aspose.Tasks for Java
   steps:
   - name: import the required Aspose.Tasks package
     text: First, bring the Aspose.Tasks classes into scope so you can work with projects
@@ -31,7 +35,7 @@ schemas:
     text: Define where the generated project file will be written. Replace the placeholder
       with an absolute or relative path on your machine.
   - name: create a new Project instance
-    text: '`Project` is the core class that represents a Microsoft Project file in
+    text: '`Project` is the core object that represents a Microsoft Project file in
       memory.'
   - name: define the calendars you want to add
     text: '`Calendar` defines a schedule with working days, exceptions, and working
@@ -47,10 +51,13 @@ schemas:
   type: HowTo
 - questions:
   - answer: Yes – after adding a calendar you can define exceptions, working hours,
-      and non‑working days using the `WeekDay` and `Exception` classes.
+      and non‑working days using the `WeekDay` class (represents a single day of the
+      week with its working time) and the `Exception` class (represents a date‑specific
+      calendar exception).
     question: Can Aspose.Tasks handle complex calendars with multiple exceptions?
   - answer: Absolutely. Retrieve a task via `prj.getRootTask().getChildren().add("Task
-      Name")` and set `task.set(Tsk.CALENDAR, cal3);`.
+      Name")` and set `task.set(Tsk.CALENDAR, cal3);`. `Tsk.CALENDAR` is a task property
+      key that assigns a calendar to a task.
     question: Is it possible to assign the new calendar to specific tasks?
   - answer: Yes. Replace `SaveFileFormat.Xml` with `SaveFileFormat.Mpp` or `SaveFileFormat.P6`
       as needed; Aspose.Tasks supports **12** output formats.
@@ -64,10 +71,10 @@ schemas:
   type: FAQPage
 second_title: Aspose.Tasks Java API
 tags:
-- create ms project calendar
+- add calendar
 - Aspose.Tasks
 - Java project management
-title: Aspose.Tasks for Java के साथ MS Project कैलेंडर बनाएं
+title: MS Project में Aspose.Tasks for Java के साथ कैलेंडर कैसे जोड़ें
 url: /hi/java/calendars/create/
 weight: 11
 ---
@@ -76,59 +83,59 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Aspose.Tasks for Java के साथ ms project कैलेंडर बनाएं
+# MS Project में कैलेंडर कैसे जोड़ें Aspose.Tasks for Java
 
 ## परिचय
-आधुनिक प्रोजेक्ट‑मैनेजमेंट वर्कफ़्लोज़ में, प्रोग्रामेटिक रूप से **create ms project calendar** करने की क्षमता मैन्युअल एडिटिंग में घंटों की बचत कर सकती है। Aspose.Tasks for Java आपको एक साफ़, टाइप‑सेफ़ API प्रदान करता है जिससे आप Microsoft Project फ़ाइलों को डेस्कटॉप क्लाइंट खोले बिना ही हेर-फेर कर सकते हैं। इस ट्यूटोरियल में आप सीखेंगे कि कैलेंडर कैसे जोड़ें, MS Project कैलेंडर कैसे बनाएं, और प्रोजेक्ट को XML के रूप में कैसे सहेजें—सिर्फ कुछ ही लाइनों के Java कोड के साथ।
+आधुनिक प्रोजेक्ट‑मैनेजमेंट वर्कफ़्लो में, प्रोग्रामेटिक रूप से **how to add calendar** एक आम आवश्यकता है जो मैन्युअल संपादन के कई घंटे बचा सकती है। Aspose.Tasks for Java एक साफ़, टाइप‑सेफ़ API प्रदान करता है जो आपको डेस्कटॉप क्लाइंट को कभी लॉन्च किए बिना Microsoft Project फ़ाइलों को हेरफेर करने देता है। इस ट्यूटोरियल में आप सीखेंगे कि कैसे कैलेंडर जोड़ें, उसके कार्य दिवसों को अनुकूलित करें, और प्रोजेक्ट को XML के रूप में सहेजें—सिर्फ कुछ सरल Java स्टेटमेंट्स के साथ।
 
 ## त्वरित उत्तर
-- **“create ms project calendar” क्या मतलब है?**  
-  इसका मतलब है कि कोड के माध्यम से Microsoft Project फ़ाइल में एक नया कार्य‑समय परिभाषा (कैलेंडर) सम्मिलित करना।  
-- **यह कौन सी लाइब्रेरी संभालती है?**  
-  Aspose.Tasks for Java `Calendar` क्लास और `Project` कंटेनर प्रदान करता है जिससे कैलेंडर प्रबंधित किए जा सकते हैं।  
-- **क्या मुझे लाइसेंस चाहिए?**  
+- **MS Project में “add calendar” का क्या अर्थ है?**  
+  यह कोड के माध्यम से Microsoft Project फ़ाइल में एक नया कार्य‑समय परिभाषा (कैलेंडर) सम्मिलित करने का अर्थ है।  
+- **यह क्षमता कौन सी लाइब्रेरी प्रदान करती है?**  
+  Aspose.Tasks for Java `Calendar` क्लास और `Project` कंटेनर प्रदान करता है जो कैलेंडर को प्रबंधित करता है।  
+- **क्या विकास के लिए मुझे लाइसेंस चाहिए?**  
   टेस्टिंग के लिए एक अस्थायी इवैल्यूएशन लाइसेंस काम करता है; प्रोडक्शन उपयोग के लिए पूर्ण लाइसेंस आवश्यक है।  
-- **क्या मैं फ़ाइल को XML के रूप में सहेज सकता हूँ?**  
-  हाँ—`SaveFileFormat.Xml` का उपयोग करके प्रोजेक्ट को XML फ़ाइल के रूप में एक्सपोर्ट करें।  
-- **पूर्वापेक्षाएँ क्या हैं?**  
+- **क्या मैं परिणाम को XML के रूप में निर्यात कर सकता हूँ?**  
+  हाँ—`SaveFileFormat.Xml` का उपयोग करके प्रोजेक्ट का XML प्रतिनिधित्व जनरेट करें।  
+- **बुनियादी पूर्वापेक्षाएँ क्या हैं?**  
   Java JDK 8+ और आपके क्लासपाथ पर Aspose.Tasks for Java JAR।  
 
-## create ms project calendar क्या है?
-MS Project कैलेंडर बनाना मतलब प्रोग्रामेटिक रूप से एक नई कैलेंडर परिभाषा को प्रोजेक्ट फ़ाइल में जोड़ना है, जिसमें कार्य दिवस, अपवाद, और दैनिक कार्य घंटे निर्दिष्ट किए जाते हैं, फिर उस कैलेंडर को टास्क, रिसोर्सेज, या पूरे प्रोजेक्ट को असाइन किया जाता है ताकि शेड्यूल गणनाएँ परिभाषित कार्य समय का सम्मान करें।
+## MS Project कैलेंडर बनाना क्या है?
+MS Project कैलेंडर बनाना मतलब प्रोग्रामेटिक रूप से प्रोजेक्ट फ़ाइल में एक नई कैलेंडर परिभाषा जोड़ना है, जिसमें कार्य दिवस, अपवाद, और दैनिक कार्य घंटे निर्दिष्ट किए जाते हैं, फिर उस कैलेंडर को टास्क, रिसोर्सेज, या पूरे प्रोजेक्ट को असाइन किया जाता है ताकि शेड्यूल गणनाएँ परिभाषित कार्य समय का सम्मान करें।
 
 ## प्रोजेक्ट में कैलेंडर जोड़ने के लिए Aspose.Tasks for Java का उपयोग क्यों करें?
-आपको Aspose.Tasks for Java का उपयोग करना चाहिए क्योंकि यह एक पूरी तरह टाइप‑सेफ़ API प्रदान करता है जो Microsoft Project स्थापित किए बिना काम करता है, सभी प्रमुख प्रोजेक्ट संस्करणों (2007‑2021, 5+ रिलीज़) का समर्थन करता है, और XML, MPP, और **10+** अन्य फ़ॉर्मेट्स में एक्सपोर्ट कर सकता है, जिससे किसी भी सर्वर पर स्वचालित बुल्क कैलेंडर निर्माण संभव हो जाता है।
+Aspose.Tasks for Java आपको Microsoft Project स्थापित किए बिना कैलेंडर जोड़ने देता है, 2007‑2021 (5 से अधिक रिलीज़) तक के सभी प्रोजेक्ट संस्करणों का समर्थन करता है, और **12** विभिन्न फ़ॉर्मैट्स में निर्यात कर सकता है—जिसमें XML, MPP, और P6 शामिल हैं—जिससे किसी भी सर्वर पर बड़े पैमाने पर कैलेंडर ऑटोमेशन संभव हो जाता है। यह रिसोर्सेज, टास्क, और कस्टम फ़ील्ड को संभालने के लिए APIs का समृद्ध सेट भी प्रदान करता है, जिससे डेवलपर्स मैन्युअल हस्तक्षेप के बिना एंड‑टू‑एंड प्रोजेक्ट‑मैनेजमेंट समाधान बना सकते हैं।
 
 ## पूर्वापेक्षाएँ
 - **Java Development Kit (JDK) 8 या नया** स्थापित और कॉन्फ़िगर किया हुआ।  
 - **Aspose.Tasks for Java** लाइब्रेरी – [official website](https://releases.aspose.com/tasks/java/) से डाउनलोड करें और JAR को अपने प्रोजेक्ट के क्लासपाथ में जोड़ें।  
-- अपनी पसंद का IDE या बिल्ड टूल (Maven/Gradle)।
+- आपकी पसंद का कोई IDE या बिल्ड टूल (Maven/Gradle)।
 
-## स्टेप‑बाय‑स्टेप गाइड
+## चरण‑दर‑चरण गाइड
 
-### स्टेप 1: आवश्यक Aspose.Tasks पैकेज इम्पोर्ट करें
-पहले, Aspose.Tasks क्लासेस को स्कोप में लाएँ ताकि आप प्रोजेक्ट्स और कैलेंडर के साथ काम कर सकें।
+### चरण 1: आवश्यक Aspose.Tasks पैकेज आयात करें
+`import com.aspose.tasks.*;` Aspose.Tasks क्लासेस को स्कोप में लाता है ताकि आप प्रोजेक्ट्स और कैलेंडर के साथ काम कर सकें।
 
 ```java
 import com.aspose.tasks.*;
 ```
 
-### स्टेप 2: डेटा डायरेक्टरी पाथ सेट करें
-परिभाषित करें कि जेनरेटेड प्रोजेक्ट फ़ाइल कहाँ लिखी जाएगी। प्लेसहोल्डर को अपने मशीन पर एक एब्सोल्यूट या रिलेटिव पाथ से बदलें।
+### चरण 2: डेटा डायरेक्टरी पाथ सेट करें
+परिभाषित करें कि उत्पन्न प्रोजेक्ट फ़ाइल कहाँ लिखी जाएगी। प्लेसहोल्डर को अपने मशीन पर एक पूर्ण या सापेक्ष पाथ से बदलें।
 
 ```java
 String dataDir = "Your Data Directory";
 ```
 
-### स्टेप 3: नया Project इंस्टेंस बनाएं
-`Project` वह कोर क्लास है जो मेमोरी में Microsoft Project फ़ाइल का प्रतिनिधित्व करता है।
+### चरण 3: नया Project इंस्टेंस बनाएं
+`Project` क्लास वह मुख्य ऑब्जेक्ट है जो मेमोरी में Microsoft Project फ़ाइल का प्रतिनिधित्व करता है।
 
 ```java
 Project prj = new Project();
 ```
 
-### स्टेप 4: वह कैलेंडर परिभाषित करें जिन्हें आप जोड़ना चाहते हैं
-`Calendar` एक शेड्यूल को परिभाषित करता है जिसमें कार्य दिवस, अपवाद, और प्रोजेक्ट के लिए कार्य समय शामिल होते हैं।
+### चरण 4: वह कैलेंडर परिभाषित करें जिन्हें आप जोड़ना चाहते हैं
+`Calendar` क्लास प्रोजेक्ट के लिए कार्य दिवस, अपवाद, और कार्य समय के साथ एक शेड्यूल परिभाषित करती है।
 
 ```java
 Calendar cal1 = prj.getCalendars().add("no info");
@@ -138,40 +145,40 @@ Calendar cal3 = prj.getCalendars().add("cal3");
 
 > **Pro tip:** कैलेंडर जोड़ने के बाद, आप `cal1.getWeekDays().add(...)` से उसके कार्य दिवस कस्टमाइज़ कर सकते हैं और `cal1.getBaseCalendar().setWorkingTime(...)` से दैनिक कार्य घंटे सेट कर सकते हैं।
 
-### स्टेप 5: प्रोजेक्ट सहेजें (प्रोजेक्ट को XML के रूप में सहेजें)
-`SaveFileFormat.Xml` Aspose.Tasks को बताता है कि प्रोजेक्ट को XML फ़ॉर्मेट में लिखें।
+### चरण 5: प्रोजेक्ट सहेजें (प्रोजेक्ट को XML के रूप में सहेजें)
+`SaveFileFormat.Xml` Aspose.Tasks को प्रोजेक्ट को XML फ़ॉर्मैट में लिखने के लिए बताता है।
 
 ```java
 prj.save(dataDir + "project.xml", SaveFileFormat.Xml);
 ```
 
-### स्टेप 6: पूर्णता संदेश दिखाएँ
+### चरण 6: पूर्णता संदेश प्रदर्शित करें
 उपयोगकर्ता को बताएं कि ऑपरेशन सफलतापूर्वक समाप्त हो गया है।
 
 ```java
 System.out.println("Process completed Successfully");
 ```
 
-इन छह संक्षिप्त चरणों का पालन करके, आपने सफलतापूर्वक **added a calendar to a project** किया और परिणाम को XML फ़ाइल के रूप में सहेजा।
+इन छह संक्षिप्त चरणों का पालन करके, आपने सफलतापूर्वक **added a calendar to a project** किया है और परिणाम को XML फ़ाइल के रूप में सहेजा है।
 
 ## सामान्य समस्याएँ और समाधान
 | Issue | Reason | Fix |
 |-------|--------|-----|
-| **`NullPointerException` on `prj.getCalendars()`** | प्रोजेक्ट ऑब्जेक्ट सही ढंग से इनिशियलाइज़ नहीं किया गया है। | कैलेंडर तक पहुंचने से पहले `new Project()` को कॉल किया गया है, यह सुनिश्चित करें। |
-| **फ़ाइल सहेजते समय नहीं मिली** | `dataDir` एक गैर‑मौजूद फ़ोल्डर की ओर इशारा करता है। | पहले डायरेक्टरी बनाएं या एब्सोल्यूट पाथ का उपयोग करें। |
-| **कैलेंडर नाम “no info” दिखा रहा है** | सैंपल में प्लेसहोल्डर नाम उपयोग किए गए थे। | शेड्यूल को दर्शाने वाले सार्थक नामों से बदलें (जैसे, “US Holiday Calendar”). |
-| **सहेजा गया XML MS Project में नहीं खुल रहा** | पुराने Aspose.Tasks संस्करण का उपयोग किया जा रहा है। | नवीनतम Aspose.Tasks for Java रिलीज़ में अपडेट करें। |
+| **`NullPointerException` on `prj.getCalendars()`** | प्रोजेक्ट ऑब्जेक्ट सही तरीके से इनिशियलाइज़ नहीं किया गया है। | `new Project()` को कैलेंडर तक पहुँचने से पहले कॉल किया गया है, यह सुनिश्चित करें। |
+| **File not found when saving** | `dataDir` एक गैर-मौजूद फ़ोल्डर की ओर इशारा कर रहा है। | पहले डायरेक्टरी बनाएं या पूर्ण पाथ का उपयोग करें। |
+| **Calendar name appears as “no info”** | सैंपल में प्लेसहोल्डर नाम उपयोग किए गए थे। | शेड्यूल को दर्शाने वाले सार्थक नामों से बदलें (जैसे, “US Holiday Calendar”). |
+| **Saved XML cannot be opened in MS Project** | पुराने Aspose.Tasks संस्करण का उपयोग किया जा रहा है। | नवीनतम Aspose.Tasks for Java रिलीज़ में अपडेट करें। |
 
 ## अक्सर पूछे जाने वाले प्रश्न
 
-**Q: क्या Aspose.Tasks कई अपवादों वाले जटिल कैलेंडर को संभाल सकता है?**  
-A: हाँ – कैलेंडर जोड़ने के बाद आप `WeekDay` और `Exception` क्लासेज़ का उपयोग करके अपवाद, कार्य घंटे, और गैर‑कार्य दिवस परिभाषित कर सकते हैं।
+**Q: क्या Aspose.Tasks जटिल कैलेंडर कई अपवादों के साथ संभाल सकता है?**  
+A: हाँ – कैलेंडर जोड़ने के बाद आप `WeekDay` क्लास (सप्ताह के एक दिन को उसके कार्य समय के साथ दर्शाता है) और `Exception` क्लास (तारीख‑विशिष्ट कैलेंडर अपवाद दर्शाता है) का उपयोग करके अपवाद, कार्य घंटे, और गैर‑कार्य दिवस परिभाषित कर सकते हैं।
 
-**Q: क्या नया कैलेंडर विशिष्ट टास्क को असाइन करना संभव है?**  
-A: बिल्कुल। `prj.getRootTask().getChildren().add("Task Name")` के माध्यम से टास्क प्राप्त करें और `task.set(Tsk.CALENDAR, cal3);` सेट करें।
+**Q: क्या नया कैलेंडर विशेष टास्क को असाइन करना संभव है?**  
+A: बिल्कुल। `prj.getRootTask().getChildren().add("Task Name")` द्वारा एक टास्क प्राप्त करें और `task.set(Tsk.CALENDAR, cal3);` सेट करें। `Tsk.CALENDAR` टास्क प्रॉपर्टी की कुंजी है जो टास्क को कैलेंडर असाइन करती है।
 
-**Q: क्या लाइब्रेरी MPP जैसे अन्य फ़ॉर्मेट्स में सहेजने का समर्थन करती है?**  
-A: हाँ। आवश्यकतानुसार `SaveFileFormat.Xml` को `SaveFileFormat.Mpp` या `SaveFileFormat.P6` से बदलें; Aspose.Tasks **12** आउटपुट फ़ॉर्मेट्स का समर्थन करता है।
+**Q: क्या लाइब्रेरी MPP जैसे अन्य फ़ॉर्मैट्स में सहेजने का समर्थन करती है?**  
+A: हाँ। आवश्यकता अनुसार `SaveFileFormat.Xml` को `SaveFileFormat.Mpp` या `SaveFileFormat.P6` से बदलें; Aspose.Tasks **12** आउटपुट फ़ॉर्मैट्स का समर्थन करता है।
 
 **Q: क्या विकास बिल्ड्स के लिए मुझे लाइसेंस चाहिए?**  
 A: टेस्टिंग के लिए एक अस्थायी इवैल्यूएशन लाइसेंस पर्याप्त है; प्रोडक्शन डिप्लॉयमेंट के लिए पूर्ण लाइसेंस आवश्यक है।
@@ -179,18 +186,21 @@ A: टेस्टिंग के लिए एक अस्थायी इव
 **Q: यदि मुझे समस्याएँ आती हैं तो मैं मदद कहाँ से प्राप्त कर सकता हूँ?**  
 A: Aspose.Tasks कम्युनिटी फ़ोरम एक उत्कृष्ट संसाधन है: [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
 
-**अंतिम अपडेट:** 2026-08-03  
-**परीक्षित संस्करण:** Aspose.Tasks for Java 24.12 (लेखन समय पर नवीनतम)  
+**अंतिम अपडेट:** 2026-12-14  
+**परीक्षित संस्करण:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
+
 
 ## संबंधित ट्यूटोरियल
 
-- [MS Project कैलेंडर में सप्ताह के दिन कैसे परिभाषित करें – Aspose.Tasks Java](/tasks/java/calendars/)
-- [Aspose.Tasks के साथ प्रोजेक्ट कैलेंडर Java कैसे सेट करें](/tasks/java/calendars/properties/)
-- [Aspose.Tasks for Java के साथ कस्टम कैलेंडर अपवाद बनाएं](/tasks/java/calendar-exceptions/)
+- [MS Project कैलेंडर में सप्ताह के दिनों को परिभाषित करना – Aspose.Tasks Java](/tasks/java/calendars/)
+- [Aspose.Tasks के साथ प्रोजेक्ट कैलेंडर Java सेट करना](/tasks/java/calendars/properties/)
+- [Aspose.Tasks for Java के साथ कस्टम कैलेंडर अपवाद बनाना](/tasks/java/calendar-exceptions/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
