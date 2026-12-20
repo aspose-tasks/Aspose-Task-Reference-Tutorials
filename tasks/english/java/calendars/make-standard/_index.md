@@ -1,34 +1,33 @@
 ---
-date: 2026-08-13
-description: Learn how to create a standard MS Project calendar in Java using Aspose.Tasks.
-  This step‑by‑step guide shows you how to create a standard MS Project calendar,
-  add it as the default, and save the file.
+date: 2026-12-20
+description: Learn how to add default calendar aspose.tasks in Java. This step‑by‑step
+  guide shows you how to create a standard MS Project calendar, set it as the default,
+  and save the project file quickly.
 images:
 - /java/calendars/make-standard/og-image.png
 keywords:
-- how to create calendar
-- create ms project calendar
-- aspose.tasks java calendar
-- standard project calendar
-lastmod: 2026-08-13
-linktitle: Make Standard Calendar in Aspose.Tasks
-og_description: How to create calendar in Java with Aspose.Tasks. Learn to build a
-  standard MS Project calendar, set it as default, and save the project file in minutes.
-og_image_alt: Developer guide showing Java code to create a standard Microsoft Project
-  calendar using Aspose.Tasks
-og_title: How to create calendar – make standard calendar in Aspose.Tasks
+- add default calendar aspose.tasks
+- standard project calendar java
+- aspose.tasks calendar creation
+- java project management
+lastmod: 2026-12-20
+linktitle: Add default calendar with Aspose.Tasks
+og_description: Learn how to add default calendar aspose.tasks in Java. Build a standard
+  MS Project calendar, set it as default, and save the file in minutes.
+og_image_alt: Developer guide showing Java code to add default calendar using Aspose.Tasks
+og_title: How to add default calendar aspose.tasks in Java
 schemas:
 - author: Aspose
-  dateModified: '2026-08-13'
-  description: Learn how to create a standard MS Project calendar in Java using Aspose.Tasks.
-    This step‑by‑step guide shows you how to create a standard MS Project calendar,
-    add it as the default, and save the file.
-  headline: How to create calendar – make standard calendar in Aspose.Tasks
+  dateModified: '2026-12-20'
+  description: Learn how to add default calendar aspose.tasks in Java. This step‑by‑step
+    guide shows you how to create a standard MS Project calendar, set it as the default,
+    and save the project file quickly.
+  headline: How to add default calendar aspose.tasks in Java
   type: TechArticle
-- description: Learn how to create a standard MS Project calendar in Java using Aspose.Tasks.
-    This step‑by‑step guide shows you how to create a standard MS Project calendar,
-    add it as the default, and save the file.
-  name: How to create calendar – make standard calendar in Aspose.Tasks
+- description: Learn how to add default calendar aspose.tasks in Java. This step‑by‑step
+    guide shows you how to create a standard MS Project calendar, set it as the default,
+    and save the project file quickly.
+  name: How to add default calendar aspose.tasks in Java
   steps:
   - name: set up the data directory
     text: Define where the generated project file will be saved. Replace `"Your Data
@@ -63,16 +62,16 @@ schemas:
   - answer: Yes, Aspose provides dedicated forums, ticket‑based support, and extensive
       documentation to help you resolve any issues quickly.
     question: Does Aspose.Tasks offer technical support for developers?
-  - answer: Yes, you can explore a free trial version available on the [website](https://purchase.aspose.com/buy),
+  - answer: Yes, you can explore a free trial version available on the [Aspose website](https://purchase.aspose.com/buy),
       allowing you to evaluate all features before committing.
     question: Can I try Aspose.Tasks before making a purchase?
   type: FAQPage
 second_title: Aspose.Tasks Java API
 tags:
-- calendar creation
+- add default calendar
 - aspose.tasks
 - java project management
-title: How to create calendar – make standard calendar in Aspose.Tasks
+title: How to add default calendar aspose.tasks in Java
 url: /java/calendars/make-standard/
 weight: 14
 ---
@@ -81,10 +80,10 @@ weight: 14
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to create calendar – make standard calendar in Aspose.Tasks
+# How to add default calendar aspose.tasks in Java
 
 ## Introduction
-In this tutorial you’ll learn **how to create calendar** objects for Microsoft Project files by using the Aspose.Tasks for Java library. We’ll walk through creating a standard MS Project calendar, making it the default (standard) calendar, and saving the project file. By the end of the guide you’ll be able to integrate calendar creation into any Java‑based project‑management solution.
+In this tutorial you’ll learn **how to add default calendar aspose.tasks** to a Microsoft Project file using the Aspose.Tasks for Java library. We’ll walk through creating a standard MS Project calendar, promoting it to the default (standard) calendar, and saving the project file. By the end, you’ll be able to embed calendar creation into any Java‑based project‑management solution.
 
 ## Quick answers
 - **What does “standard calendar” mean?** It’s the default working‑time definition applied to tasks that don’t have a custom calendar assigned.  
@@ -92,6 +91,9 @@ In this tutorial you’ll learn **how to create calendar** objects for Microsoft
 - **Do I need a license?** A free trial works for development; a commercial license is required for production deployments.  
 - **What file format is produced?** An XML‑based Microsoft Project file (`.xml`).  
 - **How long does the implementation take?** About 5‑10 minutes for a basic calendar setup.
+
+## How to add default calendar aspose.tasks?
+`Project` is the Aspose.Tasks object that represents a Microsoft Project file. `Calendar` models a working‑time schedule for the project. Load a new `Project` object, create a `Calendar` named “My Cal”, call `makeStandardCalendar()` on it, and then save the project. This sequence creates the calendar, marks it as the project’s default, and writes the file to disk in just a few lines of Java code.
 
 ## What is a standard calendar in Microsoft Project?
 A standard calendar defines the default working days and hours for a project, typically Monday through Friday, 8 am to 5 pm. When you add a standard calendar, any task that does not have a custom calendar assigned inherits these working times, ensuring consistent scheduling across the project.
@@ -141,11 +143,10 @@ Calendar cal1 = project.getCalendars().add("My Cal");
 Calendar.makeStandardCalendar(cal1);
 ```
 
-> **Pro tip:** The `makeStandardCalendar` method automatically marks the supplied calendar as the default for the project, which is exactly what you need when you want to **add standard calendar** functionality.
+> **Pro tip:** The `makeStandardCalendar` method automatically marks the supplied calendar as the default for the project, which is exactly what you need when you want to **add default calendar** functionality.
 
 ### Step 4: save the project
-SaveFileFormat is an enumeration that specifies the file format to use when saving a project.  
-Persist the project (including the new calendar) to an XML file.
+`SaveFileFormat` is an enumeration that specifies the file format to use when saving a project. Persist the project (including the new calendar) to an XML file.
 
 ```java
 project.save(dataDir + "project.xml", SaveFileFormat.Xml);
@@ -182,20 +183,21 @@ A: Certainly. The library is designed for high‑performance, scalable environme
 A: Yes, Aspose provides dedicated forums, ticket‑based support, and extensive documentation to help you resolve any issues quickly.
 
 **Q: Can I try Aspose.Tasks before making a purchase?**  
-A: Yes, you can explore a free trial version available on the [website](https://purchase.aspose.com/buy), allowing you to evaluate all features before committing.
+A: Yes, you can explore a free trial version available on the [Aspose website](https://purchase.aspose.com/buy), allowing you to evaluate all features before committing.
 
 ---
 
-**Last Updated:** 2026-08-13  
+**Last Updated:** 2026-12-20  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose
 
-## Related Tutorials
+## Related tutorials
 
 - [Add calendar to project with Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [How to Set Project Calendar Java with Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Create Custom Calendar Exceptions with Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
 
+{{< blocks/products/pf/products-backtop-button >}}
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
