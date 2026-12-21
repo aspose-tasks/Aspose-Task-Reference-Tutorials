@@ -1,30 +1,29 @@
 ---
-date: 2026-09-09
-description: How to set project calendar in Java using Aspose.Tasks. Learn to display
-  calendar working hours, configure working time, and modify calendar days in MS Project
-  files.
+date: 2026-12-20
+description: Learn how to edit MS Project calendar in Java using Aspose.Tasks. This
+  guide shows you how to display working hours, configure working time, and modify
+  calendar days.
 images:
 - /java/calendars/properties/og-image.png
 keywords:
-- how to set project calendar
-- display calendar working hours
+- edit ms project calendar
 - configure calendar working time
 - modify calendar working days
 - aspose.tasks java
-lastmod: 2026-09-09
+lastmod: 2026-12-20
 linktitle: Manage calendar properties in Aspose.Tasks
-og_description: How to set project calendar in Java using Aspose.Tasks. This guide
-  shows you how to display calendar working hours, configure working time, and modify
-  calendar days in MS Project files.
+og_description: Edit MS Project calendar in Java with Aspose.Tasks. The tutorial explains
+  displaying calendar working hours, configuring working time, and updating calendar
+  days for precise project scheduling.
 og_image_alt: Screenshot of Java code managing MS Project calendar with Aspose.Tasks
-og_title: How to set project calendar Java with Aspose.Tasks
+og_title: How to edit MS Project calendar in Java with Aspose.Tasks
 schemas:
 - author: Aspose
-  dateModified: '2026-09-09'
-  description: How to set project calendar in Java using Aspose.Tasks. Learn to display
-    calendar working hours, configure working time, and modify calendar days in MS
-    Project files.
-  headline: How to set project calendar Java with Aspose.Tasks
+  dateModified: '2026-12-20'
+  description: Learn how to edit MS Project calendar in Java using Aspose.Tasks. This
+    guide shows you how to display working hours, configure working time, and modify
+    calendar days.
+  headline: How to edit MS Project calendar in Java with Aspose.Tasks
   type: TechArticle
 - questions:
   - answer: Yes, the API provides full read/write access to calendars, allowing you
@@ -34,8 +33,8 @@ schemas:
       customize virtually all calendar aspects. Only very old Project file versions
       may have minor compatibility quirks.
     question: Are there any limitations to calendar customization with Aspose.Tasks?
-  - answer: Absolutely. Simply add the Aspose.Tasks JAR to your build path and use
-      the same code patterns shown here.
+  - answer: Absolutely. Add the Aspose.Tasks JAR to your build path and use the same
+      code patterns shown here.
     question: Can I integrate calendar management into existing Java projects?
   - answer: Yes, it covers tasks, resources, assignments, outlines, baselines, and
       more—making it a comprehensive solution for Java‑based project automation.
@@ -47,11 +46,12 @@ schemas:
   type: FAQPage
 second_title: Aspose.Tasks Java API
 tags:
+- edit ms project calendar
 - aspose.tasks
 - java project calendar
 - ms project automation
 - calendar management
-title: How to set project calendar Java with Aspose.Tasks
+title: How to edit MS Project calendar in Java with Aspose.Tasks
 url: /java/calendars/properties/
 weight: 10
 ---
@@ -60,13 +60,13 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to set project calendar Java with Aspose.Tasks
+# How to edit MS Project calendar in Java with Aspose.Tasks
 
 ## Introduction
-In this tutorial you’ll learn **how to set project calendar** in Java by leveraging the Aspose.Tasks library. Controlling calendar properties lets you **display calendar working hours**, configure custom working days, and keep your project schedule aligned with real‑world constraints such as holidays or shift patterns. We’ll walk through environment setup, loading a project, iterating over calendars, and reading or updating their properties, so you can confidently **manage MS Project calendar** settings in any Java application.
+In this tutorial you’ll learn **how to edit MS Project calendar** in Java by leveraging the Aspose.Tasks library. Controlling calendar properties lets you **display calendar working hours**, configure custom working days, and keep your project schedule aligned with real‑world constraints such as holidays or shift patterns. We’ll walk through environment setup, loading a project, iterating over calendars, and reading or updating their properties, so you can confidently **manage MS Project calendar** settings in any Java application.
 
 ## Quick answers
-- **What does “set project calendar” mean?** It means creating or updating a calendar’s working times, base calendar, and day types within an MS Project file.  
+- **What does “edit MS Project calendar” mean?** It means creating or updating a calendar’s working times, base calendar, and day types within an MS Project file.  
 - **Which library is required?** Aspose.Tasks for Java (any recent version).  
 - **Do I need a license?** A free trial works for development; a commercial license is required for production.  
 - **Can I display calendar working hours?** Yes—by reading each `WeekDay` you can output the hours for every day type.  
@@ -76,7 +76,7 @@ In this tutorial you’ll learn **how to set project calendar** in Java by lever
 Load your project file, locate the target calendar, and then adjust its working time definitions, base calendar, and day types as needed. The steps below provide a complete, end‑to‑end solution that demonstrates loading, iterating, modifying, and saving the project while handling exceptions and ensuring accurate working‑hour calculations.
 
 ## What is a project calendar?
-A project calendar defines the working days and hours for tasks, resources, and the overall project timeline. In MS Project, calendars can inherit from a base calendar, and each day type (e.g., **Standard**, **Non‑working**) can have its own working time. Managing these settings programmatically enables dynamic schedule adjustments without manual editing.
+A project calendar is a schedule that defines which days and hours are considered working time for tasks, resources, and the overall project timeline in MS Project. It can inherit from a base calendar, and each day type—such as Standard or Non‑working—can have its own working time intervals, allowing precise control over project timelines.
 
 ## Why manage MS Project calendar programmatically?
 Programmatically managing calendars lets you apply consistent scheduling rules across many projects, reduce manual errors, and integrate calendar data with other enterprise systems such as HR or ERP. This automation speeds up project setup and ensures that all team members follow the same working‑time policies.
@@ -95,11 +95,11 @@ Before you start, ensure you have:
 - A sample MS Project file (`.mpp` or `.xml`) that contains at least one calendar you want to inspect or modify.
 
 ## Import packages
+`Project` is Aspose.Tasks' top‑level object that represents a single MS Project file in memory. After you load a file, all calendar operations flow through this object.
+
 The `Project`, `Calendar`, `WeekDay`, and related classes are the core of calendar manipulation.  
 The `Calendar` class represents a project calendar, containing working days, exceptions, and base‑calendar relationships.  
 The `WeekDay` class defines the working time settings for a single day within a calendar.
-
-The `Project` class is Aspose.Tasks' top‑level object that represents a single MS Project file in memory. After you load a file, all calendar operations flow through this object.
 
 ```java
 import com.aspose.tasks.*;
@@ -130,8 +130,8 @@ The `Project` class loads the file into a lightweight object model; it does **no
 Project project = new Project(dataDir + "project.xml");
 ```
 
-## Step 4: iterate through calendars Java
-Now we loop through every calendar, print its unique identifier, name, base calendar, and the working hours for each day type. This demonstrates **how to set project calendar Java** values and also how to **display calendar working hours**.
+## Step 4: iterate through calendars in Java
+Now we loop through every calendar, print its unique identifier, name, base calendar, and the working hours for each day type. This demonstrates **how to edit MS Project calendar in Java** values and also how to **display calendar working hours**.
 
 ```java
 for (Calendar cal : project.getCalendars()) {
@@ -175,7 +175,7 @@ A: Yes, the API provides full read/write access to calendars, allowing you to ad
 A: The library mirrors the capabilities of Microsoft Project, so you can customize virtually all calendar aspects. Only very old Project file versions may have minor compatibility quirks.
 
 **Q: Can I integrate calendar management into existing Java projects?**  
-A: Absolutely. Simply add the Aspose.Tasks JAR to your build path and use the same code patterns shown here.
+A: Absolutely. Add the Aspose.Tasks JAR to your build path and use the same code patterns shown here.
 
 **Q: Does Aspose.Tasks support other project‑management functionalities besides calendar management?**  
 A: Yes, it covers tasks, resources, assignments, outlines, baselines, and more—making it a comprehensive solution for Java‑based project automation.
@@ -185,11 +185,11 @@ A: Yes, Aspose provides dedicated forums, email support, and extensive documenta
 
 ---
 
-**Last Updated:** 2026-09-09  
+**Last Updated:** 2026-12-20  
 **Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Author:** Aspose
 
-## Related Tutorials
+## Related tutorials
 
 - [Create Project Calendar Java – Aspose.Tasks for Java Guide](/tasks/java/)
 - [Load Project Files in Java and Manage Project Properties](/tasks/java/project-management/default-properties/)

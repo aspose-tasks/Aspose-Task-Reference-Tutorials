@@ -1,33 +1,34 @@
 ---
-date: 2026-08-13
-description: Узнайте, как создать стандартный календарь MS Project на Java с помощью
-  Aspose.Tasks. Это пошаговое руководство покажет, как создать стандартный календарь
-  MS Project, установить его по умолчанию и сохранить файл.
+date: 2026-12-20
+description: Узнайте, как добавить календарь по умолчанию aspose.tasks в Java. Это
+  пошаговое руководство покажет, как создать стандартный календарь MS Project, установить
+  его в качестве календаря по умолчанию и быстро сохранить файл проекта.
+images:
+- /java/calendars/make-standard/og-image.png
 keywords:
-- how to create calendar
-- create ms project calendar
-- aspose.tasks java calendar
-- standard project calendar
-lastmod: 2026-08-13
-linktitle: Создать стандартный календарь в Aspose.Tasks
-og_description: Как создать календарь на Java с помощью Aspose.Tasks. Узнайте, как
-  быстро построить стандартный календарь MS Project, установить его по умолчанию и
-  сохранить файл проекта.
-og_image_alt: Developer guide showing Java code to create a standard Microsoft Project
-  calendar using Aspose.Tasks
-og_title: Как создать календарь – создать стандартный календарь в Aspose.Tasks
+- add default calendar aspose.tasks
+- standard project calendar java
+- aspose.tasks calendar creation
+- java project management
+lastmod: 2026-12-20
+linktitle: Добавить календарь по умолчанию с Aspose.Tasks
+og_description: Узнайте, как добавить календарь по умолчанию aspose.tasks в Java.
+  Создайте стандартный календарь MS Project, установите его в качестве календаря по
+  умолчанию и сохраните файл за считанные минуты.
+og_image_alt: Developer guide showing Java code to add default calendar using Aspose.Tasks
+og_title: Как добавить календарь по умолчанию aspose.tasks в Java
 schemas:
 - author: Aspose
-  dateModified: '2026-08-13'
-  description: Learn how to create a standard MS Project calendar in Java using Aspose.Tasks.
-    This step‑by‑step guide shows you how to create a standard MS Project calendar,
-    add it as the default, and save the file.
-  headline: How to create calendar – make standard calendar in Aspose.Tasks
+  dateModified: '2026-12-20'
+  description: Learn how to add default calendar aspose.tasks in Java. This step‑by‑step
+    guide shows you how to create a standard MS Project calendar, set it as the default,
+    and save the project file quickly.
+  headline: How to add default calendar aspose.tasks in Java
   type: TechArticle
-- description: Learn how to create a standard MS Project calendar in Java using Aspose.Tasks.
-    This step‑by‑step guide shows you how to create a standard MS Project calendar,
-    add it as the default, and save the file.
-  name: How to create calendar – make standard calendar in Aspose.Tasks
+- description: Learn how to add default calendar aspose.tasks in Java. This step‑by‑step
+    guide shows you how to create a standard MS Project calendar, set it as the default,
+    and save the project file quickly.
+  name: How to add default calendar aspose.tasks in Java
   steps:
   - name: set up the data directory
     text: Define where the generated project file will be saved. Replace `"Your Data
@@ -62,16 +63,16 @@ schemas:
   - answer: Yes, Aspose provides dedicated forums, ticket‑based support, and extensive
       documentation to help you resolve any issues quickly.
     question: Does Aspose.Tasks offer technical support for developers?
-  - answer: Yes, you can explore a free trial version available on the [website](https://purchase.aspose.com/buy),
+  - answer: Yes, you can explore a free trial version available on the [Aspose website](https://purchase.aspose.com/buy),
       allowing you to evaluate all features before committing.
     question: Can I try Aspose.Tasks before making a purchase?
   type: FAQPage
 second_title: Aspose.Tasks Java API
 tags:
-- calendar creation
+- add default calendar
 - aspose.tasks
 - java project management
-title: Как создать календарь – создать стандартный календарь в Aspose.Tasks
+title: Как добавить календарь по умолчанию aspose.tasks в Java
 url: /ru/java/calendars/make-standard/
 weight: 14
 ---
@@ -80,23 +81,26 @@ weight: 14
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Как создать календарь – создать стандартный календарь в Aspose.Tasks
+# Как добавить календарь по умолчанию aspose.tasks в Java
 
 ## Введение
-В этом руководстве вы научитесь **как создать календарь** объектов для файлов Microsoft Project, используя библиотеку Aspose.Tasks для Java. Мы пройдем процесс создания стандартного календаря MS Project, сделаем его календарём по умолчанию (стандартным) и сохраним файл проекта. К концу руководства вы сможете интегрировать создание календаря в любое Java‑основанное решение для управления проектами.
+В этом руководстве вы узнаете **how to add default calendar aspose.tasks** к файлу Microsoft Project с использованием библиотеки Aspose.Tasks for Java. Мы пройдём процесс создания стандартного календаря MS Project, его продвижения в календарь по умолчанию (standard) и сохранения файла проекта. По завершении вы сможете внедрять создание календаря в любое Java‑основанное решение для управления проектами.
 
 ## Быстрые ответы
-- **Что означает «стандартный календарь»?** Это определение рабочего времени по умолчанию, применяемое к задачам, которым не назначен пользовательский календарь.  
-- **Какая библиотека требуется?** Aspose.Tasks for Java – чистый Java API, работающий без установленного Microsoft Project.  
-- **Нужна ли лицензия?** Бесплатная пробная версия подходит для разработки; коммерческая лицензия требуется для продакшн‑развертываний.  
-- **Какой формат файла создаётся?** XML‑файл Microsoft Project (`.xml`).  
-- **Сколько времени занимает реализация?** Около 5‑10 минут для базовой настройки календаря.
+- **What does “standard calendar” mean?** Это определение рабочего времени по умолчанию, применяемое к задачам, которым не назначен пользовательский календарь.  
+- **Which library is required?** Aspose.Tasks for Java – чистый Java API, который работает без установленного Microsoft Project.  
+- **Do I need a license?** Бесплатная пробная версия подходит для разработки; для развертывания в продакшене требуется коммерческая лицензия.  
+- **What file format is produced?** Файл Microsoft Project в формате XML (`.xml`).  
+- **How long does the implementation take?** Около 5‑10 минут для базовой настройки календаря.
+
+## Как добавить календарь по умолчанию aspose.tasks?
+`Project` — объект Aspose.Tasks, представляющий файл Microsoft Project. `Calendar` моделирует расписание рабочего времени проекта. Загрузите новый объект `Project`, создайте `Calendar` с именем “My Cal”, вызовите `makeStandardCalendar()` и затем сохраните проект. Эта последовательность создаёт календарь, помечает его как календарь проекта по умолчанию и записывает файл на диск всего несколькими строками кода Java.
 
 ## Что такое стандартный календарь в Microsoft Project?
-Стандартный календарь определяет рабочие дни и часы проекта по умолчанию, обычно с понедельника по пятницу, с 8 до 17 часов. Когда вы добавляете стандартный календарь, любая задача без назначенного пользовательского календаря наследует эти рабочие часы, обеспечивая согласованное планирование по всему проекту.
+Стандартный календарь определяет рабочие дни и часы проекта по умолчанию, обычно с понедельника по пятницу, с 8 утра до 5 вечера. При добавлении стандартного календаря любая задача без назначенного пользовательского календаря наследует эти рабочие часы, обеспечивая согласованное планирование по всему проекту.
 
-## Почему использовать Aspose.Tasks для создания календаря?
-Aspose.Tasks for Java поддерживает **более 50 форматов ввода и вывода** и может обрабатывать проекты с до **10 000 задач** без загрузки всего файла в память. Эта чистая Java‑библиотека позволяет автоматизировать создание файлов Project на серверах, в CI‑конвейерах или в любом Java‑приложении, устраняя необходимость в лицензированной установке Microsoft Project.
+## Почему стоит использовать Aspose.Tasks для создания календаря?
+Aspose.Tasks for Java поддерживает **50+ input and output formats** и может обрабатывать проекты с до **10,000 tasks** без загрузки всего файла в память. Эта чистая Java‑библиотека позволяет автоматизировать создание файлов Project на серверах, в CI‑конвейерах или в любом Java‑приложении, устраняя необходимость в лицензированной установке Microsoft Project.
 
 ## Предварительные требования
 Прежде чем начать, убедитесь, что выполнены следующие условия:
@@ -126,25 +130,24 @@ String dataDir = "Your Data Directory";
 Замените `"Your Data Directory"` на абсолютный путь на вашем компьютере (например, `C:/Projects/Output/`).
 
 ### Шаг 2: создание экземпляра проекта
-`Project` — это объект верхнего уровня Aspose.Tasks, представляющий в памяти один файл Microsoft Project. Его создание предоставляет контейнер для календарей, задач, ресурсов и других данных проекта.
+`Project` — объект верхнего уровня Aspose.Tasks, представляющий в памяти один файл Microsoft Project. Его создание предоставляет контейнер для календарей, задач, ресурсов и других данных проекта.
 
 ```java
 Project project = new Project();
 ```
 
 ### Шаг 3: определение и установка календаря как стандартного
-`Calendar` — класс, моделирующий расписание рабочего времени. Добавление нового календаря с именем **«My Cal»** и вызов `makeStandardCalendar` делает его календарём по умолчанию для всего проекта.
+`Calendar` — класс, моделирующий расписание рабочего времени. Добавление нового календаря с именем **“My Cal”** и вызов `makeStandardCalendar` делает его календарём проекта по умолчанию.
 
 ```java
 Calendar cal1 = project.getCalendars().add("My Cal");
 Calendar.makeStandardCalendar(cal1);
 ```
 
-> **Совет:** Метод `makeStandardCalendar` автоматически помечает переданный календарь как календарь по умолчанию для проекта, что именно необходимо, когда вы хотите **добавить функциональность стандартного календаря**.
+> **Pro tip:** Метод `makeStandardCalendar` автоматически помечает переданный календарь как календарь проекта по умолчанию, что именно то, что вам нужно, когда вы хотите **add default calendar** функциональность.
 
 ### Шаг 4: сохранение проекта
-SaveFileFormat — это перечисление, указывающее формат файла, используемый при сохранении проекта.  
-Сохраните проект (включая новый календарь) в XML‑файл.
+`SaveFileFormat` — перечисление, указывающее формат файла при сохранении проекта. Сохраните проект (включая новый календарь) в файл XML.
 
 ```java
 project.save(dataDir + "project.xml", SaveFileFormat.Xml);
@@ -153,37 +156,39 @@ project.save(dataDir + "project.xml", SaveFileFormat.Xml);
 Вы можете изменить имя файла или формат (`SaveFileFormat.Pp`), если предпочитаете другую версию Project.
 
 ### Шаг 5: вывод сообщения о завершении
-Отобразите визуальный индикатор, подтверждающий, что процесс завершился без ошибок.
+Отобразите визуальный индикатор, что процесс завершился без ошибок.
 
 ```java
 System.out.println("Process completed Successfully");
 ```
 
 ## Распространённые проблемы и решения
-| Issue | Cause | Fix |
-|-------|-------|-----|
-| **Файл не найден** | `dataDir` указывает на несуществующую папку | Создайте папку или используйте абсолютный путь |
-| **Исключение лицензии** | Запуск без действующей лицензии Aspose.Tasks в продакшн | Примените файл лицензии через `License license = new License(); license.setLicense("Aspose.Tasks.lic");` |
-| **Пустой календарь** | Забыли добавить определения рабочего времени | Используйте `cal1.getWeekDays().add(WeekDay.DayType.Monday)` и т.д., если нужны пользовательские часы |
+| Проблема | Причина | Решение |
+|----------|---------|---------|
+| **File not found** | `dataDir` указывает на несуществующую папку | Создайте папку или используйте абсолютный путь |
+| **License exception** | Запуск без действующей лицензии Aspose.Tasks в продакшене | Примените файл лицензии через `License license = new License(); license.setLicense("Aspose.Tasks.lic");` |
+| **Empty calendar** | Забыл добавить определения рабочего времени | Используйте `cal1.getWeekDays().add(WeekDay.DayType.Monday)` и т.д., если нужны пользовательские часы |
 
 ## Часто задаваемые вопросы
 
 **Q: Совместим ли Aspose.Tasks со всеми версиями Microsoft Project?**  
 A: Да, Aspose.Tasks поддерживает широкий спектр версий Microsoft Project, от 2000 до последних выпусков.
 
-**Q: Можно ли дальше настраивать параметры календаря?**  
-A: Конечно! Вы можете изменять рабочие дни, добавлять исключения и определять конкретные рабочие часы с помощью классов `WeekDay` и `WorkingTime`.
+**Q: Могу ли я дополнительно настроить параметры календаря?**  
+A: Абсолютно! Вы можете изменять рабочие дни, добавлять исключения и задавать конкретные рабочие часы с помощью классов `WeekDay` и `WorkingTime`.
 
 **Q: Подходит ли Aspose.Tasks для корпоративных приложений?**  
-A: Безусловно. Библиотека разработана для высокопроизводительных, масштабируемых сред и предоставляет полную поддержку крупных файлов Project.
+A: Конечно. Библиотека разработана для высокопроизводительных, масштабируемых сред и предоставляет полную поддержку больших файлов Project.
 
 **Q: Предоставляет ли Aspose.Tasks техническую поддержку разработчикам?**  
 A: Да, Aspose предоставляет специализированные форумы, поддержку по тикетам и обширную документацию, чтобы помочь быстро решить любые проблемы.
 
 **Q: Могу ли я попробовать Aspose.Tasks перед покупкой?**  
-A: Да, вы можете ознакомиться с бесплатной пробной версией, доступной на [веб‑сайте](https://purchase.aspose.com/buy), что позволяет оценить все функции перед покупкой.
+A: Да, вы можете ознакомиться с бесплатной пробной версией, доступной на [веб‑сайте Aspose](https://purchase.aspose.com/buy), что позволяет оценить все функции перед покупкой.
 
-**Последнее обновление:** 2026-08-13  
+---
+
+**Последнее обновление:** 2026-12-20  
 **Тестировано с:** Aspose.Tasks for Java 24.12  
 **Автор:** Aspose
 
@@ -191,7 +196,7 @@ A: Да, вы можете ознакомиться с бесплатной пр
 
 - [Добавить календарь в проект с Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Как установить календарь проекта в Java с Aspose.Tasks](/tasks/java/calendars/properties/)
-- [Создание пользовательских исключений календаря с Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
+- [Создать пользовательские исключения календаря с Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
