@@ -194,8 +194,6 @@ A: ได้, คุณสามารถสำรวจเวอร์ชัน
 - [วิธีตั้งค่าปฏิทินโครงการใน Java ด้วย Aspose.Tasks](/tasks/java/calendars/properties/)
 - [สร้างข้อยกเว้นปฏิทินแบบกำหนดเองด้วย Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
 
-{{< blocks/products/pf/products-backtop-button >}}
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

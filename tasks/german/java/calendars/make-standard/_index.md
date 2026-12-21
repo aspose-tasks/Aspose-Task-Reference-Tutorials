@@ -198,8 +198,6 @@ A: Ja, Sie können eine kostenlose Testversion auf der [Aspose‑Website](https:
 - [Wie man den Projektkalender in Java mit Aspose.Tasks festlegt](/tasks/java/calendars/properties/)
 - [Benutzerdefinierte Kalenderausnahmen mit Aspose.Tasks für Java erstellen](/tasks/java/calendar-exceptions/)
 
-{{< blocks/products/pf/products-backtop-button >}}
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

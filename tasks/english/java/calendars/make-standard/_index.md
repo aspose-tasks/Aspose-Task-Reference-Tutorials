@@ -197,8 +197,6 @@ A: Yes, you can explore a free trial version available on the [Aspose website](h
 - [How to Set Project Calendar Java with Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Create Custom Calendar Exceptions with Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
 
-{{< blocks/products/pf/products-backtop-button >}}
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

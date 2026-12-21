@@ -198,8 +198,6 @@ A: Ya, Anda dapat menjelajahi versi percobaan gratis yang tersedia di [situs Asp
 - [Cara Mengatur Kalender Proyek Java dengan Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Buat Pengecualian Kalender Kustom dengan Aspose.Tasks untuk Java](/tasks/java/calendar-exceptions/)
 
-{{< blocks/products/pf/products-backtop-button >}}
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

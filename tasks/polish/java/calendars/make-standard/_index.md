@@ -196,8 +196,6 @@ O: Tak, możesz wypróbować darmową wersję próbną dostępną na [stronie As
 - [Jak ustawić kalendarz projektu w Javie z Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Utwórz własne wyjątki kalendarza przy użyciu Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
 
-{{< blocks/products/pf/products-backtop-button >}}
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

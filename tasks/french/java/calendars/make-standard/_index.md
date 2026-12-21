@@ -198,8 +198,6 @@ R : Oui, vous pouvez explorer une version d’essai gratuite disponible sur le
 - [Comment définir le calendrier du projet Java avec Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Créer des exceptions de calendrier personnalisées avec Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
 
-{{< blocks/products/pf/products-backtop-button >}}
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

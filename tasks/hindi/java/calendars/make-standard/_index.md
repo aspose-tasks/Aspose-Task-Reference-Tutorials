@@ -197,8 +197,6 @@ A: हाँ, आप [Aspose वेबसाइट](https://purchase.aspose.com/
 - [Aspose.Tasks के साथ Java में प्रोजेक्ट कैलेंडर सेट करने का तरीका](/tasks/java/calendars/properties/)
 - [Aspose.Tasks for Java के साथ कस्टम कैलेंडर अपवाद बनाएं](/tasks/java/calendar-exceptions/)
 
-{{< blocks/products/pf/products-backtop-button >}}
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

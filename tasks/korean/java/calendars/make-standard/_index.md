@@ -196,8 +196,6 @@ A: 예, [Aspose website](https://purchase.aspose.com/buy)에서 제공되는 무
 - [Aspose.Tasks를 사용한 Java 프로젝트 캘린더 설정 방법](/tasks/java/calendars/properties/)
 - [Aspose.Tasks for Java로 사용자 정의 캘린더 예외 만들기](/tasks/java/calendar-exceptions/)
 
-{{< blocks/products/pf/products-backtop-button >}}
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

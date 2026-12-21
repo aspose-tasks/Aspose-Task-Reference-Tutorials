@@ -194,8 +194,6 @@ A: はい、[Aspose のウェブサイト](https://purchase.aspose.com/buy) で�
 - [Aspose.Tasks で Java のプロジェクト カレンダーを設定する方法](/tasks/java/calendars/properties/)
 - [Aspose.Tasks for Java でカスタム カレンダー例外を作成する](/tasks/java/calendar-exceptions/)
 
-{{< blocks/products/pf/products-backtop-button >}}
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

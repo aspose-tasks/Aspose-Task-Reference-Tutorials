@@ -198,8 +198,6 @@ A: Да, вы можете ознакомиться с бесплатной пр
 - [Как установить календарь проекта в Java с Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Создать пользовательские исключения календаря с Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
 
-{{< blocks/products/pf/products-backtop-button >}}
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

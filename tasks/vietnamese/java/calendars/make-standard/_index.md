@@ -197,8 +197,6 @@ A: Có, bạn có thể khám phá phiên bản dùng thử miễn phí có trê
 - [Cách thiết lập lịch dự án Java với Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Tạo ngoại lệ lịch tùy chỉnh với Aspose.Tasks cho Java](/tasks/java/calendar-exceptions/)
 
-{{< blocks/products/pf/products-backtop-button >}}
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

@@ -192,8 +192,6 @@ A: 可以，您可以在 [Aspose 网站](https://purchase.aspose.com/buy) 上获
 - [如何使用 Aspose.Tasks 在 Java 中设置项目日历](/tasks/java/calendars/properties/)
 - [使用 Aspose.Tasks for Java 创建自定义日历例外](/tasks/java/calendar-exceptions/)
 
-{{< blocks/products/pf/products-backtop-button >}}
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

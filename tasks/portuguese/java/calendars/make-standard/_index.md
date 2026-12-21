@@ -197,8 +197,6 @@ A: Sim, você pode explorar uma versão de teste gratuita disponível no [site d
 - [Como definir o calendário do projeto Java com Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Criar exceções de calendário personalizado com Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
 
-{{< blocks/products/pf/products-backtop-button >}}
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

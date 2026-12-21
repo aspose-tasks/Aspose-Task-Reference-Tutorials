@@ -198,8 +198,6 @@ A: Ja, du kan utforska en gratis provversion som finns på [Aspose‑webbplatsen
 - [Hur man ställer in projektkalender i Java med Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Skapa anpassade kalenderexceptioner med Aspose.Tasks för Java](/tasks/java/calendar-exceptions/)
 
-{{< blocks/products/pf/products-backtop-button >}}
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

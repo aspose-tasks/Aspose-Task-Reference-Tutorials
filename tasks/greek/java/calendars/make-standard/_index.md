@@ -200,8 +200,6 @@ A: Ναι, μπορείτε να εξερευνήσετε μια δωρεάν δ
 - [Πώς να ορίσετε το ημερολόγιο έργου Java με Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Δημιουργία προσαρμοσμένων εξαιρέσεων ημερολογίου με Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
 
-{{< blocks/products/pf/products-backtop-button >}}
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
