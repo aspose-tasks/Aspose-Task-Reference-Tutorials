@@ -8,14 +8,6 @@ url: /ja/net/advanced-features/advanced-and-operation/
 weight: 10
 ---
 
-.
-
-Let's translate.
-
-I'll write Japanese translations.
-
-Proceed.
-
 # Aspose.Tasks の高度な AND 操作
 
 ## Introduction

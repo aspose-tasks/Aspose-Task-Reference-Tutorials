@@ -9,8 +9,6 @@ url: /id/net/advanced-concepts/monthly-recurrence-patterns/
 weight: 18
 ---
 
-Let's write.
-
 # Membuat Tugas Berulang Bulanan Menggunakan Aspose.Tasks
 
 ## Pendahuluan

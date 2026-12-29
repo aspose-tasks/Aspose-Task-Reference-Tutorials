@@ -9,10 +9,6 @@ url: /fr/net/advanced-concepts/ole-objects/
 weight: 22
 ---
 
- code block placeholders unchanged. Also keep markdown formatting.
-
-Let's write final content.
-
 # Comment supprimer les objets OLE dans Aspose.Tasks pour .NET
 
 ## Introduction
