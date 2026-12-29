@@ -10,10 +10,6 @@ url: /nl/java/task-properties/manage-durations/
 weight: 20
 ---
 
- keep markdown formatting exactly.
-
-Let's craft translation.
-
 # Taak toevoegen aan project en duur beheren met Aspose.Tasks
 
 ## Inleiding

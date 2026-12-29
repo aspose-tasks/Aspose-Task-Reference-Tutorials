@@ -8,10 +8,6 @@ url: /ja/java/task-properties/read-write-general-properties/
 weight: 26
 ---
 
- extra spaces.
-
-Now produce final content.
-
 # タスク作成 Aspose Java – タスクプロパティのマスター
 
 ## はじめに

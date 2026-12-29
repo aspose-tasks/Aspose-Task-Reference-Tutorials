@@ -10,10 +10,6 @@ url: /tr/java/task-properties/read-write-general-properties/
 weight: 26
 ---
 
- and placeholders.
-
-Let's assemble.
-
 # Görev Oluşturma Aspose Java – Görev Özelliklerinde Uzmanlaşma
 
 ## Introduction

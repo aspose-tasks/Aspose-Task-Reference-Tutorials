@@ -10,12 +10,6 @@ url: /hi/java/project-data-reading/read-password-protected/
 weight: 14
 ---
 
- "XML". Keep them English.
-
-Make sure markdown formatting preserved.
-
-Let's craft final output.
-
 # Java में Aspose.Tasks के साथ MPP फ़ाइलें कैसे पढ़ें
 
 ## परिचय

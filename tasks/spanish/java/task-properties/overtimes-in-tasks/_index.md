@@ -10,10 +10,6 @@ url: /es/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
- unchanged.
-
-Now produce final content.
-
 # Cómo gestionar el tiempo extra en tareas con Aspose.Tasks
 
 ## Introduction

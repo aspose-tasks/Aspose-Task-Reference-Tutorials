@@ -9,20 +9,6 @@ url: /ar/java/task-properties/read-write-general-properties/
 weight: 26
 ---
 
- saved -> "التغييرات لم تُحفظ"
-
-Reason: Forgetting to call `project.save(...)`. -> "نسيان استدعاء `project.save(...)`."
-
-Solution: Always save the project after modifications. -> "احفظ المشروع دائمًا بعد التعديلات."
-
-FAQ translate.
-
-Now produce final content with same markdown.
-
-Make sure to keep shortcodes at top and bottom unchanged.
-
-Let's craft.
-
 # إنشاء مهمة Aspose Java – إتقان خصائص المهمة
 
 ## المقدمة

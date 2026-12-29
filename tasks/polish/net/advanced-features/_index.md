@@ -10,32 +10,6 @@ url: /pl/net/advanced-features/
 weight: 21
 ---
 
- as is.
-
-Then:
-
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
-
-Translate labels:
-
-**Last Updated:** -> "**Ostatnia aktualizacja:**"
-**Tested With:** -> "**Testowano z:**"
-**Author:** -> "**Autor:**"
-
-But keep dates unchanged.
-
-Now ensure we keep markdown formatting.
-
-Now produce final content with all translations.
-
-Check for any missed items: The block after tutorials list includes also "## Working with Baseline Collection in Aspose.Tasks" etc. Already translated.
-
-Make sure we didn't miss any code blocks; there are none.
-
-Now produce final output.
-
 # Ustaw Tryb Obliczeń – Zaawansowane Funkcje Aspose.Tasks
 
 ## Wprowadzenie

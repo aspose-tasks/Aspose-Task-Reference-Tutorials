@@ -10,16 +10,6 @@ url: /fr/net/advanced-concepts/page-saving-callback/
 weight: 12
 ---
 
- keep.
-
-Then closing shortcodes.
-
-Also need to translate "## Quick Answers" to "## Réponses rapides". Ensure bullet list formatting same.
-
-Now produce final content with all translations, preserving shortcodes and code placeholders.
-
-Let's craft final answer.
-
 # Implémenter le rappel d'enregistrement de page dans Aspose.Tasks
 
 ## Introduction

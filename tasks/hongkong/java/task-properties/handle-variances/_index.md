@@ -8,12 +8,6 @@ url: /zh-hant/java/task-properties/handle-variances/
 weight: 19
 ---
 
- final output with all translations and placeholders unchanged.
-
-Check for any missing items: Ensure we preserve all shortcodes at top and bottom.
-
-Now produce final answer.
-
 # 設定專案開始日期與處理工作變異 Aspose.Tasks
 
 ## 介紹

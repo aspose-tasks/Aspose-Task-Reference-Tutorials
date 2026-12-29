@@ -10,18 +10,6 @@ url: /nl/java/task-properties/split-task-finish-date/
 weight: 28
 ---
 
- taak in Aspose.Tasks". Keep Aspose.Tasks unchanged.
-
-Proceed.
-
-Check each section.
-
-Will translate bullet points, Q&A.
-
-Make sure code block placeholders remain unchanged.
-
-Let's craft final output.
-
 # Splitsen van de einddatum van een taak in Aspose.Tasks
 
 ## Introductie

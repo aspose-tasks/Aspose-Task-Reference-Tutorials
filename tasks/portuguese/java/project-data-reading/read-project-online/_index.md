@@ -10,12 +10,6 @@ url: /pt/java/project-data-reading/read-project-online/
 weight: 13
 ---
 
- **text**.
-
-Also keep URLs unchanged.
-
-Now produce final.
-
 # aspose tasks java: Leitura sem esforço de dados do MS Project Online
 
 ## Introdução

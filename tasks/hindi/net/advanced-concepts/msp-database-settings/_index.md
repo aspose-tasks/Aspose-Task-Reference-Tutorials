@@ -9,16 +9,6 @@ url: /hi/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
- produce final content with all translations.
-
-Check for any missed items: The heading "Settings for Microsoft Project Database in Aspose.Tasks" we translated.
-
-Also "Quick Answers" -> "त्वरित उत्तर". Good.
-
-Make sure to keep markdown formatting.
-
-Now produce final answer.
-
 # Aspose.Tasks में Microsoft Project डेटाबेस के लिए सेटिंग्स
 
 ## परिचय

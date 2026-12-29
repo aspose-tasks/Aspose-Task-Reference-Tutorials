@@ -10,12 +10,6 @@ url: /vi/java/task-properties/split-tasks/
 weight: 29
 ---
 
- with translations.
-
-Be careful to keep markdown formatting exactly.
-
-Let's craft final output.
-
 # Cách Tách Nhiệm Vụ trong Aspose.Tasks
 
 ## Giới thiệu

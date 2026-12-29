@@ -11,8 +11,6 @@ url: /it/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-Now produce final content.
-
 # Imposta la Data di Inizio del Progetto e Gestisci le Attività Padre e Figlio in Aspose.Tasks
 
 ## Introduzione

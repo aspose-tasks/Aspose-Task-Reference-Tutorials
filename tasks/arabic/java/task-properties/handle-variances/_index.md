@@ -9,28 +9,6 @@ url: /ar/java/task-properties/handle-variances/
 weight: 19
 ---
 
-/products/products-backtop-button >}}
-
-Then horizontal rule "---"
-
-Then metadata lines:
-
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Tasks latest Java release  
-**Author:** Aspose
-
-Translate labels but keep dates and names.
-
-**Last Updated:** -> "**آخر تحديث:** 2026-02-20"
-
-**Tested With:** -> "**تم الاختبار مع:** Aspose.Tasks latest Java release" maybe keep English for release name.
-
-**Author:** -> "**المؤلف:** Aspose"
-
-Make sure to keep markdown bold formatting.
-
-Now produce final content.
-
 # تعيين تاريخ بدء المشروع ومعالجة تباينات المهام Aspose.Tasks
 
 ## المقدمة

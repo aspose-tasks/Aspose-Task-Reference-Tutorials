@@ -11,12 +11,6 @@ url: /es/java/task-properties/split-task-finish-date/
 weight: 28
 ---
 
- blocks/products/products-backtop-button >}}
-
-Make sure to keep all shortcodes exactly.
-
-Now produce final content.
-
 # Dividir la fecha de finalización de la tarea en Aspose.Tasks
 
 ## Introducción

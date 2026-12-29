@@ -9,12 +9,6 @@ url: /nl/net/advanced-features/advanced-and-operation/
 weight: 10
 ---
 
-}}
-
-Make sure to keep all shortcodes exactly.
-
-Now produce final output.
-
 # Geavanceerde AND-bewerking in Aspose.Tasks
 
 ## Inleiding

@@ -10,14 +10,6 @@ url: /cs/net/advanced-features/
 weight: 21
 ---
 
-ose" keep.
-
-Now ensure we keep all markdown formatting, shortcodes, links, code blocks unchanged.
-
-There are no code blocks except inline code.
-
-Now produce final content.
-
 # Nastavení režimu výpočtu – Pokročilé funkce Aspose.Tasks
 
 ## Úvod

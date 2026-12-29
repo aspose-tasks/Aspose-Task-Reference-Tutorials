@@ -10,27 +10,6 @@ url: /vi/net/advanced-features/
 weight: 21
 ---
 
- khả năng sẵn sàng của tài nguyên ở đâu?**  
-A: Xem các tutorial “Làm việc với các khoảng thời gian khả dụng” và “Bộ sưu tập các khoảng thời gian khả dụng” được liên kết ở trên."
-
-Then the footer:
-
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
-
-Translate labels but keep dates.
-
-**Last Updated:** -> "Cập nhật lần cuối:"  
-**Tested With:** -> "Kiểm tra với:"  
-**Author:** -> "Tác giả:"
-
-Now produce final content with all translations.
-
-Make sure to keep shortcodes unchanged.
-
-Let's craft final answer.
-
 # Chế độ Tính toán – Tính năng nâng cao của Aspose.Tasks
 
 ## Giới thiệu

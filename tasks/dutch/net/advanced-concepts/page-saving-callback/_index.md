@@ -10,12 +10,6 @@ url: /nl/net/advanced-concepts/page-saving-callback/
 weight: 12
 ---
 
- any missed items: The bullet list under Quick Answers uses bold. Keep same formatting.
-
-Make sure to keep code block placeholders unchanged.
-
-Now craft final output.
-
 # Implementeer page saving callback in Aspose.Tasks
 
 ## Introductie

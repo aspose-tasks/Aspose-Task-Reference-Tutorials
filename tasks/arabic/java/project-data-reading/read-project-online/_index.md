@@ -10,20 +10,6 @@ url: /ar/java/project-data-reading/read-project-online/
 weight: 13
 ---
 
- نسخة وقت الكتابة)"
-
-**Author:** Aspose => "**المؤلف:** Aspose"
-
-Then closing shortcodes.
-
-Also need to keep the top shortcodes unchanged.
-
-Now produce final content with all translations.
-
-Be careful to keep markdown syntax.
-
-Let's craft final answer.
-
 # aspose tasks java: قراءة بيانات MS Project Online بسهولة
 
 ## المقدمة

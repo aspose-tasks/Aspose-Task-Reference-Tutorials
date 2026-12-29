@@ -10,10 +10,6 @@ url: /de/net/advanced-concepts/ole-object-collection/
 weight: 23
 ---
 
- placeholders.
-
-Let's assemble.
-
 # Eingebettete Dateien aus OLE‑Objekten in Aspose.Tasks extrahieren
 
 ## Introduction

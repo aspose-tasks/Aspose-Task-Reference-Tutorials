@@ -9,14 +9,6 @@ url: /th/java/task-properties/manage-durations/
 weight: 20
 ---
 
- any code block placeholders or URLs. Good.
-
-Check any other text: "step-by-step" not needed.
-
-Make sure we keep markdown formatting.
-
-Now produce final content.
-
 # เพิ่มงานลงในโครงการและจัดการระยะเวลาโดยใช้ Aspose.Tasks
 
 ## บทนำ

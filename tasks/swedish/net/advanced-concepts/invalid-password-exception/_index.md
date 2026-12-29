@@ -9,14 +9,6 @@ url: /sv/net/advanced-concepts/invalid-password-exception/
 weight: 11
 ---
 
-Then closing shortcodes.
-
-Finally backtop button shortcode.
-
-Make sure to preserve all markdown formatting, code block placeholders, shortcodes.
-
-Now produce final content.
-
 # Hur man hanterar ogiltigt lösenordsexception i Aspose.Tasks
 
 I den här guiden kommer du att lära dig **hur du hanterar ogiltigt lösenordsexception** när du arbetar med Aspose.Tasks för .NET. Undantag är en normal del av utvecklingen, men att hantera dem korrekt håller din applikation stabil och dina användare nöjda. När en projektfil är skyddad med ett lösenord kastar Aspose.Tasks ett `InvalidPasswordException`. Vi går igenom de exakta stegen du behöver för att fånga och hantera denna situation på ett smidigt sätt.

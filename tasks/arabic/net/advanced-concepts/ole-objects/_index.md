@@ -9,12 +9,6 @@ url: /ar/net/advanced-concepts/ole-objects/
 weight: 22
 ---
 
- present; they are placeholders. So we keep them.
-
-Also ensure we keep the blockquote formatting.
-
-Now produce final answer.
-
 # كيفية إزالة كائنات OLE في Aspose.Tasks لـ .NET
 
 ## المقدمة

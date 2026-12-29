@@ -10,10 +10,6 @@ url: /fr/java/task-properties/split-tasks/
 weight: 29
 ---
 
-Also preserve code block placeholders as they are.
-
-Now produce final content.
-
 # Comment diviser les tâches dans Aspose.Tasks
 
 ## Introduction

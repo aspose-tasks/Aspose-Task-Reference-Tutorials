@@ -8,12 +8,6 @@ url: /ja/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-}}
-
-Make sure to keep blank lines as needed.
-
-Now produce final output.
-
 # Aspose.Tasks でプロジェクト開始日を設定し、親子タスクを管理する
 
 ## はじめに

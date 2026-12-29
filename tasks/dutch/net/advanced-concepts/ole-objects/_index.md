@@ -9,18 +9,6 @@ url: /nl/net/advanced-concepts/ole-objects/
 weight: 22
 ---
 
-Last Updated:** 2026-03-16" unchanged.
-
-"**Tested With:** Aspose.Tasks 24.11 for .NET" unchanged.
-
-"**Author:** Aspose" unchanged.
-
-All good.
-
-Make sure to keep markdown formatting exactly.
-
-Now produce final output.
-
 # Hoe OLE-objecten te verwijderen in Aspose.Tasks voor .NET
 
 ## Inleiding

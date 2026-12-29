@@ -9,10 +9,6 @@ url: /es/net/advanced-concepts/ole-objects/
 weight: 22
 ---
 
- placeholders unchanged.
-
-Now produce final content.
-
 # Cómo eliminar objetos OLE en Aspose.Tasks para .NET
 
 ## Introducción

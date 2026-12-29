@@ -8,18 +8,6 @@ url: /zh-hant/net/advanced-features/advanced-and-operation/
 weight: 10
 ---
 
-ose.Tasks for .NET (latest) -> keep.
-
-**Author:** Aspose -> keep.
-
-Close shortcodes.
-
-Then backtop button shortcode.
-
-All good.
-
-Now produce final content with same markdown structure.
-
 # Aspose.Tasks 中的進階 AND 運算
 
 ## 簡介

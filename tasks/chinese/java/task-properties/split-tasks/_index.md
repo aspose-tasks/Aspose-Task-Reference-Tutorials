@@ -8,10 +8,6 @@ url: /zh/java/task-properties/split-tasks/
 weight: 29
 ---
 
-.
-
-Now produce final output.
-
 # 如何在 Aspose.Tasks 中拆分任务
 
 ## Introduction

@@ -10,12 +10,6 @@ url: /tr/java/task-properties/percentage-complete-calculations/
 weight: 25
 ---
 
-Check for any missed items: In "Quick Answers" bullet list we need to keep code formatting unchanged.
-
-Make sure to keep markdown formatting.
-
-Now produce final answer.
-
 # Proje Yönetimi Java: Aspose.Tasks ile Görev Yüzdesi Tamamlamasını Hesaplama
 
 ## Giriş

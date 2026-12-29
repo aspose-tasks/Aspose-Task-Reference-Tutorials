@@ -10,22 +10,6 @@ url: /es/java/task-properties/read-write-general-properties/
 weight: 26
 ---
 
- => "**Probado con:** Aspose.Tasks for Java 24.12"
-
-"**Author:** Aspose" => "**Autor:** Aspose"
-
-Then closing shortcodes.
-
-Make sure to keep all shortcodes exactly.
-
-Now produce final content with all translations.
-
-Check for any missed items: "step-by-step in order - do not skip sections". We kept all.
-
-Make sure to preserve markdown formatting: headings, lists, tables, blockquote, bold.
-
-Now craft final answer.
-
 # Crear Task Aspose Java – Dominando las Propiedades de la Tarea
 
 ## Introducción

@@ -10,16 +10,6 @@ url: /nl/net/advanced-concepts/loading-options/
 weight: 16
 ---
 
- all shortcodes exactly.
-
-Now ensure we didn't miss any markdown formatting. The code block placeholders are fine.
-
-Check bullet list formatting: Use "- " as original.
-
-Check that we kept all links unchanged.
-
-Now produce final output with all translated content.
-
 # Projectbestand importeren – Opties voor laden in Aspose.Tasks
 
 ## Inleiding

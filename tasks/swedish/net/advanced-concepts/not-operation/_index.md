@@ -10,10 +10,6 @@ url: /sv/net/advanced-concepts/not-operation/
 weight: 20
 ---
 
-.
-
-Let's assemble final content.
-
 # filtrera uppgifter utan operation i Aspose.Tasks
 
 ## Introduction

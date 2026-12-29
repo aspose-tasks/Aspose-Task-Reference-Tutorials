@@ -10,16 +10,6 @@ url: /nl/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-.Tasks for Java (latest version) => "**Getest met:** Aspose.Tasks for Java (latest version)"
-
-**Author:** Aspose => "**Auteur:** Aspose"
-
-Then closing shortcodes.
-
-Make sure to keep all shortcodes exactly.
-
-Now produce final content.
-
 # Hoe overuren in taken beheren met Aspose.Tasks
 
 ## Introductie

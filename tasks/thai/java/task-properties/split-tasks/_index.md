@@ -9,20 +9,6 @@ url: /th/java/task-properties/split-tasks/
 weight: 29
 ---
 
- "อัปเดตล่าสุด:"
-
-"Tested With:" => "ทดสอบด้วย:"
-
-"Author:" => "ผู้เขียน:"
-
-Then closing shortcodes.
-
-Make sure to keep markdown formatting: headings, bold, lists, links.
-
-Also keep code block placeholders unchanged.
-
-Now produce final content.
-
 # วิธีแยกงานใน Aspose.Tasks
 
 ## บทนำ

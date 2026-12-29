@@ -9,8 +9,6 @@ url: /pl/java/task-properties/stop-resume-task/
 weight: 30
 ---
 
-Let's craft final answer.
-
 # Jak wznowić zadanie i zatrzymać zadanie w Aspose.Tasks
 
 ## Wprowadzenie

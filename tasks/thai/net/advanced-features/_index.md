@@ -9,23 +9,6 @@ url: /th/net/advanced-features/
 weight: 21
 ---
 
-11 for .NET  
-**Author:** Aspose
-
-Translate labels but keep dates.
-
-**Last Updated:** => "**อัปเดตล่าสุด:**"
-
-**Tested With:** => "**ทดสอบด้วย:**"
-
-**Author:** => "**ผู้เขียน:**"
-
-Now produce final content with all translations, preserving markdown.
-
-Be careful to keep shortcodes unchanged.
-
-Let's craft final answer.
-
 # ตั้งโหมดการคำนวณ – คุณลักษณะขั้นสูงของ Aspose.Tasks
 
 ## Introduction

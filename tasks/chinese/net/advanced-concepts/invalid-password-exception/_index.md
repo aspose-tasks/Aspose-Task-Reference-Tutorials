@@ -8,10 +8,6 @@ url: /zh/net/advanced-concepts/invalid-password-exception/
 weight: 11
 ---
 
-.
-
-Let's craft final answer.
-
 # 如何处理 Aspose.Tasks 中的无效密码异常
 
 在本指南中，您将学习 **如何处理无效密码异常**，当使用 Aspose.Tasks for .NET 时。异常是开发中的常见现象，但正确处理它们可以保持应用程序的稳定并提升用户满意度。当项目文件受密码保护时，Aspose.Tasks 会抛出 `InvalidPasswordException`。我们将逐步演示如何捕获并优雅地处理这种情况。

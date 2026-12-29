@@ -10,20 +10,6 @@ url: /pt/java/task-properties/split-tasks/
 weight: 29
 ---
 
-26" keep same.
-
-"**Tested With:** Aspose.Tasks for Java 24.11" keep.
-
-"**Author:** Aspose" keep.
-
-Then closing shortcodes.
-
-Then backtop button shortcode.
-
-Make sure to keep all markdown formatting.
-
-Now produce final content.
-
 # Como Dividir Tarefas no Aspose.Tasks
 
 ## Introdução

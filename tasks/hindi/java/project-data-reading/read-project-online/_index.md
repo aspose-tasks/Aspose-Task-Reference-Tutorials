@@ -10,12 +10,6 @@ url: /hi/java/project-data-reading/read-project-online/
 weight: 13
 ---
 
- produce final content with translations.
-
-Check that we kept all markdown formatting, code block placeholders unchanged.
-
-Let's assemble.
-
 # aspose tasks java: सहज MS Project Online डेटा पढ़ना
 
 ## परिचय

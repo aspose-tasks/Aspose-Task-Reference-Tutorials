@@ -10,12 +10,6 @@ url: /de/net/advanced-concepts/page-saving-callback/
 weight: 12
 ---
 
-Also need to translate "## Quick Answers" etc.
-
-Now produce final content with all shortcodes and markdown.
-
-Let's craft final answer.
-
 # Implementieren des Page‑Saving‑Callbacks in Aspose.Tasks
 
 ## Einführung

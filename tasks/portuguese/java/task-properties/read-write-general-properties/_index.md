@@ -10,15 +10,6 @@ url: /pt/java/task-properties/read-write-general-properties/
 weight: 26
 ---
 
- "**Testado com:** Aspose.Tasks for Java 24.12"
-"Author:" => "**Autor:** Aspose"
-
-All other shortcodes remain.
-
-Now produce final content with same shortcodes and placeholders.
-
-Let's assemble.
-
 # Criar Tarefa Aspose Java – Dominando Propriedades de Tarefas
 
 ## Introdução

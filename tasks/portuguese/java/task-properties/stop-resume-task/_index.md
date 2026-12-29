@@ -9,10 +9,6 @@ url: /pt/java/task-properties/stop-resume-task/
 weight: 30
 ---
 
- and end.
-
-Let's craft final output.
-
 # Como Retomar Tarefa e Parar Tarefa no Aspose.Tasks
 
 ## Introdução

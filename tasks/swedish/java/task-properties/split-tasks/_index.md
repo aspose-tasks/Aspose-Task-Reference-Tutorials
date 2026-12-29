@@ -9,10 +9,6 @@ url: /sv/java/task-properties/split-tasks/
 weight: 29
 ---
 
- lines.
-
-Let's craft final answer.
-
 # Så delar du upp uppgifter i Aspose.Tasks
 
 ## Introduktion

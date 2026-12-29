@@ -9,16 +9,6 @@ url: /vi/net/advanced-concepts/page-saving-callback/
 weight: 12
 ---
 
--16  
-**Đã kiểm tra với:** Aspose.Tasks 24.12 cho .NET  
-**Tác giả:** Aspose  
-
-Now the closing shortcodes.
-
-Make sure to keep all shortcodes exactly.
-
-Now produce final content.
-
 # Triển khai callback lưu trang trong Aspose.Tasks
 
 ## Giới thiệu

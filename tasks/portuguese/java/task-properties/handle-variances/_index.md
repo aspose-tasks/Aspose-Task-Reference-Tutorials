@@ -10,18 +10,6 @@ url: /pt/java/task-properties/handle-variances/
 weight: 19
 ---
 
-Author:" -> "**Autor:** Aspose". Keep bold formatting.
-
-Make sure to keep markdown.
-
-Now produce final content with all translations.
-
-Check for any missed items: step headings, bullet lists, etc.
-
-Make sure to keep code block placeholders unchanged.
-
-Now produce final answer.
-
 # Definir data de início do projeto e lidar com variações de tarefas Aspose.Tasks
 
 ## Introdução

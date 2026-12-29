@@ -8,16 +8,6 @@ url: /zh/net/advanced-concepts/ole-objects/
 weight: 22
 ---
 
- .NET -> "**测试环境：** Aspose.Tasks 24.11 for .NET"
-
-**Author:** Aspose -> "**作者：** Aspose"
-
-Make sure to keep bold markup.
-
-Now produce final content with all translations, preserving placeholders.
-
-Let's assemble.
-
 # 如何在 Aspose.Tasks for .NET 中移除 OLE 对象
 
 ## 介绍

@@ -11,22 +11,6 @@ url: /es/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-) support saving as MPP; check the release notes for any breaking changes." -> translate.
-
-Then horizontal line "---"
-
-Then "**Last Updated:** 2026-02-23" keep same.
-
-"**Tested With:** Aspose.Tasks for Java 24.11" keep.
-
-"**Author:** Aspose" keep.
-
-Then closing shortcodes.
-
-Make sure to keep all shortcodes exactly.
-
-Now produce final content.
-
 # Establecer la fecha de inicio del proyecto y gestionar tareas padre e hijo en Aspose.Tasks
 
 ## Introducción

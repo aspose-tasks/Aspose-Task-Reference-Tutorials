@@ -10,26 +10,6 @@ url: /de/java/task-properties/split-task-finish-date/
 weight: 28
 ---
 
-ose.Tasks". Keep same heading level.
-
-Similarly subheadings.
-
-Translate paragraphs.
-
-Need to keep code block placeholders unchanged.
-
-Also bullet points.
-
-Let's produce translation.
-
-Be careful with "Aspose.Tasks for Java" keep as is.
-
-Also "API" keep.
-
-Let's translate.
-
-Will produce final markdown.
-
 # Aufteilen des Aufgabenschlussdatums in Aspose.Tasks
 
 ## Einführung

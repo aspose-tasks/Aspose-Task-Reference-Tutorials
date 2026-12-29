@@ -10,26 +10,6 @@ url: /fr/net/advanced-features/
 weight: 21
 ---
 
- calculation mode affect existing assignments?** -> translate.
-
-**Q: Is “set calculation mode” supported in the latest Aspose.Tasks version?** -> translate.
-
-**Q: Where can I find more examples on managing resource availability?** -> translate.
-
-Then last updated etc. Keep dates.
-
-**Last Updated:** 2026-03-16 -> translate label "Dernière mise à jour :".
-
-**Tested With:** Aspose.Tasks 24.11 for .NET -> "Testé avec :".
-
-**Author:** Aspose -> "Auteur :".
-
-Make sure to keep bold formatting.
-
-Now produce final content with all translations.
-
-Let's craft.
-
 # Définir le mode de calcul – Fonctionnalités avancées d'Aspose.Tasks
 
 ## Introduction

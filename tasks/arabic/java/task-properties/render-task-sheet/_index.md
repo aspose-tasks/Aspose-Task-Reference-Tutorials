@@ -9,12 +9,6 @@ url: /ar/java/task-properties/render-task-sheet/
 weight: 27
 ---
 
- not to translate URLs inside markdown links.
-
-Also code block placeholders remain.
-
-Let's produce final content.
-
 # حفظ المشروع كملف PDF – إنشاء ورقة مهام في Aspose.Tasks
 
 ## المقدمة

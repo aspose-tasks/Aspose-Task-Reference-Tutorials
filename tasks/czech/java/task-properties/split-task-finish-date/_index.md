@@ -10,12 +10,6 @@ url: /cs/java/task-properties/split-task-finish-date/
 weight: 28
 ---
 
- backtop button shortcode.
-
-Make sure to keep all shortcodes exactly.
-
-Now produce final content.
-
 # Rozdělení data dokončení úkolu v Aspose.Tasks
 
 ## Úvod

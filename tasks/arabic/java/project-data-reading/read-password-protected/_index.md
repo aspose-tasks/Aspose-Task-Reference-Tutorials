@@ -9,22 +9,6 @@ url: /ar/java/project-data-reading/read-password-protected/
 weight: 14
 ---
 
-" etc.
-
-Proceed.
-
-Also Quick Answers list.
-
-Translate each bullet but keep code formatting.
-
-Tables: translate column headers and content.
-
-FAQs: translate Q and A but keep links.
-
-Make sure to keep URLs unchanged.
-
-Let's craft.
-
 # كيفية قراءة ملفات MPP في Java باستخدام Aspose.Tasks
 
 ## المقدمة

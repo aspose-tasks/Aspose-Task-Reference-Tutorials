@@ -10,16 +10,6 @@ url: /it/java/task-properties/percentage-complete-calculations/
 weight: 25
 ---
 
- Tips" etc.
-
-Let's translate.
-
-Be careful with markdown formatting.
-
-Also note "## Troubleshooting & Tips" - keep & as is.
-
-Now produce final content.
-
 # Project Management Java: Calcolare la Percentuale di Completamento delle Attività con Aspose.Tasks
 
 ## Introduction

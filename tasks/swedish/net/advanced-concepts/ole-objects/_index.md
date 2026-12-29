@@ -9,10 +9,6 @@ url: /sv/net/advanced-concepts/ole-objects/
 weight: 22
 ---
 
- Ensure code block placeholders unchanged.
-
-Let's assemble.
-
 # Hur man tar bort OLE-objekt i Aspose.Tasks för .NET
 
 ## Introduction

@@ -10,16 +10,6 @@ url: /es/java/project-data-reading/read-project-online/
 weight: 13
 ---
 
- "Solución". Keep content translation.
-
-FAQ: translate Q and A but keep Q/A labels? Keep as is but translate question and answer text.
-
-Let's craft.
-
-Also translate "Last Updated", "Tested With", "Author". Keep as Spanish.
-
-Ok produce final.
-
 # aspose tasks java: Lectura sin esfuerzo de datos de MS Project Online
 
 ## Introducción

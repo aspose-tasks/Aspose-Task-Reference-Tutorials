@@ -10,14 +10,6 @@ url: /tr/net/advanced-concepts/nullable-booleans/
 weight: 21
 ---
 
- kept.
-
-Check for italic: *undefined* remains.
-
-Check for code formatting: backticks remain.
-
-Now produce final content.
-
 # Aspose.Tasks'te Nullable Booleans Nasıl Kullanılır
 
 Bu öğreticide, Aspose.Tasks .NET API'si ile çalışırken **nullable** booleans nasıl kullanılacağını göstereceğiz. Nullable booleans size üç olası durum sağlar—`true`, `false` veya *undefined*—ki bu, açıkça belirtilmemiş olabilecek proje‑seviyesi ayarlar için özellikle kullanışlıdır. Nullable boolean değerlerini nasıl oluşturacağınızı, dönüştüreceğinizi ve **set nullable boolean** değerlerini nasıl ayarlayacağınızı göreceksiniz, ve nullable booleans'ı doğru şekilde ele almanın zamanlama uygulamalarınızdaki beklenmeyen davranışları önleyebileceğini öğreneceksiniz.

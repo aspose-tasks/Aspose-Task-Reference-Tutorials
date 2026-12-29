@@ -9,14 +9,6 @@ url: /vi/net/advanced-concepts/ole-objects/
 weight: 22
 ---
 
- unchanged.
-
-Now produce final content.
-
-Be careful to preserve markdown formatting.
-
-Let's craft translation.
-
 # Cách Xóa Các Đối Tượng OLE trong Aspose.Tasks cho .NET
 
 ## Giới thiệu

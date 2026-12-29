@@ -9,10 +9,6 @@ url: /nl/net/advanced-concepts/nullable-booleans/
 weight: 21
 ---
 
- shortcodes unchanged.
-
-Now produce final output with all translated content.
-
 # Hoe nullable booleans te gebruiken in Aspose.Tasks
 
 In deze tutorial laten we **zien hoe je nullable** booleans kunt gebruiken bij het werken met de Aspose.Tasks .NET API. Nullable booleans geven je drie mogelijke toestanden—`true`, `false` of *undefined*—wat vooral handig is voor project‑niveau instellingen die mogelijk niet expliciet zijn gespecificeerd. Je zult zien hoe je nullable boolean‑waarden maakt, converteert en **nullable boolean instellen**, en waarom het correct afhandelen van nullable booleans onverwacht gedrag in je planningsapplicaties kan voorkomen.

@@ -9,30 +9,6 @@ url: /fr/net/advanced-features/advanced-and-operation/
 weight: 10
 ---
 
- etc). Also need to keep URLs unchanged. Also keep technical terms in English. Ensure headings same. Translate text.
-
-We must keep shortcodes at top and bottom unchanged.
-
-Let's produce translation.
-
-Be careful: "Advanced AND Operation in Aspose.Tasks" -> "Opération AND avancée dans Aspose.Tasks". Keep "AND" maybe keep as is.
-
-Translate each paragraph.
-
-Also note bullet points.
-
-Also tables.
-
-Also "FAQ's" maybe "FAQ". Keep.
-
-Let's craft.
-
-Also note "step-by-step" not needed.
-
-Make sure to keep code block placeholders unchanged.
-
-Let's produce final content.
-
 # Opération AND avancée dans Aspose.Tasks
 
 ## Introduction

@@ -10,10 +10,6 @@ url: /de/java/task-properties/render-task-sheet/
 weight: 27
 ---
 
-.
-
-Now produce final content.
-
 # Projekt als PDF speichern – Task Sheet in Aspose.Tasks rendern
 
 ## Einführung

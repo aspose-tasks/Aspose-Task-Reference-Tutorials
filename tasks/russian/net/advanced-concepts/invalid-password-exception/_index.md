@@ -9,14 +9,6 @@ url: /ru/net/advanced-concepts/invalid-password-exception/
 weight: 11
 ---
 
-/. Keep them unchanged.
-
-File paths: `.mpp`, `PasswordProtected.mpp`, `Project(string fileName, string password)`. Keep unchanged.
-
-Technical terms: Aspose.Tasks, .NET, .NET Core, .NET Framework, .NET 5/6, API, SDK, class names, etc.
-
-Now produce final content.
-
 # Как обрабатывать исключение неверного пароля в Aspose.Tasks
 
 В этом руководстве вы узнаете **как обрабатывать исключение неверного пароля** при работе с Aspose.Tasks для .NET. Исключения — обычная часть разработки, но правильная их обработка сохраняет стабильность приложения и удовлетворённость пользователей. Когда файл проекта защищён паролем, Aspose.Tasks генерирует `InvalidPasswordException`. Мы пройдём по точным шагам, которые позволяют перехватить и корректно обработать эту ситуацию.

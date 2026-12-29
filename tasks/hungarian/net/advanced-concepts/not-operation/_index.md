@@ -10,10 +10,6 @@ url: /hu/net/advanced-concepts/not-operation/
 weight: 20
 ---
 
-Make sure to keep placeholders {{CODE_BLOCK_X}} unchanged.
-
-Now produce final content.
-
 # feladatok szűrése NOT művelettel az Aspose.Tasks-ben
 
 ## Bevezetés

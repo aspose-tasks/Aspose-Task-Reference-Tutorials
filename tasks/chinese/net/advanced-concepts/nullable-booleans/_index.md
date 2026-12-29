@@ -8,18 +8,6 @@ url: /zh/net/advanced-concepts/nullable-booleans/
 weight: 21
 ---
 
- Aspose" => "**作者:** Aspose"
-
-Then closing shortcodes.
-
-Then backtop button shortcode.
-
-Make sure to keep all shortcodes unchanged.
-
-Now produce final content with translations.
-
-Let's construct.
-
 # 如何在 Aspose.Tasks 中使用可空布尔
 
 在本教程中，我们将展示 **如何使用可空** 布尔值来操作 Aspose.Tasks .NET API。可空布尔提供了三种可能的状态——`true`、`false` 或 *未定义*——这在可能未显式指定的项目级设置中尤为方便。您将看到如何创建、转换以及 **设置可空布尔** 值，并了解正确处理可空布尔如何防止调度应用程序中出现意外行为。

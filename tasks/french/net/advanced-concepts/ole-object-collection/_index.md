@@ -10,16 +10,6 @@ url: /fr/net/advanced-concepts/ole-object-collection/
 weight: 23
 ---
 
-ière mise à jour", "Testé avec", "Auteur". Keep bold.
-
-Then closing shortcodes.
-
-Ok produce final content.
-
-Need to ensure no extra spaces that break formatting.
-
-Let's craft final answer.
-
 # Extraire les fichiers intégrés des objets OLE dans Aspose.Tasks
 
 ## Introduction

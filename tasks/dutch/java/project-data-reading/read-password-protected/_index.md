@@ -10,10 +10,6 @@ url: /nl/java/project-data-reading/read-password-protected/
 weight: 14
 ---
 
- them.
-
-Now produce final content.
-
 # Hoe MPP-bestanden lezen in Java met Aspose.Tasks
 
 ## Introductie

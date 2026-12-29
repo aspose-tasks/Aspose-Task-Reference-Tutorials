@@ -10,10 +10,6 @@ url: /sv/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-All good.
-
-Now produce final content.
-
 # Ange projektets startdatum och hantera föräldra‑ och underuppgifter i Aspose.Tasks
 
 ## Introduktion

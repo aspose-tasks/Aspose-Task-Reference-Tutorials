@@ -10,20 +10,6 @@ url: /id/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
--03-14"
-
-**Tested With:** Aspose.Tasks 24.12 for .NET => "**Diuji Dengan:** Aspose.Tasks 24.12 untuk .NET"
-
-**Author:** Aspose => "**Penulis:** Aspose"
-
-Then closing shortcodes.
-
-Now produce final content with all translations.
-
-Make sure to keep shortcodes unchanged.
-
-Let's assemble.
-
 # Pengaturan Database Microsoft Project di Aspose.Tasks
 
 ## Pendahuluan

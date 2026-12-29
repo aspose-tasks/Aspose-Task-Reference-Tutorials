@@ -11,14 +11,6 @@ url: /pt/java/task-properties/split-task-finish-date/
 weight: 28
 ---
 
- The "step-by-step in order" rule satisfied.
-
-Make sure to keep markdown formatting: headings, lists, bold, italics.
-
-Also note "For Portuguese, ensure proper RTL formatting if needed" - not needed.
-
-Now produce final answer.
-
 # Dividir Data de Conclusão da Tarefa no Aspose.Tasks
 
 ## Introdução

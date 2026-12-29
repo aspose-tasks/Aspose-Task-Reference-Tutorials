@@ -9,14 +9,6 @@ url: /ru/net/advanced-concepts/ole-objects/
 weight: 22
 ---
 
- for .NET"
-
-"**Author:** Aspose" -> "**Автор:** Aspose"
-
-Make sure markdown formatting preserved.
-
-Now produce final content.
-
 # Как удалить OLE‑объекты в Aspose.Tasks для .NET
 
 ## Введение

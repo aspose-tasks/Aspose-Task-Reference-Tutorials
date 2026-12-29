@@ -10,10 +10,6 @@ url: /tr/net/advanced-concepts/ole-objects/
 weight: 22
 ---
 
- separators.
-
-Let's produce final content.
-
 # Aspose.Tasks for .NET'te OLE Nesnelerini Nasıl Kaldırılır
 
 ## Giriş

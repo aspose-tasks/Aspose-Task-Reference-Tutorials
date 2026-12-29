@@ -9,12 +9,6 @@ url: /zh/net/advanced-concepts/loading-options/
 weight: 16
 ---
 
-".
-
-Now ensure we keep markdown formatting and shortcodes.
-
-Let's produce final content.
-
 # 导入项目文件 – Aspose.Tasks 中的加载选项
 
 ## 介绍

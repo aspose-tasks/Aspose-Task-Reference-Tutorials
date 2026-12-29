@@ -10,14 +10,6 @@ url: /vi/net/advanced-concepts/not-operation/
 weight: 20
 ---
 
-}}
-
-All good.
-
-Now produce final content with translations. Ensure markdown formatting preserved.
-
-Let's craft final answer.
-
 # lọc tác vụ không hoạt động trong Aspose.Tasks
 
 ## Giới thiệu

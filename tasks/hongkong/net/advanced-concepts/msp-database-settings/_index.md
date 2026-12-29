@@ -8,28 +8,6 @@ url: /zh-hant/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
-**Author:** Aspose  
-
-Translate labels.
-
-"**最後更新：** 2026-03-14  
-**測試環境：** Aspose.Tasks 24.12 for .NET  
-**作者：** Aspose"
-
-Then closing shortcodes.
-
-We must keep the shortcodes exactly as they are.
-
-Now produce final content with translations, preserving everything.
-
-Check for any missed items: The initial three shortcodes, then content, then closing shortcodes, then backtop button shortcode, then final.
-
-Make sure to keep code block placeholders unchanged.
-
-Also ensure markdown formatting preserved.
-
-Proceed to final answer.
-
 # Aspose.Tasks 中的 Microsoft Project 資料庫設定
 
 ## 介紹

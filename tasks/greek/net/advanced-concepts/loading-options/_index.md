@@ -10,12 +10,6 @@ url: /el/net/advanced-concepts/loading-options/
 weight: 16
 ---
 
-.
-
-Make sure we keep markdown formatting: headings, bold, lists, code block placeholders.
-
-Now produce final content.
-
 # Εισαγωγή Αρχείου Έργου – Επιλογές Φόρτωσης στο Aspose.Tasks
 
 ## Εισαγωγή

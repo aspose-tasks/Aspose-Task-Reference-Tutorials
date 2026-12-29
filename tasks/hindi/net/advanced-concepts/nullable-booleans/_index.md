@@ -9,16 +9,6 @@ url: /hi/net/advanced-concepts/nullable-booleans/
 weight: 21
 ---
 
-:" => "लेखक:"
-
-Now ensure we keep code block placeholders unchanged.
-
-Also keep markdown formatting.
-
-Now produce final content with shortcodes at top and bottom unchanged.
-
-Let's construct final output.
-
 # Aspose.Tasks में Nullable Booleans का उपयोग कैसे करें
 
 इस ट्यूटोरियल में हम **nullable** booleans को Aspose.Tasks .NET API के साथ काम करते समय कैसे उपयोग करें, दिखाएंगे। Nullable booleans आपको तीन संभावित स्थितियाँ देती हैं—`true`, `false`, या *undefined*—जो विशेष रूप से उन प्रोजेक्ट‑लेवल सेटिंग्स के लिए उपयोगी है जो स्पष्ट रूप से निर्दिष्ट नहीं की गई हों। आप देखेंगे कि nullable boolean मान कैसे बनाते हैं, बदलते हैं, और **set nullable boolean** मान कैसे सेट करते हैं, तथा nullable booleans को सही ढंग से संभालना आपके शेड्यूलिंग एप्लिकेशन में अप्रत्याशित व्यवहार को कैसे रोक सकता है।

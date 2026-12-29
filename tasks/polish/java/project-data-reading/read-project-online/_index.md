@@ -10,12 +10,6 @@ url: /pl/java/project-data-reading/read-project-online/
 weight: 13
 ---
 
- closing shortcodes.
-
-Now produce final content with all shortcodes and placeholders.
-
-Let's assemble.
-
 # aspose tasks java: Bezproblemowe odczytywanie danych MS Project Online
 
 ## Wprowadzenie

@@ -10,12 +10,6 @@ url: /fr/java/task-properties/percentage-complete-calculations/
 weight: 25
 ---
 
-top-button >}}
-
-Make sure to preserve all.
-
-Now produce final content.
-
 # Gestion de projet Java : Calculer le pourcentage d'achèvement des tâches avec Aspose.Tasks
 
 ## Introduction

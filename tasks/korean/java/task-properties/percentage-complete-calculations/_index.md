@@ -9,10 +9,6 @@ url: /ko/java/task-properties/percentage-complete-calculations/
 weight: 25
 ---
 
- all shortcodes unchanged.
-
-Now produce final content.
-
 # 프로젝트 관리 Java: Aspose.Tasks를 사용한 작업 완료 비율 계산
 
 ## 소개

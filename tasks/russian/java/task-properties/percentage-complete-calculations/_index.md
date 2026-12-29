@@ -10,20 +10,6 @@ url: /ru/java/task-properties/percentage-complete-calculations/
 weight: 25
 ---
 
- must keep them unchanged.
-
-Also need to translate bullet points, but keep code names like `Tsk.PERCENT_COMPLETE` unchanged.
-
-Also translate "Quick Answers" etc.
-
-Let's produce.
-
-Check for any URLs: they must stay unchanged.
-
-Also keep markdown links format.
-
-Let's write.
-
 # Управление проектами Java: вычисление процента завершения задачи с Aspose.Tasks
 
 ## Введение

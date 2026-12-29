@@ -9,14 +9,6 @@ url: /vi/java/task-properties/percentage-complete-calculations/
 weight: 25
 ---
 
-}}
-
-All good.
-
-Make sure to keep markdown formatting.
-
-Now produce final output.
-
 # Quản Lý Dự Án Java: Tính Phần Trăm Hoàn Thành Nhiệm Vụ với Aspose.Tasks
 
 ## Giới thiệu

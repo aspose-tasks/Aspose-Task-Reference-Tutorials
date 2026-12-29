@@ -9,14 +9,6 @@ url: /ar/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
- translate Q and A.
-
-At bottom, "Last Updated:", "Tested With:", "Author:" translate.
-
-Make sure not to translate URLs.
-
-Now produce final content.
-
 # تعيين تاريخ بدء المشروع وإدارة المهام الأصلية والفرعية في Aspose.Tasks
 
 ## المقدمة

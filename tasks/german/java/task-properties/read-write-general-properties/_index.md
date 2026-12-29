@@ -10,20 +10,6 @@ url: /de/java/task-properties/read-write-general-properties/
 weight: 26
 ---
 
- section by section.
-
-Will keep code block placeholders as is.
-
-Translate bullet points.
-
-Table: translate headers and content.
-
-FAQs: translate Q and A.
-
-Make sure not to translate URLs.
-
-Let's craft.
-
 # Aufgabe erstellen Aspose Java – Beherrschung von Aufgabeneigenschaften
 
 ## Einführung

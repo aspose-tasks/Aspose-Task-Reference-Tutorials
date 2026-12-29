@@ -10,18 +10,6 @@ url: /es/java/task-properties/split-tasks/
 weight: 29
 ---
 
-?"
-
-Link text translate.
-
-Then the bottom metadata lines: "Last Updated:" "Tested With:" "Author:" translate.
-
-Now produce final content.
-
-Make sure to keep code block placeholders exactly as they are.
-
-Let's craft final answer.
-
 # Cómo dividir tareas en Aspose.Tasks
 
 ## Introducción

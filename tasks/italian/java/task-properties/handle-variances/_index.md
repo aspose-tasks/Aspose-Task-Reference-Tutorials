@@ -11,28 +11,6 @@ url: /it/java/task-properties/handle-variances/
 weight: 19
 ---
 
- unchanged.
-
-Then heading "# Set project start date & handle task variances Aspose.Tasks" translate? Should translate the text but keep heading. So "# Imposta la data di inizio del progetto e gestisci le variazioni delle attività Aspose.Tasks". Keep same heading level.
-
-Similarly other headings.
-
-Paragraphs translate.
-
-Quick Answers list: translate questions and answers but keep code snippets unchanged.
-
-Need to keep markdown formatting.
-
-Also note "step-by-step in order". We'll translate.
-
-Let's produce final content.
-
-Be careful with bullet points, keep markdown.
-
-Also keep code block placeholders unchanged.
-
-Let's craft translation.
-
 # Imposta la data di inizio del progetto e gestisci le variazioni delle attività Aspose.Tasks
 
 ## Introduzione

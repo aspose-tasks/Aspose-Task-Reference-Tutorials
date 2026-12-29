@@ -10,10 +10,6 @@ url: /tr/java/task-properties/handle-variances/
 weight: 19
 ---
 
- maybe keep as is. In translation we kept it as bold English inside Turkish sentences. That's okay.
-
-Now produce final output.
-
 # Proje başlangıç tarihini ayarlama ve görev varyanslarını yönetme Aspose.Tasks
 
 ## Giriş

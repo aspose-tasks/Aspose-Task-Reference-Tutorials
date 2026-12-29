@@ -9,12 +9,6 @@ url: /sv/net/advanced-concepts/ole-object-collection/
 weight: 23
 ---
 
-.
-
-Be careful to preserve markdown formatting exactly, including code block placeholders.
-
-Let's craft final output.
-
 # Extrahera inbäddade filer från OLE-objekt i Aspose.Tasks
 
 ## Introduktion

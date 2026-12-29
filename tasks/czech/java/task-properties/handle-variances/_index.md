@@ -10,14 +10,6 @@ url: /cs/java/task-properties/handle-variances/
 weight: 19
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Tasks latest Java release  
-**Author:** Aspose
-
-We must keep markdown formatting, shortcodes, links unchanged.
-
-Now produce final content.
-
 # Nastavení počátečního data projektu a zpracování odchylek úkolů Aspose.Tasks
 
 ## Úvod

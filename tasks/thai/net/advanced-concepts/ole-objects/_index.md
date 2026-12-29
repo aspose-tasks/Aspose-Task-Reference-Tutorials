@@ -9,14 +9,6 @@ url: /th/net/advanced-concepts/ole-objects/
 weight: 22
 ---
 
- Keep them.
-
-Check that we didn't translate URLs.
-
-Check that we kept markdown formatting.
-
-Now produce final answer.
-
 # วิธีการลบวัตถุ OLE ใน Aspose.Tasks สำหรับ .NET
 
 ## Introduction

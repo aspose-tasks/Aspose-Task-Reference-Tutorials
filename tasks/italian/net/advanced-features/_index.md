@@ -10,13 +10,6 @@ url: /it/net/advanced-features/
 weight: 21
 ---
 
-ed With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
-
-Translate labels maybe keep English? Should translate "Last Updated", "Tested With", "Author". Probably translate to Italian: "Ultimo aggiornamento", "Testato con", "Autore". Keep dates unchanged.
-
-Let's produce final content.
-
 # Imposta Modalità di Calcolo – Funzionalità Avanzate di Aspose.Tasks
 
 ## Introduzione

@@ -8,16 +8,6 @@ url: /pl/java/vba-integration/work-with-vba/
 weight: 10
 ---
 
-.
-
-Now produce final content with translations.
-
-Check for any leftover English: "how to read vba" we translated to "jak odczytać vba". Ensure bold formatting matches.
-
-Also ensure we didn't translate code block placeholders.
-
-Now produce final answer.
-
 # Jak odczytać VBA przy użyciu Aspose.Tasks dla Javy
 
 ## Wprowadzenie

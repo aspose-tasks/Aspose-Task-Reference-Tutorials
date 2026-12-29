@@ -10,10 +10,6 @@ url: /tr/net/advanced-features/
 weight: 21
 ---
 
-Now produce final content with same markdown.
-
-Let's assemble.
-
 # Hesaplama Modunu Ayarlama – Aspose.Tasks Gelişmiş Özellikler
 
 ## Giriş

@@ -9,36 +9,6 @@ url: /ar/net/advanced-concepts/loading-options/
 weight: 16
 ---
 
- each step heading.
-
-Step 1: Load a Password‑Protected Project
-
-Translate.
-
-Then placeholder.
-
-Similarly others.
-
-Now "By following these steps you can precisely **import project file** data, tailor the loading process to your needs, and keep your application robust." translate.
-
-Now "Common Issues & Tips" heading.
-
-List items translate.
-
-Now "Frequently Asked Questions" heading.
-
-Each Q/A translate, keep bold Q: etc. Keep code formatting.
-
-Translate link texts.
-
-Now "Last Updated:" etc. Keep dates.
-
-Now shortcodes closing.
-
-Now final backtop button shortcode.
-
-Let's produce final content.
-
 # استيراد ملف المشروع – خيارات التحميل في Aspose.Tasks
 
 ## المقدمة

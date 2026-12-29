@@ -10,20 +10,6 @@ url: /ru/net/advanced-features/
 weight: 21
 ---
 
-:** Aspose.Tasks 24.11 for .NET
-
-**Author:** Aspose
-
-Translate labels? The labels are part of text. Should translate "Last Updated:", "Tested With:", "Author:" maybe keep English? Probably translate to Russian: "Последнее обновление:", "Проверено с:", "Автор:".
-
-But ensure not to translate dates or version numbers.
-
-Let's produce final content.
-
-Be careful to keep markdown formatting exactly.
-
-Now produce final answer.
-
 # Установить режим расчёта – Расширенные возможности Aspose.Tasks
 
 ## Введение

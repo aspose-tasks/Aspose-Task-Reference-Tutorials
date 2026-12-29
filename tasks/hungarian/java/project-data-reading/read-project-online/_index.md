@@ -10,26 +10,6 @@ url: /hu/java/project-data-reading/read-project-online/
 weight: 13
 ---
 
-18  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-Translate labels.
-
-**Last Updated:** -> **Utolsó frissítés:** etc.
-
-**Tested With:** -> **Tesztelve:** etc.
-
-**Author:** -> **Szerző:** etc.
-
-Then closing shortcodes.
-
-Also backtop button shortcode unchanged.
-
-Now produce final content with same markdown.
-
-Let's craft final answer.
-
 # aspose tasks java: Gondtalan MS Project Online adatok olvasása
 
 ## Bevezetés

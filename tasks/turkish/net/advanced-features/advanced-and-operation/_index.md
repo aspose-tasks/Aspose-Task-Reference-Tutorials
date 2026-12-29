@@ -9,12 +9,6 @@ url: /tr/net/advanced-features/advanced-and-operation/
 weight: 10
 ---
 
-top-button >}}
-
-Make sure to keep all formatting.
-
-Now produce final content.
-
 # Aspose.Tasks'te Gelişmiş AND İşlemi
 
 ## Giriş

@@ -10,12 +10,6 @@ url: /pt/net/advanced-concepts/nullable-booleans/
 weight: 21
 ---
 
- backtop button shortcode after main container closing. Keep as is.
-
-Make sure to keep all markdown formatting, code block placeholders.
-
-Now produce final content.
-
 # Como usar Booleanos anuláveis no Aspose.Tasks
 
 Neste tutorial, mostraremos **como usar booleanos anuláveis** ao trabalhar com a API .NET do Aspose.Tasks. Booleanos anuláveis oferecem três estados possíveis—`true`, `false` ou *undefined*—o que é especialmente útil para configurações de nível de projeto que podem não estar explicitamente especificadas. Você verá como criar, converter e **definir valores booleanos anuláveis**, e por que lidar corretamente com booleanos anuláveis pode evitar comportamentos inesperados em suas aplicações de agendamento.

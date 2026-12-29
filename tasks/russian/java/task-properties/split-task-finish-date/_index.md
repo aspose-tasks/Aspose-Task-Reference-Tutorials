@@ -10,10 +10,6 @@ url: /ru/java/task-properties/split-task-finish-date/
 weight: 28
 ---
 
- exactly.
-
-Now produce final content.
-
 # Разделение даты завершения задачи в Aspose.Tasks
 
 ## Введение

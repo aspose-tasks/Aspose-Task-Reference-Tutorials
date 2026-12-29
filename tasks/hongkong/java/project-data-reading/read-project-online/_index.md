@@ -9,14 +9,6 @@ url: /zh-hant/java/project-data-reading/read-project-online/
 weight: 13
 ---
 
-取 MS Project Online 資料". Keep as is.
-
-Proceed.
-
-Make sure bullet points and table content translated.
-
-Let's craft.
-
 # aspose tasks java：輕鬆讀取 MS Project Online 資料
 
 ## 介紹

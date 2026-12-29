@@ -9,12 +9,6 @@ url: /cs/java/task-properties/split-tasks/
 weight: 29
 ---
 
- close.
-
-We must keep them unchanged.
-
-Now produce final content.
-
 # Jak rozdělit úkoly v Aspose.Tasks
 
 ## Úvod

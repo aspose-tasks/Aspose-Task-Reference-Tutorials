@@ -8,10 +8,6 @@ url: /sv/java/vba-integration/work-with-vba/
 weight: 10
 ---
 
- links: we changed link texts accordingly.
-
-Now produce final answer.
-
 # Hur man läser VBA med Aspose.Tasks för Java
 
 ## Introduktion

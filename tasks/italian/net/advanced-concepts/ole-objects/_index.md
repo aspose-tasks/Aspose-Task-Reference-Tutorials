@@ -9,14 +9,6 @@ url: /it/net/advanced-concepts/ole-objects/
 weight: 22
 ---
 
-Tested With:** Aspose.Tasks 24.11 for .NET -> "Testato con:".
-
-**Author:** Aspose -> "Autore:".
-
-Make sure to keep bold formatting.
-
-Now produce final content.
-
 # Come rimuovere gli oggetti OLE in Aspose.Tasks per .NET
 
 ## Introduzione

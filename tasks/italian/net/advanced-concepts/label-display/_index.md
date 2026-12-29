@@ -10,10 +10,6 @@ url: /it/net/advanced-concepts/label-display/
 weight: 14
 ---
 
-.
-
-Let's craft final output.
-
 # Come impostare la visualizzazione delle etichette in Aspose.Tasks per .NET
 
 ## Introduzione

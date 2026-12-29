@@ -10,17 +10,6 @@ url: /el/net/advanced-features/
 weight: 21
 ---
 
-.11 for .NET  
-**Author:** Aspose
-
-These lines keep dates unchanged.
-
-Now ensure we preserve all shortcodes and markdown formatting.
-
-We need to ensure we didn't miss any code blocks. There are none besides inline code.
-
-Now produce final content.
-
 # Ορισμός Λειτουργίας Υπολογισμού – Προηγμένες Λειτουργίες Aspose.Tasks
 
 ## Εισαγωγή

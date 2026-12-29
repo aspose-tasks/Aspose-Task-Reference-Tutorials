@@ -9,24 +9,6 @@ url: /cs/net/advanced-concepts/monthly-recurrence-patterns/
 weight: 18
 ---
 
-NET" keep.
-
-"**Author:** Aspose" keep.
-
-Then closing shortcodes.
-
-Finally backtop button shortcode.
-
-Make sure to preserve all shortcodes exactly.
-
-Now produce final content.
-
-Check for any missed text: after "## Introduction" paragraph we need translation of "In the next sections you’ll see how to set up the project, define the recurrence parameters, and finally save the updated file—all with clear explanations and practical tips."
-
-Translate: "V následujících sekcích uvidíte, jak nastavit projekt, definovat parametry opakování a nakonec uložit aktualizovaný soubor – vše s jasnými vysvětleními a praktickými tipy."
-
-Now produce final markdown.
-
 # Vytvoření měsíčního opakujícího se úkolu pomocí Aspose.Tasks
 
 ## Úvod

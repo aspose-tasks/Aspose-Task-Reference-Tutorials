@@ -9,10 +9,6 @@ url: /th/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-.
-
-Let's assemble final content.
-
 # วิธีจัดการเวลาทำงานล่วงเวลาในงานด้วย Aspose.Tasks
 
 ## บทนำ

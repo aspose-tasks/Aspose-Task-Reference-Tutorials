@@ -9,18 +9,6 @@ url: /th/net/advanced-concepts/loading-options/
 weight: 16
 ---
 
- Import Project File – Options for Loading in Aspose.Tasks" becomes "# นำเข้าไฟล์โครงการ – ตัวเลือกการโหลดใน Aspose.Tasks". Keep dash.
-
-Similarly others.
-
-Make sure to keep code block placeholders unchanged.
-
-Translate bullet points.
-
-Be careful not to translate URLs, code names, etc.
-
-Let's produce final content.
-
 # นำเข้าไฟล์โครงการ – ตัวเลือกการโหลดใน Aspose.Tasks
 
 ## บทนำ

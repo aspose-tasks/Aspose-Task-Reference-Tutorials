@@ -8,10 +8,6 @@ url: /zh/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-.
-
-Let's construct final answer.
-
 # 设置项目开始日期并管理 Aspose.Tasks 中的父子任务
 
 ## 介绍

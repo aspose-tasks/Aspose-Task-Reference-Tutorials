@@ -9,10 +9,6 @@ url: /vi/net/advanced-concepts/loading-options/
 weight: 16
 ---
 
-Make sure to keep markdown formatting.
-
-Now produce final output.
-
 # Nhập Tệp Dự Án – Các Tùy Chọn Tải Trong Aspose.Tasks
 
 ## Introduction

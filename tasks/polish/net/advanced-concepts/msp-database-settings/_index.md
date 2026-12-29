@@ -9,34 +9,6 @@ url: /pl/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
- Project Data => "Krok 3: Załaduj dane projektu"
-
-- Step 4: Save Project Data => "Krok 4: Zapisz dane projektu"
-
-- After running the code... => translation.
-
-- Conclusion => "Podsumowanie"
-
-- Frequently Asked Questions => "Najczęściej zadawane pytania"
-
-- Q1 etc.
-
-- Last Updated => "Ostatnia aktualizacja"
-
-- Tested With => "Testowano z"
-
-- Author => "Autor"
-
-- Backtop button shortcode unchanged.
-
-Make sure to keep markdown formatting.
-
-Also note: "Pro tip:" inside blockquote. Keep blockquote.
-
-Also note: "Q:" and "A:" lines. Keep.
-
-Let's craft final output.
-
 # Ustawienia bazy danych Microsoft Project w Aspose.Tasks
 
 ## Wprowadzenie

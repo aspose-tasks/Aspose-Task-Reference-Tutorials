@@ -9,18 +9,6 @@ url: /pl/java/project-data-reading/read-password-protected/
 weight: 14
 ---
 
-.Tasks for Java 24.12"
-
-"**Author:** Aspose" translate: "**Autor:** Aspose"
-
-Then closing shortcodes unchanged.
-
-Finally backtop button shortcode unchanged.
-
-Make sure to keep all markdown formatting.
-
-Now produce final content.
-
 # Jak odczytać pliki MPP w Javie przy użyciu Aspose.Tasks
 
 ## Wprowadzenie

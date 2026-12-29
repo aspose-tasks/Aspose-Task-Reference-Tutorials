@@ -8,12 +8,6 @@ url: /zh/net/advanced-concepts/ole-object-collection/
 weight: 23
 ---
 
- code block placeholders, variable names.
-
-Make sure to keep markdown formatting.
-
-Proceed.
-
 # 从 Aspose.Tasks 中的 OLE 对象提取嵌入文件
 
 ## 介绍

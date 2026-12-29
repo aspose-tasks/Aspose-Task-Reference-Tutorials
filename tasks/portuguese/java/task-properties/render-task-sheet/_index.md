@@ -11,18 +11,6 @@ url: /pt/java/task-properties/render-task-sheet/
 weight: 27
 ---
 
- Java 24.11" keep.
-
-"**Author:** Aspose" keep.
-
-Then closing shortcodes.
-
-Then backtop button shortcode.
-
-Make sure to keep all shortcodes exactly.
-
-Now produce final content.
-
 # Salvar Projeto como PDF – Renderizar Folha de Tarefas no Aspose.Tasks
 
 ## Introdução

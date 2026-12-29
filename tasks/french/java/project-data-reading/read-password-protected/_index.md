@@ -10,28 +10,6 @@ url: /fr/java/project-data-reading/read-password-protected/
 weight: 14
 ---
 
- keep **Aspose Tasks tutorial Java**, **how to read mpp**, etc. Keep technical terms.
-
-Proceed.
-
-Quick Answers list items translate.
-
-"Can Aspose.Tasks read password‑protected .mpp files?" => "Aspose.Tasks peut‑il lire les fichiers .mpp protégés par mot de passe ?" etc.
-
-Make sure to keep bold formatting.
-
-Next sections.
-
-Tables: translate column headers and content.
-
-Make sure not to translate code block placeholders.
-
-Proceed.
-
-At end, "Last Updated:" keep date.
-
-Ok produce final.
-
 # Comment lire les fichiers MPP en Java avec Aspose.Tasks
 
 ## Introduction

@@ -10,26 +10,6 @@ url: /tr/java/task-properties/manage-durations/
 weight: 20
 ---
 
-am ne olur?**"
-
-Answer translate.
-
-Then horizontal line.
-
-**Last Updated:** 2026-02-20 => keep same.
-
-**Tested With:** Aspose.Tasks for Java (latest) => keep.
-
-**Author:** Aspose => keep.
-
-Then closing shortcodes.
-
-Finally backtop button shortcode.
-
-Make sure to keep all shortcodes exactly.
-
-Now produce final content.
-
 # Görev Ekleyin Projeye ve Süreleri Aspose.Tasks ile Yönetin
 
 ## Giriş

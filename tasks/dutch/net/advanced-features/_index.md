@@ -10,16 +10,6 @@ url: /nl/net/advanced-features/
 weight: 21
 ---
 
-24.11 for .NET
-
-**Author:** Aspose
-
-Translate labels maybe keep English? Should translate "Last Updated", "Tested With", "Author". Probably translate to Dutch: "Laatst bijgewerkt:", "Getest met:", "Auteur:". Keep dates unchanged.
-
-Now ensure all markdown formatting preserved.
-
-Now produce final content.
-
 # Instelling Berekeningsmodus – Aspose.Tasks Geavanceerde Functies
 
 ## Introductie

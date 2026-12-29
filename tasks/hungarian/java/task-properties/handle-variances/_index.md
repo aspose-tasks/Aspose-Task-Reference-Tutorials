@@ -10,14 +10,6 @@ url: /hu/java/task-properties/handle-variances/
 weight: 19
 ---
 
- we didn't miss any markdown formatting.
-
-Check code block placeholders: they are not fenced code blocks, but placeholders. The instruction says preserve code blocks. There are none actual code fences, only placeholders. So fine.
-
-Now produce final content with all translations.
-
-Let's assemble.
-
 # Projekt kezdési dátum beállítása és feladateltérések kezelése Aspose.Tasks
 
 ## Bevezetés

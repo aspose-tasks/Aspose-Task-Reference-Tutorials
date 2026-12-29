@@ -10,10 +10,6 @@ url: /tr/net/advanced-concepts/page-saving-callback/
 weight: 12
 ---
 
-quote > **Pro tip:** translation.
-
-Now produce final content.
-
 # Aspose.Tasks'te Sayfa Kaydetme Geri Çağrısını Uygulama
 
 ## Giriş

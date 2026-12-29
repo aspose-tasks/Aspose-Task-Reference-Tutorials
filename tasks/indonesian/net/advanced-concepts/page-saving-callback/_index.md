@@ -9,16 +9,6 @@ url: /id/net/advanced-concepts/page-saving-callback/
 weight: 12
 ---
 
-**Tested With:** Aspose.Tasks 24.12 for .NET -> "**Diuji dengan:** Aspose.Tasks 24.12 untuk .NET"
-
-**Author:** Aspose -> "**Penulis:** Aspose"
-
-Now ensure shortcodes remain.
-
-Now produce final content with same structure.
-
-Let's assemble.
-
 # Menerapkan callback penyimpanan halaman di Aspose.Tasks
 
 ## Pendahuluan

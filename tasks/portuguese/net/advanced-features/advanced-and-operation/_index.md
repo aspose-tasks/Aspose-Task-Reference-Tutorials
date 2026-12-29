@@ -9,18 +9,6 @@ url: /pt/net/advanced-features/advanced-and-operation/
 weight: 10
 ---
 
- (última versão)"
-
-**Author:** Aspose -> "**Autor:** Aspose"
-
-Then closing shortcodes.
-
-Also there is a backtop button shortcode after main container. Keep.
-
-Now produce final content with all translations, preserving placeholders.
-
-Let's construct final output.
-
 # Operação AND Avançada no Aspose.Tasks
 
 ## Introdução

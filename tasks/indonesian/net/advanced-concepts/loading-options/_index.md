@@ -10,16 +10,6 @@ url: /id/net/advanced-concepts/loading-options/
 weight: 16
 ---
 
- content with same markdown.
-
-Let's craft translation.
-
-Note: Keep code block placeholders unchanged.
-
-Also keep shortcodes at top and bottom unchanged.
-
-Proceed.
-
 # Impor File Proyek – Opsi untuk Memuat di Aspose.Tasks
 
 ## Pendahuluan

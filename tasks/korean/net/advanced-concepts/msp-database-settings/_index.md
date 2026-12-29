@@ -9,12 +9,6 @@ url: /ko/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
- placeholders, variable names.
-
-Make sure bold formatting preserved.
-
-Let's craft final answer.
-
 # Microsoft Project 데이터베이스에 대한 Aspose.Tasks 설정
 
 ## 소개

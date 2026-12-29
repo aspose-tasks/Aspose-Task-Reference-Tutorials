@@ -8,16 +8,6 @@ url: /zh/java/task-properties/percentage-complete-calculations/
 weight: 25
 ---
 
- if needed - Chinese is LTR, fine.
-
-Now produce final content with translations.
-
-Check that we didn't translate any URLs, file paths, variable names, code block placeholders.
-
-All good.
-
-Now output only translated content.
-
 # 项目管理 Java：使用 Aspose.Tasks 计算任务完成百分比
 
 ## 介绍

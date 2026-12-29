@@ -9,20 +9,6 @@ url: /sv/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
-1 etc.
-
-- "Last Updated:" => "Senast uppdaterad:"
-
-- "Tested With:" => "Testad med:"
-
-- "Author:" => "Författare:"
-
-Make sure to keep code block placeholders unchanged.
-
-Also keep markdown links unchanged.
-
-Let's produce final content.
-
 # Inställningar för Microsoft Project-databas i Aspose.Tasks
 
 ## Introduktion

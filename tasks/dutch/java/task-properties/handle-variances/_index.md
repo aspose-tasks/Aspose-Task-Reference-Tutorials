@@ -10,10 +10,6 @@ url: /nl/java/task-properties/handle-variances/
 weight: 19
 ---
 
-Make sure to keep code block placeholders unchanged.
-
-Now produce final answer.
-
 # Project startdatum instellen & taakvariaties behandelen Aspose.Tasks
 
 ## Introductie

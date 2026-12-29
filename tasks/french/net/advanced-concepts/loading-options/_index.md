@@ -10,18 +10,6 @@ url: /fr/net/advanced-concepts/loading-options/
 weight: 16
 ---
 
- headings same.
-
-We need to translate content, including bullet points, sentences. Keep code block placeholders as is.
-
-Let's produce French translation.
-
-Check for any RTL note: French is LTR, ignore.
-
-Make sure to keep shortcodes at top and bottom unchanged.
-
-Proceed.
-
 # Importation de fichier de projet – Options de chargement dans Aspose.Tasks
 
 ## Introduction

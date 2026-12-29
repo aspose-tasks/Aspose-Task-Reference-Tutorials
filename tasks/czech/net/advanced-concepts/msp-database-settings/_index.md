@@ -9,10 +9,6 @@ url: /cs/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
-ychlé odpovědi". Good.
-
-Now produce final content.
-
 # Nastavení databáze Microsoft Project v Aspose.Tasks
 
 ## Úvod

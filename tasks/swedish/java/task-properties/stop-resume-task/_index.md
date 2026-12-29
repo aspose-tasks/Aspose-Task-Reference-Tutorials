@@ -9,14 +9,6 @@ url: /sv/java/task-properties/stop-resume-task/
 weight: 30
 ---
 
-.
-
-"## Import Packages" paragraph.
-
-All good.
-
-Now produce final answer.
-
 # Hur man återupptar en uppgift och stoppar en uppgift i Aspose.Tasks
 
 ## Introduktion

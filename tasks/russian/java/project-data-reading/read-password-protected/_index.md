@@ -9,21 +9,6 @@ url: /ru/java/project-data-reading/read-password-protected/
 weight: 14
 ---
 
- With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
-
-Translate "Last Updated" maybe "Последнее обновление". "Tested With" -> "Тестировано с". "Author" -> "Автор". Keep dates unchanged.
-
-Then closing shortcodes.
-
-Also there is a backtop button shortcode at end: keep.
-
-Now produce final content with same structure.
-
-Be careful to preserve markdown formatting exactly.
-
-Let's craft translation.
-
 # Как читать файлы MPP в Java с Aspose.Tasks
 
 ## Введение

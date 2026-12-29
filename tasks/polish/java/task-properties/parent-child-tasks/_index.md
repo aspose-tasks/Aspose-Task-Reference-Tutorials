@@ -11,26 +11,6 @@ url: /pl/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-dź notatki wydania pod kątem ewentualnych zmian łamiących kompatybilność."
-
-Next after Q&A, there is a horizontal rule "---". Keep.
-
-Then "**Last Updated:** 2026-02-23" translate "Ostatnia aktualizacja:".
-
-**Tested With:** Aspose.Tasks for Java 24.11 -> "Testowano z:".
-
-**Author:** Aspose -> "Autor:".
-
-Then closing shortcodes.
-
-Also there is a backtop button shortcode after.
-
-We must ensure we keep all shortcodes exactly.
-
-Now produce final content.
-
-Let's assemble.
-
 # Ustaw datę rozpoczęcia projektu i zarządzaj zadaniami nadrzędnymi i podrzędnymi w Aspose.Tasks
 
 ## Wprowadzenie

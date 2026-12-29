@@ -8,10 +8,6 @@ url: /vi/java/vba-integration/work-with-vba/
 weight: 10
 ---
 
- any code block placeholders.
-
-Now produce final content.
-
 # Cách Đọc VBA với Aspose.Tasks cho Java
 
 ## Giới thiệu

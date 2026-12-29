@@ -10,10 +10,6 @@ url: /es/net/advanced-concepts/ole-object-collection/
 weight: 23
 ---
 
-.
-
-Now produce final content.
-
 # Extraer archivos incrustados de objetos OLE en Aspose.Tasks
 
 ## Introducción

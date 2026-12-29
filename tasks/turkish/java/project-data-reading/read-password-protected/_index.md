@@ -9,10 +9,6 @@ url: /tr/java/project-data-reading/read-password-protected/
 weight: 14
 ---
 
- code placeholders unchanged.
-
-Let's craft.
-
 # Java'da Aspose.Tasks ile MPP Dosyalarını Okuma
 
 ## Introduction

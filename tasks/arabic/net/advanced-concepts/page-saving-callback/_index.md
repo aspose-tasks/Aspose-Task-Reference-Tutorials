@@ -9,18 +9,6 @@ url: /ar/net/advanced-concepts/page-saving-callback/
 weight: 12
 ---
 
-**Author:** Aspose -> "المؤلف: Aspose"
-
-Then closing shortcodes.
-
-Then backtop button shortcode.
-
-Make sure to keep all shortcodes unchanged.
-
-Now produce final content with Arabic translations, preserving markdown.
-
-Let's construct final answer.
-
 # تنفيذ رد نداء حفظ الصفحة في Aspose.Tasks
 
 ## المقدمة

@@ -8,10 +8,6 @@ url: /zh/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
- need to keep code block placeholders unchanged.
-
-Let's produce final translation.
-
 # Aspose.Tasks 中的 Microsoft Project 数据库设置
 
 ## 介绍

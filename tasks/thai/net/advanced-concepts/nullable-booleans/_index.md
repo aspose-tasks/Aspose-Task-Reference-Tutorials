@@ -9,22 +9,6 @@ url: /th/net/advanced-concepts/nullable-booleans/
 weight: 21
 ---
 
- for .NET (latest release)" translate "ทดสอบด้วย". Keep code.
-
-"**Author:** Aspose" translate "ผู้เขียน". Keep Aspose.
-
-Then closing shortcodes.
-
-Also there is a backtop button shortcode at end, keep unchanged.
-
-Now produce final content.
-
-Let's craft translation.
-
-Be careful with Thai punctuation.
-
-Proceed.
-
 # วิธีการใช้ Nullable Booleans ใน Aspose.Tasks
 
 ในบทแนะนำนี้เราจะอธิบาย **วิธีการใช้ nullable** booleans เมื่อทำงานกับ Aspose.Tasks .NET API. Nullable booleans ให้สถานะได้สามแบบ—`true`, `false`, หรือ *undefined*—ซึ่งเป็นประโยชน์อย่างยิ่งสำหรับการตั้งค่าระดับโครงการที่อาจไม่ได้ระบุอย่างชัดเจน คุณจะได้เห็นวิธีการสร้าง, แปลง, และ **ตั้งค่า nullable boolean** รวมถึงเหตุผลว่าการจัดการ nullable booleans อย่างถูกต้องสามารถป้องกันพฤติกรรมที่ไม่คาดคิดในแอปพลิเคชันการจัดตารางของคุณได้อย่างไร
