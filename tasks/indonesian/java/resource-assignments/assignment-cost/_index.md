@@ -143,30 +143,32 @@ Dengan memanfaatkan Aspose.Tasks for Java Anda dapat dengan mudah **compute vari
 ## FAQ
 ### Q: Bisakah saya menggunakan Aspose.Tasks for Java untuk menghitung biaya penugasan sumber daya secara dinamis?
 A: Ya, Anda dapat menghitung biaya penugasan secara dinamis menggunakan API Aspose.Tasks for Java.  
+
 ### Q: Apakah Aspose.Tasks for Java kompatibel dengan semua format file proyek?
 A: Aspose.Tasks for Java mendukung berbagai format file proyek, termasuk MPP, XML, dan MPX.  
+
 ### Q: Bagaimana cara mendapatkan dukungan untuk Aspose.Tasks for Java?
 A: Anda dapat mendapatkan dukungan dengan mengunjungi [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) atau menghubungi dukungan Aspose secara langsung.  
+
 ### Q: Bisakah saya mencoba Aspose.Tasks for Java sebelum membeli?
 A: Ya, Anda dapat mengunduh versi percobaan gratis dari [website](https://releases.aspose.com/).  
+
 ### Q: Apakah saya memerlukan lisensi sementara untuk menggunakan Aspose.Tasks for Java dalam percobaan?
 A: Tidak, lisensi sementara tidak diperlukan untuk penggunaan percobaan. Namun, disarankan untuk lingkungan produksi.
 
-## Pertanyaan yang Sering Diajukan
-
-**Q: Bagaimana cara mengekspor varians biaya yang dihitung ke laporan Excel?**  
+### Q: Bagaimana cara mengekspor varians biaya yang dihitung ke laporan Excel?
 A: Setelah iterasi penugasan, Anda dapat menggunakan Aspose.Cells untuk menulis nilai ke spreadsheet, memetakan ID setiap penugasan ke CV‑nya.
 
-**Q: Apakah memungkinkan memfilter penugasan berdasarkan sumber daya tertentu sebelum menghitung varians?**  
+### Q: Apakah memungkinkan memfilter penugasan berdasarkan sumber daya tertentu sebelum menghitung varians?
 A: Ya, Anda dapat menggunakan `project.getResourceAssignments().where(ra -> ra.getResource().getUid() == desiredResourceId)` untuk membatasi loop.
 
-**Q: Apa yang dimaksud dengan varians biaya negatif?**  
+### Q: Apa yang dimaksud dengan varians biaya negatif?
 A: CV negatif berarti biaya aktual (ACWP) melebihi nilai yang diperoleh (BCWP), menandakan kelebihan biaya yang harus diselidiki.
 
-**Q: Bisakah saya memperbarui bidang biaya secara programatis dan kemudian menyimpan proyek?**  
+### Q: Bisakah saya memperbarui bidang biaya secara programatis dan kemudian menyimpan proyek?
 A: Tentu saja. Gunakan `ra.set(Asn.COST, new BigDecimal("1500"))` lalu panggil `project.save("updated.mpp")`.
 
-**Q: Apakah Aspose.Tasks secara otomatis menangani konversi mata uang?**  
+### Q: Apakah Aspose.Tasks secara otomatis menangani konversi mata uang?
 A: Perpustakaan menyimpan nilai numerik mentah; Anda harus menerapkan logika konversi yang diperlukan sendiri sebelum menampilkan.
 
 ---

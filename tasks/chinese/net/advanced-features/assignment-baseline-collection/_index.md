@@ -125,22 +125,25 @@ A4: 是的，Aspose.Tasks 通过其社区论坛提供强大的技术支持，开
 
 A5: 可以，Aspose.Tasks 提供免费试用版，开发者可在决定购买前体验其功能和特性。
 
-## Frequently Asked Questions
+### Q6: 如何读取特定分配的基线？
 
-**问：如何读取特定分配的基线？**  
-答：访问该分配的 `Assignment.Baselines` 集合，并像 “How to read baselines?” 部分所示那样遍历它。
+A6: 访问该分配的 `Assignment.Baselines` 集合，并像 “How to read baselines?” 部分所示那样遍历它。
 
-**问：是否可以向已有分配添加新基线？**  
-答：可以，创建 `AssignmentBaseline` 对象，设置其 `Start` 和 `Finish` 值，然后将其添加到 `Assignment.Baselines` 集合中。
+### Q7: 是否可以向已有分配添加新基线？
 
-**问：删除基线会影响原始进度表吗？**  
-答：删除基线仅会移除已保存的快照，当前进度表（实际日期）保持不变。
+A7: 可以，创建 `AssignmentBaseline` 对象，设置其 `Start` 和 `Finish` 值，然后将其添加到 `Assignment.Baselines` 集合中。
 
-**问：我可以将基线数据导出为 CSV 吗？**  
-答：虽然 Aspose.Tasks 未直接提供基线的 CSV 导出功能，但可以遍历集合并使用标准 .NET I/O 类将数值写入 CSV 文件。
+### Q8: 删除基线会影响原始进度表吗？
 
-**问：Aspose.Tasks 支持基线比较报告吗？**  
-答：可以，您可以以编程方式比较基线日期与实际日期，并使用任意报告库生成自定义报告。
+A8: 删除基线仅会移除已保存的快照，当前进度表（实际日期）保持不变。
+
+### Q9: 我可以将基线数据导出为 CSV 吗？
+
+A9: 虽然 Aspose.Tasks 未直接提供基线的 CSV 导出功能，但可以遍历集合并使用标准 .NET I/O 类将数值写入 CSV 文件。
+
+### Q10: Aspose.Tasks 支持基线比较报告吗？
+
+A10: 可以，您可以以编程方式比较基线日期与实际日期，并使用任意报告库生成自定义报告。
 
 ---
 

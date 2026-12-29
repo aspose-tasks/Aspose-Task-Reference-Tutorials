@@ -165,37 +165,35 @@ project.Save(OutDir + "MakeAStandardCalendar_out.xml", SaveFileFormat.Xml);
 
 ## FAQ
 
-### Q1 : Puis-je créer des jours ouvrés personnalisés dans Aspose.Tasks ?
-R1 : Oui, vous pouvez créer des jours ouvrés personnalisés en ajoutant des exceptions aux calendriers.
+### Q1: Puis-je créer des jours ouvrés personnalisés dans Aspose.Tasks ?
+R1: Oui, vous pouvez créer des jours ouvrés personnalisés en ajoutant des exceptions aux calendriers.
 
-### Q2 : Est‑il possible d'importer des calendriers depuis des fichiers Microsoft Project ?
-R2 : Absolument, Aspose.Tasks prend en charge l'importation de calendriers depuis des fichiers Microsoft Project.
+### Q2: Est‑il possible d'importer des calendriers depuis des fichiers Microsoft Project ?
+R2: Absolument, Aspose.Tasks prend en charge l'importation de calendriers depuis des fichiers Microsoft Project.
 
-### Q3 : Comment puis‑je supprimer un calendrier spécifique d'un projet ?
-R3 : Vous pouvez supprimer un calendrier en le récupérant depuis la collection puis en appelant la méthode `Remove`.
+### Q3: Comment puis‑je supprimer un calendrier spécifique d'un projet ?
+R3: Vous pouvez supprimer un calendrier en le récupérant depuis la collection puis en appelant la méthode `Remove`.
 
-### Q4 : Aspose.Tasks prend‑il en charge l'exportation des calendriers vers différents formats ?
-R4 : Oui, Aspose.Tasks permet d'exporter les calendriers vers divers formats tels que XML, MPP, etc.
+### Q4: Aspose.Tasks prend‑il en charge l'exportation des calendriers vers différents formats ?
+R4: Oui, Aspose.Tasks permet d'exporter les calendriers vers divers formats tels que XML, MPP, etc.
 
-### Q5 : Puis‑je personnaliser les heures de travail pour des jours spécifiques dans un calendrier ?
-R5 : Bien sûr, vous pouvez définir les heures de travail pour des jours individuels en utilisant des exceptions dans le calendrier.
+### Q5: Puis‑je personnaliser les heures de travail pour des jours spécifiques dans un calendrier ?
+R5: Bien sûr, vous pouvez définir les heures de travail pour des jours individuels en utilisant des exceptions dans le calendrier.
 
-## Questions fréquemment posées
+### Q6: Quelle est la meilleure façon de définir un calendrier de quart de 24 heures ?
+R6: Créez un nouveau calendrier, videz les entrées `WorkingTime` existantes, puis ajoutez une seule plage `WorkingTime` de 00 h00 à 24 h00 pour chaque jour de la semaine.
 
-**Q : Quelle est la meilleure façon de définir un calendrier de quart de 24 heures ?**  
-R : Créez un nouveau calendrier, videz les entrées `WorkingTime` existantes, puis ajoutez une seule plage `WorkingTime` de 00 h00 à 24 h00 pour chaque jour de la semaine.
+### Q7: Puis‑je copier un calendrier d'un projet à un autre ?
+R7: Oui—exportez le calendrier au format XML avec `project.Save` puis importez‑le dans un autre projet avec `new Project(xmlPath)`.
 
-**Q : Puis‑je copier un calendrier d'un projet à un autre ?**  
-R : Oui—exportez le calendrier au format XML avec `project.Save` puis importez‑le dans un autre projet avec `new Project(xmlPath)`.
+### Q8: Comment importer programmétiquement des calendriers depuis Microsoft Project ?
+R8: Chargez le fichier MPP avec `new Project("source.mpp")` ; les calendriers sont alors accessibles via `project.Calendars`.
 
-**Q : Comment importer programmétiquement des calendriers depuis Microsoft Project ?**  
-R : Chargez le fichier MPP avec `new Project("source.mpp")` ; les calendriers sont alors accessibles via `project.Calendars`.
+### Q9: Existe‑t‑il une limite au nombre de calendriers dans un projet ?
+R9: Pratiquement non ; la collection peut contenir autant de calendriers que la mémoire le permet, mais il est recommandé de garder la liste gérable pour des raisons de performance.
 
-**Q : Existe‑t‑il une limite au nombre de calendriers dans un projet ?**  
-R : Pratiquement non ; la collection peut contenir autant de calendriers que la mémoire le permet, mais il est recommandé de garder la liste gérable pour des raisons de performance.
-
-**Q : Les modifications d'un calendrier mettent‑elles automatiquement à jour les tâches qui l'utilisent ?**  
-R : Oui—les tâches liées à un calendrier reflètent les heures de travail mises à jour après l'enregistrement du projet.
+### Q10: Les modifications d'un calendrier mettent‑elles automatiquement à jour les tâches qui l'utilisent ?
+R10: Oui—les tâches liées à un calendrier reflètent les heures de travail mises à jour après l'enregistrement du projet.
 
 ---
 

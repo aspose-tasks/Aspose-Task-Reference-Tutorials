@@ -174,21 +174,20 @@ Ja, Aspose.Tasks bietet eine breite Palette von Funktionen für das Projektmanag
 ### Wo finde ich Unterstützung für Aspose.Tasks?
 Sie finden Unterstützung für Aspose.Tasks im [Aspose.Tasks‑Forum](https://forum.aspose.com/c/tasks/15), wo Sie Fragen stellen und mit anderen Benutzern interagieren können.
 
-## Weitere häufig gestellte Fragen
-**F: Muss ich `setBaseline` für jede Aufgabe einzeln aufrufen?**  
-**A: Nein. Der Aufruf von `project.setBaseline(BaselineType.Baseline)` zeichnet die Basislinie für alle Aufgaben im Projekt gleichzeitig auf.**
+### Muss ich `setBaseline` für jede Aufgabe einzeln aufrufen?
+Nein. Der Aufruf von `project.setBaseline(BaselineType.Baseline)` zeichnet die Basislinie für alle Aufgaben im Projekt gleichzeitig auf.**
 
-**F: Wie kann ich eine Zwischensummen‑Basislinie für eine bestimmte Aufgabe festlegen?**  
-**A: Verwenden Sie `project.setBaseline(BaselineType.Baseline1)` (oder Baseline2‑Baseline10) nach der Aktualisierung des Aufgabenplans.**
+### Wie kann ich eine Zwischensummen‑Basislinie für eine bestimmte Aufgabe festlegen?
+Verwenden Sie `project.setBaseline(BaselineType.Baseline1)` (oder Baseline2‑Baseline10) nach der Aktualisierung des Aufgabenplans.**
 
-**F: Ist es möglich, die Basisliniendaten in CSV zu exportieren?**  
-**A: Ja. Iterieren Sie über `task.getBaselines()` und schreiben Sie die gewünschten Felder mit Standard‑Java‑I/O in eine CSV‑Datei.**
+### Ist es möglich, die Basisliniendaten in CSV zu exportieren?
+Ja. Iterieren Sie über `task.getBaselines()` und schreiben Sie die gewünschten Felder mit Standard‑Java‑I/O in eine CSV‑Datei.**
 
-**F: Kann ich eine vorhandene .mpp‑Datei lesen, die bereits Basislinien enthält?**  
-**A: Absolut. Laden Sie die Datei mit `new Project("myproject.mpp")` und greifen Sie dann wie oben gezeigt auf die Basislinien jeder Aufgabe zu.**
+### Kann ich eine vorhandene .mpp‑Datei lesen, die bereits Basislinien enthält?
+Absolut. Laden Sie die Datei mit `new Project("myproject.mpp")` und greifen Sie dann wie oben gezeigt auf die Basislinien jeder Aufgabe zu.**
 
-**F: Unterstützt Aspose.Tasks Multi‑Projekt‑Dateien?**  
-**A: Aspose.Tasks arbeitet mit Einzel‑Projekt‑.mpp‑Dateien. Für Multi‑Projekt‑Szenarien kombinieren Sie die Projekte programmgesteuert.**
+### Unterstützt Aspose.Tasks Multi‑Projekt‑Dateien?
+Aspose.Tasks arbeitet mit Einzel‑Projekt‑.mpp‑Dateien. Für Multi‑Projekt‑Szenarien kombinieren Sie die Projekte programmgesteuert.**
 
 ---
 

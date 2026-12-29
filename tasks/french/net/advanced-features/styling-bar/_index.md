@@ -134,39 +134,41 @@ project.Save(DataDir + "WorkWithBarStyle_out.mpp", options);
 
 ## FAQ
 
-### Q1 : Puis‑je appliquer plusieurs styles de barre à un même projet ?
+### Q1: Puis‑je appliquer plusieurs styles de barre à un même projet ?
 
-R1 : Oui, vous pouvez définir et appliquer plusieurs styles de barre à différents types de tâches dans le même projet.
+R1: Oui, vous pouvez définir et appliquer plusieurs styles de barre à différents types de tâches dans le même projet.
 
-### Q2 : Est‑il possible de modifier dynamiquement les styles de barre pendant l’exécution ?
+### Q2: Est‑il possible de modifier dynamiquement les styles de barre pendant l’exécution ?
 
-R2 : Oui, vous pouvez modifier dynamiquement les styles de barre en fonction de certaines conditions ou préférences utilisateur dans votre application.
+R2: Oui, vous pouvez modifier dynamiquement les styles de barre en fonction de certaines conditions ou préférences utilisateur dans votre application.
 
-### Q3 : Aspose.Tasks prend‑il en charge l’exportation de projets avec des barres stylisées vers différents formats de fichier ?
+### Q3: Aspose.Tasks prend‑il en charge l’exportation de projets avec des barres stylisées vers différents formats de fichier ?
 
-R3 : Oui, Aspose.Tasks prend en charge l’exportation de projets avec des barres stylisées vers divers formats tels que PDF, XLSX et HTML.
+R3: Oui, Aspose.Tasks prend en charge l’exportation de projets avec des barres stylisées vers divers formats tels que PDF, XLSX et HTML.
 
-### Q4 : Existe‑t‑il des styles de barre prédéfinis dans Aspose.Tasks ?
+### Q4: Existe‑t‑il des styles de barre prédéfinis dans Aspose.Tasks ?
 
-R4 : Bien qu’Aspose.Tasks propose des styles de barre par défaut, les développeurs peuvent également créer des styles de barre personnalisés adaptés aux exigences de leur projet.
+R4: Bien qu’Aspose.Tasks propose des styles de barre par défaut, les développeurs peuvent également créer des styles de barre personnalisés adaptés aux exigences de leur projet.
 
-### Q5 : Puis‑je récupérer et modifier les styles de barre existants dans un projet via l’API ?
+### Q5: Puis‑je récupérer et modifier les styles de barre existants dans un projet via l’API ?
 
-R5 : Oui, vous pouvez récupérer et modifier les styles de barre existants de façon programmatique en utilisant l’API Aspose.Tasks pour .NET.
+R5: Oui, vous pouvez récupérer et modifier les styles de barre existants de façon programmatique en utilisant l’API Aspose.Tasks pour .NET.
 
-## Questions fréquemment posées
+### Q6: Comment changer la couleur de la barre pour les tâches normales au lieu des jalons ?
 
-**Q : Comment changer la couleur de la barre pour les tâches normales au lieu des jalons ?**  
-R : Définissez `style.ItemType = BarItemType.Task;` et assignez `style.BarColor` à la `Color` souhaitée.
+R6: Définissez `style.ItemType = BarItemType.Task;` et assignez `style.BarColor` à la `Color` souhaitée.
 
-**Q : Puis‑je utiliser cette approche pour styliser les barres lors de l’exportation en HTML ?**  
-R : Oui. Utilisez `HtmlSaveOptions` et remplissez sa collection `BarStyles` de la même manière.
+### Q7: Puis‑je utiliser cette approche pour styliser les barres lors de l’exportation en HTML ?
 
-**Q : Y a‑t‑il une limite au nombre de styles de barre que je peux définir ?**  
-R : Pratiquement non ; vous pouvez en ajouter autant que nécessaire, mais gardez à l’esprit les performances pour des collections très volumineuses.
+R7: Oui. Utilisez `HtmlSaveOptions` et remplissez sa collection `BarStyles` de la même manière.
 
-**Q : Dois‑je appeler `project.Calculate()` après avoir modifié les styles ?**  
-R : Non, les styles sont appliqués lors de l’opération d’enregistrement ; le recalcul n’est nécessaire que pour les changements de planning.
+### Q8: Y a‑t‑il une limite au nombre de styles de barre que je peux définir ?
+
+R8: Pratiquement non ; vous pouvez en ajouter autant que nécessaire, mais gardez à l’esprit les performances pour des collections très volumineuses.
+
+### Q9: Dois‑je appeler `project.Calculate()` après avoir modifié les styles ?
+
+R9: Non, les styles sont appliqués lors de l’opération d’enregistrement ; le recalcul n’est nécessaire que pour les changements de planning.
 
 **Dernière mise à jour :** 2026-04-06  
 **Testé avec :** Aspose.Tasks 24.11 pour .NET  

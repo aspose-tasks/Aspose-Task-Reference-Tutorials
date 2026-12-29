@@ -156,21 +156,20 @@ Wsparcie możesz uzyskać na forum społeczności Aspose.Tasks (https://forum.as
 ### Czy mogę kupić tymczasową licencję na Aspose.Tasks?
 Tak, tymczasowe licencje są dostępne do zakupu na stronie tymczasowych licencji Aspose (https://purchase.aspose.com/temporary-license/).
 
-## FAQ
-**P: Jak zintegrować ten kod z usługą webową?**  
-O: Umieść logikę tworzenia projektu i zapisywania do strumienia wewnątrz endpointu REST, a następnie zwróć tablicę bajtów strumienia jako odpowiedź HTTP.
+### Jak zintegrować ten kod z usługą webową?
+Umieść logikę tworzenia projektu i zapisywania do strumienia wewnątrz endpointu REST, a następnie zwróć tablicę bajtów strumienia jako odpowiedź HTTP.
 
-**P: Czy mogę zapisać projekt do strumienia pamięci zamiast do pliku?**  
-O: Tak, zamień `Files.newOutputStream` na `java.io.ByteArrayOutputStream` i przekaż go do `newProject.save`.
+### Czy mogę zapisać projekt do strumienia pamięci zamiast do pliku?
+Tak, zamień `Files.newOutputStream` na `java.io.ByteArrayOutputStream` i przekaż go do `newProject.save`.
 
-**P: Co zrobić, jeśli trzeba dodać zadania po utworzeniu pustego projektu?**  
-O: Użyj API `Project.getRootTask().getChildren().add(new Task())` przed wywołaniem `save`.
+### Co zrobić, jeśli trzeba dodać zadania po utworzeniu pustego projektu?
+Użyj API `Project.getRootTask().getChildren().add(new Task())` przed wywołaniem `save`.
 
-**P: Czy Aspose.Tasks obsługuje funkcje specyficzne dla wersji, takie jak tablice Agile?**  
-O: Biblioteka obsługuje większość funkcji nowoczesnych plików Project, w tym pola związane z Agile, ale należy używać odpowiedniego `SaveFileFormat`.
+### Czy Aspose.Tasks obsługuje funkcje specyficzne dla wersji, takie jak tablice Agile?
+Biblioteka obsługuje większość funkcji nowoczesnych plików Project, w tym pola związane z Agile, ale należy używać odpowiedniego `SaveFileFormat`.
 
-**P: Jak zapewnić, że wygenerowany XML jest zgodny ze schematem MS Project?**  
-O: Biblioteka automatycznie waliduje wyjście względem oficjalnego schematu przy zapisie w formacie `Xml`.
+### Jak zapewnić, że wygenerowany XML jest zgodny ze schematem MS Project?
+Biblioteka automatycznie waliduje wyjście względem oficjalnego schematu przy zapisie w formacie `Xml`.
 
 ---
 

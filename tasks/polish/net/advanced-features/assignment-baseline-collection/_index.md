@@ -126,22 +126,25 @@ A4: Tak, Aspose.Tasks zapewnia solidne wsparcie techniczne poprzez forum społec
 
 A5: Tak, Aspose.Tasks oferuje bezpłatną wersję próbną, umożliwiając programistom zapoznanie się z funkcjami i możliwościami przed podjęciem decyzji o zakupie.
 
-## Najczęściej zadawane pytania
+### P6: Jak odczytać podstawy dla konkretnego przydziału?
 
-**P: Jak odczytać podstawy dla konkretnego przydziału?**  
-O: Uzyskaj dostęp do kolekcji `Assignment.Baselines` dla tego przydziału i iteruj po niej, jak pokazano w sekcji „Jak odczytać podstawy?”.
+A6: Uzyskaj dostęp do kolekcji `Assignment.Baselines` dla tego przydziału i iteruj po niej, jak pokazano w sekcji „Jak odczytać podstawy?”.
 
-**P: Czy można dodać nową podstawę do istniejącego przydziału?**  
-O: Tak, możesz utworzyć obiekt `AssignmentBaseline`, ustawić jego wartości `Start` i `Finish`, i dodać go do kolekcji `Assignment.Baselines`.
+### P7: Czy można dodać nową podstawę do istniejącego przydziału?
 
-**P: Czy usunięcie podstaw wpłynie na pierwotny harmonogram?**  
-O: Usunięcie podstaw usuwa jedynie zapisane migawki; bieżący harmonogram (rzeczywiste daty) pozostaje niezmieniony.
+A7: Tak, możesz utworzyć obiekt `AssignmentBaseline`, ustawić jego wartości `Start` i `Finish`, i dodać go do kolekcji `Assignment.Baselines`.
 
-**P: Czy mogę wyeksportować dane podstaw do CSV?**  
-O: Chociaż Aspose.Tasks nie oferuje bezpośredniego eksportu podstaw do CSV, możesz iterować po kolekcji i zapisać wartości do pliku CSV używając standardowych klas I/O .NET.
+### P8: Czy usunięcie podstaw wpłynie na pierwotny harmonogram?
 
-**P: Czy Aspose.Tasks obsługuje raporty porównawcze podstaw?**  
-O: Tak, możesz programowo porównywać daty podstaw z rzeczywistymi datami i generować własne raporty przy użyciu dowolnej biblioteki raportującej, którą preferujesz.
+A8: Usunięcie podstaw usuwa jedynie zapisane migawki; bieżący harmonogram (rzeczywiste daty) pozostaje niezmieniony.
+
+### P9: Czy mogę wyeksportować dane podstaw do CSV?
+
+A9: Chociaż Aspose.Tasks nie oferuje bezpośredniego eksportu podstaw do CSV, możesz iterować po kolekcji i zapisać wartości do pliku CSV używając standardowych klas I/O .NET.
+
+### P10: Czy Aspose.Tasks obsługuje raporty porównawcze podstaw?
+
+A10: Tak, możesz programowo porównywać daty podstaw z rzeczywistymi datami i generować własne raporty przy użyciu dowolnej biblioteki raportującej, którą preferujesz.
 
 ---
 

@@ -185,22 +185,25 @@ A4: Ya, Aspose.Tasks memungkinkan mengekspor kalender ke berbagai format seperti
 
 A5: Tentu, Anda dapat mendefinisikan jam kerja untuk hari tertentu menggunakan pengecualian dalam kalender.
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Apa cara terbaik untuk mengatur kalender shift 24‑jam?
 
-**Q: Apa cara terbaik untuk mengatur kalender shift 24‑jam?**  
-A: Buat kalender baru, bersihkan entri `WorkingTime` yang ada, dan tambahkan satu rentang `WorkingTime` dari 00:00 hingga 24:00 untuk setiap hari kerja.
+A6: Buat kalender baru, bersihkan entri `WorkingTime` yang ada, dan tambahkan satu rentang `WorkingTime` dari 00:00 hingga 24:00 untuk setiap hari kerja.
 
-**Q: Bisakah saya menyalin kalender dari satu proyek ke proyek lain?**  
-A: Ya—ekspor kalender ke XML menggunakan `project.Save` dan kemudian impor ke proyek lain dengan `new Project(xmlPath)`.
+### Q7: Bisakah saya menyalin kalender dari satu proyek ke proyek lain?
 
-**Q: Bagaimana cara mengimpor kalender Microsoft Project secara programatis?**  
-A: Muat file MPP dengan `new Project("source.mpp")`; kalender akan tersedia melalui `project.Calendars`.
+A7: Ya—ekspor kalender ke XML menggunakan `project.Save` dan kemudian impor ke proyek lain dengan `new Project(xmlPath)`.
 
-**Q: Apakah ada batas jumlah kalender dalam sebuah proyek?**  
-A: Praktis tidak; koleksi dapat menampung sebanyak mungkin kalender sesuai memori yang tersedia, namun tetap jaga daftar agar dapat dikelola untuk kinerja.
+### Q8: Bagaimana cara mengimpor kalender Microsoft Project secara programatis?
 
-**Q: Apakah perubahan pada kalender secara otomatis memperbarui tugas yang menggunakannya?**  
-A: Ya—tugas yang terhubung ke kalender akan mencerminkan jam kerja yang diperbarui setelah Anda menyimpan proyek.
+A8: Muat file MPP dengan `new Project("source.mpp")`; kalender akan tersedia melalui `project.Calendars`.
+
+### Q9: Apakah ada batas jumlah kalender dalam sebuah proyek?
+
+A9: Praktis tidak; koleksi dapat menampung sebanyak mungkin kalender sesuai memori yang tersedia, namun tetap jaga daftar agar dapat dikelola untuk kinerja.
+
+### Q10: Apakah perubahan pada kalender secara otomatis memperbarui tugas yang menggunakannya?
+
+A10: Ya—tugas yang terhubung ke kalender akan mencerminkan jam kerja yang diperbarui setelah Anda menyimpan proyek.
 
 ---
 

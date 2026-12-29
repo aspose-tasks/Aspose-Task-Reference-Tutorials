@@ -101,23 +101,26 @@ A **kritikus út ms project** kiszámítása az Aspose.Tasks for Java segítség
 ## GyIK
 ### Q: Használhatom az Aspose.Tasks for Java-t bármely MS Project fájlverzióval?
 A: Igen, az Aspose.Tasks for Java támogatja a különböző MS Project fájlverziókat, beleértve a .mpp fájlokat a MS Project 2003-tól a MS Project 2019-ig.  
+
 ### Q: Elérhető ingyenes próba az Aspose.Tasks for Java-hoz?
 A: Igen, letölthet egy ingyenes próbaverziót [innen](https://releases.aspose.com/).  
+
 ### Q: Hol találok támogatást az Aspose.Tasks for Java-hoz?
 A: Támogatást találhat az [Aspose.Tasks fórumon](https://forum.aspose.com/c/tasks/15).  
+
 ### Q: Vásárolhatok ideiglenes licencet az Aspose.Tasks for Java-hoz?
 A: Igen, ideiglenes licencet vásárolhat [innen](https://purchase.aspose.com/temporary-license/).  
+
 ### Q: Hogyan vásárolhatok Aspose.Tasks for Java-t?
 A: Az Aspose.Tasks for Java-t a weboldalon vásárolhatja meg [innen](https://purchase.aspose.com/buy).
 
-## Gyakran Ismételt Kérdések
-**Q: A számítási mód automatikusra állítása befolyásolja a teljesítményt?**  
+### Q: A számítási mód automatikusra állítása befolyásolja a teljesítményt?
 A: Minden változtatás után újraszámításokat indít, ami ideális kis‑ és közepes méretű projektekhez. Nagyon nagy ütemtervek esetén átválthat manuális módra, tömeges frissítéseket végezhet, majd egyszer újraszámolhat.  
 
-**Q: Exportálhatom a kritikus utat CSV fájlba?**  
+### Q: Exportálhatom a kritikus utat CSV fájlba?
 A: Igen—iteráljon a `project.getCriticalPath()` felett, és írja a feladatok tulajdonságait CSV-be a standard Java I/O használatával.  
 
-**Q: Lehetséges kiemelni a kritikus feladatokat az eredeti .mpp fájlban?**  
+### Q: Lehetséges kiemelni a kritikus feladatokat az eredeti .mpp fájlban?
 A: Teljesen lehetséges. Állítsa be a `Tsk.IS_CRITICAL` jelzőt, vagy módosítsa a feladat formázását az API-n keresztül, majd mentse a projektet.  
 
 ---

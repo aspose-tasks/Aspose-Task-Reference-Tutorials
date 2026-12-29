@@ -173,16 +173,14 @@ R : Oui, un essai pleinement fonctionnel est disponible depuis [download a fre
 **Q : Où puis‑je obtenir de l’aide ou du support pour Aspose.Tasks ?**  
 R : Le forum officiel d’Aspose.Tasks est le meilleur endroit pour obtenir de l’assistance – visitez le forum Aspose.Tasks [here](https://forum.aspose.com/c/tasks/15).
 
-## Additional FAQ (AI‑optimized)
+**Q: Comment extraire programmatique le symbole de devise uniquement en Java ?**  
+R: Appelez `project.get(Prj.CURRENCY_SYMBOL)` et convertissez le résultat en `String`. Cela renvoie le symbole exact utilisé dans le fichier de projet.
 
-**Q : Comment extraire programmatique le symbole de devise uniquement en Java ?**  
-R : Appelez `project.get(Prj.CURRENCY_SYMBOL)` et convertissez le résultat en `String`. Cela renvoie le symbole exact utilisé dans le fichier de projet.
+**Q: Puis‑je lire les propriétés de devise d’un fichier .mpp protégé par mot de passe ?**  
+R: Oui. Utilisez le surcharge du constructeur `Project` qui accepte un mot de passe, puis lisez les propriétés comme indiqué.
 
-**Q : Puis‑je lire les propriétés de devise d’un fichier .mpp protégé par mot de passe ?**  
-R : Oui. Utilisez le surcharge du constructeur `Project` qui accepte un mot de passe, puis lisez les propriétés comme indiqué.
-
-**Q : Quelle performance puis‑je attendre lors du traitement de nombreux fichiers de projet ?**  
-R : Aspose.Tasks fonctionne en‑processus et lit généralement un fichier .mpp standard en quelques millisecondes. Pour les opérations en masse, réutilisez la même instance `Project` lorsque c’est possible et activez le mode basse mémoire.
+**Q: Quelle performance puis‑je attendre lors du traitement de nombreux fichiers de projet ?**  
+R: Aspose.Tasks fonctionne en‑processus et lit généralement un fichier .mpp standard en quelques millisecondes. Pour les opérations en masse, réutilisez la même instance `Project` lorsque c’est possible et activez le mode basse mémoire.
 
 ## Conclusion
 Vous avez maintenant appris comment **get currency symbol java** et **extract currency code java** à partir d’un fichier MS Project en utilisant Aspose.Tasks for Java. Cette capacité vous permet d’intégrer des métadonnées monétaires précises dans des rapports personnalisés, des analyses financières ou des pipelines d’intégration sans dépendre de Microsoft Project lui‑même. N’hésitez pas à expérimenter la modification des propriétés ou à combiner ces données avec d’autres attributs de projet pour créer des solutions d’entreprise plus riches.

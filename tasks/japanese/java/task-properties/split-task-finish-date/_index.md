@@ -92,19 +92,17 @@ A4: サポートフォーラムは [here](https://forum.aspose.com/c/tasks/15) �
 ### Q5: Aspose.Tasks を購入できますか？
 A5: はい、[here](https://purchase.aspose.com/buy) から購入できます。
 
-## 追加のよくある質問
+### Q6: カスタムカレンダーでもこの手法を使用できますか？
+A6: もちろんです。`project.get(Prj.CALENDAR)` をカスタムの `Calendar` インスタンスに置き換えるだけです。
 
-**Q: カスタムカレンダーでもこの手法を使用できますか？**  
-A: もちろんです。`project.get(Prj.CALENDAR)` をカスタムの `Calendar` インスタンスに置き換えるだけです。
+### Q7: 非稼働日を考慮しますか？
+A7: はい、完了日を計算する際にカレンダーの稼働時間定義が適用されます。
 
-**Q: 非稼働日を考慮しますか？**  
-A: はい、完了日を計算する際にカレンダーの稼働時間定義が適用されます。
+### Q8: 小数時間（例: 3.5 時間）の完了日を取得する方法はありますか？
+A8: `getTaskFinishDateFromDuration` に `3.5d` のような `double` 値を渡してください。API は小数の期間を処理します。
 
-**Q: 小数時間（例: 3.5 時間）の完了日を取得する方法はありますか？**  
-A: `getTaskFinishDateFromDuration` に `3.5d` のような `double` 値を渡してください。API は小数の期間を処理します。
-
-**Q: 出力日付のフォーマットはどうすればよいですか？**  
-A: 返された `Date` オブジェクトに `java.time.format.DateTimeFormatter` を使用して、好みの形式で表示します。
+### Q9: 出力日付のフォーマットはどうすればよいですか？
+A9: 返された `Date` オブジェクトに `java.time.format.DateTimeFormatter` を使用して、好みの形式で表示します。
 
 ---
 

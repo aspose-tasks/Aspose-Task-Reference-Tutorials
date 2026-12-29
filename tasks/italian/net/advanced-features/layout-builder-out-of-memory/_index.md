@@ -125,22 +125,25 @@ A4: Assolutamente! Aspose.Tasks fornisce ampie capacità per personalizzare l'as
 
 A5: Puoi trovare ulteriore aiuto e supporto, oltre a interagire con la community, sul [forum di Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 
-## Domande Frequenti
+### Q6: Come posso ridurre l'utilizzo della memoria durante il salvataggio di un'immagine del progetto?
 
-**D: Come posso ridurre l'utilizzo della memoria durante il salvataggio di un'immagine del progetto?**  
-R: Abbassa la risoluzione dell'immagine, limita l'intervallo della scala temporale o salva il diagramma in più segmenti più piccoli.
+A6: Abbassa la risoluzione dell'immagine, limita l'intervallo della scala temporale o salva il diagramma in più segmenti più piccoli.
 
-**D: È possibile trasmettere l'immagine direttamente a una risposta web?**  
-R: Sì, puoi usare `project.Save(stream, options)` e scrivere lo stream nella risposta HTTP.
+### Q7: È possibile trasmettere l'immagine direttamente a una risposta web?
 
-**D: Aspose.Tasks supporta .NET Core e .NET 5/6?**  
-R: La libreria è pienamente compatibile con .NET Core, .NET 5 e .NET 6.
+A7: Sì, puoi usare `project.Save(stream, options)` e scrivere lo stream nella risposta HTTP.
 
-**D: Cosa devo fare se continuo a ricevere un errore di out‑of‑memory dopo l'ottimizzazione?**  
-R: Considera di elaborare il progetto su una macchina con più RAM o di delegare il rendering a un servizio in background.
+### Q8: Aspose.Tasks supporta .NET Core e .NET 5/6?
 
-**D: Posso esportare il diagramma di Gantt in formati diversi da PNG?**  
-R: Sì, `ImageSaveOptions` supporta JPEG, BMP e TIFF oltre a PNG.
+A8: La libreria è pienamente compatibile con .NET Core, .NET 5 e .NET 6.
+
+### Q9: Cosa devo fare se continuo a ricevere un errore di out‑of‑memory dopo l'ottimizzazione?
+
+A9: Considera di elaborare il progetto su una macchina con più RAM o di delegare il rendering a un servizio in background.
+
+### Q10: Posso esportare il diagramma di Gantt in formati diversi da PNG?
+
+A10: Sì, `ImageSaveOptions` supporta JPEG, BMP e TIFF oltre a PNG.
 
 ---
 

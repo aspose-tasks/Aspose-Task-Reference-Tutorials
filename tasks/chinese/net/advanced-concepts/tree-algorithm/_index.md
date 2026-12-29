@@ -117,39 +117,41 @@ summary.Set(Tsk.RemainingWork, project.GetWork(summaryWork));
 
 ## 常见问题
 
-### Q1：什么是 Aspose.Tasks for .NET？
+### Q1: 什么是 Aspose.Tasks for .NET？
 
-A1：Aspose.Tasks for .NET 是一个强大的 API，允许开发者使用 C# 以编程方式操作 Microsoft Project 文件。
+A1: Aspose.Tasks for .NET 是一个强大的 API，允许开发者使用 C# 以编程方式操作 Microsoft Project 文件。
 
-### Q2：我可以下载 Aspose.Tasks for .NET 的免费试用吗？
+### Q2: 我可以下载 Aspose.Tasks for .NET 的免费试用吗？
 
-A2：是的，您可以从 [here](https://releases.aspose.com/) 下载 Aspose.Tasks for .NET 的免费试用版。
+A2: 是的，您可以从 [here](https://releases.aspose.com/) 下载 Aspose.Tasks for .NET 的免费试用版。
 
-### Q3：在哪里可以找到 Aspose.Tasks for .NET 的文档？
+### Q3: 在哪里可以找到 Aspose.Tasks for .NET 的文档？
 
-A3：您可以在 [here](https://reference.aspose.com/tasks/net/) 找到 Aspose.Tasks for .NET 的文档。
+A3: 您可以在 [here](https://reference.aspose.com/tasks/net/) 找到 Aspose.Tasks for .NET 的文档。
 
-### Q4：如何获取 Aspose.Tasks for .NET 的支持？
+### Q4: 如何获取 Aspose.Tasks for .NET 的支持？
 
-A4：有关 Aspose.Tasks for .NET 的支持，您可以访问 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15)。
+A4: 有关 Aspose.Tasks for .NET 的支持，您可以访问 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15)。
 
-### Q5：是否提供用于测试的临时许可证？
+### Q5: 是否提供用于测试的临时许可证？
 
-A5：是的，您可以从 [here](https://purchase.aspose.com/temporary-license/) 获取用于测试的临时许可证。
+A5: 是的，您可以从 [here](https://purchase.aspose.com/temporary-license/) 获取用于测试的临时许可证。
 
-## 常见问答
+### Q6: 我可以将此方法用于现有的大型项目文件吗？
 
-**Q：我可以将此方法用于现有的大型项目文件吗？**  
-A：当然可以。树算法适用于任何 `Project` 实例，无论其大小如何。
+A6: 当然可以。树算法适用于任何 `Project` 实例，无论其大小如何。
 
-**Q：该算法是否也会更新成本值？**  
-A：示例侧重于工作量，但您可以通过以类似方式累计 `Tsk.Cost` 来扩展至成本。
+### Q7: 该算法是否也会更新成本值？
 
-**Q：支持哪些 .NET 版本？**  
-A：Aspose.Tasks 支持 .NET Framework 4.5+、.NET Core 3.1+、.NET 5+ 和 .NET 6+。
+A7: 示例侧重于工作量，但您可以通过以类似方式累计 `Tsk.Cost` 来扩展至成本。
 
-**Q：如何处理每个任务的多个资源？**  
-A：使用 `project.ResourceAssignments.Add(task, resource)` 添加每个资源；累计器会自动汇总它们的工作量。
+### Q8: 支持哪些 .NET 版本？
+
+A8: Aspose.Tasks 支持 .NET Framework 4.5+、.NET Core 3.1+、.NET 5+ 和 .NET 6+。
+
+### Q9: 如何处理每个任务的多个资源？
+
+A9: 使用 `project.ResourceAssignments.Add(task, resource)` 添加每个资源；累计器会自动汇总它们的工作量。
 
 ---
 

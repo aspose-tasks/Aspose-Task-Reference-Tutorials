@@ -110,22 +110,20 @@ You can get a temporary license on the [temporary license request page](https://
 ### Is there a free trial available for Aspose.Tasks?
 Yes, you can access the Aspose.Tasks free trial download page at [https://releases.aspose.com/](https://releases.aspose.com/) to explore Aspose.Tasks before making a purchase.
 
-## Frequently asked questions
+### How do I change a task’s duration after it has been set?
+Retrieve the current duration with `task.get(Tsk.DURATION)`, modify it (e.g., `add`, `subtract`, or `convert`), and then set it back using `task.set(Tsk.DURATION, newDuration)`.
 
-**Q: How do I change a task’s duration after it has been set?**  
-A: Retrieve the current duration with `task.get(Tsk.DURATION)`, modify it (e.g., `add`, `subtract`, or `convert`), and then set it back using `task.set(Tsk.DURATION, newDuration)`.
+### Can I set a duration in minutes?
+Yes, use `TimeUnitType.Minute` when calling `project.getDuration(value, TimeUnitType.Minute)`.
 
-**Q: Can I set a duration in minutes?**  
-A: Yes, use `TimeUnitType.Minute` when calling `project.getDuration(value, TimeUnitType.Minute)`.
+### Does changing the duration automatically update the task’s start and finish dates?
+Only if the project’s scheduling mode is set to automatic. Otherwise, you may need to recalculate the schedule with `project.calculateCriticalPath()`.
 
-**Q: Does changing the duration automatically update the task’s start and finish dates?**  
-A: Only if the project’s scheduling mode is set to automatic. Otherwise, you may need to recalculate the schedule with `project.calculateCriticalPath()`.
+### Is it possible to retrieve the duration as a raw number?
+Call `duration.getTimeSpan()` to get the numeric value in the current time unit.
 
-**Q: Is it possible to retrieve the duration as a raw number?**  
-A: Call `duration.getTimeSpan()` to get the numeric value in the current time unit.
-
-**Q: What happens if I subtract more than the current duration?**  
-A: The API will throw an `ArgumentOutOfRangeException`. Always validate that the resulting duration remains positive.
+### What happens if I subtract more than the current duration?
+The API will throw an `ArgumentOutOfRangeException`. Always validate that the resulting duration remains positive.
 
 ---
 

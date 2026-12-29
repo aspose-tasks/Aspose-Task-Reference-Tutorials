@@ -143,30 +143,32 @@ Door Aspose.Tasks for Java te gebruiken kun je moeiteloos **variantie berekenen*
 ## Veelgestelde vragen
 ### Q: Kan ik Aspose.Tasks for Java gebruiken om kosten van resource‑toewijzingen dynamisch te berekenen?
 A: Ja, je kunt toewijzingskosten dynamisch berekenen met de Aspose.Tasks for Java API.  
+
 ### Q: Is Aspose.Tasks for Java compatibel met alle projectbestandsformaten?
 A: Aspose.Tasks for Java ondersteunt verschillende projectbestandsformaten, waaronder MPP, XML en MPX.  
+
 ### Q: Hoe kan ik ondersteuning krijgen voor Aspose.Tasks for Java?
 A: Je kunt ondersteuning krijgen door het [Aspose.Tasks‑forum](https://forum.aspose.com/c/tasks/15) te bezoeken of direct contact op te nemen met Aspose‑ondersteuning.  
+
 ### Q: Kan ik Aspose.Tasks for Java eerst uitproberen voordat ik het koop?
 A: Ja, je kunt een gratis proefversie downloaden van de [website](https://releases.aspose.com/).  
+
 ### Q: Heb ik een tijdelijke licentie nodig voor het gebruik van Aspose.Tasks for Java tijdens een proef?
 A: Nee, een tijdelijke licentie is niet vereist voor proefgebruik. Voor productieomgevingen wordt echter een licentie aanbevolen.
 
-## Veelgestelde vragen
-
-**Q: Hoe exporteer ik de berekende kostvariantie naar een Excel‑rapport?**  
+### Q: Hoe exporteer ik de berekende kostvariantie naar een Excel‑rapport?
 A: Na het itereren door toewijzingen kun je Aspose.Cells gebruiken om de waarden in een spreadsheet te schrijven, waarbij je elke toewijzings‑ID koppelt aan zijn CV.
 
-**Q: Is het mogelijk om toewijzingen te filteren op een specifieke resource vóór het berekenen van variantie?**  
+### Q: Is het mogelijk om toewijzingen te filteren op een specifieke resource vóór het berekenen van variantie?
 A: Ja, je kunt `project.getResourceAssignments().where(ra -> ra.getResource().getUid() == desiredResourceId)` gebruiken om de lus te beperken.
 
-**Q: Wat betekent een negatieve kostvariantie?**  
+### Q: Wat betekent een negatieve kostvariantie?
 A: Een negatieve CV betekent dat de werkelijke kost (ACWP) de verdiende waarde (BCWP) overschrijdt, wat duidt op een overschrijding die onderzocht moet worden.
 
-**Q: Kan ik de kostvelden programmatisch bijwerken en vervolgens het project opslaan?**  
+### Q: Kan ik de kostvelden programmatisch bijwerken en vervolgens het project opslaan?
 A: Absoluut. Gebruik `ra.set(Asn.COST, new BigDecimal("1500"))` en roep daarna `project.save("updated.mpp")` aan.
 
-**Q: Handelt Aspose.Tasks automatisch valuta‑conversie af?**  
+### Q: Handelt Aspose.Tasks automatisch valuta‑conversie af?
 A: De bibliotheek slaat ruwe numerieke waarden op; je moet eventuele benodigde conversielogica zelf toepassen vóór weergave.
 
 **Last Updated:** 2026-06-25  

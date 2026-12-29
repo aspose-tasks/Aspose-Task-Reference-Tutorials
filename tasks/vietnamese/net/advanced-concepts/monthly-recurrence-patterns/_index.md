@@ -140,22 +140,25 @@ A4: Bạn có thể tìm kiếm trợ giúp và tham gia thảo luận trên [As
 
 A5: Bạn có thể mua giấy phép cho Aspose.Tasks từ trang web [here](https://purchase.aspose.com/buy)
 
-## Câu hỏi thường gặp
+### Q6: Tôi có thể sử dụng đoạn mã này trong ứng dụng .NET Core không?
 
-**Q: Tôi có thể sử dụng đoạn mã này trong ứng dụng .NET Core không?**  
-A: Chắc chắn. Aspose.Tasks cho .NET hoàn toàn hỗ trợ .NET Core 3.1 và các phiên bản sau.
+A6: Chắc chắn. Aspose.Tasks cho .NET hoàn toàn hỗ trợ .NET Core 3.1 và các phiên bản sau.
 
-**Q: Làm thế nào để thay đổi lặp lại thành “ngày làm việc cuối cùng của tháng”?**  
-A: Sử dụng `ByMonthDayRepetition` với `DayPosition = -1` (giá trị âm đếm từ cuối tháng) và đặt `WeekDay` cho phù hợp.
+### Q7: Làm thế nào để thay đổi lặp lại thành “ngày làm việc cuối cùng của tháng”?
 
-**Q: Điều gì sẽ xảy ra nếu phạm vi lặp lại vượt quá lịch của dự án?**  
-A: API tuân theo lịch dự án; các lần xuất hiện rơi vào ngày không làm việc sẽ bị bỏ qua hoặc được di chuyển tùy theo cài đặt của lịch.
+A7: Sử dụng `ByMonthDayRepetition` với `DayPosition = -1` (giá trị âm đếm từ cuối tháng) và đặt `WeekDay` cho phù hợp.
 
-**Q: Có thể xóa một lần xuất hiện cụ thể của nhiệm vụ định kỳ không?**  
-A: Có. Sau khi thêm nhiệm vụ định kỳ, bạn có thể lấy các lần xuất hiện riêng lẻ bằng `Task.GetOccurrences()` và xóa những lần không cần thiết.
+### Q8: Điều gì sẽ xảy ra nếu phạm vi lặp lại vượt quá lịch của dự án?
 
-**Q: Aspose.Tasks có tự động xử lý sự khác biệt múi giờ không?**  
-A: Thư viện lưu ngày giờ ở dạng UTC; bạn có thể chuyển sang giờ địa phương bằng các phương thức chuẩn của .NET `DateTime` nếu cần.
+A8: API tuân theo lịch dự án; các lần xuất hiện rơi vào ngày không làm việc sẽ bị bỏ qua hoặc được di chuyển tùy theo cài đặt của lịch.
+
+### Q9: Có thể xóa một lần xuất hiện cụ thể của nhiệm vụ định kỳ không?
+
+A9: Có. Sau khi thêm nhiệm vụ định kỳ, bạn có thể lấy các lần xuất hiện riêng lẻ bằng `Task.GetOccurrences()` và xóa những lần không cần thiết.
+
+### Q10: Aspose.Tasks có tự động xử lý sự khác biệt múi giờ không?
+
+A10: Thư viện lưu ngày giờ ở dạng UTC; bạn có thể chuyển sang giờ địa phương bằng các phương thức chuẩn của .NET `DateTime` nếu cần.
 
 ---
 

@@ -93,19 +93,17 @@ Látogassa meg a támogatási fórumot [itt](https://forum.aspose.com/c/tasks/15
 ### Q5: Megvásárolhatom az Aspose.Tasks-et?
 Igen, megvásárolhatja [itt](https://purchase.aspose.com/buy).
 
-## További gyakran ismételt kérdések
+### Q6: Használhatom ezt a technikát egy egyedi naptárral?
+Természetesen. Csak cserélje le a `project.get(Prj.CALENDAR)`-t a saját egyedi `Calendar` példányára.
 
-**K: Használhatom ezt a technikát egy egyedi naptárral?**  
-A: Természetesen. Csak cserélje le a `project.get(Prj.CALENDAR)`-t a saját egyedi `Calendar` példányára.
+### Q7: Figyelembe veszi a nem munkanapokat?
+Igen, a naptár munkavégzési idődefiníciói alkalmazásra kerülnek a befejezési dátum számításakor.
 
-**K: Figyelembe veszi a nem munkanapokat?**  
-A: Igen, a naptár munkavégzési idődefiníciói alkalmazásra kerülnek a befejezési dátum számításakor.
+### Q8: Van mód a befejezési dátum lekérésére tört órákra (pl. 3,5 óra)?
+Adjon át egy `double` értéket, például `3.5d`-t a `getTaskFinishDateFromDuration`-nek; az API kezeli a tört időtartamokat.
 
-**K: Van mód a befejezési dátum lekérésére tört órákra (pl. 3,5 óra)?**  
-A: Adjon át egy `double` értéket, például `3.5d`-t a `getTaskFinishDateFromDuration`-nek; az API kezeli a tört időtartamokat.
-
-**K: Hogyan formázzam a kimeneti dátumot?**  
-A: Használja a `java.time.format.DateTimeFormatter`-t a visszaadott `Date` objektumon, hogy a kívánt formátumban jelenítse meg.
+### Q9: Hogyan formázzam a kimeneti dátumot?
+Használja a `java.time.format.DateTimeFormatter`-t a visszaadott `Date` objektumon, hogy a kívánt formátumban jelenítse meg.
 
 ---
 

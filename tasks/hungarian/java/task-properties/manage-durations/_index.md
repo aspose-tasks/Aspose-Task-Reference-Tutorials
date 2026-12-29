@@ -112,22 +112,20 @@ Ideiglenes licencet szerezhet [ide](https://purchase.aspose.com/temporary-licens
 ### Elérhető-e ingyenes próba az Aspose.Tasks‑hez?
 Igen, az ingyenes próbaverziót [ide](https://releases.aspose.com/) érheti el, hogy felfedezze az Aspose.Tasks-et vásárlás előtt.
 
-## Gyakran Ismételt Kérdések
+### Hogyan változtathatom meg egy feladat időtartamát, miután már be lett állítva?
+Szerezze meg a jelenlegi időtartamot a `task.get(Tsk.DURATION)` metódussal, módosítsa (például `add`, `subtract` vagy `convert`), majd állítsa vissza a `task.set(Tsk.DURATION, newDuration)` segítségével.
 
-**Q: Hogyan változtathatom meg egy feladat időtartamát, miután már be lett állítva?**  
-A: Szerezze meg a jelenlegi időtartamot a `task.get(Tsk.DURATION)` metódussal, módosítsa (például `add`, `subtract` vagy `convert`), majd állítsa vissza a `task.set(Tsk.DURATION, newDuration)` segítségével.
+### Beállíthatok időtartamot percekben?
+Igen, használja a `TimeUnitType.Minute` értéket a `project.getDuration(value, TimeUnitType.Minute)` hívásakor.
 
-**Q: Beállíthatok időtartamot percekben?**  
-A: Igen, használja a `TimeUnitType.Minute` értéket a `project.getDuration(value, TimeUnitType.Minute)` hívásakor.
+### Az időtartam módosítása automatikusan frissíti a feladat kezdő‑ és befejező dátumát?
+Csak akkor, ha a projekt ütemezési módja automatikusra van állítva. Ellenkező esetben újraszámolhatja az ütemtervet a `project.calculateCriticalPath()` metódussal.
 
-**Q: Az időtartam módosítása automatikusan frissíti a feladat kezdő‑ és befejező dátumát?**  
-A: Csak akkor, ha a projekt ütemezési módja automatikusra van állítva. Ellenkező esetben újraszámolhatja az ütemtervet a `project.calculateCriticalPath()` metódussal.
+### Lehet-e az időtartamot nyers számként lekérni?
+Hívja a `duration.getTimeSpan()` metódust, hogy megkapja a numerikus értéket az aktuális időegységben.
 
-**Q: Lehet-e az időtartamot nyers számként lekérni?**  
-A: Hívja a `duration.getTimeSpan()` metódust, hogy megkapja a numerikus értéket az aktuális időegységben.
-
-**Q: Mi történik, ha a jelenlegi időtartamnál nagyobb értéket vonok le?**  
-A: Az API `ArgumentOutOfRangeException` kivételt dob. Mindig ellenőrizze, hogy a kapott időtartam pozitív maradjon.
+### Mi történik, ha a jelenlegi időtartamnál nagyobb értéket vonok le?
+Az API `ArgumentOutOfRangeException` kivételt dob. Mindig ellenőrizze, hogy a kapott időtartam pozitív maradjon.
 
 ---
 

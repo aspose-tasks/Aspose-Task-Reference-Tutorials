@@ -111,22 +111,20 @@ Aspose.Tasks는 Java 6 이상 버전과 호환됩니다.
 ### Aspose.Tasks의 무료 체험판이 있나요?
 예, 구매 전 Aspose.Tasks를 체험하려면 [여기](https://releases.aspose.com/)에서 무료 체험판에 접근하십시오.
 
-## 자주 묻는 질문
+### 작업의 기간을 설정한 뒤에 어떻게 변경하나요?
+`task.get(Tsk.DURATION)`으로 현재 기간을 가져오고, (`add`, `subtract`, `convert` 등) 원하는 대로 수정한 뒤 `task.set(Tsk.DURATION, newDuration)`으로 다시 설정합니다.
 
-**Q: 작업의 기간을 설정한 뒤에 어떻게 변경하나요?**  
-A: `task.get(Tsk.DURATION)`으로 현재 기간을 가져오고, (`add`, `subtract`, `convert` 등) 원하는 대로 수정한 뒤 `task.set(Tsk.DURATION, newDuration)`으로 다시 설정합니다.
+### 분 단위로 기간을 설정할 수 있나요?
+예, `project.getDuration(value, TimeUnitType.Minute)`을 호출하면 됩니다.
 
-**Q: 분 단위로 기간을 설정할 수 있나요?**  
-A: 예, `project.getDuration(value, TimeUnitType.Minute)`을 호출하면 됩니다.
+### 기간을 변경하면 작업의 시작 및 종료 날짜가 자동으로 업데이트되나요?
+프로젝트의 스케줄링 모드가 자동으로 설정된 경우에만 자동 업데이트됩니다. 그렇지 않다면 `project.calculateCriticalPath()`를 호출해 일정을 다시 계산해야 할 수 있습니다.
 
-**Q: 기간을 변경하면 작업의 시작 및 종료 날짜가 자동으로 업데이트되나요?**  
-A: 프로젝트의 스케줄링 모드가 자동으로 설정된 경우에만 자동 업데이트됩니다. 그렇지 않다면 `project.calculateCriticalPath()`를 호출해 일정을 다시 계산해야 할 수 있습니다.
+### 기간을 원시 숫자로 가져올 수 있나요?
+`duration.getTimeSpan()`을 호출하면 현재 시간 단위의 숫자 값을 얻을 수 있습니다.
 
-**Q: 기간을 원시 숫자로 가져올 수 있나요?**  
-A: `duration.getTimeSpan()`을 호출하면 현재 시간 단위의 숫자 값을 얻을 수 있습니다.
-
-**Q: 현재 기간보다 더 큰 값을 빼면 어떻게 되나요?**  
-A: API가 `ArgumentOutOfRangeException`을 발생시킵니다. 결과 기간이 양수인지 항상 검증하십시오.
+### 현재 기간보다 더 큰 값을 빼면 어떻게 되나요?
+API가 `ArgumentOutOfRangeException`을 발생시킵니다. 결과 기간이 양수인지 항상 검증하십시오.
 
 ---
 

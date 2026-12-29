@@ -104,22 +104,20 @@ R : Oui, des licences temporaires sont disponibles à l’achat [ici](https://
 ### Q : Où puis‑je trouver la documentation détaillée pour Aspose.Tasks for Java ?
 R : Vous pouvez consulter la documentation [ici](https://reference.aspose.com/tasks/java/) pour des guides complets et des références d’API.
 
-## Questions fréquemment posées supplémentaires
+### Q: Comment garantir que le fichier enregistré est compatible avec les versions antérieures de Microsoft Project ?
+R: Enregistrez le projet avec `SaveFileFormat.Xml` ; le XML est largement pris en charge par les différentes versions de Project.
 
-**Q : Comment garantir que le fichier enregistré est compatible avec les versions antérieures de Microsoft Project ?**  
-R : Enregistrez le projet avec `SaveFileFormat.Xml` ; le XML est largement pris en charge par les différentes versions de Project.
+### Q: Puis‑je replanifier uniquement un sous‑ensemble de tâches au lieu de l’ensemble du projet ?
+R: Oui, vous pouvez parcourir des tâches spécifiques et appeler `task.setStart(date)` après avoir calculé la nouvelle date de début.
 
-**Q : Puis‑je replanifier uniquement un sous‑ensemble de tâches au lieu de l’ensemble du projet ?**  
-R : Oui, vous pouvez parcourir des tâches spécifiques et appeler `task.setStart(date)` après avoir calculé la nouvelle date de début.
+### Q: Que se passe‑t‑il avec les allocations de ressources lors du replanification du travail non terminé ?
+R: Les affectations de ressources sont automatiquement déplacées pour correspondre aux nouvelles dates de début des tâches, préservant la logique d’allocation.
 
-**Q : Que se passe‑t‑il avec les allocations de ressources lors du replanification du travail non terminé ?**  
-R : Les affectations de ressources sont automatiquement déplacées pour correspondre aux nouvelles dates de début des tâches, préservant la logique d’allocation.
+### Q: Est‑il possible d’annuler une opération de replanification programmatiquement ?
+R: Vous pouvez recharger le fichier de projet original (ou une sauvegarde) pour annuler les modifications.
 
-**Q : Est‑il possible d’annuler une opération de replanification programmatiquement ?**  
-R : Vous pouvez recharger le fichier de projet original (ou une sauvegarde) pour annuler les modifications.
-
-**Q : Aspose.Tasks prend‑il en charge l’enregistrement dans d’autres formats comme .mpp ?**  
-R : Absolument. Utilisez `SaveFileFormat.MPP` pour enregistrer au format natif Microsoft Project.
+### Q: Aspose.Tasks prend‑il en charge l’enregistrement dans d’autres formats comme .mpp ?
+R: Absolument. Utilisez `SaveFileFormat.MPP` pour enregistrer au format natif Microsoft Project.
 
 ---
 

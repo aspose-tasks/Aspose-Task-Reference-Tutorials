@@ -98,19 +98,17 @@ A4: Destek forumunu [here](https://forum.aspose.com/c/tasks/15) adresinden ziyar
 ### Q5: Aspose.Tasks'ı satın alabilir miyim?
 A5: Evet, [here](https://purchase.aspose.com/buy) adresinden satın alabilirsiniz.
 
-## Additional Frequently Asked Questions
+### Q6: Bu tekniği özel bir takvimle kullanabilir miyim?
+A6: Kesinlikle. `project.get(Prj.CALENDAR)` ifadesini kendi özel `Calendar` örneğinizle değiştirmeniz yeterlidir.
 
-**Q: Bu tekniği özel bir takvimle kullanabilir miyim?**  
-A: Kesinlikle. `project.get(Prj.CALENDAR)` ifadesini kendi özel `Calendar` örneğinizle değiştirmeniz yeterlidir.
+### Q7: Metod çalışma gün olmayan günleri dikkate alıyor mu?
+A7: Evet, takvimin çalışma zamanı tanımları bitiş tarihi hesaplanırken uygulanır.
 
-**Q: Metod çalışma gün olmayan günleri dikkate alıyor mu?**  
-A: Evet, takvimin çalışma zamanı tanımları bitiş tarihi hesaplanırken uygulanır.
+### Q8: Kesirli saatler (ör. 3.5 saat) için bitiş tarihini almanın bir yolu var mı?
+A8: `getTaskFinishDateFromDuration` metoduna `3.5d` gibi bir `double` değer geçirin; API kesirli süreleri işler.
 
-**Q: Kesirli saatler (ör. 3.5 saat) için bitiş tarihini almanın bir yolu var mı?**  
-A: `getTaskFinishDateFromDuration` metoduna `3.5d` gibi bir `double` değer geçirin; API kesirli süreleri işler.
-
-**Q: Çıktı tarihini nasıl biçimlendirebilirim?**  
-A: Dönen `Date` nesnesi üzerinde `java.time.format.DateTimeFormatter` kullanarak istediğiniz formatta görüntüleyin.
+### Q9: Çıktı tarihini nasıl biçimlendirebilirim?
+A9: Dönen `Date` nesnesi üzerinde `java.time.format.DateTimeFormatter` kullanarak istediğiniz formatta görüntüleyin.
 
 ---
 

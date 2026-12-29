@@ -110,22 +110,20 @@ Aspose.Tasks 相容於 Java 6 及之後的版本。
 ### 是否提供 Aspose.Tasks 的免費試用？
 可以，您可於[此處](https://releases.aspose.com/)取得免費試用，先行體驗 Aspose.Tasks 後再決定是否購買。
 
-## 常見問題
+### 如何在已設定工期後變更任務的工期？
+先使用 `task.get(Tsk.DURATION)` 取得目前的工期，進行修改（例如 `add`、`subtract` 或 `convert`），再以 `task.set(Tsk.DURATION, newDuration)` 設回。
 
-**Q: 如何在已設定工期後變更任務的工期？**  
-A: 先使用 `task.get(Tsk.DURATION)` 取得目前的工期，進行修改（例如 `add`、`subtract` 或 `convert`），再以 `task.set(Tsk.DURATION, newDuration)` 設回。
+### 我可以以分鐘為單位設定工期嗎？
+可以，呼叫 `project.getDuration(value, TimeUnitType.Minute)` 時使用 `TimeUnitType.Minute`。
 
-**Q: 我可以以分鐘為單位設定工期嗎？**  
-A: 可以，呼叫 `project.getDuration(value, TimeUnitType.Minute)` 時使用 `TimeUnitType.Minute`。
+### 變更工期是否會自動更新任務的開始與結束日期？
+只有在專案的排程模式設定為自動時才會自動更新。否則，您可能需要使用 `project.calculateCriticalPath()` 重新計算排程。
 
-**Q: 變更工期是否會自動更新任務的開始與結束日期？**  
-A: 只有在專案的排程模式設定為自動時才會自動更新。否則，您可能需要使用 `project.calculateCriticalPath()` 重新計算排程。
+### 是否可以將工期以原始數值取得？
+呼叫 `duration.getTimeSpan()` 可取得目前時間單位下的數值。
 
-**Q: 是否可以將工期以原始數值取得？**  
-A: 呼叫 `duration.getTimeSpan()` 可取得目前時間單位下的數值。
-
-**Q: 若我減去的時間超過目前工期會發生什麼事？**  
-A: API 會拋出 `ArgumentOutOfRangeException`。請務必驗證結果工期仍為正值。
+### 若我減去的時間超過目前工期會發生什麼事？
+API 會拋出 `ArgumentOutOfRangeException`。請務必驗證結果工期仍為正值。
 
 ---
 

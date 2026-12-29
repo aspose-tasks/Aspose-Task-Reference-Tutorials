@@ -156,21 +156,20 @@ Puoi ottenere supporto dal forum della community di Aspose.Tasks (https://forum.
 ### Posso acquistare una licenza temporanea per Aspose.Tasks?
 Sì, le licenze temporanee sono disponibili per l'acquisto nella pagina delle licenze temporanee di Aspose (https://purchase.aspose.com/temporary-license/).
 
-## FAQ
-**Q: Come integri questo codice in un servizio web?**  
-**A:** Avvolgi la creazione del progetto e la logica di salvataggio dello stream all'interno di un endpoint REST, quindi restituisci l'array di byte dello stream come risposta HTTP.
+### Come integri questo codice in un servizio web?
+Avvolgi la creazione del progetto e la logica di salvataggio dello stream all'interno di un endpoint REST, quindi restituisci l'array di byte dello stream come risposta HTTP.
 
-**Q: Posso salvare il progetto in uno stream di memoria invece che in un file?**  
-**A:** Sì, sostituisci `Files.newOutputStream` con un `java.io.ByteArrayOutputStream` e passalo a `newProject.save`.
+### Posso salvare il progetto in uno stream di memoria invece che in un file?
+Sì, sostituisci `Files.newOutputStream` con un `java.io.ByteArrayOutputStream` e passalo a `newProject.save`.
 
-**Q: Cosa devo fare se devo aggiungere attività dopo aver creato il progetto vuoto?**  
-**A:** Usa l'API `Project.getRootTask().getChildren().add(new Task())` prima di chiamare `save`.
+### Cosa devo fare se devo aggiungere attività dopo aver creato il progetto vuoto?
+Usa l'API `Project.getRootTask().getChildren().add(new Task())` prima di chiamare `save`.
 
-**Q: Aspose.Tasks supporta funzionalità specifiche di versione come le board Agile?**  
-**A:** La libreria supporta la maggior parte delle funzionalità dei file Project moderni, inclusi i campi relativi ad Agile, ma è necessario utilizzare il `SaveFileFormat` appropriato.
+### Aspose.Tasks supporta funzionalità specifiche di versione come le board Agile?
+La libreria supporta la maggior parte delle funzionalità dei file Project moderni, inclusi i campi relativi ad Agile, ma è necessario utilizzare il `SaveFileFormat` appropriato.
 
-**Q: Come posso garantire che l'XML generato sia conforme allo schema di MS Project?**  
-**A:** La libreria valida automaticamente l'output rispetto allo schema ufficiale quando si salva nel formato `Xml`.
+### Come posso garantire che l'XML generato sia conforme allo schema di MS Project?
+La libreria valida automaticamente l'output rispetto allo schema ufficiale quando si salva nel formato `Xml`.
 
 ---
 

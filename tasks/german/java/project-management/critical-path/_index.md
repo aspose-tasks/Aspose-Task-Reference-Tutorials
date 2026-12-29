@@ -101,23 +101,26 @@ Die Berechnung des **kritischen Pfads in MS Project** mit Aspose.Tasks für Java
 ## FAQ
 ### Q: Kann ich Aspose.Tasks für Java mit jeder Version von MS Project‑Dateien verwenden?
 A: Ja, Aspose.Tasks für Java unterstützt verschiedene Versionen von MS Project‑Dateien, einschließlich .mpp‑Dateien von MS Project 2003 bis MS Project 2019.  
+
 ### Q: Gibt es eine kostenlose Testversion für Aspose.Tasks für Java?
 A: Ja, Sie können eine kostenlose Testversion von [hier](https://releases.aspose.com/) herunterladen.  
+
 ### Q: Wo finde ich Support für Aspose.Tasks für Java?
 A: Sie finden Support im [Aspose.Tasks‑Forum](https://forum.aspose.com/c/tasks/15).  
+
 ### Q: Kann ich eine temporäre Lizenz für Aspose.Tasks für Java erwerben?
 A: Ja, Sie können eine temporäre Lizenz von [hier](https://purchase.aspose.com/temporary-license/) erwerben.  
+
 ### Q: Wie kann ich Aspose.Tasks für Java kaufen?
 A: Sie können Aspose.Tasks für Java über die Website [hier](https://purchase.aspose.com/buy) erwerben.
 
-## Häufig gestellte Fragen
-**Q: Beeinflusst das Setzen des Berechnungsmodus auf automatisch die Leistung?**  
+### Q: Beeinflusst das Setzen des Berechnungsmodus auf automatisch die Leistung?
 A: Es löst nach jeder Änderung Neuberechnungen aus, was für kleine bis mittlere Projekte ideal ist. Bei sehr großen Zeitplänen können Sie zum manuellen Modus wechseln, Massenänderungen vornehmen und dann einmal neu berechnen.
 
-**Q: Kann ich den kritischen Pfad in eine CSV‑Datei exportieren?**  
+### Q: Kann ich den kritischen Pfad in eine CSV‑Datei exportieren?
 A: Ja – iterieren Sie über `project.getCriticalPath()` und schreiben Sie die Eigenschaften jeder Aufgabe mit Standard‑Java‑I/O in eine CSV.
 
-**Q: Ist es möglich, kritische Aufgaben in der ursprünglichen .mpp‑Datei hervorzuheben?**  
+### Q: Ist es möglich, kritische Aufgaben in der ursprünglichen .mpp‑Datei hervorzuheben?
 A: Absolut. Setzen Sie das Flag `Tsk.IS_CRITICAL` oder ändern Sie die Aufgabenformatierung über die API und speichern Sie das Projekt anschließend.
 
 ---

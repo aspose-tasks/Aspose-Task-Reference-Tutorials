@@ -175,21 +175,20 @@ Igen, az Aspose.Tasks számos projektmenedzsment funkciót kínál, beleértve a
 ### Hol találok támogatást az Aspose.Tasks-hez?
 Támogatást az Aspose.Tasks-hez a [Aspose.Tasks fórumon](https://forum.aspose.com/c/tasks/15) talál, ahol kérdéseket tehet fel és más felhasználókkal léphet kapcsolatba.
 
-## További gyakran ismételt kérdések
-**Q: Kell meghívni a `setBaseline`-t minden feladatra külön-külön?**  
-A: Nem. A `project.setBaseline(BaselineType.Baseline)` meghívása egyszerre rögzíti az alapvonalat a projekt összes feladata számára.
+### Kell meghívni a `setBaseline`-t minden feladatra külön-külön?
+Nem. A `project.setBaseline(BaselineType.Baseline)` meghívása egyszerre rögzíti az alapvonalat a projekt összes feladata számára.
 
-**Q: Hogyan állíthatok be köztes alapvonalat egy adott feladatra?**  
-A: Használja a `project.setBaseline(BaselineType.Baseline1)`-et (vagy Baseline2‑Baseline10) a feladat ütemezésének frissítése után.
+### Hogyan állíthatok be köztes alapvonalat egy adott feladatra?
+Használja a `project.setBaseline(BaselineType.Baseline1)`-et (vagy Baseline2‑Baseline10) a feladat ütemezésének frissítése után.
 
-**Q: Lehetséges a alapvonal adatokat CSV‑be exportálni?**  
-A: Igen. Iteráljon a `task.getBaselines()`-en, és írja a kívánt mezőket egy CSV fájlba a szabványos Java I/O használatával.
+### Lehetséges a alapvonal adatokat CSV‑be exportálni?
+Igen. Iteráljon a `task.getBaselines()`-en, és írja a kívánt mezőket egy CSV fájlba a szabványos Java I/O használatával.
 
-**Q: Olvashatok egy meglévő .mpp fájlt, amely már tartalmaz alapvonalakat?**  
-A: Természetesen. Töltse be a fájlt a `new Project("myproject.mpp")` segítségével, majd a fenti módon férjen hozzá minden feladat alapvonalához.
+### Olvashatok egy meglévő .mpp fájlt, amely már tartalmaz alapvonalakat?
+Természetesen. Töltse be a fájlt a `new Project("myproject.mpp")` segítségével, majd a fenti módon férjen hozzá minden feladat alapvonalához.
 
-**Q: Kezeli az Aspose.Tasks a több projektből álló fájlokat?**  
-A: Az Aspose.Tasks egy‑projekt .mpp fájlokkal dolgozik. Több projekt esetén programozottan kombinálja a projekteket.
+### Kezeli az Aspose.Tasks a több projektből álló fájlokat?
+Az Aspose.Tasks egy‑projekt .mpp fájlokkal dolgozik. Több projekt esetén programozottan kombinálja a projekteket.
 
 ---
 

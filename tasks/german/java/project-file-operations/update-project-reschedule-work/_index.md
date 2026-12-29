@@ -89,30 +89,32 @@ In diesem Tutorial haben wir behandelt, wie man **Projektarbeit aktualisiert**, 
 ## Häufig gestellte Fragen
 ### Frage: Kann Aspose.Tasks für Java komplexe Projektstrukturen verarbeiten?
 A: Ja, Aspose.Tasks für Java bietet robuste APIs, um Aufgaben, Abhängigkeiten, Ressourcen und andere Projektelemente effizient zu verwalten.  
+
 ### Frage: Gibt es eine Testversion von Aspose.Tasks für Java?
 A: Ja, Sie können eine kostenlose Testversion von [hier](https://releases.aspose.com/) erhalten.  
+
 ### Frage: Wie kann ich Support für Aspose.Tasks für Java erhalten?
 A: Sie können das [Aspose.Tasks‑Forum](https://forum.aspose.com/c/tasks/15) für Unterstützung oder Fragen besuchen.  
+
 ### Frage: Kann ich eine temporäre Lizenz für Aspose.Tasks für Java erwerben?
 A: Ja, temporäre Lizenzen können [hier](https://purchase.aspose.com/temporary-license/) erworben werden.  
+
 ### Frage: Wo finde ich detaillierte Dokumentation für Aspose.Tasks für Java?
 A: Sie können die Dokumentation [hier](https://reference.aspose.com/tasks/java/) für umfassende Anleitungen und API‑Referenzen einsehen.
 
-## Weitere häufig gestellte Fragen
-
-**Frage: Wie stelle ich sicher, dass die gespeicherte Datei mit älteren Versionen von Microsoft Project kompatibel ist?**  
+### Frage: Wie stelle ich sicher, dass die gespeicherte Datei mit älteren Versionen von Microsoft Project kompatibel ist?
 A: Speichern Sie das Projekt mit `SaveFileFormat.Xml`; XML wird von den meisten Project‑Versionen unterstützt.
 
-**Frage: Kann ich nur einen Teil der Aufgaben statt des gesamten Projekts neu planen?**  
+### Frage: Kann ich nur einen Teil der Aufgaben statt des gesamten Projekts neu planen?
 A: Ja, Sie können über bestimmte Aufgaben iterieren und `task.setStart(date)` aufrufen, nachdem Sie das neue Startdatum berechnet haben.
 
-**Frage: Was passiert mit den Ressourcenallokationen, wenn ich unvollständige Arbeit neu plane?**  
+### Frage: Was passiert mit den Ressourcenallokationen, wenn ich unvollständige Arbeit neu plane?
 A: Ressourcen‑Zuweisungen werden automatisch angepasst, um den neuen Aufgaben‑Startdaten zu entsprechen, wodurch die Zuweisungslogik erhalten bleibt.
 
-**Frage: Ist es möglich, eine NeupLAN‑Operation programmgesteuert rückgängig zu machen?**  
+### Frage: Ist es möglich, eine NeupLAN‑Operation programmgesteuert rückgängig zu machen?
 A: Sie können die ursprüngliche Projektdatei (oder ein Backup) neu laden, um Änderungen rückgängig zu machen.
 
-**Frage: Unterstützt Aspose.Tasks das Speichern in anderen Formaten wie .mpp?**  
+### Frage: Unterstützt Aspose.Tasks das Speichern in anderen Formaten wie .mpp?
 A: Absolut. Verwenden Sie `SaveFileFormat.MPP`, um im nativen Microsoft Project‑Format zu speichern.
 
 ---

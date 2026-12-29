@@ -171,8 +171,6 @@ A: Ja, en fullt funktionell provversion finns tillgänglig från [download a fre
 **Q: Var kan jag söka hjälp eller support för Aspose.Tasks?**  
 A: Det officiella Aspose.Tasks‑forumet är den bästa platsen för hjälp – besök Aspose.Tasks‑forumet [here](https://forum.aspose.com/c/tasks/15).
 
-## Ytterligare FAQ (AI‑optimerad)
-
 **Q: Hur extraherar jag programatiskt bara valutasymbolen i Java?**  
 A: Anropa `project.get(Prj.CURRENCY_SYMBOL)` och kasta resultatet till `String`. Detta returnerar den exakta symbolen som används i projektfilen.
 

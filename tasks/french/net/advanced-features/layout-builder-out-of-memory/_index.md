@@ -106,42 +106,45 @@ En capturant `ApsLayoutBuilderOutOfMemoryException` vous **gérez l’exception 
 
 ## FAQ
 
-### Q1 : Qu'est‑ce qu'Aspose.Tasks pour .NET ?
+### Q1: Qu'est‑ce qu'Aspose.Tasks pour .NET ?
 
-A1 : Aspose.Tasks pour .NET est une API puissante qui permet aux développeurs de manipuler les fichiers Microsoft Project de façon programmatique dans les applications .NET.
+A1: Aspose.Tasks pour .NET est une API puissante qui permet aux développeurs de manipuler les fichiers Microsoft Project de façon programmatique dans les applications .NET.
 
-### Q2 : Comment obtenir une licence temporaire pour Aspose.Tasks ?
+### Q2: Comment obtenir une licence temporaire pour Aspose.Tasks ?
 
-A2 : Vous pouvez obtenir une licence temporaire pour Aspose.Tasks en visitant [ce lien](https://purchase.aspose.com/temporary-license/).
+A2: Vous pouvez obtenir une licence temporaire pour Aspose.Tasks en visitant [ce lien](https://purchase.aspose.com/temporary-license/).
 
-### Q3 : Aspose.Tasks est‑il adapté à la gestion de gros fichiers de projet ?
+### Q3: Aspose.Tasks est‑il adapté à la gestion de gros fichiers de projet ?
 
-A3 : Oui, Aspose.Tasks propose des fonctionnalités et des optimisations pour gérer efficacement de gros fichiers de projet, mais les développeurs doivent tout de même envisager des stratégies de gestion de la mémoire.
+A3: Oui, Aspose.Tasks propose des fonctionnalités et des optimisations pour gérer efficacement de gros fichiers de projet, mais les développeurs doivent tout de même envisager des stratégies de gestion de la mémoire.
 
-### Q4 : Puis‑je personnaliser l'apparence des diagrammes de Gantt avec Aspose.Tasks ?
+### Q4: Puis‑je personnaliser l'apparence des diagrammes de Gantt avec Aspose.Tasks ?
 
-A4 : Absolument ! Aspose.Tasks offre de vastes possibilités de personnalisation de l’apparence et de la mise en page des diagrammes de Gantt selon vos besoins.
+A4: Absolument ! Aspose.Tasks offre de vastes possibilités de personnalisation de l’apparence et de la mise en page des diagrammes de Gantt selon vos besoins.
 
-### Q5 : Où puis‑je trouver plus d'aide et de support pour Aspose.Tasks ?
+### Q5: Où puis‑je trouver plus d'aide et de support pour Aspose.Tasks ?
 
-A5 : Vous pouvez trouver plus d’aide et de support, ainsi que rejoindre la communauté, sur le [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
+A5: Vous pouvez trouver plus d’aide et de support, ainsi que rejoindre la communauté, sur le [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 
-## Questions fréquemment posées
+### Q6: Comment réduire l'utilisation de la mémoire lors de l'enregistrement d'une image de projet ?
 
-**Q : Comment réduire l'utilisation de la mémoire lors de l'enregistrement d'une image de projet ?**  
-A : Diminuez la résolution de l'image, limitez la plage de l’échelle de temps, ou enregistrez le diagramme en plusieurs segments plus petits.
+A6: Diminuez la résolution de l'image, limitez la plage de l’échelle de temps, ou enregistrez le diagramme en plusieurs segments plus petits.
 
-**Q : Est‑il possible de diffuser l'image directement dans une réponse web ?**  
-A : Oui, vous pouvez utiliser `project.Save(stream, options)` et écrire le flux dans la réponse HTTP.
+### Q7: Est‑il possible de diffuser l'image directement dans une réponse web ?
 
-**Q : Aspose.Tasks prend‑il en charge .NET Core et .NET 5/6 ?**  
-A : La bibliothèque est entièrement compatible avec .NET Core, .NET 5 et .NET 6.
+A7: Oui, vous pouvez utiliser `project.Save(stream, options)` et écrire le flux dans la réponse HTTP.
 
-**Q : Que faire si je rencontre toujours une erreur de manque de mémoire après optimisation ?**  
-A : Envisagez de traiter le projet sur une machine disposant de plus de RAM ou de déléguer le rendu à un service d’arrière‑plan.
+### Q8: Aspose.Tasks prend‑il en charge .NET Core et .NET 5/6 ?
 
-**Q : Puis‑je exporter le diagramme de Gantt vers d'autres formats que PNG ?**  
-A : Oui, `ImageSaveOptions` prend en charge JPEG, BMP et TIFF en plus de PNG.
+A8: La bibliothèque est entièrement compatible avec .NET Core, .NET 5 et .NET 6.
+
+### Q9: Que faire si je rencontre toujours une erreur de manque de mémoire après optimisation ?
+
+A9: Envisagez de traiter le projet sur une machine disposant de plus de RAM ou de déléguer le rendu à un service d’arrière‑plan.
+
+### Q10: Puis‑je exporter le diagramme de Gantt vers d'autres formats que PNG ?
+
+A10: Oui, `ImageSaveOptions` prend en charge JPEG, BMP et TIFF en plus de PNG.
 
 ---
 

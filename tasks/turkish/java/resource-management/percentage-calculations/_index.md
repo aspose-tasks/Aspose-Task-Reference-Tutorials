@@ -105,23 +105,6 @@ Kod önce kaynağın bir adı olduğundan emin olur ve ardından o kaynak için 
 - **Yanlış yüzdeler** – Kaynağın gerçekten atanmış işi olup olmadığını doğrulayın; aksi takdirde yüzde `0` olur.  
 - **Lisans hataları** – Çalışma zamanı kısıtlamalarından kaçınmak için geçerli bir Aspose.Tasks lisansı veya geçici bir değerlendirme lisansı kullanın.
 
-## Sıkça Sorulan Sorular (Orijinal)
-
-### Aspose.Tasks for Java'ı diğer Java çerçeveleriyle kullanabilir miyim?
-Evet, Aspose.Tasks for Java Spring, Hibernate ve diğer çeşitli Java çerçeveleriyle uyumludur.
-
-### Aspose.Tasks tüm Microsoft Project dosya sürümlerini destekliyor mu?
-Aspose.Tasks, MPP, MPT, XML ve daha fazlası dahil olmak üzere tüm Microsoft Project dosya sürümlerini destekler.
-
-### Aspose.Tasks ile proje takvimlerini manipüle edebilir miyim?
-Kesinlikle, Aspose.Tasks görevler, kaynaklar, takvimler ve daha fazlası dahil olmak üzere proje takvimlerini manipüle etmek için kapsamlı özellikler sunar.
-
-### Aspose.Tasks desteği için bir topluluk forumu var mı?
-Evet, Aspose.Tasks topluluk forumunda [buradan](https://forum.aspose.com/c/tasks/15) yardım bulabilir ve diğer kullanıcılarla etkileşime geçebilirsiniz.
-
-### Aspose.Tasks değerlendirme amaçlı geçici lisanslar sunuyor mu?
-Evet, değerlendirme için geçici bir lisansı [buradan](https://purchase.aspose.com/temporary-license/) edinebilirsiniz.
-
 ## Ek SSS
 
 **S:** Çıktıyı yüzde işaretiyle gösterecek şekilde nasıl biçimlendiririm?  
@@ -135,6 +118,21 @@ Evet, değerlendirme için geçici bir lisansı [buradan](https://purchase.aspos
 
 **S:** Bu, Project Online (bulut) dosyalarıyla çalışır mı?  
 **C:** Öncelikle .mpp dosyasını yerel olarak indirmeniz gerekir; Aspose.Tasks dosya formatıyla çalışır, bulut hizmetiyle doğrudan etkileşime girmez.
+
+**S: Aspose.Tasks for Java'ı diğer Java çerçeveleriyle kullanabilir miyim?**  
+**C:** Evet, Aspose.Tasks for Java Spring, Hibernate ve diğer çeşitli Java çerçeveleriyle uyumludur.
+
+**S: Aspose.Tasks tüm Microsoft Project dosya sürümlerini destekliyor mu?**  
+**C:** Aspose.Tasks, MPP, MPT, XML ve daha fazlası dahil olmak üzere tüm Microsoft Project dosya sürümlerini destekler.
+
+**S: Aspose.Tasks ile proje takvimlerini manipüle edebilir miyim?**  
+**C:** Kesinlikle, Aspose.Tasks görevler, kaynaklar, takvimler ve daha fazlası dahil olmak üzere proje takvimlerini manipüle etmek için kapsamlı özellikler sunar.
+
+**S: Aspose.Tasks desteği için bir topluluk forumu var mı?**  
+**C:** Evet, Aspose.Tasks topluluk forumunda [buradan](https://forum.aspose.com/c/tasks/15) yardım bulabilir ve diğer kullanıcılarla etkileşime geçebilirsiniz.
+
+**S: Aspose.Tasks değerlendirme amaçlı geçici lisanslar sunuyor mu?**  
+**C:** Evet, değerlendirme için geçici bir lisansı [buradan](https://purchase.aspose.com/temporary-license/) edinebilirsiniz.
 
 ## Aspose.Tasks Kullanımının Sayısal Yararları
 Aspose.Tasks **30+ dosya formatını** (MPP, MPT, XML, CSV vb.) destekler ve **10.000’e kadar görev** içeren projeleri, verileri akış halinde işleyerek bellek kullanımını 200 MB’nin altında tutarak işleyebilir. Kütüphanenin **salt‑okunur `Rsc.PERCENT_WORK_COMPLETE`** alanı O(n) sürede hesaplanır; bu, büyük takvimlerde bile hızlı veri alımını garanti eder.

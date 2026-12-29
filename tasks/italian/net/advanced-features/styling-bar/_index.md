@@ -154,19 +154,21 @@ A4: Sebbene Aspose.Tasks fornisca stili di barra predefiniti, gli sviluppatori p
 
 A5: Sì, è possibile recuperare e modificare gli stili di barra esistenti programmaticamente usando l'API di Aspose.Tasks per .NET.
 
-## Domande frequenti
+### Q6: Come modifico il colore della barra per le attività regolari invece delle milestone?
 
-**Q: Come modifico il colore della barra per le attività regolari invece delle milestone?**  
-A: Imposta `style.ItemType = BarItemType.Task;` e assegna `style.BarColor` al `Color` desiderato.
+A6: Imposta `style.ItemType = BarItemType.Task;` e assegna `style.BarColor` al `Color` desiderato.
 
-**Q: Posso usare questo approccio per stilizzare le barre durante l'esportazione in HTML?**  
-A: Sì. Usa `HtmlSaveOptions` e popola la sua collezione `BarStyles` allo stesso modo.
+### Q7: Posso usare questo approccio per stilizzare le barre durante l'esportazione in HTML?
 
-**Q: Esiste un limite al numero di stili di barra che posso definire?**  
-A: Praticamente no; puoi aggiungerne quanti ne servono, ma tieni presente le prestazioni per collezioni molto grandi.
+A7: Sì. Usa `HtmlSaveOptions` e popola la sua collezione `BarStyles` allo stesso modo.
 
-**Q: Devo chiamare `project.Calculate()` dopo aver modificato gli stili?**  
-A: No, gli stili vengono applicati durante l'operazione di salvataggio; il ricalcolo è necessario solo per modifiche alla pianificazione.
+### Q8: Esiste un limite al numero di stili di barra che posso definire?
+
+A8: Praticamente no; puoi aggiungerne quanti ne servono, ma tieni presente le prestazioni per collezioni molto grandi.
+
+### Q9: Devo chiamare `project.Calculate()` dopo aver modificato gli stili?
+
+A9: No, gli stili vengono applicati durante l'operazione di salvataggio; il ricalcolo è necessario solo per modifiche alla pianificazione.
 
 ---
 

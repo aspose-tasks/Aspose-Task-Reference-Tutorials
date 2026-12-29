@@ -157,21 +157,20 @@ Je kunt ondersteuning krijgen via het Aspose.Tasks community‑forum (https://fo
 ### Kan ik een tijdelijke licentie kopen voor Aspose.Tasks?
 Ja, tijdelijke licenties zijn verkrijgbaar via de Aspose tijdelijke licentiepagina (https://purchase.aspose.com/temporary-license/).
 
-## FAQ
-**Q: Hoe integreer ik deze code in een webservice?**  
-A: Plaats de project‑creatie‑ en stream‑opslaalogica in een REST‑endpoint en retourneer vervolgens de byte‑array van de stream als HTTP‑respons.
+### Hoe integreer ik deze code in een webservice?
+Plaats de project‑creatie‑ en stream‑opslaalogica in een REST‑endpoint en retourneer vervolgens de byte‑array van de stream als HTTP‑respons.
 
-**Q: Kan ik het project opslaan naar een geheugen‑stream in plaats van een bestand?**  
-A: Ja, vervang `Files.newOutputStream` door een `java.io.ByteArrayOutputStream` en geef deze door aan `newProject.save`.
+### Kan ik het project opslaan naar een geheugen‑stream in plaats van een bestand?
+Ja, vervang `Files.newOutputStream` door een `java.io.ByteArrayOutputStream` en geef deze door aan `newProject.save`.
 
-**Q: Wat als ik taken moet toevoegen na het maken van het lege project?**  
-A: Gebruik de `Project.getRootTask().getChildren().add(new Task())`‑API vóór het aanroepen van `save`.
+### Wat als ik taken moet toevoegen na het maken van het lege project?
+Gebruik de `Project.getRootTask().getChildren().add(new Task())`‑API vóór het aanroepen van `save`.
 
-**Q: Ondersteunt Aspose.Tasks versie‑specifieke functies zoals Agile‑borden?**  
-A: De bibliotheek ondersteunt de meeste functies van moderne Project‑bestanden, inclusief Agile‑gerelateerde velden, maar je moet het juiste `SaveFileFormat` gebruiken.
+### Ondersteunt Aspose.Tasks versie‑specifieke functies zoals Agile‑borden?
+De bibliotheek ondersteunt de meeste functies van moderne Project‑bestanden, inclusief Agile‑gerelateerde velden, maar je moet het juiste `SaveFileFormat` gebruiken.
 
-**Q: Hoe kan ik ervoor zorgen dat de gegenereerde XML voldoet aan het MS Project‑schema?**  
-A: De bibliotheek valideert automatisch de output tegen het officiële schema bij het opslaan in `Xml`‑formaat.
+### Hoe kan ik ervoor zorgen dat de gegenereerde XML voldoet aan het MS Project‑schema?
+De bibliotheek valideert automatisch de output tegen het officiële schema bij het opslaan in `Xml`‑formaat.
 
 ---
 

@@ -143,31 +143,33 @@ En tirant parti d’Aspose.Tasks for Java, vous pouvez facilement **calculer la 
 ## FAQ
 ### Q : Puis‑je utiliser Aspose.Tasks for Java pour calculer dynamiquement les coûts d’affectation des ressources ?
 R : Oui, vous pouvez calculer les coûts d’affectation dynamiquement en utilisant l’API Aspose.Tasks for Java.  
+
 ### Q : Aspose.Tasks for Java est‑il compatible avec tous les formats de fichiers de projet ?
 R : Aspose.Tasks for Java prend en charge divers formats de fichiers de projet, y compris MPP, XML et MPX.  
+
 ### Q : Comment obtenir du support pour Aspose.Tasks for Java ?
 R : Vous pouvez obtenir du support en visitant le [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) ou en contactant directement le support Aspose.  
+
 ### Q : Puis‑je essayer Aspose.Tasks for Java avant de l’acheter ?
 R : Oui, vous pouvez télécharger une version d’essai gratuite depuis le [site Web](https://releases.aspose.com/).  
+
 ### Q : Ai‑je besoin d’une licence temporaire pour utiliser Aspose.Tasks for Java en version d’essai ?
 R : Non, une licence temporaire n’est pas requise pour l’utilisation en version d’essai. Cependant, elle est recommandée pour les environnements de production.
 
-## Questions fréquemment posées
+### Q: Comment exporter la variance de coût calculée vers un rapport Excel ?
+R: Après avoir parcouru les affectations, vous pouvez utiliser Aspose.Cells pour écrire les valeurs dans une feuille de calcul, en associant chaque ID d’affectation à son CV.
 
-**Q : Comment exporter la variance de coût calculée vers un rapport Excel ?**  
-R : Après avoir parcouru les affectations, vous pouvez utiliser Aspose.Cells pour écrire les valeurs dans une feuille de calcul, en associant chaque ID d’affectation à son CV.
+### Q: Est‑il possible de filtrer les affectations par une ressource spécifique avant de calculer la variance ?
+R: Oui, vous pouvez utiliser `project.getResourceAssignments().where(ra -> ra.getResource().getUid() == desiredResourceId)` pour limiter la boucle.
 
-**Q : Est‑il possible de filtrer les affectations par une ressource spécifique avant de calculer la variance ?**  
-R : Oui, vous pouvez utiliser `project.getResourceAssignments().where(ra -> ra.getResource().getUid() == desiredResourceId)` pour limiter la boucle.
+### Q: Que signifie une variance de coût négative ?
+R: Une variance négative indique que le coût réel (ACWP) dépasse la valeur acquise (BCWP), signalant un dépassement à investiguer.
 
-**Q : Que signifie une variance de coût négative ?**  
-R : Une variance négative indique que le coût réel (ACWP) dépasse la valeur acquise (BCWP), signalant un dépassement à investiguer.
+### Q: Puis‑je mettre à jour les champs de coût par programme puis enregistrer le projet ?
+R: Absolument. Utilisez `ra.set(Asn.COST, new BigDecimal("1500"))` puis appelez `project.save("updated.mpp")`.
 
-**Q : Puis‑je mettre à jour les champs de coût par programme puis enregistrer le projet ?**  
-R : Absolument. Utilisez `ra.set(Asn.COST, new BigDecimal("1500"))` puis appelez `project.save("updated.mpp")`.
-
-**Q : Aspose.Tasks gère‑t‑il automatiquement la conversion des devises ?**  
-R : La bibliothèque stocke les valeurs numériques brutes ; vous devez appliquer vous‑même toute logique de conversion nécessaire avant la présentation.
+### Q: Aspose.Tasks gère‑t‑il automatiquement la conversion des devises ?
+R: La bibliothèque stocke les valeurs numériques brutes ; vous devez appliquer vous‑même toute logique de conversion nécessaire avant la présentation.
 
 ---
 

@@ -169,21 +169,20 @@ MS Project のタスクベースラインは、タスクの最初の計画スケ
 ### Aspose.Tasks のサポートはどこで得られますか？
 Aspose.Tasks のサポートは [Aspose.Tasks フォーラム](https://forum.aspose.com/c/tasks/15) で利用でき、質問や他のユーザーとのやり取りが可能です。
 
-## 追加のよくある質問
-**Q: 各タスクに個別に `setBaseline` を呼び出す必要がありますか？**  
-A: いいえ。`project.setBaseline(BaselineType.Baseline)` を呼び出すと、プロジェクト内のすべてのタスクのベースラインが一度に記録されます。
+### 各タスクに個別に `setBaseline` を呼び出す必要がありますか？
+いいえ。`project.setBaseline(BaselineType.Baseline)` を呼び出すと、プロジェクト内のすべてのタスクのベースラインが一度に記録されます。
 
-**Q: 特定のタスクに中間ベースラインを設定するにはどうすればよいですか？**  
-A: タスクのスケジュールを更新した後、`project.setBaseline(BaselineType.Baseline1)`（または Baseline2‑Baseline10）を使用します。
+### 特定のタスクに中間ベースラインを設定するにはどうすればよいですか？
+タスクのスケジュールを更新した後、`project.setBaseline(BaselineType.Baseline1)`（または Baseline2‑Baseline10）を使用します。
 
-**Q: ベースラインデータを CSV にエクスポートできますか？**  
-A: はい。`task.getBaselines()` を反復処理し、標準の Java I/O を使用して必要なフィールドを CSV ファイルに書き出します。
+### ベースラインデータを CSV にエクスポートできますか？
+はい。`task.getBaselines()` を反復処理し、標準の Java I/O を使用して必要なフィールドを CSV ファイルに書き出します。
 
-**Q: 既にベースラインが含まれている既存の .mpp ファイルを読み取れますか？**  
-A: もちろんです。`new Project("myproject.mpp")` でファイルをロードし、上記のように各タスクのベースラインにアクセスできます。
+### 既にベースラインが含まれている既存の .mpp ファイルを読み取れますか？
+もちろんです。`new Project("myproject.mpp")` でファイルをロードし、上記のように各タスクのベースラインにアクセスできます。
 
-**Q: Aspose.Tasks はマルチプロジェクト ファイルを扱えますか？**  
-A: Aspose.Tasks は単一プロジェクトの .mpp ファイルに対応しています。マルチプロジェクトのシナリオでは、プログラムでプロジェクトを結合してください。
+### Aspose.Tasks はマルチプロジェクト ファイルを扱えますか？
+Aspose.Tasks は単一プロジェクトの .mpp ファイルに対応しています。マルチプロジェクトのシナリオでは、プログラムでプロジェクトを結合してください。
 
 ---
 

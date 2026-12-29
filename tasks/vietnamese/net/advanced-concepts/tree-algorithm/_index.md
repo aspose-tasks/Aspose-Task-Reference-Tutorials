@@ -139,19 +139,21 @@ A4: Để được hỗ trợ liên quan đến Aspose.Tasks cho .NET, bạn có
 
 A5: Có, bạn có thể nhận giấy phép tạm thời cho mục đích thử nghiệm từ [tại đây](https://purchase.aspose.com/temporary-license/).
 
-## Các câu hỏi thường gặp
+### Q6: Tôi có thể sử dụng cách tiếp cận này với một tệp dự án lớn hiện có không?
 
-**Q: Tôi có thể sử dụng cách tiếp cận này với một tệp dự án lớn hiện có không?**  
-A: Chắc chắn. Thuật toán Cây hoạt động trên bất kỳ đối tượng `Project` nào, bất kể kích thước.
+A6: Chắc chắn. Thuật toán Cây hoạt động trên bất kỳ đối tượng `Project` nào, bất kể kích thước.
 
-**Q: Thuật toán có cập nhật giá trị chi phí không?**  
-A: Ví dụ tập trung vào công việc, nhưng bạn có thể mở rộng để tính chi phí bằng cách tích lũy `Tsk.Cost` theo cách tương tự.
+### Q7: Thuật toán có cập nhật giá trị chi phí không?
 
-**Q: Các phiên bản .NET nào được hỗ trợ?**  
-A: Aspose.Tasks hỗ trợ .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ và .NET 6+.
+A7: Ví dụ tập trung vào công việc, nhưng bạn có thể mở rộng để tính chi phí bằng cách tích lũy `Tsk.Cost` theo cách tương tự.
 
-**Q: Làm sao tôi xử lý nhiều tài nguyên cho một nhiệm vụ?**  
-A: Thêm mỗi tài nguyên bằng `project.ResourceAssignments.Add(task, resource)`; bộ tích lũy sẽ tự động cộng tổng công việc của chúng.
+### Q8: Các phiên bản .NET nào được hỗ trợ?
+
+A8: Aspose.Tasks hỗ trợ .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ và .NET 6+.
+
+### Q9: Làm sao tôi xử lý nhiều tài nguyên cho một nhiệm vụ?
+
+A9: Thêm mỗi tài nguyên bằng `project.ResourceAssignments.Add(task, resource)`; bộ tích lũy sẽ tự động cộng tổng công việc của chúng.
 
 ---
 

@@ -143,29 +143,32 @@ Genom att utnyttja Aspose.Tasks för Java kan du enkelt **compute variance**, ö
 ## Vanliga frågor
 ### Q: Kan jag använda Aspose.Tasks för Java för att dynamiskt beräkna kostnader för resurs‑tilldelningar?
 A: Ja, du kan beräkna tilldelningskostnader dynamiskt med Aspose.Tasks för Java API.  
+
 ### Q: Är Aspose.Tasks för Java kompatibel med alla projektfilformat?
 A: Aspose.Tasks för Java stöder olika projektfilformat, inklusive MPP, XML och MPX.  
+
 ### Q: Hur kan jag få support för Aspose.Tasks för Java?
 A: Du kan få support genom att besöka [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) eller kontakta Aspose support direkt.  
+
 ### Q: Kan jag prova Aspose.Tasks för Java innan jag köper?
 A: Ja, du kan ladda ner en gratis provversion från [website](https://releases.aspose.com/).  
+
 ### Q: Behöver jag en tillfällig licens för att använda Aspose.Tasks för Java i en provperiod?
 A: Nej, en tillfällig licens krävs inte för provanvändning. Det rekommenderas dock för produktionsmiljöer.
 
-## Vanliga frågor
-**Q: Hur exporterar jag den beräknade kostnadsvariansen till en Excel‑rapport?**  
+### Q: Hur exporterar jag den beräknade kostnadsvariansen till en Excel‑rapport?
 A: Efter att ha itererat genom tilldelningarna kan du använda Aspose.Cells för att skriva värdena till ett kalkylblad, där varje tilldelnings‑ID mappas till dess CV.  
 
-**Q: Är det möjligt att filtrera tilldelningar efter en specifik resurs innan varians beräknas?**  
+### Q: Är det möjligt att filtrera tilldelningar efter en specifik resurs innan varians beräknas?
 A: Ja, du kan använda `project.getResourceAssignments().where(ra -> ra.getResource().getUid() == desiredResourceId)` för att begränsa loopen.  
 
-**Q: Vad indikerar en negativ kostnadsvarians?**  
+### Q: Vad indikerar en negativ kostnadsvarians?
 A: En negativ CV betyder att den faktiska kostnaden (ACWP) överstiger det intjänade värdet (BCWP), vilket signalerar en överskridning som bör undersökas.  
 
-**Q: Kan jag uppdatera kostnadsfälten programatiskt och sedan spara projektet?**  
+### Q: Kan jag uppdatera kostnadsfälten programatiskt och sedan spara projektet?
 A: Absolut. Använd `ra.set(Asn.COST, new BigDecimal("1500"))` och anropa sedan `project.save("updated.mpp")`.  
 
-**Q: Hanterar Aspose.Tasks automatiskt valutakonvertering?**  
+### Q: Hanterar Aspose.Tasks automatiskt valutakonvertering?
 A: Biblioteket lagrar råa numeriska värden; du måste själv tillämpa eventuell konverteringslogik innan presentation.  
 
 ---

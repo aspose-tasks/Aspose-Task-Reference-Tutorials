@@ -185,22 +185,25 @@ A4: Sim, o Aspose.Tasks permite exportar calendários para vários formatos como
 
 A5: Certamente, você pode definir horas de trabalho para dias individuais usando exceções no calendário.
 
-## Perguntas Frequentes
+### Q6: Qual é a melhor maneira de definir um calendário de turno de 24 horas?
 
-**Q: Qual é a melhor maneira de definir um calendário de turno de 24 horas?**  
-A: Crie um novo calendário, limpe as entradas existentes de `WorkingTime` e adicione um único intervalo `WorkingTime` das 00:00 às 24:00 para cada dia da semana.
+A6: Crie um novo calendário, limpe as entradas existentes de `WorkingTime` e adicione um único intervalo `WorkingTime` das 00:00 às 24:00 para cada dia da semana.
 
-**Q: Posso copiar um calendário de um projeto para outro?**  
-A: Sim—exporte o calendário para XML usando `project.Save` e então importe‑o em outro projeto com `new Project(xmlPath)`.
+### Q7: Posso copiar um calendário de um projeto para outro?
 
-**Q: Como importar programaticamente calendários do Microsoft Project?**  
-A: Carregue o arquivo MPP com `new Project("source.mpp")`; os calendários ficam disponíveis via `project.Calendars`.
+A7: Sim—exporte o calendário para XML usando `project.Save` e então importe‑o em outro projeto com `new Project(xmlPath)`.
 
-**Q: Existe um limite para o número de calendários em um projeto?**  
-A: Praticamente não; a coleção pode conter quantos calendários a memória permitir, mas mantenha a lista gerenciável para desempenho.
+### Q8: Como importar programaticamente calendários do Microsoft Project?
 
-**Q: As alterações em um calendário atualizam automaticamente as tarefas que o utilizam?**  
-A: Sim—tarefas vinculadas a um calendário refletem os horários de trabalho atualizados após você salvar o projeto.
+A8: Carregue o arquivo MPP com `new Project("source.mpp")`; os calendários ficam disponíveis via `project.Calendars`.
+
+### Q9: Existe um limite para o número de calendários em um projeto?
+
+A9: Praticamente não; a coleção pode conter quantos calendários a memória permitir, mas mantenha a lista gerenciável para desempenho.
+
+### Q10: As alterações em um calendário atualizam automaticamente as tarefas que o utilizam?
+
+A10: Sim—tarefas vinculadas a um calendário refletem os horários de trabalho atualizados após você salvar o projeto.
 
 ---
 

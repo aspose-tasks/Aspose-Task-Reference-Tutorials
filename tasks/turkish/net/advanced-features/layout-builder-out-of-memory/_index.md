@@ -125,22 +125,25 @@ A4: Kesinlikle! Aspose.Tasks, Gantt grafiklerinin görünümünü ve düzenini g
 
 A5: Daha fazla yardım ve destek bulabilir, ayrıca toplulukla etkileşime geçebilirsiniz, [Aspose.Tasks forumunda](https://forum.aspose.com/c/tasks/15).
 
-## Sık Sorulan Sorular
+### Q6: Proje görüntüsü kaydederken bellek kullanımını nasıl azaltabilirim?
 
-**S:** Proje görüntüsü kaydederken bellek kullanımını nasıl azaltabilirim?  
-**C:** Görüntü çözünürlüğünü düşürün, zaman ölçeği aralığını sınırlayın veya grafiği birden fazla daha küçük segmente kaydedin.
+A6: Görüntü çözünürlüğünü düşürün, zaman ölçeği aralığını sınırlayın veya grafiği birden fazla daha küçük segmente kaydedin.
 
-**S:** Görüntüyü doğrudan bir web yanıtına akıtmak mümkün mü?  
-**C:** Evet, `project.Save(stream, options)` kullanabilir ve akışı HTTP yanıtına yazabilirsiniz.
+### Q7: Görüntüyü doğrudan bir web yanıtına akıtmak mümkün mü?
 
-**S:** Aspose.Tasks .NET Core ve .NET 5/6'yı destekliyor mu?  
-**C:** Kütüphane .NET Core, .NET 5 ve .NET 6 ile tam uyumludur.
+A7: Evet, `project.Save(stream, options)` kullanabilir ve akışı HTTP yanıtına yazabilirsiniz.
 
-**S:** Optimizasyondan sonra hâlâ bellek dışı hatası alıyorsam ne yapmalıyım?  
-**C:** Projeyi daha fazla RAM'e sahip bir makinede işlemeyi veya render işlemini bir arka plan servisine yüklemeyi düşünün.
+### Q8: Aspose.Tasks .NET Core ve .NET 5/6'yı destekliyor mu?
 
-**S:** Gantt grafiğini PNG dışındaki formatlara dışa aktarabilir miyim?  
-**C:** Evet, `ImageSaveOptions` PNG'ye ek olarak JPEG, BMP ve TIFF formatlarını da destekler.
+A8: Kütüphane .NET Core, .NET 5 ve .NET 6 ile tam uyumludur.
+
+### Q9: Optimizasyondan sonra hâlâ bellek dışı hatası alıyorsam ne yapmalıyım?
+
+A9: Projeyi daha fazla RAM'e sahip bir makinede işlemeyi veya render işlemini bir arka plan servisine yüklemeyi düşünün.
+
+### Q10: Gantt grafiğini PNG dışındaki formatlara dışa aktarabilir miyim?
+
+A10: Evet, `ImageSaveOptions` PNG'ye ek olarak JPEG, BMP ve TIFF formatlarını da destekler.
 
 ---
 

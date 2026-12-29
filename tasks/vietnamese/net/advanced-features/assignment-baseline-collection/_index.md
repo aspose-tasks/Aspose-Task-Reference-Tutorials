@@ -126,22 +126,25 @@ A4: Có, Aspose.Tasks cung cấp hỗ trợ kỹ thuật mạnh mẽ thông qua 
 
 A5: Có, Aspose.Tasks cung cấp phiên bản dùng thử miễn phí, cho phép các nhà phát triển khám phá các tính năng và chức năng trước khi quyết định mua.
 
-## Câu hỏi thường gặp
+### Q6: Làm thế nào để đọc baseline cho một assignment cụ thể?
 
-**Q: Làm thế nào để đọc baseline cho một assignment cụ thể?**  
-A: Truy cập bộ sưu tập `Assignment.Baselines` của assignment đó và lặp qua nó như đã minh họa trong phần “Cách đọc baseline?”.
+A6: Truy cập bộ sưu tập `Assignment.Baselines` của assignment đó và lặp qua nó như đã minh họa trong phần “Cách đọc baseline?”.
 
-**Q: Có thể thêm một baseline mới vào một assignment đã tồn tại không?**  
-A: Có, bạn có thể tạo một đối tượng `AssignmentBaseline`, đặt giá trị `Start` và `Finish`, sau đó thêm nó vào bộ sưu tập `Assignment.Baselines`.
+### Q7: Có thể thêm một baseline mới vào một assignment đã tồn tại không?
 
-**Q: Xóa baseline có ảnh hưởng đến lịch trình gốc không?**  
-A: Việc xóa baseline chỉ loại bỏ các ảnh chụp lưu trữ; lịch trình hiện tại (ngày thực tế) vẫn không thay đổi.
+A7: Có, bạn có thể tạo một đối tượng `AssignmentBaseline`, đặt giá trị `Start` và `Finish`, sau đó thêm nó vào bộ sưu tập `Assignment.Baselines`.
 
-**Q: Tôi có thể xuất dữ liệu baseline ra CSV không?**  
-A: Mặc dù Aspose.Tasks không cung cấp chức năng xuất CSV trực tiếp cho baseline, bạn có thể lặp qua bộ sưu tập và ghi các giá trị vào tệp CSV bằng các lớp I/O tiêu chuẩn của .NET.
+### Q8: Xóa baseline có ảnh hưởng đến lịch trình gốc không?
 
-**Q: Aspose.Tasks có hỗ trợ báo cáo so sánh baseline không?**  
-A: Có, bạn có thể so sánh ngày baseline với ngày thực tế một cách lập trình và tạo báo cáo tùy chỉnh bằng bất kỳ thư viện báo cáo nào bạn ưa thích.
+A8: Việc xóa baseline chỉ loại bỏ các ảnh chụp lưu trữ; lịch trình hiện tại (ngày thực tế) vẫn không thay đổi.
+
+### Q9: Tôi có thể xuất dữ liệu baseline ra CSV không?
+
+A9: Mặc dù Aspose.Tasks không cung cấp chức năng xuất CSV trực tiếp cho baseline, bạn có thể lặp qua bộ sưu tập và ghi các giá trị vào tệp CSV bằng các lớp I/O tiêu chuẩn của .NET.
+
+### Q10: Aspose.Tasks có hỗ trợ báo cáo so sánh baseline không?
+
+A10: Có, bạn có thể so sánh ngày baseline với ngày thực tế một cách lập trình và tạo báo cáo tùy chỉnh bằng bất kỳ thư viện báo cáo nào bạn ưa thích.
 
 ---
 

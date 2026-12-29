@@ -140,22 +140,25 @@ A4: Puoi richiedere assistenza e partecipare alle discussioni sul [forum Aspose.
 
 A5: Puoi acquistare una licenza per Aspose.Tasks dal sito web [qui](https://purchase.aspose.com/buy)
 
-## Domande frequenti
+### Q6: Posso usare questo codice in un'applicazione .NET Core?
 
-**D: Posso usare questo codice in un'applicazione .NET Core?**  
-R: Assolutamente. Aspose.Tasks per .NET supporta pienamente .NET Core 3.1 e versioni successive.
+A6: Assolutamente. Aspose.Tasks per .NET supporta pienamente .NET Core 3.1 e versioni successive.
 
-**D: Come modifico la ricorrenza in “ultimo giorno lavorativo del mese”?**  
-R: Usa `ByMonthDayRepetition` con `DayPosition = -1` (i valori negativi contano dal fine mese) e imposta `WeekDay` di conseguenza.
+### Q7: Come modifico la ricorrenza in “ultimo giorno lavorativo del mese”?
 
-**D: Cosa succede se l'intervallo di ricorrenza supera il calendario del progetto?**  
-R: L'API rispetta il calendario del progetto; le occorrenze che cadono in giorni non lavorativi vengono saltate o spostate in base alle impostazioni del calendario.
+A7: Usa `ByMonthDayRepetition` con `DayPosition = -1` (i valori negativi contano dal fine mese) e imposta `WeekDay` di conseguenza.
 
-**D: È possibile eliminare una specifica occorrenza di un'attività ricorrente?**  
-R: Sì. Dopo aver aggiunto l'attività ricorrente, puoi recuperare le singole occorrenze tramite `Task.GetOccurrences()` ed eliminare quelle non necessarie.
+### Q8: Cosa succede se l'intervallo di ricorrenza supera il calendario del progetto?
 
-**D: Aspose.Tasks gestisce automaticamente le differenze di fuso orario?**  
-R: La libreria memorizza le date in UTC; puoi convertire in ora locale usando i metodi standard `DateTime` di .NET, se necessario.
+A8: L'API rispetta il calendario del progetto; le occorrenze che cadono in giorni non lavorativi vengono saltate o spostate in base alle impostazioni del calendario.
+
+### Q9: È possibile eliminare una specifica occorrenza di un'attività ricorrente?
+
+A9: Sì. Dopo aver aggiunto l'attività ricorrente, puoi recuperare le singole occorrenze tramite `Task.GetOccurrences()` ed eliminare quelle non necessarie.
+
+### Q10: Aspose.Tasks gestisce automaticamente le differenze di fuso orario?
+
+A10: La libreria memorizza le date in UTC; puoi convertire in ora locale usando i metodi standard `DateTime` di .NET, se necessario.
 
 ---
 

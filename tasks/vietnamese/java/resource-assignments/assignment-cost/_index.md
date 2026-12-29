@@ -143,30 +143,32 @@ Bằng cách tận dụng Aspose.Tasks cho Java, bạn có thể dễ dàng **t�
 ## Câu hỏi thường gặp
 ### Q: Tôi có thể sử dụng Aspose.Tasks cho Java để tính chi phí giao nhiệm vụ tài nguyên một cách động không?
 A: Có, bạn có thể tính chi phí giao nhiệm vụ một cách động bằng API Aspose.Tasks cho Java.  
+
 ### Q: Aspose.Tasks cho Java có tương thích với tất cả các định dạng tệp dự án không?
 A: Aspose.Tasks cho Java hỗ trợ nhiều định dạng tệp dự án, bao gồm MPP, XML và MPX.  
+
 ### Q: Làm thế nào tôi có thể nhận hỗ trợ cho Aspose.Tasks cho Java?
 A: Bạn có thể nhận hỗ trợ bằng cách truy cập [diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) hoặc liên hệ trực tiếp với bộ phận hỗ trợ của Aspose.  
+
 ### Q: Tôi có thể dùng thử Aspose.Tasks cho Java trước khi mua không?
 A: Có, bạn có thể tải bản dùng thử miễn phí từ [website](https://releases.aspose.com/).  
+
 ### Q: Tôi có cần giấy phép tạm thời khi sử dụng Aspose.Tasks cho Java trong bản dùng thử không?
 A: Không, không cần giấy phép tạm thời cho việc dùng thử. Tuy nhiên, nên có giấy phép cho môi trường sản xuất.
 
-## Câu hỏi thường gặp
-
-**Q: Làm sao tôi xuất độ biến đổi chi phí đã tính ra báo cáo Excel?**  
+### Q: Làm sao tôi xuất độ biến đổi chi phí đã tính ra báo cáo Excel?
 A: Sau khi duyệt qua các giao nhiệm vụ, bạn có thể sử dụng Aspose.Cells để ghi các giá trị vào bảng tính, ánh xạ mỗi ID giao nhiệm vụ tới CV của nó.
 
-**Q: Có thể lọc các giao nhiệm vụ theo một tài nguyên cụ thể trước khi tính độ biến đổi không?**  
+### Q: Có thể lọc các giao nhiệm vụ theo một tài nguyên cụ thể trước khi tính độ biến đổi không?
 A: Có, bạn có thể dùng `project.getResourceAssignments().where(ra -> ra.getResource().getUid() == desiredResourceId)` để giới hạn vòng lặp.
 
-**Q: Độ biến đổi chi phí âm có ý nghĩa gì?**  
+### Q: Độ biến đổi chi phí âm có ý nghĩa gì?
 A: Độ biến đổi âm có nghĩa là chi phí thực tế (ACWP) vượt quá giá trị kiếm được (BCWP), báo hiệu một khoản vượt ngân sách cần được điều tra.
 
-**Q: Tôi có thể cập nhật các trường chi phí bằng chương trình và sau đó lưu dự án không?**  
+### Q: Tôi có thể cập nhật các trường chi phí bằng chương trình và sau đó lưu dự án không?
 A: Chắc chắn. Sử dụng `ra.set(Asn.COST, new BigDecimal("1500"))` và sau đó gọi `project.save("updated.mpp")`.
 
-**Q: Aspose.Tasks tự động xử lý chuyển đổi tiền tệ không?**  
+### Q: Aspose.Tasks tự động xử lý chuyển đổi tiền tệ không?
 A: Thư viện chỉ lưu trữ các giá trị số nguyên; bạn phải tự áp dụng logic chuyển đổi tiền tệ nếu cần trước khi trình bày.
 
 **Last Updated:** 2026-06-25  

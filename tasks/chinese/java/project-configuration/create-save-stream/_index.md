@@ -153,21 +153,20 @@ System.out.println("Project file generated Successfully");
 ### 我可以购买 Aspose.Tasks 的临时许可证吗？
 是的，临时许可证可在 Aspose 临时许可证页面 (https://purchase.aspose.com/temporary-license/) 购买。
 
-## 常见问答
-**Q: 如何将此代码集成到 Web 服务中？**  
-A: 将项目创建和流保存逻辑封装在 REST 端点内部，然后将流的字节数组作为 HTTP 响应返回。
+### 如何将此代码集成到 Web 服务中？
+将项目创建和流保存逻辑封装在 REST 端点内部，然后将流的字节数组作为 HTTP 响应返回。
 
-**Q: 我可以将项目保存到内存流而不是文件吗？**  
-A: 可以，将 `Files.newOutputStream` 替换为 `java.io.ByteArrayOutputStream` 并传递给 `newProject.save`。
+### 我可以将项目保存到内存流而不是文件吗？
+可以，将 `Files.newOutputStream` 替换为 `java.io.ByteArrayOutputStream` 并传递给 `newProject.save`。
 
-**Q: 如果在创建空项目后需要添加任务怎么办？**  
-A: 在调用 `save` 之前，使用 `Project.getRootTask().getChildren().add(new Task())` API 添加任务。
+### 如果在创建空项目后需要添加任务怎么办？
+在调用 `save` 之前，使用 `Project.getRootTask().getChildren().add(new Task())` API 添加任务。
 
-**Q: Aspose.Tasks 是否支持特定版本的功能，如 Agile 看板？**  
-A: 该库支持大多数现代 Project 文件的功能，包括 Agile 相关字段，但必须使用相应的 `SaveFileFormat`。
+### Aspose.Tasks 是否支持特定版本的功能，如 Agile 看板？
+该库支持大多数现代 Project 文件的功能，包括 Agile 相关字段，但必须使用相应的 `SaveFileFormat`。
 
-**Q: 如何确保生成的 XML 符合 MS Project 架构？**  
-A: 在以 `Xml` 格式保存时，库会自动将输出与官方架构进行验证。
+### 如何确保生成的 XML 符合 MS Project 架构？
+在以 `Xml` 格式保存时，库会自动将输出与官方架构进行验证。
 
 ---
 

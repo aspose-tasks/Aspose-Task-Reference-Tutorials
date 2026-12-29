@@ -154,19 +154,21 @@ A4: Aspose.Tasks varsayılan çubuk stilleri sunsa da, geliştiriciler proje ger
 
 A5: Evet, Aspose.Tasks for .NET API'si ile mevcut çubuk stillerini programlı olarak alıp değiştirebilirsiniz.
 
-## Sık Sorulan Sorular
+### Q6: Normal görevler için çubuk rengini nasıl değiştiririm, kilometre taşları yerine?
 
-**S: Normal görevler için çubuk rengini nasıl değiştiririm, kilometre taşları yerine?**  
-C: `style.ItemType = BarItemType.Task;` ve `style.BarColor`'ı istediğiniz `Color` değerine atayın.
+A6: `style.ItemType = BarItemType.Task;` ve `style.BarColor`'ı istediğiniz `Color` değerine atayın.
 
-**S: HTML'ye dışa aktarırken çubukları stil vermek için bu yaklaşımı kullanabilir miyim?**  
-C: Evet. `HtmlSaveOptions` kullanın ve `BarStyles` koleksiyonunu aynı şekilde doldurun.
+### Q7: HTML'ye dışa aktarırken çubukları stil vermek için bu yaklaşımı kullanabilir miyim?
 
-**S: Tanımlayabileceğim çubuk stili sayısında bir sınırlama var mı?**  
-C: Pratikte yok; ihtiyacınız kadar ekleyebilirsiniz, ancak çok büyük koleksiyonlarda performansı göz önünde bulundurun.
+A7: Evet. `HtmlSaveOptions` kullanın ve `BarStyles` koleksiyonunu aynı şekilde doldurun.
 
-**S: Stilleri değiştirdikten sonra `project.Calculate()` çağırmam gerekiyor mu?**  
-C: Hayır, stiller kaydetme işlemi sırasında uygulanır; yeniden hesaplama yalnızca zaman çizelgesi değişiklikleri için gerekir.
+### Q8: Tanımlayabileceğim çubuk stili sayısında bir sınırlama var mı?
+
+A8: Pratikte yok; ihtiyacınız kadar ekleyebilirsiniz, ancak çok büyük koleksiyonlarda performansı göz önünde bulundurun.
+
+### Q9: Stilleri değiştirdikten sonra `project.Calculate()` çağırmam gerekiyor mu?
+
+A9: Hayır, stiller kaydetme işlemi sırasında uygulanır; yeniden hesaplama yalnızca zaman çizelgesi değişiklikleri için gerekir.
 
 ---
 

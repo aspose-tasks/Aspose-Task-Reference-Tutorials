@@ -140,19 +140,21 @@ A4: Aby uzyskać wsparcie związane z Aspose.Tasks dla .NET, możesz odwiedzić 
 
 A5: Tak, tymczasową licencję do celów testowych możesz uzyskać z [tutaj](https://purchase.aspose.com/temporary-license/).
 
-## Najczęściej zadawane pytania
+### Q6: Czy mogę używać tego podejścia z istniejącym dużym plikiem projektu?
 
-**Q: Czy mogę używać tego podejścia z istniejącym dużym plikiem projektu?**  
-A: Zdecydowanie tak. Algorytm drzewa działa na dowolnej instancji `Project`, niezależnie od rozmiaru.
+A6: Zdecydowanie tak. Algorytm drzewa działa na dowolnej instancji `Project`, niezależnie od rozmiaru.
 
-**Q: Czy algorytm aktualizuje również wartości kosztów?**  
-A: Przykład koncentruje się na pracy, ale możesz go rozszerzyć o koszty, sumując `Tsk.Cost` w podobny sposób.
+### Q7: Czy algorytm aktualizuje również wartości kosztów?
 
-**Q: Jakie wersje .NET są obsługiwane?**  
-A: Aspose.Tasks obsługuje .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ oraz .NET 6+.
+A7: Przykład koncentruje się na pracy, ale możesz go rozszerzyć o koszty, sumując `Tsk.Cost` w podobny sposób.
 
-**Q: Jak obsłużyć wiele zasobów na zadanie?**  
-A: Dodaj każdy zasób za pomocą `project.ResourceAssignments.Add(task, resource)`; akumulator automatycznie zsumuje ich pracę.
+### Q8: Jakie wersje .NET są obsługiwane?
+
+A8: Aspose.Tasks obsługuje .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ oraz .NET 6+.
+
+### Q9: Jak obsłużyć wiele zasobów na zadanie?
+
+A9: Dodaj każdy zasób za pomocą `project.ResourceAssignments.Add(task, resource)`; akumulator automatycznie zsumuje ich pracę.
 
 ---
 

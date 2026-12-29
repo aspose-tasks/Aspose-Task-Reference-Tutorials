@@ -110,22 +110,20 @@ Vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.com/tem
 ### Existe‑t‑il un essai gratuit pour Aspose.Tasks ?
 Oui, vous pouvez accéder à l’essai gratuit [ici](https://releases.aspose.com/) pour explorer Aspose.Tasks avant d’effectuer un achat.
 
-## Questions fréquemment posées
+### Comment modifier la durée d’une tâche après l’avoir définie ?
+Récupérez la durée actuelle avec `task.get(Tsk.DURATION)`, modifiez‑la (par ex., `add`, `subtract` ou `convert`), puis réaffectez‑la avec `task.set(Tsk.DURATION, newDuration)`.
 
-**Q : Comment modifier la durée d’une tâche après l’avoir définie ?**  
-R : Récupérez la durée actuelle avec `task.get(Tsk.DURATION)`, modifiez‑la (par ex., `add`, `subtract` ou `convert`), puis réaffectez‑la avec `task.set(Tsk.DURATION, newDuration)`.
+### Puis‑je définir une durée en minutes ?
+Oui, utilisez `TimeUnitType.Minute` lors de l’appel à `project.getDuration(value, TimeUnitType.Minute)`.
 
-**Q : Puis‑je définir une durée en minutes ?**  
-R : Oui, utilisez `TimeUnitType.Minute` lors de l’appel à `project.getDuration(value, TimeUnitType.Minute)`.
+### La modification de la durée met‑elle automatiquement à jour les dates de début et de fin de la tâche ?
+Seulement si le mode de planification du projet est réglé sur automatique. Sinon, il peut être nécessaire de recalculer le planning avec `project.calculateCriticalPath()`.
 
-**Q : La modification de la durée met‑elle automatiquement à jour les dates de début et de fin de la tâche ?**  
-R : Seulement si le mode de planification du projet est réglé sur automatique. Sinon, il peut être nécessaire de recalculer le planning avec `project.calculateCriticalPath()`.
+### Est‑il possible de récupérer la durée sous forme de nombre brut ?
+Appelez `duration.getTimeSpan()` pour obtenir la valeur numérique dans l’unité de temps actuelle.
 
-**Q : Est‑il possible de récupérer la durée sous forme de nombre brut ?**  
-R : Appelez `duration.getTimeSpan()` pour obtenir la valeur numérique dans l’unité de temps actuelle.
-
-**Q : Que se passe‑t‑il si je soustrais plus que la durée actuelle ?**  
-R : L’API lèvera une `ArgumentOutOfRangeException`. Validez toujours que la durée résultante reste positive.
+### Que se passe‑t‑il si je soustrais plus que la durée actuelle ?
+L’API lèvera une `ArgumentOutOfRangeException`. Validez toujours que la durée résultante reste positive.
 
 ---
 

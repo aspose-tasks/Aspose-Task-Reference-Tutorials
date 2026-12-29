@@ -103,23 +103,6 @@ if (res.get(Rsc.NAME) != null) {
 - **百分比不正确** – 验证资源确实分配了工作；否则百分比将为 `0`。  
 - **许可证错误** – 使用有效的 Aspose.Tasks 许可证或临时评估许可证，以避免运行时限制。
 
-## 常见问题（原始）
-
-### 我可以在其他 Java 框架中使用 Aspose.Tasks 吗？
-可以，Aspose.Tasks for Java 与各种 Java 框架（如 Spring、Hibernate 等）兼容。
-
-### Aspose.Tasks 是否支持所有版本的 Microsoft Project 文件？
-Aspose.Tasks 支持所有版本的 Microsoft Project 文件，包括 MPP、MPT、XML 等。
-
-### 我可以使用 Aspose.Tasks 操作项目进度表吗？
-当然，Aspose.Tasks 提供全面的功能来操作项目进度表，包括任务、资源、日历等。
-
-### 是否有 Aspose.Tasks 社区论坛可供支持？
-有，您可以在 Aspose.Tasks 社区论坛 [此处](https://forum.aspose.com/c/tasks/15) 获取帮助并与其他用户交流。
-
-### Aspose.Tasks 是否提供临时许可证用于评估？
-是的，您可以从 [此处](https://purchase.aspose.com/temporary-license/) 获取临时评估许可证。
-
 ## 附加常见问题
 
 **问：** 如何将输出格式化为带 % 符号的百分比？  
@@ -133,6 +116,21 @@ Aspose.Tasks 支持所有版本的 Microsoft Project 文件，包括 MPP、MPT�
 
 **问：** 这能否用于 Project Online（云）文件？  
 **答：** 必须先将 .mpp 文件下载到本地；Aspose.Tasks 直接处理文件格式，而非云服务。
+
+**问: 我可以在其他 Java 框架中使用 Aspose.Tasks 吗？**  
+**答:** 可以，Aspose.Tasks for Java 与各种 Java 框架（如 Spring、Hibernate 等）兼容。
+
+**问: Aspose.Tasks 是否支持所有版本的 Microsoft Project 文件？**  
+**答:** Aspose.Tasks 支持所有版本的 Microsoft Project 文件，包括 MPP、MPT、XML 等。
+
+**问: 我可以使用 Aspose.Tasks 操作项目进度表吗？**  
+**答:** 当然，Aspose.Tasks 提供全面的功能来操作项目进度表，包括任务、资源、日历等。
+
+**问: 是否有 Aspose.Tasks 社区论坛可供支持？**  
+**答:** 有，您可以在 Aspose.Tasks 社区论坛 [此处](https://forum.aspose.com/c/tasks/15) 获取帮助并与其他用户交流。
+
+**问: Aspose.Tasks 是否提供临时许可证用于评估？**  
+**答:** 是的，您可以从 [此处](https://purchase.aspose.com/temporary-license/) 获取临时评估许可证。
 
 ## 使用 Aspose.Tasks 的量化收益
 Aspose.Tasks 支持 **30 多种文件格式**（MPP、MPT、XML、CSV 等），可处理 **多达 10,000 条任务** 的项目，并将内存使用保持在 200 MB 以下，通过流式处理实现。库的 **只读 `Rsc.PERCENT_WORK_COMPLETE`** 字段在 O(n) 时间内计算，确保即使在大型进度表中也能快速检索。

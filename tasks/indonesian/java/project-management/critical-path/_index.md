@@ -100,23 +100,26 @@ Menghitung **jalur kritis ms project** dengan Aspose.Tasks untuk Java adalah car
 ## FAQ
 ### Q: Bisakah saya menggunakan Aspose.Tasks untuk Java dengan versi file MS Project apa pun?
 A: Ya, Aspose.Tasks untuk Java mendukung berbagai versi file MS Project, termasuk file .mpp dari MS Project 2003 hingga MS Project 2019.  
+
 ### Q: Apakah tersedia percobaan gratis untuk Aspose.Tasks untuk Java?
 A: Ya, Anda dapat mengunduh percobaan gratis dari [di sini](https://releases.aspose.com/).  
+
 ### Q: Di mana saya dapat menemukan dukungan untuk Aspose.Tasks untuk Java?
 A: Anda dapat menemukan dukungan di [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).  
+
 ### Q: Bisakah saya membeli lisensi sementara untuk Aspose.Tasks untuk Java?
 A: Ya, Anda dapat membeli lisensi sementara dari [di sini](https://purchase.aspose.com/temporary-license/).  
+
 ### Q: Bagaimana cara membeli Aspose.Tasks untuk Java?
 A: Anda dapat membeli Aspose.Tasks untuk Java dari situs web [di sini](https://purchase.aspose.com/buy).
 
-## Pertanyaan yang Sering Diajukan
-**Q: Apakah mengatur mode perhitungan otomatis memengaruhi kinerja?**  
+### Q: Apakah mengatur mode perhitungan otomatis memengaruhi kinerja?
 A: Ini memicu perhitungan ulang setelah setiap perubahan, yang ideal untuk proyek kecil‑menengah. Untuk jadwal yang sangat besar, Anda dapat beralih ke mode manual, melakukan pembaruan massal, lalu menghitung ulang sekali.
 
-**Q: Bisakah saya mengekspor jalur kritis ke file CSV?**  
+### Q: Bisakah saya mengekspor jalur kritis ke file CSV?
 A: Ya—iterasi melalui `project.getCriticalPath()` dan tulis properti setiap tugas ke CSV menggunakan I/O Java standar.
 
-**Q: Apakah memungkinkan untuk menyorot tugas kritis dalam file .mpp asli?**  
+### Q: Apakah memungkinkan untuk menyorot tugas kritis dalam file .mpp asli?
 A: Tentu. Atur flag `Tsk.IS_CRITICAL` atau modifikasi pemformatan tugas melalui API dan kemudian simpan proyek.
 
 ---

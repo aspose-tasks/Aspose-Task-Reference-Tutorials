@@ -173,21 +173,20 @@ Ya, Aspose.Tasks menawarkan berbagai fitur untuk manajemen proyek, termasuk penj
 ### Di mana saya dapat menemukan dukungan untuk Aspose.Tasks?
 Anda dapat menemukan dukungan untuk Aspose.Tasks di [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15), tempat Anda dapat mengajukan pertanyaan dan berinteraksi dengan pengguna lain.
 
-## Pertanyaan tambahan yang sering diajukan
-**Q: Apakah saya perlu memanggil `setBaseline` untuk setiap tugas secara terpisah?**  
-A: Tidak. Memanggil `project.setBaseline(BaselineType.Baseline)` merekam baseline untuk semua tugas dalam proyek sekaligus.
+### Apakah saya perlu memanggil `setBaseline` untuk setiap tugas secara terpisah?
+Tidak. Memanggil `project.setBaseline(BaselineType.Baseline)` merekam baseline untuk semua tugas dalam proyek sekaligus.
 
-**Q: Bagaimana saya dapat mengatur baseline interim untuk tugas tertentu?**  
-A: Gunakan `project.setBaseline(BaselineType.Baseline1)` (atau Baseline2‑Baseline10) setelah memperbarui jadwal tugas.
+### Bagaimana saya dapat mengatur baseline interim untuk tugas tertentu?
+Gunakan `project.setBaseline(BaselineType.Baseline1)` (atau Baseline2‑Baseline10) setelah memperbarui jadwal tugas.
 
-**Q: Apakah memungkinkan mengekspor data baseline ke CSV?**  
-A: Ya. Iterasi melalui `task.getBaselines()` dan tulis bidang yang diinginkan ke file CSV menggunakan I/O Java standar.
+### Apakah memungkinkan mengekspor data baseline ke CSV?
+Ya. Iterasi melalui `task.getBaselines()` dan tulis bidang yang diinginkan ke file CSV menggunakan I/O Java standar.
 
-**Q: Bisakah saya membaca file .mpp yang sudah ada dan sudah berisi baseline?**  
-A: Tentu saja. Muat file dengan `new Project("myproject.mpp")` dan kemudian akses baseline masing‑masing tugas seperti yang ditunjukkan di atas.
+### Bisakah saya membaca file .mpp yang sudah ada dan sudah berisi baseline?
+Tentu saja. Muat file dengan `new Project("myproject.mpp")` dan kemudian akses baseline masing‑masing tugas seperti yang ditunjukkan di atas.
 
-**Q: Apakah Aspose.Tasks menangani file multi‑proyek?**  
-A: Aspose.Tasks bekerja dengan file .mpp satu‑proyek. Untuk skenario multi‑proyek, gabungkan proyek secara programatik.
+### Apakah Aspose.Tasks menangani file multi‑proyek?
+Aspose.Tasks bekerja dengan file .mpp satu‑proyek. Untuk skenario multi‑proyek, gabungkan proyek secara programatik.
 
 ---
 

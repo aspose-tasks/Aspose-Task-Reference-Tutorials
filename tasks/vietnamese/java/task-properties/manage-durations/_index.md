@@ -112,22 +112,20 @@ Bạn có thể nhận giấy phép tạm thời [tại đây](https://purchase.
 ### Có bản dùng thử miễn phí cho Aspose.Tasks không?
 Có, bạn có thể truy cập bản dùng thử miễn phí [tại đây](https://releases.aspose.com/) để khám phá Aspose.Tasks trước khi mua.
 
-## Câu Hỏi Thường Gặp
+### Làm thế nào để thay đổi thời lượng của một nhiệm vụ sau khi đã đặt?
+Lấy thời lượng hiện tại bằng `task.get(Tsk.DURATION)`, chỉnh sửa nó (ví dụ: `add`, `subtract`, hoặc `convert`), và sau đó đặt lại bằng `task.set(Tsk.DURATION, newDuration)`.
 
-**Q: Làm thế nào để thay đổi thời lượng của một nhiệm vụ sau khi đã đặt?**  
-A: Lấy thời lượng hiện tại bằng `task.get(Tsk.DURATION)`, chỉnh sửa nó (ví dụ: `add`, `subtract`, hoặc `convert`), và sau đó đặt lại bằng `task.set(Tsk.DURATION, newDuration)`.
+### Tôi có thể đặt thời lượng tính bằng phút không?
+Có, sử dụng `TimeUnitType.Minute` khi gọi `project.getDuration(value, TimeUnitType.Minute)`.
 
-**Q: Tôi có thể đặt thời lượng tính bằng phút không?**  
-A: Có, sử dụng `TimeUnitType.Minute` khi gọi `project.getDuration(value, TimeUnitType.Minute)`.
+### Thay đổi thời lượng có tự động cập nhật ngày bắt đầu và ngày kết thúc của nhiệm vụ không?
+Chỉ khi chế độ lập lịch của dự án được đặt là tự động. Nếu không, bạn có thể cần tính lại lịch bằng `project.calculateCriticalPath()`.
 
-**Q: Thay đổi thời lượng có tự động cập nhật ngày bắt đầu và ngày kết thúc của nhiệm vụ không?**  
-A: Chỉ khi chế độ lập lịch của dự án được đặt là tự động. Nếu không, bạn có thể cần tính lại lịch bằng `project.calculateCriticalPath()`.
+### Có thể lấy thời lượng dưới dạng số nguyên thô không?
+Gọi `duration.getTimeSpan()` để nhận giá trị số trong đơn vị thời gian hiện tại.
 
-**Q: Có thể lấy thời lượng dưới dạng số nguyên thô không?**  
-A: Gọi `duration.getTimeSpan()` để nhận giá trị số trong đơn vị thời gian hiện tại.
-
-**Q: Điều gì sẽ xảy ra nếu tôi trừ đi thời lượng lớn hơn thời lượng hiện tại?**  
-A: API sẽ ném ra `ArgumentOutOfRangeException`. Luôn xác thực để thời lượng kết quả vẫn dương.
+### Điều gì sẽ xảy ra nếu tôi trừ đi thời lượng lớn hơn thời lượng hiện tại?
+API sẽ ném ra `ArgumentOutOfRangeException`. Luôn xác thực để thời lượng kết quả vẫn dương.
 
 ---
 

@@ -105,23 +105,6 @@ A kód először ellenőrzi, hogy az erőforrásnak van-e neve, majd kiírja az 
 - **Incorrect percentages** – Ellenőrizze, hogy az erőforrásnak valóban van-e hozzárendelt munkája; ellenkező esetben a százalék `0` lesz.  
 - **License errors** – Használjon érvényes Aspose.Tasks licencet vagy ideiglenes értékelő licencet a futási korlátozások elkerülése érdekében.
 
-## Gyakran Ismételt Kérdések (Eredeti)
-
-### Használhatom az Aspose.Tasks for Java-t más Java keretrendszerekkel?
-Igen, az Aspose.Tasks for Java kompatibilis különböző Java keretrendszerekkel, mint a Spring, Hibernate és mások.
-
-### Támogatja-e az Aspose.Tasks az összes Microsoft Project fájl verziót?
-Az Aspose.Tasks támogatja a Microsoft Project fájlok minden verzióját, beleértve az MPP, MPT, XML és egyéb formátumokat.
-
-### Manipulálhatom a projekt ütemterveket az Aspose.Tasks segítségével?
-Természetesen, az Aspose.Tasks átfogó funkciókat kínál a projekt ütemtervek manipulálásához, beleértve a feladatokat, erőforrásokat, naptárakat és egyebeket.
-
-### Van közösségi fórum az Aspose.Tasks támogatásához?
-Igen, segítséget és közösségi interakciót találhat az Aspose.Tasks közösségi fórumon [itt](https://forum.aspose.com/c/tasks/15).
-
-### Kínál-e az Aspose.Tasks ideiglenes licenceket értékelési célokra?
-Igen, ideiglenes licencet szerezhet értékeléshez [itt](https://purchase.aspose.com/temporary-license/).
-
 ## További GYIK
 
 **Q:** Hogyan formázzam a kimenetet, hogy a százalékjel is megjelenjen?  
@@ -135,6 +118,21 @@ Igen, ideiglenes licencet szerezhet értékeléshez [itt](https://purchase.aspos
 
 **Q:** Működik ez a Project Online (felhő) fájlokkal?  
 **A:** Először le kell tölteni a .mpp fájlt helyileg; az Aspose.Tasks a fájlformátummal működik, nem közvetlenül a felhőszolgáltatással.
+
+**Q: Használhatom az Aspose.Tasks for Java-t más Java keretrendszerekkel?**  
+**A:** Igen, az Aspose.Tasks for Java kompatibilis különböző Java keretrendszerekkel, mint a Spring, Hibernate és mások.
+
+**Q: Támogatja-e az Aspose.Tasks az összes Microsoft Project fájl verziót?**  
+**A:** Az Aspose.Tasks támogatja a Microsoft Project fájlok minden verzióját, beleértve az MPP, MPT, XML és egyéb formátumokat.
+
+**Q: Manipulálhatom a projekt ütemterveket az Aspose.Tasks segítségével?**  
+**A:** Természetesen, az Aspose.Tasks átfogó funkciókat kínál a projekt ütemtervek manipulálásához, beleértve a feladatokat, erőforrásokat, naptárakat és egyebeket.
+
+**Q: Van közösségi fórum az Aspose.Tasks támogatásához?**  
+**A:** Igen, segítséget és közösségi interakciót találhat az Aspose.Tasks közösségi fórumon [itt](https://forum.aspose.com/c/tasks/15).
+
+**Q: Kínál-e az Aspose.Tasks ideiglenes licenceket értékelési célokra?**  
+**A:** Igen, ideiglenes licencet szerezhet értékeléshez [itt](https://purchase.aspose.com/temporary-license/).
 
 ## Az Aspose.Tasks használatának számszerű előnyei
 Az Aspose.Tasks **30+ fájlformátumot** támogat (MPP, MPT, XML, CSV stb.) és akár **10 000 feladatot** tartalmazó projekteket is képes feldolgozni, miközben a memóriahasználat 200 MB alatt marad adatfolyamok használatával. A könyvtár **csak‑olvasású `Rsc.PERCENT_WORK_COMPLETE`** mezője O(n) időben számítódik, biztosítva a gyors lekérést még nagy ütemtervek esetén is.

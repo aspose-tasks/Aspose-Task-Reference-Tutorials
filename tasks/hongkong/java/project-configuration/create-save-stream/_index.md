@@ -155,20 +155,19 @@ System.out.println("Project file generated Successfully");
 ### 我可以購買臨時授權給 Aspose.Tasks 嗎？
 是的，可於 Aspose 臨時授權頁面購買臨時授權 (https://purchase.aspose.com/temporary-license/)。
 
-## 常見問題
-**問：如何將此程式碼整合至 Web 服務？**  
+### 如何將此程式碼整合至 Web 服務？
 將專案建立與串流儲存的邏輯包在 REST 端點內，然後將串流的位元組陣列作為 HTTP 回應返回。
 
-**問：我可以將專案儲存至記憶體串流而非檔案嗎？**  
+### 我可以將專案儲存至記憶體串流而非檔案嗎？
 可以，將 `Files.newOutputStream` 替換為 `java.io.ByteArrayOutputStream`，並傳入 `newProject.save`。
 
-**問：如果需要在建立空白專案後加入工作該怎麼做？**  
+### 如果需要在建立空白專案後加入工作該怎麼做？
 在呼叫 `save` 之前，使用 `Project.getRootTask().getChildren().add(new Task())` API 加入工作。
 
-**問：Aspose.Tasks 是否支援特定版本功能，例如 Agile 看板？**  
+### Aspose.Tasks 是否支援特定版本功能，例如 Agile 看板？
 此函式庫支援大多數現代 Project 檔案的功能，包括 Agile 相關欄位，但必須使用相應的 `SaveFileFormat`。
 
-**問：如何確保產生的 XML 符合 MS Project 架構？**  
+### 如何確保產生的 XML 符合 MS Project 架構？
 在以 `Xml` 格式儲存時，函式庫會自動根據官方架構驗證輸出。
 
 ---

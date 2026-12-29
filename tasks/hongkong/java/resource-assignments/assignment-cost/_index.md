@@ -141,30 +141,32 @@ for (ResourceAssignment ra : project.getResourceAssignments()) {
 ## 常見問答
 ### Q: 我可以使用 Aspose.Tasks for Java 動態計算資源指派成本嗎？
 A: 是的，您可以使用 Aspose.Tasks for Java API 動態計算指派成本。  
+
 ### Q: Aspose.Tasks for Java 是否相容所有專案檔案格式？
 A: Aspose.Tasks for Java 支援多種專案檔案格式，包括 MPP、XML 與 MPX。  
+
 ### Q: 如何取得 Aspose.Tasks for Java 的支援？
 A: 您可前往 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 或直接聯絡 Aspose 支援取得協助。  
+
 ### Q: 我可以在購買前試用 Aspose.Tasks for Java 嗎？
 A: 可以，您可從 [website](https://releases.aspose.com/) 下載免費試用版。  
+
 ### Q: 在試用期間使用 Aspose.Tasks for Java 是否需要臨時授權？
 A: 不需要，試用期間不需臨時授權。但建議在正式環境使用時取得授權。
 
-## 常見問題
-
-**Q: 如何將計算出的成本差異匯出為 Excel 報表？**  
+### Q: 如何將計算出的成本差異匯出為 Excel 報表？
 A: 在遍歷指派後，您可使用 Aspose.Cells 將數值寫入試算表，將每個指派的 ID 對應到其 CV。
 
-**Q: 計算差異前能否依特定資源過濾指派？**  
+### Q: 計算差異前能否依特定資源過濾指派？
 A: 可以，您可使用 `project.getResourceAssignments().where(ra -> ra.getResource().getUid() == desiredResourceId)` 來限制迴圈。
 
-**Q: 負的成本差異代表什麼？**  
+### Q: 負的成本差異代表什麼？
 A: 負 CV 表示實際成本 (ACWP) 超過賺值 (BCWP)，顯示需調查的超支情況。
 
-**Q: 我能以程式方式更新成本欄位並儲存專案嗎？**  
+### Q: 我能以程式方式更新成本欄位並儲存專案嗎？
 A: 當然可以。使用 `ra.set(Asn.COST, new BigDecimal("1500"))`，然後呼叫 `project.save("updated.mpp")`。
 
-**Q: Aspose.Tasks 會自動處理貨幣轉換嗎？**  
+### Q: Aspose.Tasks 會自動處理貨幣轉換嗎？
 A: 函式庫僅儲存原始數值；您必須自行在呈現前套用任何必要的轉換邏輯。
 
 ---

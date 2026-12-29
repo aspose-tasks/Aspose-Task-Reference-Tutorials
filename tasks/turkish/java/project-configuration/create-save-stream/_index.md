@@ -156,21 +156,20 @@ Aspose.Tasks topluluk forumundan (https://forum.aspose.com/c/tasks/15) destek al
 ### Aspose.Tasks için geçici lisans satın alabilir miyim?
 Evet, geçici lisanslar Aspose geçici lisans sayfasından (https://purchase.aspose.com/temporary-license/) satın alınabilir.
 
-## SSS
-**S: Bu kodu bir web servisine nasıl entegre ederim?**  
-C: Proje oluşturma ve akış‑kaydetme mantığını bir REST uç noktasının içinde sarın, ardından akışın bayt dizisini HTTP yanıtı olarak döndürün.
+### Bu kodu bir web servisine nasıl entegre ederim?
+Proje oluşturma ve akış‑kaydetme mantığını bir REST uç noktasının içinde sarın, ardından akışın bayt dizisini HTTP yanıtı olarak döndürün.
 
-**S: Projeyi bir dosya yerine bellek akışına kaydedebilir miyim?**  
-C: Evet, `Files.newOutputStream` yerine bir `java.io.ByteArrayOutputStream` kullanın ve `newProject.save` metoduna geçirin.
+### Projeyi bir dosya yerine bellek akışına kaydedebilir miyim?
+Evet, `Files.newOutputStream` yerine bir `java.io.ByteArrayOutputStream` kullanın ve `newProject.save` metoduna geçirin.
 
-**S: Boş projeyi oluşturduktan sonra görevlere ekleme yapmam gerekirse ne olur?**  
-C: `save` metodunu çağırmadan önce `Project.getRootTask().getChildren().add(new Task())` API'sini kullanın.
+### Boş projeyi oluşturduktan sonra görevlere ekleme yapmam gerekirse ne olur?
+`save` metodunu çağırmadan önce `Project.getRootTask().getChildren().add(new Task())` API'sini kullanın.
 
-**S: Aspose.Tasks, Agile panoları gibi sürüm‑spesifik özellikleri destekliyor mu?**  
-C: Kütüphane, Agile‑ile ilgili alanlar dahil modern Project dosyalarının çoğu özelliğini destekler, ancak uygun `SaveFileFormat`'ı kullanmanız gerekir.
+### Aspose.Tasks, Agile panoları gibi sürüm‑spesifik özellikleri destekliyor mu?
+Kütüphane, Agile‑ile ilgili alanlar dahil modern Project dosyalarının çoğu özelliğini destekler, ancak uygun `SaveFileFormat`'ı kullanmanız gerekir.
 
-**S: Oluşturulan XML'in MS Project şemasına uygunluğunu nasıl garanti ederim?**  
-C: Kütüphane, `Xml` formatında kaydederken çıktıyı resmi şemaya karşı otomatik olarak doğrular.
+### Oluşturulan XML'in MS Project şemasına uygunluğunu nasıl garanti ederim?
+Kütüphane, `Xml` formatında kaydederken çıktıyı resmi şemaya karşı otomatik olarak doğrular.
 
 ---
 

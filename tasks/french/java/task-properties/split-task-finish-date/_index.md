@@ -78,34 +78,32 @@ System.out.println("Start Date: " + splitTask.get(Tsk.START) + "\n+ Duration 8 h
 Maîtriser l’art de **gérer les échéanciers de projet** en fractionnant les dates de fin de tâche est essentiel pour une gestion de projet efficace. Aspose.Tasks pour Java simplifie ce processus, vous permettant d’optimiser vos plannings sans effort.
 
 ## FAQ
-### Q1 : Comment puis‑je télécharger Aspose.Tasks pour Java ?
-A1 : Vous pouvez le télécharger [ici](https://releases.aspose.com/tasks/java/).
+### Q1: Comment puis‑je télécharger Aspose.Tasks pour Java ?
+A1: Vous pouvez le télécharger [ici](https://releases.aspose.com/tasks/java/).
 
-### Q2 : Où puis‑je trouver la documentation d’Aspose.Tasks ?
-A2 : Consultez la documentation [ici](https://reference.aspose.com/tasks/java/).
+### Q2: Où puis‑je trouver la documentation d’Aspose.Tasks ?
+A2: Consultez la documentation [ici](https://reference.aspose.com/tasks/java/).
 
-### Q3 : Comment obtenir une licence temporaire pour Aspose.Tasks ?
-A3 : Obtenez une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
+### Q3: Comment obtenir une licence temporaire pour Aspose.Tasks ?
+A3: Obtenez une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
 
-### Q4 : Où puis‑je obtenir du support pour Aspose.Tasks ?
-A4 : Visitez le forum de support [ici](https://forum.aspose.com/c/tasks/15).
+### Q4: Où puis‑je obtenir du support pour Aspose.Tasks ?
+A4: Visitez le forum de support [ici](https://forum.aspose.com/c/tasks/15).
 
-### Q5 : Puis‑je acheter Aspose.Tasks ?
-A5 : Oui, vous pouvez l’acheter [ici](https://purchase.aspose.com/buy).
+### Q5: Puis‑je acheter Aspose.Tasks ?
+A5: Oui, vous pouvez l’acheter [ici](https://purchase.aspose.com/buy).
 
-## Questions fréquentes supplémentaires
+### Q6: Puis‑je utiliser cette technique avec un calendrier personnalisé ?
+A6: Absolument. Remplacez simplement `project.get(Prj.CALENDAR)` par votre instance `Calendar` personnalisée.
 
-**Q : Puis‑je utiliser cette technique avec un calendrier personnalisé ?**  
-R : Absolument. Remplacez simplement `project.get(Prj.CALENDAR)` par votre instance `Calendar` personnalisée.
+### Q7: La méthode prend‑elle en compte les jours non ouvrés ?
+A7: Oui, les définitions des heures de travail du calendrier sont appliquées lors du calcul de la date de fin.
 
-**Q : La méthode prend‑elle en compte les jours non ouvrés ?**  
-R : Oui, les définitions des heures de travail du calendrier sont appliquées lors du calcul de la date de fin.
+### Q8: Existe‑t‑il un moyen d’obtenir la date de fin pour des heures fractionnaires (par ex., 3,5 heures) ?
+A8: Passez une valeur `double` telle que `3.5d` à `getTaskFinishDateFromDuration` ; l’API gère les durées fractionnaires.
 
-**Q : Existe‑t‑il un moyen d’obtenir la date de fin pour des heures fractionnaires (par ex., 3,5 heures) ?**  
-R : Passez une valeur `double` telle que `3.5d` à `getTaskFinishDateFromDuration` ; l’API gère les durées fractionnaires.
-
-**Q : Comment formater la date de sortie ?**  
-R : Utilisez `java.time.format.DateTimeFormatter` sur l’objet `Date` retourné pour l’afficher dans le format de votre choix.
+### Q9: Comment formater la date de sortie ?
+A9: Utilisez `java.time.format.DateTimeFormatter` sur l’objet `Date` retourné pour l’afficher dans le format de votre choix.
 
 ---
 

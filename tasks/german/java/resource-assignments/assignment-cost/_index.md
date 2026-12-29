@@ -143,30 +143,32 @@ Durch die Nutzung von Aspose.Tasks für Java können Sie mühelos **Varianz bere
 ## FAQ's
 ### Q: Kann ich Aspose.Tasks für Java verwenden, um Kosten von Ressourcen‑Zuweisungen dynamisch zu berechnen?
 A: Ja, Sie können Zuweisungskosten dynamisch mit der Aspose.Tasks für Java API berechnen.  
+
 ### Q: Ist Aspose.Tasks für Java mit allen Projektdateiformaten kompatibel?
 A: Aspose.Tasks für Java unterstützt verschiedene Projektdateiformate, darunter MPP, XML und MPX.  
+
 ### Q: Wie erhalte ich Support für Aspose.Tasks für Java?
 A: Sie erhalten Support, indem Sie das [Aspose.Tasks‑Forum](https://forum.aspose.com/c/tasks/15) besuchen oder den Aspose‑Support direkt kontaktieren.  
+
 ### Q: Kann ich Aspose.Tasks für Java vor dem Kauf testen?
 A: Ja, Sie können eine kostenlose Testversion von der [Website](https://releases.aspose.com/) herunterladen.  
+
 ### Q: Benötige ich eine temporäre Lizenz für die Nutzung von Aspose.Tasks für Java in einer Testphase?
 A: Nein, für die Testnutzung ist keine temporäre Lizenz erforderlich. Für Produktionsumgebungen wird jedoch eine Lizenz empfohlen.
 
-## Häufig gestellte Fragen
-
-**Q: Wie exportiere ich die berechnete Kostenvarianz in einen Excel‑Bericht?**  
+### Q: Wie exportiere ich die berechnete Kostenvarianz in einen Excel‑Bericht?
 A: Nachdem Sie die Zuweisungen durchlaufen haben, können Sie Aspose.Cells verwenden, um die Werte in eine Tabellenkalkulation zu schreiben und jeder Zuweisungs‑ID das CV zuzuordnen.
 
-**Q: Ist es möglich, Zuweisungen nach einer bestimmten Ressource zu filtern, bevor die Varianz berechnet wird?**  
+### Q: Ist es möglich, Zuweisungen nach einer bestimmten Ressource zu filtern, bevor die Varianz berechnet wird?
 A: Ja, Sie können `project.getResourceAssignments().where(ra -> ra.getResource().getUid() == desiredResourceId)` verwenden, um die Schleife zu begrenzen.
 
-**Q: Was bedeutet eine negative Kostenvarianz?**  
+### Q: Was bedeutet eine negative Kostenvarianz?
 A: Eine negative CV bedeutet, dass die tatsächlichen Kosten (ACWP) den Earned Value (BCWP) übersteigen, was auf eine Überschreitung hinweist, die untersucht werden sollte.
 
-**Q: Kann ich die Kostenfelder programmgesteuert aktualisieren und dann das Projekt speichern?**  
+### Q: Kann ich die Kostenfelder programmgesteuert aktualisieren und dann das Projekt speichern?
 A: Absolut. Verwenden Sie `ra.set(Asn.COST, new BigDecimal("1500"))` und rufen Sie anschließend `project.save("updated.mpp")` auf.
 
-**Q: Handhabt Aspose.Tasks automatisch Währungsumrechnungen?**  
+### Q: Handhabt Aspose.Tasks automatisch Währungsumrechnungen?
 A: Die Bibliothek speichert rohe numerische Werte; Sie müssen etwaige erforderliche Umrechnungslogik selbst vor der Darstellung anwenden.
 
 ---

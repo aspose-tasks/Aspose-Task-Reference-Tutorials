@@ -110,22 +110,20 @@ Aspose.Tasks 兼容 Java 6 及更高版本。
 ### 是否提供 Aspose.Tasks 的免费试用？
 是的，您可以在[此处](https://releases.aspose.com/)获取免费试用，先行体验 Aspose.Tasks 再决定购买。
 
-## 常见问答
+### 设置后如何更改任务的持续时间？
+使用 `task.get(Tsk.DURATION)` 获取当前持续时间，进行修改（如 `add`、`subtract` 或 `convert`），然后使用 `task.set(Tsk.DURATION, newDuration)` 重新设置。
 
-**Q: 设置后如何更改任务的持续时间？**  
-A: 使用 `task.get(Tsk.DURATION)` 获取当前持续时间，进行修改（如 `add`、`subtract` 或 `convert`），然后使用 `task.set(Tsk.DURATION, newDuration)` 重新设置。
+### 能否以分钟为单位设置持续时间？
+可以，在调用 `project.getDuration(value, TimeUnitType.Minute)` 时使用 `TimeUnitType.Minute`。
 
-**Q: 能否以分钟为单位设置持续时间？**  
-A: 可以，在调用 `project.getDuration(value, TimeUnitType.Minute)` 时使用 `TimeUnitType.Minute`。
+### 更改持续时间会自动更新任务的开始和结束日期吗？
+仅当项目的调度模式设置为自动时会自动更新。否则，可能需要使用 `project.calculateCriticalPath()` 重新计算进度。
 
-**Q: 更改持续时间会自动更新任务的开始和结束日期吗？**  
-A: 仅当项目的调度模式设置为自动时会自动更新。否则，可能需要使用 `project.calculateCriticalPath()` 重新计算进度。
+### 能否以原始数值形式获取持续时间？
+调用 `duration.getTimeSpan()` 可获取当前时间单位下的数值。
 
-**Q: 能否以原始数值形式获取持续时间？**  
-A: 调用 `duration.getTimeSpan()` 可获取当前时间单位下的数值。
-
-**Q: 如果减去的时间超过当前持续时间会怎样？**  
-A: API 将抛出 `ArgumentOutOfRangeException`。请始终验证结果持续时间为正数。
+### 如果减去的时间超过当前持续时间会怎样？
+API 将抛出 `ArgumentOutOfRangeException`。请始终验证结果持续时间为正数。
 
 ---
 

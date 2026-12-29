@@ -139,19 +139,21 @@ A4: Támogatásért látogasd meg az [Aspose.Tasks fórumot](https://forum.aspos
 
 A5: Igen, ideiglenes licencet kaphatsz tesztelési célokra [innen](https://purchase.aspose.com/temporary-license/).
 
-## Gyakran Ismételt Kérdések
+### Q6: Használhatom ezt a megközelítést egy meglévő nagy projektfájllal?
 
-**K: Használhatom ezt a megközelítést egy meglévő nagy projektfájllal?**  
-A: Természetesen. A Fa Algoritmus bármely `Project` példányon működik, mérettől függetlenül.
+A6: Természetesen. A Fa Algoritmus bármely `Project` példányon működik, mérettől függetlenül.
 
-**K: A algoritmus frissíti a költségértékeket is?**  
-A: A példa a munkára fókuszál, de kiterjeszthető a költségre is, ha a `Tsk.Cost` értékeket hasonló módon halmozod.
+### Q7: A algoritmus frissíti a költségértékeket is?
 
-**K: Mely .NET verziók támogatottak?**  
-A: Az Aspose.Tasks támogatja a .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ és .NET 6+ verziókat.
+A7: A példa a munkára fókuszál, de kiterjeszthető a költségre is, ha a `Tsk.Cost` értékeket hasonló módon halmozod.
 
-**K: Hogyan kezelem a több erőforrást egy feladathoz?**  
-A: Adj minden erőforrást a `project.ResourceAssignments.Add(task, resource)` metódussal; az akkumulátor automatikusan összeadja a munkájukat.
+### Q8: Mely .NET verziók támogatottak?
+
+A8: Az Aspose.Tasks támogatja a .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ és .NET 6+ verziókat.
+
+### Q9: Hogyan kezelem a több erőforrást egy feladathoz?
+
+A9: Adj minden erőforrást a `project.ResourceAssignments.Add(task, resource)` metódussal; az akkumulátor automatikusan összeadja a munkájukat.
 
 ---
 

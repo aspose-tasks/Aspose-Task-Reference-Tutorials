@@ -138,22 +138,25 @@ A4: Segítséget kérhet és részt vehet a megbeszélésekben az [Aspose.Tasks 
 
 A5: Licencet vásárolhat az Aspose.Tasks weboldalán [itt](https://purchase.aspose.com/buy).
 
-## Frequently Asked Questions
+### Q6: Használhatom ezt a kódot .NET Core alkalmazásban?
 
-**Q: Használhatom ezt a kódot .NET Core alkalmazásban?**  
-A: Természetesen. Az Aspose.Tasks for .NET teljes mértékben támogatja a .NET Core 3.1 és későbbi verziókat.
+A6: Természetesen. Az Aspose.Tasks for .NET teljes mértékben támogatja a .NET Core 3.1 és későbbi verziókat.
 
-**Q: Hogyan változtathatom meg az ismétlődést „a hónap utolsó munkanapjára”?**  
-A: Használja a `ByMonthDayRepetition`-t `DayPosition = -1` értékkel (a negatív értékek a hónap végétől számolnak) és állítsa be a `WeekDay`-t ennek megfelelően.
+### Q7: Hogyan változtathatom meg az ismétlődést „a hónap utolsó munkanapjára”?
 
-**Q: Mi történik, ha az ismétlődési tartomány meghaladja a projekt naptárát?**  
-A: Az API tiszteletben tartja a projekt naptárát; a nem munkanapokra eső előfordulások vagy kihagyásra kerülnek, vagy a naptár beállításai szerint áthelyezésre kerülnek.
+A7: Használja a `ByMonthDayRepetition`-t `DayPosition = -1` értékkel (a negatív értékek a hónap végétől számolnak) és állítsa be a `WeekDay`-t ennek megfelelően.
 
-**Q: Lehet-e törölni egy adott előfordulását egy ismétlődő feladatnak?**  
-A: Igen. Az ismétlődő feladat hozzáadása után lekérheti az egyes előfordulásokat a `Task.GetOccurrences()` segítségével, és törölheti a feleslegeseket.
+### Q8: Mi történik, ha az ismétlődési tartomány meghaladja a projekt naptárát?
 
-**Q: Kezeli-e az Aspose.Tasks automatikusan az időzóna‑különbségeket?**  
-A: A könyvtár UTC‑ben tárolja a dátumokat; szükség esetén a szabványos .NET `DateTime` metódusokkal konvertálhat helyi időre.
+A8: Az API tiszteletben tartja a projekt naptárát; a nem munkanapokra eső előfordulások vagy kihagyásra kerülnek, vagy a naptár beállításai szerint áthelyezésre kerülnek.
+
+### Q9: Lehet-e törölni egy adott előfordulását egy ismétlődő feladatnak?
+
+A9: Igen. Az ismétlődő feladat hozzáadása után lekérheti az egyes előfordulásokat a `Task.GetOccurrences()` segítségével, és törölheti a feleslegeseket.
+
+### Q10: Kezeli-e az Aspose.Tasks automatikusan az időzóna‑különbségeket?
+
+A10: A könyvtár UTC‑ben tárolja a dátumokat; szükség esetén a szabványos .NET `DateTime` metódusokkal konvertálhat helyi időre.
 
 ---
 

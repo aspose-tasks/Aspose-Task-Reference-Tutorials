@@ -105,23 +105,6 @@ Kode pertama memastikan sumber daya memiliki nama, lalu mencetak nilai **persent
 - **Persentase tidak tepat** – Verifikasi bahwa sumber daya memang memiliki pekerjaan yang ditugaskan; jika tidak, persentasenya akan menjadi `0`.  
 - **Kesalahan lisensi** – Gunakan lisensi Aspose.Tasks yang valid atau lisensi evaluasi sementara untuk menghindari pembatasan runtime.
 
-## Pertanyaan yang Sering Diajukan (Asli)
-
-### Apakah saya dapat menggunakan Aspose.Tasks untuk Java dengan kerangka kerja Java lainnya?
-Ya, Aspose.Tasks untuk Java kompatibel dengan berbagai kerangka kerja Java seperti Spring, Hibernate, dan lainnya.
-
-### Apakah Aspose.Tasks mendukung semua versi file Microsoft Project?
-Aspose.Tasks menyediakan dukungan untuk semua versi file Microsoft Project, termasuk MPP, MPT, XML, dan lainnya.
-
-### Apakah saya dapat memanipulasi jadwal proyek menggunakan Aspose.Tasks?
-Tentu saja, Aspose.Tasks menawarkan fitur lengkap untuk memanipulasi jadwal proyek, termasuk tugas, sumber daya, kalender, dan lainnya.
-
-### Apakah ada forum komunitas untuk dukungan Aspose.Tasks?
-Ya, Anda dapat menemukan bantuan dan berinteraksi dengan pengguna lain di forum komunitas Aspose.Tasks [sini](https://forum.aspose.com/c/tasks/15).
-
-### Apakah Aspose.Tasks menawarkan lisensi sementara untuk tujuan evaluasi?
-Ya, Anda dapat memperoleh lisensi sementara untuk evaluasi dari [sini](https://purchase.aspose.com/temporary-license/).
-
 ## FAQ Tambahan
 
 **Q:** Bagaimana cara memformat output agar menampilkan persentase dengan tanda %?  
@@ -135,6 +118,21 @@ Ya, Anda dapat memperoleh lisensi sementara untuk evaluasi dari [sini](https://p
 
 **Q:** Apakah ini bekerja dengan file Project Online (cloud)?  
 **A:** Anda harus terlebih dahulu mengunduh file .mpp secara lokal; Aspose.Tasks bekerja dengan format file, bukan layanan cloud secara langsung.
+
+**Q: Apakah saya dapat menggunakan Aspose.Tasks untuk Java dengan kerangka kerja Java lainnya?**  
+**A:** Ya, Aspose.Tasks untuk Java kompatibel dengan berbagai kerangka kerja Java seperti Spring, Hibernate, dan lainnya.
+
+**Q: Apakah Aspose.Tasks mendukung semua versi file Microsoft Project?**  
+**A:** Aspose.Tasks menyediakan dukungan untuk semua versi file Microsoft Project, termasuk MPP, MPT, XML, dan lainnya.
+
+**Q: Apakah saya dapat memanipulasi jadwal proyek menggunakan Aspose.Tasks?**  
+**A:** Tentu saja, Aspose.Tasks menawarkan fitur lengkap untuk memanipulasi jadwal proyek, termasuk tugas, sumber daya, kalender, dan lainnya.
+
+**Q: Apakah ada forum komunitas untuk dukungan Aspose.Tasks?**  
+**A:** Ya, Anda dapat menemukan bantuan dan berinteraksi dengan pengguna lain di forum komunitas Aspose.Tasks [sini](https://forum.aspose.com/c/tasks/15).
+
+**Q: Apakah Aspose.Tasks menawarkan lisensi sementara untuk tujuan evaluasi?**  
+**A:** Ya, Anda dapat memperoleh lisensi sementara untuk evaluasi dari [sini](https://purchase.aspose.com/temporary-license/).
 
 ## Manfaat Terukur Menggunakan Aspose.Tasks
 Aspose.Tasks mendukung **lebih dari 30 format file** (MPP, MPT, XML, CSV, dll.) dan dapat memproses proyek dengan **hingga 10.000 tugas** sambil menjaga penggunaan memori di bawah 200 MB dengan streaming data. Bidang **read‑only `Rsc.PERCENT_WORK_COMPLETE`** dihitung dalam waktu O(n), memastikan pengambilan cepat bahkan untuk jadwal besar.

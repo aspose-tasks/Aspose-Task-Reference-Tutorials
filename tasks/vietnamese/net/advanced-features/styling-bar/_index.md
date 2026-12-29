@@ -154,18 +154,20 @@ A4: Mặc dù Aspose.Tasks cung cấp các kiểu thanh mặc định, các nhà
 
 A5: Có, bạn có thể truy xuất và sửa đổi các kiểu thanh hiện có một cách lập trình bằng API Aspose.Tasks cho .NET.
 
-## Câu hỏi thường gặp
+### Làm thế nào để thay đổi màu thanh cho các nhiệm vụ thường thay vì mốc quan trọng?
 
-**Q: Làm thế nào để thay đổi màu thanh cho các nhiệm vụ thường thay vì mốc quan trọng?**  
 A: Đặt `style.ItemType = BarItemType.Task;` và gán `style.BarColor` tới `Color` mong muốn.
 
-**Q: Tôi có thể sử dụng cách này để định dạng thanh khi xuất ra HTML không?**  
+### Tôi có thể sử dụng cách này để định dạng thanh khi xuất ra HTML không?
+
 A: Có. Sử dụng `HtmlSaveOptions` và điền bộ sưu tập `BarStyles` của nó theo cùng cách.
 
-**Q: Có giới hạn số lượng kiểu thanh tôi có thể định nghĩa không?**  
+### Có giới hạn số lượng kiểu thanh tôi có thể định nghĩa không?
+
 A: Thực tế không; bạn có thể thêm bao nhiêu tùy ý, nhưng cần lưu ý hiệu năng khi bộ sưu tập rất lớn.
 
-**Q: Tôi có cần gọi `project.Calculate()` sau khi thay đổi kiểu không?**  
+### Tôi có cần gọi `project.Calculate()` sau khi thay đổi kiểu không?
+
 A: Không, các kiểu được áp dụng trong quá trình lưu; việc tính toán lại chỉ cần thiết cho các thay đổi lịch trình.
 
 **Cập nhật lần cuối:** 2026-04-06  

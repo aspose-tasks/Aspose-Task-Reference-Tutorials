@@ -141,30 +141,32 @@ By leveraging Aspose.Tasks for Java you can effortlessly **compute variance**, m
 ## FAQ's
 ### Q: Can I use Aspose.Tasks for Java to calculate resource assignment costs dynamically?
 A: Yes, you can calculate assignment costs dynamically using Aspose.Tasks for Java API.  
+
 ### Q: Is Aspose.Tasks for Java compatible with all project file formats?
 A: Aspose.Tasks for Java supports various project file formats, including MPP, XML, and MPX.  
+
 ### Q: How can I get support for Aspose.Tasks for Java?
 A: You can get support by visiting the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) or contacting Aspose support directly.  
+
 ### Q: Can I try Aspose.Tasks for Java before purchasing?
 A: Yes, you can download a free trial from the [website](https://releases.aspose.com/).  
+
 ### Q: Do I need a temporary license for using Aspose.Tasks for Java in a trial?
 A: No, a temporary license is not required for trial usage. However, it's recommended for production environments.
 
-## Frequently asked questions
-
-**Q: How do I export the calculated cost variance to an Excel report?**  
+### Q: How do I export the calculated cost variance to an Excel report?
 A: After iterating through assignments, you can use Aspose.Cells to write the values into a spreadsheet, mapping each assignment’s ID to its CV.
 
-**Q: Is it possible to filter assignments by a specific resource before calculating variance?**  
+### Q: Is it possible to filter assignments by a specific resource before calculating variance?
 A: Yes, you can use `project.getResourceAssignments().where(ra -> ra.getResource().getUid() == desiredResourceId)` to limit the loop.
 
-**Q: What does a negative cost variance indicate?**  
+### Q: What does a negative cost variance indicate?
 A: A negative CV means the actual cost (ACWP) exceeds the earned value (BCWP), signaling an overrun that should be investigated.
 
-**Q: Can I update the cost fields programmatically and then save the project?**  
+### Q: Can I update the cost fields programmatically and then save the project?
 A: Absolutely. Use `ra.set(Asn.COST, new BigDecimal("1500"))` and then call `project.save("updated.mpp")`.
 
-**Q: Does Aspose.Tasks automatically handle currency conversion?**  
+### Q: Does Aspose.Tasks automatically handle currency conversion?
 A: The library stores raw numeric values; you must apply any required conversion logic yourself before presentation.
 
 ---

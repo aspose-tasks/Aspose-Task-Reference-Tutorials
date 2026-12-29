@@ -125,22 +125,25 @@ A4: Absoluut! Aspose.Tasks biedt uitgebreide mogelijkheden om het uiterlijk en d
 
 A5: Je kunt meer hulp en ondersteuning vinden, en deelnemen aan de community, op het [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
 
-## Veelgestelde vragen
+### V6: Hoe kan ik het geheugenverbruik verminderen bij het opslaan van een projectafbeelding?
 
-**V: Hoe kan ik het geheugenverbruik verminderen bij het opslaan van een projectafbeelding?**  
-**A:** Verlaag de afbeeldingsresolutie, beperk het tijdschaal‑bereik, of sla het diagram op in meerdere kleinere segmenten.
+A6: Verlaag de afbeeldingsresolutie, beperk het tijdschaal‑bereik, of sla het diagram op in meerdere kleinere segmenten.
 
-**V: Is het mogelijk om de afbeelding direct naar een web‑respons te streamen?**  
-**A:** Ja, je kunt `project.Save(stream, options)` gebruiken en de stream naar de HTTP‑respons schrijven.
+### V7: Is het mogelijk om de afbeelding direct naar een web‑respons te streamen?
 
-**V: Ondersteunt Aspose.Tasks .NET Core en .NET 5/6?**  
-**A:** De bibliotheek is volledig compatibel met .NET Core, .NET 5 en .NET 6.
+A7: Ja, je kunt `project.Save(stream, options)` gebruiken en de stream naar de HTTP‑respons schrijven.
 
-**V: Wat moet ik doen als ik na optimalisatie nog steeds een out‑of‑memory‑fout krijg?**  
-**A:** Overweeg het project te verwerken op een machine met meer RAM of de rendering uit te besteden aan een achtergrondservice.
+### V8: Ondersteunt Aspose.Tasks .NET Core en .NET 5/6?
 
-**V: Kan ik het Gantt‑diagram exporteren naar andere formaten dan PNG?**  
-**A:** Ja, `ImageSaveOptions` ondersteunt JPEG, BMP en TIFF naast PNG.
+A8: De bibliotheek is volledig compatibel met .NET Core, .NET 5 en .NET 6.
+
+### V9: Wat moet ik doen als ik na optimalisatie nog steeds een out‑of‑memory‑fout krijg?
+
+A9: Overweeg het project te verwerken op een machine met meer RAM of de rendering uit te besteden aan een achtergrondservice.
+
+### V10: Kan ik het Gantt‑diagram exporteren naar andere formaten dan PNG?
+
+A10: Ja, `ImageSaveOptions` ondersteunt JPEG, BMP en TIFF naast PNG.
 
 ---
 

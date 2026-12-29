@@ -112,22 +112,20 @@ U kunt een tijdelijke licentie krijgen [hier](https://purchase.aspose.com/tempor
 ### Is er een gratis proefversie beschikbaar voor Aspose.Tasks?
 Ja, u kunt de gratis proefversie [hier](https://releases.aspose.com/) verkennen voordat u een aankoop doet.
 
-## Frequently Asked Questions
+### Hoe wijzig ik de duur van een taak nadat deze is ingesteld?
+Haal de huidige duur op met `task.get(Tsk.DURATION)`, wijzig deze (bijv. `add`, `subtract` of `convert`), en stel hem vervolgens opnieuw in met `task.set(Tsk.DURATION, newDuration)`.
 
-**Q: Hoe wijzig ik de duur van een taak nadat deze is ingesteld?**  
-A: Haal de huidige duur op met `task.get(Tsk.DURATION)`, wijzig deze (bijv. `add`, `subtract` of `convert`), en stel hem vervolgens opnieuw in met `task.set(Tsk.DURATION, newDuration)`.
+### Kan ik een duur in minuten instellen?
+Ja, gebruik `TimeUnitType.Minute` bij het aanroepen van `project.getDuration(value, TimeUnitType.Minute)`.
 
-**Q: Kan ik een duur in minuten instellen?**  
-A: Ja, gebruik `TimeUnitType.Minute` bij het aanroepen van `project.getDuration(value, TimeUnitType.Minute)`.
+### Werkt het wijzigen van de duur automatisch de start‑ en einddatums van de taak bij?
+Alleen als de planningsmodus van het project op automatisch is ingesteld. Anders moet u mogelijk de planning opnieuw berekenen met `project.calculateCriticalPath()`.
 
-**Q: Werkt het wijzigen van de duur automatisch de start‑ en einddatums van de taak bij?**  
-A: Alleen als de planningsmodus van het project op automatisch is ingesteld. Anders moet u mogelijk de planning opnieuw berekenen met `project.calculateCriticalPath()`.
+### Is het mogelijk de duur als een ruwe getalwaarde op te halen?
+Roep `duration.getTimeSpan()` aan om de numerieke waarde in de huidige tijdseenheid te krijgen.
 
-**Q: Is het mogelijk de duur als een ruwe getalwaarde op te halen?**  
-A: Roep `duration.getTimeSpan()` aan om de numerieke waarde in de huidige tijdseenheid te krijgen.
-
-**Q: Wat gebeurt er als ik meer aftrek dan de huidige duur?**  
-A: De API zal een `ArgumentOutOfRangeException` werpen. Valideer altijd dat de resulterende duur positief blijft.
+### Wat gebeurt er als ik meer aftrek dan de huidige duur?
+De API zal een `ArgumentOutOfRangeException` werpen. Valideer altijd dat de resulterende duur positief blijft.
 
 ---
 

@@ -168,7 +168,6 @@ A: มี, คุณสามารถดาวน์โหลดรุ่นท
 **Q: Where can I seek help or support for Aspose.Tasks?**  
 A: ฟอรั่มอย่างเป็นทางการของ Aspose.Tasks เป็นแหล่งที่ดีที่สุดสำหรับการช่วยเหลือ – เยี่ยมชมฟอรั่ม Aspose.Tasks [here](https://forum.aspose.com/c/tasks/15)  
 
-## คำถามที่พบบ่อยเพิ่มเติม (ปรับโดย AI)
 **Q: How do I programmatically extract only the currency symbol in Java?**  
 A: เรียก `project.get(Prj.CURRENCY_SYMBOL)` แล้วแคสผลลัพธ์เป็น `String` จะได้สัญลักษณ์ที่ใช้ในไฟล์โครงการ  
 

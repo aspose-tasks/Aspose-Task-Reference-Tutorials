@@ -111,22 +111,20 @@ Você pode obter uma licença temporária [aqui](https://purchase.aspose.com/tem
 ### Existe uma versão de avaliação gratuita disponível para o Aspose.Tasks?
 Sim, você pode acessar a avaliação gratuita [aqui](https://releases.aspose.com/) para explorar o Aspose.Tasks antes de fazer a compra.
 
-## Perguntas Frequentes
+### Como altero a duração de uma tarefa depois que ela foi definida?
+Recupere a duração atual com `task.get(Tsk.DURATION)`, modifique‑a (por exemplo, `add`, `subtract` ou `convert`) e, em seguida, defina‑a novamente usando `task.set(Tsk.DURATION, newDuration)`.
 
-**Q: Como altero a duração de uma tarefa depois que ela foi definida?**  
-A: Recupere a duração atual com `task.get(Tsk.DURATION)`, modifique‑a (por exemplo, `add`, `subtract` ou `convert`) e, em seguida, defina‑a novamente usando `task.set(Tsk.DURATION, newDuration)`.
+### Posso definir uma duração em minutos?
+Sim, use `TimeUnitType.Minute` ao chamar `project.getDuration(value, TimeUnitType.Minute)`.
 
-**Q: Posso definir uma duração em minutos?**  
-A: Sim, use `TimeUnitType.Minute` ao chamar `project.getDuration(value, TimeUnitType.Minute)`.
+### Alterar a duração atualiza automaticamente as datas de início e término da tarefa?
+Apenas se o modo de agendamento do projeto estiver definido como automático. Caso contrário, pode ser necessário recalcular o cronograma com `project.calculateCriticalPath()`.
 
-**Q: Alterar a duração atualiza automaticamente as datas de início e término da tarefa?**  
-A: Apenas se o modo de agendamento do projeto estiver definido como automático. Caso contrário, pode ser necessário recalcular o cronograma com `project.calculateCriticalPath()`.
+### É possível obter a duração como um número bruto?
+Chame `duration.getTimeSpan()` para obter o valor numérico na unidade de tempo atual.
 
-**Q: É possível obter a duração como um número bruto?**  
-A: Chame `duration.getTimeSpan()` para obter o valor numérico na unidade de tempo atual.
-
-**Q: O que acontece se eu subtrair mais do que a duração atual?**  
-A: A API lançará um `ArgumentOutOfRangeException`. Sempre valide se a duração resultante permanece positiva.
+### O que acontece se eu subtrair mais do que a duração atual?
+A API lançará um `ArgumentOutOfRangeException`. Sempre valide se a duração resultante permanece positiva.
 
 ---
 

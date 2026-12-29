@@ -93,19 +93,17 @@ A4: Bezoek het supportforum [hier](https://forum.aspose.com/c/tasks/15).
 ### V5: Kan ik Aspose.Tasks aanschaffen?
 A5: Ja, je kunt het aanschaffen [hier](https://purchase.aspose.com/buy).
 
-## Extra veelgestelde vragen
+### V6: Kan ik deze techniek gebruiken met een aangepaste kalender?
+A6: Absoluut. Vervang gewoon `project.get(Prj.CALENDAR)` door je eigen `Calendar`‑instantie.
 
-**V: Kan ik deze techniek gebruiken met een aangepaste kalender?**  
-A: Absoluut. Vervang gewoon `project.get(Prj.CALENDAR)` door je eigen `Calendar`‑instantie.
+### V7: Houdt de methode niet‑werkdagen in overweging?
+A7: Ja, de definitie van werktijden in de kalender wordt toegepast bij het berekenen van de einddatum.
 
-**V: Houdt de methode niet‑werkdagen in overweging?**  
-A: Ja, de definitie van werktijden in de kalender wordt toegepast bij het berekenen van de einddatum.
+### V8: Is er een manier om de einddatum op te halen voor fractie‑uren (bijv. 3,5 uur)?
+A8: Geef een `double`‑waarde zoals `3.5d` door aan `getTaskFinishDateFromDuration`; de API verwerkt fractie‑duurwaarden.
 
-**V: Is er een manier om de einddatum op te halen voor fractie‑uren (bijv. 3,5 uur)?**  
-A: Geef een `double`‑waarde zoals `3.5d` door aan `getTaskFinishDateFromDuration`; de API verwerkt fractie‑duurwaarden.
-
-**V: Hoe formatteer ik de uitvoerdatum?**  
-A: Gebruik `java.time.format.DateTimeFormatter` op het geretourneerde `Date`‑object om het in het gewenste formaat weer te geven.
+### V9: Hoe formatteer ik de uitvoerdatum?
+A9: Gebruik `java.time.format.DateTimeFormatter` op het geretourneerde `Date`‑object om het in het gewenste formaat weer te geven.
 
 ---
 

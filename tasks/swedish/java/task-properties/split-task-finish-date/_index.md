@@ -92,19 +92,17 @@ A4: Besök supportforumet [här](https://forum.aspose.com/c/tasks/15).
 ### Q5: Kan jag köpa Aspose.Tasks?
 A5: Ja, du kan köpa det [här](https://purchase.aspose.com/buy).
 
-## Ytterligare vanliga frågor
+### Q6: Kan jag använda denna teknik med en anpassad kalender?
+A6: Absolut. Byt bara ut `project.get(Prj.CALENDAR)` mot din egna `Calendar`‑instans.
 
-**Q: Kan jag använda denna teknik med en anpassad kalender?**  
-A: Absolut. Byt bara ut `project.get(Prj.CALENDAR)` mot din egna `Calendar`‑instans.
+### Q7: Tar metoden hänsyn till icke‑arbetsdagar?
+A7: Ja, kalenderns definitioner för arbetstid tillämpas vid beräkning av slutdatumet.
 
-**Q: Tar metoden hänsyn till icke‑arbetsdagar?**  
-A: Ja, kalenderns definitioner för arbetstid tillämpas vid beräkning av slutdatumet.
+### Q8: Finns det ett sätt att hämta slutdatum för bråkdelar av timmar (t.ex. 3,5 timmar)?
+A8: Skicka ett `double`‑värde som `3.5d` till `getTaskFinishDateFromDuration`; API:et hanterar bråkdelar av varaktighet.
 
-**Q: Finns det ett sätt att hämta slutdatum för bråkdelar av timmar (t.ex. 3,5 timmar)?**  
-A: Skicka ett `double`‑värde som `3.5d` till `getTaskFinishDateFromDuration`; API:et hanterar bråkdelar av varaktighet.
-
-**Q: Hur formaterar jag utdata‑datumet?**  
-A: Använd `java.time.format.DateTimeFormatter` på det returnerade `Date`‑objektet för att visa det i önskat format.
+### Q9: Hur formaterar jag utdata‑datumet?
+A9: Använd `java.time.format.DateTimeFormatter` på det returnerade `Date`‑objektet för att visa det i önskat format.
 
 ---
 

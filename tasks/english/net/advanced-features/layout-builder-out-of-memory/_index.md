@@ -124,22 +124,25 @@ A4: Absolutely! Aspose.Tasks provides extensive capabilities to customize the ap
 
 A5: You can find more help and support, as well as engage with the community, on the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
 
-## Frequently asked questions
+### Q6: How can I reduce memory usage when saving a project image?
 
-**Q: How can I reduce memory usage when saving a project image?**  
-A: Lower the image resolution, limit the timescale range, or save the chart in multiple smaller segments.
+A6: Lower the image resolution, limit the timescale range, or save the chart in multiple smaller segments.
 
-**Q: Is it possible to stream the image directly to a web response?**  
-A: Yes, you can use `project.Save(stream, options)` and write the stream to the HTTP response.
+### Q7: Is it possible to stream the image directly to a web response?
 
-**Q: Does Aspose.Tasks support .NET Core and .NET 5/6?**  
-A: The library is fully compatible with .NET Core, .NET 5, and .NET 6.
+A7: Yes, you can use `project.Save(stream, options)` and write the stream to the HTTP response.
 
-**Q: What should I do if I still hit an out‑of‑memory error after optimization?**  
-A: Consider processing the project on a machine with more RAM or off‑load rendering to a background service.
+### Q8: Does Aspose.Tasks support .NET Core and .NET 5/6?
 
-**Q: Can I export the Gantt chart to formats other than PNG?**  
-A: Yes, `ImageSaveOptions` supports JPEG, BMP, and TIFF in addition to PNG.
+A8: The library is fully compatible with .NET Core, .NET 5, and .NET 6.
+
+### Q9: What should I do if I still hit an out‑of‑memory error after optimization?
+
+A9: Consider processing the project on a machine with more RAM or off‑load rendering to a background service.
+
+### Q10: Can I export the Gantt chart to formats other than PNG?
+
+A10: Yes, `ImageSaveOptions` supports JPEG, BMP, and TIFF in addition to PNG.
 
 ---
 

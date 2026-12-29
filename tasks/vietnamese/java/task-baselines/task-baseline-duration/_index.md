@@ -173,21 +173,20 @@ Yes, Aspose.Tasks offers a wide range of features for project management, includ
 ### Tôi có thể tìm hỗ trợ cho Aspose.Tasks ở đâu?
 You can find support for Aspose.Tasks on the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15), where you can ask questions and interact with other users.
 
-## Các câu hỏi thường gặp bổ sung
-**Q: Tôi có cần gọi `setBaseline` cho mỗi nhiệm vụ riêng lẻ không?**  
-A: Không. Gọi `project.setBaseline(BaselineType.Baseline)` ghi lại baseline cho tất cả các nhiệm vụ trong dự án cùng một lúc.
+### Tôi có cần gọi `setBaseline` cho mỗi nhiệm vụ riêng lẻ không?
+Không. Gọi `project.setBaseline(BaselineType.Baseline)` ghi lại baseline cho tất cả các nhiệm vụ trong dự án cùng một lúc.
 
-**Q: Làm thế nào để đặt baseline tạm thời cho một nhiệm vụ cụ thể?**  
-A: Sử dụng `project.setBaseline(BaselineType.Baseline1)` (hoặc Baseline2‑Baseline10) sau khi cập nhật lịch trình của nhiệm vụ.
+### Làm thế nào để đặt baseline tạm thời cho một nhiệm vụ cụ thể?
+Sử dụng `project.setBaseline(BaselineType.Baseline1)` (hoặc Baseline2‑Baseline10) sau khi cập nhật lịch trình của nhiệm vụ.
 
-**Q: Có thể xuất dữ liệu baseline ra CSV không?**  
-A: Có. Duyệt qua `task.getBaselines()` và ghi các trường mong muốn vào tệp CSV bằng I/O chuẩn của Java.
+### Có thể xuất dữ liệu baseline ra CSV không?
+Có. Duyệt qua `task.getBaselines()` và ghi các trường mong muốn vào tệp CSV bằng I/O chuẩn của Java.
 
-**Q: Tôi có thể đọc tệp .mpp hiện có đã chứa baseline không?**  
-A: Chắc chắn. Tải tệp bằng `new Project("myproject.mpp")` và sau đó truy cập baseline của mỗi nhiệm vụ như đã trình bày ở trên.
+### Tôi có thể đọc tệp .mpp hiện có đã chứa baseline không?
+Chắc chắn. Tải tệp bằng `new Project("myproject.mpp")` và sau đó truy cập baseline của mỗi nhiệm vụ như đã trình bày ở trên.
 
-**Q: Aspose.Tasks có xử lý các tệp đa dự án không?**  
-A: Aspose.Tasks làm việc với các tệp .mpp đơn dự án. Đối với các kịch bản đa dự án, hãy kết hợp các dự án bằng lập trình.
+### Aspose.Tasks có xử lý các tệp đa dự án không?
+Aspose.Tasks làm việc với các tệp .mpp đơn dự án. Đối với các kịch bản đa dự án, hãy kết hợp các dự án bằng lập trình.
 
 ---
 

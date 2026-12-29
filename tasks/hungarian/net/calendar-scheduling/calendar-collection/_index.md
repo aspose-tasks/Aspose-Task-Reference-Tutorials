@@ -185,22 +185,25 @@ A4: Igen, az Aspose.Tasks lehetővé teszi a naptárak exportálását különb�
 
 A5: Természetesen, a naptárban kivételek segítségével meghatározhatja a munkaidőt egyedi napokra.
 
-## Gyakran Ismételt Kérdések
+### Q6: Mi a legjobb mód egy 24‑órás műszak naptár beállítására?
 
-**Q: Mi a legjobb mód egy 24‑órás műszak naptár beállítására?**  
-A: Hozzon létre egy új naptárat, törölje a meglévő `WorkingTime` bejegyzéseket, és minden hétköznapra adjon hozzá egyetlen `WorkingTime` tartományt 00:00-tól 24:00-ig.
+A6: Hozzon létre egy új naptárat, törölje a meglévő `WorkingTime` bejegyzéseket, és minden hétköznapra adjon hozzá egyetlen `WorkingTime` tartományt 00:00-tól 24:00-ig.
 
-**Q: Másolhatok egy naptárat egy projektből a másikba?**  
-A: Igen – exportálja a naptárat XML-be a `project.Save` segítségével, majd importálja egy másik projektbe a `new Project(xmlPath)` használatával.
+### Q7: Másolhatok egy naptárat egy projektből a másikba?
 
-**Q: Hogyan importálhatok programozottan naptárakat a Microsoft Projectből?**  
-A: Töltse be az MPP fájlt a `new Project("source.mpp")` paranccsal; a naptárak a `project.Calendars` segítségével elérhetők.
+A7: Igen – exportálja a naptárat XML-be a `project.Save` segítségével, majd importálja egy másik projektbe a `new Project(xmlPath)` használatával.
 
-**Q: Van korlát a projektben lévő naptárak számát illetően?**  
-A: Gyakorlatilag nincs; a gyűjtemény annyi naptárt tárolhat, amennyi a memória engedi, de a teljesítmény érdekében érdemes a listát kezelhető méretűen tartani.
+### Q8: Hogyan importálhatok programozottan naptárakat a Microsoft Projectből?
 
-**Q: A naptár módosításai automatikusan frissítik a hozzá kapcsolt feladatokat?**  
-A: Igen – a naptárhoz kapcsolt feladatok a projekt mentése után tükrözik a frissített munkaidőket.
+A8: Töltse be az MPP fájlt a `new Project("source.mpp")` paranccsal; a naptárak a `project.Calendars` segítségével elérhetők.
+
+### Q9: Van korlát a projektben lévő naptárak számát illetően?
+
+A9: Gyakorlatilag nincs; a gyűjtemény annyi naptárt tárolhat, amennyi a memória engedi, de a teljesítmény érdekében érdemes a listát kezelhető méretűen tartani.
+
+### Q10: A naptár módosításai automatikusan frissítik a hozzá kapcsolt feladatokat?
+
+A10: Igen – a naptárhoz kapcsolt feladatok a projekt mentése után tükrözik a frissített munkaidőket.
 
 ---
 

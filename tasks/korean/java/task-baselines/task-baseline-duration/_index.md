@@ -171,21 +171,20 @@ MS Project에서 작업 기준선은 작업에 대한 초기 계획 일정(시�
 ### Aspose.Tasks 지원은 어디에서 찾을 수 있나요?
 Aspose.Tasks에 대한 지원은 [Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15)에서 찾을 수 있으며, 여기서 질문을 하고 다른 사용자와 소통할 수 있습니다.
 
-## 추가 자주 묻는 질문
-**Q: 각 작업마다 `setBaseline`을 호출해야 하나요?**  
-A: 아니요. `project.setBaseline(BaselineType.Baseline)`을 호출하면 프로젝트의 모든 작업에 대한 기준선을 한 번에 기록합니다.
+### 각 작업마다 `setBaseline`을 호출해야 하나요?
+아니요. `project.setBaseline(BaselineType.Baseline)`을 호출하면 프로젝트의 모든 작업에 대한 기준선을 한 번에 기록합니다.
 
-**Q: 특정 작업에 중간 기준선을 설정하려면 어떻게 해야 하나요?**  
-A: 작업 일정 업데이트 후 `project.setBaseline(BaselineType.Baseline1)`(또는 Baseline2‑Baseline10)를 사용합니다.
+### 특정 작업에 중간 기준선을 설정하려면 어떻게 해야 하나요?
+작업 일정 업데이트 후 `project.setBaseline(BaselineType.Baseline1)`(또는 Baseline2‑Baseline10)를 사용합니다.
 
-**Q: 기준선 데이터를 CSV로 내보낼 수 있나요?**  
-A: 예. `task.getBaselines()`를 반복하면서 원하는 필드를 표준 Java I/O를 사용해 CSV 파일에 기록합니다.
+### 기준선 데이터를 CSV로 내보낼 수 있나요?
+예. `task.getBaselines()`를 반복하면서 원하는 필드를 표준 Java I/O를 사용해 CSV 파일에 기록합니다.
 
-**Q: 이미 기준선이 포함된 기존 .mpp 파일을 읽을 수 있나요?**  
-A: 물론입니다. `new Project("myproject.mpp")`로 파일을 로드한 뒤 위와 같이 각 작업의 기준선을 접근하면 됩니다.
+### 이미 기준선이 포함된 기존 .mpp 파일을 읽을 수 있나요?
+물론입니다. `new Project("myproject.mpp")`로 파일을 로드한 뒤 위와 같이 각 작업의 기준선을 접근하면 됩니다.
 
-**Q: Aspose.Tasks가 다중 프로젝트 파일을 처리하나요?**  
-A: Aspose.Tasks는 단일 프로젝트 .mpp 파일을 지원합니다. 다중 프로젝트 시나리오에서는 프로그램matically 프로젝트를 결합해야 합니다.
+### Aspose.Tasks가 다중 프로젝트 파일을 처리하나요?
+Aspose.Tasks는 단일 프로젝트 .mpp 파일을 지원합니다. 다중 프로젝트 시나리오에서는 프로그램matically 프로젝트를 결합해야 합니다.
 
 ---
 

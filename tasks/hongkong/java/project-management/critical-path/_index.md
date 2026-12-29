@@ -112,14 +112,13 @@ A: 可以，您可從 [here](https://purchase.aspose.com/temporary-license/) 購
 ### Q: 我要如何購買 Aspose.Tasks for Java？
 A: 您可從網站 [here](https://purchase.aspose.com/buy) 購買 Aspose.Tasks for Java。
 
-## 常見問題
-**Q: 設定計算模式為自動會影響效能嗎？**  
+### Q: 設定計算模式為自動會影響效能嗎？
 A: 它會在每次變更後觸發重新計算，適合小至中型專案。對於非常大型的排程，您可以改為手動模式，批次更新後再一次重新計算。
 
-**Q: 我可以將關鍵路徑匯出為 CSV 檔案嗎？**  
+### Q: 我可以將關鍵路徑匯出為 CSV 檔案嗎？
 A: 可以——遍歷 `project.getCriticalPath()`，使用標準 Java I/O 將每個工作的屬性寫入 CSV。
 
-**Q: 能否在原始 .mpp 檔案中標示關鍵工作？**  
+### Q: 能否在原始 .mpp 檔案中標示關鍵工作？
 A: 完全可以。設定 `Tsk.IS_CRITICAL` 標誌或透過 API 修改工作格式，然後儲存專案。
 
 **最後更新：** 2026-04-01  

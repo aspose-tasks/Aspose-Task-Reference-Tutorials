@@ -173,21 +173,20 @@ Yes, Aspose.Tasks offers a wide range of features for project management, includ
 ### Where can I find support for Aspose.Tasks?
 You can find support for Aspose.Tasks on the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15), where you can ask questions and interact with other users.
 
-## Additional frequently asked questions
-**Q: Do I need to call `setBaseline` for each task individually?**  
-A: No. Calling `project.setBaseline(BaselineType.Baseline)` records the baseline for all tasks in the project at once.
+### Do I need to call `setBaseline` for each task individually?
+No. Calling `project.setBaseline(BaselineType.Baseline)` records the baseline for all tasks in the project at once.
 
-**Q: How can I set an interim baseline for a specific task?**  
-A: Use `project.setBaseline(BaselineType.Baseline1)` (or Baseline2‑Baseline10) after updating the task’s schedule.
+### How can I set an interim baseline for a specific task?
+Use `project.setBaseline(BaselineType.Baseline1)` (or Baseline2‑Baseline10) after updating the task’s schedule.
 
-**Q: Is it possible to export the baseline data to CSV?**  
-A: Yes. Iterate over `task.getBaselines()` and write the desired fields to a CSV file using standard Java I/O.
+### Is it possible to export the baseline data to CSV?
+Yes. Iterate over `task.getBaselines()` and write the desired fields to a CSV file using standard Java I/O.
 
-**Q: Can I read an existing .mpp file that already contains baselines?**  
-A: Absolutely. Load the file with `new Project("myproject.mpp")` and then access each task’s baselines as shown above.
+### Can I read an existing .mpp file that already contains baselines?
+Absolutely. Load the file with `new Project("myproject.mpp")` and then access each task’s baselines as shown above.
 
-**Q: Does Aspose.Tasks handle multi‑project files?**  
-A: Aspose.Tasks works with single‑project .mpp files. For multi‑project scenarios, combine the projects programmatically.
+### Does Aspose.Tasks handle multi‑project files?
+Aspose.Tasks works with single‑project .mpp files. For multi‑project scenarios, combine the projects programmatically.
 
 ---
 

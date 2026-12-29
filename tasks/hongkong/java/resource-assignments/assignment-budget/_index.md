@@ -142,23 +142,26 @@ System.out.println(ra.get(Asn.BUDGET_WORK).toString());
 ## 常見問答
 ### Q: Aspose.Tasks for Java 是否相容所有版本的 Microsoft Project 檔案？
 A: 是的，Aspose.Tasks for Java 支援多種 Microsoft Project 檔案版本，包括 MPP、MPT 與 XML 格式。  
+
 ### Q: 我可以使用 Aspose.Tasks for Java 程式化修改指派預算嗎？
 A: 當然可以！Aspose.Tasks 提供完整的 API，讓您在 Java 應用程式中依需求操作指派預算。  
+
 ### Q: Aspose.Tasks for Java 是否提供文件與支援？
 A: 有的，您可以參考 [documentation](https://reference.aspose.com/tasks/java/) 取得完整指南，並在 Aspose.Tasks 社群論壇 [here](https://forum.aspose.com/c/tasks/15) 尋求協助。  
+
 ### Q: 我可以在購買前試用 Aspose.Tasks for Java 嗎？
 A: 可以，您可於 [here](https://releases.aspose.com/) 取得免費試用版，探索其功能。  
+
 ### Q: 我該從哪裡購買 Aspose.Tasks for Java 的授權？
 A: 您可前往購買頁面 [here](https://purchase.aspose.com/buy) 取得授權。
 
-## 常見問題
-**Q: 如何在不使用 Aspose 的情況下讀取 Java 專案檔案資料？**  
+### Q: 如何在不使用 Aspose 的情況下讀取 Java 專案檔案資料？
 A: 您可以手動解析 XML 格式，但 Aspose.Tasks 提供更可靠且功能完整的解決方案。
 
-**Q: 是否可以更新預算值並儲存回 MPP 檔案？**  
+### Q: 是否可以更新預算值並儲存回 MPP 檔案？
 A: 可以——使用 `ra.set(Asn.BUDGET_COST, newValue)`，然後呼叫 `prj.save("updated.mpp")`。
 
-**Q: Aspose.Tasks 是否支援多幣別預算？**  
+### Q: Aspose.Tasks 是否支援多幣別預算？
 A: 預算值以數值形式儲存；您可以在顯示前於程式碼中自行進行貨幣轉換。
 
 **最後更新：** 2026-07-14  

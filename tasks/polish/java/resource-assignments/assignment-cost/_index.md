@@ -143,30 +143,32 @@ Korzystając z Aspose.Tasks for Java możesz bez wysiłku **obliczyć odchylenie
 ## FAQ
 ### Q: Czy mogę używać Aspose.Tasks for Java do dynamicznego obliczania kosztów przydziałów zasobów?
 A: Tak, możesz dynamicznie obliczać koszty przydziałów przy użyciu API Aspose.Tasks for Java.  
+
 ### Q: Czy Aspose.Tasks for Java jest kompatybilny ze wszystkimi formatami plików projektów?
 A: Aspose.Tasks for Java obsługuje różne formaty plików projektów, w tym MPP, XML i MPX.  
+
 ### Q: Jak mogę uzyskać wsparcie dla Aspose.Tasks for Java?
 A: Możesz uzyskać wsparcie, odwiedzając [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) lub kontaktując się bezpośrednio z pomocą techniczną Aspose.  
+
 ### Q: Czy mogę wypróbować Aspose.Tasks for Java przed zakupem?
 A: Tak, możesz pobrać darmową wersję próbną ze [website](https://releases.aspose.com/).  
+
 ### Q: Czy potrzebuję tymczasowej licencji do używania Aspose.Tasks for Java w wersji próbnej?
 A: Nie, tymczasowa licencja nie jest wymagana do użytku próbnego. Jednak zaleca się jej użycie w środowiskach produkcyjnych.
 
-## Najczęściej zadawane pytania
-
-**Q: Jak wyeksportować obliczone odchylenie kosztów do raportu Excel?**  
+### Q: Jak wyeksportować obliczone odchylenie kosztów do raportu Excel?
 A: Po iteracji przez przydziały możesz użyć Aspose.Cells, aby zapisać wartości do arkusza kalkulacyjnego, mapując identyfikator każdego przydziału na jego CV.
 
-**Q: Czy można filtrować przydziały według konkretnego zasobu przed obliczeniem odchylenia?**  
+### Q: Czy można filtrować przydziały według konkretnego zasobu przed obliczeniem odchylenia?
 A: Tak, możesz użyć `project.getResourceAssignments().where(ra -> ra.getResource().getUid() == desiredResourceId)`, aby ograniczyć pętlę.
 
-**Q: Co oznacza ujemne odchylenie kosztów?**  
+### Q: Co oznacza ujemne odchylenie kosztów?
 A: Ujemne CV oznacza, że rzeczywisty koszt (ACWP) przewyższa wypracowaną wartość (BCWP), co wskazuje na przekroczenie, które należy zbadać.
 
-**Q: Czy mogę programowo zaktualizować pola kosztowe i następnie zapisać projekt?**  
+### Q: Czy mogę programowo zaktualizować pola kosztowe i następnie zapisać projekt?
 A: Oczywiście. Użyj `ra.set(Asn.COST, new BigDecimal("1500"))` i następnie wywołaj `project.save("updated.mpp")`.
 
-**Q: Czy Aspose.Tasks automatycznie obsługuje konwersję walut?**  
+### Q: Czy Aspose.Tasks automatycznie obsługuje konwersję walut?
 A: Biblioteka przechowuje surowe wartości liczbowe; wszelką wymaganą konwersję musisz zastosować samodzielnie przed prezentacją.
 
 **Last Updated:** 2026-06-25  

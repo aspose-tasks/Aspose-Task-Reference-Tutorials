@@ -104,42 +104,45 @@ catch (BitmapInvalidSizeException ex)
 
 ## 常见问题
 
-### Q1：什么是 Aspose.Tasks for .NET？
+### Q1: 什么是 Aspose.Tasks for .NET？
 
-A1：Aspose.Tasks for .NET 是一个强大的 API，允许开发者在 .NET 应用程序中以编程方式操作 Microsoft Project 文件。
+A1: Aspose.Tasks for .NET 是一个强大的 API，允许开发者在 .NET 应用程序中以编程方式操作 Microsoft Project 文件。
 
-### Q2：如何获取 Aspose.Tasks 的临时许可证？
+### Q2: 如何获取 Aspose.Tasks 的临时许可证？
 
-A2：您可以通过访问 [this link](https://purchase.aspose.com/temporary-license/) 获取 Aspose.Tasks 的临时许可证。
+A2: 您可以通过访问 [this link](https://purchase.aspose.com/temporary-license/) 获取 Aspose.Tasks 的临时许可证。
 
-### Q3：Aspose.Tasks 适合处理大型项目文件吗？
+### Q3: Aspose.Tasks 适合处理大型项目文件吗？
 
-A3：是的，Aspose.Tasks 提供了功能和优化，可高效处理大型项目文件，但开发者仍需考虑内存管理策略。
+A3: 是的，Aspose.Tasks 提供了功能和优化，可高效处理大型项目文件，但开发者仍需考虑内存管理策略。
 
-### Q4：我可以使用 Aspose.Tasks 自定义甘特图的外观吗？
+### Q4: 我可以使用 Aspose.Tasks 自定义甘特图的外观吗？
 
-A4：当然可以！Aspose.Tasks 提供了丰富的功能，可根据您的需求自定义甘特图的外观和布局。
+A4: 当然可以！Aspose.Tasks 提供了丰富的功能，可根据您的需求自定义甘特图的外观和布局。
 
-### Q5：在哪里可以找到更多 Aspose.Tasks 的帮助和支持？
+### Q5: 在哪里可以找到更多 Aspose.Tasks 的帮助和支持？
 
-A5：您可以在 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 上获取更多帮助和支持，并与社区互动。
+A5: 您可以在 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 上获取更多帮助和支持，并与社区互动。
 
-## 常见问答
+### Q6: 保存项目图像时如何降低内存使用？
 
-**Q：保存项目图像时如何降低内存使用？**  
-**A：** 降低图像分辨率，限制时间刻度范围，或将图表分成多个较小的片段保存。
+A6: 降低图像分辨率，限制时间刻度范围，或将图表分成多个较小的片段保存。
 
-**Q：是否可以直接将图像流式传输到 Web 响应？**  
-**A：** 可以，您可以使用 `project.Save(stream, options)` 并将流写入 HTTP 响应。
+### Q7: 是否可以直接将图像流式传输到 Web 响应？
 
-**Q：Aspose.Tasks 是否支持 .NET Core 和 .NET 5/6？**  
-**A：** 该库完全兼容 .NET Core、.NET 5 和 .NET 6。
+A7: 可以，您可以使用 `project.Save(stream, options)` 并将流写入 HTTP 响应。
 
-**Q：在优化后仍然遇到内存不足错误怎么办？**  
-**A：** 考虑在内存更大的机器上处理项目，或将渲染工作转移到后台服务。
+### Q8: Aspose.Tasks 是否支持 .NET Core 和 .NET 5/6？
 
-**Q：我可以将甘特图导出为 PNG 之外的格式吗？**  
-**A：** 可以，`ImageSaveOptions` 除 PNG 外还支持 JPEG、BMP 和 TIFF。
+A8: 该库完全兼容 .NET Core、.NET 5 和 .NET 6。
+
+### Q9: 在优化后仍然遇到内存不足错误怎么办？
+
+A9: 考虑在内存更大的机器上处理项目，或将渲染工作转移到后台服务。
+
+### Q10: 我可以将甘特图导出为 PNG 之外的格式吗？
+
+A10: 可以，`ImageSaveOptions` 除 PNG 外还支持 JPEG、BMP 和 TIFF。
 
 ---
 

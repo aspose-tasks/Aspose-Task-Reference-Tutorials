@@ -174,21 +174,25 @@ Oui, Aspose.Tasks propose un large éventail de fonctionnalités pour la gestion
 ### Où puis‑je trouver du support pour Aspose.Tasks ?
 Vous pouvez trouver du support pour Aspose.Tasks sur le [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15), où vous pouvez poser des questions et interagir avec d’autres utilisateurs.
 
-## Questions fréquemment posées supplémentaires
-**Q : Dois‑je appeler `setBaseline` pour chaque tâche individuellement ?**  
-**R : Non. Appeler `project.setBaseline(BaselineType.Baseline)` enregistre la ligne de base pour toutes les tâches du projet en une fois.**
+### Dois‑je appeler `setBaseline` pour chaque tâche individuellement ?
 
-**Q : Comment puis‑je définir une ligne de base intermédiaire pour une tâche spécifique ?**  
-**R : Utilisez `project.setBaseline(BaselineType.Baseline1)` (ou Baseline2‑Baseline10) après avoir mis à jour le planning de la tâche.**
+### Non. Appeler `project.setBaseline(BaselineType.Baseline)` enregistre la ligne de base pour toutes les tâches du projet en une fois.
 
-**Q : Est‑il possible d’exporter les données de ligne de base vers un CSV ?**  
-**R : Oui. Parcourez `task.getBaselines()` et écrivez les champs souhaités dans un fichier CSV en utilisant les I/O Java standard.**
+### Comment puis‑je définir une ligne de base intermédiaire pour une tâche spécifique ?
 
-**Q : Puis‑je lire un fichier .mpp existant contenant déjà des lignes de base ?**  
-**R : Absolument. Chargez le fichier avec `new Project("myproject.mpp")` puis accédez aux lignes de base de chaque tâche comme indiqué ci‑dessus.**
+### Utilisez `project.setBaseline(BaselineType.Baseline1)` (ou Baseline2‑Baseline10) après avoir mis à jour le planning de la tâche.
 
-**Q : Aspose.Tasks gère‑t‑il les fichiers multi‑projets ?**  
-**R : Aspose.Tasks fonctionne avec des fichiers .mpp à projet unique. Pour les scénarios multi‑projets, combinez les projets par programmation.**
+### Est‑il possible d’exporter les données de ligne de base vers un CSV ?
+
+### Oui. Parcourez `task.getBaselines()` et écrivez les champs souhaités dans un fichier CSV en utilisant les I/O Java standard.
+
+### Puis‑je lire un fichier .mpp existant contenant déjà des lignes de base ?
+
+### Absolument. Chargez le fichier avec `new Project("myproject.mpp")` puis accédez aux lignes de base de chaque tâche comme indiqué ci‑dessus.
+
+### Aspose.Tasks gère‑t‑il les fichiers multi‑projets ?
+
+### Aspose.Tasks fonctionne avec des fichiers .mpp à projet unique. Pour les scénarios multi‑projets, combinez les projets par programmation.
 
 ---
 

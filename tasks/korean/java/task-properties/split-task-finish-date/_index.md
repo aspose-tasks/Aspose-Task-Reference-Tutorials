@@ -92,19 +92,17 @@ A4: 지원 포럼은 [여기](https://forum.aspose.com/c/tasks/15)에서 이용�
 ### Q5: Aspose.Tasks를 구매할 수 있나요?
 A5: 예, [여기](https://purchase.aspose.com/buy)에서 구매할 수 있습니다.
 
-## 추가 자주 묻는 질문
+### Q6: 사용자 정의 캘린더와 함께 이 기술을 사용할 수 있나요?
+A6: 물론입니다. `project.get(Prj.CALENDAR)`을 사용자 정의 `Calendar` 인스턴스로 교체하면 됩니다.
 
-**Q: 사용자 정의 캘린더와 함께 이 기술을 사용할 수 있나요?**  
-A: 물론입니다. `project.get(Prj.CALENDAR)`을 사용자 정의 `Calendar` 인스턴스로 교체하면 됩니다.
+### Q7: 비근무일을 고려하나요?
+A7: 네, 캘린더에 정의된 근무 시간 설정을 적용하여 종료 날짜를 계산합니다.
 
-**Q: 비근무일을 고려하나요?**  
-A: 네, 캘린더에 정의된 근무 시간 설정을 적용하여 종료 날짜를 계산합니다.
+### Q8: 소수점 시간(예: 3.5시간)의 종료 날짜를 가져올 수 있나요?
+A8: `getTaskFinishDateFromDuration`에 `3.5d`와 같은 `double` 값을 전달하면 API가 소수점 기간을 처리합니다.
 
-**Q: 소수점 시간(예: 3.5시간)의 종료 날짜를 가져올 수 있나요?**  
-A: `getTaskFinishDateFromDuration`에 `3.5d`와 같은 `double` 값을 전달하면 API가 소수점 기간을 처리합니다.
-
-**Q: 출력 날짜 형식을 어떻게 지정하나요?**  
-A: 반환된 `Date` 객체에 `java.time.format.DateTimeFormatter`를 사용해 원하는 형식으로 표시합니다.
+### Q9: 출력 날짜 형식을 어떻게 지정하나요?
+A9: 반환된 `Date` 객체에 `java.time.format.DateTimeFormatter`를 사용해 원하는 형식으로 표시합니다.
 
 ---
 

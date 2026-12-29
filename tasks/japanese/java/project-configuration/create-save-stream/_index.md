@@ -154,21 +154,20 @@ Aspose.Tasks コミュニティフォーラム (https://forum.aspose.com/c/tasks
 ### Aspose.Tasks の一時ライセンスを購入できますか？
 はい、一時ライセンスは Aspose の一時ライセンスページ (https://purchase.aspose.com/temporary-license/) で購入可能です。
 
-## FAQ
-**Q: このコードをウェブサービスに統合するにはどうすればよいですか？**  
-A: プロジェクト作成とストリーム保存ロジックを REST エンドポイント内にラップし、ストリームのバイト配列を HTTP 応答として返します。
+### このコードをウェブサービスに統合するにはどうすればよいですか？
+プロジェクト作成とストリーム保存ロジックを REST エンドポイント内にラップし、ストリームのバイト配列を HTTP 応答として返します。
 
-**Q: プロジェクトをファイルではなくメモリストリームに保存できますか？**  
-A: はい、`Files.newOutputStream` を `java.io.ByteArrayOutputStream` に置き換え、`newProject.save` に渡してください。
+### プロジェクトをファイルではなくメモリストリームに保存できますか？
+はい、`Files.newOutputStream` を `java.io.ByteArrayOutputStream` に置き換え、`newProject.save` に渡してください。
 
-**Q: 空のプロジェクト作成後にタスクを追加する必要がある場合はどうすればよいですか？**  
-A: `save` を呼び出す前に `Project.getRootTask().getChildren().add(new Task())` API を使用してください。
+### 空のプロジェクト作成後にタスクを追加する必要がある場合はどうすればよいですか？
+`save` を呼び出す前に `Project.getRootTask().getChildren().add(new Task())` API を使用してください。
 
-**Q: Aspose.Tasks は Agile ボードなどバージョン固有の機能をサポートしていますか？**  
-A: ライブラリは最新の Project ファイルの多くの機能、Agile 関連フィールドを含めてサポートしていますが、適切な `SaveFileFormat` を使用する必要があります。
+### Aspose.Tasks は Agile ボードなどバージョン固有の機能をサポートしていますか？
+ライブラリは最新の Project ファイルの多くの機能、Agile 関連フィールドを含めてサポートしていますが、適切な `SaveFileFormat` を使用する必要があります。
 
-**Q: 生成された XML が MS Project スキーマに準拠していることを確認するには？**  
-A: `Xml` 形式で保存する際、ライブラリは自動的に公式スキーマに対して出力を検証します。
+### 生成された XML が MS Project スキーマに準拠していることを確認するには？
+`Xml` 形式で保存する際、ライブラリは自動的に公式スキーマに対して出力を検証します。
 
 ---
 

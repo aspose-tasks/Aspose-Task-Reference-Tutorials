@@ -106,42 +106,45 @@ Une gestion efficace des bases de référence d’affectation est primordiale da
 
 ## FAQ's
 
-### Q1 : Aspose.Tasks peut‑il gérer les bases de référence d’affectation pour différents formats de fichiers de projet ?
+### Q1: Aspose.Tasks peut‑il gérer les bases de référence d’affectation pour différents formats de fichiers de projet ?
 
-R1 : Oui, Aspose.Tasks prend en charge divers formats de fichiers de projet, notamment MPP, XML et MPX, vous permettant de gérer les bases de référence d’affectation à travers différents types de fichiers sans effort.
+R1: Oui, Aspose.Tasks prend en charge divers formats de fichiers de projet, notamment MPP, XML et MPX, vous permettant de gérer les bases de référence d’affectation à travers différents types de fichiers sans effort.
 
-### Q2 : Aspose.Tasks est‑il compatible avec toutes les versions du .NET Framework ?
+### Q2: Aspose.Tasks est‑il compatible avec toutes les versions du .NET Framework ?
 
-R2 : Aspose.Tasks pour .NET est compatible avec plusieurs versions du .NET Framework, assurant compatibilité et flexibilité pour les développeurs dans différents environnements.
+R2: Aspose.Tasks pour .NET est compatible avec plusieurs versions du .NET Framework, assurant compatibilité et flexibilité pour les développeurs dans différents environnements.
 
-### Q3 : Puis‑je manipuler les bases de référence d’affectation de façon programmatique avec Aspose.Tasks ?
+### Q3: Puis‑je manipuler les bases de référence d’affectation de façon programmatique avec Aspose.Tasks ?
 
-R3 : Absolument, Aspose.Tasks fournit une API complète qui permet aux développeurs de créer, lire, mettre à jour et supprimer les bases de référence d’affectation selon les exigences du projet.
+R3: Absolument, Aspose.Tasks fournit une API complète qui permet aux développeurs de créer, lire, mettre à jour et supprimer les bases de référence d’affectation selon les exigences du projet.
 
-### Q4 : Aspose.Tasks offre‑t‑il un support technique pour les développeurs ?
+### Q4: Aspose.Tasks offre‑t‑il un support technique pour les développeurs ?
 
-R4 : Oui, Aspose.Tasks propose un support technique solide via son forum communautaire, où les développeurs peuvent demander de l’aide, partager leurs connaissances et collaborer avec leurs pairs.
+R4: Oui, Aspose.Tasks propose un support technique solide via son forum communautaire, où les développeurs peuvent demander de l’aide, partager leurs connaissances et collaborer avec leurs pairs.
 
-### Q5 : Puis‑je essayer Aspose.Tasks avant d’effectuer un achat ?
+### Q5: Puis‑je essayer Aspose.Tasks avant d’effectuer un achat ?
 
-R5 : Oui, Aspose.Tasks propose une version d’essai gratuite, permettant aux développeurs d’explorer ses fonctionnalités avant de prendre une décision d’achat.
+R5: Oui, Aspose.Tasks propose une version d’essai gratuite, permettant aux développeurs d’explorer ses fonctionnalités avant de prendre une décision d’achat.
 
-## Frequently Asked Questions
+### Q6: Comment lire les bases de référence pour une affectation spécifique ?
 
-**Q : Comment lire les bases de référence pour une affectation spécifique ?**  
-R : Accédez à la collection `Assignment.Baselines` de cette affectation et parcourez‑la comme illustré dans la section « How to read baselines? ».
+R6: Accédez à la collection `Assignment.Baselines` de cette affectation et parcourez‑la comme illustré dans la section « How to read baselines? ».
 
-**Q : Est‑il possible d’ajouter une nouvelle base de référence à une affectation existante ?**  
-R : Oui, vous pouvez créer un objet `AssignmentBaseline`, définir ses valeurs `Start` et `Finish`, puis l’ajouter à la collection `Assignment.Baselines`.
+### Q7: Est‑il possible d’ajouter une nouvelle base de référence à une affectation existante ?
 
-**Q : La suppression des bases de référence affectera‑t‑elle le planning original ?**  
-R : La suppression des bases de référence ne fait que retirer les instantanés enregistrés ; le planning actuel (dates réelles) reste inchangé.
+R7: Oui, vous pouvez créer un objet `AssignmentBaseline`, définir ses valeurs `Start` et `Finish`, puis l’ajouter à la collection `Assignment.Baselines`.
 
-**Q : Puis‑je exporter les données de base de référence au format CSV ?**  
-R : Bien qu’Aspose.Tasks ne propose pas d’exportation CSV directe pour les bases de référence, vous pouvez parcourir la collection et écrire les valeurs dans un fichier CSV à l’aide des classes I/O standard de .NET.
+### Q8: La suppression des bases de référence affectera‑t‑elle le planning original ?
 
-**Q : Aspose.Tasks prend‑il en charge les rapports de comparaison de bases de référence ?**  
-R : Oui, vous pouvez comparer les dates de base de référence avec les dates réelles de façon programmatique et générer des rapports personnalisés en utilisant n’importe quelle bibliothèque de reporting de votre choix.
+R8: La suppression des bases de référence ne fait que retirer les instantanés enregistrés ; le planning actuel (dates réelles) reste inchangé.
+
+### Q9: Puis‑je exporter les données de base de référence au format CSV ?
+
+R9: Bien qu’Aspose.Tasks ne propose pas d’exportation CSV directe pour les bases de référence, vous pouvez parcourir la collection et écrire les valeurs dans un fichier CSV à l’aide des classes I/O standard de .NET.
+
+### Q10: Aspose.Tasks prend‑il en charge les rapports de comparaison de bases de référence ?
+
+R10: Oui, vous pouvez comparer les dates de base de référence avec les dates réelles de façon programmatique et générer des rapports personnalisés en utilisant n’importe quelle bibliothèque de reporting de votre choix.
 
 ---
 

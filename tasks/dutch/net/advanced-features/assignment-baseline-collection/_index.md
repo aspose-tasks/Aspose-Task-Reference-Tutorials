@@ -126,22 +126,25 @@ A4: Ja, Aspose.Tasks biedt robuuste technische ondersteuning via het communityfo
 
 A5: Ja, Aspose.Tasks biedt een gratis proefversie, zodat ontwikkelaars de functies en mogelijkheden kunnen verkennen voordat ze een aankoopbeslissing nemen.
 
-## Veelgestelde vragen
+### Q6: Hoe lees ik baselines voor een specifieke toewijzing?
 
-**V: Hoe lees ik baselines voor een specifieke toewijzing?**  
-A: Toegang tot de `Assignment.Baselines` collectie voor die toewijzing en itereren erdoor zoals getoond in de sectie “Hoe baselines lezen?”.
+A6: Toegang tot de `Assignment.Baselines` collectie voor die toewijzing en itereren erdoor zoals getoond in de sectie “Hoe baselines lezen?”.
 
-**V: Is het mogelijk om een nieuwe baseline toe te voegen aan een bestaande toewijzing?**  
-A: Ja, je kunt een `AssignmentBaseline` object maken, de `Start`- en `Finish`-waarden instellen, en het toevoegen aan de `Assignment.Baselines` collectie.
+### Q7: Is het mogelijk om een nieuwe baseline toe te voegen aan een bestaande toewijzing?
 
-**V: Heeft het verwijderen van baselines invloed op de oorspronkelijke planning?**  
-A: Het verwijderen van baselines verwijdert alleen de opgeslagen momentopnamen; de huidige planning (werkelijke data) blijft ongewijzigd.
+A7: Ja, je kunt een `AssignmentBaseline` object maken, de `Start`- en `Finish`-waarden instellen, en het toevoegen aan de `Assignment.Baselines` collectie.
 
-**V: Kan ik de baseline-gegevens exporteren naar CSV?**  
-A: Hoewel Aspose.Tasks geen directe CSV-export voor baselines biedt, kun je door de collectie itereren en de waarden naar een CSV-bestand schrijven met standaard .NET I/O-klassen.
+### Q8: Heeft het verwijderen van baselines invloed op de oorspronkelijke planning?
 
-**V: Ondersteunt Aspose.Tasks baseline-vergelijkingsrapporten?**  
-A: Ja, je kunt baseline-datums programmatisch vergelijken met werkelijke datums en aangepaste rapporten genereren met elke rapportagebibliotheek die je verkiest.
+A8: Het verwijderen van baselines verwijdert alleen de opgeslagen momentopnamen; de huidige planning (werkelijke data) blijft ongewijzigd.
+
+### Q9: Kan ik de baseline-gegevens exporteren naar CSV?
+
+A9: Hoewel Aspose.Tasks geen directe CSV-export voor baselines biedt, kun je door de collectie itereren en de waarden naar een CSV-bestand schrijven met standaard .NET I/O-klassen.
+
+### Q10: Ondersteunt Aspose.Tasks baseline-vergelijkingsrapporten?
+
+A10: Ja, je kunt baseline-datums programmatisch vergelijken met werkelijke datums en aangepaste rapporten genereren met elke rapportagebibliotheek die je verkiest.
 
 ---
 

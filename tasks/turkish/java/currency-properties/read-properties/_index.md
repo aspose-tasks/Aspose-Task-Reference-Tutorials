@@ -173,8 +173,6 @@ C: Evet, tam işlevsel bir deneme sürümü [Aspose.Tasks ücretsiz deneme sür�
 **S: Aspose.Tasks için yardım veya destek nereden alınabilir?**  
 C: Resmi Aspose.Tasks forumu en iyi yardım kaynağıdır – Aspose.Tasks forumunu [buradan](https://forum.aspose.com/c/tasks/15) ziyaret edin.
 
-## Ek SSS (AI‑optimize edilmiş)
-
 **S: Java’da sadece para birimi simgesini programlı olarak nasıl çıkarırım?**  
 C: `project.get(Prj.CURRENCY_SYMBOL)` çağırın ve sonucu `String`'e dönüştürün. Bu, proje dosyasında kullanılan tam simgeyi döndürür.
 

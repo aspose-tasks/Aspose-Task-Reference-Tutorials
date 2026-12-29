@@ -186,22 +186,25 @@ A4: Ja, Aspose.Tasks ermöglicht das Exportieren von Kalendern in verschiedene F
 
 A5: Natürlich, Sie können Arbeitszeiten für einzelne Tage mithilfe von Ausnahmen im Kalender definieren.
 
-## Häufig gestellte Fragen
+### Q6: Was ist der beste Weg, einen 24‑Stunden‑Schichtkalender festzulegen?
 
-**Q: Was ist der beste Weg, einen 24‑Stunden‑Schichtkalender festzulegen?**  
-A: Erstellen Sie einen neuen Kalender, leeren Sie vorhandene `WorkingTime`‑Einträge und fügen Sie für jeden Wochentag einen einzigen `WorkingTime`‑Bereich von 00:00 bis 24:00 hinzu.
+A6: Erstellen Sie einen neuen Kalender, leeren Sie vorhandene `WorkingTime`‑Einträge und fügen Sie für jeden Wochentag einen einzigen `WorkingTime`‑Bereich von 00:00 bis 24:00 hinzu.
 
-**Q: Kann ich einen Kalender von einem Projekt in ein anderes kopieren?**  
-A: Ja – exportieren Sie den Kalender mit `project.Save` nach XML und importieren Sie ihn anschließend in ein anderes Projekt mit `new Project(xmlPath)`.
+### Q7: Kann ich einen Kalender von einem Projekt in ein anderes kopieren?
 
-**Q: Wie importiere ich Kalender aus Microsoft Project programmgesteuert?**  
-A: Laden Sie die MPP‑Datei mit `new Project("source.mpp")`; die Kalender stehen anschließend über `project.Calendars` zur Verfügung.
+A7: Ja – exportieren Sie den Kalender mit `project.Save` nach XML und importieren Sie ihn anschließend in ein anderes Projekt mit `new Project(xmlPath)`.
 
-**Q: Gibt es ein Limit für die Anzahl der Kalender in einem Projekt?**  
-A: Praktisch gibt es kein Limit; die Sammlung kann so viele Kalender aufnehmen, wie der Speicher zulässt, jedoch sollte die Liste aus Leistungsgründen überschaubar bleiben.
+### Q8: Wie importiere ich Kalender aus Microsoft Project programmgesteuert?
 
-**Q: Aktualisieren Änderungen an einem Kalender automatisch die Aufgaben, die ihn verwenden?**  
-A: Ja – Aufgaben, die mit einem Kalender verknüpft sind, übernehmen die aktualisierten Arbeitszeiten nach dem Speichern des Projekts.
+A8: Laden Sie die MPP‑Datei mit `new Project("source.mpp")`; die Kalender stehen anschließend über `project.Calendars` zur Verfügung.
+
+### Q9: Gibt es ein Limit für die Anzahl der Kalender in einem Projekt?
+
+A9: Praktisch gibt es kein Limit; die Sammlung kann so viele Kalender aufnehmen, wie der Speicher zulässt, jedoch sollte die Liste aus Leistungsgründen überschaubar bleiben.
+
+### Q10: Aktualisieren Änderungen an einem Kalender automatisch die Aufgaben, die ihn verwenden?
+
+A10: Ja – Aufgaben, die mit einem Kalender verknüpft sind, übernehmen die aktualisierten Arbeitszeiten nach dem Speichern des Projekts.
 
 ---
 

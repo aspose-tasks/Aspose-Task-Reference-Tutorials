@@ -136,22 +136,25 @@ A4: Je kunt hulp zoeken en deelnemen aan discussies op het [Aspose.Tasks forum](
 
 A5: Je kunt een licentie voor Aspose.Tasks kopen via de website [hier](https://purchase.aspose.com/buy)
 
-## Veelgestelde Vragen
+### Q6: Kan ik deze code gebruiken in een .NET Core‑applicatie?
 
-**V: Kan ik deze code gebruiken in een .NET Core‑applicatie?**  
-A: Absoluut. Aspose.Tasks for .NET ondersteunt volledig .NET Core 3.1 en latere versies.
+A6: Absoluut. Aspose.Tasks for .NET ondersteunt volledig .NET Core 3.1 en latere versies.
 
-**V: Hoe wijzig ik de herhaling naar “laatste weekdag van de maand”?**  
-A: Gebruik `ByMonthDayRepetition` met `DayPosition = -1` (negatieve waarden tellen vanaf het einde van de maand) en stel `WeekDay` dienovereenkomstig in.
+### Q7: Hoe wijzig ik de herhaling naar “laatste weekdag van de maand”?
 
-**V: Wat gebeurt er als het herhalingsbereik de projectkalender overschrijdt?**  
-A: De API respecteert de projectkalender; gebeurtenissen die op niet‑werkdagen vallen, worden ofwel overgeslagen of verplaatst volgens de instellingen van de kalender.
+A7: Gebruik `ByMonthDayRepetition` met `DayPosition = -1` (negatieve waarden tellen vanaf het einde van de maand) en stel `WeekDay` dienovereenkomstig in.
 
-**V: Is het mogelijk om een specifieke gebeurtenis van een terugkerende taak te verwijderen?**  
-A: Ja. Na het toevoegen van de terugkerende taak kun je individuele gebeurtenissen ophalen via `Task.GetOccurrences()` en de ongewenste verwijderen.
+### Q8: Wat gebeurt er als het herhalingsbereik de projectkalender overschrijdt?
 
-**V: Handelt Aspose.Tasks tijdzoneverschillen automatisch af?**  
-A: De bibliotheek slaat datums op in UTC; je kunt ze indien nodig omzetten naar lokale tijd met standaard .NET `DateTime`‑methoden.
+A8: De API respecteert de projectkalender; gebeurtenissen die op niet‑werkdagen vallen, worden ofwel overgeslagen of verplaatst volgens de instellingen van de kalender.
+
+### Q9: Is het mogelijk om een specifieke gebeurtenis van een terugkerende taak te verwijderen?
+
+A9: Ja. Na het toevoegen van de terugkerende taak kun je individuele gebeurtenissen ophalen via `Task.GetOccurrences()` en de ongewenste verwijderen.
+
+### Q10: Handelt Aspose.Tasks tijdzoneverschillen automatisch af?
+
+A10: De bibliotheek slaat datums op in UTC; je kunt ze indien nodig omzetten naar lokale tijd met standaard .NET `DateTime`‑methoden.
 
 ---
 

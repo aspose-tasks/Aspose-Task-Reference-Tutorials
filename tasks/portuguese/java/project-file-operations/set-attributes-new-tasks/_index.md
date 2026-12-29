@@ -84,6 +84,7 @@ Salvar como XML preserva toda a estrutura do projeto mantendo o arquivo legível
 - **Datas de início inesperadas** – Verifique se nenhum outro código sobrescreve `Prj.NEW_TASK_START_DATE` após você defini-lo.
 
 ## Perguntas Frequentes
+
 **Q: Posso usar Aspose.Tasks for Java para manipular arquivos de projeto existentes?**  
 A: Sim, o Aspose.Tasks for Java oferece funcionalidade extensa para manipular arquivos de projeto existentes, incluindo leitura, modificação e salvamento em vários formatos.
 
@@ -98,8 +99,8 @@ A: Licenças temporárias para Aspose.Tasks for Java podem ser obtidas na [tempo
 
 **Q: Onde posso obter suporte para quaisquer problemas ou dúvidas relacionadas ao Aspose.Tasks for Java?**  
 A: Você pode obter suporte e interagir com a comunidade no [Aspose.Tasks for Java support forum](https://forum.aspose.com/c/tasks/15).
-
 **Perguntas Adicionais**
+
 **Q: Posso alterar a data de início padrão após criar o projeto?**  
 A: Sim, você pode chamar `prj.set(Prj.NEW_TASK_START_DATE, ...)` a qualquer momento antes de adicionar novas tarefas.
 

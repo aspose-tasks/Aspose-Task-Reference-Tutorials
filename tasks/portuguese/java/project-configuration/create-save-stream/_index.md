@@ -156,21 +156,20 @@ Você pode obter suporte no fórum da comunidade Aspose.Tasks (https://forum.asp
 ### Posso comprar uma licença temporária para Aspose.Tasks?
 Sim, licenças temporárias estão disponíveis para compra na página de licença temporária da Aspose (https://purchase.aspose.com/temporary-license/).
 
-## Perguntas Frequentes
-**Q: Como integrar este código em um serviço web?**  
-A: Envolva a lógica de criação do projeto e de salvamento em stream dentro de um endpoint REST, então retorne o array de bytes do stream como resposta HTTP.
+### Como integrar este código em um serviço web?
+Envolva a lógica de criação do projeto e de salvamento em stream dentro de um endpoint REST, então retorne o array de bytes do stream como resposta HTTP.
 
-**Q: Posso salvar o projeto em um memory stream em vez de um arquivo?**  
-A: Sim, substitua `Files.newOutputStream` por um `java.io.ByteArrayOutputStream` e passe‑o para `newProject.save`.
+### Posso salvar o projeto em um memory stream em vez de um arquivo?
+Sim, substitua `Files.newOutputStream` por um `java.io.ByteArrayOutputStream` e passe‑o para `newProject.save`.
 
-**Q: E se eu precisar adicionar tarefas após criar o projeto vazio?**  
-A: Use a API `Project.getRootTask().getChildren().add(new Task())` antes de chamar `save`.
+### E se eu precisar adicionar tarefas após criar o projeto vazio?
+Use a API `Project.getRootTask().getChildren().add(new Task())` antes de chamar `save`.
 
-**Q: O Aspose.Tasks suporta recursos específicos de versão, como quadros Agile?**  
-A: A biblioteca suporta a maioria dos recursos de arquivos Project modernos, incluindo campos relacionados ao Agile, mas você deve usar o `SaveFileFormat` apropriado.
+### O Aspose.Tasks suporta recursos específicos de versão, como quadros Agile?
+A biblioteca suporta a maioria dos recursos de arquivos Project modernos, incluindo campos relacionados ao Agile, mas você deve usar o `SaveFileFormat` apropriado.
 
-**Q: Como garantir que o XML gerado esteja em conformidade com o esquema do MS Project?**  
-A: A biblioteca valida automaticamente a saída contra o esquema oficial ao salvar no formato `Xml`.
+### Como garantir que o XML gerado esteja em conformidade com o esquema do MS Project?
+A biblioteca valida automaticamente a saída contra o esquema oficial ao salvar no formato `Xml`.
 
 ---
 

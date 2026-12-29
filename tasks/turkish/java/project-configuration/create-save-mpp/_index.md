@@ -184,20 +184,19 @@ A: Evet, Aspose.Tasks for Java XML, CSV, Primavera ve içe ve dışa aktarım i�
 ### Q: Aspose.Tasks for Java için ek destek nereden bulunabilir?
 A: Java‑özel desteği ve topluluk yardımı için Aspose.Tasks forumunu ziyaret edebilirsiniz: [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
 
-## Sıkça Sorulan Sorular
-**Q: Oluşturulan MPP dosyasını açmak için Microsoft Project yüklü mü olmalı?**  
+### Q: Oluşturulan MPP dosyasını açmak için Microsoft Project yüklü mü olmalı?
 A: Hayır, dosya herhangi bir Microsoft Project sürümü veya uyumlu görüntüleyicilerle açılabilir, çünkü Aspose.Tasks standartlara uygun bir MPP dosyası oluşturur.
 
-**Q: Kaydetmeden önce görev veya kaynak ekleyebilir miyim?**  
+### Q: Kaydetmeden önce görev veya kaynak ekleyebilir miyim?
 A: Evet, `Project` nesnesini—görevler, kaynaklar, takvimler ekleyerek—`save` metodunu çağırmadan önce manipüle edebilirsiniz.
 
-**Q: Oluşturulan MPP dosyası eski Project sürümleriyle uyumlu mu?**  
+### Q: Oluşturulan MPP dosyası eski Project sürümleriyle uyumlu mu?
 A: Aspose.Tasks, Microsoft Project 2007 ve sonrası sürümlerle uyumlu dosyalar oluşturur, bu da çoğu kurumsal ortamda geniş uyumluluk sağlar.
 
-**Q: Özel bir proje başlangıç tarihi nasıl ayarlanır?**  
+### Q: Özel bir proje başlangıç tarihi nasıl ayarlanır?
 A: İstenen temel tarihi eklemek için `save` metodunu çağırmadan önce `project.setStartDate(java.util.Date)` kullanın.
 
-**Q: Hangi lisans seçenekleri mevcuttur?**  
+### Q: Hangi lisans seçenekleri mevcuttur?
 A: Aspose, geliştirici, site ve OEM lisansları sunar; detaylı fiyatlandırma ve özellik matrisleri için Aspose web sitesine bakın.
 
 ## Sonuç

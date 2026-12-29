@@ -89,30 +89,32 @@ Trong hướng dẫn này, chúng ta đã đề cập cách **cập nhật công
 ## Câu hỏi thường gặp
 ### H: Aspose.Tasks cho Java có thể xử lý cấu trúc dự án phức tạp không?
 A: Có, Aspose.Tasks cho Java cung cấp các API mạnh mẽ để quản lý nhiệm vụ, phụ thuộc, nguồn lực và các yếu tố dự án khác một cách hiệu quả.  
+
 ### H: Có phiên bản dùng thử cho Aspose.Tasks cho Java không?
 A: Có, bạn có thể nhận bản dùng thử miễn phí từ [here](https://releases.aspose.com/).  
+
 ### H: Làm sao tôi có thể nhận hỗ trợ cho Aspose.Tasks cho Java?
 A: Bạn có thể truy cập [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) để được hỗ trợ hoặc đặt câu hỏi.  
+
 ### H: Tôi có thể mua giấy phép tạm thời cho Aspose.Tasks cho Java không?
 A: Có, giấy phép tạm thời có thể mua tại [here](https://purchase.aspose.com/temporary-license/).  
+
 ### H: Tôi có thể tìm tài liệu chi tiết cho Aspose.Tasks cho Java ở đâu?
 A: Bạn có thể tham khảo tài liệu tại [here](https://reference.aspose.com/tasks/java/) cho các hướng dẫn toàn diện và tham chiếu API.
 
-## Các câu hỏi thường gặp bổ sung
-
-**H: Làm sao tôi đảm bảo tệp đã lưu tương thích với các phiên bản Microsoft Project cũ hơn?**  
+### H: Làm sao tôi đảm bảo tệp đã lưu tương thích với các phiên bản Microsoft Project cũ hơn?
 A: Lưu dự án bằng `SaveFileFormat.Xml`; XML được hỗ trợ rộng rãi trên các phiên bản Project.
 
-**H: Tôi có thể đặt lại lịch chỉ một phần nhiệm vụ thay vì toàn bộ dự án không?**  
+### H: Tôi có thể đặt lại lịch chỉ một phần nhiệm vụ thay vì toàn bộ dự án không?
 A: Có, bạn có thể lặp qua các nhiệm vụ cụ thể và gọi `task.setStart(date)` sau khi tính toán ngày bắt đầu mới.
 
-**H: Điều gì xảy ra với việc phân bổ nguồn lực khi tôi đặt lại lịch công việc chưa hoàn thành?**  
+### H: Điều gì xảy ra với việc phân bổ nguồn lực khi tôi đặt lại lịch công việc chưa hoàn thành?
 A: Các phân công nguồn lực sẽ tự động được chuyển để phù hợp với ngày bắt đầu mới của nhiệm vụ, bảo toàn logic phân bổ.
 
-**H: Có thể hoàn tác thao tác đặt lại lịch bằng chương trình không?**  
+### H: Có thể hoàn tác thao tác đặt lại lịch bằng chương trình không?
 A: Bạn có thể tải lại tệp dự án gốc (hoặc bản sao lưu) để hoàn tác mọi thay đổi.
 
-**H: Aspose.Tasks có hỗ trợ lưu sang các định dạng khác như .mpp không?**  
+### H: Aspose.Tasks có hỗ trợ lưu sang các định dạng khác như .mpp không?
 A: Chắc chắn. Sử dụng `SaveFileFormat.MPP` để lưu ở định dạng gốc Microsoft Project.
 
 ---

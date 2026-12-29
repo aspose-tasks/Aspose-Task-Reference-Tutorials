@@ -100,24 +100,27 @@ Calculer le **chemin critique ms project** avec Aspose.Tasks pour Java est une m
 ## FAQ
 ### Q : Puis-je utiliser Aspose.Tasks pour Java avec n'importe quelle version de fichiers MS Project ?
 A : Oui, Aspose.Tasks pour Java prend en charge diverses versions de fichiers MS Project, y compris les fichiers .mpp de MS Project 2003 à MS Project 2019.  
+
 ### Q : Existe-t-il un essai gratuit disponible pour Aspose.Tasks pour Java ?
 A : Oui, vous pouvez télécharger un essai gratuit depuis [ici](https://releases.aspose.com/).  
+
 ### Q : Où puis-je trouver du support pour Aspose.Tasks pour Java ?
 A : Vous pouvez trouver du support sur le [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).  
+
 ### Q : Puis-je acheter une licence temporaire pour Aspose.Tasks pour Java ?
 A : Oui, vous pouvez acheter une licence temporaire depuis [ici](https://purchase.aspose.com/temporary-license/).  
+
 ### Q : Comment puis-je acheter Aspose.Tasks pour Java ?
 A : Vous pouvez acheter Aspose.Tasks pour Java sur le site web [ici](https://purchase.aspose.com/buy).
 
-## Questions fréquemment posées
-**Q : Le fait de définir le mode de calcul sur automatique affecte-t-il les performances ?**  
-A : Il déclenche des recalculs après chaque modification, ce qui est idéal pour les projets de petite à moyenne taille. Pour des plannings très volumineux, vous pouvez passer en mode manuel, effectuer des mises à jour en masse, puis recalculer une fois.
+### Q: Le fait de définir le mode de calcul sur automatique affecte-t-il les performances ?
+A: Il déclenche des recalculs après chaque modification, ce qui est idéal pour les projets de petite à moyenne taille. Pour des plannings très volumineux, vous pouvez passer en mode manuel, effectuer des mises à jour en masse, puis recalculer une fois.
 
-**Q : Puis-je exporter le chemin critique vers un fichier CSV ?**  
-A : Oui — parcourez `project.getCriticalPath()` et écrivez les propriétés de chaque tâche dans un CSV en utilisant les I/O standard de Java.
+### Q: Puis-je exporter le chemin critique vers un fichier CSV ?
+A: Oui — parcourez `project.getCriticalPath()` et écrivez les propriétés de chaque tâche dans un CSV en utilisant les I/O standard de Java.
 
-**Q : Est-il possible de mettre en évidence les tâches critiques dans le fichier .mpp original ?**  
-A : Absolument. Définissez le drapeau `Tsk.IS_CRITICAL` ou modifiez le formatage des tâches via l'API, puis enregistrez le projet.
+### Q: Est-il possible de mettre en évidence les tâches critiques dans le fichier .mpp original ?
+A: Absolument. Définissez le drapeau `Tsk.IS_CRITICAL` ou modifiez le formatage des tâches via l'API, puis enregistrez le projet.
 
 ---
 

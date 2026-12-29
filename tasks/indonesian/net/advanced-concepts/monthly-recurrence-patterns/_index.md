@@ -142,22 +142,25 @@ A4: Anda dapat mencari bantuan dan berpartisipasi dalam diskusi di [forum Aspose
 
 A5: Anda dapat membeli lisensi Aspose.Tasks dari situs web [di sini](https://purchase.aspose.com/buy).
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Bisakah saya menggunakan kode ini dalam aplikasi .NET Core?
 
-**T: Bisakah saya menggunakan kode ini dalam aplikasi .NET Core?**  
-J: Tentu saja. Aspose.Tasks untuk .NET sepenuhnya mendukung .NET Core 3.1 dan versi selanjutnya.
+A6: Tentu saja. Aspose.Tasks untuk .NET sepenuhnya mendukung .NET Core 3.1 dan versi selanjutnya.
 
-**T: Bagaimana cara mengubah berulang menjadi “hari kerja terakhir bulan ini”?**  
-J: Gunakan `ByMonthDayRepetition` dengan `DayPosition = -1` (nilai negatif menghitung dari akhir bulan) dan atur `WeekDay` sesuai.
+### Q7: Bagaimana cara mengubah berulang menjadi “hari kerja terakhir bulan ini”?
 
-**T: Apa yang terjadi jika rentang berulang melebihi kalender proyek?**  
-J: API menghormati kalender proyek; kejadian yang jatuh pada hari non‑kerja akan dilewati atau dipindahkan berdasarkan pengaturan kalender.
+A7: Gunakan `ByMonthDayRepetition` dengan `DayPosition = -1` (nilai negatif menghitung dari akhir bulan) dan atur `WeekDay` sesuai.
 
-**T: Apakah memungkinkan menghapus kejadian tertentu dari tugas berulang?**  
-J: Ya. Setelah menambahkan tugas berulang, Anda dapat mengambil kejadian individual melalui `Task.GetOccurrences()` dan menghapus yang tidak diperlukan.
+### Q8: Apa yang terjadi jika rentang berulang melebihi kalender proyek?
 
-**T: Apakah Aspose.Tasks menangani perbedaan zona waktu secara otomatis?**  
-J: Perpustakaan menyimpan tanggal dalam UTC; Anda dapat mengonversinya ke waktu lokal menggunakan metode .NET `DateTime` standar bila diperlukan.
+A8: API menghormati kalender proyek; kejadian yang jatuh pada hari non‑kerja akan dilewati atau dipindahkan berdasarkan pengaturan kalender.
+
+### Q9: Apakah memungkinkan menghapus kejadian tertentu dari tugas berulang?
+
+A9: Ya. Setelah menambahkan tugas berulang, Anda dapat mengambil kejadian individual melalui `Task.GetOccurrences()` dan menghapus yang tidak diperlukan.
+
+### Q10: Apakah Aspose.Tasks menangani perbedaan zona waktu secara otomatis?
+
+A10: Perpustakaan menyimpan tanggal dalam UTC; Anda dapat mengonversinya ke waktu lokal menggunakan metode .NET `DateTime` standar bila diperlukan.
 
 ---
 

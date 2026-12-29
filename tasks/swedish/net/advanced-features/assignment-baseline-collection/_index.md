@@ -126,22 +126,25 @@ A4: Ja, Aspose.Tasks erbjuder gedigen teknisk support via sitt community‑forum
 
 A5: Ja, Aspose.Tasks erbjuder en gratis provversion som låter utvecklare utforska funktionerna och möjligheterna innan de fattar ett köpbeslut.
 
-## Frequently Asked Questions
+### Q6: Hur läser jag baselines för ett specifikt uppdrag?
 
-**Q: Hur läser jag baselines för ett specifikt uppdrag?**  
-A: Åtkomst till `Assignment.Baselines`‑samlingen för det uppdraget och iterera genom den som visas i avsnittet “How to read baselines?”.
+A6: Åtkomst till `Assignment.Baselines`‑samlingen för det uppdraget och iterera genom den som visas i avsnittet “How to read baselines?”.
 
-**Q: Är det möjligt att lägga till en ny baseline till ett befintligt uppdrag?**  
-A: Ja, du kan skapa ett `AssignmentBaseline`‑objekt, sätta dess `Start`‑ och `Finish`‑värden och lägga till det i `Assignment.Baselines`‑samlingen.
+### Q7: Är det möjligt att lägga till en ny baseline till ett befintligt uppdrag?
 
-**Q: Påverkar radering av baselines det ursprungliga schemat?**  
-A: Att radera baselines tar bara bort de sparade ögonblicksbilderna; det aktuella schemat (faktiska datum) förblir oförändrat.
+A7: Ja, du kan skapa ett `AssignmentBaseline`‑objekt, sätta dess `Start`‑ och `Finish`‑värden och lägga till det i `Assignment.Baselines`‑samlingen.
 
-**Q: Kan jag exportera baseline‑data till CSV?**  
-A: Även om Aspose.Tasks inte erbjuder en direkt CSV‑export för baselines, kan du iterera genom samlingen och skriva värdena till en CSV‑fil med hjälp av standard .NET‑I/O‑klasser.
+### Q8: Påverkar radering av baselines det ursprungliga schemat?
 
-**Q: Stöder Aspose.Tasks rapporter för baseline‑jämförelser?**  
-A: Ja, du kan programatiskt jämföra baseline‑datum med faktiska datum och generera anpassade rapporter med valfritt rapporteringsbibliotek.
+A8: Att radera baselines tar bara bort de sparade ögonblicksbilderna; det aktuella schemat (faktiska datum) förblir oförändrat.
+
+### Q9: Kan jag exportera baseline‑data till CSV?
+
+A9: Även om Aspose.Tasks inte erbjuder en direkt CSV‑export för baselines, kan du iterera genom samlingen och skriva värdena till en CSV‑fil med hjälp av standard .NET‑I/O‑klasser.
+
+### Q10: Stöder Aspose.Tasks rapporter för baseline‑jämförelser?
+
+A10: Ja, du kan programatiskt jämföra baseline‑datum med faktiska datum och generera anpassade rapporter med valfritt rapporteringsbibliotek.
 
 ---
 

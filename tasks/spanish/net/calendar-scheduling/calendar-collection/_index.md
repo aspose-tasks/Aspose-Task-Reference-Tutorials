@@ -185,22 +185,25 @@ R4: Sí, Aspose.Tasks permite exportar calendarios a varios formatos como XML, M
 
 R5: Por supuesto, puede definir horas de trabajo para días individuales usando excepciones en el calendario.
 
-## Preguntas frecuentes
+### P6: ¿Cuál es la mejor manera de establecer un calendario de turno de 24 horas?
 
-**P: ¿Cuál es la mejor manera de establecer un calendario de turno de 24 horas?**  
-R: Cree un nuevo calendario, elimine las entradas `WorkingTime` existentes y añada un único rango `WorkingTime` de 00:00 a 24:00 para cada día laborable.
+R6: Cree un nuevo calendario, elimine las entradas `WorkingTime` existentes y añada un único rango `WorkingTime` de 00:00 a 24:00 para cada día laborable.
 
-**P: ¿Puedo copiar un calendario de un proyecto a otro?**  
-R: Sí—exporte el calendario a XML usando `project.Save` y luego impórtelo en otro proyecto con `new Project(xmlPath)`.
+### P7: ¿Puedo copiar un calendario de un proyecto a otro?
 
-**P: ¿Cómo importo programáticamente calendarios de Microsoft Project?**  
-R: Cargue el archivo MPP con `new Project("source.mpp")`; los calendarios estarán disponibles a través de `project.Calendars`.
+R7: Sí—exporte el calendario a XML usando `project.Save` y luego impórtelo en otro proyecto con `new Project(xmlPath)`.
 
-**P: ¿Existe un límite en la cantidad de calendarios en un proyecto?**  
-R: Prácticamente no; la colección puede contener tantos calendarios como la memoria lo permita, pero mantenga la lista manejable para el rendimiento.
+### P8: ¿Cómo importo programáticamente calendarios de Microsoft Project?
 
-**P: ¿Los cambios en un calendario actualizan automáticamente las tareas que lo usan?**  
-R: Sí—las tareas vinculadas a un calendario reflejan los horarios de trabajo actualizados después de guardar el proyecto.
+R8: Cargue el archivo MPP con `new Project("source.mpp")`; los calendarios estarán disponibles a través de `project.Calendars`.
+
+### P9: ¿Existe un límite en la cantidad de calendarios en un proyecto?
+
+R9: Prácticamente no; la colección puede contener tantos calendarios como la memoria lo permita, pero mantenga la lista manejable para el rendimiento.
+
+### P10: ¿Los cambios en un calendario actualizan automáticamente las tareas que lo usan?
+
+R10: Sí—las tareas vinculadas a un calendario reflejan los horarios de trabajo actualizados después de guardar el proyecto.
 
 ---
 

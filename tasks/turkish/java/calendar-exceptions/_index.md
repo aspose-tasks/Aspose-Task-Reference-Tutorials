@@ -143,20 +143,25 @@ Aspose.Tasks for Java kullanarak MS Project'ten takvim istisnalarını nasıl al
 
 ## Sıkça Sorulan Sorular
 
-**S: Proje zaten yayınlandıktan sonra takvim istisnalarını değiştirebilir miyim?**  
-**C: Evet. Takvimi güncellemek için ekle‑kaldır ve hafta içi tanımlama API'lerini kullanın, ardından proje dosyasını yeniden kaydedin.**
+**Proje zaten yayınlandıktan sonra takvim istisnalarını değiştirebilir miyim?**
 
-**S: Aspose.Tasks yinelenen istisnaları (örneğin, her ayın ilk Pazartesi'si) destekliyor mu?**  
-**C: Kesinlikle. “olayları yönet” öğreticisi yinelenen desenleri nasıl ayarlayacağınızı gösterir.**
+**Evet. Takvimi güncellemek için ekle‑kaldır ve hafta içi tanımlama API'lerini kullanın, ardından proje dosyasını yeniden kaydedin.**
 
-**S: Özel takvimimin projedeki tüm görevler tarafından kullanıldığından nasıl emin olabilirim?**  
-**C: Takvimi projenin varsayılan takvimine atayın veya her görevin `Calendar` özelliğine açıkça ayarlayın.**
+**Aspose.Tasks yinelenen istisnaları (örneğin, her ayın ilk Pazartesi'si) destekliyor mu?**
 
-**S: Birden fazla MS Project dosyasından takvimleri birleştirmek mümkün mü?**  
-**C: Evet. Her takvimi alın, istisnalarını programlı olarak birleştirin ve ardından birleştirilmiş takvimi hedef projeye atayın.**
+**Kesinlikle. “olayları yönet” öğreticisi yinelenen desenleri nasıl ayarlayacağınızı gösterir.**
 
-**S: Bu özellikler için hangi Aspose.Tasks sürümü gereklidir?**  
-**C: Tüm özellikler, Aspose.Tasks for Java'ın mevcut kararlı sürümünde (2025.x) mevcuttur.**
+**Özel takvimimin projedeki tüm görevler tarafından kullanıldığından nasıl emin olabilirim?**
+
+**Takvimi projenin varsayılan takvimine atayın veya her görevin `Calendar` özelliğine açıkça ayarlayın.**
+
+**Birden fazla MS Project dosyasından takvimleri birleştirmek mümkün mü?**
+
+**Evet. Her takvimi alın, istisnalarını programlı olarak birleştirin ve ardından birleştirilmiş takvimi hedef projeye atayın.**
+
+**Bu özellikler için hangi Aspose.Tasks sürümü gereklidir?**
+
+**Tüm özellikler, Aspose.Tasks for Java'ın mevcut kararlı sürümünde (2025.x) mevcuttur.**
 
 ## İlgili Öğreticiler
 

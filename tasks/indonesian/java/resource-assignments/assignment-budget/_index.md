@@ -144,23 +144,26 @@ Dalam tutorial ini kami telah menunjukkan cara **manage assignment budget java**
 ## FAQ
 ### Q: Apakah Aspose.Tasks untuk Java kompatibel dengan semua versi file Microsoft Project?
 A: Ya, Aspose.Tasks untuk Java mendukung berbagai versi file Microsoft Project, termasuk format MPP, MPT, dan XML.  
+
 ### Q: Bisakah saya memodifikasi anggaran penugasan secara programatik menggunakan Aspose.Tasks untuk Java?
 A: Tentu saja! Aspose.Tasks menyediakan API yang kuat yang memungkinkan Anda memanipulasi anggaran penugasan sesuai kebutuhan dalam aplikasi Java Anda.  
+
 ### Q: Apakah Aspose.Tasks untuk Java menawarkan dokumentasi dan dukungan?
 A: Ya, Anda dapat merujuk ke [documentation](https://reference.aspose.com/tasks/java/) untuk panduan lengkap dan mencari bantuan di forum komunitas Aspose.Tasks [di sini](https://forum.aspose.com/c/tasks/15).  
+
 ### Q: Bisakah saya mencoba Aspose.Tasks untuk Java sebelum membeli?
 A: Ya, Anda dapat menjelajahi fitur Aspose.Tasks untuk Java dengan versi percobaan gratis yang tersedia [di sini](https://releases.aspose.com/).  
+
 ### Q: Di mana saya dapat membeli lisensi untuk Aspose.Tasks untuk Java?
 A: Anda dapat membeli lisensi Aspose.Tasks untuk Java dari halaman pembelian [di sini](https://purchase.aspose.com/buy).
 
-## Pertanyaan yang Sering Diajukan
-**Q: Bagaimana cara membaca data file proyek java tanpa Aspose?**  
+### Q: Bagaimana cara membaca data file proyek java tanpa Aspose?
 A: Anda dapat mem-parsing format XML secara manual, tetapi Aspose.Tasks menyediakan solusi yang jauh lebih dapat diandalkan dan lengkap fiturnya.
 
-**Q: Apakah memungkinkan memperbarui nilai anggaran dan menyimpannya kembali ke file MPP?**  
+### Q: Apakah memungkinkan memperbarui nilai anggaran dan menyimpannya kembali ke file MPP?
 A: Ya—gunakan `ra.set(Asn.BUDGET_COST, newValue)` lalu panggil `prj.save("updated.mpp")`.
 
-**Q: Apakah Aspose.Tasks mendukung anggaran multi‑mata uang?**  
+### Q: Apakah Aspose.Tasks mendukung anggaran multi‑mata uang?
 A: Nilai anggaran disimpan sebagai jumlah numerik; Anda dapat menerapkan konversi mata uang dalam kode Anda sebelum menampilkannya.
 
 **Terakhir Diperbarui:** 2026-07-14  

@@ -171,8 +171,6 @@ A: Tak, w pełni funkcjonalna wersja próbna jest dostępna pod adresem [downloa
 **Q: Gdzie mogę uzyskać pomoc lub wsparcie dla Aspose.Tasks?**  
 A: Oficjalne forum Aspose.Tasks jest najlepszym miejscem do uzyskania pomocy – odwiedź forum Aspose.Tasks [tutaj](https://forum.aspose.com/c/tasks/15).
 
-## Dodatkowe FAQ (optymalizowane AI)
-
 **Q: Jak programowo wyodrębnić tylko symbol waluty w Javie?**  
 A: Wywołaj `project.get(Prj.CURRENCY_SYMBOL)` i rzutuj wynik na `String`. Zwraca to dokładny symbol używany w pliku projektu.
 

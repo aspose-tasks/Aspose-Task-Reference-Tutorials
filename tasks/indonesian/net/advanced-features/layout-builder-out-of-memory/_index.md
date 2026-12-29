@@ -126,22 +126,25 @@ A4: Tentu saja! Aspose.Tasks menyediakan kemampuan luas untuk menyesuaikan tampi
 
 A5: Anda dapat menemukan bantuan dan dukungan lebih lanjut, serta berinteraksi dengan komunitas, di [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Bagaimana cara mengurangi penggunaan memori saat menyimpan gambar proyek?
 
-**T: Bagaimana cara mengurangi penggunaan memori saat menyimpan gambar proyek?**  
-J: Turunkan resolusi gambar, batasi rentang skala waktu, atau simpan diagram dalam beberapa segmen yang lebih kecil.
+A6: Turunkan resolusi gambar, batasi rentang skala waktu, atau simpan diagram dalam beberapa segmen yang lebih kecil.
 
-**T: Apakah memungkinkan untuk men-stream gambar langsung ke respons web?**  
-J: Ya, Anda dapat menggunakan `project.Save(stream, options)` dan menulis stream ke respons HTTP.
+### Q7: Apakah memungkinkan untuk men-stream gambar langsung ke respons web?
 
-**T: Apakah Aspose.Tasks mendukung .NET Core dan .NET 5/6?**  
-J: Perpustakaan ini sepenuhnya kompatibel dengan .NET Core, .NET 5, dan .NET 6.
+A7: Ya, Anda dapat menggunakan `project.Save(stream, options)` dan menulis stream ke respons HTTP.
 
-**T: Apa yang harus saya lakukan jika masih mengalami error out‑of‑memory setelah optimasi?**  
-J: Pertimbangkan memproses proyek pada mesin dengan RAM lebih besar atau memindahkan rendering ke layanan latar belakang.
+### Q8: Apakah Aspose.Tasks mendukung .NET Core dan .NET 5/6?
 
-**T: Bisakah saya mengekspor diagram Gantt ke format selain PNG?**  
-J: Ya, `ImageSaveOptions` mendukung JPEG, BMP, dan TIFF selain PNG.
+A8: Perpustakaan ini sepenuhnya kompatibel dengan .NET Core, .NET 5, dan .NET 6.
+
+### Q9: Apa yang harus saya lakukan jika masih mengalami error out‑of‑memory setelah optimasi?
+
+A9: Pertimbangkan memproses proyek pada mesin dengan RAM lebih besar atau memindahkan rendering ke layanan latar belakang.
+
+### Q10: Bisakah saya mengekspor diagram Gantt ke format selain PNG?
+
+A10: Ya, `ImageSaveOptions` mendukung JPEG, BMP, dan TIFF selain PNG.
 
 ---
 

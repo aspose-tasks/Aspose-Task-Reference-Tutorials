@@ -180,21 +180,19 @@ A4: Có, Aspose.Tasks cho phép xuất lịch sang nhiều định dạng như X
 ### Câu hỏi 5: Tôi có thể tùy chỉnh giờ làm việc cho các ngày cụ thể trong một lịch không?
 A5: Chắc chắn, bạn có thể định nghĩa giờ làm việc cho từng ngày riêng lẻ bằng cách sử dụng các ngoại lệ trong lịch.
 
-## Các câu hỏi thường gặp
-
-**Q: Cách tốt nhất để thiết lập lịch ca 24‑giờ là gì?**  
+### Cách tốt nhất để thiết lập lịch ca 24‑giờ là gì?
 A: Tạo một lịch mới, xóa các mục `WorkingTime` hiện có, và thêm một phạm vi `WorkingTime` duy nhất từ 00:00 đến 24:00 cho mỗi ngày trong tuần.
 
-**Q: Tôi có thể sao chép một lịch từ dự án này sang dự án khác không?**  
+### Tôi có thể sao chép một lịch từ dự án này sang dự án khác không?
 A: Có—xuất lịch ra XML bằng `project.Save` và sau đó nhập nó vào dự án khác bằng `new Project(xmlPath)`.
 
-**Q: Làm thế nào để lập trình nhập lịch từ Microsoft Project?**  
+### Làm thế nào để lập trình nhập lịch từ Microsoft Project?
 A: Tải tệp MPP bằng `new Project("source.mpp")`; các lịch sẽ có sẵn qua `project.Calendars`.
 
-**Q: Có giới hạn số lượng lịch trong một dự án không?**  
+### Có giới hạn số lượng lịch trong một dự án không?
 A: Thực tế không; bộ sưu tập có thể chứa bao nhiêu lịch tùy thuộc vào bộ nhớ, nhưng nên giữ danh sách hợp lý để hiệu suất tốt.
 
-**Q: Các thay đổi đối với lịch có tự động cập nhật các nhiệm vụ sử dụng nó không?**  
+### Các thay đổi đối với lịch có tự động cập nhật các nhiệm vụ sử dụng nó không?
 A: Có—các nhiệm vụ liên kết với lịch sẽ phản ánh thời gian làm việc đã cập nhật sau khi bạn lưu dự án.
 
 ---

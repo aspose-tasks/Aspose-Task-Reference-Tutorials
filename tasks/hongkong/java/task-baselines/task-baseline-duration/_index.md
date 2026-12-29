@@ -170,22 +170,20 @@ MS Project 中的任務基準是對任務最初計畫排程的快照，包含其
 ### 我可以在哪裡取得 Aspose.Tasks 的支援？
 您可以在 [Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15) 上取得支援，提出問題並與其他使用者互動。
 
-## 其他常見問題
+### 我需要為每個任務分別呼叫 `setBaseline` 嗎？
+不需要。呼叫 `project.setBaseline(BaselineType.Baseline)` 會一次為專案中所有任務記錄基準。
 
-**Q: 我需要為每個任務分別呼叫 `setBaseline` 嗎？**  
-A: 不需要。呼叫 `project.setBaseline(BaselineType.Baseline)` 會一次為專案中所有任務記錄基準。
+### 我要如何為特定任務設定中期基準？
+在更新任務排程後，使用 `project.setBaseline(BaselineType.Baseline1)`（或 Baseline2‑Baseline10）即可。
 
-**Q: 我要如何為特定任務設定中期基準？**  
-A: 在更新任務排程後，使用 `project.setBaseline(BaselineType.Baseline1)`（或 Baseline2‑Baseline10）即可。
+### 能否將基準資料匯出為 CSV？
+可以。遍歷 `task.getBaselines()`，使用標準 Java I/O 將所需欄位寫入 CSV 檔案。
 
-**Q: 能否將基準資料匯出為 CSV？**  
-A: 可以。遍歷 `task.getBaselines()`，使用標準 Java I/O 將所需欄位寫入 CSV 檔案。
+### 我可以讀取已包含基準的 .mpp 檔案嗎？
+當然可以。使用 `new Project("myproject.mpp")` 載入檔案，然後如上所示存取每個任務的基準。
 
-**Q: 我可以讀取已包含基準的 .mpp 檔案嗎？**  
-A: 當然可以。使用 `new Project("myproject.mpp")` 載入檔案，然後如上所示存取每個任務的基準。
-
-**Q: Aspose.Tasks 能處理多專案檔案嗎？**  
-A: Aspose.Tasks 僅支援單一專案的 .mpp 檔案。若需多專案情境，請以程式方式合併各專案。
+### Aspose.Tasks 能處理多專案檔案嗎？
+Aspose.Tasks 僅支援單一專案的 .mpp 檔案。若需多專案情境，請以程式方式合併各專案。
 
 **最後更新：** 2026-08-29  
 **測試環境：** Aspose.Tasks for Java 24.12  

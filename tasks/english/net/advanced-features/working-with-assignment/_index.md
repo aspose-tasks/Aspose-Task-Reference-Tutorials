@@ -137,22 +137,25 @@ A4: Yes, as demonstrated in this tutorial, you can set various contours such as 
 
 A5: You can find support on the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) where experts and community members actively engage in discussions.
 
-## Frequently asked questions
+### Q6: How do I retrieve the total work for a specific contour?
 
-**Q: How do I retrieve the total work for a specific contour?**  
-A: After setting the contour, call `task.GetTimephasedData(start, finish)` and sum the `Value` property of each returned `TimephasedData` item.
+A6: After setting the contour, call `task.GetTimephasedData(start, finish)` and sum the `Value` property of each returned `TimephasedData` item.
 
-**Q: Can I combine multiple contours in a single assignment?**  
-A: No. Each assignment can have only one `WorkContourType`. To model complex patterns, create separate assignments or split the task.
+### Q7: Can I combine multiple contours in a single assignment?
 
-**Q: Is it possible to export the contour data to Excel?**  
-A: Yes. Use `project.Save("output.xlsx", SaveFileFormat.XLSX)` after generating the time‑phased data; the contour information is included in the Resource Usage view.
+A7: No. Each assignment can have only one `WorkContourType`. To model complex patterns, create separate assignments or split the task.
 
-**Q: Does Aspose.Tasks support custom contour definitions?**  
-A: Custom contours are not directly supported, but you can simulate them by manually creating time‑phased data entries with the desired work distribution.
+### Q8: Is it possible to export the contour data to Excel?
 
-**Q: What version of Aspose.Tasks is required for the `WorkContourType` enum?**  
-A: The `WorkContourType` enum has been available since Aspose.Tasks 7.5 for .NET.
+A8: Yes. Use `project.Save("output.xlsx", SaveFileFormat.XLSX)` after generating the time‑phased data; the contour information is included in the Resource Usage view.
+
+### Q9: Does Aspose.Tasks support custom contour definitions?
+
+A9: Custom contours are not directly supported, but you can simulate them by manually creating time‑phased data entries with the desired work distribution.
+
+### Q10: What version of Aspose.Tasks is required for the `WorkContourType` enum?
+
+A10: The `WorkContourType` enum has been available since Aspose.Tasks 7.5 for .NET.
 
 ---
 

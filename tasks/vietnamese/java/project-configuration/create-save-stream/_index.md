@@ -156,21 +156,20 @@ Bạn có thể nhận hỗ trợ từ diễn đàn cộng đồng Aspose.Tasks 
 ### Tôi có thể mua giấy phép tạm thời cho Aspose.Tasks không?
 Có, giấy phép tạm thời có thể mua trên trang giấy phép tạm thời của Aspose (https://purchase.aspose.com/temporary-license/).
 
-## Câu hỏi thường gặp
-**Q:** Làm thế nào tôi tích hợp mã này vào một dịch vụ web?  
-**A:** Bao bọc logic tạo dự án và lưu stream trong một endpoint REST, sau đó trả về mảng byte của stream như phản hồi HTTP.
+### Làm thế nào tôi tích hợp mã này vào một dịch vụ web?
+Bao bọc logic tạo dự án và lưu stream trong một endpoint REST, sau đó trả về mảng byte của stream như phản hồi HTTP.
 
-**Q:** Tôi có thể lưu dự án vào một memory stream thay vì tệp không?  
-**A:** Có, thay thế `Files.newOutputStream` bằng `java.io.ByteArrayOutputStream` và truyền nó cho `newProject.save`.
+### Tôi có thể lưu dự án vào một memory stream thay vì tệp không?
+Có, thay thế `Files.newOutputStream` bằng `java.io.ByteArrayOutputStream` và truyền nó cho `newProject.save`.
 
-**Q:** Nếu tôi cần thêm nhiệm vụ sau khi tạo dự án trống thì sao?  
-**A:** Sử dụng API `Project.getRootTask().getChildren().add(new Task())` trước khi gọi `save`.
+### Nếu tôi cần thêm nhiệm vụ sau khi tạo dự án trống thì sao?
+Sử dụng API `Project.getRootTask().getChildren().add(new Task())` trước khi gọi `save`.
 
-**Q:** Aspose.Tasks có hỗ trợ các tính năng đặc thù phiên bản như bảng Agile không?  
-**A:** Thư viện hỗ trợ hầu hết các tính năng của các tệp Project hiện đại, bao gồm các trường liên quan đến Agile, nhưng bạn phải sử dụng `SaveFileFormat` phù hợp.
+### Aspose.Tasks có hỗ trợ các tính năng đặc thù phiên bản như bảng Agile không?
+Thư viện hỗ trợ hầu hết các tính năng của các tệp Project hiện đại, bao gồm các trường liên quan đến Agile, nhưng bạn phải sử dụng `SaveFileFormat` phù hợp.
 
-**Q:** Làm sao tôi có thể đảm bảo XML được tạo tuân thủ schema của MS Project?  
-**A:** Thư viện tự động xác thực đầu ra so với schema chính thức khi lưu ở định dạng `Xml`.
+### Làm sao tôi có thể đảm bảo XML được tạo tuân thủ schema của MS Project?
+Thư viện tự động xác thực đầu ra so với schema chính thức khi lưu ở định dạng `Xml`.
 
 ---
 

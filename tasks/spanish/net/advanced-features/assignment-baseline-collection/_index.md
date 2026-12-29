@@ -126,22 +126,25 @@ A4: Sí, Aspose.Tasks brinda un soporte técnico sólido a través de su foro co
 
 A5: Sí, Aspose.Tasks ofrece una versión de prueba gratuita, permitiendo a los desarrolladores explorar sus características y funcionalidades antes de tomar una decisión de compra.
 
-## Preguntas frecuentes adicionales
+### Q6: ¿Cómo leo las líneas base para una asignación específica?
 
-**P: ¿Cómo leo las líneas base para una asignación específica?**  
-R: Acceda a la colección `Assignment.Baselines` de esa asignación e iteré sobre ella como se muestra en la sección “¿Cómo leer las líneas base?”.
+A6: Acceda a la colección `Assignment.Baselines` de esa asignación e iteré sobre ella como se muestra en la sección “¿Cómo leer las líneas base?”.
 
-**P: ¿Es posible agregar una nueva línea base a una asignación existente?**  
-R: Sí, puede crear un objeto `AssignmentBaseline`, establecer sus valores `Start` y `Finish`, y agregarlo a la colección `Assignment.Baselines`.
+### Q7: ¿Es posible agregar una nueva línea base a una asignación existente?
 
-**P: ¿Eliminar líneas base afecta el cronograma original?**  
-R: Eliminar líneas base solo elimina las instantáneas guardadas; el cronograma actual (fechas reales) permanece sin cambios.
+A7: Sí, puede crear un objeto `AssignmentBaseline`, establecer sus valores `Start` y `Finish`, y agregarlo a la colección `Assignment.Baselines`.
 
-**P: ¿Puedo exportar los datos de la línea base a CSV?**  
-R: Aunque Aspose.Tasks no proporciona una exportación directa a CSV para líneas base, puede iterar la colección y escribir los valores a un archivo CSV usando las clases estándar de I/O de .NET.
+### Q8: ¿Eliminar líneas base afecta el cronograma original?
 
-**P: ¿Aspose.Tasks admite informes de comparación de líneas base?**  
-R: Sí, puede comparar fechas de línea base con fechas reales programáticamente y generar informes personalizados usando cualquier biblioteca de generación de informes que prefiera.
+A8: Eliminar líneas base solo elimina las instantáneas guardadas; el cronograma actual (fechas reales) permanece sin cambios.
+
+### Q9: ¿Puedo exportar los datos de la línea base a CSV?
+
+A9: Aunque Aspose.Tasks no proporciona una exportación directa a CSV para líneas base, puede iterar la colección y escribir los valores a un archivo CSV usando las clases estándar de I/O de .NET.
+
+### Q10: ¿Aspose.Tasks admite informes de comparación de líneas base?
+
+A10: Sí, puede comparar fechas de línea base con fechas reales programáticamente y generar informes personalizados usando cualquier biblioteca de generación de informes que prefiera.
 
 ---
 

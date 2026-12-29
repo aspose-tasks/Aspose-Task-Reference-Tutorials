@@ -100,23 +100,26 @@ Aspose.Tasks for Java ile **kritik yol ms projesi** hesaplamak, zaman çizelgesi
 ## Sık Sorulan Sorular
 ### Q: Aspose.Tasks for Java'ı herhangi bir MS Project dosyası sürümüyle kullanabilir miyim?
 A: Evet, Aspose.Tasks for Java, MS Project 2003'ten MS Project 2019'a kadar .mpp dosyaları dahil olmak üzere çeşitli MS Project dosyası sürümlerini destekler.  
+
 ### Q: Aspose.Tasks for Java için ücretsiz deneme mevcut mu?
 A: Evet, [buradan](https://releases.aspose.com/) ücretsiz bir deneme indirebilirsiniz.  
+
 ### Q: Aspose.Tasks for Java için desteği nereden bulabilirim?
 A: [Aspose.Tasks forumunda](https://forum.aspose.com/c/tasks/15) desteği bulabilirsiniz.  
+
 ### Q: Aspose.Tasks for Java için geçici bir lisans satın alabilir miyim?
 A: Evet, [buradan](https://purchase.aspose.com/temporary-license/) geçici bir lisans satın alabilirsiniz.  
+
 ### Q: Aspose.Tasks for Java'ı nasıl satın alabilirim?
 A: Aspose.Tasks for Java'ı [buradan](https://purchase.aspose.com/buy) satın alabilirsiniz.
 
-## Sık Sorulan Sorular
-**S: Hesaplama modunu otomatik olarak ayarlamak performansı etkiler mi?**  
+### Q: Hesaplama modunu otomatik olarak ayarlamak performansı etkiler mi?
 A: Her değişiklikten sonra yeniden hesaplamaları tetikler, bu da küçük‑orta ölçekli projeler için idealdir. Çok büyük takvimler için manuel moda geçebilir, toplu güncellemeler yapabilir ve ardından bir kez yeniden hesaplayabilirsiniz.
 
-**S: Kritik yolu bir CSV dosyasına dışa aktarabilir miyim?**  
+### Q: Kritik yolu bir CSV dosyasına dışa aktarabilir miyim?
 A: Evet—`project.getCriticalPath()` üzerinden döngü yaparak her görevin özelliklerini standart Java I/O kullanarak bir CSV dosyasına yazabilirsiniz.
 
-**S: Orijinal .mpp dosyasında kritik görevleri vurgulamak mümkün mü?**  
+### Q: Orijinal .mpp dosyasında kritik görevleri vurgulamak mümkün mü?
 A: Kesinlikle. `Tsk.IS_CRITICAL` bayrağını ayarlayarak veya API aracılığıyla görev biçimlendirmesini değiştirerek projeyi kaydedebilirsiniz.
 
 ---

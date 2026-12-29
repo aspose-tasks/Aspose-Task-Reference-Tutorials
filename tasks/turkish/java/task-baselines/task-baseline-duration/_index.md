@@ -173,21 +173,20 @@ Evet, Aspose.Tasks görev zamanlaması, kaynak tahsisi ve Gantt şeması oluştu
 ### Aspose.Tasks için desteği nereden bulabilirim?
 Aspose.Tasks için desteği, sorular sorabileceğiniz ve diğer kullanıcılarla etkileşimde bulunabileceğiniz [Aspose.Tasks forumunda](https://forum.aspose.com/c/tasks/15) bulabilirsiniz.
 
-## Ek sıkça sorulan sorular
-**S: `setBaseline` yöntemini her görev için ayrı ayrı çağırmam gerekiyor mu?**  
-C: Hayır. `project.setBaseline(BaselineType.Baseline)` çağırmak, projedeki tüm görevler için temeli bir kerede kaydeder.
+### `setBaseline` yöntemini her görev için ayrı ayrı çağırmam gerekiyor mu?
+Hayır. `project.setBaseline(BaselineType.Baseline)` çağırmak, projedeki tüm görevler için temeli bir kerede kaydeder.
 
-**S: Belirli bir görev için ara temel nasıl ayarlanır?**  
-C: Görevin takvimini güncelledikten sonra `project.setBaseline(BaselineType.Baseline1)` (veya Baseline2‑Baseline10) kullanın.
+### Belirli bir görev için ara temel nasıl ayarlanır?
+Görevin takvimini güncelledikten sonra `project.setBaseline(BaselineType.Baseline1)` (veya Baseline2‑Baseline10) kullanın.
 
-**S: Temel verilerini CSV'ye dışa aktarmak mümkün mü?**  
-C: Evet. `task.getBaselines()` üzerinde döngü yaparak istenen alanları standart Java I/O kullanarak bir CSV dosyasına yazabilirsiniz.
+### Temel verilerini CSV'ye dışa aktarmak mümkün mü?
+Evet. `task.getBaselines()` üzerinde döngü yaparak istenen alanları standart Java I/O kullanarak bir CSV dosyasına yazabilirsiniz.
 
-**S: Zaten temel içeren mevcut bir .mpp dosyasını okuyabilir miyim?**  
-C: Kesinlikle. Dosyayı `new Project("myproject.mpp")` ile yükleyin ve ardından yukarıda gösterildiği gibi her görevin temellerine erişin.
+### Zaten temel içeren mevcut bir .mpp dosyasını okuyabilir miyim?
+Kesinlikle. Dosyayı `new Project("myproject.mpp")` ile yükleyin ve ardından yukarıda gösterildiği gibi her görevin temellerine erişin.
 
-**S: Aspose.Tasks çoklu‑proje dosyalarını yönetebiliyor mu?**  
-C: Aspose.Tasks tek‑proje .mpp dosyalarıyla çalışır. Çoklu‑proje senaryoları için projeleri programlı olarak birleştirin.
+### Aspose.Tasks çoklu‑proje dosyalarını yönetebiliyor mu?
+Aspose.Tasks tek‑proje .mpp dosyalarıyla çalışır. Çoklu‑proje senaryoları için projeleri programlı olarak birleştirin.
 
 ---
 

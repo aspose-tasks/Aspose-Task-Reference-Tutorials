@@ -125,22 +125,25 @@ A4: Chắc chắn! Aspose.Tasks cung cấp khả năng tùy chỉnh rộng rãi 
 
 A5: Bạn có thể tìm thêm trợ giúp và hỗ trợ, cũng như tham gia cộng đồng, trên [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
 
-## Câu hỏi thường gặp
+### Q6: Câu hỏi: Làm sao tôi có thể giảm việc sử dụng bộ nhớ khi lưu ảnh dự án?
 
-**Câu hỏi: Làm sao tôi có thể giảm việc sử dụng bộ nhớ khi lưu ảnh dự án?**  
-**Trả lời:** Giảm độ phân giải ảnh, giới hạn phạm vi timescale, hoặc lưu biểu đồ thành nhiều đoạn nhỏ hơn.
+A6: **Trả lời:** Giảm độ phân giải ảnh, giới hạn phạm vi timescale, hoặc lưu biểu đồ thành nhiều đoạn nhỏ hơn.
 
-**Câu hỏi: Có thể truyền luồng ảnh trực tiếp tới phản hồi web không?**  
-**Trả lời:** Có, bạn có thể dùng `project.Save(stream, options)` và ghi luồng này vào phản hồi HTTP.
+### Q7: Câu hỏi: Có thể truyền luồng ảnh trực tiếp tới phản hồi web không?
 
-**Câu hỏi: Aspose.Tasks có hỗ trợ .NET Core và .NET 5/6 không?**  
-**Trả lời:** Thư viện hoàn toàn tương thích với .NET Core, .NET 5 và .NET 6.
+A7: **Trả lời:** Có, bạn có thể dùng `project.Save(stream, options)` và ghi luồng này vào phản hồi HTTP.
 
-**Câu hỏi: Tôi nên làm gì nếu vẫn gặp lỗi tràn bộ nhớ sau khi tối ưu?**  
-**Trả lời:** Xem xét xử lý dự án trên máy có RAM lớn hơn hoặc chuyển việc kết xuất sang dịch vụ nền.
+### Q8: Câu hỏi: Aspose.Tasks có hỗ trợ .NET Core và .NET 5/6 không?
 
-**Câu hỏi: Tôi có thể xuất biểu đồ Gantt sang các định dạng khác ngoài PNG không?**  
-**Trả lời:** Có, `ImageSaveOptions` hỗ trợ JPEG, BMP và TIFF bên cạnh PNG.
+A8: **Trả lời:** Thư viện hoàn toàn tương thích với .NET Core, .NET 5 và .NET 6.
+
+### Q9: Câu hỏi: Tôi nên làm gì nếu vẫn gặp lỗi tràn bộ nhớ sau khi tối ưu?
+
+A9: **Trả lời:** Xem xét xử lý dự án trên máy có RAM lớn hơn hoặc chuyển việc kết xuất sang dịch vụ nền.
+
+### Q10: Câu hỏi: Tôi có thể xuất biểu đồ Gantt sang các định dạng khác ngoài PNG không?
+
+A10: **Trả lời:** Có, `ImageSaveOptions` hỗ trợ JPEG, BMP và TIFF bên cạnh PNG.
 
 ---
 

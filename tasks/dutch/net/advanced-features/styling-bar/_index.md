@@ -154,19 +154,21 @@ A4: Hoewel Aspose.Tasks standaard balkstijlen biedt, kunnen ontwikkelaars ook aa
 
 A5: Ja, u kunt bestaande balkstijlen programmatically ophalen en aanpassen met de Aspose.Tasks for .NET API.
 
-## Veelgestelde vragen (FAQ)
+### Q6: Hoe wijzig ik de balkkleur voor reguliere taken in plaats van mijlpalen?
 
-**V: Hoe wijzig ik de balkkleur voor reguliere taken in plaats van mijlpalen?**  
-A: Stel `style.ItemType = BarItemType.Task;` in en wijs `style.BarColor` toe aan de gewenste `Color`.
+A6: Stel `style.ItemType = BarItemType.Task;` in en wijs `style.BarColor` toe aan de gewenste `Color`.
 
-**V: Kan ik deze aanpak gebruiken om balken te stylen bij export naar HTML?**  
-A: Ja. Gebruik `HtmlSaveOptions` en vul de `BarStyles`‑collectie op dezelfde manier.
+### Q7: Kan ik deze aanpak gebruiken om balken te stylen bij export naar HTML?
 
-**V: Is er een limiet aan het aantal balkstijlen dat ik kan definiëren?**  
-A: Praktisch gezien geen; u kunt er zoveel toevoegen als nodig, maar houd rekening met de prestaties bij zeer grote collecties.
+A7: Ja. Gebruik `HtmlSaveOptions` en vul de `BarStyles`‑collectie op dezelfde manier.
 
-**V: Moet ik `project.Calculate()` aanroepen na het wijzigen van stijlen?**  
-A: Nee, stijlen worden toegepast tijdens de opslaactie; herberekening is alleen nodig voor roosterwijzigingen.
+### Q8: Is er een limiet aan het aantal balkstijlen dat ik kan definiëren?
+
+A8: Praktisch gezien geen; u kunt er zoveel toevoegen als nodig, maar houd rekening met de prestaties bij zeer grote collecties.
+
+### Q9: Moet ik `project.Calculate()` aanroepen na het wijzigen van stijlen?
+
+A9: Nee, stijlen worden toegepast tijdens de opslaactie; herberekening is alleen nodig voor roosterwijzigingen.
 
 ---
 

@@ -181,21 +181,19 @@ A: 支援，Aspose.Tasks for Java 可匯入與匯出 XML、CSV、Primavera 以�
 ### Q: 我可以在哪裡取得 Aspose.Tasks for Java 的其他支援？
 A: 您可前往 Aspose.Tasks Java 專區論壇取得支援與社群協助：[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15)。  
 
-## 常見問題
-
-**Q: 開啟產生的 MPP 檔案是否需要安裝 Microsoft Project？**  
+### Q: 開啟產生的 MPP 檔案是否需要安裝 Microsoft Project？
 A: 不需要，任何版本的 Microsoft Project 或相容檢視器皆可開啟，因為 Aspose.Tasks 產生的是符合標準的 MPP 檔。
 
-**Q: 我可以在儲存前加入工作或資源嗎？**  
+### Q: 我可以在儲存前加入工作或資源嗎？
 A: 可以，您可以在 `Project` 物件上操作——新增工作、資源、行事曆——再呼叫 `save`。
 
-**Q: 產生的 MPP 檔案是否相容舊版 Project？**  
+### Q: 產生的 MPP 檔案是否相容舊版 Project？
 A: Aspose.Tasks 產生的檔案相容 Microsoft Project 2007 及之後的版本，確保在大多數企業環境中皆可使用。
 
-**Q: 如何設定自訂的專案開始日期？**  
+### Q: 如何設定自訂的專案開始日期？
 A: 在呼叫 `save` 前使用 `project.setStartDate(java.util.Date)` 即可嵌入所需的基線日期。
 
-**Q: 有哪些授權方案可供選擇？**  
+### Q: 有哪些授權方案可供選擇？
 A: Aspose 提供開發者、站點與 OEM 授權；詳情請參考 Aspose 官方網站的定價與功能矩陣。
 
 ## 結論

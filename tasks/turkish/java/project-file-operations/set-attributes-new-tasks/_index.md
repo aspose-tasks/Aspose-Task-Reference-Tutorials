@@ -84,6 +84,7 @@ XML olarak kaydetmek, tam proje yapısını korurken dosyanın insan tarafından
 - **Beklenmeyen başlangıç tarihleri** – Ayarladıktan sonra başka bir kodun `Prj.NEW_TASK_START_DATE` değerini geçersiz kılmadığını doğrulayın.
 
 ## Sıkça Sorulan Sorular
+
 **S: Aspose.Tasks for Java'ı mevcut proje dosyalarını manipüle etmek için kullanabilir miyim?**  
 C: Evet, Aspose.Tasks for Java, mevcut proje dosyalarını okuma, değiştirme ve çeşitli formatlarda kaydetme dahil olmak üzere geniş bir işlevsellik sunar.
 
@@ -98,8 +99,8 @@ C: Aspose.Tasks for Java için geçici lisansları [temporary license page](http
 
 **S: Aspose.Tasks for Java ile ilgili sorunlar veya sorular için nereden destek alabilirim?**  
 C: Destek alabilir ve toplulukla etkileşime geçebilirsiniz [Aspose.Tasks for Java support forum](https://forum.aspose.com/c/tasks/15) üzerinden.
-
 **Ek Soru & Cevap**
+
 **S: Projeyi oluşturduktan sonra varsayılan başlangıç tarihini değiştirebilir miyim?**  
 C: Evet, yeni görevler eklemeden önce istediğiniz zaman `prj.set(Prj.NEW_TASK_START_DATE, ...)` çağırabilirsiniz.
 

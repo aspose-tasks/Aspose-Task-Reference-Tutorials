@@ -88,31 +88,33 @@ project.save(dataDir + "rescheduled.xml", SaveFileFormat.Xml);
 ## 常见问题
 ### 问：Aspose.Tasks for Java 能处理复杂的项目结构吗？
 答：是的，Aspose.Tasks for Java 提供了强大的 API，可高效管理任务、依赖关系、资源和其他项目元素。  
+
 ### 问：是否有 Aspose.Tasks for Java 的试用版？
 答：是的，您可以从 [here](https://releases.aspose.com/) 获取免费试用。  
+
 ### 问：如何获取 Aspose.Tasks for Java 的支持？
 答：您可以访问 [Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15) 寻求帮助或查询。  
+
 ### 问：我可以为 Aspose.Tasks for Java 购买临时许可证吗？
 答：是的，临时许可证可在 [here](https://purchase.aspose.com/temporary-license/) 购买。  
+
 ### 问：在哪里可以找到 Aspose.Tasks for Java 的详细文档？
 答：您可以参考文档 [here](https://reference.aspose.com/tasks/java/) 获取全面的指南和 API 参考。
 
-## 其他常见问题
+### 问: 如何确保保存的文件兼容旧版本的 Microsoft Project？
+答: 使用 `SaveFileFormat.Xml` 保存项目；XML 在各版本的 Project 中得到广泛支持。
 
-**问：如何确保保存的文件兼容旧版本的 Microsoft Project？**  
-答：使用 `SaveFileFormat.Xml` 保存项目；XML 在各版本的 Project 中得到广泛支持。
+### 问: 我可以只重新安排项目的一部分任务吗？
+答: 可以，您可以遍历特定任务并在计算新开始日期后调用 `task.setStart(date)`。
 
-**问：我可以只重新安排项目的一部分任务吗？**  
-答：可以，您可以遍历特定任务并在计算新开始日期后调用 `task.setStart(date)`。
+### 问: 重新安排未完成的工作时资源分配会怎样？
+答: 资源分配会自动移动以匹配新的任务开始日期，保持分配逻辑。
 
-**问：重新安排未完成的工作时资源分配会怎样？**  
-答：资源分配会自动移动以匹配新的任务开始日期，保持分配逻辑。
+### 问: 是否可以通过编程方式撤销重新安排操作？
+答: 您可以重新加载原始项目文件（或备份）以恢复更改。
 
-**问：是否可以通过编程方式撤销重新安排操作？**  
-答：您可以重新加载原始项目文件（或备份）以恢复更改。
-
-**问：Aspose.Tasks 是否支持保存为其他格式，如 .mpp？**  
-答：当然。使用 `SaveFileFormat.MPP` 可保存为原生 Microsoft Project 格式。
+### 问: Aspose.Tasks 是否支持保存为其他格式，如 .mpp？
+答: 当然。使用 `SaveFileFormat.MPP` 可保存为原生 Microsoft Project 格式。
 
 ---
 

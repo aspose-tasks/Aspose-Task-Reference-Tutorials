@@ -107,42 +107,45 @@ foreach (var assignment in project.ResourceAssignments)
 
 ## 常見問答
 
-### Q1：Aspose.Tasks 能否處理不同專案檔案格式的指派基準線？
+### Q1: Aspose.Tasks 能否處理不同專案檔案格式的指派基準線？
 
-A1：是的，Aspose.Tasks 支援多種專案檔案格式，包括 MPP、XML 與 MPX，讓您能輕鬆在不同檔案類型間管理指派基準線。
+A1: 是的，Aspose.Tasks 支援多種專案檔案格式，包括 MPP、XML 與 MPX，讓您能輕鬆在不同檔案類型間管理指派基準線。
 
-### Q2：Aspose.Tasks 相容於所有 .NET Framework 版本嗎？
+### Q2: Aspose.Tasks 相容於所有 .NET Framework 版本嗎？
 
-A2：Aspose.Tasks for .NET 相容於多個 .NET Framework 版本，確保開發人員在不同環境下皆能使用。
+A2: Aspose.Tasks for .NET 相容於多個 .NET Framework 版本，確保開發人員在不同環境下皆能使用。
 
-### Q3：我可以使用 Aspose.Tasks 以程式方式操作指派基準線嗎？
+### Q3: 我可以使用 Aspose.Tasks 以程式方式操作指派基準線嗎？
 
-A3：當然可以，Aspose.Tasks 提供完整的 API，讓開發人員依專案需求以程式方式建立、讀取、更新與刪除指派基準線。
+A3: 當然可以，Aspose.Tasks 提供完整的 API，讓開發人員依專案需求以程式方式建立、讀取、更新與刪除指派基準線。
 
-### Q4：Aspose.Tasks 是否提供開發人員的技術支援？
+### Q4: Aspose.Tasks 是否提供開發人員的技術支援？
 
-A4：是的，Aspose.Tasks 透過其社群論壇提供強大的技術支援，開發人員可在此尋求協助、分享知識並與同儕合作。
+A4: 是的，Aspose.Tasks 透過其社群論壇提供強大的技術支援，開發人員可在此尋求協助、分享知識並與同儕合作。
 
-### Q5：我可以在購買前試用 Aspose.Tasks 嗎？
+### Q5: 我可以在購買前試用 Aspose.Tasks 嗎？
 
-A5：可以，Aspose.Tasks 提供免費試用版，讓開發人員在決定購買前先行探索其功能與特性。
+A5: 可以，Aspose.Tasks 提供免費試用版，讓開發人員在決定購買前先行探索其功能與特性。
 
-## 常見問題
+### Q6: 如何讀取特定指派的基準線？
 
-**Q：如何讀取特定指派的基準線？**  
-A：存取該指派的 `Assignment.Baselines` 集合，並如「如何讀取基準線？」章節所示遍歷即可。
+A6: 存取該指派的 `Assignment.Baselines` 集合，並如「如何讀取基準線？」章節所示遍歷即可。
 
-**Q：是否可以為已存在的指派新增基準線？**  
-A：可以，您可以建立 `AssignmentBaseline` 物件，設定其 `Start` 與 `Finish` 值，然後加入 `Assignment.Baselines` 集合。
+### Q7: 是否可以為已存在的指派新增基準線？
 
-**Q：刪除基準線會影響原始排程嗎？**  
-A：刪除基準線僅會移除已儲存的快照，當前排程（實際日期）不會受到影響。
+A7: 可以，您可以建立 `AssignmentBaseline` 物件，設定其 `Start` 與 `Finish` 值，然後加入 `Assignment.Baselines` 集合。
 
-**Q：我可以將基準線資料匯出為 CSV 嗎？**  
-A：雖然 Aspose.Tasks 未直接提供基準線的 CSV 匯出功能，但您可以遍歷集合，使用標準 .NET I/O 類別將資料寫入 CSV 檔案。
+### Q8: 刪除基準線會影響原始排程嗎？
 
-**Q：Aspose.Tasks 支援基準線比較報表嗎？**  
-A：是的，您可以程式化比較基準線日期與實際日期，並使用任意報表庫產生自訂報表。
+A8: 刪除基準線僅會移除已儲存的快照，當前排程（實際日期）不會受到影響。
+
+### Q9: 我可以將基準線資料匯出為 CSV 嗎？
+
+A9: 雖然 Aspose.Tasks 未直接提供基準線的 CSV 匯出功能，但您可以遍歷集合，使用標準 .NET I/O 類別將資料寫入 CSV 檔案。
+
+### Q10: Aspose.Tasks 支援基準線比較報表嗎？
+
+A10: 是的，您可以程式化比較基準線日期與實際日期，並使用任意報表庫產生自訂報表。
 
 ---
 

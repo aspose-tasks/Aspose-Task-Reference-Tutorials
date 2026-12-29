@@ -146,23 +146,26 @@ In this tutorial we’ve demonstrated how to **manage assignment budget java** w
 ## FAQ's
 ### Q: Is Aspose.Tasks for Java compatible with all versions of Microsoft Project files?
 A: Yes, Aspose.Tasks for Java supports various versions of Microsoft Project files, including MPP, MPT, and XML formats.  
+
 ### Q: Can I modify assignment budgets programmatically using Aspose.Tasks for Java?
 A: Absolutely! Aspose.Tasks provides a robust API that allows you to manipulate assignment budgets as needed within your Java applications.  
+
 ### Q: Does Aspose.Tasks for Java offer documentation and support?
 A: Yes, you can refer to the [documentation](https://reference.aspose.com/tasks/java/) for comprehensive guides and seek assistance from the Aspose.Tasks community forum [here](https://forum.aspose.com/c/tasks/15).  
+
 ### Q: Can I try Aspose.Tasks for Java before purchasing?
 A: Yes, you can explore the features of Aspose.Tasks for Java with a free trial available [here](https://releases.aspose.com/).  
+
 ### Q: Where can I purchase a license for Aspose.Tasks for Java?
 A: You can buy a license for Aspose.Tasks for Java from the purchase page [here](https://purchase.aspose.com/buy).
 
-## Frequently Asked Questions
-**Q: How do I read project file java data without Aspose?**  
+### Q: How do I read project file java data without Aspose?
 A: You could parse the XML format manually, but Aspose.Tasks provides a far more reliable and feature‑complete solution.
 
-**Q: Is it possible to update budget values and save back to the MPP file?**  
+### Q: Is it possible to update budget values and save back to the MPP file?
 A: Yes—use `ra.set(Asn.BUDGET_COST, newValue)` and then call `prj.save("updated.mpp")`.
 
-**Q: Does Aspose.Tasks support multi‑currency budgets?**  
+### Q: Does Aspose.Tasks support multi‑currency budgets?
 A: Budget values are stored as numeric amounts; you can apply currency conversion in your code before displaying them.
 
 ---

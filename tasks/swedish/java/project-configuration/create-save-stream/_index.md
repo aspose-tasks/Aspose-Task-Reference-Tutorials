@@ -156,21 +156,20 @@ Du kan få support via Aspose.Tasks community‑forum (https://forum.aspose.com/
 ### Kan jag köpa en tillfällig licens för Aspose.Tasks?
 Ja, tillfälliga licenser finns att köpa på Aspose tillfällig licens‑sida (https://purchase.aspose.com/temporary-license/).
 
-## FAQ
-**Q: Hur integrerar jag den här koden i en webbtjänst?**  
-A: Lägg in projekt‑skapande‑ och ström‑sparlogiken i en REST‑endpoint, och returnera sedan strömmens byte‑array som HTTP‑svar.
+### Hur integrerar jag den här koden i en webbtjänst?
+Lägg in projekt‑skapande‑ och ström‑sparlogiken i en REST‑endpoint, och returnera sedan strömmens byte‑array som HTTP‑svar.
 
-**Q: Kan jag spara projektet till en minnesström istället för en fil?**  
-A: Ja, ersätt `Files.newOutputStream` med ett `java.io.ByteArrayOutputStream` och skicka det till `newProject.save`.
+### Kan jag spara projektet till en minnesström istället för en fil?
+Ja, ersätt `Files.newOutputStream` med ett `java.io.ByteArrayOutputStream` och skicka det till `newProject.save`.
 
-**Q: Vad händer om jag behöver lägga till uppgifter efter att ha skapat det tomma projektet?**  
-A: Använd `Project.getRootTask().getChildren().add(new Task())`‑API:t innan du anropar `save`.
+### Vad händer om jag behöver lägga till uppgifter efter att ha skapat det tomma projektet?
+Använd `Project.getRootTask().getChildren().add(new Task())`‑API:t innan du anropar `save`.
 
-**Q: Stöder Aspose.Tasks versionsspecifika funktioner som Agile‑brädor?**  
-A: Biblioteket stöder de flesta funktioner i moderna projektfiler, inklusive Agile‑relaterade fält, men du måste använda rätt `SaveFileFormat`.
+### Stöder Aspose.Tasks versionsspecifika funktioner som Agile‑brädor?
+Biblioteket stöder de flesta funktioner i moderna projektfiler, inklusive Agile‑relaterade fält, men du måste använda rätt `SaveFileFormat`.
 
-**Q: Hur kan jag säkerställa att den genererade XML‑filen följer MS Project‑schemat?**  
-A: Biblioteket validerar automatiskt utdata mot det officiella schemat när du sparar i `Xml`‑format.
+### Hur kan jag säkerställa att den genererade XML‑filen följer MS Project‑schemat?
+Biblioteket validerar automatiskt utdata mot det officiella schemat när du sparar i `Xml`‑format.
 
 ---
 

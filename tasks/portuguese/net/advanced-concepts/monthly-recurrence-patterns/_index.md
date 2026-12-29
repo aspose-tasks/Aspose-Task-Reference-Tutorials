@@ -140,22 +140,25 @@ A4: Você pode buscar assistência e participar de discussões no [Aspose.Tasks 
 
 A5: Você pode comprar uma licença para Aspose.Tasks no site [here](https://purchase.aspose.com/buy)
 
-## Perguntas Frequentes
+### Q6: Posso usar este código em uma aplicação .NET Core?
 
-**Q: Posso usar este código em uma aplicação .NET Core?**  
-A: Absolutamente. Aspose.Tasks for .NET suporta totalmente .NET Core 3.1 e versões posteriores.
+A6: Absolutamente. Aspose.Tasks for .NET suporta totalmente .NET Core 3.1 e versões posteriores.
 
-**Q: Como altero a recorrência para “último dia útil do mês”?**  
-A: Use `ByMonthDayRepetition` com `DayPosition = -1` (valores negativos contam a partir do final do mês) e defina `WeekDay` adequadamente.
+### Q7: Como altero a recorrência para “último dia útil do mês”?
 
-**Q: O que acontece se o intervalo de recorrência exceder o calendário do projeto?**  
-A: A API respeita o calendário do projeto; ocorrências que caem em dias não úteis são ignoradas ou movidas conforme as configurações do calendário.
+A7: Use `ByMonthDayRepetition` com `DayPosition = -1` (valores negativos contam a partir do final do mês) e defina `WeekDay` adequadamente.
 
-**Q: É possível excluir uma ocorrência específica de uma tarefa recorrente?**  
-A: Sim. Após adicionar a tarefa recorrente, você pode recuperar ocorrências individuais via `Task.GetOccurrences()` e excluir as que não precisar.
+### Q8: O que acontece se o intervalo de recorrência exceder o calendário do projeto?
 
-**Q: O Aspose.Tasks lida com diferenças de fuso horário automaticamente?**  
-A: A biblioteca armazena datas em UTC; você pode converter para horário local usando os métodos padrão de .NET `DateTime`, se necessário.
+A8: A API respeita o calendário do projeto; ocorrências que caem em dias não úteis são ignoradas ou movidas conforme as configurações do calendário.
+
+### Q9: É possível excluir uma ocorrência específica de uma tarefa recorrente?
+
+A9: Sim. Após adicionar a tarefa recorrente, você pode recuperar ocorrências individuais via `Task.GetOccurrences()` e excluir as que não precisar.
+
+### Q10: O Aspose.Tasks lida com diferenças de fuso horário automaticamente?
+
+A10: A biblioteca armazena datas em UTC; você pode converter para horário local usando os métodos padrão de .NET `DateTime`, se necessário.
 
 ---
 

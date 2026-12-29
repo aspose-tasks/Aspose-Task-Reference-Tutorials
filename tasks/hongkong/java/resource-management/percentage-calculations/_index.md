@@ -103,22 +103,6 @@ if (res.get(Rsc.NAME) != null) {
 - **百分比不正確** — 確認資源確實有指派工作；否則百分比會是 `0`。  
 - **授權錯誤** — 使用有效的 Aspose.Tasks 授權或臨時評估授權，以避免執行時限制。
 
-## 常見問題 (原文)
-### 我可以在其他 Java 框架中使用 Aspose.Tasks for Java 嗎？
-是的，Aspose.Tasks for Java 相容於各種 Java 框架，如 Spring、Hibernate 等。
-
-### Aspose.Tasks 是否支援所有版本的 Microsoft Project 檔案？
-Aspose.Tasks 支援所有版本的 Microsoft Project 檔案，包括 MPP、MPT、XML 等。
-
-### 我可以使用 Aspose.Tasks 操作專案排程嗎？
-當然，Aspose.Tasks 提供完整功能，可操作專案排程，包括任務、資源、行事曆等。
-
-### 是否有 Aspose.Tasks 社群論壇可供支援？
-是的，您可在 Aspose.Tasks 社群論壇 [此處](https://forum.aspose.com/c/tasks/15) 獲得協助並與其他使用者交流。
-
-### Aspose.Tasks 是否提供臨時授權供評估使用？
-是的，您可從 [此處](https://purchase.aspose.com/temporary-license/) 取得臨時評估授權。
-
 ## 其他常見問題
 **Q:** 如何將輸出格式化為顯示帶有 % 符號的百分比？  
 **A:** 使用 `res.get(Rsc.PERCENT_WORK_COMPLETE)` 取得數值，並以 `String.format("%.2f%%", value)` 進行格式化。
@@ -131,6 +115,21 @@ Aspose.Tasks 支援所有版本的 Microsoft Project 檔案，包括 MPP、MPT�
 
 **Q:** 這能用於 Project Online（雲端）檔案嗎？  
 **A:** 必須先將 .mpp 檔案下載至本機；Aspose.Tasks 僅支援檔案格式，無法直接操作雲端服務。
+
+**Q: 我可以在其他 Java 框架中使用 Aspose.Tasks for Java 嗎？**  
+**A:** 是的，Aspose.Tasks for Java 相容於各種 Java 框架，如 Spring、Hibernate 等。
+
+**Q: Aspose.Tasks 是否支援所有版本的 Microsoft Project 檔案？**  
+**A:** Aspose.Tasks 支援所有版本的 Microsoft Project 檔案，包括 MPP、MPT、XML 等。
+
+**Q: 我可以使用 Aspose.Tasks 操作專案排程嗎？**  
+**A:** 當然，Aspose.Tasks 提供完整功能，可操作專案排程，包括任務、資源、行事曆等。
+
+**Q: 是否有 Aspose.Tasks 社群論壇可供支援？**  
+**A:** 是的，您可在 Aspose.Tasks 社群論壇 [此處](https://forum.aspose.com/c/tasks/15) 獲得協助並與其他使用者交流。
+
+**Q: Aspose.Tasks 是否提供臨時授權供評估使用？**  
+**A:** 是的，您可從 [此處](https://purchase.aspose.com/temporary-license/) 取得臨時評估授權。
 
 ## 使用 Aspose.Tasks 的量化效益
 Aspose.Tasks 支援 **30 多種檔案格式**（MPP、MPT、XML、CSV 等），且可處理 **多達 10,000 個任務** 的專案，同時透過串流資料將記憶體使用量控制在 200 MB 以下。函式庫的 **唯讀 `Rsc.PERCENT_WORK_COMPLETE`** 欄位以 O(n) 時間計算，確保即使在大型排程中也能快速取得。

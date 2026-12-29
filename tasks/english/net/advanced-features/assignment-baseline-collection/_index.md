@@ -125,22 +125,25 @@ A4: Yes, Aspose.Tasks provides robust technical support through its community fo
 
 A5: Yes, Aspose.Tasks offers a free trial version, allowing developers to explore its features and functionalities before making a purchase decision.
 
-## Frequently asked questions
+### Q6: How do I read baselines for a specific assignment?
 
-**Q: How do I read baselines for a specific assignment?**  
-A: Access the `Assignment.Baselines` collection for that assignment and iterate through it as shown in the “How to read baselines?” section.
+A6: Access the `Assignment.Baselines` collection for that assignment and iterate through it as shown in the “How to read baselines?” section.
 
-**Q: Is it possible to add a new baseline to an existing assignment?**  
-A: Yes, you can create an `AssignmentBaseline` object, set its `Start` and `Finish` values, and add it to the `Assignment.Baselines` collection.
+### Q7: Is it possible to add a new baseline to an existing assignment?
 
-**Q: Will deleting baselines affect the original schedule?**  
-A: Deleting baselines only removes the saved snapshots; the current schedule (actual dates) remains unchanged.
+A7: Yes, you can create an `AssignmentBaseline` object, set its `Start` and `Finish` values, and add it to the `Assignment.Baselines` collection.
 
-**Q: Can I export the baseline data to CSV?**  
-A: While Aspose.Tasks does not provide a direct CSV export for baselines, you can iterate through the collection and write the values to a CSV file using standard .NET I/O classes.
+### Q8: Will deleting baselines affect the original schedule?
 
-**Q: Does Aspose.Tasks support baseline comparison reports?**  
-A: Yes, you can compare baseline dates with actual dates programmatically and generate custom reports using any reporting library you prefer.
+A8: Deleting baselines only removes the saved snapshots; the current schedule (actual dates) remains unchanged.
+
+### Q9: Can I export the baseline data to CSV?
+
+A9: While Aspose.Tasks does not provide a direct CSV export for baselines, you can iterate through the collection and write the values to a CSV file using standard .NET I/O classes.
+
+### Q10: Does Aspose.Tasks support baseline comparison reports?
+
+A10: Yes, you can compare baseline dates with actual dates programmatically and generate custom reports using any reporting library you prefer.
 
 ---
 

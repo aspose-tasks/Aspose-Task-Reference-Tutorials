@@ -155,19 +155,21 @@ A4: Bár az Aspose.Tasks alapértelmezett sávstílusokat biztosít, a fejleszt�
 
 A5: Igen, a meglévő sávstílusokat programozottan lekérheti és módosíthatja az Aspose.Tasks for .NET API‑val.
 
-## Gyakran Feltett Kérdések
+### Q6: Hogyan változtathatom meg a sáv színét a normál feladatoknál a mérföldköveknél?
 
-**Q: Hogyan változtathatom meg a sáv színét a normál feladatoknál a mérföldköveknél?**  
-A: Állítsa be `style.ItemType = BarItemType.Task;` és adja meg a kívánt `Color` értéket a `style.BarColor`‑nak.
+A6: Állítsa be `style.ItemType = BarItemType.Task;` és adja meg a kívánt `Color` értéket a `style.BarColor`‑nak.
 
-**Q: Használhatom ezt a megközelítést a sávok stílusozására HTML‑exportáláskor?**  
-A: Igen. Használja a `HtmlSaveOptions`‑t, és töltse fel a `BarStyles` gyűjteményét ugyanúgy.
+### Q7: Használhatom ezt a megközelítést a sávok stílusozására HTML‑exportáláskor?
 
-**Q: Van korlát a definiálható sávstílusok számában?**  
-A: Gyakorlatilag nincs; annyit hozzáadhat, amennyire szüksége van, de nagy gyűjtemények esetén vegye figyelembe a teljesítményt.
+A7: Igen. Használja a `HtmlSaveOptions`‑t, és töltse fel a `BarStyles` gyűjteményét ugyanúgy.
 
-**Q: Szükséges a `project.Calculate()` meghívása a stílusok módosítása után?**  
-A: Nem, a stílusok a mentési művelet során kerülnek alkalmazásra; újraszámítás csak ütemezési változások esetén szükséges.
+### Q8: Van korlát a definiálható sávstílusok számában?
+
+A8: Gyakorlatilag nincs; annyit hozzáadhat, amennyire szüksége van, de nagy gyűjtemények esetén vegye figyelembe a teljesítményt.
+
+### Q9: Szükséges a `project.Calculate()` meghívása a stílusok módosítása után?
+
+A9: Nem, a stílusok a mentési művelet során kerülnek alkalmazásra; újraszámítás csak ütemezési változások esetén szükséges.
 
 ---
 

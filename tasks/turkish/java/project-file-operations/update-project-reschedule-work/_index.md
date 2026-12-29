@@ -103,22 +103,20 @@ Evet, geçici lisanslar [buradan](https://purchase.aspose.com/temporary-license/
 ### S: Aspose.Tasks for Java için ayrıntılı belgeleri nerede bulabilirim?
 Kapsamlı kılavuzlar ve API referansları için belgeleri [buradan](https://reference.aspose.com/tasks/java/) inceleyebilirsiniz.
 
-## Ek Sık Sorulan Sorular
+### S: Kaydedilen dosyanın Microsoft Project'in eski sürümleriyle uyumlu olmasını nasıl sağlarım?
+Projeyi `SaveFileFormat.Xml` kullanarak kaydedin; XML, Project sürümleri arasında yaygın olarak desteklenir.
 
-**S: Kaydedilen dosyanın Microsoft Project'in eski sürümleriyle uyumlu olmasını nasıl sağlarım?**  
-C: Projeyi `SaveFileFormat.Xml` kullanarak kaydedin; XML, Project sürümleri arasında yaygın olarak desteklenir.
+### S: Tüm proje yerine yalnızca bir görev alt kümesini yeniden planlayabilir miyim?
+Evet, belirli görevler üzerinde döngü yaparak yeni başlangıç tarihini hesapladıktan sonra `task.setStart(date)` çağırabilirsiniz.
 
-**S: Tüm proje yerine yalnızca bir görev alt kümesini yeniden planlayabilir miyim?**  
-C: Evet, belirli görevler üzerinde döngü yaparak yeni başlangıç tarihini hesapladıktan sonra `task.setStart(date)` çağırabilirsiniz.
+### S: Tamamlanmamış işleri yeniden planladığımda kaynak tahsisleri ne olur?
+Kaynak atamaları, yeni görev başlangıç tarihleriyle eşleşecek şekilde otomatik olarak kaydırılır ve tahsis mantığı korunur.
 
-**S: Tamamlanmamış işleri yeniden planladığımda kaynak tahsisleri ne olur?**  
-C: Kaynak atamaları, yeni görev başlangıç tarihleriyle eşleşecek şekilde otomatik olarak kaydırılır ve tahsis mantığı korunur.
+### S: Yeniden planlama işlemini programlı olarak geri alabilir miyim?
+Orijinal proje dosyasını (veya bir yedekleme) yeniden yükleyerek değişiklikleri geri alabilirsiniz.
 
-**S: Yeniden planlama işlemini programlı olarak geri alabilir miyim?**  
-C: Orijinal proje dosyasını (veya bir yedekleme) yeniden yükleyerek değişiklikleri geri alabilirsiniz.
-
-**S: Aspose.Tasks .mpp gibi diğer formatlarda kaydetmeyi destekliyor mu?**  
-C: Kesinlikle. Yerel Microsoft Project formatında kaydetmek için `SaveFileFormat.MPP` kullanın.
+### S: Aspose.Tasks .mpp gibi diğer formatlarda kaydetmeyi destekliyor mu?
+Kesinlikle. Yerel Microsoft Project formatında kaydetmek için `SaveFileFormat.MPP` kullanın.
 
 ---
 

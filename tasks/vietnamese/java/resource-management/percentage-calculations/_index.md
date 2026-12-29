@@ -105,23 +105,6 @@ Mã đầu tiên đảm bảo tài nguyên có tên và sau đó in giá trị *
 - **Incorrect percentages** – Kiểm tra xem tài nguyên thực sự có công việc được giao không; nếu không, phần trăm sẽ là `0`.  
 - **License errors** – Sử dụng giấy phép Aspose.Tasks hợp lệ hoặc giấy phép đánh giá tạm thời để tránh các hạn chế thời gian chạy.
 
-## Câu hỏi thường gặp (Original)
-
-### Tôi có thể sử dụng Aspose.Tasks cho Java với các framework Java khác không?
-Có, Aspose.Tasks cho Java tương thích với nhiều framework Java như Spring, Hibernate và các framework khác.
-
-### Aspose.Tasks có hỗ trợ tất cả các phiên bản tệp Microsoft Project không?
-Aspose.Tasks cung cấp hỗ trợ cho tất cả các phiên bản tệp Microsoft Project, bao gồm MPP, MPT, XML và các định dạng khác.
-
-### Tôi có thể thao tác lịch trình dự án bằng Aspose.Tasks không?
-Chắc chắn, Aspose.Tasks cung cấp các tính năng toàn diện để thao tác lịch trình dự án, bao gồm nhiệm vụ, tài nguyên, lịch và các yếu tố khác.
-
-### Có diễn đàn cộng đồng cho hỗ trợ Aspose.Tasks không?
-Có, bạn có thể tìm trợ giúp và giao lưu với các người dùng khác trên diễn đàn cộng đồng Aspose.Tasks [here](https://forum.aspose.com/c/tasks/15).
-
-### Aspose.Tasks có cung cấp giấy phép tạm thời cho mục đích đánh giá không?
-Có, bạn có thể nhận giấy phép tạm thời để đánh giá từ [here](https://purchase.aspose.com/temporary-license/).
-
 ## FAQ bổ sung
 
 **Q:** Làm thế nào để định dạng đầu ra hiển thị phần trăm với ký hiệu %?  
@@ -135,6 +118,21 @@ Có, bạn có thể nhận giấy phép tạm thời để đánh giá từ [he
 
 **Q:** Điều này có hoạt động với các tệp Project Online (đám mây) không?  
 **A:** Bạn phải tải tệp .mpp về máy trước; Aspose.Tasks làm việc với định dạng tệp, không phải dịch vụ đám mây trực tiếp.
+
+**Q: Tôi có thể sử dụng Aspose.Tasks cho Java với các framework Java khác không?**  
+**A:** Có, Aspose.Tasks cho Java tương thích với nhiều framework Java như Spring, Hibernate và các framework khác.
+
+**Q: Aspose.Tasks có hỗ trợ tất cả các phiên bản tệp Microsoft Project không?**  
+**A:** Aspose.Tasks cung cấp hỗ trợ cho tất cả các phiên bản tệp Microsoft Project, bao gồm MPP, MPT, XML và các định dạng khác.
+
+**Q: Tôi có thể thao tác lịch trình dự án bằng Aspose.Tasks không?**  
+**A:** Chắc chắn, Aspose.Tasks cung cấp các tính năng toàn diện để thao tác lịch trình dự án, bao gồm nhiệm vụ, tài nguyên, lịch và các yếu tố khác.
+
+**Q: Có diễn đàn cộng đồng cho hỗ trợ Aspose.Tasks không?**  
+**A:** Có, bạn có thể tìm trợ giúp và giao lưu với các người dùng khác trên diễn đàn cộng đồng Aspose.Tasks [here](https://forum.aspose.com/c/tasks/15).
+
+**Q: Aspose.Tasks có cung cấp giấy phép tạm thời cho mục đích đánh giá không?**  
+**A:** Có, bạn có thể nhận giấy phép tạm thời để đánh giá từ [here](https://purchase.aspose.com/temporary-license/).
 
 ## Lợi ích định lượng khi sử dụng Aspose.Tasks
 Aspose.Tasks hỗ trợ **hơn 30 định dạng tệp** (MPP, MPT, XML, CSV, v.v.) và có thể xử lý các dự án với **tối đa 10.000 nhiệm vụ** trong khi giữ mức sử dụng bộ nhớ dưới 200 MB bằng cách truyền dữ liệu. Trường **chỉ‑đọc `Rsc.PERCENT_WORK_COMPLETE`** của thư viện được tính toán trong thời gian O(n), đảm bảo truy xuất nhanh ngay cả với lịch trình lớn.

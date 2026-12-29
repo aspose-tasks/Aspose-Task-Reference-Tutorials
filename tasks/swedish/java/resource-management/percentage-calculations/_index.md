@@ -105,23 +105,6 @@ Koden säkerställer först att resursen har ett namn och skriver sedan ut **per
 - **Felaktiga procenttal** – Verifiera att resursen faktiskt har tilldelat arbete; annars blir procenttalet `0`.  
 - **Licensfel** – Använd en giltig Aspose.Tasks‑licens eller en tillfällig utvärderingslicens för att undvika körningsrestriktioner.
 
-## Vanliga frågor (Original)
-
-### Kan jag använda Aspose.Tasks för Java med andra Java‑ramverk?
-Ja, Aspose.Tasks för Java är kompatibel med olika Java‑ramverk som Spring, Hibernate och fler.
-
-### Stöder Aspose.Tasks alla versioner av Microsoft Project‑filer?
-Aspose.Tasks erbjuder stöd för alla versioner av Microsoft Project‑filer, inklusive MPP, MPT, XML och fler.
-
-### Kan jag manipulera projektscheman med Aspose.Tasks?
-Absolut, Aspose.Tasks erbjuder omfattande funktioner för att manipulera projektscheman, inklusive uppgifter, resurser, kalendrar och mer.
-
-### Finns det ett community‑forum för Aspose.Tasks‑support?
-Ja, du kan hitta hjälp och interagera med andra användare på Aspose.Tasks‑community‑forumet [here](https://forum.aspose.com/c/tasks/15).
-
-### Erbjuder Aspose.Tasks tillfälliga licenser för utvärderingsändamål?
-Ja, du kan skaffa en tillfällig licens för utvärdering från [here](https://purchase.aspose.com/temporary-license/).
-
 ## Ytterligare FAQ
 
 **Q:** Hur formaterar jag utskriften för att visa procent med ett %‑tecken?  
@@ -135,6 +118,21 @@ Ja, du kan skaffa en tillfällig licens för utvärdering från [here](https://p
 
 **Q:** Fungerar detta med Project Online‑filer (moln)?  
 **A:** Du måste först ladda ner .mpp‑filen lokalt; Aspose.Tasks fungerar med filformatet, inte direkt med molntjänsten.
+
+**Q: Kan jag använda Aspose.Tasks för Java med andra Java‑ramverk?**  
+**A:** Ja, Aspose.Tasks för Java är kompatibel med olika Java‑ramverk som Spring, Hibernate och fler.
+
+**Q: Stöder Aspose.Tasks alla versioner av Microsoft Project‑filer?**  
+**A:** Aspose.Tasks erbjuder stöd för alla versioner av Microsoft Project‑filer, inklusive MPP, MPT, XML och fler.
+
+**Q: Kan jag manipulera projektscheman med Aspose.Tasks?**  
+**A:** Absolut, Aspose.Tasks erbjuder omfattande funktioner för att manipulera projektscheman, inklusive uppgifter, resurser, kalendrar och mer.
+
+**Q: Finns det ett community‑forum för Aspose.Tasks‑support?**  
+**A:** Ja, du kan hitta hjälp och interagera med andra användare på Aspose.Tasks‑community‑forumet [here](https://forum.aspose.com/c/tasks/15).
+
+**Q: Erbjuder Aspose.Tasks tillfälliga licenser för utvärderingsändamål?**  
+**A:** Ja, du kan skaffa en tillfällig licens för utvärdering från [here](https://purchase.aspose.com/temporary-license/).
 
 ## Kvantifierade fördelar med att använda Aspose.Tasks
 Aspose.Tasks stödjer **30+ filformat** (MPP, MPT, XML, CSV, etc.) och kan bearbeta projekt med **upp till 10 000 uppgifter** samtidigt som minnesanvändningen hålls under 200 MB genom att strömma data. Bibliotekets **skrivskyddade `Rsc.PERCENT_WORK_COMPLETE`**‑fält beräknas i O(n)-tid, vilket säkerställer snabb hämtning även för stora scheman.

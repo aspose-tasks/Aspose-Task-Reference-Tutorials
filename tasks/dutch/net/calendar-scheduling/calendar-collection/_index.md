@@ -185,22 +185,25 @@ A4: Ja, Aspose.Tasks maakt het mogelijk om kalenders te exporteren naar verschil
 
 A5: Zeker, je kunt werktijden definiëren voor individuele dagen door uitzonderingen in de kalender te gebruiken.
 
-## Veelgestelde vragen
+### V6: Wat is de beste manier om een 24‑uur shift‑kalender in te stellen?
 
-**V: Wat is de beste manier om een 24‑uur shift‑kalender in te stellen?**  
-A: Maak een nieuwe kalender, verwijder bestaande `WorkingTime`‑items, en voeg een enkele `WorkingTime`‑reeks toe van 00:00 tot 24:00 voor elke werkdag.
+A6: Maak een nieuwe kalender, verwijder bestaande `WorkingTime`‑items, en voeg een enkele `WorkingTime`‑reeks toe van 00:00 tot 24:00 voor elke werkdag.
 
-**V: Kan ik een kalender van het ene project naar het andere kopiëren?**  
-A: Ja—exporteer de kalender naar XML met `project.Save` en importeer deze vervolgens in een ander project met `new Project(xmlPath)`.
+### V7: Kan ik een kalender van het ene project naar het andere kopiëren?
 
-**V: Hoe importeer ik programmatically kalenders uit Microsoft Project?**  
-A: Laad het MPP‑bestand met `new Project("source.mpp")`; de kalenders zijn beschikbaar via `project.Calendars`.
+A7: Ja—exporteer de kalender naar XML met `project.Save` en importeer deze vervolgens in een ander project met `new Project(xmlPath)`.
 
-**V: Is er een limiet aan het aantal kalenders in een project?**  
-A: Praktisch gezien niet; de collectie kan zoveel kalenders bevatten als het geheugen toelaat, maar houd de lijst beheersbaar voor de prestaties.
+### V8: Hoe importeer ik programmatically kalenders uit Microsoft Project?
 
-**V: Werken wijzigingen aan een kalender automatisch door naar taken die deze gebruiken?**  
-A: Ja—taken die gekoppeld zijn aan een kalender weerspiegelen de bijgewerkte werktijden nadat je het project hebt opgeslagen.
+A8: Laad het MPP‑bestand met `new Project("source.mpp")`; de kalenders zijn beschikbaar via `project.Calendars`.
+
+### V9: Is er een limiet aan het aantal kalenders in een project?
+
+A9: Praktisch gezien niet; de collectie kan zoveel kalenders bevatten als het geheugen toelaat, maar houd de lijst beheersbaar voor de prestaties.
+
+### V10: Werken wijzigingen aan een kalender automatisch door naar taken die deze gebruiken?
+
+A10: Ja—taken die gekoppeld zijn aan een kalender weerspiegelen de bijgewerkte werktijden nadat je het project hebt opgeslagen.
 
 ---
 

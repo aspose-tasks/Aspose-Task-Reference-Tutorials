@@ -142,30 +142,32 @@ Aspose.Tasks for Java를 활용하면 **분산을 계산**하고 *실제 작업 
 ## FAQ
 ### Q: Aspose.Tasks for Java를 사용하여 리소스 할당 비용을 동적으로 계산할 수 있나요?
 A: 예, Aspose.Tasks for Java API를 사용하여 할당 비용을 동적으로 계산할 수 있습니다.  
+
 ### Q: Aspose.Tasks for Java가 모든 프로젝트 파일 형식과 호환됩니까?
 A: Aspose.Tasks for Java는 MPP, XML, MPX 등 다양한 프로젝트 파일 형식을 지원합니다.  
+
 ### Q: Aspose.Tasks for Java에 대한 지원을 어떻게 받을 수 있나요?
 A: [Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15)에서 지원을 받거나 Aspose 지원팀에 직접 문의할 수 있습니다.  
+
 ### Q: 구매 전에 Aspose.Tasks for Java를 체험해 볼 수 있나요?
 A: 예, [website](https://releases.aspose.com/)에서 무료 체험판을 다운로드할 수 있습니다.  
+
 ### Q: 체험판 사용 시 Aspose.Tasks for Java에 임시 라이선스가 필요합니까?
 A: 아니요, 체험판 사용에 임시 라이선스는 필요하지 않습니다. 다만, 생산 환경에서는 라이선스 사용을 권장합니다.
 
-## 자주 묻는 질문
-
-**Q: 계산된 비용 분산을 Excel 보고서로 내보내려면 어떻게 해야 하나요?**  
+### Q: 계산된 비용 분산을 Excel 보고서로 내보내려면 어떻게 해야 하나요?
 A: 할당을 순회한 후 Aspose.Cells를 사용해 각 할당 ID와 CV 값을 스프레드시트에 기록하면 됩니다.
 
-**Q: 분산을 계산하기 전에 특정 리소스로 할당을 필터링할 수 있나요?**  
+### Q: 분산을 계산하기 전에 특정 리소스로 할당을 필터링할 수 있나요?
 A: 예, `project.getResourceAssignments().where(ra -> ra.getResource().getUid() == desiredResourceId)`를 사용해 루프를 제한할 수 있습니다.
 
-**Q: 음의 비용 분산은 무엇을 의미하나요?**  
+### Q: 음의 비용 분산은 무엇을 의미하나요?
 A: 음의 CV는 실제 비용(ACWP)이 획득 가치(BCWP)를 초과했음을 의미하며, 초과 원인을 조사해야 함을 나타냅니다.
 
-**Q: 비용 필드를 프로그래밍 방식으로 업데이트한 후 프로젝트를 저장할 수 있나요?**  
+### Q: 비용 필드를 프로그래밍 방식으로 업데이트한 후 프로젝트를 저장할 수 있나요?
 A: 물론입니다. `ra.set(Asn.COST, new BigDecimal("1500"))`를 호출한 뒤 `project.save("updated.mpp")`를 실행하면 됩니다.
 
-**Q: Aspose.Tasks가 자동으로 통화 변환을 처리합니까?**  
+### Q: Aspose.Tasks가 자동으로 통화 변환을 처리합니까?
 A: 라이브러리는 원시 숫자 값을 저장하므로, 표시 전에 필요한 변환 로직을 직접 적용해야 합니다.
 
 **마지막 업데이트:** 2026-06-25  

@@ -180,22 +180,20 @@ A4: Ja, Aspose.Tasks möjliggör export av kalendrar till olika format som XML, 
 ### Q5: Kan jag anpassa arbetstimmar för specifika dagar i en kalender?
 A5: Självklart, du kan definiera arbetstimmar för enskilda dagar genom att använda undantag i kalendern.
 
-## Vanliga frågor
+### Q6: Vad är det bästa sättet att ställa in en 24‑timmars skiftkalender?
+A6: Skapa en ny kalender, rensa befintliga `WorkingTime`-poster och lägg till ett enda `WorkingTime`-intervall från 00:00 till 24:00 för varje veckodag.
 
-**Q: Vad är det bästa sättet att ställa in en 24‑timmars skiftkalender?**  
-A: Skapa en ny kalender, rensa befintliga `WorkingTime`-poster och lägg till ett enda `WorkingTime`-intervall från 00:00 till 24:00 för varje veckodag.
+### Q7: Kan jag kopiera en kalender från ett projekt till ett annat?
+A7: Ja—exportera kalendern till XML med `project.Save` och importera den sedan till ett annat projekt med `new Project(xmlPath)`.
 
-**Q: Kan jag kopiera en kalender från ett projekt till ett annat?**  
-A: Ja—exportera kalendern till XML med `project.Save` och importera den sedan till ett annat projekt med `new Project(xmlPath)`.
+### Q8: Hur importerar jag programmässigt kalendrar från Microsoft Project?
+A8: Ladda MPP-filen med `new Project("source.mpp")`; kalendrarna blir tillgängliga via `project.Calendars`.
 
-**Q: Hur importerar jag programmässigt kalendrar från Microsoft Project?**  
-A: Ladda MPP-filen med `new Project("source.mpp")`; kalendrarna blir tillgängliga via `project.Calendars`.
+### Q9: Finns det någon gräns för antalet kalendrar i ett projekt?
+A9: Praktiskt taget ingen; samlingen kan hålla så många kalendrar som minnet tillåter, men håll listan hanterbar för prestanda.
 
-**Q: Finns det någon gräns för antalet kalendrar i ett projekt?**  
-A: Praktiskt taget ingen; samlingen kan hålla så många kalendrar som minnet tillåter, men håll listan hanterbar för prestanda.
-
-**Q: Uppdateras uppgifter som använder en kalender automatiskt när kalendern ändras?**  
-A: Ja—uppgifter som är länkade till en kalender återspeglar de uppdaterade arbetstiderna efter att du har sparat projektet.
+### Q10: Uppdateras uppgifter som använder en kalender automatiskt när kalendern ändras?
+A10: Ja—uppgifter som är länkade till en kalender återspeglar de uppdaterade arbetstiderna efter att du har sparat projektet.
 
 ---
 

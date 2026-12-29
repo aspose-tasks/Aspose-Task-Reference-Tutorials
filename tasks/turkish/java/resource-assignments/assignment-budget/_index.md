@@ -144,23 +144,26 @@ Bu eğitimde, Aspose.Tasks ile **manage assignment budget java** nasıl yapılac
 ## Sık Sorulan Sorular
 ### Q: Aspose.Tasks for Java, Microsoft Project dosyalarının tüm sürümleriyle uyumlu mu?
 A: Evet, Aspose.Tasks for Java, MPP, MPT ve XML formatları dahil olmak üzere çeşitli Microsoft Project dosyası sürümlerini destekler.  
+
 ### Q: Aspose.Tasks for Java kullanarak atama bütçelerini programlı olarak değiştirebilir miyim?
 A: Kesinlikle! Aspose.Tasks, Java uygulamalarınız içinde ihtiyaç duyduğunuz şekilde atama bütçelerini manipüle etmenizi sağlayan güçlü bir API sunar.  
+
 ### Q: Aspose.Tasks for Java dokümantasyon ve destek sunuyor mu?
 A: Evet, kapsamlı rehberler için [documentation](https://reference.aspose.com/tasks/java/) adresine bakabilir ve Aspose.Tasks topluluk forumundan [burada](https://forum.aspose.com/c/tasks/15) yardım alabilirsiniz.  
+
 ### Q: Aspose.Tasks for Java'yi satın almadan deneyebilir miyim?
 A: Evet, ücretsiz deneme sürümüyle Aspose.Tasks for Java'nin özelliklerini [buradan](https://releases.aspose.com/) keşfedebilirsiniz.  
+
 ### Q: Aspose.Tasks for Java için lisansı nereden satın alabilirim?
 A: Lisansı satın alma sayfasından [buradan](https://purchase.aspose.com/buy) alabilirsiniz.
 
-## Sık Sorulan Sorular
-**Q: Aspose olmadan proje dosyası java verilerini nasıl okuyabilirim?**  
+### Q: Aspose olmadan proje dosyası java verilerini nasıl okuyabilirim?
 A: XML formatını manuel olarak ayrıştırabilirsiniz, ancak Aspose.Tasks çok daha güvenilir ve özellik‑tam bir çözüm sunar.
 
-**Q: Bütçe değerlerini güncelleyip MPP dosyasına geri kaydetmek mümkün mü?**  
+### Q: Bütçe değerlerini güncelleyip MPP dosyasına geri kaydetmek mümkün mü?
 A: Evet—`ra.set(Asn.BUDGET_COST, newValue)` kullanın ve ardından `prj.save("updated.mpp")` çağırın.
 
-**Q: Aspose.Tasks çoklu para birimi bütçelerini destekliyor mu?**  
+### Q: Aspose.Tasks çoklu para birimi bütçelerini destekliyor mu?
 A: Bütçe değerleri sayısal tutar olarak saklanır; bunları görüntülemeden önce kodunuzda para birimi dönüşümü uygulayabilirsiniz.
 
 **Son Güncelleme:** 2026-07-14  

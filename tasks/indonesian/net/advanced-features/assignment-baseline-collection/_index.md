@@ -126,22 +126,25 @@ A4: Ya, Aspose.Tasks menyediakan dukungan teknis yang kuat melalui forum komunit
 
 A5: Ya, Aspose.Tasks menawarkan versi percobaan gratis, memungkinkan pengembang menjelajahi fitur dan fungsionalitasnya sebelum memutuskan pembelian.
 
-## Frequently Asked Questions
+### Q6: Bagaimana cara membaca baseline untuk penugasan tertentu?
 
-**Q: Bagaimana cara membaca baseline untuk penugasan tertentu?**  
-A: Akses koleksi `Assignment.Baselines` untuk penugasan tersebut dan iterasi melalui koleksi tersebut seperti yang ditunjukkan pada bagian “How to read baselines?”.
+A6: Akses koleksi `Assignment.Baselines` untuk penugasan tersebut dan iterasi melalui koleksi tersebut seperti yang ditunjukkan pada bagian “How to read baselines?”.
 
-**Q: Apakah memungkinkan menambahkan baseline baru ke penugasan yang ada?**  
-A: Ya, Anda dapat membuat objek `AssignmentBaseline`, mengatur nilai `Start` dan `Finish`-nya, dan menambahkannya ke koleksi `Assignment.Baselines`.
+### Q7: Apakah memungkinkan menambahkan baseline baru ke penugasan yang ada?
 
-**Q: Apakah menghapus baseline akan memengaruhi jadwal asli?**  
-A: Menghapus baseline hanya menghapus cuplikan yang disimpan; jadwal saat ini (tanggal aktual) tetap tidak berubah.
+A7: Ya, Anda dapat membuat objek `AssignmentBaseline`, mengatur nilai `Start` dan `Finish`-nya, dan menambahkannya ke koleksi `Assignment.Baselines`.
 
-**Q: Bisakah saya mengekspor data baseline ke CSV?**  
-A: Meskipun Aspose.Tasks tidak menyediakan ekspor CSV langsung untuk baseline, Anda dapat iterasi melalui koleksi dan menulis nilai-nilai ke file CSV menggunakan kelas I/O .NET standar.
+### Q8: Apakah menghapus baseline akan memengaruhi jadwal asli?
 
-**Q: Apakah Aspose.Tasks mendukung laporan perbandingan baseline?**  
-A: Ya, Anda dapat membandingkan tanggal baseline dengan tanggal aktual secara programatis dan menghasilkan laporan kustom menggunakan perpustakaan pelaporan apa pun yang Anda pilih.
+A8: Menghapus baseline hanya menghapus cuplikan yang disimpan; jadwal saat ini (tanggal aktual) tetap tidak berubah.
+
+### Q9: Bisakah saya mengekspor data baseline ke CSV?
+
+A9: Meskipun Aspose.Tasks tidak menyediakan ekspor CSV langsung untuk baseline, Anda dapat iterasi melalui koleksi dan menulis nilai-nilai ke file CSV menggunakan kelas I/O .NET standar.
+
+### Q10: Apakah Aspose.Tasks mendukung laporan perbandingan baseline?
+
+A10: Ya, Anda dapat membandingkan tanggal baseline dengan tanggal aktual secara programatis dan menghasilkan laporan kustom menggunakan perpustakaan pelaporan apa pun yang Anda pilih.
 
 ---
 

@@ -126,22 +126,25 @@ A4: Absolut! Aspose.Tasks stellt umfangreiche Möglichkeiten bereit, das Aussehe
 
 A5: Weitere Hilfe und Support sowie den Austausch mit der Community finden Sie im [Aspose.Tasks‑Forum](https://forum.aspose.com/c/tasks/15).
 
-## Häufig gestellte Fragen
+### Q6: Wie kann ich den Speicherverbrauch beim Speichern eines Projektbildes reduzieren?
 
-**F: Wie kann ich den Speicherverbrauch beim Speichern eines Projektbildes reduzieren?**  
-A: Reduzieren Sie die Bildauflösung, begrenzen Sie den Zeitskalen‑Bereich oder speichern Sie das Diagramm in mehreren kleineren Segmenten.
+A6: Reduzieren Sie die Bildauflösung, begrenzen Sie den Zeitskalen‑Bereich oder speichern Sie das Diagramm in mehreren kleineren Segmenten.
 
-**F: Ist es möglich, das Bild direkt in eine Web‑Antwort zu streamen?**  
-A: Ja, Sie können `project.Save(stream, options)` verwenden und den Stream in die HTTP‑Antwort schreiben.
+### Q7: Ist es möglich, das Bild direkt in eine Web‑Antwort zu streamen?
 
-**F: Unterstützt Aspose.Tasks .NET Core und .NET 5/6?**  
-A: Die Bibliothek ist vollständig kompatibel mit .NET Core, .NET 5 und .NET 6.
+A7: Ja, Sie können `project.Save(stream, options)` verwenden und den Stream in die HTTP‑Antwort schreiben.
 
-**F: Was soll ich tun, wenn ich nach Optimierungen weiterhin einen Out‑of‑Memory‑Fehler erhalte?**  
-A: Erwägen Sie, das Projekt auf einer Maschine mit mehr RAM zu verarbeiten oder das Rendering an einen Hintergrund‑Dienst auszulagern.
+### Q8: Unterstützt Aspose.Tasks .NET Core und .NET 5/6?
 
-**F: Kann ich das Gantt‑Diagramm in andere Formate als PNG exportieren?**  
-A: Ja, `ImageSaveOptions` unterstützt neben PNG auch JPEG, BMP und TIFF.
+A8: Die Bibliothek ist vollständig kompatibel mit .NET Core, .NET 5 und .NET 6.
+
+### Q9: Was soll ich tun, wenn ich nach Optimierungen weiterhin einen Out‑of‑Memory‑Fehler erhalte?
+
+A9: Erwägen Sie, das Projekt auf einer Maschine mit mehr RAM zu verarbeiten oder das Rendering an einen Hintergrund‑Dienst auszulagern.
+
+### Q10: Kann ich das Gantt‑Diagramm in andere Formate als PNG exportieren?
+
+A10: Ja, `ImageSaveOptions` unterstützt neben PNG auch JPEG, BMP und TIFF.
 
 ---
 

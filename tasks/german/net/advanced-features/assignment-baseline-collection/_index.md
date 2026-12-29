@@ -126,22 +126,25 @@ A4: Ja, Aspose.Tasks stellt robusten technischen Support über sein Community‑
 
 A5: Ja, Aspose.Tasks bietet eine kostenlose Testversion, die es Entwicklern ermöglicht, die Funktionen und Möglichkeiten vor einer Kaufentscheidung zu erkunden.
 
-## Häufig gestellte Fragen
+### Q6: Wie lese ich Baselines für eine bestimmte Zuordnung?
 
-**Q: Wie lese ich Baselines für eine bestimmte Zuordnung?**  
-A: Greifen Sie auf die `Assignment.Baselines`‑Sammlung dieser Zuordnung zu und iterieren Sie darüber, wie im Abschnitt „Wie liest man Baselines?“ gezeigt.
+A6: Greifen Sie auf die `Assignment.Baselines`‑Sammlung dieser Zuordnung zu und iterieren Sie darüber, wie im Abschnitt „Wie liest man Baselines?“ gezeigt.
 
-**Q: Ist es möglich, einer bestehenden Zuordnung eine neue Baseline hinzuzufügen?**  
-A: Ja, Sie können ein `AssignmentBaseline`‑Objekt erstellen, dessen `Start`‑ und `Finish`‑Werte setzen und es zur `Assignment.Baselines`‑Sammlung hinzufügen.
+### Q7: Ist es möglich, einer bestehenden Zuordnung eine neue Baseline hinzuzufügen?
 
-**Q: Wirkt sich das Löschen von Baselines auf den ursprünglichen Zeitplan aus?**  
-A: Das Löschen von Baselines entfernt nur die gespeicherten Schnappschüsse; der aktuelle Zeitplan (tatsächliche Daten) bleibt unverändert.
+A7: Ja, Sie können ein `AssignmentBaseline`‑Objekt erstellen, dessen `Start`‑ und `Finish`‑Werte setzen und es zur `Assignment.Baselines`‑Sammlung hinzufügen.
 
-**Q: Kann ich die Baseline‑Daten in CSV exportieren?**  
-A: Obwohl Aspose.Tasks keinen direkten CSV‑Export für Baselines bereitstellt, können Sie die Sammlung iterieren und die Werte mithilfe der Standard‑.NET‑I/O‑Klassen in eine CSV‑Datei schreiben.
+### Q8: Wirkt sich das Löschen von Baselines auf den ursprünglichen Zeitplan aus?
 
-**Q: Unterstützt Aspose.Tasks Berichte zum Vergleich von Baselines?**  
-A: Ja, Sie können Baseline‑Daten programmgesteuert mit den Ist‑Daten vergleichen und benutzerdefinierte Berichte mit einer beliebigen Reporting‑Bibliothek Ihrer Wahl erstellen.
+A8: Das Löschen von Baselines entfernt nur die gespeicherten Schnappschüsse; der aktuelle Zeitplan (tatsächliche Daten) bleibt unverändert.
+
+### Q9: Kann ich die Baseline‑Daten in CSV exportieren?
+
+A9: Obwohl Aspose.Tasks keinen direkten CSV‑Export für Baselines bereitstellt, können Sie die Sammlung iterieren und die Werte mithilfe der Standard‑.NET‑I/O‑Klassen in eine CSV‑Datei schreiben.
+
+### Q10: Unterstützt Aspose.Tasks Berichte zum Vergleich von Baselines?
+
+A10: Ja, Sie können Baseline‑Daten programmgesteuert mit den Ist‑Daten vergleichen und benutzerdefinierte Berichte mit einer beliebigen Reporting‑Bibliothek Ihrer Wahl erstellen.
 
 ---
 

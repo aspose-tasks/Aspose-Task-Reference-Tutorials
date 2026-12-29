@@ -157,21 +157,20 @@ Sie können Support im Aspose.Tasks‑Community‑Forum (https://forum.aspose.co
 ### Kann ich eine temporäre Lizenz für Aspose.Tasks erwerben?
 Ja, temporäre Lizenzen können auf der Aspose‑Temporärlizenz‑Seite (https://purchase.aspose.com/temporary-license/) erworben werden.
 
-## FAQ
-**Q: Wie integriere ich diesen Code in einen Webservice?**  
-A: Verpacken Sie die Projekt‑Erstellungs‑ und Stream‑Speicher‑Logik in einen REST‑Endpunkt und geben Sie das Byte‑Array des Streams als HTTP‑Antwort zurück.
+### Wie integriere ich diesen Code in einen Webservice?
+Verpacken Sie die Projekt‑Erstellungs‑ und Stream‑Speicher‑Logik in einen REST‑Endpunkt und geben Sie das Byte‑Array des Streams als HTTP‑Antwort zurück.
 
-**Q: Kann ich das Projekt in einen Memory‑Stream anstatt in eine Datei speichern?**  
-A: Ja, ersetzen Sie `Files.newOutputStream` durch einen `java.io.ByteArrayOutputStream` und übergeben Sie ihn an `newProject.save`.
+### Kann ich das Projekt in einen Memory‑Stream anstatt in eine Datei speichern?
+Ja, ersetzen Sie `Files.newOutputStream` durch einen `java.io.ByteArrayOutputStream` und übergeben Sie ihn an `newProject.save`.
 
-**Q: Was ist, wenn ich nach dem Erstellen des leeren Projekts Aufgaben hinzufügen muss?**  
-A: Verwenden Sie die API `Project.getRootTask().getChildren().add(new Task())` bevor Sie `save` aufrufen.
+### Was ist, wenn ich nach dem Erstellen des leeren Projekts Aufgaben hinzufügen muss?
+Verwenden Sie die API `Project.getRootTask().getChildren().add(new Task())` bevor Sie `save` aufrufen.
 
-**Q: Unterstützt Aspose.Tasks versionsspezifische Funktionen wie Agile‑Boards?**  
-A: Die Bibliothek unterstützt die meisten Funktionen moderner Projektdateien, einschließlich Agile‑bezogener Felder, jedoch müssen Sie das passende `SaveFileFormat` verwenden.
+### Unterstützt Aspose.Tasks versionsspezifische Funktionen wie Agile‑Boards?
+Die Bibliothek unterstützt die meisten Funktionen moderner Projektdateien, einschließlich Agile‑bezogener Felder, jedoch müssen Sie das passende `SaveFileFormat` verwenden.
 
-**Q: Wie kann ich sicherstellen, dass das erzeugte XML dem MS‑Project‑Schema entspricht?**  
-A: Die Bibliothek validiert die Ausgabe automatisch gegen das offizielle Schema, wenn sie im `Xml`‑Format gespeichert wird.
+### Wie kann ich sicherstellen, dass das erzeugte XML dem MS‑Project‑Schema entspricht?
+Die Bibliothek validiert die Ausgabe automatisch gegen das offizielle Schema, wenn sie im `Xml`‑Format gespeichert wird.
 
 ---
 

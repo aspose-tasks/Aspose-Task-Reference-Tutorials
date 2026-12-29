@@ -137,12 +137,16 @@ System.out.println("Process completed Successfully");
 
 **Q: Can I use Aspose.Tasks with other programming languages?**  
 A: Yes, Aspose.Tasks supports multiple platforms and programming languages, including .NET, C++, Python, and Java.  
+
 **Q: Is there a free trial available for Aspose.Tasks?**  
 A: Yes, you can download a free trial version from [here](https://releases.aspose.com/).  
+
 **Q: How can I get support for Aspose.Tasks?**  
 A: You can get support from the Aspose.Tasks community forum [here](https://forum.aspose.com/c/tasks/15).  
+
 **Q: Can I purchase a temporary license for Aspose.Tasks?**  
 A: Yes, temporary licenses are available for purchase [here](https://purchase.aspose.com/temporary-license/).  
+
 **Q: Where can I find detailed documentation for Aspose.Tasks?**  
 A: You can refer to the documentation [here](https://reference.aspose.com/tasks/java/).
 

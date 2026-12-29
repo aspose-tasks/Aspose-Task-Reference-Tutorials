@@ -178,22 +178,20 @@ A4: Sì, Aspose.Tasks consente di esportare i calendari in vari formati come XML
 ### Q5: Posso personalizzare le ore lavorative per giorni specifici in un calendario?
 A5: Certamente, puoi definire le ore lavorative per giorni individuali usando le eccezioni nel calendario.
 
-## Domande frequenti
+### Q6: Qual è il modo migliore per impostare un calendario a turno di 24 ore?
+A6: Crea un nuovo calendario, cancella le voci `WorkingTime` esistenti e aggiungi un unico intervallo `WorkingTime` dalle 00:00 alle 24:00 per ogni giorno della settimana.
 
-**Q: Qual è il modo migliore per impostare un calendario a turno di 24 ore?**  
-A: Crea un nuovo calendario, cancella le voci `WorkingTime` esistenti e aggiungi un unico intervallo `WorkingTime` dalle 00:00 alle 24:00 per ogni giorno della settimana.
+### Q7: Posso copiare un calendario da un progetto a un altro?
+A7: Sì—esporta il calendario in XML usando `project.Save` e poi importalo in un altro progetto con `new Project(xmlPath)`.
 
-**Q: Posso copiare un calendario da un progetto a un altro?**  
-A: Sì—esporta il calendario in XML usando `project.Save` e poi importalo in un altro progetto con `new Project(xmlPath)`.
+### Q8: Come importare programmaticamente i calendari da Microsoft Project?
+A8: Carica il file MPP con `new Project("source.mpp")`; i calendari diventano disponibili tramite `project.Calendars`.
 
-**Q: Come importare programmaticamente i calendari da Microsoft Project?**  
-A: Carica il file MPP con `new Project("source.mpp")`; i calendari diventano disponibili tramite `project.Calendars`.
+### Q9: Esiste un limite al numero di calendari in un progetto?
+A9: Praticamente no; la collezione può contenere quanti calendari la memoria consente, ma è consigliabile mantenere l'elenco gestibile per le prestazioni.
 
-**Q: Esiste un limite al numero di calendari in un progetto?**  
-A: Praticamente no; la collezione può contenere quanti calendari la memoria consente, ma è consigliabile mantenere l'elenco gestibile per le prestazioni.
-
-**Q: Le modifiche a un calendario aggiornano automaticamente le attività che lo utilizzano?**  
-A: Sì—le attività collegate a un calendario riflettono i tempi di lavoro aggiornati dopo aver salvato il progetto.
+### Q10: Le modifiche a un calendario aggiornano automaticamente le attività che lo utilizzano?
+A10: Sì—le attività collegate a un calendario riflettono i tempi di lavoro aggiornati dopo aver salvato il progetto.
 
 ---
 

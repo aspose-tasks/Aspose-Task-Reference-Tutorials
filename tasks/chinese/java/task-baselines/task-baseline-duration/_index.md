@@ -172,22 +172,20 @@ MS Project 中的任务基准是对任务初始计划进度的快照，包括其
 ### 在哪里可以找到 Aspose.Tasks 的支持？
 您可以在 [Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15) 上获取支持，您可以在那里提问并与其他用户互动。
 
-## 其他常见问题
+### 是否需要为每个任务单独调用 `setBaseline`？
+不需要。调用 `project.setBaseline(BaselineType.Baseline)` 会一次性为项目中的所有任务记录基准。
 
-**Q: 是否需要为每个任务单独调用 `setBaseline`？**  
-A: 不需要。调用 `project.setBaseline(BaselineType.Baseline)` 会一次性为项目中的所有任务记录基准。
+### 如何为特定任务设置临时基准？
+在更新任务进度后使用 `project.setBaseline(BaselineType.Baseline1)`（或 Baseline2‑Baseline10）。
 
-**Q: 如何为特定任务设置临时基准？**  
-A: 在更新任务进度后使用 `project.setBaseline(BaselineType.Baseline1)`（或 Baseline2‑Baseline10）。
+### 能否将基准数据导出为 CSV？
+可以。遍历 `task.getBaselines()` 并使用标准 Java I/O 将所需字段写入 CSV 文件。
 
-**Q: 能否将基准数据导出为 CSV？**  
-A: 可以。遍历 `task.getBaselines()` 并使用标准 Java I/O 将所需字段写入 CSV 文件。
+### 能读取已经包含基准的现有 .mpp 文件吗？
+完全可以。使用 `new Project("myproject.mpp")` 加载文件，然后按上述方式访问每个任务的基准。
 
-**Q: 能读取已经包含基准的现有 .mpp 文件吗？**  
-A: 完全可以。使用 `new Project("myproject.mpp")` 加载文件，然后按上述方式访问每个任务的基准。
-
-**Q: Aspose.Tasks 能处理多项目文件吗？**  
-A: Aspose.Tasks 适用于单项目 .mpp 文件。对于多项目场景，需要通过编程方式合并项目。
+### Aspose.Tasks 能处理多项目文件吗？
+Aspose.Tasks 适用于单项目 .mpp 文件。对于多项目场景，需要通过编程方式合并项目。
 
 ---
 

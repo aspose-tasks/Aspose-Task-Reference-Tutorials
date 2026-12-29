@@ -100,23 +100,26 @@ Att beräkna **kritisk väg ms project** med Aspose.Tasks för Java är ett enke
 ## Vanliga frågor
 ### Q: Kan jag använda Aspose.Tasks för Java med vilken version av MS Project‑filer som helst?
 A: Ja, Aspose.Tasks för Java stöder olika versioner av MS Project‑filer, inklusive .mpp‑filer från MS Project 2003 till MS Project 2019.  
+
 ### Q: Finns det en gratis provversion av Aspose.Tasks för Java?
 A: Ja, du kan ladda ner en gratis provversion från [här](https://releases.aspose.com/).  
+
 ### Q: Var kan jag hitta support för Aspose.Tasks för Java?
 A: Du kan hitta support på [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).  
+
 ### Q: Kan jag köpa en tillfällig licens för Aspose.Tasks för Java?
 A: Ja, du kan köpa en tillfällig licens från [här](https://purchase.aspose.com/temporary-license/).  
+
 ### Q: Hur kan jag köpa Aspose.Tasks för Java?
 A: Du kan köpa Aspose.Tasks för Java från webbplatsen [här](https://purchase.aspose.com/buy).
 
-## Vanliga frågor
-**Q: Påverkar det prestanda att ställa in beräkningsläge automatiskt?**  
+### Q: Påverkar det prestanda att ställa in beräkningsläge automatiskt?
 A: Det triggar omberäkningar efter varje förändring, vilket är idealiskt för små till medelstora projekt. För mycket stora scheman kan du byta till manuellt läge, göra massuppdateringar och sedan beräkna en gång.
 
-**Q: Kan jag exportera den kritiska vägen till en CSV‑fil?**  
+### Q: Kan jag exportera den kritiska vägen till en CSV‑fil?
 A: Ja — iterera över `project.getCriticalPath()` och skriv varje uppgifts egenskaper till en CSV med standard‑Java‑I/O.
 
-**Q: Är det möjligt att markera kritiska uppgifter i den ursprungliga .mpp‑filen?**  
+### Q: Är det möjligt att markera kritiska uppgifter i den ursprungliga .mpp‑filen?
 A: Absolut. Sätt `Tsk.IS_CRITICAL`‑flaggan eller ändra uppgiftsformatering via API‑t och spara sedan projektet.
 
 ---

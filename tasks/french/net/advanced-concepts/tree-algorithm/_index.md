@@ -141,19 +141,21 @@ A4: Pour obtenir de l'aide concernant Aspose.Tasks for .NET, vous pouvez visiter
 
 A5: Oui, vous pouvez obtenir une licence temporaire à des fins de test depuis [here](https://purchase.aspose.com/temporary-license/).
 
-## Frequently Asked Questions
+### Q6: Puis-je utiliser cette approche avec un fichier de projet volumineux existant ?
 
-**Q : Puis-je utiliser cette approche avec un fichier de projet volumineux existant ?**  
-R : Absolument. L'algorithme d'arbre fonctionne sur n'importe quelle instance `Project`, quelle que soit sa taille.
+A6: Absolument. L'algorithme d'arbre fonctionne sur n'importe quelle instance `Project`, quelle que soit sa taille.
 
-**Q : L'algorithme met-il également à jour les valeurs de coût ?**  
-R : L'exemple se concentre sur le travail, mais vous pouvez l'étendre aux coûts en accumulant `Tsk.Cost` de manière similaire.
+### Q7: L'algorithme met-il également à jour les valeurs de coût ?
 
-**Q : Quelles versions de .NET sont prises en charge ?**  
-R : Aspose.Tasks prend en charge .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ et .NET 6+.
+A7: L'exemple se concentre sur le travail, mais vous pouvez l'étendre aux coûts en accumulant `Tsk.Cost` de manière similaire.
 
-**Q : Comment gérer plusieurs ressources par tâche ?**  
-R : Ajoutez chaque ressource avec `project.ResourceAssignments.Add(task, resource)` ; l'accumulateur additionnera automatiquement leur travail.
+### Q8: Quelles versions de .NET sont prises en charge ?
+
+A8: Aspose.Tasks prend en charge .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ et .NET 6+.
+
+### Q9: Comment gérer plusieurs ressources par tâche ?
+
+A9: Ajoutez chaque ressource avec `project.ResourceAssignments.Add(task, resource)` ; l'accumulateur additionnera automatiquement leur travail.
 
 ---
 

@@ -110,22 +110,20 @@ Aspose.Tasks は Java 6 以降のバージョンと互換性があります。
 ### Aspose.Tasks の無料トライアルはありますか？
 はい、購入前に Aspose.Tasks を試すための無料トライアルは [here](https://releases.aspose.com/) で利用可能です。
 
-## Frequently Asked Questions
+### 設定したタスクの期間を後から変更するにはどうすればよいですか？
+`task.get(Tsk.DURATION)` で現在の期間を取得し、`add`、`subtract`、`convert` などで変更した後、`task.set(Tsk.DURATION, newDuration)` で再設定します。
 
-**Q: 設定したタスクの期間を後から変更するにはどうすればよいですか？**  
-A: `task.get(Tsk.DURATION)` で現在の期間を取得し、`add`、`subtract`、`convert` などで変更した後、`task.set(Tsk.DURATION, newDuration)` で再設定します。
+### 分単位で期間を設定できますか？
+はい、`project.getDuration(value, TimeUnitType.Minute)` を使用してください。
 
-**Q: 分単位で期間を設定できますか？**  
-A: はい、`project.getDuration(value, TimeUnitType.Minute)` を使用してください。
+### 期間を変更するとタスクの開始日と終了日も自動的に更新されますか？
+プロジェクトのスケジューリングモードが自動に設定されている場合のみ自動更新されます。手動の場合は `project.calculateCriticalPath()` でスケジュールを再計算する必要があります。
 
-**Q: 期間を変更するとタスクの開始日と終了日も自動的に更新されますか？**  
-A: プロジェクトのスケジューリングモードが自動に設定されている場合のみ自動更新されます。手動の場合は `project.calculateCriticalPath()` でスケジュールを再計算する必要があります。
+### 期間を数値だけで取得することは可能ですか？
+`duration.getTimeSpan()` を呼び出すと、現在の時間単位で数値が取得できます。
 
-**Q: 期間を数値だけで取得することは可能ですか？**  
-A: `duration.getTimeSpan()` を呼び出すと、現在の時間単位で数値が取得できます。
-
-**Q: 現在の期間より大きく減算した場合はどうなりますか？**  
-A: API は `ArgumentOutOfRangeException` をスローします。結果の期間が正の値になるよう必ず検証してください。
+### 現在の期間より大きく減算した場合はどうなりますか？
+API は `ArgumentOutOfRangeException` をスローします。結果の期間が正の値になるよう必ず検証してください。
 
 ---
 

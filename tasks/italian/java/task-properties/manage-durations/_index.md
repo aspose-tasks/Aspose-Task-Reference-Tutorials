@@ -113,22 +113,20 @@ Puoi ottenere una licenza temporanea [qui](https://purchase.aspose.com/temporary
 ### È disponibile una prova gratuita per Aspose.Tasks?
 Sì, puoi accedere alla prova gratuita [qui](https://releases.aspose.com/) per esplorare Aspose.Tasks prima di acquistare.
 
-## Domande frequenti
+### Come modifico la durata di un'attività dopo averla impostata?
+Recupera la durata corrente con `task.get(Tsk.DURATION)`, modificala (ad es., `add`, `subtract` o `convert`), e poi impostala nuovamente usando `task.set(Tsk.DURATION, newDuration)`.
 
-**Q: Come modifico la durata di un'attività dopo averla impostata?**  
-A: Recupera la durata corrente con `task.get(Tsk.DURATION)`, modificala (ad es., `add`, `subtract` o `convert`), e poi impostala nuovamente usando `task.set(Tsk.DURATION, newDuration)`.
+### Posso impostare una durata in minuti?
+Sì, usa `TimeUnitType.Minute` quando chiami `project.getDuration(value, TimeUnitType.Minute)`.
 
-**Q: Posso impostare una durata in minuti?**  
-A: Sì, usa `TimeUnitType.Minute` quando chiami `project.getDuration(value, TimeUnitType.Minute)`.
+### La modifica della durata aggiorna automaticamente le date di inizio e fine dell'attività?
+Solo se la modalità di pianificazione del progetto è impostata su automatico. Altrimenti, potresti dover ricalcolare il calendario con `project.calculateCriticalPath()`.
 
-**Q: La modifica della durata aggiorna automaticamente le date di inizio e fine dell'attività?**  
-A: Solo se la modalità di pianificazione del progetto è impostata su automatico. Altrimenti, potresti dover ricalcolare il calendario con `project.calculateCriticalPath()`.
+### È possibile recuperare la durata come numero grezzo?
+Chiama `duration.getTimeSpan()` per ottenere il valore numerico nell'unità di tempo corrente.
 
-**Q: È possibile recuperare la durata come numero grezzo?**  
-A: Chiama `duration.getTimeSpan()` per ottenere il valore numerico nell'unità di tempo corrente.
-
-**Q: Cosa succede se sottraggo più della durata corrente?**  
-A: L'API lancerà un `ArgumentOutOfRangeException`. Convalida sempre che la durata risultante rimanga positiva.
+### Cosa succede se sottraggo più della durata corrente?
+L'API lancerà un `ArgumentOutOfRangeException`. Convalida sempre che la durata risultante rimanga positiva.
 
 ---
 

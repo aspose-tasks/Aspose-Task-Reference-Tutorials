@@ -171,8 +171,6 @@ A: はい、完全機能のトライアルは [download a free trial of Aspose.T
 **Q: Aspose.Tasks のサポートやヘルプはどこで得られますか？**  
 A: 公式の Aspose.Tasks フォーラムが最適なサポート先です。フォーラムは [here](https://forum.aspose.com/c/tasks/15) でご覧ください。
 
-## 追加 FAQ（AI 最適化）
-
 **Q: Java でプログラム的に通貨記号だけを抽出するには？**  
 A: `project.get(Prj.CURRENCY_SYMBOL)` を呼び出し、結果を `String` にキャストします。これにより、プロジェクトファイルで使用されている正確な記号が取得できます。
 

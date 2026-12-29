@@ -101,22 +101,20 @@ A：是的，臨時授權可於 [here](https://purchase.aspose.com/temporary-lic
 ### Q：在哪裡可以找到 Aspose.Tasks for Java 的詳細文件？
 A：您可參考文件 [here](https://reference.aspose.com/tasks/java/) 取得完整指南與 API 參考。
 
-## 其他常見問題
+### Q: 如何確保儲存的檔案相容於較舊版本的 Microsoft Project？
+A: 使用 `SaveFileFormat.Xml` 儲存專案；XML 在各版本的 Project 中廣泛支援。
 
-**Q：如何確保儲存的檔案相容於較舊版本的 Microsoft Project？**  
-A：使用 `SaveFileFormat.Xml` 儲存專案；XML 在各版本的 Project 中廣泛支援。
+### Q: 我可以只重新排程部分任務而非整個專案嗎？
+A: 可以，您可以遍歷特定任務，並在計算新開始日期後呼叫 `task.setStart(date)`。
 
-**Q：我可以只重新排程部分任務而非整個專案嗎？**  
-A：可以，您可以遍歷特定任務，並在計算新開始日期後呼叫 `task.setStart(date)`。
+### Q: 重新排程未完成工作時，資源分配會發生什麼變化？
+A: 資源指派會自動調整以符合新的任務開始日期，保持分配邏輯。
 
-**Q：重新排程未完成工作時，資源分配會發生什麼變化？**  
-A：資源指派會自動調整以符合新的任務開始日期，保持分配邏輯。
+### Q: 是否能以程式方式撤銷重新排程操作？
+A: 您可以重新載入原始專案檔（或備份）以還原變更。
 
-**Q：是否能以程式方式撤銷重新排程操作？**  
-A：您可以重新載入原始專案檔（或備份）以還原變更。
-
-**Q：Aspose.Tasks 是否支援儲存為其他格式，例如 .mpp？**  
-A：當然。使用 `SaveFileFormat.MPP` 可儲存為原生 Microsoft Project 格式。
+### Q: Aspose.Tasks 是否支援儲存為其他格式，例如 .mpp？
+A: 當然。使用 `SaveFileFormat.MPP` 可儲存為原生 Microsoft Project 格式。
 
 ---
 

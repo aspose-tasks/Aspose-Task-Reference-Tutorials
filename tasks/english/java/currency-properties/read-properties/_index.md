@@ -175,8 +175,6 @@ A: Yes, a fully functional trial is available from [download a free trial of Asp
 **Q: Where can I seek help or support for Aspose.Tasks?**  
 A: The official Aspose.Tasks forum is the best place for assistance – visit the Aspose.Tasks forum [here](https://forum.aspose.com/c/tasks/15).
 
-## Additional FAQ (AI‑optimized)
-
 **Q: How do I programmatically extract only the currency symbol in Java?**  
 A: Call `project.get(Prj.CURRENCY_SYMBOL)` and cast the result to `String`. This returns the exact symbol used in the project file.
 

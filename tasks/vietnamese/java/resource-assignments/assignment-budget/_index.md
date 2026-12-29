@@ -145,23 +145,26 @@ Trong tutorial này, chúng tôi đã trình bày cách **manage assignment budg
 ## Câu hỏi thường gặp
 ### Q: Aspose.Tasks cho Java có tương thích với tất cả các phiên bản tệp Microsoft Project không?
 A: Có, Aspose.Tasks cho Java hỗ trợ các phiên bản khác nhau của tệp Microsoft Project, bao gồm các định dạng MPP, MPT và XML.  
+
 ### Q: Tôi có thể sửa đổi ngân sách giao nhiệm vụ bằng cách lập trình sử dụng Aspose.Tasks cho Java không?
 A: Chắc chắn! Aspose.Tasks cung cấp một API mạnh mẽ cho phép bạn thao tác ngân sách giao nhiệm vụ theo nhu cầu trong ứng dụng Java của mình.  
+
 ### Q: Aspose.Tasks cho Java có cung cấp tài liệu và hỗ trợ không?
 A: Có, bạn có thể tham khảo [documentation](https://reference.aspose.com/tasks/java/) để có hướng dẫn toàn diện và tìm kiếm hỗ trợ từ cộng đồng Aspose.Tasks tại [here](https://forum.aspose.com/c/tasks/15).  
+
 ### Q: Tôi có thể dùng thử Aspose.Tasks cho Java trước khi mua không?
 A: Có, bạn có thể khám phá các tính năng của Aspose.Tasks cho Java với bản dùng thử miễn phí có sẵn [here](https://releases.aspose.com/).  
+
 ### Q: Tôi có thể mua giấy phép cho Aspose.Tasks cho Java ở đâu?
 A: Bạn có thể mua giấy phép cho Aspose.Tasks cho Java từ trang mua hàng [here](https://purchase.aspose.com/buy).
 
-## Câu hỏi thường gặp
-**Q: Làm thế nào để đọc dữ liệu tệp dự án java mà không dùng Aspose?**  
+### Q: Làm thế nào để đọc dữ liệu tệp dự án java mà không dùng Aspose?
 A: Bạn có thể phân tích định dạng XML thủ công, nhưng Aspose.Tasks cung cấp một giải pháp đáng tin cậy hơn và đầy đủ tính năng hơn.
 
-**Q: Có thể cập nhật giá trị ngân sách và lưu lại vào tệp MPP không?**  
+### Q: Có thể cập nhật giá trị ngân sách và lưu lại vào tệp MPP không?
 A: Có—sử dụng `ra.set(Asn.BUDGET_COST, newValue)` và sau đó gọi `prj.save("updated.mpp")`.
 
-**Q: Aspose.Tasks có hỗ trợ ngân sách đa tiền tệ không?**  
+### Q: Aspose.Tasks có hỗ trợ ngân sách đa tiền tệ không?
 A: Giá trị ngân sách được lưu dưới dạng số; bạn có thể áp dụng chuyển đổi tiền tệ trong mã của mình trước khi hiển thị chúng.
 
 ---

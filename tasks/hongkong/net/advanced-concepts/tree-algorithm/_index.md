@@ -117,39 +117,41 @@ summary.Set(Tsk.RemainingWork, project.GetWork(summaryWork));
 
 ## 常見問答
 
-### Q1：什麼是 Aspose.Tasks for .NET？
+### Q1: 什麼是 Aspose.Tasks for .NET？
 
-A1：Aspose.Tasks for .NET 是一套強大的 API，讓開發者能以 C# 程式方式操作 Microsoft Project 檔案。
+A1: Aspose.Tasks for .NET 是一套強大的 API，讓開發者能以 C# 程式方式操作 Microsoft Project 檔案。
 
-### Q2：我可以下載 Aspose.Tasks for .NET 的免費試用版嗎？
+### Q2: 我可以下載 Aspose.Tasks for .NET 的免費試用版嗎？
 
-A2：可以，您可從 [here](https://releases.aspose.com/) 下載 Aspose.Tasks for .NET 的免費試用版。
+A2: 可以，您可從 [here](https://releases.aspose.com/) 下載 Aspose.Tasks for .NET 的免費試用版。
 
-### Q3：在哪裡可以找到 Aspose.Tasks for .NET 的文件？
+### Q3: 在哪裡可以找到 Aspose.Tasks for .NET 的文件？
 
-A3：您可在 [here](https://reference.aspose.com/tasks/net/) 找到 Aspose.Tasks for .NET 的文件。
+A3: 您可在 [here](https://reference.aspose.com/tasks/net/) 找到 Aspose.Tasks for .NET 的文件。
 
-### Q4：如何取得 Aspose.Tasks for .NET 的支援？
+### Q4: 如何取得 Aspose.Tasks for .NET 的支援？
 
-A4：若需 Aspose.Tasks for .NET 的支援，可前往 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15)。
+A4: 若需 Aspose.Tasks for .NET 的支援，可前往 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15)。
 
-### Q5：是否提供測試用的臨時授權？
+### Q5: 是否提供測試用的臨時授權？
 
-A5：可以，您可從 [here](https://purchase.aspose.com/temporary-license/) 取得測試用的臨時授權。
+A5: 可以，您可從 [here](https://purchase.aspose.com/temporary-license/) 取得測試用的臨時授權。
 
-## 常見問題
+### Q6: 我可以將此方法套用於現有的大型專案檔嗎？
 
-**Q：我可以將此方法套用於現有的大型專案檔嗎？**  
-A：當然可以。樹狀演算法適用於任何 `Project` 實例，無論大小。
+A6: 當然可以。樹狀演算法適用於任何 `Project` 實例，無論大小。
 
-**Q：此演算法也會更新成本值嗎？**  
-A：範例僅聚焦於工作量，但您可透過累加 `Tsk.Cost` 以類似方式擴充至成本。
+### Q7: 此演算法也會更新成本值嗎？
 
-**Q：支援哪些 .NET 版本？**  
-A：Aspose.Tasks 支援 .NET Framework 4.5 以上、.NET Core 3.1 以上、.NET 5 以上，以及 .NET 6 以上。
+A7: 範例僅聚焦於工作量，但您可透過累加 `Tsk.Cost` 以類似方式擴充至成本。
 
-**Q：如何處理每個工作有多個資源的情況？**  
-A：使用 `project.ResourceAssignments.Add(task, resource)` 為每個資源新增；累加器會自動將它們的工作量相加。
+### Q8: 支援哪些 .NET 版本？
+
+A8: Aspose.Tasks 支援 .NET Framework 4.5 以上、.NET Core 3.1 以上、.NET 5 以上，以及 .NET 6 以上。
+
+### Q9: 如何處理每個工作有多個資源的情況？
+
+A9: 使用 `project.ResourceAssignments.Add(task, resource)` 為每個資源新增；累加器會自動將它們的工作量相加。
 
 ---
 

@@ -100,23 +100,26 @@ Calcolare il **critical path ms project** con Aspose.Tasks per Java è un modo s
 ## FAQ
 ### Q: Posso usare Aspose.Tasks per Java con qualsiasi versione di file MS Project?
 A: Sì, Aspose.Tasks per Java supporta varie versioni di file MS Project, inclusi i file .mpp da MS Project 2003 a MS Project 2019.  
+
 ### Q: È disponibile una versione di prova gratuita per Aspose.Tasks per Java?
 A: Sì, puoi scaricare una versione di prova gratuita da [qui](https://releases.aspose.com/).  
+
 ### Q: Dove posso trovare supporto per Aspose.Tasks per Java?
 A: Puoi trovare supporto sul [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).  
+
 ### Q: Posso acquistare una licenza temporanea per Aspose.Tasks per Java?
 A: Sì, puoi acquistare una licenza temporanea da [qui](https://purchase.aspose.com/temporary-license/).  
+
 ### Q: Come posso acquistare Aspose.Tasks per Java?
 A: Puoi acquistare Aspose.Tasks per Java dal sito web [qui](https://purchase.aspose.com/buy).
 
-## Domande frequenti
-**Q: L'impostazione della modalità di calcolo su automatico influisce sulle prestazioni?**  
+### Q: L'impostazione della modalità di calcolo su automatico influisce sulle prestazioni?
 A: Attiva ricalcoli dopo ogni modifica, il che è ideale per progetti piccoli‑medi. Per schedule molto grandi, puoi passare alla modalità manuale, eseguire aggiornamenti in blocco, quindi ricalcolare una volta.
 
-**Q: Posso esportare il percorso critico in un file CSV?**  
+### Q: Posso esportare il percorso critico in un file CSV?
 A: Sì—itera su `project.getCriticalPath()` e scrivi le proprietà di ogni attività in un CSV usando le normali I/O Java.
 
-**Q: È possibile evidenziare le attività critiche nel file .mpp originale?**  
+### Q: È possibile evidenziare le attività critiche nel file .mpp originale?
 A: Assolutamente. Imposta il flag `Tsk.IS_CRITICAL` o modifica la formattazione dell’attività tramite l'API e poi salva il progetto.
 
 ---

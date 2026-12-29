@@ -125,22 +125,25 @@ R4: ¡Absolutamente! Aspose.Tasks brinda amplias capacidades para personalizar l
 
 R5: Puedes encontrar más ayuda y soporte, así como interactuar con la comunidad, en el [foro de Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 
-## Preguntas frecuentes adicionales
+### Q6: ¿Cómo puedo reducir el uso de memoria al guardar una imagen del proyecto?
 
-**P: ¿Cómo puedo reducir el uso de memoria al guardar una imagen del proyecto?**  
-R: Disminuye la resolución de la imagen, limita el rango de la escala de tiempo o guarda el diagrama en varios segmentos más pequeños.
+R6: Disminuye la resolución de la imagen, limita el rango de la escala de tiempo o guarda el diagrama en varios segmentos más pequeños.
 
-**P: ¿Es posible transmitir la imagen directamente a una respuesta web?**  
-R: Sí, puedes usar `project.Save(stream, options)` y escribir el stream en la respuesta HTTP.
+### Q7: ¿Es posible transmitir la imagen directamente a una respuesta web?
 
-**P: ¿Aspose.Tasks admite .NET Core y .NET 5/6?**  
-R: La biblioteca es totalmente compatible con .NET Core, .NET 5 y .NET 6.
+R7: Sí, puedes usar `project.Save(stream, options)` y escribir el stream en la respuesta HTTP.
 
-**P: ¿Qué debo hacer si sigo recibiendo un error de falta de memoria después de optimizar?**  
-R: Considera procesar el proyecto en una máquina con más RAM o delegar el renderizado a un servicio en segundo plano.
+### Q8: ¿Aspose.Tasks admite .NET Core y .NET 5/6?
 
-**P: ¿Puedo exportar el diagrama de Gantt a formatos diferentes de PNG?**  
-R: Sí, `ImageSaveOptions` admite JPEG, BMP y TIFF además de PNG.
+R8: La biblioteca es totalmente compatible con .NET Core, .NET 5 y .NET 6.
+
+### Q9: ¿Qué debo hacer si sigo recibiendo un error de falta de memoria después de optimizar?
+
+R9: Considera procesar el proyecto en una máquina con más RAM o delegar el renderizado a un servicio en segundo plano.
+
+### Q10: ¿Puedo exportar el diagrama de Gantt a formatos diferentes de PNG?
+
+R10: Sí, `ImageSaveOptions` admite JPEG, BMP y TIFF además de PNG.
 
 ---
 

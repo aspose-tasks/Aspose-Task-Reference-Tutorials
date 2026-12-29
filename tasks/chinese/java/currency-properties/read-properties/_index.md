@@ -169,7 +169,6 @@ A: 是的，可从 [download a free trial of Aspose.Tasks](https://releases.aspo
 **Q: 我可以在哪里寻求 Aspose.Tasks 的帮助或支持？**  
 A: 官方 Aspose.Tasks 论坛是最佳支持渠道——访问 Aspose.Tasks 论坛 [here](https://forum.aspose.com/c/tasks/15)。
 
-## 附加常见问题（AI 优化）
 **Q: 如何在 Java 中以编程方式仅提取货币符号？**  
 A: 调用 `project.get(Prj.CURRENCY_SYMBOL)` 并将结果强制转换为 `String`。这将返回项目文件中使用的确切符号。
 

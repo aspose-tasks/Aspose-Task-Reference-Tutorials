@@ -140,22 +140,25 @@ A4: You can seek assistance and participate in discussions on the [Aspose.Tasks 
 
 A5: You can purchase a license for Aspose.Tasks from the website [here](https://purchase.aspose.com/buy)
 
-## Frequently Asked Questions
+### Q6: Can I use this code in a .NET Core application?
 
-**Q: Can I use this code in a .NET Core application?**  
-A: Absolutely. Aspose.Tasks for .NET fully supports .NET Core 3.1 and later versions.
+A6: Absolutely. Aspose.Tasks for .NET fully supports .NET Core 3.1 and later versions.
 
-**Q: How do I change the recurrence to “last weekday of the month”?**  
-A: Use `ByMonthDayRepetition` with `DayPosition = -1` (negative values count from the end of the month) and set `WeekDay` accordingly.
+### Q7: How do I change the recurrence to “last weekday of the month”?
 
-**Q: What happens if the recurrence range exceeds the project’s calendar?**  
-A: The API respects the project calendar; occurrences falling on non‑working days are either skipped or moved based on the calendar’s settings.
+A7: Use `ByMonthDayRepetition` with `DayPosition = -1` (negative values count from the end of the month) and set `WeekDay` accordingly.
 
-**Q: Is it possible to delete a specific occurrence of a recurring task?**  
-A: Yes. After adding the recurring task, you can retrieve individual occurrences via `Task.GetOccurrences()` and delete the ones you don’t need.
+### Q8: What happens if the recurrence range exceeds the project’s calendar?
 
-**Q: Does Aspose.Tasks handle timezone differences automatically?**  
-A: The library stores dates in UTC; you can convert to local time using standard .NET `DateTime` methods if needed.
+A8: The API respects the project calendar; occurrences falling on non‑working days are either skipped or moved based on the calendar’s settings.
+
+### Q9: Is it possible to delete a specific occurrence of a recurring task?
+
+A9: Yes. After adding the recurring task, you can retrieve individual occurrences via `Task.GetOccurrences()` and delete the ones you don’t need.
+
+### Q10: Does Aspose.Tasks handle timezone differences automatically?
+
+A10: The library stores dates in UTC; you can convert to local time using standard .NET `DateTime` methods if needed.
 
 ---
 

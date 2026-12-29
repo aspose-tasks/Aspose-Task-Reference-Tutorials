@@ -153,19 +153,21 @@ A4: While Aspose.Tasks provides default bar styles, developers can also create c
 
 A5: Yes, you can retrieve and modify existing bar styles programmatically using Aspose.Tasks for .NET API.
 
-## Frequently Asked Questions
+### Q6: How do I change the bar color for regular tasks instead of milestones?
 
-**Q: How do I change the bar color for regular tasks instead of milestones?**  
-A: Set `style.ItemType = BarItemType.Task;` and assign `style.BarColor` to the desired `Color`.
+A6: Set `style.ItemType = BarItemType.Task;` and assign `style.BarColor` to the desired `Color`.
 
-**Q: Can I use this approach to style bars when exporting to HTML?**  
-A: Yes. Use `HtmlSaveOptions` and populate its `BarStyles` collection the same way.
+### Q7: Can I use this approach to style bars when exporting to HTML?
 
-**Q: Is there a limit to the number of bar styles I can define?**  
-A: Practically no; you can add as many as needed, but keep performance in mind for very large collections.
+A7: Yes. Use `HtmlSaveOptions` and populate its `BarStyles` collection the same way.
 
-**Q: Do I need to call `project.Calculate()` after changing styles?**  
-A: No, styles are applied during the save operation; recalculation is only required for schedule changes.
+### Q8: Is there a limit to the number of bar styles I can define?
+
+A8: Practically no; you can add as many as needed, but keep performance in mind for very large collections.
+
+### Q9: Do I need to call `project.Calculate()` after changing styles?
+
+A9: No, styles are applied during the save operation; recalculation is only required for schedule changes.
 
 ---
 

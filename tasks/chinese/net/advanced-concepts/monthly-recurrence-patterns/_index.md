@@ -139,22 +139,25 @@ A4: 您可以在 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 上�
 
 A5: 您可以在网站 [here](https://purchase.aspose.com/buy) 购买 Aspose.Tasks 的许可证。
 
-## 常见问题
+### Q6: 我可以在 .NET Core 应用程序中使用此代码吗？
 
-**Q: 我可以在 .NET Core 应用程序中使用此代码吗？**  
-A: 当然可以。Aspose.Tasks for .NET 完全支持 .NET Core 3.1 及更高版本。
+A6: 当然可以。Aspose.Tasks for .NET 完全支持 .NET Core 3.1 及更高版本。
 
-**Q: 如何将重复改为“本月最后一个工作日”？**  
-A: 使用 `ByMonthDayRepetition` 并将 `DayPosition = -1`（负值表示从月份末计数），并相应设置 `WeekDay`。
+### Q7: 如何将重复改为“本月最后一个工作日”？
 
-**Q: 如果重复范围超出项目日历会怎样？**  
-A: API 会遵循项目日历；落在非工作日的出现要么被跳过，要么根据日历设置进行移动。
+A7: 使用 `ByMonthDayRepetition` 并将 `DayPosition = -1`（负值表示从月份末计数），并相应设置 `WeekDay`。
 
-**Q: 能否删除循环任务的特定出现吗？**  
-A: 可以。添加循环任务后，您可以通过 `Task.GetOccurrences()` 获取各个出现并删除不需要的。
+### Q8: 如果重复范围超出项目日历会怎样？
 
-**Q: Aspose.Tasks 是否会自动处理时区差异？**  
-A: 该库以 UTC 存储日期；如有需要，您可以使用标准 .NET `DateTime` 方法转换为本地时间。
+A8: API 会遵循项目日历；落在非工作日的出现要么被跳过，要么根据日历设置进行移动。
+
+### Q9: 能否删除循环任务的特定出现吗？
+
+A9: 可以。添加循环任务后，您可以通过 `Task.GetOccurrences()` 获取各个出现并删除不需要的。
+
+### Q10: Aspose.Tasks 是否会自动处理时区差异？
+
+A10: 该库以 UTC 存储日期；如有需要，您可以使用标准 .NET `DateTime` 方法转换为本地时间。
 
 ---
 

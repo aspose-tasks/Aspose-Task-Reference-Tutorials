@@ -138,19 +138,21 @@ A4: Aspose.Tasks for .NET ile ilgili destek için [Aspose.Tasks forumunu](https:
 
 A5: Evet, test amaçlı geçici bir lisansı [buradan](https://purchase.aspose.com/temporary-license/) temin edebilirsiniz.
 
-## Sık Sorulan Sorular
+### S6: Bu yaklaşımı mevcut büyük bir proje dosyasıyla kullanabilir miyim?
 
-**S: Bu yaklaşımı mevcut büyük bir proje dosyasıyla kullanabilir miyim?**  
-A: Kesinlikle. Ağaç Algoritması, boyutu ne olursa olsun herhangi bir `Project` örneği üzerinde çalışır.
+A6: Kesinlikle. Ağaç Algoritması, boyutu ne olursa olsun herhangi bir `Project` örneği üzerinde çalışır.
 
-**S: Algoritma aynı zamanda maliyet değerlerini de güncelliyor mu?**  
-A: Örnek iş üzerine odaklanmıştır, ancak benzer bir şekilde `Tsk.Cost` biriktirerek maliyete de genişletebilirsiniz.
+### S7: Algoritma aynı zamanda maliyet değerlerini de güncelliyor mu?
 
-**S: Hangi .NET sürümleri destekleniyor?**  
-A: Aspose.Tasks .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ ve .NET 6+ sürümlerini destekler.
+A7: Örnek iş üzerine odaklanmıştır, ancak benzer bir şekilde `Tsk.Cost` biriktirerek maliyete de genişletebilirsiniz.
 
-**S: Bir görev için birden fazla kaynağı nasıl yönetirim?**  
-A: Her kaynağı `project.ResourceAssignments.Add(task, resource)` ile ekleyin; biriktirici otomatik olarak işlerini toplayacaktır.
+### S8: Hangi .NET sürümleri destekleniyor?
+
+A8: Aspose.Tasks .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ ve .NET 6+ sürümlerini destekler.
+
+### S9: Bir görev için birden fazla kaynağı nasıl yönetirim?
+
+A9: Her kaynağı `project.ResourceAssignments.Add(task, resource)` ile ekleyin; biriktirici otomatik olarak işlerini toplayacaktır.
 
 **Son Güncelleme:** 2026-03-19  
 **Test Edilen:** Aspose.Tasks 24.11 for .NET  

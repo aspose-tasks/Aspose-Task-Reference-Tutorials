@@ -183,21 +183,20 @@ V: Igen, az Aspose.Tasks for Java támogatja az XML, CSV, Primavera és több mi
 ### K: Hol találok további támogatást az Aspose.Tasks for Java‑hoz?
 V: Látogasd meg az Aspose.Tasks fórumot a Java‑specifikus támogatás és közösségi segítségért: [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
 
-## Gyakran feltett kérdések
-**Q: Szükségem van a Microsoft Project telepítésére a generált MPP fájl megnyitásához?**  
-A: Nem, a fájl bármely Microsoft Project verzióval vagy kompatibilis megjelenítővel megnyitható, mivel az Aspose.Tasks szabvány‑megfelelő MPP fájlt hoz létre.
+### K: Szükségem van a Microsoft Project telepítésére a generált MPP fájl megnyitásához?
+V: Nem, a fájl bármely Microsoft Project verzióval vagy kompatibilis megjelenítővel megnyitható, mivel az Aspose.Tasks szabvány‑megfelelő MPP fájlt hoz létre.
 
-**Q: Hozzáadhatok feladatokat vagy erőforrásokat a mentés előtt?**  
-A: Igen, manipulálhatod a `Project` objektumot – feladatok, erőforrások, naptárak hozzáadásával – mielőtt meghívnád a `save` metódust.
+### K: Hozzáadhatok feladatokat vagy erőforrásokat a mentés előtt?
+V: Igen, manipulálhatod a `Project` objektumot – feladatok, erőforrások, naptárak hozzáadásával – mielőtt meghívnád a `save` metódust.
 
-**Q: Kompatibilis a generált MPP fájl a régebbi Project verziókkal?**  
-A: Az Aspose.Tasks olyan fájlokat hoz létre, amelyek kompatibilisek a Microsoft Project 2007‑tel és újabb verziókkal, ezáltal széles körű kompatibilitást biztosítanak a legtöbb vállalati környezetben.
+### K: Kompatibilis a generált MPP fájl a régebbi Project verziókkal?
+V: Az Aspose.Tasks olyan fájlokat hoz létre, amelyek kompatibilisek a Microsoft Project 2007‑tel és újabb verziókkal, ezáltal széles körű kompatibilitást biztosítanak a legtöbb vállalati környezetben.
 
-**Q: Hogyan állíthatok be egy egyéni projekt kezdő dátumot?**  
-A: Használd a `project.setStartDate(java.util.Date)` metódust a `save` meghívása előtt, hogy a kívánt alapvonal dátumot beágyazd.
+### K: Hogyan állíthatok be egy egyéni projekt kezdő dátumot?
+V: Használd a `project.setStartDate(java.util.Date)` metódust a `save` meghívása előtt, hogy a kívánt alapvonal dátumot beágyazd.
 
-**Q: Milyen licencelési lehetőségek állnak rendelkezésre?**  
-A: Az Aspose fejlesztői, helyi és OEM licenceket kínál; a részletes árképzésért és funkciótáblázatokért tekintsd meg az Aspose weboldalát.
+### K: Milyen licencelési lehetőségek állnak rendelkezésre?
+V: Az Aspose fejlesztői, helyi és OEM licenceket kínál; a részletes árképzésért és funkciótáblázatokért tekintsd meg az Aspose weboldalát.
 
 ## Összegzés
 Az alábbi lépések követésével most már tudod, **hogyan exportáljunk mpp** fájlokat, és hogyan hozzunk létre programozottan egy üres projektmenetrendet MPP formátumban az Aspose.Tasks for Java segítségével. Ez a képesség lehetővé teszi a projektterv generálásának automatizálását, az ütemezési adatok integrálását egyedi alkalmazásokba, és a manuális adatbevitel kiküszöbölését a Microsoft Projectben.

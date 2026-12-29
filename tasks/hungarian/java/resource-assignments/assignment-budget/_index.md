@@ -145,23 +145,26 @@ Ebben a tutorialban bemutattuk, hogyan **manage assignment budget java**-t való
 ## GYIK
 ### Q: Az Aspose.Tasks for Java kompatibilis-e a Microsoft Project fájlok minden verziójával?
 A: Igen, az Aspose.Tasks for Java támogatja a különböző Microsoft Project fájl verziókat, beleértve az MPP, MPT és XML formátumokat.  
+
 ### Q: Módosíthatom programozottan a hozzárendelési költségvetéseket az Aspose.Tasks for Java segítségével?
 A: Természetesen! Az Aspose.Tasks robusztus API-t biztosít, amely lehetővé teszi a hozzárendelési költségvetések manipulálását a Java alkalmazásokban.  
+
 ### Q: Az Aspose.Tasks for Java dokumentációt és támogatást kínál?
 A: Igen, a [dokumentációban](https://reference.aspose.com/tasks/java/) részletes útmutatókat találsz, és a Aspose.Tasks közösségi fórumon [itt](https://forum.aspose.com/c/tasks/15) kérhetsz segítséget.  
+
 ### Q: Kipróbálhatom az Aspose.Tasks for Java-t vásárlás előtt?
 A: Igen, a funkciókat egy ingyenes próba változatban [itt](https://releases.aspose.com/) tekintheted meg.  
+
 ### Q: Hol vásárolhatok licencet az Aspose.Tasks for Java-hoz?
 A: Licencet az [vásárlási oldalon](https://purchase.aspose.com/buy) szerezhetsz be.
 
-## Gyakran Ismételt Kérdések
-**Q: Hogyan olvashatom be a projektfájl Java adatokat Aspose nélkül?**  
+### Q: Hogyan olvashatom be a projektfájl Java adatokat Aspose nélkül?
 A: Manuálisan is feldolgozhatod az XML formátumot, de az Aspose.Tasks sokkal megbízhatóbb és funkciógazdagabb megoldást kínál.
 
-**Q: Lehetséges a költségvetési értékek frissítése és a visszamentés MPP fájlba?**  
+### Q: Lehetséges a költségvetési értékek frissítése és a visszamentés MPP fájlba?
 A: Igen—használd a `ra.set(Asn.BUDGET_COST, newValue)`-t, majd hívd a `prj.save("updated.mpp")`-t.
 
-**Q: Támogatja az Aspose.Tasks a többvaluta‑költésvetéseket?**  
+### Q: Támogatja az Aspose.Tasks a többvaluta‑költésvetéseket?
 A: A költségvetési értékek numerikus összegekként vannak tárolva; a kódodban alkalmazhatsz valuta‑konverziót a megjelenítés előtt.
 
 ---

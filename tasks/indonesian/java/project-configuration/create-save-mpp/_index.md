@@ -185,21 +185,19 @@ A: Ya, Aspose.Tasks untuk Java mendukung XML, CSV, Primavera, dan lebih dari 20 
 ### Q: Di mana saya dapat menemukan dukungan tambahan untuk Aspose.Tasks untuk Java?
 A: Anda dapat mengunjungi forum Aspose.Tasks untuk dukungan khusus Java dan bantuan komunitas: [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).  
 
-## Pertanyaan yang sering diajukan
-
-**Q: Apakah saya perlu menginstal Microsoft Project untuk membuka file MPP yang dihasilkan?**  
+### Q: Apakah saya perlu menginstal Microsoft Project untuk membuka file MPP yang dihasilkan?
 A: Tidak, file tersebut dapat dibuka dengan versi Microsoft Project apa pun atau penampil yang kompatibel, karena Aspose.Tasks menghasilkan file MPP yang sesuai standar.
 
-**Q: Bisakah saya menambahkan tugas atau sumber daya sebelum menyimpan?**  
+### Q: Bisakah saya menambahkan tugas atau sumber daya sebelum menyimpan?
 A: Ya, Anda dapat memanipulasi objek `Project`—menambahkan tugas, sumber daya, kalender—sebelum memanggil `save`.
 
-**Q: Apakah file MPP yang dihasilkan kompatibel dengan versi Project yang lebih lama?**  
+### Q: Apakah file MPP yang dihasilkan kompatibel dengan versi Project yang lebih lama?
 A: Aspose.Tasks membuat file yang kompatibel dengan Microsoft Project 2007 dan yang lebih baru, memastikan kompatibilitas luas di sebagian besar lingkungan perusahaan.
 
-**Q: Bagaimana cara mengatur tanggal mulai proyek khusus?**  
+### Q: Bagaimana cara mengatur tanggal mulai proyek khusus?
 A: Gunakan `project.setStartDate(java.util.Date)` sebelum memanggil `save` untuk menyematkan tanggal dasar yang diinginkan.
 
-**Q: Opsi lisensi apa yang tersedia?**  
+### Q: Opsi lisensi apa yang tersedia?
 A: Aspose menawarkan lisensi developer, situs, dan OEM; lihat situs web Aspose untuk detail harga dan matriks fitur.
 
 ## Kesimpulan

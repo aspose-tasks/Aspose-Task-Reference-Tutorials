@@ -143,23 +143,26 @@ System.out.println(ra.get(Asn.BUDGET_WORK).toString());
 ## FAQ
 ### Q: Aspose.Tasks for Java는 모든 버전의 Microsoft Project 파일과 호환되나요?
 A: 예, Aspose.Tasks for Java는 MPP, MPT, XML 형식을 포함한 다양한 Microsoft Project 파일 버전을 지원합니다.  
+
 ### Q: Aspose.Tasks for Java를 사용하여 할당 예산을 프로그래밍 방식으로 수정할 수 있나요?
 A: 물론입니다! Aspose.Tasks는 Java 애플리케이션 내에서 할당 예산을 필요에 따라 조작할 수 있는 강력한 API를 제공합니다.  
+
 ### Q: Aspose.Tasks for Java는 문서와 지원을 제공하나요?
 A: 예, 포괄적인 가이드를 포함한 [문서](https://reference.aspose.com/tasks/java/)를 참고할 수 있으며, Aspose.Tasks 커뮤니티 포럼은 [여기](https://forum.aspose.com/c/tasks/15)에서 확인할 수 있습니다.  
+
 ### Q: 구매 전에 Aspose.Tasks for Java를 체험해볼 수 있나요?
 A: 예, 무료 체험판은 [여기](https://releases.aspose.com/)에서 이용할 수 있습니다.  
+
 ### Q: Aspose.Tasks for Java 라이선스는 어디서 구매할 수 있나요?
 A: 라이선스는 구매 페이지 [여기](https://purchase.aspose.com/buy)에서 구매할 수 있습니다.
 
-## 자주 묻는 질문
-**Q: Aspose 없이 Java 데이터로 프로젝트 파일을 읽는 방법은?**  
+### Q: Aspose 없이 Java 데이터로 프로젝트 파일을 읽는 방법은?
 A: XML 형식을 수동으로 파싱할 수 있지만, Aspose.Tasks는 훨씬 더 신뢰성 높고 기능이 완전한 솔루션을 제공합니다.
 
-**Q: 예산 값을 업데이트하고 MPP 파일에 다시 저장할 수 있나요?**  
+### Q: 예산 값을 업데이트하고 MPP 파일에 다시 저장할 수 있나요?
 A: 예—`ra.set(Asn.BUDGET_COST, newValue)`를 사용하고 `prj.save("updated.mpp")`를 호출하면 됩니다.
 
-**Q: Aspose.Tasks가 다중 통화 예산을 지원하나요?**  
+### Q: Aspose.Tasks가 다중 통화 예산을 지원하나요?
 A: 예산 값은 숫자 형태로 저장되며, 표시하기 전에 코드에서 통화 변환을 적용할 수 있습니다.
 
 ---

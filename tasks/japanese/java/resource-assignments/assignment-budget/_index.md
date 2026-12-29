@@ -141,23 +141,26 @@ System.out.println(ra.get(Asn.BUDGET_WORK).toString());
 ## FAQ
 ### Q: Aspose.Tasks for Java はすべてのバージョンの Microsoft Project ファイルと互換性がありますか？
 A: はい、Aspose.Tasks for Java は MPP、MPT、XML 形式を含むさまざまな Microsoft Project ファイル バージョンをサポートしています。  
+
 ### Q: Aspose.Tasks for Java を使用してプログラムから割り当て予算を変更できますか？
 A: もちろんです！Aspose.Tasks は、Java アプリケーション内で必要に応じて割り当て予算を操作できる堅牢な API を提供します。  
+
 ### Q: Aspose.Tasks for Java はドキュメントやサポートを提供していますか？
 A: はい、包括的なガイドは [ドキュメント](https://reference.aspose.com/tasks/java/) で確認でき、Aspose.Tasks コミュニティフォーラムは [こちら](https://forum.aspose.com/c/tasks/15) から利用できます。  
+
 ### Q: 購入前に Aspose.Tasks for Java を試すことはできますか？
 A: はい、無料トライアルは [こちら](https://releases.aspose.com/) から利用可能です。  
+
 ### Q: Aspose.Tasks for Java のライセンスはどこで購入できますか？
 A: ライセンスは購入ページの [こちら](https://purchase.aspose.com/buy) から入手できます。
 
-## よくある質問
-**Q: Aspose を使用せずに Java でプロジェクト ファイル データを読み取るには？**  
+### Q: Aspose を使用せずに Java でプロジェクト ファイル データを読み取るには？
 A: XML 形式を手動で解析することは可能ですが、Aspose.Tasks ははるかに信頼性が高く機能が充実したソリューションを提供します。
 
-**Q: 予算値を更新して MPP ファイルに保存することは可能ですか？**  
+### Q: 予算値を更新して MPP ファイルに保存することは可能ですか？
 A: はい、`ra.set(Asn.BUDGET_COST, newValue)` を使用し、続いて `prj.save("updated.mpp")` を呼び出します。
 
-**Q: Aspose.Tasks はマルチ通貨予算をサポートしていますか？**  
+### Q: Aspose.Tasks はマルチ通貨予算をサポートしていますか？
 A: 予算値は数値として保存されます。表示前にコード内で通貨換算を行うことができます。
 
 **最終更新日:** 2026-07-14  

@@ -99,23 +99,26 @@ Aspose.Tasks for Java を使用して **クリティカルパス MS Project** �
 ## FAQ
 ### Q: 任意のバージョンの MS Project ファイルで Aspose.Tasks for Java を使用できますか？
 A: はい、Aspose.Tasks for Java は MS Project 2003 から MS Project 2019 までのさまざまなバージョンの .mpp ファイルをサポートしています。  
+
 ### Q: Aspose.Tasks for Java の無料トライアルはありますか？
 A: はい、[こちら](https://releases.aspose.com/) から無料トライアルをダウンロードできます。  
+
 ### Q: Aspose.Tasks for Java のサポートはどこで受けられますか？
 A: [Aspose.Tasks フォーラム](https://forum.aspose.com/c/tasks/15) でサポートを受けられます。  
+
 ### Q: Aspose.Tasks for Java の一時ライセンスを購入できますか？
 A: はい、[こちら](https://purchase.aspose.com/temporary-license/) から一時ライセンスを購入できます。  
+
 ### Q: Aspose.Tasks for Java はどこで購入できますか？
 A: [こちら](https://purchase.aspose.com/buy) から購入できます。
 
-## よくある質問
-**Q: 計算モードを自動に設定するとパフォーマンスに影響しますか？**  
+### Q: 計算モードを自動に設定するとパフォーマンスに影響しますか？
 A: 各変更後に再計算がトリガーされます。小規模から中規模のプロジェクトには最適ですが、非常に大規模なスケジュールの場合は手動モードに切り替えて一括更新後に再計算することを検討してください。
 
-**Q: クリティカルパスを CSV ファイルにエクスポートできますか？**  
+### Q: クリティカルパスを CSV ファイルにエクスポートできますか？
 A: はい、`project.getCriticalPath()` を反復処理し、各タスクのプロパティを標準 Java I/O で CSV に書き出すことで実現できます。
 
-**Q: 元の .mpp ファイル内でクリティカルタスクをハイライトできますか？**  
+### Q: 元の .mpp ファイル内でクリティカルタスクをハイライトできますか？
 A: もちろんです。`Tsk.IS_CRITICAL` フラグを設定するか、API を介してタスクの書式設定を変更し、プロジェクトを保存してください。
 
 ---

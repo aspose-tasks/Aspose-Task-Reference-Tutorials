@@ -89,30 +89,32 @@ In deze tutorial hebben we behandeld hoe je **projectwerk bijwerkt**, **onvoltoo
 ## Veelgestelde vragen
 ### Q: Can Aspose.Tasks for Java handle complex project structures?
 A: Ja, Aspose.Tasks for Java biedt robuuste API's om taken, afhankelijkheden, middelen en andere projectelementen efficiënt te beheren.  
+
 ### Q: Is there a trial version available for Aspose.Tasks for Java?
 A: Ja, je kunt een gratis proefversie krijgen via [hier](https://releases.aspose.com/).  
+
 ### Q: How can I get support for Aspose.Tasks for Java?
 A: Je kunt het [Aspose.Tasks‑forum](https://forum.aspose.com/c/tasks/15) bezoeken voor hulp of vragen.  
+
 ### Q: Can I purchase a temporary license for Aspose.Tasks for Java?
 A: Ja, tijdelijke licenties zijn beschikbaar voor aankoop [hier](https://purchase.aspose.com/temporary-license/).  
+
 ### Q: Where can I find detailed documentation for Aspose.Tasks for Java?
 A: Je kunt de documentatie raadplegen [hier](https://reference.aspose.com/tasks/java/) voor uitgebreide handleidingen en API‑referenties.  
 
-## Aanvullende veelgestelde vragen
-
-**Q: How do I ensure the saved file is compatible with older versions of Microsoft Project?**  
+### Q: How do I ensure the saved file is compatible with older versions of Microsoft Project?
 A: Sla het project op met `SaveFileFormat.Xml`; XML wordt breed ondersteund in verschillende Project‑versies.  
 
-**Q: Can I reschedule only a subset of tasks instead of the whole project?**  
+### Q: Can I reschedule only a subset of tasks instead of the whole project?
 A: Ja, je kunt over specifieke taken itereren en `task.setStart(date)` aanroepen na het berekenen van de nieuwe startdatum.  
 
-**Q: What happens to resource allocations when I reschedule uncompleted work?**  
+### Q: What happens to resource allocations when I reschedule uncompleted work?
 A: Resource‑toewijzingen worden automatisch verschoven om overeen te komen met de nieuwe startdatums van taken, waardoor de toewijzingslogica behouden blijft.  
 
-**Q: Is it possible to undo a reschedule operation programmatically?**  
+### Q: Is it possible to undo a reschedule operation programmatically?
 A: Je kunt het originele projectbestand (of een backup) opnieuw laden om wijzigingen terug te draaien.  
 
-**Q: Does Aspose.Tasks support saving to other formats like .mpp?**  
+### Q: Does Aspose.Tasks support saving to other formats like .mpp?
 A: Zeker. Gebruik `SaveFileFormat.MPP` om op te slaan in het native Microsoft Project‑formaat.  
 
 ---

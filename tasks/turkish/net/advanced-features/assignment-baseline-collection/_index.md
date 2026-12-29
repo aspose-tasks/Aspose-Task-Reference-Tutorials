@@ -126,22 +126,25 @@ A4: Evet, Aspose.Tasks, geliştiricilerin yardım alabileceği, bilgi paylaşabi
 
 A5: Evet, Aspose.Tasks ücretsiz deneme sürümü sunar; geliştiriciler satın alma kararından önce özelliklerini ve işlevlerini keşfedebilir.
 
-## Sık Sorulan Sorular
+### Q6: Belirli bir atama için temel çizgileri nasıl okurum?
 
-**S: Belirli bir atama için temel çizgileri nasıl okurum?**  
-C: O atama için `Assignment.Baselines` koleksiyonuna erişin ve “Temel çizgiler nasıl okunur?” bölümünde gösterildiği gibi döngüyle gezinin.
+A6: O atama için `Assignment.Baselines` koleksiyonuna erişin ve “Temel çizgiler nasıl okunur?” bölümünde gösterildiği gibi döngüyle gezinin.
 
-**S: Mevcut bir atamaya yeni bir temel çizgi eklemek mümkün mü?**  
-C: Evet, bir `AssignmentBaseline` nesnesi oluşturabilir, `Start` ve `Finish` değerlerini ayarlayabilir ve `Assignment.Baselines` koleksiyonuna ekleyebilirsiniz.
+### Q7: Mevcut bir atamaya yeni bir temel çizgi eklemek mümkün mü?
 
-**S: Temel çizgileri silmek orijinal takvimi etkiler mi?**  
-C: Temel çizgileri silmek yalnızca kaydedilmiş anlık görüntüleri kaldırır; mevcut takvim (gerçek tarihler) değişmeden kalır.
+A7: Evet, bir `AssignmentBaseline` nesnesi oluşturabilir, `Start` ve `Finish` değerlerini ayarlayabilir ve `Assignment.Baselines` koleksiyonuna ekleyebilirsiniz.
 
-**S: Temel çizgi verilerini CSV'ye aktarabilir miyim?**  
-C: Aspose.Tasks temel çizgiler için doğrudan bir CSV dışa aktarma sağlamasa da, koleksiyonu döngüyle gezerek değerleri standart .NET I/O sınıflarıyla bir CSV dosyasına yazabilirsiniz.
+### Q8: Temel çizgileri silmek orijinal takvimi etkiler mi?
 
-**S: Aspose.Tasks temel çizgi karşılaştırma raporlarını destekliyor mu?**  
-C: Evet, temel çizgi tarihlerini gerçek tarihlerle programlı olarak karşılaştırabilir ve tercih ettiğiniz herhangi bir raporlama kütüphanesini kullanarak özel raporlar oluşturabilirsiniz.
+A8: Temel çizgileri silmek yalnızca kaydedilmiş anlık görüntüleri kaldırır; mevcut takvim (gerçek tarihler) değişmeden kalır.
+
+### Q9: Temel çizgi verilerini CSV'ye aktarabilir miyim?
+
+A9: Aspose.Tasks temel çizgiler için doğrudan bir CSV dışa aktarma sağlamasa da, koleksiyonu döngüyle gezerek değerleri standart .NET I/O sınıflarıyla bir CSV dosyasına yazabilirsiniz.
+
+### Q10: Aspose.Tasks temel çizgi karşılaştırma raporlarını destekliyor mu?
+
+A10: Evet, temel çizgi tarihlerini gerçek tarihlerle programlı olarak karşılaştırabilir ve tercih ettiğiniz herhangi bir raporlama kütüphanesini kullanarak özel raporlar oluşturabilirsiniz.
 
 ---
 

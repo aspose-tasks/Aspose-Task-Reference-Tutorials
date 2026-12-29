@@ -171,7 +171,6 @@ A: Comprehensive API docs are available at the Aspose.Tasks [documentation](http
 **Q: Is technical support offered for Aspose.Tasks users?**  
 A: Yes, the Aspose.Tasks community forum provides prompt assistance: [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
 
-## Additional frequently asked questions
 **Q: Does adding a custom column affect project performance?**  
 A: Adding a few custom columns has a negligible impact; performance degradation only becomes noticeable when thousands of custom fields are created in a single project.
 

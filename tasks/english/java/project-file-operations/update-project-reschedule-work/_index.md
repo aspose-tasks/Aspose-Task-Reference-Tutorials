@@ -88,30 +88,32 @@ In this tutorial, we covered how to **update project work**, **reschedule uncomp
 ## FAQ's
 ### Q: Can Aspose.Tasks for Java handle complex project structures?
 A: Yes, Aspose.Tasks for Java provides robust APIs to manage tasks, dependencies, resources, and other project elements efficiently.  
+
 ### Q: Is there a trial version available for Aspose.Tasks for Java?
 A: Yes, you can get a free trial from [here](https://releases.aspose.com/).  
+
 ### Q: How can I get support for Aspose.Tasks for Java?
 A: You can visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) for any assistance or queries.  
+
 ### Q: Can I purchase a temporary license for Aspose.Tasks for Java?
 A: Yes, temporary licenses are available for purchase [here](https://purchase.aspose.com/temporary-license/).  
+
 ### Q: Where can I find detailed documentation for Aspose.Tasks for Java?
 A: You can refer to the documentation [here](https://reference.aspose.com/tasks/java/) for comprehensive guides and API references.
 
-## Additional Frequently Asked Questions
-
-**Q: How do I ensure the saved file is compatible with older versions of Microsoft Project?**  
+### Q: How do I ensure the saved file is compatible with older versions of Microsoft Project?
 A: Save the project using `SaveFileFormat.Xml`; XML is widely supported across Project versions.
 
-**Q: Can I reschedule only a subset of tasks instead of the whole project?**  
+### Q: Can I reschedule only a subset of tasks instead of the whole project?
 A: Yes, you can iterate over specific tasks and call `task.setStart(date)` after calculating the new start date.
 
-**Q: What happens to resource allocations when I reschedule uncompleted work?**  
+### Q: What happens to resource allocations when I reschedule uncompleted work?
 A: Resource assignments are automatically shifted to match the new task start dates, preserving allocation logic.
 
-**Q: Is it possible to undo a reschedule operation programmatically?**  
+### Q: Is it possible to undo a reschedule operation programmatically?
 A: You can reload the original project file (or a backup) to revert any changes.
 
-**Q: Does Aspose.Tasks support saving to other formats like .mpp?**  
+### Q: Does Aspose.Tasks support saving to other formats like .mpp?
 A: Absolutely. Use `SaveFileFormat.MPP` to save in the native Microsoft Project format.
 
 ---

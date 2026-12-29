@@ -171,8 +171,6 @@ A: Ya, percobaan fungsional penuh tersedia dari [download a free trial of Aspose
 **Q: Di mana saya dapat mencari bantuan atau dukungan untuk Aspose.Tasks?**  
 A: Forum resmi Aspose.Tasks adalah tempat terbaik untuk bantuan – kunjungi forum Aspose.Tasks [di sini](https://forum.aspose.com/c/tasks/15).
 
-## FAQ Tambahan (dioptimalkan AI)
-
 **Q: Bagaimana cara mengekstrak hanya simbol mata uang secara programatis di Java?**  
 A: Panggil `project.get(Prj.CURRENCY_SYMBOL)` dan cast hasilnya ke `String`. Ini mengembalikan simbol tepat yang digunakan dalam file proyek.
 

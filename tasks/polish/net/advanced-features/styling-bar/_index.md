@@ -154,19 +154,21 @@ A4: Choć Aspose.Tasks dostarcza domyślne style pasków, deweloperzy mogą tak�
 
 A5: Tak, istnieje możliwość pobrania i modyfikacji istniejących stylów pasków programowo przy użyciu API Aspose.Tasks dla .NET.
 
-## Najczęściej zadawane pytania
+### Q6: Jak zmienić kolor paska dla zwykłych zadań, a nie kamieni milowych?
 
-**P: Jak zmienić kolor paska dla zwykłych zadań, a nie kamieni milowych?**  
-O: Ustaw `style.ItemType = BarItemType.Task;` i przypisz `style.BarColor` do żądanego `Color`.
+A6: Ustaw `style.ItemType = BarItemType.Task;` i przypisz `style.BarColor` do żądanego `Color`.
 
-**P: Czy mogę użyć tego podejścia do stylizacji pasków przy eksporcie do HTML?**  
-O: Tak. Użyj `HtmlSaveOptions` i wypełnij jego kolekcję `BarStyles` w ten sam sposób.
+### Q7: Czy mogę użyć tego podejścia do stylizacji pasków przy eksporcie do HTML?
 
-**P: Czy istnieje limit liczby stylów pasków, które mogę zdefiniować?**  
-O: Praktycznie nie; możesz dodać dowolną liczbę, ale pamiętaj o wydajności przy bardzo dużych kolekcjach.
+A7: Tak. Użyj `HtmlSaveOptions` i wypełnij jego kolekcję `BarStyles` w ten sam sposób.
 
-**P: Czy muszę wywołać `project.Calculate()` po zmianie stylów?**  
-O: Nie, style są stosowane podczas operacji zapisu; przeliczenie jest wymagane tylko przy zmianach harmonogramu.
+### Q8: Czy istnieje limit liczby stylów pasków, które mogę zdefiniować?
+
+A8: Praktycznie nie; możesz dodać dowolną liczbę, ale pamiętaj o wydajności przy bardzo dużych kolekcjach.
+
+### Q9: Czy muszę wywołać `project.Calculate()` po zmianie stylów?
+
+A9: Nie, style są stosowane podczas operacji zapisu; przeliczenie jest wymagane tylko przy zmianach harmonogramu.
 
 ---
 

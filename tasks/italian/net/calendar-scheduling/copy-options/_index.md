@@ -164,20 +164,26 @@ Questa chiamata in due righe esegue l’intera operazione di copia, rispettando 
 
 ## Domande Frequenti
 
-**Q: Posso copiare solo un sottoinsieme di attività?**  
-**R: Sì, utilizza `CopyToOptions` insieme a `ProjectRootTask` per specificare un'attività di partenza, oppure copia manualmente le attività selezionate dopo la copia iniziale.**
+**Posso copiare solo un sottoinsieme di attività?**
 
-**Q: Aspose.Tasks supporta la copia tra formati di file diversi?**  
-**R: Assolutamente. Puoi caricare un file MPP e salvare la copia come XML, XER o qualsiasi altro formato supportato — oltre **20 + formati** in totale.**
+**Sì, utilizza `CopyToOptions` insieme a `ProjectRootTask` per specificare un'attività di partenza, oppure copia manualmente le attività selezionate dopo la copia iniziale.**
 
-**Q: Come gestisco i file di progetto protetti da password?**  
-**R: Carica la sorgente con `new Project("file.mpp", new LoadOptions { Password = "pwd" })`, quindi procedi con la copia come al solito.**
+**Aspose.Tasks supporta la copia tra formati di file diversi?**
 
-**Q: Esiste un modo per copiare i pool di risorse senza attività?**  
-**R: Imposta `CopyToOptions.CopyResources = true` e `CopyToOptions.CopyTasks = false` per trasferire solo le informazioni delle risorse.**
+**Assolutamente. Puoi caricare un file MPP e salvare la copia come XML, XER o qualsiasi altro formato supportato — oltre**  
+20 + formati** in totale.**
 
-**Q: Dove posso trovare più esempi?**  
-**R: Visita il [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) per snippet della community, suggerimenti di risoluzione problemi e documentazione ufficiale.**
+**Come gestisco i file di progetto protetti da password?**
+
+**Carica la sorgente con `new Project("file.mpp", new LoadOptions { Password = "pwd" })`, quindi procedi con la copia come al solito.**
+
+**Esiste un modo per copiare i pool di risorse senza attività?**
+
+**Imposta `CopyToOptions.CopyResources = true` e `CopyToOptions.CopyTasks = false` per trasferire solo le informazioni delle risorse.**
+
+**Dove posso trovare più esempi?**
+
+**Visita il [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) per snippet della community, suggerimenti di risoluzione problemi e documentazione ufficiale.**
 
 ---
 

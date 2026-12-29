@@ -156,21 +156,20 @@ Vous pouvez obtenir du support via le forum communautaire d’Aspose.Tasks (http
 ### Puis‑je acheter une licence temporaire pour Aspose.Tasks ?
 Oui, des licences temporaires sont disponibles à l’achat sur la page de licence temporaire d’Aspose (https://purchase.aspose.com/temporary-license/).
 
-## FAQ
-**Q : Comment intégrer ce code dans un service web ?**  
-R : Enveloppez la logique de création du projet et d’enregistrement du flux dans un endpoint REST, puis renvoyez le tableau d’octets du flux comme réponse HTTP.
+### Comment intégrer ce code dans un service web ?
+Enveloppez la logique de création du projet et d’enregistrement du flux dans un endpoint REST, puis renvoyez le tableau d’octets du flux comme réponse HTTP.
 
-**Q : Puis‑je enregistrer le projet dans un flux mémoire au lieu d’un fichier ?**  
-R : Oui, remplacez `Files.newOutputStream` par un `java.io.ByteArrayOutputStream` et transmettez‑le à `newProject.save`.
+### Puis‑je enregistrer le projet dans un flux mémoire au lieu d’un fichier ?
+Oui, remplacez `Files.newOutputStream` par un `java.io.ByteArrayOutputStream` et transmettez‑le à `newProject.save`.
 
-**Q : Que faire si je dois ajouter des tâches après avoir créé le projet vide ?**  
-R : Utilisez l’API `Project.getRootTask().getChildren().add(new Task())` avant d’appeler `save`.
+### Que faire si je dois ajouter des tâches après avoir créé le projet vide ?
+Utilisez l’API `Project.getRootTask().getChildren().add(new Task())` avant d’appeler `save`.
 
-**Q : Aspose.Tasks prend‑il en charge des fonctionnalités spécifiques à certaines versions, comme les tableaux Agile ?**  
-R : La bibliothèque prend en charge la plupart des fonctionnalités des fichiers Project modernes, y compris les champs liés à Agile, mais il faut utiliser le `SaveFileFormat` approprié.
+### Aspose.Tasks prend‑il en charge des fonctionnalités spécifiques à certaines versions, comme les tableaux Agile ?
+La bibliothèque prend en charge la plupart des fonctionnalités des fichiers Project modernes, y compris les champs liés à Agile, mais il faut utiliser le `SaveFileFormat` approprié.
 
-**Q : Comment garantir que le XML généré respecte le schéma MS Project ?**  
-R : La bibliothèque valide automatiquement la sortie contre le schéma officiel lors de l’enregistrement au format `Xml`.
+### Comment garantir que le XML généré respecte le schéma MS Project ?
+La bibliothèque valide automatiquement la sortie contre le schéma officiel lors de l’enregistrement au format `Xml`.
 
 ---
 

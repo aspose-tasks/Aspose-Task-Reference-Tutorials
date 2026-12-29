@@ -145,23 +145,26 @@ In this tutorial we’ve demonstrated how to **manage assignment budget java** w
 ## Veelgestelde Vragen
 ### Q: Is Aspose.Tasks for Java compatible with all versions of Microsoft Project files?
 A: Ja, Aspose.Tasks for Java ondersteunt verschillende versies van Microsoft Project‑bestanden, inclusief MPP-, MPT- en XML‑formaten.  
+
 ### Q: Can I modify assignment budgets programmatically using Aspose.Tasks for Java?
 A: Absoluut! Aspose.Tasks biedt een robuuste API waarmee u toewijzingsbudgetten kunt manipuleren zoals nodig binnen uw Java‑applicaties.  
+
 ### Q: Does Aspose.Tasks for Java offer documentation and support?
 A: Ja, u kunt de [documentatie](https://reference.aspose.com/tasks/java/) raadplegen voor uitgebreide handleidingen en ondersteuning zoeken via het Aspose.Tasks community‑forum [hier](https://forum.aspose.com/c/tasks/15).  
+
 ### Q: Can I try Aspose.Tasks for Java before purchasing?
 A: Ja, u kunt de functies van Aspose.Tasks for Java verkennen met een gratis proefversie die beschikbaar is [hier](https://releases.aspose.com/).  
+
 ### Q: Where can I purchase a license for Aspose.Tasks for Java?
 A: U kunt een licentie voor Aspose.Tasks for Java kopen via de aankooppagina [hier](https://purchase.aspose.com/buy).
 
-## Veelgestelde Vragen
-**Q: Hoe lees ik project‑bestand‑java‑gegevens zonder Aspose?**  
+### Q: Hoe lees ik project‑bestand‑java‑gegevens zonder Aspose?
 A: U zou het XML‑formaat handmatig kunnen parseren, maar Aspose.Tasks biedt een veel betrouwbaarder en volledigere oplossing.
 
-**Q: Is het mogelijk om budgetwaarden bij te werken en terug op te slaan in het MPP‑bestand?**  
+### Q: Is het mogelijk om budgetwaarden bij te werken en terug op te slaan in het MPP‑bestand?
 A: Ja—gebruik `ra.set(Asn.BUDGET_COST, newValue)` en roep vervolgens `prj.save("updated.mpp")` aan.
 
-**Q: Ondersteunt Aspose.Tasks multi‑currency budgetten?**  
+### Q: Ondersteunt Aspose.Tasks multi‑currency budgetten?
 A: Budgetwaarden worden opgeslagen als numerieke bedragen; u kunt valutaconversie in uw code toepassen voordat u ze weergeeft.
 
 ---

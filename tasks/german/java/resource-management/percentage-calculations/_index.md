@@ -105,23 +105,6 @@ Der Code prüft zuerst, ob die Ressource einen Namen hat, und gibt dann den **pe
 - **Falsche Prozentsätze** – Vergewissern Sie sich, dass der Ressource tatsächlich Arbeit zugewiesen ist; andernfalls beträgt der Prozentsatz `0`.  
 - **Lizenzfehler** – Verwenden Sie eine gültige Aspose.Tasks‑Lizenz oder eine temporäre Evaluierungslizenz, um Laufzeitbeschränkungen zu vermeiden.
 
-## Häufig gestellte Fragen (Original)
-
-### Kann ich Aspose.Tasks für Java mit anderen Java‑Frameworks verwenden?
-Ja, Aspose.Tasks für Java ist mit verschiedenen Java‑Frameworks wie Spring, Hibernate und mehr kompatibel.
-
-### Unterstützt Aspose.Tasks alle Versionen von Microsoft‑Project‑Dateien?
-Aspose.Tasks unterstützt alle Versionen von Microsoft‑Project‑Dateien, einschließlich MPP, MPT, XML und mehr.
-
-### Kann ich Projektpläne mit Aspose.Tasks manipulieren?
-Absolut, Aspose.Tasks bietet umfassende Funktionen zum Manipulieren von Projektplänen, einschließlich Aufgaben, Ressourcen, Kalendern und mehr.
-
-### Gibt es ein Community‑Forum für Aspose.Tasks‑Support?
-Ja, Sie finden Unterstützung und können sich mit anderen Benutzern im Aspose.Tasks‑Community‑Forum [hier](https://forum.aspose.com/c/tasks/15) austauschen.
-
-### Bietet Aspose.Tasks temporäre Lizenzen für Evaluierungszwecke an?
-Ja, Sie können eine temporäre Lizenz für die Evaluierung von [hier](https://purchase.aspose.com/temporary-license/) erhalten.
-
 ## Zusätzliche FAQ
 
 **F:** Wie formatiere ich die Ausgabe, um Prozentsätze mit einem %‑Zeichen anzuzeigen?  
@@ -135,6 +118,21 @@ Ja, Sie können eine temporäre Lizenz für die Evaluierung von [hier](https://p
 
 **F:** Funktioniert das mit Project Online (Cloud‑)Dateien?  
 **A:** Sie müssen die .mpp‑Datei zunächst lokal herunterladen; Aspose.Tasks arbeitet mit dem Dateiformat, nicht direkt mit dem Cloud‑Dienst.
+
+**F: Kann ich Aspose.Tasks für Java mit anderen Java‑Frameworks verwenden?**  
+**A:** Ja, Aspose.Tasks für Java ist mit verschiedenen Java‑Frameworks wie Spring, Hibernate und mehr kompatibel.
+
+**F: Unterstützt Aspose.Tasks alle Versionen von Microsoft‑Project‑Dateien?**  
+**A:** Aspose.Tasks unterstützt alle Versionen von Microsoft‑Project‑Dateien, einschließlich MPP, MPT, XML und mehr.
+
+**F: Kann ich Projektpläne mit Aspose.Tasks manipulieren?**  
+**A:** Absolut, Aspose.Tasks bietet umfassende Funktionen zum Manipulieren von Projektplänen, einschließlich Aufgaben, Ressourcen, Kalendern und mehr.
+
+**F: Gibt es ein Community‑Forum für Aspose.Tasks‑Support?**  
+**A:** Ja, Sie finden Unterstützung und können sich mit anderen Benutzern im Aspose.Tasks‑Community‑Forum [hier](https://forum.aspose.com/c/tasks/15) austauschen.
+
+**F: Bietet Aspose.Tasks temporäre Lizenzen für Evaluierungszwecke an?**  
+**A:** Ja, Sie können eine temporäre Lizenz für die Evaluierung von [hier](https://purchase.aspose.com/temporary-license/) erhalten.
 
 ## Quantifizierte Vorteile der Verwendung von Aspose.Tasks
 Aspose.Tasks unterstützt **30+ Dateiformate** (MPP, MPT, XML, CSV usw.) und kann Projekte mit **bis zu 10 000 Aufgaben** verarbeiten, wobei der Speicherverbrauch unter 200 MB bleibt, dank Streaming‑Verarbeitung. Das **schreibgeschützte `Rsc.PERCENT_WORK_COMPLETE`**‑Feld wird in O(n)‑Zeit berechnet, was eine schnelle Abfrage selbst bei großen Zeitplänen gewährleistet.

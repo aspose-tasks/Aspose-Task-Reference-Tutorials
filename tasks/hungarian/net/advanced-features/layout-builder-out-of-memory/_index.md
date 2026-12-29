@@ -126,22 +126,25 @@ A4: Természetesen! Az Aspose.Tasks kiterjedt lehetőségeket biztosít a Gantt-
 
 A5: További segítséget és támogatást, valamint a közösséggel való kapcsolatfelvételt a [Aspose.Tasks fórumon](https://forum.aspose.com/c/tasks/15) találod.
 
-## Gyakran Ismételt Kérdések
+### Q6: Hogyan csökkenthetem a memóriahasználatot a projekt kép mentésekor?
 
-**Q: Hogyan csökkenthetem a memóriahasználatot a projekt kép mentésekor?**  
-A: Csökkentsd a kép felbontását, korlátozd az időskála tartományt, vagy mentsd a diagramot több kisebb szegmensben.
+A6: Csökkentsd a kép felbontását, korlátozd az időskála tartományt, vagy mentsd a diagramot több kisebb szegmensben.
 
-**Q: Lehetséges a képet közvetlenül egy webválaszba streamelni?**  
-A: Igen, használhatod a `project.Save(stream, options)` metódust, és a streamet az HTTP válaszba írhatod.
+### Q7: Lehetséges a képet közvetlenül egy webválaszba streamelni?
 
-**Q: Támogatja-e az Aspose.Tasks a .NET Core-t és a .NET 5/6-ot?**  
-A: A könyvtár teljes mértékben kompatibilis a .NET Core, .NET 5 és .NET 6 verziókkal.
+A7: Igen, használhatod a `project.Save(stream, options)` metódust, és a streamet az HTTP válaszba írhatod.
 
-**Q: Mit tegyek, ha optimalizálás után is memóriahiány hibát kapok?**  
-A: Fontold meg a projekt feldolgozását egy nagyobb RAM-mal rendelkező gépen, vagy a renderelés áthelyezését egy háttérszolgáltatásba.
+### Q8: Támogatja-e az Aspose.Tasks a .NET Core-t és a .NET 5/6-ot?
 
-**Q: Exportálhatom a Gantt-diagramot PNG-en kívül más formátumokba is?**  
-A: Igen, az `ImageSaveOptions` támogatja a JPEG, BMP és TIFF formátumokat is a PNG mellett.
+A8: A könyvtár teljes mértékben kompatibilis a .NET Core, .NET 5 és .NET 6 verziókkal.
+
+### Q9: Mit tegyek, ha optimalizálás után is memóriahiány hibát kapok?
+
+A9: Fontold meg a projekt feldolgozását egy nagyobb RAM-mal rendelkező gépen, vagy a renderelés áthelyezését egy háttérszolgáltatásba.
+
+### Q10: Exportálhatom a Gantt-diagramot PNG-en kívül más formátumokba is?
+
+A10: Igen, az `ImageSaveOptions` támogatja a JPEG, BMP és TIFF formátumokat is a PNG mellett.
 
 ---
 

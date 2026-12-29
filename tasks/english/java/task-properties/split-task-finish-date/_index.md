@@ -91,19 +91,17 @@ A4: Visit the support forum [here](https://forum.aspose.com/c/tasks/15).
 ### Q5: Can I purchase Aspose.Tasks?
 A5: Yes, you can purchase it [here](https://purchase.aspose.com/buy).
 
-## Additional Frequently Asked Questions
+### Q6: Can I use this technique with a custom calendar?
+A6: Absolutely. Just replace `project.get(Prj.CALENDAR)` with your custom `Calendar` instance.
 
-**Q: Can I use this technique with a custom calendar?**  
-A: Absolutely. Just replace `project.get(Prj.CALENDAR)` with your custom `Calendar` instance.
+### Q7: Does the method consider non‑working days?
+A7: Yes, the calendar’s working time definitions are applied when calculating the finish date.
 
-**Q: Does the method consider non‑working days?**  
-A: Yes, the calendar’s working time definitions are applied when calculating the finish date.
+### Q8: Is there a way to retrieve the finish date for fractional hours (e.g., 3.5 hours)?
+A8: Pass a `double` value such as `3.5d` to `getTaskFinishDateFromDuration`; the API handles fractional durations.
 
-**Q: Is there a way to retrieve the finish date for fractional hours (e.g., 3.5 hours)?**  
-A: Pass a `double` value such as `3.5d` to `getTaskFinishDateFromDuration`; the API handles fractional durations.
-
-**Q: How do I format the output date?**  
-A: Use `java.time.format.DateTimeFormatter` on the returned `Date` object to display it in your preferred format.
+### Q9: How do I format the output date?
+A9: Use `java.time.format.DateTimeFormatter` on the returned `Date` object to display it in your preferred format.
 
 ---
 

@@ -103,23 +103,6 @@ if (res.get(Rsc.NAME) != null) {
 - **不正確なパーセンテージ** – リソースに実際に割り当て作業があるか確認してください。割り当てがない場合、パーセンテージは `0` になります。  
 - **ライセンスエラー** – 有効な Aspose.Tasks ライセンスまたは評価用の一時ライセンスを使用して、実行時の制限を回避してください。
 
-## よくある質問（オリジナル）
-
-### Aspose.Tasks for Java を他の Java フレームワークと併用できますか？
-はい、Aspose.Tasks for Java は Spring、Hibernate などさまざまな Java フレームワークと互換性があります。
-
-### Aspose.Tasks はすべてのバージョンの Microsoft Project ファイルをサポートしていますか？
-Aspose.Tasks は MPP、MPT、XML など、すべてのバージョンの Microsoft Project ファイルをサポートしています。
-
-### Aspose.Tasks を使用してプロジェクトスケジュールを操作できますか？
-もちろん、Aspose.Tasks はタスク、リソース、カレンダーなどを含むプロジェクトスケジュールの操作に関する包括的な機能を提供します。
-
-### Aspose.Tasks のサポート用コミュニティフォーラムはありますか？
-はい、Aspose.Tasks コミュニティフォーラムは [here](https://forum.aspose.com/c/tasks/15) で利用できます。
-
-### 評価目的の一時ライセンスは提供されていますか？
-はい、評価用の一時ライセンスは [here](https://purchase.aspose.com/temporary-license/) から取得できます。
-
 ## 追加 FAQ
 
 **Q:** 出力をパーセンテージ記号付きで表示するにはどうすればよいですか？  
@@ -133,6 +116,21 @@ Aspose.Tasks は MPP、MPT、XML など、すべてのバージョンの Microso
 
 **Q:** これは Project Online（クラウド）ファイルでも動作しますか？  
 **A:** まず .mpp ファイルをローカルにダウンロードする必要があります。Aspose.Tasks はファイル形式に対して動作し、クラウドサービス自体には直接対応していません。
+
+**Q: Aspose.Tasks for Java を他の Java フレームワークと併用できますか？**  
+**A:** はい、Aspose.Tasks for Java は Spring、Hibernate などさまざまな Java フレームワークと互換性があります。
+
+**Q: Aspose.Tasks はすべてのバージョンの Microsoft Project ファイルをサポートしていますか？**  
+**A:** Aspose.Tasks は MPP、MPT、XML など、すべてのバージョンの Microsoft Project ファイルをサポートしています。
+
+**Q: Aspose.Tasks を使用してプロジェクトスケジュールを操作できますか？**  
+**A:** もちろん、Aspose.Tasks はタスク、リソース、カレンダーなどを含むプロジェクトスケジュールの操作に関する包括的な機能を提供します。
+
+**Q: Aspose.Tasks のサポート用コミュニティフォーラムはありますか？**  
+**A:** はい、Aspose.Tasks コミュニティフォーラムは [here](https://forum.aspose.com/c/tasks/15) で利用できます。
+
+**Q: 評価目的の一時ライセンスは提供されていますか？**  
+**A:** はい、評価用の一時ライセンスは [here](https://purchase.aspose.com/temporary-license/) から取得できます。
 
 ## Aspose.Tasks の定量的なメリット
 Aspose.Tasks は **30 以上のファイル形式**（MPP、MPT、XML、CSV など）をサポートし、**最大 10,000 タスク** のプロジェクトを処理でき、データをストリーミングすることでメモリ使用量を 200 MB 未満に抑えます。ライブラリの **読み取り専用 `Rsc.PERCENT_WORK_COMPLETE`** フィールドは O(n) 時間で計算されるため、大規模なスケジュールでも高速に取得できます。

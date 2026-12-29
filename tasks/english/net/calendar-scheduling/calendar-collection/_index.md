@@ -183,22 +183,25 @@ A4: Yes, Aspose.Tasks allows exporting calendars to various formats like XML, MP
 
 A5: Certainly, you can define working hours for individual days using exceptions in the calendar.
 
-## Frequently Asked Questions
+### Q6: What is the best way to set a 24‑hour shift calendar?
 
-**Q: What is the best way to set a 24‑hour shift calendar?**  
-A: Create a new calendar, clear existing `WorkingTime` entries, and add a single `WorkingTime` range from 00:00 to 24:00 for each weekday.
+A6: Create a new calendar, clear existing `WorkingTime` entries, and add a single `WorkingTime` range from 00:00 to 24:00 for each weekday.
 
-**Q: Can I copy a calendar from one project to another?**  
-A: Yes—export the calendar to XML using `project.Save` and then import it into another project with `new Project(xmlPath)`.
+### Q7: Can I copy a calendar from one project to another?
 
-**Q: How do I programmatically import calendars Microsoft Project?**  
-A: Load the MPP file with `new Project("source.mpp")`; the calendars become available via `project.Calendars`.
+A7: Yes—export the calendar to XML using `project.Save` and then import it into another project with `new Project(xmlPath)`.
 
-**Q: Is there a limit to the number of calendars in a project?**  
-A: Practically no; the collection can hold as many calendars as memory allows, but keep the list manageable for performance.
+### Q8: How do I programmatically import calendars Microsoft Project?
 
-**Q: Do changes to a calendar automatically update tasks that use it?**  
-A: Yes—tasks linked to a calendar reflect the updated working times after you save the project.
+A8: Load the MPP file with `new Project("source.mpp")`; the calendars become available via `project.Calendars`.
+
+### Q9: Is there a limit to the number of calendars in a project?
+
+A9: Practically no; the collection can hold as many calendars as memory allows, but keep the list manageable for performance.
+
+### Q10: Do changes to a calendar automatically update tasks that use it?
+
+A10: Yes—tasks linked to a calendar reflect the updated working times after you save the project.
 
 ---
 

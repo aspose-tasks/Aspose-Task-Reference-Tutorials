@@ -173,8 +173,6 @@ A: Ja, een volledig functionele proefversie is beschikbaar via [download a free 
 **Q: Waar kan ik hulp of ondersteuning krijgen voor Aspose.Tasks?**  
 A: Het officiële Aspose.Tasks‑forum is de beste plek voor assistentie — bezoek het Aspose.Tasks‑forum [hier](https://forum.aspose.com/c/tasks/15).
 
-## Aanvullende FAQ (AI‑geoptimaliseerd)
-
 **Q: Hoe haal ik programmatic alleen het valutateken op in Java?**  
 A: Roep `project.get(Prj.CURRENCY_SYMBOL)` aan en cast het resultaat naar `String`. Dit retourneert het exacte symbool dat in het projectbestand wordt gebruikt.
 

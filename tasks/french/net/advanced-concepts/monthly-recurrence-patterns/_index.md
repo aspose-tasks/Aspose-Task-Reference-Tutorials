@@ -120,42 +120,45 @@ En suivant ces étapes, vous savez maintenant comment **créer une tâche récur
 
 ## FAQ's
 
-### Q1 : Aspose.Tasks est‑il compatible avec toutes les versions des fichiers Microsoft Project ?
+### Q1: Aspose.Tasks est‑il compatible avec toutes les versions des fichiers Microsoft Project ?
 
-R1 : Aspose.Tasks prend en charge diverses versions des fichiers Microsoft Project, y compris MPP, MPT, XML et MPX.
+R1: Aspose.Tasks prend en charge diverses versions des fichiers Microsoft Project, y compris MPP, MPT, XML et MPX.
 
-### Q2 : Puis‑je personnaliser davantage le modèle de récurrence ?
+### Q2: Puis‑je personnaliser davantage le modèle de récurrence ?
 
-R2 : Oui, Aspose.Tasks propose de nombreuses options pour personnaliser les modèles de récurrence, y compris quotidien, hebdomadaire, mensuel et annuel.
+R2: Oui, Aspose.Tasks propose de nombreuses options pour personnaliser les modèles de récurrence, y compris quotidien, hebdomadaire, mensuel et annuel.
 
-### Q3 : Existe‑t‑il un essai gratuit d’Aspose.Tasks ?
+### Q3: Existe‑t‑il un essai gratuit d’Aspose.Tasks ?
 
-R3 : Oui, vous pouvez obtenir un essai gratuit d’Aspose.Tasks depuis le site web [ici](https://releases.aspose.com/).
+R3: Oui, vous pouvez obtenir un essai gratuit d’Aspose.Tasks depuis le site web [ici](https://releases.aspose.com/).
 
-### Q4 : Comment obtenir du support pour Aspose.Tasks ?
+### Q4: Comment obtenir du support pour Aspose.Tasks ?
 
-R4 : Vous pouvez demander de l’aide et participer aux discussions sur le [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
+R4: Vous pouvez demander de l’aide et participer aux discussions sur le [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 
-### Q5 : Où puis‑je acheter une licence pour Aspose.Tasks ?
+### Q5: Où puis‑je acheter une licence pour Aspose.Tasks ?
 
-R5 : Vous pouvez acheter une licence pour Aspose.Tasks sur le site web [ici](https://purchase.aspose.com/buy)
+R5: Vous pouvez acheter une licence pour Aspose.Tasks sur le site web [ici](https://purchase.aspose.com/buy)
 
-## Frequently Asked Questions
+### Q6: Puis‑je utiliser ce code dans une application .NET Core ?
 
-**Q : Puis‑je utiliser ce code dans une application .NET Core ?**  
-R : Absolument. Aspose.Tasks for .NET prend pleinement en charge .NET Core 3.1 et les versions ultérieures.
+R6: Absolument. Aspose.Tasks for .NET prend pleinement en charge .NET Core 3.1 et les versions ultérieures.
 
-**Q : Comment changer la récurrence en « dernier jour ouvrable du mois » ?**  
-R : Utilisez `ByMonthDayRepetition` avec `DayPosition = -1` (les valeurs négatives comptent depuis la fin du mois) et définissez `WeekDay` en conséquence.
+### Q7: Comment changer la récurrence en « dernier jour ouvrable du mois » ?
 
-**Q : Que se passe‑t‑il si la plage de récurrence dépasse le calendrier du projet ?**  
-R : L’API respecte le calendrier du projet ; les occurrences tombant sur des jours non ouvrés sont soit ignorées, soit déplacées selon les paramètres du calendrier.
+R7: Utilisez `ByMonthDayRepetition` avec `DayPosition = -1` (les valeurs négatives comptent depuis la fin du mois) et définissez `WeekDay` en conséquence.
 
-**Q : Est‑il possible de supprimer une occurrence spécifique d’une tâche récurrente ?**  
-R : Oui. Après avoir ajouté la tâche récurrente, vous pouvez récupérer les occurrences individuelles via `Task.GetOccurrences()` et supprimer celles dont vous n’avez pas besoin.
+### Q8: Que se passe‑t‑il si la plage de récurrence dépasse le calendrier du projet ?
 
-**Q : Aspose.Tasks gère‑t‑il automatiquement les différences de fuseau horaire ?**  
-R : La bibliothèque stocke les dates en UTC ; vous pouvez les convertir en heure locale à l’aide des méthodes standard .NET `DateTime` si nécessaire.
+R8: L’API respecte le calendrier du projet ; les occurrences tombant sur des jours non ouvrés sont soit ignorées, soit déplacées selon les paramètres du calendrier.
+
+### Q9: Est‑il possible de supprimer une occurrence spécifique d’une tâche récurrente ?
+
+R9: Oui. Après avoir ajouté la tâche récurrente, vous pouvez récupérer les occurrences individuelles via `Task.GetOccurrences()` et supprimer celles dont vous n’avez pas besoin.
+
+### Q10: Aspose.Tasks gère‑t‑il automatiquement les différences de fuseau horaire ?
+
+R10: La bibliothèque stocke les dates en UTC ; vous pouvez les convertir en heure locale à l’aide des méthodes standard .NET `DateTime` si nécessaire.
 
 ---
 

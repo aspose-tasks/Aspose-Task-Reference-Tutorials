@@ -139,19 +139,21 @@ A4: Für Support zu Aspose.Tasks für .NET können Sie das [Aspose.Tasks‑Forum
 
 A5: Ja, Sie können eine temporäre Lizenz für Testzwecke von [hier](https://purchase.aspose.com/temporary-license/) erhalten.
 
-## Häufig gestellte Fragen
+### Q6: Kann ich diesen Ansatz mit einer bestehenden großen Projektdatei verwenden?
 
-**F: Kann ich diesen Ansatz mit einer bestehenden großen Projektdatei verwenden?**  
-A: Absolut. Der Baum-Algorithmus funktioniert mit jeder `Project`‑Instanz, unabhängig von der Größe.
+A6: Absolut. Der Baum-Algorithmus funktioniert mit jeder `Project`‑Instanz, unabhängig von der Größe.
 
-**F: Aktualisiert der Algorithmus auch Kostenwerte?**  
-A: Das Beispiel konzentriert sich auf Arbeit, aber Sie können es erweitern, um Kosten zu aktualisieren, indem Sie `Tsk.Cost` in ähnlicher Weise akkumulieren.
+### Q7: Aktualisiert der Algorithmus auch Kostenwerte?
 
-**F: Welche .NET‑Versionen werden unterstützt?**  
-A: Aspose.Tasks unterstützt .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ und .NET 6+.
+A7: Das Beispiel konzentriert sich auf Arbeit, aber Sie können es erweitern, um Kosten zu aktualisieren, indem Sie `Tsk.Cost` in ähnlicher Weise akkumulieren.
 
-**F: Wie gehe ich mit mehreren Ressourcen pro Aufgabe um?**  
-A: Fügen Sie jede Ressource mit `project.ResourceAssignments.Add(task, resource)` hinzu; der Akkumulator summiert deren Arbeit automatisch.
+### Q8: Welche .NET‑Versionen werden unterstützt?
+
+A8: Aspose.Tasks unterstützt .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ und .NET 6+.
+
+### Q9: Wie gehe ich mit mehreren Ressourcen pro Aufgabe um?
+
+A9: Fügen Sie jede Ressource mit `project.ResourceAssignments.Add(task, resource)` hinzu; der Akkumulator summiert deren Arbeit automatisch.
 
 **Zuletzt aktualisiert:** 2026-03-19  
 **Getestet mit:** Aspose.Tasks 24.11 für .NET  

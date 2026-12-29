@@ -141,19 +141,21 @@ A4: Untuk dukungan terkait Aspose.Tasks for .NET, Anda dapat mengunjungi [Aspose
 
 A5: Ya, Anda dapat memperoleh lisensi sementara untuk tujuan pengujian dari [here](https://purchase.aspose.com/temporary-license/).
 
-## Frequently Asked Questions
+### Q6: Can I use this approach with an existing large project file?
 
-**Q: Can I use this approach with an existing large project file?**  
-A: Tentu saja. Algoritma Pohon bekerja pada instance `Project` apa pun, terlepas dari ukuran.
+A6: Tentu saja. Algoritma Pohon bekerja pada instance `Project` apa pun, terlepas dari ukuran.
 
-**Q: Does the algorithm also update cost values?**  
-A: Contoh ini fokus pada kerja, tetapi Anda dapat memperluasnya ke biaya dengan mengakumulasi `Tsk.Cost` dengan cara serupa.
+### Q7: Does the algorithm also update cost values?
 
-**Q: What .NET versions are supported?**  
-A: Aspose.Tasks mendukung .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, dan .NET 6+.
+A7: Contoh ini fokus pada kerja, tetapi Anda dapat memperluasnya ke biaya dengan mengakumulasi `Tsk.Cost` dengan cara serupa.
 
-**Q: How do I handle multiple resources per task?**  
-A: Tambahkan setiap sumber daya dengan `project.ResourceAssignments.Add(task, resource)`; akumulator akan menjumlahkan kerja mereka secara otomatis.
+### Q8: What .NET versions are supported?
+
+A8: Aspose.Tasks mendukung .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, dan .NET 6+.
+
+### Q9: How do I handle multiple resources per task?
+
+A9: Tambahkan setiap sumber daya dengan `project.ResourceAssignments.Add(task, resource)`; akumulator akan menjumlahkan kerja mereka secara otomatis.
 
 ---
 

@@ -185,22 +185,25 @@ C4: Evet, Aspose.Tasks takvimleri XML, MPP gibi çeşitli formatlara dışa akta
 
 C5: Tabii ki, takvimdeki istisnalar aracılığıyla tek tek günler için çalışma saatleri tanımlayabilirsiniz.
 
-## Sıkça Sorulan Sorular
+### S6: 24 saatlik vardiya takvimini nasıl ayarlarım?
 
-**S: 24 saatlik vardiya takvimini nasıl ayarlarım?**  
-C: Yeni bir takvim oluşturun, mevcut `WorkingTime` girişlerini temizleyin ve her hafta içi günü için 00:00‑24:00 aralığını tek bir `WorkingTime` olarak ekleyin.
+C6: Yeni bir takvim oluşturun, mevcut `WorkingTime` girişlerini temizleyin ve her hafta içi günü için 00:00‑24:00 aralığını tek bir `WorkingTime` olarak ekleyin.
 
-**S: Bir takvimi bir projeden diğerine kopyalayabilir miyim?**  
-C: Evet—takvimi `project.Save` ile XML olarak dışa aktarın ve ardından `new Project(xmlPath)` ile başka bir projeye içe aktarın.
+### S7: Bir takvimi bir projeden diğerine kopyalayabilir miyim?
 
-**S: Microsoft Project'ten takvimleri programlı olarak nasıl içe aktarırım?**  
-C: `new Project("source.mpp")` ile MPP dosyasını yükleyin; takvimler `project.Calendars` üzerinden erişilebilir.
+C7: Evet—takvimi `project.Save` ile XML olarak dışa aktarın ve ardından `new Project(xmlPath)` ile başka bir projeye içe aktarın.
 
-**S: Bir projedeki takvim sayısına bir limit var mı?**  
-C: Pratikte yok; koleksiyon belleğin izin verdiği kadar takvim tutabilir, ancak performans için listeyi yönetilebilir tutmanız önerilir.
+### S8: Microsoft Project'ten takvimleri programlı olarak nasıl içe aktarırım?
 
-**S: Bir takvimdeki değişiklikler, onu kullanan görevleri otomatik olarak günceller mi?**  
-C: Evet—takvime bağlı görevler, projeyi kaydettikten sonra güncellenmiş çalışma zamanlarını yansıtır.
+C8: `new Project("source.mpp")` ile MPP dosyasını yükleyin; takvimler `project.Calendars` üzerinden erişilebilir.
+
+### S9: Bir projedeki takvim sayısına bir limit var mı?
+
+C9: Pratikte yok; koleksiyon belleğin izin verdiği kadar takvim tutabilir, ancak performans için listeyi yönetilebilir tutmanız önerilir.
+
+### S10: Bir takvimdeki değişiklikler, onu kullanan görevleri otomatik olarak günceller mi?
+
+C10: Evet—takvime bağlı görevler, projeyi kaydettikten sonra güncellenmiş çalışma zamanlarını yansıtır.
 
 ---
 

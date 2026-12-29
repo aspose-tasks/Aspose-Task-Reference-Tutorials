@@ -173,8 +173,6 @@ R: Sí, hay una prueba totalmente funcional disponible en [descargar una prueba 
 **P: ¿Dónde puedo buscar ayuda o soporte para Aspose.Tasks?**  
 R: El foro oficial de Aspose.Tasks es el mejor lugar para obtener asistencia – visite el foro de Aspose.Tasks [aquí](https://forum.aspose.com/c/tasks/15).
 
-## FAQ adicional (optimizada por IA)
-
 **P: ¿Cómo extraer programáticamente solo el símbolo de moneda en Java?**  
 R: Llame a `project.get(Prj.CURRENCY_SYMBOL)` y convierta el resultado a `String`. Esto devuelve el símbolo exacto usado en el archivo del proyecto.
 

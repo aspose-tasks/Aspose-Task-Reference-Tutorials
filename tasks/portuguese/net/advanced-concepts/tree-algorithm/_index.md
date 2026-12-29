@@ -139,19 +139,21 @@ R4: Para suporte relacionado ao Aspose.Tasks para .NET, você pode visitar o [fo
 
 R5: Sim, você pode obter uma licença temporária para fins de teste a partir de [aqui](https://purchase.aspose.com/temporary-license/).
 
-## Perguntas Frequentes
+### Q6: Posso usar esta abordagem com um arquivo de projeto grande existente?
 
-**Q: Posso usar esta abordagem com um arquivo de projeto grande existente?**  
-A: Absolutamente. O Algoritmo de Árvore funciona em qualquer instância `Project`, independentemente do tamanho.
+R6: Absolutamente. O Algoritmo de Árvore funciona em qualquer instância `Project`, independentemente do tamanho.
 
-**Q: O algoritmo também atualiza valores de custo?**  
-A: O exemplo foca no trabalho, mas você pode estendê‑lo para custo acumulando `Tsk.Cost` de forma similar.
+### Q7: O algoritmo também atualiza valores de custo?
 
-**Q: Quais versões do .NET são suportadas?**  
-A: Aspose.Tasks suporta .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ e .NET 6+.
+R7: O exemplo foca no trabalho, mas você pode estendê‑lo para custo acumulando `Tsk.Cost` de forma similar.
 
-**Q: Como lidar com múltiplos recursos por tarefa?**  
-A: Adicione cada recurso com `project.ResourceAssignments.Add(task, resource)`; o acumulador somará automaticamente o trabalho deles.
+### Q8: Quais versões do .NET são suportadas?
+
+R8: Aspose.Tasks suporta .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ e .NET 6+.
+
+### Q9: Como lidar com múltiplos recursos por tarefa?
+
+R9: Adicione cada recurso com `project.ResourceAssignments.Add(task, resource)`; o acumulador somará automaticamente o trabalho deles.
 
 ---
 

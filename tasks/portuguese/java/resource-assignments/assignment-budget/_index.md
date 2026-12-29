@@ -145,23 +145,26 @@ Neste tutorial demonstramos como **manage assignment budget java** com Aspose.Ta
 ## Perguntas Frequentes
 ### Q: O Aspose.Tasks for Java é compatível com todas as versões de arquivos Microsoft Project?
 A: Sim, o Aspose.Tasks for Java suporta várias versões de arquivos Microsoft Project, incluindo formatos MPP, MPT e XML.  
+
 ### Q: Posso modificar orçamentos de atribuição programaticamente usando Aspose.Tasks for Java?
 A: Absolutamente! Aspose.Tasks fornece uma API robusta que permite manipular orçamentos de atribuição conforme necessário em suas aplicações Java.  
+
 ### Q: O Aspose.Tasks for Java oferece documentação e suporte?
 A: Sim, você pode consultar a [documentação](https://reference.aspose.com/tasks/java/) para guias abrangentes e buscar assistência no fórum da comunidade Aspose.Tasks [aqui](https://forum.aspose.com/c/tasks/15).  
+
 ### Q: Posso experimentar o Aspose.Tasks for Java antes de comprar?
 A: Sim, você pode explorar os recursos do Aspose.Tasks for Java com um teste gratuito disponível [aqui](https://releases.aspose.com/).  
+
 ### Q: Onde posso comprar uma licença para Aspose.Tasks for Java?
 A: Você pode comprar uma licença para Aspose.Tasks for Java na página de compra [aqui](https://purchase.aspose.com/buy).
 
-## Perguntas Frequentes
-**Q: Como ler dados de arquivo de projeto java sem Aspose?**  
+### Q: Como ler dados de arquivo de projeto java sem Aspose?
 A: Você poderia analisar o formato XML manualmente, mas o Aspose.Tasks oferece uma solução muito mais confiável e completa em recursos.
 
-**Q: É possível atualizar valores de orçamento e salvar de volta no arquivo MPP?**  
+### Q: É possível atualizar valores de orçamento e salvar de volta no arquivo MPP?
 A: Sim — use `ra.set(Asn.BUDGET_COST, newValue)` e então chame `prj.save("updated.mpp")`.
 
-**Q: O Aspose.Tasks suporta orçamentos multimoeda?**  
+### Q: O Aspose.Tasks suporta orçamentos multimoeda?
 A: Os valores de orçamento são armazenados como quantias numéricas; você pode aplicar conversão de moeda em seu código antes de exibi-los.
 
 ---

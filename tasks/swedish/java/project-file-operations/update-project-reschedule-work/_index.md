@@ -102,21 +102,19 @@ A: Ja, tillfälliga licenser kan köpas [here](https://purchase.aspose.com/tempo
 ### Q: Var kan jag hitta detaljerad dokumentation för Aspose.Tasks för Java?
 A: Du kan hänvisa till dokumentationen [here](https://reference.aspose.com/tasks/java/) för omfattande guider och API-referenser.
 
-## Ytterligare vanliga frågor
-
-**Q: Hur säkerställer jag att den sparade filen är kompatibel med äldre versioner av Microsoft Project?**  
+### Q: Hur säkerställer jag att den sparade filen är kompatibel med äldre versioner av Microsoft Project?
 A: Spara projektet med `SaveFileFormat.Xml`; XML stöds brett över Project-versioner.
 
-**Q: Kan jag omplanera endast en delmängd av uppgifter istället för hela projektet?**  
+### Q: Kan jag omplanera endast en delmängd av uppgifter istället för hela projektet?
 A: Ja, du kan iterera över specifika uppgifter och anropa `task.setStart(date)` efter att ha beräknat det nya startdatumet.
 
-**Q: Vad händer med resursallokeringar när jag omplanerar ofullständigt arbete?**  
+### Q: Vad händer med resursallokeringar när jag omplanerar ofullständigt arbete?
 A: Resursallokeringar flyttas automatiskt för att matcha de nya uppgiftens startdatum, vilket bevarar allokeringslogiken.
 
-**Q: Är det möjligt att ångra en omplaneringsåtgärd programatiskt?**  
+### Q: Är det möjligt att ångra en omplaneringsåtgärd programatiskt?
 A: Du kan ladda om den ursprungliga projektfilen (eller en säkerhetskopia) för att återställa ändringar.
 
-**Q: Stöder Aspose.Tasks att spara till andra format som .mpp?**  
+### Q: Stöder Aspose.Tasks att spara till andra format som .mpp?
 A: Absolut. Använd `SaveFileFormat.MPP` för att spara i det inhemska Microsoft Project-formatet.
 
 ---

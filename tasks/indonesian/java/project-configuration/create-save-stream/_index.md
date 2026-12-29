@@ -157,21 +157,20 @@ Anda dapat mendapatkan dukungan dari forum komunitas Aspose.Tasks (https://forum
 ### Bisakah saya membeli lisensi sementara untuk Aspose.Tasks?
 Ya, lisensi sementara tersedia untuk dibeli di halaman lisensi sementara Aspose (https://purchase.aspose.com/temporary-license/).
 
-## FAQ
-**Q: Bagaimana cara mengintegrasikan kode ini ke dalam layanan web?**  
-A: Bungkus logika pembuatan proyek dan penyimpanan ke stream di dalam endpoint REST, kemudian kembalikan array byte stream sebagai respons HTTP.
+### Bagaimana cara mengintegrasikan kode ini ke dalam layanan web?
+Bungkus logika pembuatan proyek dan penyimpanan ke stream di dalam endpoint REST, kemudian kembalikan array byte stream sebagai respons HTTP.
 
-**Q: Bisakah saya menyimpan proyek ke memory stream alih-alih file?**  
-A: Ya, ganti `Files.newOutputStream` dengan `java.io.ByteArrayOutputStream` dan berikan ke `newProject.save`.
+### Bisakah saya menyimpan proyek ke memory stream alih-alih file?
+Ya, ganti `Files.newOutputStream` dengan `java.io.ByteArrayOutputStream` dan berikan ke `newProject.save`.
 
-**Q: Bagaimana jika saya perlu menambahkan tugas setelah membuat proyek kosong?**  
-A: Gunakan API `Project.getRootTask().getChildren().add(new Task())` sebelum memanggil `save`.
+### Bagaimana jika saya perlu menambahkan tugas setelah membuat proyek kosong?
+Gunakan API `Project.getRootTask().getChildren().add(new Task())` sebelum memanggil `save`.
 
-**Q: Apakah Aspose.Tasks mendukung fitur spesifik versi seperti papan Agile?**  
-A: Pustaka ini mendukung sebagian besar fitur file Project modern, termasuk bidang terkait Agile, tetapi Anda harus menggunakan `SaveFileFormat` yang sesuai.
+### Apakah Aspose.Tasks mendukung fitur spesifik versi seperti papan Agile?
+Pustaka ini mendukung sebagian besar fitur file Project modern, termasuk bidang terkait Agile, tetapi Anda harus menggunakan `SaveFileFormat` yang sesuai.
 
-**Q: Bagaimana saya dapat memastikan XML yang dihasilkan sesuai dengan skema MS Project?**  
-A: Pustaka secara otomatis memvalidasi output terhadap skema resmi saat menyimpan dalam format `Xml`.
+### Bagaimana saya dapat memastikan XML yang dihasilkan sesuai dengan skema MS Project?
+Pustaka secara otomatis memvalidasi output terhadap skema resmi saat menyimpan dalam format `Xml`.
 
 ---
 

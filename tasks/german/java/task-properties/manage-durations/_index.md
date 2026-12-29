@@ -112,22 +112,20 @@ Sie können eine temporäre Lizenz [hier](https://purchase.aspose.com/temporary-
 ### Gibt es eine kostenlose Testversion für Aspose.Tasks?
 Ja, Sie können die kostenlose Testversion [hier](https://releases.aspose.com/) nutzen, um Aspose.Tasks vor einem Kauf zu erkunden.
 
-## Häufig gestellte Fragen
+### Wie ändere ich die Dauer einer Aufgabe, nachdem sie gesetzt wurde?
+Rufen Sie die aktuelle Dauer mit `task.get(Tsk.DURATION)` ab, ändern Sie sie (z. B. `add`, `subtract` oder `convert`) und setzen Sie sie anschließend mit `task.set(Tsk.DURATION, newDuration)` zurück.
 
-**Q: Wie ändere ich die Dauer einer Aufgabe, nachdem sie gesetzt wurde?**  
-A: Rufen Sie die aktuelle Dauer mit `task.get(Tsk.DURATION)` ab, ändern Sie sie (z. B. `add`, `subtract` oder `convert`) und setzen Sie sie anschließend mit `task.set(Tsk.DURATION, newDuration)` zurück.
+### Kann ich eine Dauer in Minuten festlegen?
+Ja, verwenden Sie `TimeUnitType.Minute`, wenn Sie `project.getDuration(value, TimeUnitType.Minute)` aufrufen.
 
-**Q: Kann ich eine Dauer in Minuten festlegen?**  
-A: Ja, verwenden Sie `TimeUnitType.Minute`, wenn Sie `project.getDuration(value, TimeUnitType.Minute)` aufrufen.
+### Aktualisiert das Ändern der Dauer automatisch die Start‑ und Enddaten der Aufgabe?
+Nur wenn der Planungsmodus des Projekts auf automatisch gestellt ist. Andernfalls müssen Sie den Zeitplan ggf. mit `project.calculateCriticalPath()` neu berechnen.
 
-**Q: Aktualisiert das Ändern der Dauer automatisch die Start‑ und Enddaten der Aufgabe?**  
-A: Nur wenn der Planungsmodus des Projekts auf automatisch gestellt ist. Andernfalls müssen Sie den Zeitplan ggf. mit `project.calculateCriticalPath()` neu berechnen.
+### Ist es möglich, die Dauer als Rohzahl abzurufen?
+Rufen Sie `duration.getTimeSpan()` auf, um den numerischen Wert in der aktuellen Zeiteinheit zu erhalten.
 
-**Q: Ist es möglich, die Dauer als Rohzahl abzurufen?**  
-A: Rufen Sie `duration.getTimeSpan()` auf, um den numerischen Wert in der aktuellen Zeiteinheit zu erhalten.
-
-**Q: Was passiert, wenn ich mehr als die aktuelle Dauer subtrahiere?**  
-A: Die API wirft eine `ArgumentOutOfRangeException`. Validieren Sie stets, dass die resultierende Dauer positiv bleibt.
+### Was passiert, wenn ich mehr als die aktuelle Dauer subtrahiere?
+Die API wirft eine `ArgumentOutOfRangeException`. Validieren Sie stets, dass die resultierende Dauer positiv bleibt.
 
 ---
 

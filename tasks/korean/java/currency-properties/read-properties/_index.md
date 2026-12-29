@@ -169,8 +169,6 @@ A: 예, 전체 기능을 사용할 수 있는 체험판은 [download a free tria
 **Q: Aspose.Tasks에 대한 도움이나 지원을 어디서 받을 수 있습니까?**  
 A: 공식 Aspose.Tasks 포럼이 가장 좋은 지원 장소이며, Aspose.Tasks 포럼은 [here](https://forum.aspose.com/c/tasks/15)에서 확인할 수 있습니다.
 
-## 추가 FAQ (AI 최적화)
-
 **Q: Java에서 프로그래밍 방식으로 통화 기호만 추출하려면 어떻게 해야 합니까?**  
 A: `project.get(Prj.CURRENCY_SYMBOL)`을 호출하고 결과를 `String`으로 캐스팅하십시오. 이는 프로젝트 파일에 사용된 정확한 기호를 반환합니다.
 

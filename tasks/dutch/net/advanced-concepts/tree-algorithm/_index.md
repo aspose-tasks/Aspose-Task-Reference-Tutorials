@@ -138,19 +138,21 @@ A4: Voor ondersteuning met betrekking tot Aspose.Tasks voor .NET kun je het [Asp
 
 A5: Ja, je kunt een tijdelijke licentie voor testdoeleinden verkrijgen via [hier](https://purchase.aspose.com/temporary-license/).
 
-## Veelgestelde vragen
+### Q6: Kan ik deze aanpak gebruiken met een bestaand groot projectbestand?
 
-**V: Kan ik deze aanpak gebruiken met een bestaand groot projectbestand?**  
-A: Absoluut. Het boomalgoritme werkt op elke `Project`‑instantie, ongeacht de grootte.
+A6: Absoluut. Het boomalgoritme werkt op elke `Project`‑instantie, ongeacht de grootte.
 
-**V: Werkt het algoritme ook de kostenwaarden bij?**  
-A: Het voorbeeld richt zich op werk, maar je kunt het uitbreiden naar kosten door `Tsk.Cost` op een vergelijkbare manier te accumuleren.
+### Q7: Werkt het algoritme ook de kostenwaarden bij?
 
-**V: Welke .NET‑versies worden ondersteund?**  
-A: Aspose.Tasks ondersteunt .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ en .NET 6+.
+A7: Het voorbeeld richt zich op werk, maar je kunt het uitbreiden naar kosten door `Tsk.Cost` op een vergelijkbare manier te accumuleren.
 
-**V: Hoe ga ik om met meerdere resources per taak?**  
-A: Voeg elke resource toe met `project.ResourceAssignments.Add(task, resource)`; de accumulator zal hun werk automatisch optellen.
+### Q8: Welke .NET‑versies worden ondersteund?
+
+A8: Aspose.Tasks ondersteunt .NET Framework 4.5+, .NET Core 3.1+, .NET 5+ en .NET 6+.
+
+### Q9: Hoe ga ik om met meerdere resources per taak?
+
+A9: Voeg elke resource toe met `project.ResourceAssignments.Add(task, resource)`; de accumulator zal hun werk automatisch optellen.
 
 ---
 

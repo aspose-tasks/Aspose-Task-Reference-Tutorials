@@ -154,19 +154,21 @@ A4: Även om Aspose.Tasks tillhandahåller standardstapelstilar kan utvecklare o
 
 A5: Ja, du kan programatiskt hämta och ändra befintliga stapelstilar med Aspose.Tasks för .NET API.
 
-## Vanliga frågor
+### Q6: Hur ändrar jag stapelfärgen för vanliga uppgifter istället för milstolpar?
 
-**Q: Hur ändrar jag stapelfärgen för vanliga uppgifter istället för milstolpar?**  
-A: Ange `style.ItemType = BarItemType.Task;` och tilldela `style.BarColor` till önskad `Color`.
+A6: Ange `style.ItemType = BarItemType.Task;` och tilldela `style.BarColor` till önskad `Color`.
 
-**Q: Kan jag använda detta tillvägagångssätt för att styla staplar vid export till HTML?**  
-A: Ja. Använd `HtmlSaveOptions` och fyll dess `BarStyles`‑samling på samma sätt.
+### Q7: Kan jag använda detta tillvägagångssätt för att styla staplar vid export till HTML?
 
-**Q: Finns det någon gräns för hur många stapelstilar jag kan definiera?**  
-A: Praktiskt sett ingen; du kan lägga till så många du behöver, men tänk på prestanda för mycket stora samlingar.
+A7: Ja. Använd `HtmlSaveOptions` och fyll dess `BarStyles`‑samling på samma sätt.
 
-**Q: Behöver jag anropa `project.Calculate()` efter att ha ändrat stilar?**  
-A: Nej, stilar tillämpas under sparoperationen; omräkning behövs bara för schemaläggningsändringar.
+### Q8: Finns det någon gräns för hur många stapelstilar jag kan definiera?
+
+A8: Praktiskt sett ingen; du kan lägga till så många du behöver, men tänk på prestanda för mycket stora samlingar.
+
+### Q9: Behöver jag anropa `project.Calculate()` efter att ha ändrat stilar?
+
+A9: Nej, stilar tillämpas under sparoperationen; omräkning behövs bara för schemaläggningsändringar.
 
 ---
 

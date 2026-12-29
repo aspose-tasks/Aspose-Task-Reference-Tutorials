@@ -143,30 +143,32 @@ Az Aspose.Tasks for Java kihasználásával könnyedén **számíthatja ki a var
 ## Gyakran Ismételt Kérdések
 ### Q: Használhatom az Aspose.Tasks for Java‑t a erőforrás‑hozzárendelési költségek dinamikus számítására?
 A: Igen, dinamikusan számíthatja ki a hozzárendelési költségeket az Aspose.Tasks for Java API‑val.  
+
 ### Q: Az Aspose.Tasks for Java kompatibilis minden projektfájl‑formátummal?
 A: Az Aspose.Tasks for Java számos projektfájl‑formátumot támogat, többek között az MPP, XML és MPX formátumokat.  
+
 ### Q: Hogyan kaphatok támogatást az Aspose.Tasks for Java‑hoz?
 A: Támogatást a [Aspose.Tasks fórumon](https://forum.aspose.com/c/tasks/15) vagy közvetlenül az Aspose ügyfélszolgálatán keresztül kaphat.  
+
 ### Q: Próbálhatom-e ki az Aspose.Tasks for Java‑t vásárlás előtt?
 A: Igen, letölthet egy ingyenes próbaverziót a [weboldalról](https://releases.aspose.com/).  
+
 ### Q: Szükség van ideiglenes licencre az Aspose.Tasks for Java próbaverziójának használatához?
 A: Nem, a próbaverzió használatához nem szükséges ideiglenes licenc. Azonban termelési környezetben ajánlott licencet használni.
 
-## Gyakran Feltett Kérdések
-
-**Q: Hogyan exportálhatom a kiszámított költségvarianciát egy Excel‑jelentésbe?**  
+### Q: Hogyan exportálhatom a kiszámított költségvarianciát egy Excel‑jelentésbe?
 A: A hozzárendelések bejárása után használhatja az Aspose.Cells‑t a értékek egy táblázatba írásához, ahol minden hozzárendelés azonosítóját a CV‑hez rendeli.
 
-**Q: Lehetséges-e a hozzárendelések szűrése egy adott erőforrás szerint a variancia számítása előtt?**  
+### Q: Lehetséges-e a hozzárendelések szűrése egy adott erőforrás szerint a variancia számítása előtt?
 A: Igen, használhatja a `project.getResourceAssignments().where(ra -> ra.getResource().getUid() == desiredResourceId)` kifejezést a ciklus korlátozásához.
 
-**Q: Mit jelez egy negatív költségvariancia?**  
+### Q: Mit jelez egy negatív költségvariancia?
 A: A negatív CV azt jelenti, hogy a tényleges költség (ACWP) meghaladja a megkeresett értéket (BCWP), ami túlköltekezést jelez, amelyet vizsgálni kell.
 
-**Q: Frissíthetem a költségmezőket programozottan, majd menthetem a projektet?**  
+### Q: Frissíthetem a költségmezőket programozottan, majd menthetem a projektet?
 A: Természetesen. Használja a `ra.set(Asn.COST, new BigDecimal("1500"))` kifejezést, majd hívja a `project.save("updated.mpp")` metódust.
 
-**Q: Kezeli-e az Aspose.Tasks automatikusan a pénznemkonverziót?**  
+### Q: Kezeli-e az Aspose.Tasks automatikusan a pénznemkonverziót?
 A: A könyvtár nyers numerikus értékeket tárol; a szükséges konverziós logikát saját maga kell alkalmaznia a megjelenítés előtt.
 
 ---

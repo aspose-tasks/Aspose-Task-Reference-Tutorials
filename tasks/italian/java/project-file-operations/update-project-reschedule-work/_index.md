@@ -90,30 +90,32 @@ In questo tutorial, abbiamo illustrato come **aggiornare il lavoro del progetto*
 ## FAQ
 ### Q: Aspose.Tasks per Java può gestire strutture di progetto complesse?
 A: Sì, Aspose.Tasks per Java fornisce API robuste per gestire attività, dipendenze, risorse e altri elementi del progetto in modo efficiente.
+
 ### Q: È disponibile una versione di prova per Aspose.Tasks per Java?
 A: Sì, è possibile ottenere una versione di prova gratuita da [qui](https://releases.aspose.com/).
+
 ### Q: Come posso ottenere supporto per Aspose.Tasks per Java?
 A: Puoi visitare il [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) per qualsiasi assistenza o domanda.
+
 ### Q: Posso acquistare una licenza temporanea per Aspose.Tasks per Java?
 A: Sì, le licenze temporanee sono disponibili per l'acquisto [qui](https://purchase.aspose.com/temporary-license/).
+
 ### Q: Dove posso trovare la documentazione dettagliata per Aspose.Tasks per Java?
 A: Puoi consultare la documentazione [qui](https://reference.aspose.com/tasks/java/) per guide complete e riferimenti API.
 
-## Domande frequenti aggiuntive
-
-**Q: Come posso garantire che il file salvato sia compatibile con versioni precedenti di Microsoft Project?**  
+### Q: Come posso garantire che il file salvato sia compatibile con versioni precedenti di Microsoft Project?
 A: Salva il progetto usando `SaveFileFormat.Xml`; XML è ampiamente supportato nelle varie versioni di Project.
 
-**Q: Posso riprogrammare solo un sottoinsieme di attività invece dell'intero progetto?**  
+### Q: Posso riprogrammare solo un sottoinsieme di attività invece dell'intero progetto?
 A: Sì, puoi iterare sulle attività specifiche e chiamare `task.setStart(date)` dopo aver calcolato la nuova data di inizio.
 
-**Q: Cosa succede alle assegnazioni delle risorse quando riprogrammo il lavoro non completato?**  
+### Q: Cosa succede alle assegnazioni delle risorse quando riprogrammo il lavoro non completato?
 A: Le assegnazioni delle risorse vengono spostate automaticamente per corrispondere alle nuove date di inizio delle attività, preservando la logica di allocazione.
 
-**Q: È possibile annullare programmaticamente un'operazione di riprogrammazione?**  
+### Q: È possibile annullare programmaticamente un'operazione di riprogrammazione?
 A: Puoi ricaricare il file di progetto originale (o un backup) per ripristinare le modifiche.
 
-**Q: Aspose.Tasks supporta il salvataggio in altri formati come .mpp?**  
+### Q: Aspose.Tasks supporta il salvataggio in altri formati come .mpp?
 A: Assolutamente. Usa `SaveFileFormat.MPP` per salvare nel formato nativo di Microsoft Project.
 
 ---

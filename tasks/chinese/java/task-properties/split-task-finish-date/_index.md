@@ -96,19 +96,17 @@ A4: 访问支持论坛[此处](https://forum.aspose.com/c/tasks/15)。
 ### Q5: Can I purchase Aspose.Tasks?
 A5: 是的，您可以在[此处](https://purchase.aspose.com/buy)购买。
 
-## Additional Frequently Asked Questions
+### Q6: Can I use this technique with a custom calendar?
+A6: 当然可以。只需将 `project.get(Prj.CALENDAR)` 替换为您自定义的 `Calendar` 实例。
 
-**Q: Can I use this technique with a custom calendar?**  
-A: 当然可以。只需将 `project.get(Prj.CALENDAR)` 替换为您自定义的 `Calendar` 实例。
+### Q7: Does the method consider non‑working days?
+A7: 会的，计算完成日期时会应用日历中定义的工作时间。
 
-**Q: Does the method consider non‑working days?**  
-A: 会的，计算完成日期时会应用日历中定义的工作时间。
+### Q8: Is there a way to retrieve the finish date for fractional hours (e.g., 3.5 hours)?
+A8: 将 `double` 值（如 `3.5d`）传递给 `getTaskFinishDateFromDuration` 即可，API 能处理小数时长。
 
-**Q: Is there a way to retrieve the finish date for fractional hours (e.g., 3.5 hours)?**  
-A: 将 `double` 值（如 `3.5d`）传递给 `getTaskFinishDateFromDuration` 即可，API 能处理小数时长。
-
-**Q: How do I format the output date?**  
-A: 使用 `java.time.format.DateTimeFormatter` 对返回的 `Date` 对象进行格式化，以显示您需要的日期格式。
+### Q9: How do I format the output date?
+A9: 使用 `java.time.format.DateTimeFormatter` 对返回的 `Date` 对象进行格式化，以显示您需要的日期格式。
 
 ---
 

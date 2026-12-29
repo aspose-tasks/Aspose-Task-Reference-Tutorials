@@ -170,7 +170,6 @@ A: Có, bản dùng thử đầy đủ chức năng có sẵn từ [download a f
 **Q: Tôi có thể tìm kiếm trợ giúp hoặc hỗ trợ cho Aspose.Tasks ở đâu?**  
 A: Diễn đàn chính thức của Aspose.Tasks là nơi tốt nhất để được hỗ trợ – truy cập diễn đàn Aspose.Tasks [tại đây](https://forum.aspose.com/c/tasks/15).
 
-## Câu hỏi thường gặp bổ sung (tối ưu AI)
 **Q: Làm thế nào để tôi trích xuất chỉ ký hiệu tiền tệ trong Java một cách lập trình?**  
 A: Gọi `project.get(Prj.CURRENCY_SYMBOL)` và ép kiểu kết quả thành `String`. Điều này trả về ký hiệu chính xác được sử dụng trong tệp dự án.
 

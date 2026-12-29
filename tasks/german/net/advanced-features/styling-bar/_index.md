@@ -152,19 +152,21 @@ A4: Obwohl Aspose.Tasks Standard‑Balkenstile bereitstellt, können Entwickler 
 
 A5: Ja, Sie können vorhandene Balkenstile programmgesteuert über die Aspose.Tasks‑API für .NET abrufen und ändern.
 
-## Häufig gestellte Fragen
+### Q6: Wie ändere ich die Balkenfarbe für reguläre Aufgaben statt für Meilensteine?
 
-**Q: Wie ändere ich die Balkenfarbe für reguläre Aufgaben statt für Meilensteine?**  
-A: Setzen Sie `style.ItemType = BarItemType.Task;` und weisen Sie `style.BarColor` die gewünschte `Color` zu.
+A6: Setzen Sie `style.ItemType = BarItemType.Task;` und weisen Sie `style.BarColor` die gewünschte `Color` zu.
 
-**Q: Kann ich diesen Ansatz verwenden, um Balken beim Export nach HTML zu formatieren?**  
-A: Ja. Verwenden Sie `HtmlSaveOptions` und füllen Sie dessen `BarStyles`‑Sammlung auf dieselbe Weise.
+### Q7: Kann ich diesen Ansatz verwenden, um Balken beim Export nach HTML zu formatieren?
 
-**Q: Gibt es ein Limit für die Anzahl der Balkenstile, die ich definieren kann?**  
-A: Praktisch gibt es kein Limit; Sie können beliebig viele hinzufügen, sollten jedoch die Leistung bei sehr großen Sammlungen im Auge behalten.
+A7: Ja. Verwenden Sie `HtmlSaveOptions` und füllen Sie dessen `BarStyles`‑Sammlung auf dieselbe Weise.
 
-**Q: Muss ich `project.Calculate()` nach dem Ändern von Stilen aufrufen?**  
-A: Nein, die Stile werden während des Speicher‑Vorgangs angewendet; eine Neuberechnung ist nur bei Terminplanänderungen erforderlich.
+### Q8: Gibt es ein Limit für die Anzahl der Balkenstile, die ich definieren kann?
+
+A8: Praktisch gibt es kein Limit; Sie können beliebig viele hinzufügen, sollten jedoch die Leistung bei sehr großen Sammlungen im Auge behalten.
+
+### Q9: Muss ich `project.Calculate()` nach dem Ändern von Stilen aufrufen?
+
+A9: Nein, die Stile werden während des Speicher‑Vorgangs angewendet; eine Neuberechnung ist nur bei Terminplanänderungen erforderlich.
 
 ---
 

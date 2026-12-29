@@ -100,23 +100,26 @@ Tính toán **đường dẫn quan trọng trong MS Project** bằng Aspose.Task
 ## Câu hỏi thường gặp
 ### Q: Tôi có thể sử dụng Aspose.Tasks cho Java với bất kỳ phiên bản tệp MS Project nào không?
 A: Có, Aspose.Tasks cho Java hỗ trợ nhiều phiên bản tệp MS Project, bao gồm các tệp .mpp từ MS Project 2003 đến MS Project 2019.  
+
 ### Q: Có bản dùng thử miễn phí cho Aspose.Tasks cho Java không?
 A: Có, bạn có thể tải bản dùng thử miễn phí từ [here](https://releases.aspose.com/).  
+
 ### Q: Tôi có thể tìm hỗ trợ cho Aspose.Tasks cho Java ở đâu?
 A: Bạn có thể tìm hỗ trợ trên [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).  
+
 ### Q: Tôi có thể mua giấy phép tạm thời cho Aspose.Tasks cho Java không?
 A: Có, bạn có thể mua giấy phép tạm thời từ [here](https://purchase.aspose.com/temporary-license/).  
+
 ### Q: Làm sao tôi mua Aspose.Tasks cho Java?
 A: Bạn có thể mua Aspose.Tasks cho Java từ trang web [here](https://purchase.aspose.com/buy).
 
-## Câu hỏi thường gặp
-**Q: Đặt chế độ tính toán tự động có ảnh hưởng đến hiệu năng không?**  
+### Q: Đặt chế độ tính toán tự động có ảnh hưởng đến hiệu năng không?
 A: Nó sẽ kích hoạt việc tính lại sau mỗi thay đổi, phù hợp cho các dự án vừa và nhỏ. Đối với lịch trình rất lớn, bạn có thể chuyển sang chế độ thủ công, thực hiện cập nhật hàng loạt, rồi tính lại một lần.
 
-**Q: Tôi có thể xuất đường dẫn quan trọng ra tệp CSV không?**  
+### Q: Tôi có thể xuất đường dẫn quan trọng ra tệp CSV không?
 A: Có—lặp qua `project.getCriticalPath()` và ghi các thuộc tính của mỗi công việc vào tệp CSV bằng I/O chuẩn của Java.
 
-**Q: Có thể làm nổi bật các công việc quan trọng trong tệp .mpp gốc không?**  
+### Q: Có thể làm nổi bật các công việc quan trọng trong tệp .mpp gốc không?
 A: Chắc chắn. Đặt cờ `Tsk.IS_CRITICAL` hoặc chỉnh sửa định dạng công việc qua API và sau đó lưu dự án.
 
 ---

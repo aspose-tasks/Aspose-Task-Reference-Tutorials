@@ -158,21 +158,20 @@ You can get support from the Aspose.Tasks community forum (https://forum.aspose.
 ### Can I purchase a temporary license for Aspose.Tasks?
 Yes, temporary licenses are available for purchase on the Aspose temporary license page (https://purchase.aspose.com/temporary-license/).
 
-## FAQ
-**Q: How do I integrate this code into a web service?**  
-A: Wrap the project creation and stream‑saving logic inside a REST endpoint, then return the stream’s byte array as the HTTP response.
+### How do I integrate this code into a web service?
+Wrap the project creation and stream‑saving logic inside a REST endpoint, then return the stream’s byte array as the HTTP response.
 
-**Q: Can I save the project to a memory stream instead of a file?**  
-A: Yes, replace `Files.newOutputStream` with a `java.io.ByteArrayOutputStream` and pass it to `newProject.save`.
+### Can I save the project to a memory stream instead of a file?
+Yes, replace `Files.newOutputStream` with a `java.io.ByteArrayOutputStream` and pass it to `newProject.save`.
 
-**Q: What if I need to add tasks after creating the empty project?**  
-A: Use the `Project.getRootTask().getChildren().add(new Task())` API before calling `save`.
+### What if I need to add tasks after creating the empty project?
+Use the `Project.getRootTask().getChildren().add(new Task())` API before calling `save`.
 
-**Q: Does Aspose.Tasks support version‑specific features like Agile boards?**  
-A: The library supports most features of modern Project files, including Agile‑related fields, but you must use the appropriate `SaveFileFormat`.
+### Does Aspose.Tasks support version‑specific features like Agile boards?
+The library supports most features of modern Project files, including Agile‑related fields, but you must use the appropriate `SaveFileFormat`.
 
-**Q: How can I ensure the generated XML conforms to the MS Project schema?**  
-A: The library automatically validates the output against the official schema when saving in `Xml` format.
+### How can I ensure the generated XML conforms to the MS Project schema?
+The library automatically validates the output against the official schema when saving in `Xml` format.
 
 ---
 

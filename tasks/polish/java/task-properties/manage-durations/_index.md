@@ -112,22 +112,20 @@ Tymczasową licencję możesz pobrać [tutaj](https://purchase.aspose.com/tempor
 ### Czy dostępna jest darmowa wersja próbna Aspose.Tasks?
 Tak, darmową wersję próbną znajdziesz [tutaj](https://releases.aspose.com/), aby wypróbować Aspose.Tasks przed zakupem.
 
-## Najczęściej zadawane pytania
+### Jak zmienić czas trwania zadania po jego ustawieniu?
+Pobierz bieżący czas trwania za pomocą `task.get(Tsk.DURATION)`, zmodyfikuj go (np. `add`, `subtract` lub `convert`) i ustaw ponownie przy użyciu `task.set(Tsk.DURATION, newDuration)`.
 
-**P: Jak zmienić czas trwania zadania po jego ustawieniu?**  
-O: Pobierz bieżący czas trwania za pomocą `task.get(Tsk.DURATION)`, zmodyfikuj go (np. `add`, `subtract` lub `convert`) i ustaw ponownie przy użyciu `task.set(Tsk.DURATION, newDuration)`.
+### Czy mogę ustawić czas trwania w minutach?
+Tak, użyj `TimeUnitType.Minute` przy wywołaniu `project.getDuration(value, TimeUnitType.Minute)`.
 
-**P: Czy mogę ustawić czas trwania w minutach?**  
-O: Tak, użyj `TimeUnitType.Minute` przy wywołaniu `project.getDuration(value, TimeUnitType.Minute)`.
+### Czy zmiana czasu trwania automatycznie aktualizuje daty rozpoczęcia i zakończenia zadania?
+Tylko jeśli tryb harmonogramowania projektu jest ustawiony na automatyczny. W przeciwnym razie może być konieczne ponowne przeliczenie harmonogramu przy użyciu `project.calculateCriticalPath()`.
 
-**P: Czy zmiana czasu trwania automatycznie aktualizuje daty rozpoczęcia i zakończenia zadania?**  
-O: Tylko jeśli tryb harmonogramowania projektu jest ustawiony na automatyczny. W przeciwnym razie może być konieczne ponowne przeliczenie harmonogramu przy użyciu `project.calculateCriticalPath()`.
+### Czy można uzyskać czas trwania jako surową liczbę?
+Wywołaj `duration.getTimeSpan()`, aby otrzymać wartość liczbową w bieżącej jednostce czasu.
 
-**P: Czy można uzyskać czas trwania jako surową liczbę?**  
-O: Wywołaj `duration.getTimeSpan()`, aby otrzymać wartość liczbową w bieżącej jednostce czasu.
-
-**P: Co się stanie, jeśli odejmę więcej niż wynosi bieżący czas trwania?**  
-O: API wyrzuci `ArgumentOutOfRangeException`. Zawsze waliduj, aby wynikowy czas trwania pozostał dodatni.
+### Co się stanie, jeśli odejmę więcej niż wynosi bieżący czas trwania?
+API wyrzuci `ArgumentOutOfRangeException`. Zawsze waliduj, aby wynikowy czas trwania pozostał dodatni.
 
 ---
 

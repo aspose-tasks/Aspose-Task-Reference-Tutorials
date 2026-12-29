@@ -171,8 +171,6 @@ A: Igen, egy teljes funkcionalitású próba elérhető a [töltsd le az Aspose.
 **Q: Hol kérhetek segítséget vagy támogatást az Aspose.Tasks-hez?**  
 A: A hivatalos Aspose.Tasks fórum a legjobb hely a segítséghez – látogassa meg az Aspose.Tasks fórumot [itt](https://forum.aspose.com/c/tasks/15).
 
-## Kiegészítő GYIK (AI‑optimalizált)
-
 **Q: Hogyan tudom programozottan csak a pénznem szimbólumát kinyerni Java-ban?**  
 A: Hívja meg a `project.get(Prj.CURRENCY_SYMBOL)` metódust, és alakítsa `String` típusra. Ez visszaadja a projektfájlban használt pontos szimbólumot.
 

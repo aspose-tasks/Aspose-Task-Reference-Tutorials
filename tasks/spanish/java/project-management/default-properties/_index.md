@@ -133,20 +133,25 @@ Al seguir estos pasos, ha **cargado un archivo MPP en Java** con éxito, inspecc
 
 ## Preguntas frecuentes
 
-**P: ¿Puedo usar Aspose.Tasks con otros lenguajes de programación?**  
-**R: Sí, Aspose.Tasks también está disponible para .NET, Python y otras plataformas.**
+**¿Puedo usar Aspose.Tasks con otros lenguajes de programación?**
 
-**P: ¿Es Aspose.Tasks adecuado tanto para uso personal como empresarial?**  
-**R: ¡Absolutamente! Escala desde pequeños proyectos personales hasta grandes carteras empresariales.**
+**Sí, Aspose.Tasks también está disponible para .NET, Python y otras plataformas.**
 
-**P: ¿Aspose.Tasks ofrece soporte al cliente?**  
-**R: Sí, puede encontrar asistencia y soporte comunitario en el [Aspose.Tasks foro](https://forum.aspose.com/c/tasks/15).**
+**¿Es Aspose.Tasks adecuado tanto para uso personal como empresarial?**
 
-**P: ¿Puedo probar Aspose.Tasks antes de comprar?**  
-**R: ¡Por supuesto! Puede obtener una prueba gratuita desde el [sitio web](https://releases.aspose.com/).**
+**¡Absolutamente! Escala desde pequeños proyectos personales hasta grandes carteras empresariales.**
 
-**P: ¿Cómo puedo obtener una licencia temporal para Aspose.Tasks?**  
-**R: Puede obtener una licencia temporal desde la [página de compra](https://purchase.aspose.com/temporary-license/) para propósitos de prueba y evaluación.**
+**¿Aspose.Tasks ofrece soporte al cliente?**
+
+**Sí, puede encontrar asistencia y soporte comunitario en el [Aspose.Tasks foro](https://forum.aspose.com/c/tasks/15).**
+
+**¿Puedo probar Aspose.Tasks antes de comprar?**
+
+**¡Por supuesto! Puede obtener una prueba gratuita desde el [sitio web](https://releases.aspose.com/).**
+
+**¿Cómo puedo obtener una licencia temporal para Aspose.Tasks?**
+
+**Puede obtener una licencia temporal desde la [página de compra](https://purchase.aspose.com/temporary-license/) para propósitos de prueba y evaluación.**
 
 ## Conclusión
 En este tutorial cubrimos cómo **cargar MPP file Java** proyectos, leer y modificar sus propiedades predeterminadas, y guardar los cambios usando Aspose.Tasks para Java. Incorporar estas técnicas en sus aplicaciones le ayudará a automatizar tareas de gestión de proyectos, aplicar valores predeterminados consistentes y reducir el esfuerzo manual.

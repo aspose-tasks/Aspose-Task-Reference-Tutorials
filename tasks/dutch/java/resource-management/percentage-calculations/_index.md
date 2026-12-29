@@ -105,23 +105,6 @@ De code controleert eerst of de resource een naam heeft en print vervolgens de *
 - **Onjuiste percentages** – Controleer of de resource daadwerkelijk toegewezen werk heeft; anders is het percentage `0`.  
 - **Licentiefouten** – Gebruik een geldige Aspose.Tasks‑licentie of een tijdelijke evaluatielicentie om runtime‑beperkingen te vermijden.
 
-## Veelgestelde vragen (Origineel)
-
-### Kan ik Aspose.Tasks voor Java gebruiken met andere Java‑frameworks?
-Ja, Aspose.Tasks voor Java is compatibel met diverse Java‑frameworks zoals Spring, Hibernate en meer.
-
-### Ondersteunt Aspose.Tasks alle versies van Microsoft Project‑bestanden?
-Aspose.Tasks biedt ondersteuning voor alle versies van Microsoft Project‑bestanden, inclusief MPP, MPT, XML en meer.
-
-### Kan ik project‑schema's manipuleren met Aspose.Tasks?
-Absoluut, Aspose.Tasks biedt uitgebreide functies voor het manipuleren van projectschema's, inclusief taken, resources, agenda's en meer.
-
-### Is er een community‑forum voor Aspose.Tasks‑ondersteuning?
-Ja, je kunt hulp vinden en in contact komen met andere gebruikers op het Aspose.Tasks community‑forum [hier](https://forum.aspose.com/c/tasks/15).
-
-### Biedt Aspose.Tasks tijdelijke licenties voor evaluatiedoeleinden?
-Ja, je kunt een tijdelijke licentie voor evaluatie verkrijgen via [hier](https://purchase.aspose.com/temporary-license/).
-
 ## Aanvullende FAQ
 
 **Q:** Hoe formatteer ik de output om percentages met een %‑teken weer te geven?  
@@ -135,6 +118,21 @@ Ja, je kunt een tijdelijke licentie voor evaluatie verkrijgen via [hier](https:/
 
 **Q:** Werkt dit met Project Online (cloud)‑bestanden?  
 **A:** Je moet eerst het .mpp‑bestand lokaal downloaden; Aspose.Tasks werkt met het bestandsformaat, niet direct met de cloudservice.
+
+**Q: Kan ik Aspose.Tasks voor Java gebruiken met andere Java‑frameworks?**  
+**A:** Ja, Aspose.Tasks voor Java is compatibel met diverse Java‑frameworks zoals Spring, Hibernate en meer.
+
+**Q: Ondersteunt Aspose.Tasks alle versies van Microsoft Project‑bestanden?**  
+**A:** Aspose.Tasks biedt ondersteuning voor alle versies van Microsoft Project‑bestanden, inclusief MPP, MPT, XML en meer.
+
+**Q: Kan ik project‑schema's manipuleren met Aspose.Tasks?**  
+**A:** Absoluut, Aspose.Tasks biedt uitgebreide functies voor het manipuleren van projectschema's, inclusief taken, resources, agenda's en meer.
+
+**Q: Is er een community‑forum voor Aspose.Tasks‑ondersteuning?**  
+**A:** Ja, je kunt hulp vinden en in contact komen met andere gebruikers op het Aspose.Tasks community‑forum [hier](https://forum.aspose.com/c/tasks/15).
+
+**Q: Biedt Aspose.Tasks tijdelijke licenties voor evaluatiedoeleinden?**  
+**A:** Ja, je kunt een tijdelijke licentie voor evaluatie verkrijgen via [hier](https://purchase.aspose.com/temporary-license/).
 
 ## Gekwantificeerde voordelen van het gebruik van Aspose.Tasks
 Aspose.Tasks ondersteunt **30+ bestandsformaten** (MPP, MPT, XML, CSV, enz.) en kan projecten verwerken met **tot 10.000 taken** terwijl het geheugenverbruik onder 200 MB blijft door streaming van gegevens. Het **alleen‑lezen `Rsc.PERCENT_WORK_COMPLETE`**‑veld wordt berekend in O(n) tijd, wat snelle ophalen garandeert, zelfs voor grote schema's.

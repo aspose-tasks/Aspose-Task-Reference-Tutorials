@@ -185,22 +185,25 @@ O4: Tak, Aspose.Tasks umożliwia eksportowanie kalendarzy do różnych formatów
 
 O5: Oczywiście, możesz definiować godziny pracy dla poszczególnych dni, używając wyjątków w kalendarzu.
 
-## Najczęściej zadawane pytania
+### P6: Jaki jest najlepszy sposób ustawienia kalendarza zmiany 24‑godzinnej?
 
-**Q: Jaki jest najlepszy sposób ustawienia kalendarza zmiany 24‑godzinnej?**  
-A: Utwórz nowy kalendarz, wyczyść istniejące wpisy `WorkingTime` i dodaj pojedynczy zakres `WorkingTime` od 00:00 do 24:00 dla każdego dnia roboczego.
+O6: Utwórz nowy kalendarz, wyczyść istniejące wpisy `WorkingTime` i dodaj pojedynczy zakres `WorkingTime` od 00:00 do 24:00 dla każdego dnia roboczego.
 
-**Q: Czy mogę skopiować kalendarz z jednego projektu do drugiego?**  
-A: Tak — wyeksportuj kalendarz do XML używając `project.Save`, a następnie zaimportuj go do innego projektu za pomocą `new Project(xmlPath)`.
+### P7: Czy mogę skopiować kalendarz z jednego projektu do drugiego?
 
-**Q: Jak programowo importować kalendarze z Microsoft Project?**  
-A: Załaduj plik MPP przy użyciu `new Project("source.mpp")`; kalendarze będą dostępne poprzez `project.Calendars`.
+O7: Tak — wyeksportuj kalendarz do XML używając `project.Save`, a następnie zaimportuj go do innego projektu za pomocą `new Project(xmlPath)`.
 
-**Q: Czy istnieje limit liczby kalendarzy w projekcie?**  
-A: Praktycznie nie; kolekcja może pomieścić tyle kalendarzy, ile pozwala pamięć, ale warto utrzymać listę w rozsądnych granicach dla wydajności.
+### P8: Jak programowo importować kalendarze z Microsoft Project?
 
-**Q: Czy zmiany w kalendarzu automatycznie aktualizują zadania, które go używają?**  
-A: Tak — zadania powiązane z kalendarzem odzwierciedlają zaktualizowane godziny pracy po zapisaniu projektu.
+O8: Załaduj plik MPP przy użyciu `new Project("source.mpp")`; kalendarze będą dostępne poprzez `project.Calendars`.
+
+### P9: Czy istnieje limit liczby kalendarzy w projekcie?
+
+O9: Praktycznie nie; kolekcja może pomieścić tyle kalendarzy, ile pozwala pamięć, ale warto utrzymać listę w rozsądnych granicach dla wydajności.
+
+### P10: Czy zmiany w kalendarzu automatycznie aktualizują zadania, które go używają?
+
+O10: Tak — zadania powiązane z kalendarzem odzwierciedlają zaktualizowane godziny pracy po zapisaniu projektu.
 
 ---
 

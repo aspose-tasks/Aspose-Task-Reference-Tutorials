@@ -93,19 +93,17 @@ A4: Kunjungi forum dukungan [di sini](https://forum.aspose.com/c/tasks/15).
 ### Q5: Can I purchase Aspose.Tasks?
 A5: Ya, Anda dapat membelinya [di sini](https://purchase.aspose.com/buy).
 
-## Additional Frequently Asked Questions
+### Q6: Can I use this technique with a custom calendar?
+A6: Tentu saja. Ganti `project.get(Prj.CALENDAR)` dengan instance `Calendar` khusus Anda.
 
-**Q: Can I use this technique with a custom calendar?**  
-A: Tentu saja. Ganti `project.get(Prj.CALENDAR)` dengan instance `Calendar` khusus Anda.
+### Q7: Does the method consider non‑working days?
+A7: Ya, definisi waktu kerja kalender diterapkan saat menghitung tanggal selesai.
 
-**Q: Does the method consider non‑working days?**  
-A: Ya, definisi waktu kerja kalender diterapkan saat menghitung tanggal selesai.
+### Q8: Is there a way to retrieve the finish date for fractional hours (e.g., 3.5 hours)?
+A8: Kirim nilai `double` seperti `3.5d` ke `getTaskFinishDateFromDuration`; API menangani durasi pecahan.
 
-**Q: Is there a way to retrieve the finish date for fractional hours (e.g., 3.5 hours)?**  
-A: Kirim nilai `double` seperti `3.5d` ke `getTaskFinishDateFromDuration`; API menangani durasi pecahan.
-
-**Q: How do I format the output date?**  
-A: Gunakan `java.time.format.DateTimeFormatter` pada objek `Date` yang dikembalikan untuk menampilkannya dalam format pilihan Anda.
+### Q9: How do I format the output date?
+A9: Gunakan `java.time.format.DateTimeFormatter` pada objek `Date` yang dikembalikan untuk menampilkannya dalam format pilihan Anda.
 
 ---
 

@@ -140,19 +140,21 @@ A4: Aspose.Tasks 관련 지원은 [Aspose.Tasks forum](https://forum.aspose.com/
 
 A5: 예, 테스트용 임시 라이선스는 [here](https://purchase.aspose.com/temporary-license/)에서 얻을 수 있습니다.
 
-## Frequently Asked Questions
+### Q6: Can I use this approach with an existing large project file?
 
-**Q: Can I use this approach with an existing large project file?**  
-A: 물론입니다. 트리 알고리즘은 크기에 관계없이 모든 `Project` 인스턴스에서 작동합니다.
+A6: 물론입니다. 트리 알고리즘은 크기에 관계없이 모든 `Project` 인스턴스에서 작동합니다.
 
-**Q: Does the algorithm also update cost values?**  
-A: 예제는 작업에 초점을 맞추지만, `Tsk.Cost`를 누적하는 방식으로 확장하면 비용도 업데이트할 수 있습니다.
+### Q7: Does the algorithm also update cost values?
 
-**Q: What .NET versions are supported?**  
-A: Aspose.Tasks는 .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, .NET 6+를 지원합니다.
+A7: 예제는 작업에 초점을 맞추지만, `Tsk.Cost`를 누적하는 방식으로 확장하면 비용도 업데이트할 수 있습니다.
 
-**Q: How do I handle multiple resources per task?**  
-A: `project.ResourceAssignments.Add(task, resource)`를 사용해 각 리소스를 추가하면 누산기가 자동으로 작업을 합산합니다.
+### Q8: What .NET versions are supported?
+
+A8: Aspose.Tasks는 .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, .NET 6+를 지원합니다.
+
+### Q9: How do I handle multiple resources per task?
+
+A9: `project.ResourceAssignments.Add(task, resource)`를 사용해 각 리소스를 추가하면 누산기가 자동으로 작업을 합산합니다.
 
 ---
 

@@ -157,21 +157,20 @@ Támogatást kaphat az Aspose.Tasks közösségi fórumon (https://forum.aspose.
 ### Vásárolhatok ideiglenes licencet az Aspose.Tasks‑hez?
 Igen, ideiglenes licencek vásárolhatók az Aspose ideiglenes licenc oldalán (https://purchase.aspose.com/temporary-license/).
 
-## GYIK
-**Q: Hogyan integrálhatom ezt a kódot egy webszolgáltatásba?**  
-A: Csomagolja a projekt létrehozási és adatfolyam‑mentési logikát egy REST végpontra, majd adja vissza az adatfolyam bájt tömbjét HTTP válaszként.
+### Hogyan integrálhatom ezt a kódot egy webszolgáltatásba?
+Csomagolja a projekt létrehozási és adatfolyam‑mentési logikát egy REST végpontra, majd adja vissza az adatfolyam bájt tömbjét HTTP válaszként.
 
-**Q: Menthetem a projektet memória adatfolyamra a fájl helyett?**  
-A: Igen, cserélje le a `Files.newOutputStream`‑t egy `java.io.ByteArrayOutputStream`‑re, és adja át a `newProject.save`‑nek.
+### Menthetem a projektet memória adatfolyamra a fájl helyett?
+Igen, cserélje le a `Files.newOutputStream`‑t egy `java.io.ByteArrayOutputStream`‑re, és adja át a `newProject.save`‑nek.
 
-**Q: Mi a teendő, ha feladatokat kell hozzáadni az üres projekt létrehozása után?**  
-A: Használja a `Project.getRootTask().getChildren().add(new Task())` API‑t a `save` meghívása előtt.
+### Mi a teendő, ha feladatokat kell hozzáadni az üres projekt létrehozása után?
+Használja a `Project.getRootTask().getChildren().add(new Task())` API‑t a `save` meghívása előtt.
 
-**Q: Támogatja az Aspose.Tasks a verzióspecifikus funkciókat, például az Agile táblákat?**  
-A: A könyvtár a modern projektfájlok legtöbb funkcióját támogatja, beleértve az Agile‑hez kapcsolódó mezőket, de a megfelelő `SaveFileFormat` használata szükséges.
+### Támogatja az Aspose.Tasks a verzióspecifikus funkciókat, például az Agile táblákat?
+A könyvtár a modern projektfájlok legtöbb funkcióját támogatja, beleértve az Agile‑hez kapcsolódó mezőket, de a megfelelő `SaveFileFormat` használata szükséges.
 
-**Q: Hogyan biztosíthatom, hogy a generált XML megfeleljen az MS Project sémának?**  
-A: A könyvtár automatikusan ellenőrzi a kimenetet a hivatalos séma szerint, amikor `Xml` formátumban ment.
+### Hogyan biztosíthatom, hogy a generált XML megfeleljen az MS Project sémának?
+A könyvtár automatikusan ellenőrzi a kimenetet a hivatalos séma szerint, amikor `Xml` formátumban ment.
 
 ---
 

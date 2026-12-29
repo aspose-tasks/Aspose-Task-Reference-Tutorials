@@ -140,22 +140,25 @@ A4: Sie können Hilfe erhalten und an Diskussionen im [Aspose.Tasks‑Forum](htt
 
 A5: Sie können eine Lizenz für Aspose.Tasks über die Website [hier](https://purchase.aspose.com/buy) erwerben.
 
-## Häufig gestellte Fragen
+### Q6: Kann ich diesen Code in einer .NET Core‑Anwendung verwenden?
 
-**Q: Kann ich diesen Code in einer .NET Core‑Anwendung verwenden?**  
-A: Absolut. Aspose.Tasks für .NET unterstützt .NET Core 3.1 und spätere Versionen vollständig.
+A6: Absolut. Aspose.Tasks für .NET unterstützt .NET Core 3.1 und spätere Versionen vollständig.
 
-**Q: Wie ändere ich die Wiederholung zu „letzter Werktag des Monats“?**  
-A: Verwenden Sie `ByMonthDayRepetition` mit `DayPosition = -1` (negative Werte zählen vom Monatsende) und setzen Sie `WeekDay` entsprechend.
+### Q7: Wie ändere ich die Wiederholung zu „letzter Werktag des Monats“?
 
-**Q: Was passiert, wenn der Wiederholungszeitraum den Projektkalender überschreitet?**  
-A: Die API respektiert den Projektkalender; Vorkommnisse, die auf Nicht‑Arbeitstage fallen, werden entweder übersprungen oder basierend auf den Kalendereinstellungen verschoben.
+A7: Verwenden Sie `ByMonthDayRepetition` mit `DayPosition = -1` (negative Werte zählen vom Monatsende) und setzen Sie `WeekDay` entsprechend.
 
-**Q: Ist es möglich, ein bestimmtes Vorkommen einer wiederkehrenden Aufgabe zu löschen?**  
-A: Ja. Nachdem Sie die wiederkehrende Aufgabe hinzugefügt haben, können Sie einzelne Vorkommen über `Task.GetOccurrences()` abrufen und die nicht benötigten löschen.
+### Q8: Was passiert, wenn der Wiederholungszeitraum den Projektkalender überschreitet?
 
-**Q: Handhabt Aspose.Tasks Zeitzonen‑Unterschiede automatisch?**  
-A: Die Bibliothek speichert Daten in UTC; bei Bedarf können Sie mit den Standard‑.NET‑`DateTime`‑Methoden in die lokale Zeit konvertieren.
+A8: Die API respektiert den Projektkalender; Vorkommnisse, die auf Nicht‑Arbeitstage fallen, werden entweder übersprungen oder basierend auf den Kalendereinstellungen verschoben.
+
+### Q9: Ist es möglich, ein bestimmtes Vorkommen einer wiederkehrenden Aufgabe zu löschen?
+
+A9: Ja. Nachdem Sie die wiederkehrende Aufgabe hinzugefügt haben, können Sie einzelne Vorkommen über `Task.GetOccurrences()` abrufen und die nicht benötigten löschen.
+
+### Q10: Handhabt Aspose.Tasks Zeitzonen‑Unterschiede automatisch?
+
+A10: Die Bibliothek speichert Daten in UTC; bei Bedarf können Sie mit den Standard‑.NET‑`DateTime`‑Methoden in die lokale Zeit konvertieren.
 
 ---
 

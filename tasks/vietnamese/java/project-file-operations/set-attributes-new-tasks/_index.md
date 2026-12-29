@@ -84,6 +84,7 @@ Lưu dưới dạng XML bảo tồn toàn bộ cấu trúc dự án đồng th�
 - **Unexpected start dates** – Xác minh không có đoạn mã nào khác ghi đè `Prj.NEW_TASK_START_DATE` sau khi bạn đã đặt.
 
 ## Câu hỏi thường gặp
+
 **Q: Tôi có thể sử dụng Aspose.Tasks for Java để thao tác các tệp dự án hiện có không?**  
 A: Có, Aspose.Tasks for Java cung cấp chức năng phong phú để thao tác các tệp dự án hiện có, bao gồm đọc, sửa đổi và lưu chúng ở nhiều định dạng.
 
@@ -98,8 +99,8 @@ A: Giấy phép tạm thời cho Aspose.Tasks for Java có thể được lấy 
 
 **Q: Tôi có thể nhận hỗ trợ cho bất kỳ vấn đề hoặc câu hỏi nào liên quan đến Aspose.Tasks for Java ở đâu?**  
 A: Bạn có thể nhận hỗ trợ và tương tác với cộng đồng trên [Aspose.Tasks for Java support forum](https://forum.aspose.com/c/tasks/15).
-
 **Câu hỏi bổ sung**
+
 **Q: Tôi có thể thay đổi ngày bắt đầu mặc định sau khi tạo dự án không?**  
 A: Có, bạn có thể gọi `prj.set(Prj.NEW_TASK_START_DATE, ...)` bất kỳ lúc nào trước khi thêm nhiệm vụ mới.
 

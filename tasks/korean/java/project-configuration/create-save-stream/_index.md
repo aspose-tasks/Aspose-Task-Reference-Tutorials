@@ -157,21 +157,20 @@ Aspose.Tasks 커뮤니티 포럼(https://forum.aspose.com/c/tasks/15)에서 지�
 ### Aspose.Tasks 임시 라이선스를 구매할 수 있나요?
 예, Aspose 임시 라이선스 페이지(https://purchase.aspose.com/temporary-license/)에서 임시 라이선스를 구매할 수 있습니다.
 
-## FAQ
-**Q: 이 코드를 웹 서비스에 어떻게 통합하나요?**  
-A: 프로젝트 생성 및 스트림 저장 로직을 REST 엔드포인트 안에 감싸고, 스트림의 바이트 배열을 HTTP 응답으로 반환하면 됩니다.
+### 이 코드를 웹 서비스에 어떻게 통합하나요?
+프로젝트 생성 및 스트림 저장 로직을 REST 엔드포인트 안에 감싸고, 스트림의 바이트 배열을 HTTP 응답으로 반환하면 됩니다.
 
-**Q: 파일 대신 메모리 스트림에 프로젝트를 저장할 수 있나요?**  
-A: 예, `Files.newOutputStream`을 `java.io.ByteArrayOutputStream`으로 교체하고 `newProject.save`에 전달하면 됩니다.
+### 파일 대신 메모리 스트림에 프로젝트를 저장할 수 있나요?
+예, `Files.newOutputStream`을 `java.io.ByteArrayOutputStream`으로 교체하고 `newProject.save`에 전달하면 됩니다.
 
-**Q: 빈 프로젝트를 만든 뒤 작업을 추가해야 하면 어떻게 하나요?**  
-A: `save` 호출 전에 `Project.getRootTask().getChildren().add(new Task())` API를 사용하십시오.
+### 빈 프로젝트를 만든 뒤 작업을 추가해야 하면 어떻게 하나요?
+`save` 호출 전에 `Project.getRootTask().getChildren().add(new Task())` API를 사용하십시오.
 
-**Q: Aspose.Tasks가 Agile 보드와 같은 버전‑특정 기능을 지원하나요?**  
-A: 라이브러리는 Agile 관련 필드를 포함한 최신 Project 파일의 대부분 기능을 지원하지만, 적절한 `SaveFileFormat`을 사용해야 합니다.
+### Aspose.Tasks가 Agile 보드와 같은 버전‑특정 기능을 지원하나요?
+라이브러리는 Agile 관련 필드를 포함한 최신 Project 파일의 대부분 기능을 지원하지만, 적절한 `SaveFileFormat`을 사용해야 합니다.
 
-**Q: 생성된 XML이 MS Project 스키마에 맞는지 어떻게 확인하나요?**  
-A: `Xml` 형식으로 저장할 때 라이브러리가 공식 스키마에 대해 자동으로 검증합니다.
+### 생성된 XML이 MS Project 스키마에 맞는지 어떻게 확인하나요?
+`Xml` 형식으로 저장할 때 라이브러리가 공식 스키마에 대해 자동으로 검증합니다.
 
 ---
 

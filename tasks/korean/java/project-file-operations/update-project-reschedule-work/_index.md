@@ -89,30 +89,32 @@ project.save(dataDir + "rescheduled.xml", SaveFileFormat.Xml);
 ## FAQ
 ### Q: Aspose.Tasks for Java가 복잡한 프로젝트 구조를 처리할 수 있나요?
 A: 예, Aspose.Tasks for Java는 작업, 종속성, 리소스 및 기타 프로젝트 요소를 효율적으로 관리할 수 있는 강력한 API를 제공합니다.  
+
 ### Q: Aspose.Tasks for Java용 체험 버전이 있나요?
 A: 예, [here](https://releases.aspose.com/)에서 무료 체험판을 받을 수 있습니다.  
+
 ### Q: Aspose.Tasks for Java에 대한 지원을 어떻게 받을 수 있나요?
 A: 지원이나 문의 사항이 있으면 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 를 방문하십시오.  
+
 ### Q: Aspose.Tasks for Java용 임시 라이선스를 구매할 수 있나요?
 A: 예, 임시 라이선스는 [here](https://purchase.aspose.com/temporary-license/)에서 구매할 수 있습니다.  
+
 ### Q: Aspose.Tasks for Java에 대한 자세한 문서는 어디서 찾을 수 있나요?
 A: 자세한 가이드와 API 참조는 [here](https://reference.aspose.com/tasks/java/)에서 확인할 수 있습니다.
 
-## 추가 자주 묻는 질문
-
-**Q: 저장된 파일이 이전 버전의 Microsoft Project와 호환되도록 하려면 어떻게 해야 하나요?**  
+### Q: 저장된 파일이 이전 버전의 Microsoft Project와 호환되도록 하려면 어떻게 해야 하나요?
 A: `SaveFileFormat.Xml`을 사용하여 프로젝트를 저장하십시오; XML은 다양한 Project 버전에서 널리 지원됩니다.
 
-**Q: 전체 프로젝트가 아니라 특정 작업 집합만 재일정할 수 있나요?**  
+### Q: 전체 프로젝트가 아니라 특정 작업 집합만 재일정할 수 있나요?
 A: 예, 특정 작업을 반복하면서 새 시작 날짜를 계산한 후 `task.setStart(date)`를 호출하면 됩니다.
 
-**Q: 미완료 작업을 재일정할 때 리소스 할당은 어떻게 되나요?**  
+### Q: 미완료 작업을 재일정할 때 리소스 할당은 어떻게 되나요?
 A: 리소스 할당은 새로운 작업 시작 날짜에 맞게 자동으로 이동되어 할당 로직을 유지합니다.
 
-**Q: 프로그래밍 방식으로 재일정 작업을 취소할 수 있나요?**  
+### Q: 프로그래밍 방식으로 재일정 작업을 취소할 수 있나요?
 A: 원본 프로젝트 파일(또는 백업)을 다시 로드하여 변경 사항을 되돌릴 수 있습니다.
 
-**Q: Aspose.Tasks가 .mpp와 같은 다른 형식으로 저장을 지원하나요?**  
+### Q: Aspose.Tasks가 .mpp와 같은 다른 형식으로 저장을 지원하나요?
 A: 물론입니다. `SaveFileFormat.MPP`를 사용하면 기본 Microsoft Project 형식으로 저장할 수 있습니다.
 
 ---

@@ -93,19 +93,17 @@ A4: Visite el foro de soporte [aquí](https://forum.aspose.com/c/tasks/15).
 ### Q5: ¿Puedo comprar Aspose.Tasks?
 A5: Sí, puede comprarlo [aquí](https://purchase.aspose.com/buy).
 
-## Preguntas frecuentes adicionales
+### Q6: ¿Puedo usar esta técnica con un calendario personalizado?
+A6: Por supuesto. Simplemente reemplace `project.get(Prj.CALENDAR)` con su instancia personalizada de `Calendar`.
 
-**P: ¿Puedo usar esta técnica con un calendario personalizado?**  
-R: Por supuesto. Simplemente reemplace `project.get(Prj.CALENDAR)` con su instancia personalizada de `Calendar`.
+### Q7: ¿El método considera los días no laborables?
+A7: Sí, se aplican las definiciones de tiempo laborable del calendario al calcular la fecha de finalización.
 
-**P: ¿El método considera los días no laborables?**  
-R: Sí, se aplican las definiciones de tiempo laborable del calendario al calcular la fecha de finalización.
+### Q8: ¿Hay una forma de obtener la fecha de finalización para horas fraccionarias (p. ej., 3.5 horas)?
+A8: Pase un valor `double` como `3.5d` a `getTaskFinishDateFromDuration`; la API maneja duraciones fraccionarias.
 
-**P: ¿Hay una forma de obtener la fecha de finalización para horas fraccionarias (p. ej., 3.5 horas)?**  
-R: Pase un valor `double` como `3.5d` a `getTaskFinishDateFromDuration`; la API maneja duraciones fraccionarias.
-
-**P: ¿Cómo formateo la fecha de salida?**  
-R: Utilice `java.time.format.DateTimeFormatter` sobre el objeto `Date` devuelto para mostrarlo en el formato que prefiera.
+### Q9: ¿Cómo formateo la fecha de salida?
+A9: Utilice `java.time.format.DateTimeFormatter` sobre el objeto `Date` devuelto para mostrarlo en el formato que prefiera.
 
 ---
 

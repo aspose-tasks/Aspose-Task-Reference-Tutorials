@@ -88,30 +88,32 @@ project.save(dataDir + "rescheduled.xml", SaveFileFormat.Xml);
 ## FAQ
 ### Q: Aspose.Tasks for Java は複雑なプロジェクト構造を扱えますか？
 A: はい、Aspose.Tasks for Java はタスク、依存関係、リソース、その他のプロジェクト要素を効率的に管理するための堅牢な API を提供します。  
+
 ### Q: Aspose.Tasks for Java のトライアル版は利用可能ですか？
 A: はい、[here](https://releases.aspose.com/) から無料トライアルを取得できます。  
+
 ### Q: Aspose.Tasks for Java のサポートはどのように受けられますか？
 A: サポートや質問については、[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) をご利用ください。  
+
 ### Q: Aspose.Tasks for Java の一時ライセンスを購入できますか？
 A: はい、一時ライセンスは[here](https://purchase.aspose.com/temporary-license/)で購入可能です。  
+
 ### Q: Aspose.Tasks for Java の詳細なドキュメントはどこで見つけられますか？
 A: 詳細なガイドや API リファレンスについては、[here](https://reference.aspose.com/tasks/java/) のドキュメントをご参照ください。
 
-## 追加のよくある質問
-
-**Q: 保存したファイルが古いバージョンの Microsoft Project と互換性があることをどう確認できますか？**  
+### Q: 保存したファイルが古いバージョンの Microsoft Project と互換性があることをどう確認できますか？
 A: `SaveFileFormat.Xml` を使用してプロジェクトを保存します。XML は Project のさまざまなバージョンで広くサポートされています。
 
-**Q: プロジェクト全体ではなく、タスクのサブセットだけを再スケジュールできますか？**  
+### Q: プロジェクト全体ではなく、タスクのサブセットだけを再スケジュールできますか？
 A: はい、特定のタスクを反復処理し、新しい開始日を計算した後で `task.setStart(date)` を呼び出すことができます。
 
-**Q: 未完了作業を再スケジュールした場合、リソース割り当てはどうなりますか？**  
+### Q: 未完了作業を再スケジュールした場合、リソース割り当てはどうなりますか？
 A: リソース割り当ては自動的に新しいタスク開始日に合わせてシフトされ、割り当てロジックが保持されます。
 
-**Q: 再スケジュール操作をプログラムで元に戻すことは可能ですか？**  
+### Q: 再スケジュール操作をプログラムで元に戻すことは可能ですか？
 A: 元のプロジェクトファイル（またはバックアップ）を再読み込みすることで、変更を元に戻すことができます。
 
-**Q: Aspose.Tasks は .mpp などの他の形式での保存をサポートしていますか？**  
+### Q: Aspose.Tasks は .mpp などの他の形式での保存をサポートしていますか？
 A: もちろんです。`SaveFileFormat.MPP` を使用して、ネイティブな Microsoft Project 形式で保存できます。
 
 ---

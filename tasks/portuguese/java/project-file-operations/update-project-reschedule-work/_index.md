@@ -89,30 +89,32 @@ Neste tutorial, abordamos como **atualizar o trabalho do projeto**, **reagendar 
 ## Perguntas Frequentes
 ### Q: O Aspose.Tasks for Java pode lidar com estruturas de projeto complexas?
 A: Sim, o Aspose.Tasks for Java fornece APIs robustas para gerenciar tarefas, dependências, recursos e outros elementos do projeto de forma eficiente.  
+
 ### Q: Existe uma versão de avaliação disponível para Aspose.Tasks for Java?
 A: Sim, você pode obter uma avaliação gratuita [aqui](https://releases.aspose.com/).  
+
 ### Q: Como posso obter suporte para Aspose.Tasks for Java?
 A: Você pode visitar o [fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) para qualquer assistência ou dúvida.  
+
 ### Q: Posso comprar uma licença temporária para Aspose.Tasks for Java?
 A: Sim, licenças temporárias estão disponíveis para compra [aqui](https://purchase.aspose.com/temporary-license/).  
+
 ### Q: Onde posso encontrar documentação detalhada para Aspose.Tasks for Java?
 A: Você pode consultar a documentação [aqui](https://reference.aspose.com/tasks/java/) para guias abrangentes e referências de API.
 
-## Perguntas Frequentes Adicionais
-
-**Q: Como garantir que o arquivo salvo seja compatível com versões mais antigas do Microsoft Project?**  
+### Q: Como garantir que o arquivo salvo seja compatível com versões mais antigas do Microsoft Project?
 A: Salve o projeto usando `SaveFileFormat.Xml`; XML é amplamente suportado em várias versões do Project.
 
-**Q: Posso reagendar apenas um subconjunto de tarefas em vez de todo o projeto?**  
+### Q: Posso reagendar apenas um subconjunto de tarefas em vez de todo o projeto?
 A: Sim, você pode iterar sobre tarefas específicas e chamar `task.setStart(date)` após calcular a nova data de início.
 
-**Q: O que acontece com as alocações de recursos ao reagendar trabalho incompleto?**  
+### Q: O que acontece com as alocações de recursos ao reagendar trabalho incompleto?
 A: As atribuições de recursos são automaticamente deslocadas para corresponder às novas datas de início das tarefas, preservando a lógica de alocação.
 
-**Q: É possível desfazer uma operação de reagendamento programaticamente?**  
+### Q: É possível desfazer uma operação de reagendamento programaticamente?
 A: Você pode recarregar o arquivo de projeto original (ou um backup) para reverter quaisquer alterações.
 
-**Q: O Aspose.Tasks suporta salvar em outros formatos como .mpp?**  
+### Q: O Aspose.Tasks suporta salvar em outros formatos como .mpp?
 A: Absolutamente. Use `SaveFileFormat.MPP` para salvar no formato nativo do Microsoft Project.
 
 ---

@@ -90,30 +90,33 @@ Ebben az útmutatóban bemutattuk, hogyan **frissítheti a projekt munkáját**,
 ## GYIK
 ### Q: Kezelheti az Aspose.Tasks for Java a komplex projektstruktúrákat?
 A: Igen, az Aspose.Tasks for Java robusztus API-kat biztosít a feladatok, függőségek, erőforrások és egyéb projekt elemek hatékony kezeléséhez.  
+
 ### Q: Elérhető-e próbaverzió az Aspose.Tasks for Java-hoz?
 A: Igen, ingyenes próbaverziót kaphat innen: [here](https://releases.aspose.com/).  
+
 ### Q: Hogyan kaphatok támogatást az Aspose.Tasks for Java-hoz?
 A: Látogassa meg az [Aspose.Tasks fórumot](https://forum.aspose.com/c/tasks/15) bármilyen segítség vagy kérdés esetén.  
+
 ### Q: Vásárolhatok-e ideiglenes licencet az Aspose.Tasks for Java-hoz?
 A: Igen, ideiglenes licencek vásárolhatók itt: [here](https://purchase.aspose.com/temporary-license/).  
+
 ### Q: Hol találok részletes dokumentációt az Aspose.Tasks for Java-hoz?
 A: A dokumentációt itt tekintheti meg: [here](https://reference.aspose.com/tasks/java/) átfogó útmutatók és API-referenciák számára.
 
-## További gyakran ismételt kérdések
-
-**Q: Hogyan biztosíthatom, hogy a mentett fájl kompatibilis legyen a Microsoft Project régebbi verzióival?**  
+### Q: Hogyan biztosíthatom, hogy a mentett fájl kompatibilis legyen a Microsoft Project régebbi verzióival?
 A: Mentse a projektet a `SaveFileFormat.Xml` használatával; az XML széles körben támogatott a Project verziók között.
 
-**Q: Tudok csak a **feladatok** egy részét újrasütemezni a teljes **projekt** helyett?**  
+### Q: Tudok csak a
+A: feladatok** egy részét újrasütemezni a teljes **projekt** helyett?**
 A: Igen, iterálhat a konkrét feladatokon, és a `task.setStart(date)` hívással állíthatja be az új kezdődátumot.
 
-**Q: Mi történik az erőforrás-elosztásokkal, amikor újrasütemezem a befejezetlen munkát?**  
+### Q: Mi történik az erőforrás-elosztásokkal, amikor újrasütemezem a befejezetlen munkát?
 A: Az erőforrás‑hozzárendelések automatikusan áthelyeződnek, hogy megfeleljenek az új feladatkezdési dátumoknak, megőrizve az elosztási logikát.
 
-**Q: Lehetséges programozottan visszavonni egy újrasütemezési műveletet?**  
+### Q: Lehetséges programozottan visszavonni egy újrasütemezési műveletet?
 A: Az eredeti projektfájlt (vagy egy mentést) újratölthető, hogy visszaállítsa a változtatásokat.
 
-**Q: Támogatja az Aspose.Tasks a mentést más formátumokba, például .mpp?**  
+### Q: Támogatja az Aspose.Tasks a mentést más formátumokba, például .mpp?
 A: Természetesen. Használja a `SaveFileFormat.MPP`‑t a natív Microsoft Project formátumba való mentéshez.
 
 **Utoljára frissítve:** 2026-03-29  

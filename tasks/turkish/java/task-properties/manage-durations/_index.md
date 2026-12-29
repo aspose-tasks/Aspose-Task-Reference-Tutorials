@@ -113,22 +113,20 @@ Test ve değerlendirme için geçici bir lisansı [buradan](https://purchase.asp
 ### Aspose.Tasks için ücretsiz deneme mevcut mu?
 Satın almadan önce Aspose.Tasks'i keşfetmek için ücretsiz deneme sürümüne [buradan](https://releases.aspose.com/) ulaşabilirsiniz.
 
-## Sıkça Sorulan Sorular
+### Bir görevin süresi ayarlandıktan sonra nasıl değiştiririm?
+Mevcut süreyi `task.get(Tsk.DURATION)` ile alın, değiştirin (ör. `add`, `subtract` veya `convert`), ardından `task.set(Tsk.DURATION, newDuration)` ile geri ayarlayın.
 
-**S: Bir görevin süresi ayarlandıktan sonra nasıl değiştiririm?**  
-C: Mevcut süreyi `task.get(Tsk.DURATION)` ile alın, değiştirin (ör. `add`, `subtract` veya `convert`), ardından `task.set(Tsk.DURATION, newDuration)` ile geri ayarlayın.
+### Süreyi dakikalar içinde ayarlayabilir miyim?
+Evet, `project.getDuration(value, TimeUnitType.Minute)` kullanarak dakikalar cinsinden bir süre oluşturabilirsiniz.
 
-**S: Süreyi dakikalar içinde ayarlayabilir miyim?**  
-C: Evet, `project.getDuration(value, TimeUnitType.Minute)` kullanarak dakikalar cinsinden bir süre oluşturabilirsiniz.
+### Süreyi değiştirmek görevin başlangıç ve bitiş tarihlerini otomatik olarak günceller mi?
+Yalnızca projenin zamanlama modu otomatik olarak ayarlanmışsa günceller. Aksi takdirde, `project.calculateCriticalPath()` ile takvimi yeniden hesaplamanız gerekir.
 
-**S: Süreyi değiştirmek görevin başlangıç ve bitiş tarihlerini otomatik olarak günceller mi?**  
-C: Yalnızca projenin zamanlama modu otomatik olarak ayarlanmışsa günceller. Aksi takdirde, `project.calculateCriticalPath()` ile takvimi yeniden hesaplamanız gerekir.
+### Süreyi ham bir sayı olarak almak mümkün mü?
+Mevcut zaman birimindeki sayısal değeri elde etmek için `duration.getTimeSpan()` metodunu çağırın.
 
-**S: Süreyi ham bir sayı olarak almak mümkün mü?**  
-C: Mevcut zaman birimindeki sayısal değeri elde etmek için `duration.getTimeSpan()` metodunu çağırın.
-
-**S: Mevcut süreden daha fazlasını çıkarırsam ne olur?**  
-C: API bir `ArgumentOutOfRangeException` fırlatır. Sonucun pozitif kalmasını her zaman doğrulayın.
+### Mevcut süreden daha fazlasını çıkarırsam ne olur?
+API bir `ArgumentOutOfRangeException` fırlatır. Sonucun pozitif kalmasını her zaman doğrulayın.
 
 ---
 

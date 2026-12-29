@@ -140,22 +140,25 @@ C4: [Aspose.Tasks forumunda](https://forum.aspose.com/c/tasks/15) yardım isteye
 
 C5: Lisansı [buradan](https://purchase.aspose.com/buy) satın alabilirsiniz.
 
-## Sıkça Sorulan Sorular
+### S6: Bu kodu bir .NET Core uygulamasında kullanabilir miyim?
 
-**S: Bu kodu bir .NET Core uygulamasında kullanabilir miyim?**  
-C: Kesinlikle. Aspose.Tasks for .NET, .NET Core 3.1 ve sonraki sürümleri tam olarak destekler.
+C6: Kesinlikle. Aspose.Tasks for .NET, .NET Core 3.1 ve sonraki sürümleri tam olarak destekler.
 
-**S: Yinelemeyi “ayın son iş günü” olarak nasıl değiştiririm?**  
-C: `ByMonthDayRepetition` ile `DayPosition = -1` (negatif değerler ayın sonundan sayar) ve `WeekDay` değerini uygun şekilde ayarlayın.
+### S7: Yinelemeyi “ayın son iş günü” olarak nasıl değiştiririm?
 
-**S: Yineleme aralığı projenin takvimini aşıyorsa ne olur?**  
-C: API proje takvimine saygı gösterir; çalışma günü olmayan günlerdeki oluşumlar takvimin ayarlarına göre ya atlanır ya da taşınır.
+C7: `ByMonthDayRepetition` ile `DayPosition = -1` (negatif değerler ayın sonundan sayar) ve `WeekDay` değerini uygun şekilde ayarlayın.
 
-**S: Yinelenen bir görevin belirli bir oluşumunu silebilir miyim?**  
-C: Evet. Yinelenen görevi ekledikten sonra `Task.GetOccurrences()` ile bireysel oluşumları alabilir ve ihtiyacınız olmayanları silebilirsiniz.
+### S8: Yineleme aralığı projenin takvimini aşıyorsa ne olur?
 
-**S: Aspose.Tasks zaman dilimi farklarını otomatik olarak yönetiyor mu?**  
-C: Kütüphane tarihleri UTC olarak saklar; gerekirse standart .NET `DateTime` yöntemleriyle yerel zamana dönüştürebilirsiniz.
+C8: API proje takvimine saygı gösterir; çalışma günü olmayan günlerdeki oluşumlar takvimin ayarlarına göre ya atlanır ya da taşınır.
+
+### S9: Yinelenen bir görevin belirli bir oluşumunu silebilir miyim?
+
+C9: Evet. Yinelenen görevi ekledikten sonra `Task.GetOccurrences()` ile bireysel oluşumları alabilir ve ihtiyacınız olmayanları silebilirsiniz.
+
+### S10: Aspose.Tasks zaman dilimi farklarını otomatik olarak yönetiyor mu?
+
+C10: Kütüphane tarihleri UTC olarak saklar; gerekirse standart .NET `DateTime` yöntemleriyle yerel zamana dönüştürebilirsiniz.
 
 ---
 

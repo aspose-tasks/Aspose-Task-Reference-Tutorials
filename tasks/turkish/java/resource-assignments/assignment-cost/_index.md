@@ -143,30 +143,32 @@ Aspose.Tasks for Java'ı kullanarak **varyans hesaplamayı** zahmetsizce yapabil
 ## SSS
 ### Q: Aspose.Tasks for Java'ı kaynak atama maliyetlerini dinamik olarak hesaplamak için kullanabilir miyim?
 A: Evet, Aspose.Tasks for Java API'sını kullanarak atama maliyetlerini dinamik olarak hesaplayabilirsiniz.  
+
 ### Q: Aspose.Tasks for Java tüm proje dosya formatlarıyla uyumlu mu?
 A: Aspose.Tasks for Java, MPP, XML ve MPX dahil olmak üzere çeşitli proje dosya formatlarını destekler.  
+
 ### Q: Aspose.Tasks for Java için desteği nasıl alabilirim?
 A: [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) adresini ziyaret ederek veya doğrudan Aspose desteğiyle iletişime geçerek destek alabilirsiniz.  
+
 ### Q: Aspose.Tasks for Java'ı satın almadan önce deneyebilir miyim?
 A: Evet, [website](https://releases.aspose.com/) adresinden ücretsiz deneme sürümünü indirebilirsiniz.  
+
 ### Q: Deneme sürecinde Aspose.Tasks for Java kullanmak için geçici bir lisansa ihtiyacım var mı?
 A: Hayır, deneme kullanımı için geçici bir lisans gerekli değildir. Ancak, üretim ortamları için önerilir.
 
-## Sıkça Sorulan Sorular
-
-**Q: Hesaplanan maliyet varyansını bir Excel raporuna nasıl dışa aktarabilirim?**  
+### Q: Hesaplanan maliyet varyansını bir Excel raporuna nasıl dışa aktarabilirim?
 A: Atamaları döngüyle geçtikten sonra, değerleri bir elektronik tabloya yazmak için Aspose.Cells'i kullanabilir, her atamanın kimliğini CV'sine eşleyebilirsiniz.
 
-**Q: Varyans hesaplamadan önce belirli bir kaynakla atamaları filtrelemek mümkün mü?**  
+### Q: Varyans hesaplamadan önce belirli bir kaynakla atamaları filtrelemek mümkün mü?
 A: Evet, döngüyü sınırlamak için `project.getResourceAssignments().where(ra -> ra.getResource().getUid() == desiredResourceId)` kullanabilirsiniz.
 
-**Q: Negatif bir maliyet varyansı ne anlama gelir?**  
+### Q: Negatif bir maliyet varyansı ne anlama gelir?
 A: Negatif bir CV, gerçekleşen maliyetin (ACWP) kazanım değerini (BCWP) aştığını, yani araştırılması gereken bir aşımı işaret eder.
 
-**Q: Maliyet alanlarını programlı olarak güncelleyip ardından projeyi kaydedebilir miyim?**  
+### Q: Maliyet alanlarını programlı olarak güncelleyip ardından projeyi kaydedebilir miyim?
 A: Kesinlikle. `ra.set(Asn.COST, new BigDecimal("1500"))` kullanın ve ardından `project.save("updated.mpp")` çağırın.
 
-**Q: Aspose.Tasks otomatik olarak para birimi dönüşümünü yapıyor mu?**  
+### Q: Aspose.Tasks otomatik olarak para birimi dönüşümünü yapıyor mu?
 A: Kütüphane ham sayısal değerleri saklar; sunumdan önce gerekli dönüşüm mantığını kendiniz uygulamalısınız.
 
 ---

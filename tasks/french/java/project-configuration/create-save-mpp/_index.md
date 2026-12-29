@@ -180,22 +180,20 @@ A : Oui, Aspose.Tasks for Java prend en charge XML, CSV, Primavera et plus de 
 ### Q : Où puis‑je trouver un support supplémentaire pour Aspose.Tasks for Java ?
 A : Vous pouvez visiter le forum Aspose.Tasks pour le support spécifique à Java et l'assistance communautaire : [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
 
-## Questions fréquemment posées
+### Q: Dois‑je installer Microsoft Project pour ouvrir le fichier MPP généré ?
+A: Non, le fichier peut être ouvert avec n'importe quelle version de Microsoft Project ou des visionneuses compatibles, car Aspose.Tasks crée un fichier MPP conforme aux normes.
 
-**Q : Dois‑je installer Microsoft Project pour ouvrir le fichier MPP généré ?**  
-A : Non, le fichier peut être ouvert avec n'importe quelle version de Microsoft Project ou des visionneuses compatibles, car Aspose.Tasks crée un fichier MPP conforme aux normes.
+### Q: Puis‑je ajouter des tâches ou des ressources avant l'enregistrement ?
+A: Oui, vous pouvez manipuler l'objet `Project` — ajouter des tâches, des ressources, des calendriers—avant d'appeler `save`.
 
-**Q : Puis‑je ajouter des tâches ou des ressources avant l'enregistrement ?**  
-A : Oui, vous pouvez manipuler l'objet `Project` — ajouter des tâches, des ressources, des calendriers—avant d'appeler `save`.
+### Q: Le fichier MPP généré est‑il compatible avec les anciennes versions de Project ?
+A: Aspose.Tasks crée des fichiers compatibles avec Microsoft Project 2007 et versions ultérieures, assurant une large compatibilité dans la plupart des environnements d'entreprise.
 
-**Q : Le fichier MPP généré est‑il compatible avec les anciennes versions de Project ?**  
-A : Aspose.Tasks crée des fichiers compatibles avec Microsoft Project 2007 et versions ultérieures, assurant une large compatibilité dans la plupart des environnements d'entreprise.
+### Q: Comment définir une date de début de projet personnalisée ?
+A: Utilisez `project.setStartDate(java.util.Date)` avant d'appeler `save` pour intégrer la date de référence souhaitée.
 
-**Q : Comment définir une date de début de projet personnalisée ?**  
-A : Utilisez `project.setStartDate(java.util.Date)` avant d'appeler `save` pour intégrer la date de référence souhaitée.
-
-**Q : Quelles options de licence sont disponibles ?**  
-A : Aspose propose des licences développeur, site et OEM ; consultez le site web d'Aspose pour les tarifs détaillés et les matrices de fonctionnalités.
+### Q: Quelles options de licence sont disponibles ?
+A: Aspose propose des licences développeur, site et OEM ; consultez le site web d'Aspose pour les tarifs détaillés et les matrices de fonctionnalités.
 
 ## Conclusion
 En suivant ces étapes, vous savez maintenant **comment exporter des fichiers mpp** et créer un planning de projet vide MPP de manière programmatique avec Aspose.Tasks for Java. Cette capacité vous permet d'automatiser la génération de plans de projet, d'intégrer les données de planification dans des applications personnalisées, et d'éliminer la saisie manuelle dans Microsoft Project.

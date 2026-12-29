@@ -100,23 +100,26 @@ Het berekenen van de **critical path ms project** met Aspose.Tasks for Java is e
 ## Veelgestelde Vragen
 ### Q: Kan ik Aspose.Tasks for Java gebruiken met elke versie van MS Project‑bestanden?
 A: Ja, Aspose.Tasks for Java ondersteunt verschillende versies van MS Project‑bestanden, inclusief .mpp‑bestanden van MS Project 2003 tot MS Project 2019.  
+
 ### Q: Is er een gratis proefversie beschikbaar voor Aspose.Tasks for Java?
 A: Ja, u kunt een gratis proefversie downloaden van [hier](https://releases.aspose.com/).  
+
 ### Q: Waar kan ik ondersteuning vinden voor Aspose.Tasks for Java?
 A: U kunt ondersteuning vinden op het [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).  
+
 ### Q: Kan ik een tijdelijke licentie kopen voor Aspose.Tasks for Java?
 A: Ja, u kunt een tijdelijke licentie kopen via [hier](https://purchase.aspose.com/temporary-license/).  
+
 ### Q: Hoe kan ik Aspose.Tasks for Java kopen?
 A: U kunt Aspose.Tasks for Java kopen via de website [hier](https://purchase.aspose.com/buy).
 
-## Veelgestelde Vragen
-**Q: Heeft het instellen van de berekeningsmodus op automatisch invloed op de prestaties?**  
+### Q: Heeft het instellen van de berekeningsmodus op automatisch invloed op de prestaties?
 A: Het triggert herberekeningen na elke wijziging, wat ideaal is voor kleine‑tot‑middelgrote projecten. Voor zeer grote planningen kunt u overschakelen naar handmatige modus, bulk‑updates uitvoeren, en daarna één keer herberekenen.
 
-**Q: Kan ik het kritieke pad exporteren naar een CSV‑bestand?**  
+### Q: Kan ik het kritieke pad exporteren naar een CSV‑bestand?
 A: Ja—iterate over `project.getCriticalPath()` en schrijf de eigenschappen van elke taak naar een CSV met standaard Java I/O.
 
-**Q: Is het mogelijk om kritieke taken te markeren in het originele .mpp‑bestand?**  
+### Q: Is het mogelijk om kritieke taken te markeren in het originele .mpp‑bestand?
 A: Absoluut. Stel de `Tsk.IS_CRITICAL`‑vlag in of wijzig de taakopmaak via de API en sla vervolgens het project op.
 
 ---

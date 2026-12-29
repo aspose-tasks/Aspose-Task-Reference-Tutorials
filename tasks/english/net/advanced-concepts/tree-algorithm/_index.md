@@ -139,19 +139,21 @@ A4: For support related to Aspose.Tasks for .NET, you can visit the [Aspose.Task
 
 A5: Yes, you can obtain a temporary license for testing purposes from [temporary license purchase page](https://purchase.aspose.com/temporary-license/).
 
-## Frequently asked questions
+### Q6: Can I use this approach with an existing large project file?
 
-**Q: Can I use this approach with an existing large project file?**  
-A: Absolutely. The Tree Algorithm works on any `Project` instance, regardless of size.
+A6: Absolutely. The Tree Algorithm works on any `Project` instance, regardless of size.
 
-**Q: Does the algorithm also update cost values?**  
-A: The example focuses on work, but you can extend it to cost by accumulating `Tsk.Cost` in a similar fashion.
+### Q7: Does the algorithm also update cost values?
 
-**Q: What .NET versions are supported?**  
-A: Aspose.Tasks supports .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, and .NET 6+.
+A7: The example focuses on work, but you can extend it to cost by accumulating `Tsk.Cost` in a similar fashion.
 
-**Q: How do I handle multiple resources per task?**  
-A: Add each resource with `project.ResourceAssignments.Add(task, resource)`; the accumulator will sum their work automatically.
+### Q8: What .NET versions are supported?
+
+A8: Aspose.Tasks supports .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, and .NET 6+.
+
+### Q9: How do I handle multiple resources per task?
+
+A9: Add each resource with `project.ResourceAssignments.Add(task, resource)`; the accumulator will sum their work automatically.
 
 ---
 

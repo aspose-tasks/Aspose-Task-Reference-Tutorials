@@ -79,34 +79,32 @@ System.out.println("Start Date: " + splitTask.get(Tsk.START) + "\n+ Duration 8 h
 精通透過拆分任務完成日期來 **管理專案時間表** 的技巧，對於有效的專案管理至關重要。Aspose.Tasks for Java 簡化了此流程，讓您輕鬆優化排程。
 
 ## 常見問答
-### Q1：如何下載 Aspose.Tasks for Java？
-A1：您可在[此處](https://releases.aspose.com/tasks/java/)下載。
+### Q1: 如何下載 Aspose.Tasks for Java？
+A1: 您可在[此處](https://releases.aspose.com/tasks/java/)下載。
 
-### Q2：在哪裡可以找到 Aspose.Tasks 的文件？
-A2：請參考[此處](https://reference.aspose.com/tasks/java/)的文件。
+### Q2: 在哪裡可以找到 Aspose.Tasks 的文件？
+A2: 請參考[此處](https://reference.aspose.com/tasks/java/)的文件。
 
-### Q3：如何取得 Aspose.Tasks 的臨時授權？
-A3：可在[此處](https://purchase.aspose.com/temporary-license/)取得臨時授權。
+### Q3: 如何取得 Aspose.Tasks 的臨時授權？
+A3: 可在[此處](https://purchase.aspose.com/temporary-license/)取得臨時授權。
 
-### Q4：在哪裡可以取得 Aspose.Tasks 的支援？
-A4：請前往[此處](https://forum.aspose.com/c/tasks/15)的支援論壇。
+### Q4: 在哪裡可以取得 Aspose.Tasks 的支援？
+A4: 請前往[此處](https://forum.aspose.com/c/tasks/15)的支援論壇。
 
-### Q5：可以購買 Aspose.Tasks 嗎？
-A5：是的，您可在[此處](https://purchase.aspose.com/buy)購買。
+### Q5: 可以購買 Aspose.Tasks 嗎？
+A5: 是的，您可在[此處](https://purchase.aspose.com/buy)購買。
 
-## 其他常見問題
+### Q6: 我可以將此技巧與自訂行事曆一起使用嗎？
+A6: 當然可以。只需將 `project.get(Prj.CALENDAR)` 替換為您自訂的 `Calendar` 實例。
 
-**Q：我可以將此技巧與自訂行事曆一起使用嗎？**  
-A：當然可以。只需將 `project.get(Prj.CALENDAR)` 替換為您自訂的 `Calendar` 實例。
+### Q7: 此方法是否會考慮非工作日？
+A7: 會，計算完成日期時會套用行事曆的工作時間定義。
 
-**Q：此方法是否會考慮非工作日？**  
-A：會，計算完成日期時會套用行事曆的工作時間定義。
+### Q8: 是否有辦法取得小數小時（例如 3.5 小時）的完成日期？
+A8: 將 `double` 值（如 `3.5d`）傳入 `getTaskFinishDateFromDuration`；API 會處理小數持續時間。
 
-**Q：是否有辦法取得小數小時（例如 3.5 小時）的完成日期？**  
-A：將 `double` 值（如 `3.5d`）傳入 `getTaskFinishDateFromDuration`；API 會處理小數持續時間。
-
-**Q：如何格式化輸出日期？**  
-A：使用 `java.time.format.DateTimeFormatter` 於返回的 `Date` 物件上，即可依您偏好的格式顯示。
+### Q9: 如何格式化輸出日期？
+A9: 使用 `java.time.format.DateTimeFormatter` 於返回的 `Date` 物件上，即可依您偏好的格式顯示。
 
 ---
 

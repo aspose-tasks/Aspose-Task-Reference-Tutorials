@@ -154,15 +154,14 @@ System.out.println(ra.get(Asn.BUDGET_WORK).toString());
 ### 问：我在哪里可以购买 Aspose.Tasks for Java 的许可证？
 答：您可以在购买页面 [此处](https://purchase.aspose.com/buy) 购买 Aspose.Tasks for Java 的许可证。
 
-## 常见问答
-**问：如何在没有 Aspose 的情况下读取 Java 项目文件数据？**  
-答：您可以手动解析 XML 格式，但 Aspose.Tasks 提供了更可靠且功能完整的解决方案。
+### 问: 如何在没有 Aspose 的情况下读取 Java 项目文件数据？
+答: 您可以手动解析 XML 格式，但 Aspose.Tasks 提供了更可靠且功能完整的解决方案。
 
-**问：是否可以更新预算值并保存回 MPP 文件？**  
-答：可以——使用 `ra.set(Asn.BUDGET_COST, newValue)` 然后调用 `prj.save("updated.mpp")`。
+### 问: 是否可以更新预算值并保存回 MPP 文件？
+答: 可以——使用 `ra.set(Asn.BUDGET_COST, newValue)` 然后调用 `prj.save("updated.mpp")`。
 
-**问：Aspose.Tasks 是否支持多币种预算？**  
-答：预算值以数值形式存储；您可以在显示之前在代码中进行货币转换。
+### 问: Aspose.Tasks 是否支持多币种预算？
+答: 预算值以数值形式存储；您可以在显示之前在代码中进行货币转换。
 
 ---
 **最后更新：** 2026-07-14  

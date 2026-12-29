@@ -126,22 +126,25 @@ A4: Igen, az Aspose.Tasks erős technikai támogatást biztosít közösségi f�
 
 A5: Igen, az Aspose.Tasks ingyenes próbaverziót kínál, amely lehetővé teszi a fejlesztők számára a funkciók és képességek felfedezését vásárlási döntés előtt.
 
-## Gyakran Ismételt Kérdések
+### Q6: Hogyan olvassam el egy adott feladat alapvonalait?
 
-**K: Hogyan olvassam el egy adott feladat alapvonalait?**  
-A: Az adott feladathoz tartozó `Assignment.Baselines` gyűjteményhez férjen hozzá, és iteráljon rajta, ahogy a „Hogyan olvassuk az alapvonalakat?” szakaszban bemutattuk.
+A6: Az adott feladathoz tartozó `Assignment.Baselines` gyűjteményhez férjen hozzá, és iteráljon rajta, ahogy a „Hogyan olvassuk az alapvonalakat?” szakaszban bemutattuk.
 
-**K: Lehetséges új alapvonalat hozzáadni egy meglévő feladathoz?**  
-A: Igen, létrehozhat egy `AssignmentBaseline` objektumot, beállíthatja a `Start` és `Finish` értékeket, és hozzáadhatja az `Assignment.Baselines` gyűjteményhez.
+### Q7: Lehetséges új alapvonalat hozzáadni egy meglévő feladathoz?
 
-**K: A alapvonalak törlése befolyásolja az eredeti ütemtervet?**  
-A: Az alapvonalak törlése csak a mentett pillanatfelvételeket távolítja el; a jelenlegi ütemterv (valós dátumok) változatlan marad.
+A7: Igen, létrehozhat egy `AssignmentBaseline` objektumot, beállíthatja a `Start` és `Finish` értékeket, és hozzáadhatja az `Assignment.Baselines` gyűjteményhez.
 
-**K: Exportálhatom az alapvonal adatokat CSV-be?**  
-A: Bár az Aspose.Tasks nem biztosít közvetlen CSV exportot az alapvonalakhoz, iterálhat a gyűjteményen, és a standard .NET I/O osztályokkal CSV fájlba írhatja az értékeket.
+### Q8: A alapvonalak törlése befolyásolja az eredeti ütemtervet?
 
-**K: Támogatja az Aspose.Tasks az alapvonal összehasonlító jelentéseket?**  
-A: Igen, programozottan összehasonlíthatja az alapvonal dátumokat a tényleges dátumokkal, és egyéni jelentéseket generálhat bármely kedvelt jelentéskészítő könyvtárral.
+A8: Az alapvonalak törlése csak a mentett pillanatfelvételeket távolítja el; a jelenlegi ütemterv (valós dátumok) változatlan marad.
+
+### Q9: Exportálhatom az alapvonal adatokat CSV-be?
+
+A9: Bár az Aspose.Tasks nem biztosít közvetlen CSV exportot az alapvonalakhoz, iterálhat a gyűjteményen, és a standard .NET I/O osztályokkal CSV fájlba írhatja az értékeket.
+
+### Q10: Támogatja az Aspose.Tasks az alapvonal összehasonlító jelentéseket?
+
+A10: Igen, programozottan összehasonlíthatja az alapvonal dátumokat a tényleges dátumokkal, és egyéni jelentéseket generálhat bármely kedvelt jelentéskészítő könyvtárral.
 
 ---
 

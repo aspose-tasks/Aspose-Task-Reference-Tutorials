@@ -141,30 +141,32 @@ Sfruttando Aspose.Tasks per Java puoi calcolare facilmente **variance**, monitor
 ## FAQ
 ### Q: Posso usare Aspose.Tasks per Java per calcolare dinamicamente i costi delle assegnazioni di risorse?
 A: Sì, puoi calcolare dinamicamente i costi delle assegnazioni usando l'API Aspose.Tasks per Java.  
+
 ### Q: Aspose.Tasks per Java è compatibile con tutti i formati di file di progetto?
 A: Aspose.Tasks per Java supporta vari formati di file di progetto, inclusi MPP, XML e MPX.  
+
 ### Q: Come posso ottenere supporto per Aspose.Tasks per Java?
 A: Puoi ottenere supporto visitando il [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) o contattando direttamente il supporto Aspose.  
+
 ### Q: Posso provare Aspose.Tasks per Java prima di acquistarlo?
 A: Sì, puoi scaricare una prova gratuita dal [website](https://releases.aspose.com/).  
+
 ### Q: Ho bisogno di una licenza temporanea per usare Aspose.Tasks per Java in una prova?
 A: No, una licenza temporanea non è necessaria per l'uso in prova. Tuttavia, è consigliata per gli ambienti di produzione.
 
-## Domande frequenti
-
-**Q: Come esportare la varianza dei costi calcolata in un report Excel?**  
+### Q: Come esportare la varianza dei costi calcolata in un report Excel?
 A: Dopo aver iterato le assegnazioni, puoi usare Aspose.Cells per scrivere i valori in un foglio di calcolo, mappando l'ID di ciascuna assegnazione al suo CV.
 
-**Q: È possibile filtrare le assegnazioni per una risorsa specifica prima di calcolare la varianza?**  
+### Q: È possibile filtrare le assegnazioni per una risorsa specifica prima di calcolare la varianza?
 A: Sì, puoi usare `project.getResourceAssignments().where(ra -> ra.getResource().getUid() == desiredResourceId)` per limitare il ciclo.
 
-**Q: Cosa indica una varianza dei costi negativa?**  
+### Q: Cosa indica una varianza dei costi negativa?
 A: Un CV negativo significa che il costo effettivo (ACWP) supera il valore guadagnato (BCWP), segnalando un superamento che dovrebbe essere investigato.
 
-**Q: Posso aggiornare i campi di costo programmaticamente e poi salvare il progetto?**  
+### Q: Posso aggiornare i campi di costo programmaticamente e poi salvare il progetto?
 A: Assolutamente. Usa `ra.set(Asn.COST, new BigDecimal("1500"))` e poi chiama `project.save("updated.mpp")`.
 
-**Q: Aspose.Tasks gestisce automaticamente la conversione di valuta?**  
+### Q: Aspose.Tasks gestisce automaticamente la conversione di valuta?
 A: La libreria memorizza valori numerici grezzi; devi applicare tu stesso qualsiasi logica di conversione necessaria prima della presentazione.
 
 ---

@@ -143,26 +143,30 @@ Débloquez la puissance d’Aspose.Tasks pour Java. Apprenez à extraire les don
 
 ## Questions fréquemment posées
 
-**Q : Puis‑je lire les données Microsoft Project Online sans interface utilisateur ?**  
-**R :** Oui, Aspose.Tasks fournit des méthodes d’API pour s’authentifier et télécharger les données de projet directement depuis Project Online.
+**Puis‑je lire les données Microsoft Project Online sans interface utilisateur ?**  
+Oui, Aspose.Tasks fournit des méthodes d’API pour s’authentifier et télécharger les données de projet directement depuis Project Online.
 
-**Q : Comment ouvrir un fichier .mpp protégé par mot de passe ?**  
-**R :** Utilisez le constructeur `Project` qui accepte une chaîne de mot de passe, par exemple `new Project("file.mpp", "myPassword")`.
+**Comment ouvrir un fichier .mpp protégé par mot de passe ?**  
+Utilisez le constructeur `Project` qui accepte une chaîne de mot de passe, par exemple `new Project("file.mpp", "myPassword")`.
 
-**Q : Est‑il possible d’extraire les données de tableau dans des collections Java ?**  
-**R :** Absolument – l’API renvoie les lignes de tableau que vous pouvez parcourir et mapper vers `List<Map<String, Object>>` pour une manipulation aisée.
+**Est‑il possible d’extraire les données de tableau dans des collections Java ?**  
+Absolument – l’API renvoie les lignes de tableau que vous pouvez parcourir et mapper vers `List<Map<String, Object>>` pour une manipulation aisée.
 
-**Q : Quels types de bases de données sont pris en charge pour la lecture des données de projet ?**  
-**R :** Vous pouvez lire depuis Microsoft Access (*.mdb, *.accdb) et depuis la base de données native Microsoft Project en utilisant des connexions ODBC.
+**Quels types de bases de données sont pris en charge pour la lecture des données de projet ?**  
+Vous pouvez lire depuis Microsoft Access (*.mdb, *.accdb) et depuis la base de données native Microsoft Project en utilisant des connexions ODBC.
 
-**Q : Ai‑je besoin d’une licence distincte pour chaque environnement de déploiement ?**  
-**R :** Une licence commerciale unique couvre tous les environnements (développement, test, production) tant que les conditions sont respectées.
+**Ai‑je besoin d’une licence distincte pour chaque environnement de déploiement ?**  
+Une licence commerciale unique couvre tous les environnements (développement, test, production) tant que les conditions sont respectées.
 
-**Q : Comment puis‑je **import ms project database** dans mon application Java ?**  
-**R :** En utilisant la classe `ProjectDatabase` d’Aspose.Tasks, vous pouvez établir une connexion à la base de données Project et interroger les tables comme vous le feriez avec n’importe quelle source JDBC.
+**Comment puis‑je**  
+import ms project database** dans mon application Java ?**
 
-**Q : Quelle est la meilleure façon de **extract table data java** pour de grands projets ?**  
-**R :** Récupérez l’objet `Table`, puis parcourez sa collection `Rows`. Pour des ensembles de données volumineux, envisagez de diffuser les lignes afin d’éviter une forte consommation de mémoire.
+**En utilisant la classe `ProjectDatabase` d’Aspose.Tasks, vous pouvez établir une connexion à la base de données Project et interroger les tables comme vous le feriez avec n’importe quelle source JDBC.**
+
+**Quelle est la meilleure façon de**  
+extract table data java** pour de grands projets ?**
+
+**Récupérez l’objet `Table`, puis parcourez sa collection `Rows`. Pour des ensembles de données volumineux, envisagez de diffuser les lignes afin d’éviter une forte consommation de mémoire.**
 
 ---
 

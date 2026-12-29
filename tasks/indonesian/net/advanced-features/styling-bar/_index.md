@@ -154,19 +154,21 @@ A4: Meskipun Aspose.Tasks menyediakan gaya bar default, pengembang juga dapat me
 
 A5: Ya, Anda dapat mengambil dan memodifikasi gaya bar yang ada secara programatis menggunakan API Aspose.Tasks untuk .NET.
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Bagaimana cara mengubah warna bar untuk tugas reguler bukan tonggak?
 
-**Q: Bagaimana cara mengubah warna bar untuk tugas reguler bukan tonggak?**  
-A: Set `style.ItemType = BarItemType.Task;` dan tetapkan `style.BarColor` ke `Color` yang diinginkan.
+A6: Set `style.ItemType = BarItemType.Task;` dan tetapkan `style.BarColor` ke `Color` yang diinginkan.
 
-**Q: Bisakah saya menggunakan pendekatan ini untuk menata bar saat mengekspor ke HTML?**  
-A: Ya. Gunakan `HtmlSaveOptions` dan isi koleksi `BarStyles`‑nya dengan cara yang sama.
+### Q7: Bisakah saya menggunakan pendekatan ini untuk menata bar saat mengekspor ke HTML?
 
-**Q: Apakah ada batasan jumlah gaya bar yang dapat saya definisikan?**  
-A: Praktis tidak; Anda dapat menambahkan sebanyak yang diperlukan, tetapi perhatikan kinerja untuk koleksi yang sangat besar.
+A7: Ya. Gunakan `HtmlSaveOptions` dan isi koleksi `BarStyles`‑nya dengan cara yang sama.
 
-**Q: Apakah saya perlu memanggil `project.Calculate()` setelah mengubah gaya?**  
-A: Tidak, gaya diterapkan selama operasi penyimpanan; perhitungan ulang hanya diperlukan untuk perubahan jadwal.
+### Q8: Apakah ada batasan jumlah gaya bar yang dapat saya definisikan?
+
+A8: Praktis tidak; Anda dapat menambahkan sebanyak yang diperlukan, tetapi perhatikan kinerja untuk koleksi yang sangat besar.
+
+### Q9: Apakah saya perlu memanggil `project.Calculate()` setelah mengubah gaya?
+
+A9: Tidak, gaya diterapkan selama operasi penyimpanan; perhitungan ulang hanya diperlukan untuk perubahan jadwal.
 
 ---
 

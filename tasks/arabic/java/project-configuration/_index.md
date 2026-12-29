@@ -163,25 +163,30 @@ weight: 26
 
 ## الأسئلة المتكررة
 
-**Q: Can I use Aspose.Tasks to modify existing MPP files?**  
-**س:** هل يمكنني استخدام Aspose.Tasks لتعديل ملفات MPP الموجودة؟  
-**A:** نعم، تتيح لك الواجهة فتح الملفات الحالية، تعديلها، وإعادة حفظها.
+**Can I use Aspose.Tasks to modify existing MPP files?**
 
-**Q: How do I configure Gantt chart colors and styles?**  
-**س:** كيف يمكنني تكوين ألوان وأنماط مخطط جانت؟  
-**A:** استخدم الصنف `GanttChartView` لتعيين ألوان الأشرطة، الخطوط، والخصائص البصرية الأخرى.
+**هل يمكنني استخدام Aspose.Tasks لتعديل ملفات MPP الموجودة؟**  
+نعم، تتيح لك الواجهة فتح الملفات الحالية، تعديلها، وإعادة حفظها.
 
-**Q: What formats can I export a project to besides MPP?**  
-**س:** ما الصيغ التي يمكنني تصدير المشروع إليها بخلاف MPP؟  
-**A:** يمكنك التصدير إلى PDF وHTML وXML والعديد من الصيغ الأخرى مباشرةً من الواجهة.
+**How do I configure Gantt chart colors and styles?**
 
-**Q: Is it possible to save a project to a byte array for web APIs?**  
-**س:** هل يمكن حفظ المشروع إلى مصفوفة بايت لاستخدامها في واجهات برمجة التطبيقات الويب؟  
-**A:** بالتأكيد – احفظ المشروع إلى `MemoryStream` ثم استخرج مصفوفة البايت الأساسية.
+**كيف يمكنني تكوين ألوان وأنماط مخطط جانت؟**  
+استخدم الصنف `GanttChartView` لتعيين ألوان الأشرطة، الخطوط، والخصائص البصرية الأخرى.
 
-**Q: Do I need a special license for stream export?**  
-**س:** هل أحتاج إلى ترخيص خاص لتصدير المشروع إلى تدفق؟  
-**A:** يغطي الترخيص القياسي لـ Aspose.Tasks جميع وظائف التصدير، بما في ذلك عمليات التدفق.
+**What formats can I export a project to besides MPP?**
+
+**ما الصيغ التي يمكنني تصدير المشروع إليها بخلاف MPP؟**  
+يمكنك التصدير إلى PDF وHTML وXML والعديد من الصيغ الأخرى مباشرةً من الواجهة.
+
+**Is it possible to save a project to a byte array for web APIs?**
+
+**هل يمكن حفظ المشروع إلى مصفوفة بايت لاستخدامها في واجهات برمجة التطبيقات الويب؟**  
+بالتأكيد – احفظ المشروع إلى `MemoryStream` ثم استخرج مصفوفة البايت الأساسية.
+
+**Do I need a special license for stream export?**
+
+**هل أحتاج إلى ترخيص خاص لتصدير المشروع إلى تدفق؟**  
+يغطي الترخيص القياسي لـ Aspose.Tasks جميع وظائف التصدير، بما في ذلك عمليات التدفق.
 
 ---
 

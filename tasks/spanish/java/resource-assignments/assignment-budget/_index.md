@@ -158,14 +158,13 @@ R: Sí, puedes explorar las funciones de Aspose.Tasks for Java con una prueba gr
 ### P: ¿Dónde puedo comprar una licencia para Aspose.Tasks for Java?
 R: Puedes comprar una licencia para Aspose.Tasks for Java en la página de compra [aquí](https://purchase.aspose.com/buy).
 
-## Preguntas Frecuentes
-**P: ¿Cómo leo datos de archivo de proyecto Java sin Aspose?**  
+### P: ¿Cómo leo datos de archivo de proyecto Java sin Aspose?
 R: Podrías analizar el formato XML manualmente, pero Aspose.Tasks ofrece una solución mucho más fiable y completa en funcionalidades.
 
-**P: ¿Es posible actualizar los valores del presupuesto y guardarlos de nuevo en el archivo MPP?**  
+### P: ¿Es posible actualizar los valores del presupuesto y guardarlos de nuevo en el archivo MPP?
 R: Sí—usa `ra.set(Asn.BUDGET_COST, newValue)` y luego llama a `prj.save("updated.mpp")`.
 
-**P: ¿Aspose.Tasks admite presupuestos multi‑moneda?**  
+### P: ¿Aspose.Tasks admite presupuestos multi‑moneda?
 R: Los valores del presupuesto se almacenan como cantidades numéricas; puedes aplicar la conversión de moneda en tu código antes de mostrarlos.
 
 ---

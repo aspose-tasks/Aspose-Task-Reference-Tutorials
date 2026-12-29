@@ -175,21 +175,20 @@ Sì, Aspose.Tasks offre un'ampia gamma di funzionalità per la gestione del prog
 ### Dove posso trovare supporto per Aspose.Tasks?
 Puoi trovare supporto per Aspose.Tasks sul [forum di Aspose.Tasks](https://forum.aspose.com/c/tasks/15), dove puoi fare domande e interagire con altri utenti.
 
-## Ulteriori domande frequenti
-**Q: Devo chiamare `setBaseline` per ogni attività singolarmente?**  
-A: No. Chiamare `project.setBaseline(BaselineType.Baseline)` registra la baseline per tutte le attività del progetto in una volta sola.
+### Devo chiamare `setBaseline` per ogni attività singolarmente?
+No. Chiamare `project.setBaseline(BaselineType.Baseline)` registra la baseline per tutte le attività del progetto in una volta sola.
 
-**Q: Come posso impostare una baseline intermedia per un'attività specifica?**  
-A: Usa `project.setBaseline(BaselineType.Baseline1)` (o Baseline2‑Baseline10) dopo aver aggiornato il programma dell'attività.
+### Come posso impostare una baseline intermedia per un'attività specifica?
+Usa `project.setBaseline(BaselineType.Baseline1)` (o Baseline2‑Baseline10) dopo aver aggiornato il programma dell'attività.
 
-**Q: È possibile esportare i dati della baseline in CSV?**  
-A: Sì. Itera su `task.getBaselines()` e scrivi i campi desiderati in un file CSV usando le normali I/O di Java.
+### È possibile esportare i dati della baseline in CSV?
+Sì. Itera su `task.getBaselines()` e scrivi i campi desiderati in un file CSV usando le normali I/O di Java.
 
-**Q: Posso leggere un file .mpp esistente che contiene già baseline?**  
-A: Assolutamente. Carica il file con `new Project("myproject.mpp")` e poi accedi alle baseline di ciascuna attività come mostrato sopra.
+### Posso leggere un file .mpp esistente che contiene già baseline?
+Assolutamente. Carica il file con `new Project("myproject.mpp")` e poi accedi alle baseline di ciascuna attività come mostrato sopra.
 
-**Q: Aspose.Tasks gestisce file multi‑progetto?**  
-A: Aspose.Tasks funziona con file .mpp a progetto singolo. Per scenari multi‑progetto, combina i progetti programmaticamente.
+### Aspose.Tasks gestisce file multi‑progetto?
+Aspose.Tasks funziona con file .mpp a progetto singolo. Per scenari multi‑progetto, combina i progetti programmaticamente.
 
 ---
 

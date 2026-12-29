@@ -113,22 +113,20 @@ Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/te
 ### Apakah ada percobaan gratis untuk Aspose.Tasks?
 Ya, Anda dapat mengakses percobaan gratis [di sini](https://releases.aspose.com/) untuk menjelajahi Aspose.Tasks sebelum melakukan pembelian.
 
-## Pertanyaan yang Sering Diajukan
+### Bagaimana cara mengubah durasi tugas setelah ditetapkan?
+Dapatkan durasi saat ini dengan `task.get(Tsk.DURATION)`, ubah (mis., `add`, `subtract`, atau `convert`), dan kemudian set kembali menggunakan `task.set(Tsk.DURATION, newDuration)`.
 
-**Q: Bagaimana cara mengubah durasi tugas setelah ditetapkan?**  
-A: Dapatkan durasi saat ini dengan `task.get(Tsk.DURATION)`, ubah (mis., `add`, `subtract`, atau `convert`), dan kemudian set kembali menggunakan `task.set(Tsk.DURATION, newDuration)`.
+### Bisakah saya mengatur durasi dalam menit?
+Ya, gunakan `TimeUnitType.Minute` saat memanggil `project.getDuration(value, TimeUnitType.Minute)`.
 
-**Q: Bisakah saya mengatur durasi dalam menit?**  
-A: Ya, gunakan `TimeUnitType.Minute` saat memanggil `project.getDuration(value, TimeUnitType.Minute)`.
+### Apakah mengubah durasi secara otomatis memperbarui tanggal mulai dan selesai tugas?
+Hanya jika mode penjadwalan proyek diatur ke otomatis. Jika tidak, Anda mungkin perlu menghitung ulang jadwal dengan `project.calculateCriticalPath()`.
 
-**Q: Apakah mengubah durasi secara otomatis memperbarui tanggal mulai dan selesai tugas?**  
-A: Hanya jika mode penjadwalan proyek diatur ke otomatis. Jika tidak, Anda mungkin perlu menghitung ulang jadwal dengan `project.calculateCriticalPath()`.
+### Apakah memungkinkan untuk mengambil durasi sebagai angka mentah?
+Panggil `duration.getTimeSpan()` untuk mendapatkan nilai numerik dalam satuan waktu saat ini.
 
-**Q: Apakah memungkinkan untuk mengambil durasi sebagai angka mentah?**  
-A: Panggil `duration.getTimeSpan()` untuk mendapatkan nilai numerik dalam satuan waktu saat ini.
-
-**Q: Apa yang terjadi jika saya mengurangi lebih dari durasi saat ini?**  
-A: API akan memunculkan `ArgumentOutOfRangeException`. Selalu validasi bahwa durasi yang dihasilkan tetap positif.
+### Apa yang terjadi jika saya mengurangi lebih dari durasi saat ini?
+API akan memunculkan `ArgumentOutOfRangeException`. Selalu validasi bahwa durasi yang dihasilkan tetap positif.
 
 ---
 

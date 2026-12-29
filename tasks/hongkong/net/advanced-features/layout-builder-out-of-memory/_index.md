@@ -104,42 +104,45 @@ catch (BitmapInvalidSizeException ex)
 
 ## 常見問答
 
-### Q1：什麼是 Aspose.Tasks for .NET？
+### Q1: 什麼是 Aspose.Tasks for .NET？
 
-A1：Aspose.Tasks for .NET 是一套功能強大的 API，允許開發人員在 .NET 應用程式中以程式方式操作 Microsoft Project 檔案。
+A1: Aspose.Tasks for .NET 是一套功能強大的 API，允許開發人員在 .NET 應用程式中以程式方式操作 Microsoft Project 檔案。
 
-### Q2：如何取得 Aspose.Tasks 的臨時授權？
+### Q2: 如何取得 Aspose.Tasks 的臨時授權？
 
-A2：您可前往 [this link](https://purchase.aspose.com/temporary-license/) 取得 Aspose.Tasks 的臨時授權。
+A2: 您可前往 [this link](https://purchase.aspose.com/temporary-license/) 取得 Aspose.Tasks 的臨時授權。
 
-### Q3：Aspose.Tasks 是否適合處理大型專案檔？
+### Q3: Aspose.Tasks 是否適合處理大型專案檔？
 
-A3：是的，Aspose.Tasks 提供功能與最佳化，可有效處理大型專案檔，但開發人員仍需考慮記憶體管理策略。
+A3: 是的，Aspose.Tasks 提供功能與最佳化，可有效處理大型專案檔，但開發人員仍需考慮記憶體管理策略。
 
-### Q4：我能使用 Aspose.Tasks 自訂甘特圖的外觀嗎？
+### Q4: 我能使用 Aspose.Tasks 自訂甘特圖的外觀嗎？
 
-A4：當然可以！Aspose.Tasks 提供廣泛的功能，讓您依需求自訂甘特圖的外觀與版面配置。
+A4: 當然可以！Aspose.Tasks 提供廣泛的功能，讓您依需求自訂甘特圖的外觀與版面配置。
 
-### Q5：在哪裡可以找到更多 Aspose.Tasks 的協助與支援？
+### Q5: 在哪裡可以找到更多 Aspose.Tasks 的協助與支援？
 
-A5：您可於 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 獲得更多協助與支援，並與社群互動。
+A5: 您可於 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 獲得更多協助與支援，並與社群互動。
 
-## 常見問題
+### Q6: 如何在儲存專案影像時降低記憶體使用量？
 
-**Q：如何在儲存專案影像時降低記憶體使用量？**  
-A：降低影像解析度、限制時間刻度範圍，或將圖表分割為多個較小的區段儲存。
+A6: 降低影像解析度、限制時間刻度範圍，或將圖表分割為多個較小的區段儲存。
 
-**Q：是否可以直接將影像串流至 Web 回應？**  
-A：可以，您可使用 `project.Save(stream, options)`，並將串流寫入 HTTP 回應。
+### Q7: 是否可以直接將影像串流至 Web 回應？
 
-**Q：Aspose.Tasks 是否支援 .NET Core 與 .NET 5/6？**  
-A：此函式庫完全相容於 .NET Core、.NET 5 與 .NET 6。
+A7: 可以，您可使用 `project.Save(stream, options)`，並將串流寫入 HTTP 回應。
 
-**Q：若優化後仍遇到記憶體不足錯誤，該怎麼辦？**  
-A：考慮在具備更多 RAM 的機器上處理專案，或將渲染工作外移至背景服務。
+### Q8: Aspose.Tasks 是否支援 .NET Core 與 .NET 5/6？
 
-**Q：我可以將甘特圖匯出為除 PNG 之外的格式嗎？**  
-A：可以，`ImageSaveOptions` 除 PNG 外亦支援 JPEG、BMP 與 TIFF。
+A8: 此函式庫完全相容於 .NET Core、.NET 5 與 .NET 6。
+
+### Q9: 若優化後仍遇到記憶體不足錯誤，該怎麼辦？
+
+A9: 考慮在具備更多 RAM 的機器上處理專案，或將渲染工作外移至背景服務。
+
+### Q10: 我可以將甘特圖匯出為除 PNG 之外的格式嗎？
+
+A10: 可以，`ImageSaveOptions` 除 PNG 外亦支援 JPEG、BMP 與 TIFF。
 
 ---
 

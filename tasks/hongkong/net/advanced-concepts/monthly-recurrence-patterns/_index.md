@@ -119,42 +119,45 @@ project.Save(OutDir + "CanAddRecurringTask_Months_EndByRecurrenceRange_Test_out.
 
 ## 常見問答
 
-### Q1：Aspose.Tasks 是否相容所有版本的 Microsoft Project 檔案？
+### Q1: Aspose.Tasks 是否相容所有版本的 Microsoft Project 檔案？
 
-A1：Aspose.Tasks 支援多種版本的 Microsoft Project 檔案，包括 MPP、MPT、XML 與 MPX。
+A1: Aspose.Tasks 支援多種版本的 Microsoft Project 檔案，包括 MPP、MPT、XML 與 MPX。
 
-### Q2：我可以進一步自訂重複模式嗎？
+### Q2: 我可以進一步自訂重複模式嗎？
 
-A2：可以，Aspose.Tasks 提供廣泛的選項來自訂重複模式，包含每日、每週、每月與每年。
+A2: 可以，Aspose.Tasks 提供廣泛的選項來自訂重複模式，包含每日、每週、每月與每年。
 
-### Q3：是否提供 Aspose.Tasks 的免費試用？
+### Q3: 是否提供 Aspose.Tasks 的免費試用？
 
-A3：有，您可從網站 [here](https://releases.aspose.com/) 取得 Aspose.Tasks 的免費試用版。
+A3: 有，您可從網站 [here](https://releases.aspose.com/) 取得 Aspose.Tasks 的免費試用版。
 
-### Q4：如何取得 Aspose.Tasks 的支援？
+### Q4: 如何取得 Aspose.Tasks 的支援？
 
-A4：您可在 [Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15) 尋求協助並參與討論。
+A4: 您可在 [Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15) 尋求協助並參與討論。
 
-### Q5：在哪裡可以購買 Aspose.Tasks 的授權？
+### Q5: 在哪裡可以購買 Aspose.Tasks 的授權？
 
-A5：您可從網站 [here](https://purchase.aspose.com/buy) 購買 Aspose.Tasks 授權。
+A5: 您可從網站 [here](https://purchase.aspose.com/buy) 購買 Aspose.Tasks 授權。
 
-## 常見問題
+### Q6: 我可以在 .NET Core 應用程式中使用此程式碼嗎？
 
-**Q：我可以在 .NET Core 應用程式中使用此程式碼嗎？**  
-A：當然可以。Aspose.Tasks for .NET 完全支援 .NET Core 3.1 及之後的版本。
+A6: 當然可以。Aspose.Tasks for .NET 完全支援 .NET Core 3.1 及之後的版本。
 
-**Q：如何將重複設定為「每月最後一個工作日」？**  
-A：使用 `ByMonthDayRepetition` 並將 `DayPosition = -1`（負值表示從月末倒算），同時依需求設定 `WeekDay`。
+### Q7: 如何將重複設定為「每月最後一個工作日」？
 
-**Q：若重複範圍超出專案行事曆會發生什麼情況？**  
-A：API 會遵循專案行事曆；落在非工作日的發生會根據行事曆設定被跳過或移動。
+A7: 使用 `ByMonthDayRepetition` 並將 `DayPosition = -1`（負值表示從月末倒算），同時依需求設定 `WeekDay`。
 
-**Q：能否刪除特定的重複任務發生嗎？**  
-A：可以。加入重複任務後，您可透過 `Task.GetOccurrences()` 取得個別發生，並刪除不需要的項目。
+### Q8: 若重複範圍超出專案行事曆會發生什麼情況？
 
-**Q：Aspose.Tasks 會自動處理時區差異嗎？**  
-A：此函式庫以 UTC 儲存日期；如有需要，可使用標準 .NET `DateTime` 方法轉換為本地時間。
+A8: API 會遵循專案行事曆；落在非工作日的發生會根據行事曆設定被跳過或移動。
+
+### Q9: 能否刪除特定的重複任務發生嗎？
+
+A9: 可以。加入重複任務後，您可透過 `Task.GetOccurrences()` 取得個別發生，並刪除不需要的項目。
+
+### Q10: Aspose.Tasks 會自動處理時區差異嗎？
+
+A10: 此函式庫以 UTC 儲存日期；如有需要，可使用標準 .NET `DateTime` 方法轉換為本地時間。
 
 **最後更新：** 2026-03-08  
 **測試版本：** Aspose.Tasks 24.11 for .NET  

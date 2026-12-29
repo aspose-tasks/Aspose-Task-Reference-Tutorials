@@ -140,30 +140,32 @@ for (ResourceAssignment ra : project.getResourceAssignments()) {
 ## 常见问题
 ### Q: 我可以使用 Aspose.Tasks for Java 动态计算资源分配成本吗？
 A: 是的，您可以使用 Aspose.Tasks for Java API 动态计算分配成本。  
+
 ### Q: Aspose.Tasks for Java 是否兼容所有项目文件格式？
 A: Aspose.Tasks for Java 支持多种项目文件格式，包括 MPP、XML 和 MPX。  
+
 ### Q: 我如何获取 Aspose.Tasks for Java 的支持？
 A: 您可以访问 [Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15) 或直接联系 Aspose 支持获取帮助。  
+
 ### Q: 我可以在购买前试用 Aspose.Tasks for Java 吗？
 A: 是的，您可以从 [网站](https://releases.aspose.com/) 下载免费试用版。  
+
 ### Q: 在试用期间使用 Aspose.Tasks for Java 是否需要临时许可证？
 A: 不，试用期间不需要临时许可证。不过，建议在生产环境中使用许可证。
 
-## 常见问答
-
-**Q: 如何将计算出的成本方差导出为 Excel 报告？**  
+### Q: 如何将计算出的成本方差导出为 Excel 报告？
 A: 在遍历分配后，您可以使用 Aspose.Cells 将数值写入电子表格，将每个分配的 ID 映射到其 CV。
 
-**Q: 在计算方差之前，是否可以按特定资源过滤分配？**  
+### Q: 在计算方差之前，是否可以按特定资源过滤分配？
 A: 可以，您可以使用 `project.getResourceAssignments().where(ra -> ra.getResource().getUid() == desiredResourceId)` 来限制循环。
 
-**Q: 负成本方差表示什么？**  
+### Q: 负成本方差表示什么？
 A: 负 CV 表示实际成本 (ACWP) 超过已完成工作价值 (BCWP)，提示需要调查的超支。
 
-**Q: 我可以以编程方式更新成本字段并保存项目吗？**  
+### Q: 我可以以编程方式更新成本字段并保存项目吗？
 A: 完全可以。使用 `ra.set(Asn.COST, new BigDecimal("1500"))`，然后调用 `project.save("updated.mpp")`。
 
-**Q: Aspose.Tasks 是否自动处理货币转换？**  
+### Q: Aspose.Tasks 是否自动处理货币转换？
 A: 库仅存储原始数值；在呈现之前，您必须自行应用所需的转换逻辑。
 
 ---

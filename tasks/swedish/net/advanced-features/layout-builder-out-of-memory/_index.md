@@ -125,22 +125,25 @@ A4: Absolut! Aspose.Tasks erbjuder omfattande möjligheter att anpassa utseendet
 
 A5: Du kan hitta mer hjälp och support, samt engagera dig i communityn, på [Aspose.Tasks‑forumet](https://forum.aspose.com/c/tasks/15).
 
-## Vanliga frågor
+### Q6: Hur kan jag minska minnesanvändningen när jag sparar en projektbild?
 
-**Q: Hur kan jag minska minnesanvändningen när jag sparar en projektbild?**  
-**A:** Sänk bildens upplösning, begränsa tidslinjeintervallet, eller spara diagrammet i flera mindre segment.
+A6: Sänk bildens upplösning, begränsa tidslinjeintervallet, eller spara diagrammet i flera mindre segment.
 
-**Q: Är det möjligt att strömma bilden direkt till ett webbsvar?**  
-**A:** Ja, du kan använda `project.Save(stream, options)` och skriva strömmen till HTTP‑svaret.
+### Q7: Är det möjligt att strömma bilden direkt till ett webbsvar?
 
-**Q: Stöder Aspose.Tasks .NET Core och .NET 5/6?**  
-**A:** Biblioteket är fullt kompatibelt med .NET Core, .NET 5 och .NET 6.
+A7: Ja, du kan använda `project.Save(stream, options)` och skriva strömmen till HTTP‑svaret.
 
-**Q: Vad ska jag göra om jag fortfarande får ett minnesbrist‑fel efter optimering?**  
-**A:** Överväg att bearbeta projektet på en maskin med mer RAM eller avlasta rendering till en bakgrundstjänst.
+### Q8: Stöder Aspose.Tasks .NET Core och .NET 5/6?
 
-**Q: Kan jag exportera Gantt-diagrammet till andra format än PNG?**  
-**A:** Ja, `ImageSaveOptions` stödjer JPEG, BMP och TIFF förutom PNG.
+A8: Biblioteket är fullt kompatibelt med .NET Core, .NET 5 och .NET 6.
+
+### Q9: Vad ska jag göra om jag fortfarande får ett minnesbrist‑fel efter optimering?
+
+A9: Överväg att bearbeta projektet på en maskin med mer RAM eller avlasta rendering till en bakgrundstjänst.
+
+### Q10: Kan jag exportera Gantt-diagrammet till andra format än PNG?
+
+A10: Ja, `ImageSaveOptions` stödjer JPEG, BMP och TIFF förutom PNG.
 
 ---
 

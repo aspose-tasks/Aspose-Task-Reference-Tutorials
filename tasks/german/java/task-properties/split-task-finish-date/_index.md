@@ -93,19 +93,17 @@ A4: Besuchen Sie das Support‑Forum [hier](https://forum.aspose.com/c/tasks/15)
 ### Q5: Kann ich Aspose.Tasks kaufen?
 A5: Ja, Sie können es [hier](https://purchase.aspose.com/buy) erwerben.
 
-## Weitere häufig gestellte Fragen
+### Q6: Kann ich diese Technik mit einem benutzerdefinierten Kalender verwenden?
+A6: Absolut. Ersetzen Sie einfach `project.get(Prj.CALENDAR)` durch Ihre eigene `Calendar`‑Instanz.
 
-**F: Kann ich diese Technik mit einem benutzerdefinierten Kalender verwenden?**  
-A: Absolut. Ersetzen Sie einfach `project.get(Prj.CALENDAR)` durch Ihre eigene `Calendar`‑Instanz.
+### Q7: Berücksichtigt die Methode nicht‑arbeitende Tage?
+A7: Ja, die Arbeitszeitdefinitionen des Kalenders werden bei der Berechnung des Enddatums angewendet.
 
-**F: Berücksichtigt die Methode nicht‑arbeitende Tage?**  
-A: Ja, die Arbeitszeitdefinitionen des Kalenders werden bei der Berechnung des Enddatums angewendet.
+### Q8: Gibt es eine Möglichkeit, das Enddatum für Bruchteile von Stunden (z. B. 3,5 Stunden) abzurufen?
+A8: Übergeben Sie einen `double`‑Wert wie `3.5d` an `getTaskFinishDateFromDuration`; die API verarbeitet Bruchdauern.
 
-**F: Gibt es eine Möglichkeit, das Enddatum für Bruchteile von Stunden (z. B. 3,5 Stunden) abzurufen?**  
-A: Übergeben Sie einen `double`‑Wert wie `3.5d` an `getTaskFinishDateFromDuration`; die API verarbeitet Bruchdauern.
-
-**F: Wie formatiere ich das Ausgabedatum?**  
-A: Verwenden Sie `java.time.format.DateTimeFormatter` auf dem zurückgegebenen `Date`‑Objekt, um es in Ihrem gewünschten Format anzuzeigen.
+### Q9: Wie formatiere ich das Ausgabedatum?
+A9: Verwenden Sie `java.time.format.DateTimeFormatter` auf dem zurückgegebenen `Date`‑Objekt, um es in Ihrem gewünschten Format anzuzeigen.
 
 ---
 
