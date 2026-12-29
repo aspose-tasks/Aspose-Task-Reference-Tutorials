@@ -177,9 +177,9 @@ project.save(dataDir + "ReducingGapBetweenTasksListAndFooter_out.html", htmlSave
 **Q:** ไลบรารีสามารถจัดการโครงการขนาดใหญ่ได้อย่างมีประสิทธิภาพหรือไม่?  
 **A:** Aspose.Tasks ใช้การสตรีมข้อมูลและสามารถประมวลผลไฟล์ MPP หลายร้อยหน้าโดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำ; อย่างไรก็ตาม, ควรจัดสรรหน่วยความจำ heap เพียงพอเมื่อส่งออกภาพความละเอียดสูง.  
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Tasks 24.11 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-20  
+**ทดสอบด้วย:** Aspose.Tasks 24.11 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

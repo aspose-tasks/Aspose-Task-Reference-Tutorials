@@ -163,6 +163,6 @@ A5: Sí, puede obtener una prueba gratuita de Aspose.Tasks desde [aquí](https:/
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-03-05  
+**Probado con:** Aspose.Tasks 24.11 for .NET  
+**Autor:** Aspose  

@@ -134,8 +134,8 @@ A: 예, 개발자는 [here](https://releases.aspose.com/)에서 Aspose.Tasks for
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-19  
+**테스트 환경:** Aspose.Tasks 24.12 for .NET  
+**작성자:** Aspose  
 
 ---

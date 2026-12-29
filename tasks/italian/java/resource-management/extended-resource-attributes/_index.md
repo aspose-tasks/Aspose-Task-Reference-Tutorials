@@ -195,9 +195,9 @@ A: Chiama `resource.getExtendedAttributes()` e itera sulla collezione; recupera 
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-10  
+**Testato con:** Aspose.Tasks for Java 24.12  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

@@ -146,6 +146,6 @@ A: You can access the complete documentation on the [Aspose.Tasks documentation 
 
 ---
 
-**Last Updated:** 2026-03-14  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-14  
+**Тестировано с:** Aspose.Tasks 24.11 for .NET  
+**Автор:** Aspose  

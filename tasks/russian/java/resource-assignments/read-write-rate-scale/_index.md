@@ -179,9 +179,9 @@ A: Да, вы можете получить поддержку и пообщат
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-06-10  
+**Тестировано с:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

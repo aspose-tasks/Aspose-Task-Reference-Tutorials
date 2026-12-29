@@ -147,6 +147,6 @@ A: 您可以在[此处](https://purchase.aspose.com/buy)购买 Aspose.Tasks for 
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Tasks for Java 24.12（撰写时的最新版本）  
-**Author:** Aspose  
+**最后更新：** 2026-02-28  
+**测试环境：** Aspose.Tasks for Java 24.12（撰写时的最新版本）  
+**作者：** Aspose  

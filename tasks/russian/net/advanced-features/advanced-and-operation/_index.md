@@ -147,6 +147,6 @@ A: Да — замените `Task` на `Resource` и используйте с
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-16  
+**Тестировано с:** Aspose.Tasks for .NET (latest)  
+**Автор:** Aspose  

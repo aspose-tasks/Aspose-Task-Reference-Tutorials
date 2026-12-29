@@ -186,9 +186,9 @@ You now have a complete, production‑ready approach to **link tasks across proj
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-05  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.12  
+**ผู้เขียน:** Aspose
 
 ```java
 import com.aspose.tasks.NullableBool;

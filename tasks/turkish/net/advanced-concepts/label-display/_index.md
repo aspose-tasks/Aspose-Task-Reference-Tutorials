@@ -167,6 +167,6 @@ Evet, Aspose.Tasks sorunsuz entegrasyon yetenekleri sunar ve diğer proje yönet
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-08  
+**Test Edilen Versiyon:** Aspose.Tasks 24.11 for .NET  
+**Yazar:** Aspose  

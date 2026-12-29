@@ -169,9 +169,9 @@ Aspose.Tasks for Java में अनुमानित और माइलस�
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-10-10  
+**परीक्षित संस्करण:** Aspose.Tasks for Java 24.11  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

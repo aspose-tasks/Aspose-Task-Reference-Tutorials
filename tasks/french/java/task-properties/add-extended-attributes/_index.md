@@ -178,9 +178,9 @@ R : Oui, vous pouvez accéder à une version d’essai gratuite sur la page [A
 
 ---
 
-**Last updated:** 2026-09-30  
-**Tested with:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-09-30  
+**Testé avec :** Aspose.Tasks for Java 24.10  
+**Auteur :** Aspose  
 
 ```java
 project.save(dataDir + "PlainTextExtendedAttribute_out.mpp", SaveFileFormat.Mpp);

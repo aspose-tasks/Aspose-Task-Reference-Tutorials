@@ -137,6 +137,6 @@ A: Επισκεφθείτε το [Aspose.Tasks forum](https://forum.aspose.com/c
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-04-06  
+**Δοκιμή με:** Aspose.Tasks 24.12 for .NET  
+**Συγγραφέας:** Aspose  

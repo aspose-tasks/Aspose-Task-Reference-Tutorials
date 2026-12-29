@@ -171,9 +171,9 @@ A: ไลบรารีเก็บค่าตัวเลขดิบ; คุ
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-25  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.11  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

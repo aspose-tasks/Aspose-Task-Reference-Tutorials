@@ -196,6 +196,6 @@ Aspose.Tasks for .NET에서 기간을 효과적으로 처리하는 방법을 단
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-06  
+**테스트 환경:** Aspose.Tasks 24.12 for .NET  
+**작성자:** Aspose  

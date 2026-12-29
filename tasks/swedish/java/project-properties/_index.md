@@ -146,9 +146,9 @@ A: Öppna filen med rätt lösenord med `new Project(filePath, new LoadOptions(p
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-20  
+**Testad med:** Aspose.Tasks for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -123,6 +123,6 @@ A: 물론입니다. [웹사이트](https://releases.aspose.com/)에서 무료 �
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks 24.12 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-24  
+**테스트 환경:** Aspose.Tasks 24.12 for Java  
+**작성자:** Aspose  

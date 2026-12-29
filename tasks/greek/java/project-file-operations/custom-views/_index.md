@@ -181,9 +181,9 @@ A: Σίγουρα. Το API είναι πλήρως scriptable, επιτρέπο
 **Q: Υπάρχει φόρουμ κοινότητας για υποστήριξη του Aspose.Tasks for Java;**  
 A: Ναι, μπορείτε να λάβετε βοήθεια από άλλους προγραμματιστές και το προσωπικό της Aspose στο [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-05-26  
+**Δοκιμή με:** Aspose.Tasks for Java 24.12  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

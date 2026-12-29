@@ -123,9 +123,9 @@ Az Aspose.Tasks for Java segítségével egy üres Microsoft Project fájl létr
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-10-20  
+**Tesztelve:** Aspose.Tasks for Java 24.12  
+**Szerző:** Aspose  
 
 ```java
 import com.aspose.tasks.*;

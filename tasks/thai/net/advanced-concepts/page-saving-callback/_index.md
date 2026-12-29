@@ -136,6 +136,6 @@ A: คุณสามารถเยี่ยมชม [Aspose.Tasks forum](http
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-16  
+**ทดสอบด้วย:** Aspose.Tasks 24.12 for .NET  
+**ผู้เขียน:** Aspose  

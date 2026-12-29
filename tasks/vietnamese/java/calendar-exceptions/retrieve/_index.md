@@ -172,9 +172,9 @@ Trong **asp tasks java tutorial** này, chúng ta đã học cách lấy ngoại
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-11-19  
+**Kiểm tra với:** Aspose.Tasks for Java 24.11  
+**Tác giả:** Aspose  
 
 ```java
 import com.aspose.tasks.*;

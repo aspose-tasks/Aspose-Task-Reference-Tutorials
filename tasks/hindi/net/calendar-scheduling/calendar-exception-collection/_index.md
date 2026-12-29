@@ -164,6 +164,6 @@ A: हाँ, आप विशिष्ट शेड्यूलिंग आव
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-04-09  
+**परीक्षित संस्करण:** Aspose.Tasks 24.12 for .NET  
+**लेखक:** Aspose  

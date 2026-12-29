@@ -155,9 +155,9 @@ A: आप Aspose.Tasks for .NET का लाइसेंस [here](https://purc
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-07-19  
+**परीक्षित संस्करण:** Aspose.Tasks 24.11 for .NET  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

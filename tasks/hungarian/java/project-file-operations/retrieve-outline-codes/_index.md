@@ -136,6 +136,6 @@ Ebben az útmutatóban megtanultuk, hogyan kell lekérni a **MS Project vázkód
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-27  
+**Tesztelve:** Aspose.Tasks for Java (latest)  
+**Szerző:** Aspose  

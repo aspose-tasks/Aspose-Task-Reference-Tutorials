@@ -218,9 +218,9 @@ Teraz wiesz **jak utworzyć aktywność**, ustawić katalog danych, zdefiniować
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.Tasks Java 24.12 (latest)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-15  
+**Testowano z:** Aspose.Tasks Java 24.12 (latest)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

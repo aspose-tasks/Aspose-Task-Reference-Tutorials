@@ -184,9 +184,9 @@ A: استخدم `project.setPassword("yourPassword");` قبل استدعاء `pr
 
 ---
 
-**Last Updated:** 2026-09-30  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-30  
+**تم الاختبار مع:** Aspose.Tasks for Java 24.10  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

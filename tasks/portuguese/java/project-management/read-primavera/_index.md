@@ -135,6 +135,6 @@ Agora você aprendeu **como ler arquivos primavera xml** e extrair informações
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Última atualização:** 2026-04-24  
+**Testado com:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose  

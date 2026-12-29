@@ -105,6 +105,6 @@ Gratulujeme! Úspěšně jste se naučili, jak **přidat úkol do projektu**, vy
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-02-28  
+**Testováno s:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose  

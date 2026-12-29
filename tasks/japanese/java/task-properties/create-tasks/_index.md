@@ -179,9 +179,9 @@ A: あります！[the support forum](https://forum.aspose.com/c/tasks/15) で A
 
 ---
 
-**Last Updated:** 2026-09-25  
-**Tested With:** Aspose.Tasks 24.12 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-09-25  
+**テスト環境:** Aspose.Tasks 24.12 for Java  
+**作者:** Aspose  
 
 ```java
 // Add a subtask under the summary task

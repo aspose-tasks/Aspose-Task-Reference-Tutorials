@@ -153,6 +153,6 @@ A: सभी हालिया संस्करण (2022‑2026) MPP के �
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-23  
+**परीक्षित संस्करण:** Aspose.Tasks for Java 24.11  
+**लेखक:** Aspose  

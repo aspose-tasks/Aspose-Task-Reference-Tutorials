@@ -130,6 +130,6 @@ API akan memunculkan `ArgumentOutOfRangeException`. Selalu validasi bahwa durasi
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-20  
+**Diuji Dengan:** Aspose.Tasks for Java (latest)  
+**Penulis:** Aspose  

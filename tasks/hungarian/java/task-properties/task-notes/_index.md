@@ -97,6 +97,6 @@ A feladatfegyjegyzések kezelése az Aspose.Tasks for Java-ban egyszerű folyama
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-03  
+**Tesztelve:** Aspose.Tasks for Java 24.11 (latest)  
+**Szerző:** Aspose  

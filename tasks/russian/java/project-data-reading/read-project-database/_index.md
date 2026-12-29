@@ -194,9 +194,9 @@ A: Для дополнительной помощи посетите **фору�
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Tasks for Java 24.5 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-31  
+**Тестировано с:** Aspose.Tasks for Java 24.5 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

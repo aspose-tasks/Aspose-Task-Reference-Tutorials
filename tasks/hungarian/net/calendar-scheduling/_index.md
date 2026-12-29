@@ -197,6 +197,6 @@ Learn how to handle durations effectively in Aspose.Tasks for .NET with step‑b
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-04-06  
+**Tesztelve:** Aspose.Tasks 24.12 for .NET  
+**Szerző:** Aspose  

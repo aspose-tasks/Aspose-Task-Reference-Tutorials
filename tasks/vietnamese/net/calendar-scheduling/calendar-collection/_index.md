@@ -197,6 +197,6 @@ A: Có—các nhiệm vụ liên kết với lịch sẽ phản ánh thời gian
 
 ---
 
-**Last Updated:** 2026-04-13  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-13  
+**Kiểm tra với:** Aspose.Tasks 24.11 for .NET  
+**Tác giả:** Aspose  

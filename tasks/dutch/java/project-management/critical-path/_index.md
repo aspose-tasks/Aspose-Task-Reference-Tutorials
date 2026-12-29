@@ -124,6 +124,6 @@ A: Absoluut. Stel de `Tsk.IS_CRITICAL`‑vlag in of wijzig de taakopmaak via de 
 
 ---
 
-**Last Updated:** 2026-04-01  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-01  
+**Getest met:** Aspose.Tasks for Java 24.12  
+**Auteur:** Aspose  

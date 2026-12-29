@@ -152,9 +152,9 @@ Neste tutorial, aprendemos como **get resource by id** e ler seus dados timephas
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Tasks 24.11 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-06-15  
+**Testado com:** Aspose.Tasks 24.11 for Java  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

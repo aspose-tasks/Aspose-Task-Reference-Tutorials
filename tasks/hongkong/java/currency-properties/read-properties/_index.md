@@ -185,9 +185,9 @@ A: Aspose.Tasks 於同一進程內執行，通常在數毫秒內讀取標準 .mp
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Tasks for Java 24.12（撰寫時最新版本）  
-**Author:** Aspose
+**最後更新：** 2026-09-09  
+**測試環境：** Aspose.Tasks for Java 24.12（撰寫時最新版本）  
+**作者：** Aspose
 
 ## 相關教學
 

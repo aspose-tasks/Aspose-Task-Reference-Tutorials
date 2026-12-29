@@ -169,9 +169,9 @@ Správa výjimek kalendáře je nezbytná pro realistické časové plány proje
 
 ---
 
-**Last Updated:** 2026-11-06  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-11-06  
+**Testováno s:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -178,9 +178,9 @@ A: Ja, u kunt ondersteuning vinden en met andere gebruikers communiceren op het 
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-10  
+**Getest met:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

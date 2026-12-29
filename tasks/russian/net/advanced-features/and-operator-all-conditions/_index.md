@@ -138,6 +138,6 @@ A: Да, вы можете получить доступ к форуму соо�
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Последнее обновление:** 2026-03-19  
+**Тестировано с:** Aspose.Tasks 24.11 for .NET  
+**Автор:** Aspose

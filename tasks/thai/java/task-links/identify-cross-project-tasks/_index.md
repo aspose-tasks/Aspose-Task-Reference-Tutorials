@@ -132,9 +132,9 @@ A: เยี่ยมชมฟอรั่มสนับสนุน Aspose.Tas
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-09  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

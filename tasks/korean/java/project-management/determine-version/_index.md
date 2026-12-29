@@ -160,9 +160,9 @@ A: 오래된 파일을 로드한 뒤 `project.save("newfile.mpp", SaveFileFormat
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-05-31  
+**테스트 환경:** Aspose.Tasks for Java 24.11  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

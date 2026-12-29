@@ -134,6 +134,6 @@ A: 可以，您可透過 [免費試用](https://releases.aspose.com/) 來評估�
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**最後更新：** 2026-02-28  
+**測試環境：** Aspose.Tasks for Java 24.12  
+**作者：** Aspose  

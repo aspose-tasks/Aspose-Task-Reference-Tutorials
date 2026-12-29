@@ -100,6 +100,6 @@ A: 可以，您可於官方網站取得免費試用，親自體驗其功能。
 
 ---
 
-**Last Updated:** 2026-04-30  
-**Tested With:** Aspose.Tasks for .NET (latest stable release)  
-**Author:** Aspose  
+**最後更新：** 2026-04-30  
+**測試環境：** Aspose.Tasks for .NET (latest stable release)  
+**作者：** Aspose  

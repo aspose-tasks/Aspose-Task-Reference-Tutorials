@@ -143,6 +143,6 @@ A: Mevcut projeyi `new Project("Existing.mpp")` ile yükleyin, `RecurringTaskPar
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-03  
+**Test Edilen Versiyon:** Aspose.Tasks 24.12 for .NET  
+**Yazar:** Aspose  

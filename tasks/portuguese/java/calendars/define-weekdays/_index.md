@@ -197,9 +197,9 @@ Agora você sabe **como definir calendário** no MS Project, definir dias úteis
 
 ---
 
-**Last Updated:** 2026-12-14  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-12-14  
+**Testado com:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

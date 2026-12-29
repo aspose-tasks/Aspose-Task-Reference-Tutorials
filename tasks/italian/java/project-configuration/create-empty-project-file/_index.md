@@ -121,9 +121,9 @@ Con Aspose.Tasks per Java, creare un file Microsoft Project vuoto diventa un com
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-10-20  
+**Testato con:** Aspose.Tasks for Java 24.12  
+**Autore:** Aspose  
 
 ```java
 import com.aspose.tasks.*;

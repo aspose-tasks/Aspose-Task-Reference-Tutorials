@@ -157,9 +157,9 @@ Att kontrollera **currency symbol after amount** är en viktig del av finansiell
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-07-19  
+**Testad med:** Aspose.Tasks 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

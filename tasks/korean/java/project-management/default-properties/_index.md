@@ -152,9 +152,9 @@ A: 테스트 및 평가 목적으로 [purchase page](https://purchase.aspose.com
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-05-31  
+**테스트 환경:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

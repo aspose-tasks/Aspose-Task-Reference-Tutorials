@@ -110,6 +110,6 @@ A9: 使用 `java.time.format.DateTimeFormatter` 对返回的 `Date` 对象进行
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**最后更新：** 2026-02-26  
+**测试环境：** Aspose.Tasks for Java 24.12  
+**作者：** Aspose  

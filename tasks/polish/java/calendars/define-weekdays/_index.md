@@ -197,9 +197,9 @@ Teraz wiesz **jak ustawić kalendarz** w MS Project, definiować dni robocze, do
 
 ---
 
-**Last Updated:** 2026-12-14  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-12-14  
+**Testowano z:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

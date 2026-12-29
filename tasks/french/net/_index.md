@@ -77,6 +77,6 @@ Unlock the power of Aspose.Tasks for .NET with our comprehensive tutorials. Mana
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Tasks for .NET (latest version)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-03-05  
+**Testé avec :** Aspose.Tasks for .NET (latest version)  
+**Auteur :** Aspose

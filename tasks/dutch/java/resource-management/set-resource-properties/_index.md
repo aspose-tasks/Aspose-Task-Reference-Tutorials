@@ -156,9 +156,9 @@ A: Schaf een volledige licentie aan via de [purchase page](https://purchase.aspo
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-24  
+**Getest met:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

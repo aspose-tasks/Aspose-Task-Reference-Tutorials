@@ -135,6 +135,6 @@ Artık **primavera xml** dosyalarını nasıl okuyacağınızı ve **aspose task
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-24  
+**Test Edilen Versiyon:** Aspose.Tasks for Java 24.11  
+**Yazar:** Aspose  

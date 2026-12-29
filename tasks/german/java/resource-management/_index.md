@@ -212,9 +212,9 @@ Das Beherrschen von Aspose.Tasks für Java durch diese Tutorials stellt sicher, 
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Tasks for Java (latest 2026 release)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-10  
+**Getestet mit:** Aspose.Tasks for Java (latest 2026 release)  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

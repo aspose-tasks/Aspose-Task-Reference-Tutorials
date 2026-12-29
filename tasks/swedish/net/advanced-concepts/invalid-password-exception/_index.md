@@ -127,6 +127,6 @@ A: Ja, samma `try/catch`‑mönster fungerar på alla stödda .NET‑runtime‑m
 
 ---  
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-08  
+**Testad med:** Aspose.Tasks 24.11 for .NET  
+**Författare:** Aspose  

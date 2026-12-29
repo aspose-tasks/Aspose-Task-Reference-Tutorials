@@ -172,6 +172,6 @@ A9: Nej, stilar tillämpas under sparoperationen; omräkning behövs bara för s
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-06  
+**Testad med:** Aspose.Tasks 24.11 for .NET  
+**Författare:** Aspose  

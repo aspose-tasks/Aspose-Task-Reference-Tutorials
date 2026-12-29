@@ -148,6 +148,6 @@ A10: Ja, je kunt baseline-datums programmatisch vergelijken met werkelijke datum
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-19  
+**Getest met:** Aspose.Tasks for .NET (latest)  
+**Auteur:** Aspose  

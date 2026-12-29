@@ -148,6 +148,6 @@ A10: Sim, você pode comparar datas de linha de base com datas reais programatic
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**Última atualização:** 2026-03-19  
+**Testado com:** Aspose.Tasks for .NET (latest)  
+**Autor:** Aspose  

@@ -148,6 +148,6 @@ A10: Có, bạn có thể so sánh ngày baseline với ngày thực tế một 
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-19  
+**Kiểm tra với:** Aspose.Tasks for .NET (latest)  
+**Tác giả:** Aspose  

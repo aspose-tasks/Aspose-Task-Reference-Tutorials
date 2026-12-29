@@ -174,9 +174,9 @@ Dowiedz się, jak efektywnie zarządzać liniami bazowymi zadań w MS Project pr
 
 ---
 
-**Last updated:** 2026-08-29  
-**Tested with:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-29  
+**Testowano z:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ## Powiązane tutoriale
 

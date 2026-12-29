@@ -159,6 +159,6 @@ A9: Tambahkan setiap sumber daya dengan `project.ResourceAssignments.Add(task, r
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-19  
+**Diuji Dengan:** Aspose.Tasks 24.11 for .NET  
+**Penulis:** Aspose  

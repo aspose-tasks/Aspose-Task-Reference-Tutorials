@@ -146,6 +146,6 @@ Yukarıdaki adımları izleyerek artık Aspose.Tasks for .NET'te **gelişmiş AN
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-16  
+**Test Edilen Versiyon:** Aspose.Tasks for .NET (latest)  
+**Yazar:** Aspose  

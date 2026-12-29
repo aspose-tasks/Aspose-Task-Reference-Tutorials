@@ -194,9 +194,9 @@ Korzystając z tego przewodnika krok po kroku, teraz wiesz, jak **odczytać baz�
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Tasks for Java 24.5 (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-31  
+**Testowano z:** Aspose.Tasks for Java 24.5 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -150,6 +150,6 @@ Bu adımları izleyerek, **Aspose.Tasks'i kullanarak bir MS Project dosyasından
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-27  
+**Test Edilen Versiyon:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Yazar:** Aspose  

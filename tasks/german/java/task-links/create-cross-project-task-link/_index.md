@@ -189,9 +189,9 @@ Sie haben nun einen vollständigen, produktionsbereiten Ansatz, um **Aufgaben ü
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-05  
+**Getestet mit:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ```java
 import com.aspose.tasks.NullableBool;

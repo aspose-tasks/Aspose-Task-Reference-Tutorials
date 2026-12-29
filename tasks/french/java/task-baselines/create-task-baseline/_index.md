@@ -150,9 +150,9 @@ En suivant ces étapes, vous avez appris comment **ajouter une tâche à un proj
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-29  
+**Testé avec :** Aspose.Tasks for Java 24.12  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

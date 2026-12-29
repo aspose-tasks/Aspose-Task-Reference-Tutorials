@@ -138,6 +138,6 @@ A: Você pode visitar o [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-03-16  
+**Testado com:** Aspose.Tasks 24.12 for .NET  
+**Autor:** Aspose  

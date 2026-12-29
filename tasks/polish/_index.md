@@ -184,6 +184,6 @@ A: Nie. Jedna licencja Aspose.Tasks obejmuje wszystkie obsługiwane języki (.NE
 **Q: Jak mogę uwzględnić analizę ryzyka zasobów w PDF?**  
 A: Włącz widok „Risk Analysis” w opcjach PDF; API wyrenderuje tabele ryzyka obok harmonogramu.
 
-**Last updated:** 2026-11-06  
-**Tested with:** Aspose.Tasks 24.11 (all supported platforms)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-11-06  
+**Testowano z:** Aspose.Tasks 24.11 (all supported platforms)  
+**Autor:** Aspose

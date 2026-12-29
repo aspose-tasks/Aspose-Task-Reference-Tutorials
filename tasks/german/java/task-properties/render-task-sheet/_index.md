@@ -106,6 +106,6 @@ Durch das Befolgen dieser Schritte haben Sie gelernt, wie man **save project as 
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-02-26  
+**Getestet mit:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose  

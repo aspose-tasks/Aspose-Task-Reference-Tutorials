@@ -162,6 +162,6 @@ A: 하드코딩된 제한은 없지만, 매우 큰 컬렉션은 성능에 영향
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Tasks for .NET (latest release)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-21  
+**테스트 환경:** Aspose.Tasks for .NET (latest release)  
+**작성자:** Aspose  

@@ -77,6 +77,6 @@ Ontgrendel de kracht van Aspose.Tasks voor .NET met onze uitgebreide tutorials. 
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Tasks for .NET (latest version)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-03-05  
+**Getest met:** Aspose.Tasks for .NET (latest version)  
+**Auteur:** Aspose

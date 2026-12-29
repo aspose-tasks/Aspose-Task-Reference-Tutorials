@@ -148,6 +148,6 @@ A: Tam dokümantasyona [Aspose.Tasks dokümantasyon sayfasından](https://refere
 
 ---
 
-**Last Updated:** 2026-03-14  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-14  
+**Test Edilen Versiyon:** Aspose.Tasks 24.11 for .NET  
+**Yazar:** Aspose  

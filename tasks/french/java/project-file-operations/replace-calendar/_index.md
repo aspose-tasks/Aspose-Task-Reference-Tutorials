@@ -137,6 +137,6 @@ R : Vous pouvez visiter le forum Aspose.Tasks [here](https://forum.aspose.com/c/
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-27  
+**Testé avec :** Aspose.Tasks for Java 24.10  
+**Auteur :** Aspose  

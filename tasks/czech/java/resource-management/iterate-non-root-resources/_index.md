@@ -143,9 +143,9 @@ Nyní víte **jak iterovat zdroje**—konkrétně ne‑kořenové—pomocí Aspo
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-18  
+**Testováno s:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 

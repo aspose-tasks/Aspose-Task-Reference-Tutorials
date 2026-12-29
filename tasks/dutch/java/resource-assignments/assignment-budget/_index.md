@@ -169,9 +169,9 @@ A: Budgetwaarden worden opgeslagen als numerieke bedragen; u kunt valutaconversi
 
 ---
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-14  
+**Getest met:** Aspose.Tasks for Java 24.12 (latest)  
+**Auteur:** Aspose  
 
 ---
 

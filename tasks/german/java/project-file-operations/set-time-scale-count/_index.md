@@ -147,6 +147,6 @@ Durch das Befolgen dieser Schritte haben Sie gelernt, wie Sie **Projekt-PDFs** m
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-29  
+**Getestet mit:** Aspose.Tasks for Java (latest)  
+**Autor:** Aspose  

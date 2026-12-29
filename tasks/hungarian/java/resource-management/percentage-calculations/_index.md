@@ -142,9 +142,9 @@ Ebben az útmutatóban bemutattuk, **hogyan számítsa ki az erőforrás százal
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-15  
+**Tesztelve:** Aspose.Tasks for Java 24.10  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

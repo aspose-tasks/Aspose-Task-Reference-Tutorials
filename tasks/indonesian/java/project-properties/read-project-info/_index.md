@@ -119,6 +119,6 @@ Dengan mengikuti panduan ini Anda kini tahu **cara membaca proyek** informasi se
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-24  
+**Diuji Dengan:** Aspose.Tasks for Java 24.10  
+**Penulis:** Aspose  

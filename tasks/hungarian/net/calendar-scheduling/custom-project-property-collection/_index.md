@@ -222,9 +222,9 @@ A: Látogasson el az Aspose.Tasks fórumra: [Aspose.Tasks forum](https://forum.a
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-15  
+**Tesztelve:** Aspose.Tasks 24.11 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

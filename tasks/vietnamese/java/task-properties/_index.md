@@ -285,9 +285,9 @@ C: Tạo một `ExtendedAttributeDefinition`, thêm nó vào dự án, sau đó 
 **Hỏi: Phiên bản Aspose.Tasks nào cần thiết cho Java 11?**  
 C: Bất kỳ phiên bản Aspose.Tasks nào được phát hành sau năm 2022 đều hỗ trợ đầy đủ Java 11 và các phiên bản mới hơn.
 
-**Last updated:** 2026-10-15  
-**Tested with:** Aspose.Tasks 24.11 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-15  
+**Kiểm tra với:** Aspose.Tasks 24.11 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

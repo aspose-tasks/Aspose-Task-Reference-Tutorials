@@ -182,9 +182,9 @@ A: コミュニティ主導のコードスニペットやトラブルシュー�
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-07-05  
+**テスト環境:** Aspose.Tasks 24.12 for .NET  
+**作者:** Aspose  
 
 ```csharp
 using Aspose.Tasks;

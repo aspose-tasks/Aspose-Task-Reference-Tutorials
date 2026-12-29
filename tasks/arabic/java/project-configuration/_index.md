@@ -190,9 +190,9 @@ weight: 26
 
 ---
 
-**Last Updated:** 2026-10-05  
-**Tested With:** Aspose.Tasks for Java أحدث إصدار  
-**Author:** Aspose  
+**آخر تحديث:** 2026-10-05  
+**تم الاختبار مع:** Aspose.Tasks for Java أحدث إصدار  
+**المؤلف:** Aspose  
 
 ```java
 import com.aspose.tasks.*;

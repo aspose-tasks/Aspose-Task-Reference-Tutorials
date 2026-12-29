@@ -110,6 +110,6 @@ for (ResourceAssignment assn : projSummary.getAssignments()) {
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Последнее обновление:** 2026-02-28  
+**Тестировано с:** Aspose.Tasks for Java 24.10  
+**Автор:** Aspose  

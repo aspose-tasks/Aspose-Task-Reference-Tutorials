@@ -199,9 +199,9 @@ A: Tak – może przetwarzać projekty z maksymalnie 10 000 zadaniami i 5 00
 **Q: Jak przeliczyć projekt po zmianie przydziałów zasobów?**  
 A: Wywołaj `project.reschedule()` po zaktualizowaniu przydziałów; silnik automatycznie przelicza daty rozpoczęcia/zakonczenia na podstawie aktywnego kalendarza.
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-05-31  
+**Testowano z:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

@@ -149,9 +149,9 @@ project.setBaseline(BaselineType.Baseline);
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**آخر تحديث:** 2026-08-29  
+**تم الاختبار مع:** Aspose.Tasks for Java 24.12  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

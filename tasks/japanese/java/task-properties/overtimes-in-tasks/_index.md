@@ -102,6 +102,6 @@ Aspose.Tasks for Java はプロジェクトタスクにおける **残業の管�
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Tasks for Java (latest version)  
-**Author:** Aspose  
+**最終更新日:** 2026-02-23  
+**テスト環境:** Aspose.Tasks for Java (latest version)  
+**作者:** Aspose  

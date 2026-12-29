@@ -150,9 +150,9 @@ A: Да, помощь можно получить через [support forum](htt
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-29  
+**Тестировано с:** Aspose.Tasks for Java 24.12  
+**Автор:** Aspose
 
 ## Связанные руководства
 

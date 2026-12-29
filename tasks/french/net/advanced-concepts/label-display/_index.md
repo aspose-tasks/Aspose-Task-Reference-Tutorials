@@ -168,6 +168,6 @@ A5 : Oui, Aspose.Tasks propose des capacités d'intégration transparentes, faci
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-08  
+**Testé avec :** Aspose.Tasks 24.11 for .NET  
+**Auteur :** Aspose  

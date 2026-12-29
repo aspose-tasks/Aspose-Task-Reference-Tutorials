@@ -132,9 +132,9 @@ A: Besök Aspose.Tasks supportforum **[here](https://forum.aspose.com/c/tasks/15
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-09  
+**Testad med:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

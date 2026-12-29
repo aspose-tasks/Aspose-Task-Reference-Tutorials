@@ -128,6 +128,6 @@ A: エクスポート処理は中止され、例外は呼び出し元コード�
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**最終更新日:** 2026-03-05  
+**テスト環境:** Aspose.Tasks 24.11 for .NET  
+**作者:** Aspose

@@ -202,9 +202,9 @@ System.out.println("Project file generated Successfully");
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-26  
+**Δοκιμή με:** Aspose.Tasks for Java 24.12  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

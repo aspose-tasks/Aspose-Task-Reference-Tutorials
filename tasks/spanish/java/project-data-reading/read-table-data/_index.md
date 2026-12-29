@@ -146,9 +146,9 @@ Al seguir estos pasos ahora sabe cómo **get table fields** y leer datos de tabl
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Última actualización:** 2026-05-26  
+**Probado con:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

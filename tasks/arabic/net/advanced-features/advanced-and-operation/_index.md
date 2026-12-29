@@ -146,6 +146,6 @@ foreach (var task in collection)
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**آخر تحديث:** 2026-03-16  
+**تم الاختبار مع:** Aspose.Tasks for .NET (latest)  
+**المؤلف:** Aspose  

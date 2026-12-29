@@ -190,9 +190,9 @@ A: Nee. Wijzigingen worden direct toegepast op het in‑memory `Project` object;
 **Q: Welke Aspose.Tasks‑versie is vereist voor weekdagmanipulatie?**  
 A: Alle recente versies (20.10 en later) ondersteunen volledige weekdag‑API's. We raden aan de nieuwste stabiele release te gebruiken voor optimale prestaties.
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-11-19  
+**Getest met:** Aspose.Tasks for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

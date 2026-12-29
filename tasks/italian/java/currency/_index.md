@@ -156,9 +156,9 @@ A: Per file .mpp molto grandi, considera di raggruppare gli aggiornamenti e chia
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-09  
+**Testato con:** Aspose.Tasks for Java 24.12  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

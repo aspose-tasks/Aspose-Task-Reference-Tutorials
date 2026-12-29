@@ -136,6 +136,6 @@ A: サポートやコミュニティからのガイダンスは、Aspose.Tasks �
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**最終更新日:** 2026-03-27  
+**テスト環境:** Aspose.Tasks for Java 24.10  
+**作者:** Aspose  

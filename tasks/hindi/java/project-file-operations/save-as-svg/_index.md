@@ -112,6 +112,6 @@ A: प्रश्न पूछने और फीडबैक साझा क
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-27  
+**परीक्षित संस्करण:** Aspose.Tasks for Java 24.10  
+**लेखक:** Aspose  

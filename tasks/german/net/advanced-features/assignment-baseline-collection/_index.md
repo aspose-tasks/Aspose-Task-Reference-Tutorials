@@ -148,6 +148,6 @@ A10: Ja, Sie können Baseline‑Daten programmgesteuert mit den Ist‑Daten verg
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-19  
+**Getestet mit:** Aspose.Tasks for .NET (latest)  
+**Autor:** Aspose  

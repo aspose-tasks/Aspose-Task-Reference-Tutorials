@@ -182,6 +182,6 @@ A: ไม่. ใบอนุญาต Aspose.Tasks หนึ่งใบคร�
 **Q: ฉันจะรวมการวิเคราะห์ความเสี่ยงของทรัพยากรใน PDF ได้อย่างไร?**  
 A: เปิดมุมมอง “Risk Analysis” ในตัวเลือก PDF; API จะเรนเดอร์ตารางความเสี่ยงพร้อมกับกำหนดการ.
 
-**Last updated:** 2026-11-06  
-**Tested with:** Aspose.Tasks 24.11 (all supported platforms)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-11-06  
+**ทดสอบด้วย:** Aspose.Tasks 24.11 (all supported platforms)  
+**ผู้เขียน:** Aspose

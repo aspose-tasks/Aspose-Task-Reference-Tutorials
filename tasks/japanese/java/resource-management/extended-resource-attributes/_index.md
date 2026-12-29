@@ -191,9 +191,9 @@ A: `resource.getExtendedAttributes()` を呼び出してコレクションを反
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**最終更新日:** 2026-06-10  
+**テスト環境:** Aspose.Tasks for Java 24.12  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

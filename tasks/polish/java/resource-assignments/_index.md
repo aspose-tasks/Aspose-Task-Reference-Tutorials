@@ -150,9 +150,9 @@ A: Aspose.Tasks może obsługiwać projekty z **500+ zasobami i 10 000+ zadani
 **Q: Czy potrzebna jest osobna licencja dla każdej wersji Javy?**  
 A: Nie – pojedyncza licencja Aspose.Tasks obejmuje wszystkie obsługiwane wersje Javy (8, 11, 17).
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-05  
+**Testowano z:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose  
 
 ## Samouczki dotyczące przypisań zasobów
 ### [Opanowanie manipulacji MS Project przy użyciu Aspose.Tasks dla Javy](./add-extended-attributes/)

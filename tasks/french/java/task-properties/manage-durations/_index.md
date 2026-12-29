@@ -127,6 +127,6 @@ L’API lèvera une `ArgumentOutOfRangeException`. Validez toujours que la duré
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-02-20  
+**Testé avec :** Aspose.Tasks for Java (latest)  
+**Auteur :** Aspose  

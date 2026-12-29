@@ -156,6 +156,6 @@ A9: أضف كل مورد باستخدام `project.ResourceAssignments.Add(task,
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-03-19  
+**تم الاختبار مع:** Aspose.Tasks 24.11 for .NET  
+**المؤلف:** Aspose  

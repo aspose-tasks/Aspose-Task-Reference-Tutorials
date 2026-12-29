@@ -186,9 +186,9 @@ System.out.println(task.get(Tsk.PERCENT_COMPLETE));
 
 ---
 
-**Last Updated:** 2026-09-30  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-30  
+**Δοκιμή με:** Aspose.Tasks for Java 24.10  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

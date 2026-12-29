@@ -167,9 +167,9 @@ Ora hai un esempio completo, pronto per la produzione, di **aspose tasks read ac
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-20  
+**Testato con:** Aspose.Tasks for Java (latest)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

@@ -180,6 +180,6 @@ C: Hayır. Tek bir Aspose.Tasks lisansı, desteklenen tüm dilleri (.NET, Java, 
 **S: PDF'ye kaynak risk analizini nasıl ekleyebilirim?**  
 C: PDF seçeneklerinde “Risk Analysis” görünümünü etkinleştirin; API, risk tablolarını takvimle birlikte render eder.
 
-**Last updated:** 2026-11-06  
-**Tested with:** Aspose.Tasks 24.11 (all supported platforms)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-11-06  
+**Test Edilen Versiyon:** Aspose.Tasks 24.11 (all supported platforms)  
+**Yazar:** Aspose

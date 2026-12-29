@@ -124,6 +124,6 @@ A: Yes, you can load files exported from Project Online as long as they are save
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-23  
+**Diuji Dengan:** Aspose.Tasks for Java 24.11 (latest)  
+**Penulis:** Aspose  

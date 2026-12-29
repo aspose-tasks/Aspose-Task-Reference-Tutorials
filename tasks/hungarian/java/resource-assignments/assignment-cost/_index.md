@@ -173,9 +173,9 @@ A: A könyvtár nyers numerikus értékeket tárol; a szükséges konverziós lo
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-25  
+**Tesztelve:** Aspose.Tasks for Java 24.11  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

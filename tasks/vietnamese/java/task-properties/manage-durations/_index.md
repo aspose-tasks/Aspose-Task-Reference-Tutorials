@@ -129,6 +129,6 @@ API sẽ ném ra `ArgumentOutOfRangeException`. Luôn xác thực để thời l
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-20  
+**Kiểm tra với:** Aspose.Tasks for Java (latest)  
+**Tác giả:** Aspose  

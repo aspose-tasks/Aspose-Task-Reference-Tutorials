@@ -178,9 +178,9 @@ A: Sì, puoi accedere a una versione di prova gratuita nella pagina del [Aspose.
 
 ---
 
-**Last updated:** 2026-09-30  
-**Tested with:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-09-30  
+**Testato con:** Aspose.Tasks for Java 24.10  
+**Autore:** Aspose  
 
 ```java
 project.save(dataDir + "PlainTextExtendedAttribute_out.mpp", SaveFileFormat.Mpp);

@@ -127,6 +127,6 @@ API は `ArgumentOutOfRangeException` をスローします。結果の期間が
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose  
+**最終更新日:** 2026-02-20  
+**テスト環境:** Aspose.Tasks for Java (latest)  
+**作者:** Aspose  

@@ -207,6 +207,6 @@ A10: Ja—taken die gekoppeld zijn aan een kalender weerspiegelen de bijgewerkte
 
 ---
 
-**Last Updated:** 2026-04-13  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-13  
+**Getest met:** Aspose.Tasks 24.11 for .NET  
+**Auteur:** Aspose  

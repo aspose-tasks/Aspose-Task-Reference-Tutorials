@@ -143,9 +143,9 @@ Du vet nu **hur man itererar resurser** – specifikt de icke‑rotresurserna �
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-18  
+**Testad med:** Aspose.Tasks for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

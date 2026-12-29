@@ -186,6 +186,6 @@ Kami telah menelusuri siklus lengkap operasi **menghapus pengecualian kalender**
 
 ---
 
-**Last Updated:** 2026-04-13  
+**Terakhir Diperbarui:** 2026-04-13  
 **Diuji Dengan:** Aspose.Tasks for .NET (latest release)  
 **Penulis:** Aspose  

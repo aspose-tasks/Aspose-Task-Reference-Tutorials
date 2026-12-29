@@ -205,9 +205,9 @@ Durch Befolgen dieser Schritte wissen Sie jetzt **wie man mpp**‑Dateien export
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-26  
+**Getestet mit:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

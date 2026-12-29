@@ -168,6 +168,6 @@ A5: Sim, o Aspose.Tasks oferece recursos de integração perfeitos, facilitando 
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-03-08  
+**Testado com:** Aspose.Tasks 24.11 for .NET  
+**Autor:** Aspose  

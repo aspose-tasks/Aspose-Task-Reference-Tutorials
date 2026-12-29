@@ -129,9 +129,9 @@ project.save(dataDir + "image_out.jpeg", options);
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Последнее обновление:** 2026-05-26  
+**Тестировано с:** Aspose.Tasks for Java 24.11  
+**Автор:** Aspose  
 
 ## Похожие руководства
 

@@ -144,9 +144,9 @@ Bu adımları izleyerek artık Aspose.Tasks for Java kullanarak bir Microsoft Pr
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-05-26  
+**Test Edilen Versiyon:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

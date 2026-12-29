@@ -134,6 +134,6 @@ Je kunt een tijdelijke licentie verkrijgen via [deze link](https://purchase.aspo
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-26  
+**Getest met:** Aspose.Tasks for Java 24.11  
+**Auteur:** Aspose  

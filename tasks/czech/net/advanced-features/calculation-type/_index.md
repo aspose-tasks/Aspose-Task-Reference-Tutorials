@@ -123,6 +123,6 @@ A5: Můžete prozkoumat dokumentaci a fóra komunity dostupná na [Aspose.Tasks 
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Tasks for .NET (latest release)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-24  
+**Testováno s:** Aspose.Tasks for .NET (latest release)  
+**Autor:** Aspose  

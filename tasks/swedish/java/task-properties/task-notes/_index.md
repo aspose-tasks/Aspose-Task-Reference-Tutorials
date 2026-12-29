@@ -97,6 +97,6 @@ Att hantera uppgiftsanteckningar i Aspose.Tasks for Java är en enkel process n�
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-03  
+**Testad med:** Aspose.Tasks for Java 24.11 (latest)  
+**Författare:** Aspose  

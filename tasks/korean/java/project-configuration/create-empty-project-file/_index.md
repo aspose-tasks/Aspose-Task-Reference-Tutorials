@@ -121,9 +121,9 @@ Aspose.Tasks for Java를 사용하면 빈 Microsoft Project 파일을 만드는 
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-10-20  
+**테스트 환경:** Aspose.Tasks for Java 24.12  
+**작성자:** Aspose  
 
 ```java
 import com.aspose.tasks.*;

@@ -128,9 +128,9 @@ Hemos recorrido cómo **crear project snapshot JPEG** y ajustar la calidad JPEG 
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Última actualización:** 2026-05-26  
+**Probado con:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

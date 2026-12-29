@@ -129,6 +129,6 @@ A: Igen, az Aspose.Tasks úgy lett tervezve, hogy kielégítse a fejlesztők ig�
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-04-03  
+**Tesztelve:** Aspose.Tasks 24.12 for .NET  
+**Szerző:** Aspose  

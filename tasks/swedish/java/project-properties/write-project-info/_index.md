@@ -140,9 +140,9 @@ Du har nu lärt dig hur du **anger projektets startdatum**, skriver viktig proje
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-05-15  
+**Testad med:** Aspose.Tasks for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -141,6 +141,6 @@ project.Save(DataDir + "CanAddRecurringTask_Years_YearWeekDay_EndByRecurrenceRan
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**最后更新：** 2026-04-03  
+**测试环境：** Aspose.Tasks 24.12 for .NET  
+**作者：** Aspose  

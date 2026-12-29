@@ -135,6 +135,6 @@ A: Evet, geliştiriciler [buradan](https://releases.aspose.com/) Aspose.Tasks fo
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-03-19  
+**Test Edilen Versiyon:** Aspose.Tasks 24.12 for .NET  
+**Yazar:** Aspose

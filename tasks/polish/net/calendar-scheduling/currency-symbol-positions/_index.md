@@ -157,9 +157,9 @@ Kontrolowanie **currency symbol after amount** jest kluczowym elementem raportow
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-19  
+**Testowano z:** Aspose.Tasks 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

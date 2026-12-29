@@ -156,9 +156,9 @@ A: Mua giấy phép đầy đủ từ [purchase page](https://purchase.aspose.co
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-24  
+**Kiểm tra với:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

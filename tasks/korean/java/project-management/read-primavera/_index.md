@@ -134,6 +134,6 @@ A: 자세한 문서와 포럼 지원은 [Aspose.Tasks for Java documentation](ht
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-24  
+**테스트 환경:** Aspose.Tasks for Java 24.11  
+**작성자:** Aspose  

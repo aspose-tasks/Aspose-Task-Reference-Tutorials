@@ -162,9 +162,9 @@ R: Tutte le versioni recenti (2022‑2025) supportano i campi degli straordinari
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-24  
+**Testato con:** Aspose.Tasks for Java 24.10  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

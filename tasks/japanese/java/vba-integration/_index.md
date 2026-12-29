@@ -83,6 +83,6 @@ Aspose.Tasks for Java を活用してプロジェクト管理を強化し、VBA 
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**最終更新日:** 2026-03-03  
+**テスト環境:** Aspose.Tasks for Java 24.12  
+**作者:** Aspose

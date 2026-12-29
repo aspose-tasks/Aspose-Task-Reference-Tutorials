@@ -186,6 +186,6 @@ weight: 11
 
 ---
 
-**Last updated:** 2026-11-06  
-**Tested with:** Aspose.Tasks 24.11 (all supported platforms)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-11-06  
+**Δοκιμή με:** Aspose.Tasks 24.11 (all supported platforms)  
+**Συγγραφέας:** Aspose

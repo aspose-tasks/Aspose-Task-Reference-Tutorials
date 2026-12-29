@@ -162,9 +162,9 @@ A: Het is volledig cross‑platform en werkt op Windows, macOS en Linux met elke
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-05-26  
+**Getest met:** Aspose.Tasks for Java 24.12 (latest)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

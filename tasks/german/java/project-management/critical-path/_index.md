@@ -125,6 +125,6 @@ A: Absolut. Setzen Sie das Flag `Tsk.IS_CRITICAL` oder ändern Sie die Aufgabenf
 
 ---
 
-**Last Updated:** 2026-04-01  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-04-01  
+**Getestet mit:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose  

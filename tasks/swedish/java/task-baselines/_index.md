@@ -171,9 +171,9 @@ Lär dig hur du effektivt hanterar uppgiftsbaslinjer i MS Project med Aspose.Tas
 
 ---
 
-**Last updated:** 2026-08-29  
-**Tested with:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-29  
+**Testad med:** Aspose.Tasks for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 - [Projektledningsbaslinje – Uppgiftsschemaläggning med Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)

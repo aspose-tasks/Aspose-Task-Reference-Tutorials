@@ -132,6 +132,6 @@ Aspose.Tasks for Java 提供免费试用，让您在购买前探索其功能。
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**最后更新：** 2026-02-26  
+**测试环境：** Aspose.Tasks for Java 24.11  
+**作者：** Aspose  

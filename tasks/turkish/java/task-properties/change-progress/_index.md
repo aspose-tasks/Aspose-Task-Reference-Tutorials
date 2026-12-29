@@ -185,9 +185,9 @@ A: `project.save(...)` çağırmadan önce `project.setPassword("yourPassword");
 
 ---
 
-**Last Updated:** 2026-09-30  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-30  
+**Test Edilen Versiyon:** Aspose.Tasks for Java 24.10  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

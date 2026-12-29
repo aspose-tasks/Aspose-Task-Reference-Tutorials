@@ -195,9 +195,9 @@ En suivant ce guide étape par étape, vous savez maintenant comment **lire la b
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Tasks for Java 24.5 (latest at time of writing)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-31  
+**Testé avec :** Aspose.Tasks for Java 24.5 (latest at time of writing)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

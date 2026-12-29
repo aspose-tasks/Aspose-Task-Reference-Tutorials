@@ -107,9 +107,9 @@ Filtreleme tamamen bellek içinde çalışır ve tipik olarak 1.000 görevlik bi
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-05  
+**Test Edilen Versiyon:** Aspose.Tasks for Java 24.10  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

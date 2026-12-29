@@ -128,9 +128,9 @@ Vi har gått igenom hur man **skapar projektögonblicksbild JPEG**‑filer och j
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-05-26  
+**Testad med:** Aspose.Tasks for Java 24.11  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

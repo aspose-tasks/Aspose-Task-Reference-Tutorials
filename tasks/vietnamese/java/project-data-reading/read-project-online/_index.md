@@ -116,6 +116,6 @@ for (ProjectInfo p : reader.getProjectList()) {
 
 ---
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-18  
+**Kiểm tra với:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose  

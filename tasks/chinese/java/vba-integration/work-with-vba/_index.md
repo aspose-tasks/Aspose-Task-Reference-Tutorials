@@ -146,6 +146,6 @@ System.out.println("Module1: " + vbaModule.getAttributes().toList().get(0).getVa
 
 ---
 
-**Last Updated:** 2026-03-14  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**最后更新：** 2026-03-14  
+**测试环境：** Aspose.Tasks for Java 24.12  
+**作者：** Aspose  

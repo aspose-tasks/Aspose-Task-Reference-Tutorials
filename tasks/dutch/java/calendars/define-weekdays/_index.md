@@ -197,9 +197,9 @@ Je weet nu **how to set calendar** in MS Project, weekdagen definiëren, weekend
 
 ---
 
-**Last Updated:** 2026-12-14  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-12-14  
+**Getest met:** Aspose.Tasks for Java 24.11  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

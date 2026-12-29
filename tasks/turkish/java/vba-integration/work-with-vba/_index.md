@@ -146,6 +146,6 @@ Evet, geçici bir lisansı [buradan](https://purchase.aspose.com/temporary-licen
 
 ---
 
-**Last Updated:** 2026-03-14  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-14  
+**Test Edilen Versiyon:** Aspose.Tasks for Java 24.12  
+**Yazar:** Aspose  

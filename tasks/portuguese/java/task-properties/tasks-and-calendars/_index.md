@@ -106,6 +106,6 @@ Parabéns! Você aprendeu com sucesso como **adicionar tarefa ao projeto**, cria
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Última atualização:** 2026-02-28  
+**Testado com:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose  

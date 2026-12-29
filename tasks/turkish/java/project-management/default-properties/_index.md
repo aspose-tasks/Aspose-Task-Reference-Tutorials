@@ -152,9 +152,9 @@ Bu öğreticide **Java’da MPP dosyası yükleme** projelerini nasıl yapacağ�
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-31  
+**Test Edilen Versiyon:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

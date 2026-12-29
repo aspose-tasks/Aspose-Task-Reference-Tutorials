@@ -109,6 +109,6 @@ Ao seguir este guia, você aprendeu **how to check circuit** em um projeto Aspos
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Tasks for .NET (latest version)  
-**Author:** Aspose  
+**Última atualização:** 2026-04-09  
+**Testado com:** Aspose.Tasks for .NET (latest version)  
+**Autor:** Aspose  

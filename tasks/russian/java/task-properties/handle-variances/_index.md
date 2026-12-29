@@ -115,6 +115,6 @@ Yes, download the latest version of Aspose.Tasks for Java **[here](https://relea
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Tasks latest Java release  
-**Author:** Aspose
+**Последнее обновление:** 2026-02-20  
+**Тестировано с:** Aspose.Tasks latest Java release  
+**Автор:** Aspose

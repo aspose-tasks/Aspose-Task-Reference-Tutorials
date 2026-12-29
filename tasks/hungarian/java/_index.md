@@ -213,9 +213,9 @@ A: A hivatalos dokumentáció az Aspose weboldalán, az Aspose.Tasks for Java sz
 
 ---
 
-**Last Updated:** 2026-12-14  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-12-14  
+**Tesztelve:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose  
 
 ---
 

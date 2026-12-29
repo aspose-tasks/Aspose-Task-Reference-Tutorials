@@ -107,6 +107,6 @@ A9: Gunakan `java.time.format.DateTimeFormatter` pada objek `Date` yang dikembal
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-26  
+**Diuji Dengan:** Aspose.Tasks for Java 24.12  
+**Penulis:** Aspose  

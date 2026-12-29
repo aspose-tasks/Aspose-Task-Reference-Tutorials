@@ -127,9 +127,9 @@ Durch das Befolgen dieser Schritte wissen Sie jetzt **wie man Hyperlink**‑Eige
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-05  
+**Getestet mit:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

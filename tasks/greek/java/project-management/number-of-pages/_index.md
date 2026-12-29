@@ -124,6 +124,6 @@ iPages = project.getPageCount(0, Timescale.ThirdsOfMonths);
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks 24.12 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-04-24  
+**Δοκιμή με:** Aspose.Tasks 24.12 for Java  
+**Συγγραφέας:** Aspose  

@@ -179,6 +179,6 @@ We hebben alles behandeld wat u nodig heeft om **OLE-objecten te verwijderen** e
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-03-16  
+**Getest met:** Aspose.Tasks 24.11 for .NET  
+**Auteur:** Aspose

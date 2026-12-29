@@ -122,6 +122,6 @@ A: Du kan söka support och ställa frågor på Aspose.Tasks‑forumet [here](ht
 
 ---
 
-**Last Updated:** 2026-03-14  
+**Senast uppdaterad:** 2026-03-14  
 **Testad med:** Aspose.Tasks 24.11 for .NET  
 **Författare:** Aspose  

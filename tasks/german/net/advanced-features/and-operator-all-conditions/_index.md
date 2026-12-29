@@ -138,6 +138,6 @@ Zusammenfassend ermöglicht die Nutzung des **use and operator** in allen Beding
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-03-19  
+**Getestet mit:** Aspose.Tasks 24.11 for .NET  
+**Autor:** Aspose

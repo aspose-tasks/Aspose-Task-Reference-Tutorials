@@ -117,6 +117,6 @@ Iterace vám poskytne kompletní přehled o všech standardních polích metadat
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-21  
+**Testováno s:** Aspose.Tasks 24.12 for .NET  
+**Autor:** Aspose  

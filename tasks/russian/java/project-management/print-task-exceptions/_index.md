@@ -121,6 +121,6 @@ A: API потокобезопасен для операций только чт�
 
 ---  
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks Java 24.12  
-**Author:** Aspose  
+**Последнее обновление:** 2026-04-24  
+**Тестировано с:** Aspose.Tasks Java 24.12  
+**Автор:** Aspose  

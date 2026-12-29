@@ -146,6 +146,6 @@ En maîtrisant l’**opération NOT sur le filtre de tâches** et en apprenant *
 
 ---
 
-**Last Updated:** 2026-03-14  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-14  
+**Testé avec :** Aspose.Tasks 24.11 for .NET  
+**Auteur :** Aspose  

@@ -148,6 +148,6 @@ A10: Evet, temel çizgi tarihlerini gerçek tarihlerle programlı olarak karşı
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-19  
+**Test Edilen Versiyon:** Aspose.Tasks for .NET (latest)  
+**Yazar:** Aspose  

@@ -156,9 +156,9 @@ R: Compre uma licença completa na [purchase page](https://purchase.aspose.com/b
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Última atualização:** 2026-08-24  
+**Testado com:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

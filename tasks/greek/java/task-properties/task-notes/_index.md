@@ -97,6 +97,6 @@ A: Yes, as long as the RTF string is encoded correctly (UTF‑8) and the appropr
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-03  
+**Δοκιμή με:** Aspose.Tasks for Java 24.11 (latest)  
+**Συγγραφέας:** Aspose  

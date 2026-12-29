@@ -192,9 +192,9 @@ Tutte le versioni recenti (20.10 e successive) supportano le API complete per i 
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-11-19  
+**Testato con:** Aspose.Tasks for Java 24.12  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

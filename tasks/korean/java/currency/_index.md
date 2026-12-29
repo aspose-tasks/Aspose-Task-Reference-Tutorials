@@ -152,9 +152,9 @@ A: 물론입니다. `Project.setCurrencySymbol("$")`(또는 다른 기호)를 �
 **Q: 대규모 프로젝트에서 대량 업데이트 시 성능 고려사항이 있나요?**  
 A: 매우 큰 .mpp 파일의 경우, 업데이트를 배치 처리하고 모든 변경 후 한 번만 `Project.save`를 호출하여 I/O 오버헤드를 최소화하는 것이 좋습니다.
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-09  
+**테스트 환경:** Aspose.Tasks for Java 24.12  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

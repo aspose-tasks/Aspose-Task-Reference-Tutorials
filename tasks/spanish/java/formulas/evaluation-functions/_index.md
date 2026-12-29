@@ -152,9 +152,9 @@ Al seguir estos pasos ha aprendido a **crear un objeto de proyecto**, **agregar 
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose
+**Última actualización:** 2026-10-10  
+**Probado con:** Aspose.Tasks for Java 24.10  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

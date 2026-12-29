@@ -110,6 +110,6 @@ A: 이 라이브러리는 최신 .NET 플랫폼과 호환성을 유지하기 위
 
 ---
 
-**Last Updated:** 2026-04-30  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-30  
+**테스트 환경:** Aspose.Tasks 24.11 for .NET  
+**작성자:** Aspose  

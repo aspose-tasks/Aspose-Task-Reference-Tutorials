@@ -162,9 +162,9 @@ A: Wszystkie recent releases (2022‑2025) obsługują pola nadgodzin użyte w t
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-24  
+**Testowano z:** Aspose.Tasks for Java 24.10  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -113,6 +113,6 @@ project.save(dataDir + "project5.svg", SaveFileFormat.Svg);
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-27  
+**Тестировано с:** Aspose.Tasks for Java 24.10  
+**Автор:** Aspose  

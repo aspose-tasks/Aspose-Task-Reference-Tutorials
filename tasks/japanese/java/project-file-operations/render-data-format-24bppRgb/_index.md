@@ -108,6 +108,6 @@ A: Aspose.Tasks のサポートは [Aspose.Tasks forum](https://forum.aspose.com
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**最終更新日:** 2026-03-21  
+**テスト環境:** Aspose.Tasks for Java 24.11  
+**作者:** Aspose  

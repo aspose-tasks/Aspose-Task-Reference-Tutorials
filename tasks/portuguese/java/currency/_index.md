@@ -156,9 +156,9 @@ A: Para arquivos .mpp muito grandes, considere agrupar atualizações e chamar `
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-09-09  
+**Testado com:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

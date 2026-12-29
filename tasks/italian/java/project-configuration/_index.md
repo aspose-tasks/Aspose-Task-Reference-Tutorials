@@ -175,9 +175,9 @@ A: Assolutamente – basta salvare il progetto in un `MemoryStream` e recuperare
 **Q: È necessaria una licenza speciale per l'esportazione in stream?**  
 A: Una licenza standard di Aspose.Tasks copre tutte le funzionalità di esportazione, incluse le operazioni su stream.
 
-**Last Updated:** 2026-10-05  
+**Ultimo aggiornamento:** 2026-10-05  
 **Testato con:** Aspose.Tasks for Java latest release  
-**Author:** Aspose  
+**Autore:** Aspose  
 
 ```java
 import com.aspose.tasks.*;

@@ -116,6 +116,6 @@ A: サポートや質問は公式 [Aspose.Tasks フォーラム](https://forum
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-27  
+**テスト環境:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**作者:** Aspose  

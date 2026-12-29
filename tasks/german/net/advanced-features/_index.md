@@ -149,6 +149,6 @@ A: Siehe die Tutorials „Arbeiten mit Verfügbarkeitszeiträumen“ und „Samm
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-03-16  
+**Getestet mit:** Aspose.Tasks 24.11 for .NET  
+**Autor:** Aspose

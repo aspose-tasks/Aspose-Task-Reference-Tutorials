@@ -146,9 +146,9 @@ Bằng cách thực hiện các bước này, bạn đã học cách **thêm nhi
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-29  
+**Kiểm tra với:** Aspose.Tasks for Java 24.12  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

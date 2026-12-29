@@ -154,9 +154,9 @@ R: Assolutamente. La stessa API funziona sia per i formati *.mpp* che *.xml*.
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-14  
+**Testato con:** Aspose.Tasks for Java 24.12  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

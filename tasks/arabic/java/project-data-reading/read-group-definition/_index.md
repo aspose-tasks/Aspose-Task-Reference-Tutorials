@@ -208,9 +208,9 @@ System.out.println("Ascending/Descending: " + criterion.getAscending());
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-26  
+**تم الاختبار مع:** Aspose.Tasks for Java 24.12  
+**المؤلف:** Aspose
 
 ## الدروس ذات الصلة
 

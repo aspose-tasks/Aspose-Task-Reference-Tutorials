@@ -178,6 +178,6 @@ A: Aspose.Tasks नियमित रूप से अपडेट प्रा
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-08  
+**परीक्षित संस्करण:** Aspose.Tasks 24.11 for .NET  
+**लेखक:** Aspose  

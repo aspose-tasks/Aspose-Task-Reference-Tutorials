@@ -104,6 +104,6 @@ Az Aspose.Tasks for Java egyszerűsíti a projektfeladatok **túlóra kezelésé
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Tasks for Java (latest version)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-23  
+**Tesztelve:** Aspose.Tasks for Java (latest version)  
+**Szerző:** Aspose  

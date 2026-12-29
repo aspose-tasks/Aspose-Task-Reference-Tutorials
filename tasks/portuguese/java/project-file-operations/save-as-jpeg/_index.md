@@ -129,9 +129,9 @@ Percorremos como **criar arquivos JPEG de captura de projeto** e ajustar a quali
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Última atualização:** 2026-05-26  
+**Testado com:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

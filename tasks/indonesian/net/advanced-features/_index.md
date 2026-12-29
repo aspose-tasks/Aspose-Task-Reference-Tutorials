@@ -149,6 +149,6 @@ A: Lihat tutorial “Working with Availability Periods” dan “Collection of A
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-03-16  
+**Diuji Dengan:** Aspose.Tasks 24.11 for .NET  
+**Penulis:** Aspose

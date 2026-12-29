@@ -109,6 +109,6 @@ A: 전체 버전은 [here](https://purchase.aspose.com/buy)에서 구매할 수 
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Tasks for .NET (latest version)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-09  
+**테스트 환경:** Aspose.Tasks for .NET (latest version)  
+**작성자:** Aspose  

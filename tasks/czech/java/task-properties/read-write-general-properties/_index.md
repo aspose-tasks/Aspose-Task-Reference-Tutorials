@@ -140,6 +140,6 @@ V tomto tutoriálu jsme prozkoumali základní kroky k **vytvoření úkolů Asp
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-02-26  
+**Testováno s:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose  

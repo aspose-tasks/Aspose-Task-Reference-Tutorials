@@ -158,6 +158,6 @@ A4: ได้, คุณสามารถปรับแต่งลักษ�
 **Q5: Aspose.Tasks มีเวอร์ชันทดลองสำหรับการประเมินหรือไม่?**  
 A5: ได้, คุณสามารถรับเวอร์ชันทดลองฟรีของ Aspose.Tasks จาก [here](https://releases.aspose.com/).
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-05  
+**ทดสอบด้วย:** Aspose.Tasks 24.11 for .NET  
+**ผู้เขียน:** Aspose  

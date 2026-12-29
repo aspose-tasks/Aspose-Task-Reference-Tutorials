@@ -85,6 +85,6 @@ Améliorez la gestion de projet avec Aspose.Tasks for Java - Libérez l’intég
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-03-03  
+**Testé avec :** Aspose.Tasks for Java 24.12  
+**Auteur :** Aspose

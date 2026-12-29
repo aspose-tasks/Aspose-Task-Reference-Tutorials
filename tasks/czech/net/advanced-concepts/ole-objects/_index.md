@@ -179,6 +179,6 @@ Probrali jsme vše, co potřebujete k **odstranění OLE objektů** a správě O
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-03-16  
+**Testováno s:** Aspose.Tasks 24.11 for .NET  
+**Autor:** Aspose

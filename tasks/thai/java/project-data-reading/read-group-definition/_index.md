@@ -209,9 +209,9 @@ A: เยี่ยมชม [Aspose.Tasks for Java documentation](https://refere
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-26  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.12  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

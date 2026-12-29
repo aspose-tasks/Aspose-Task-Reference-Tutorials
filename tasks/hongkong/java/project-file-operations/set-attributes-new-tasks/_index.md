@@ -114,6 +114,6 @@ System.out.println("Project file generated Successfully");
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2026-03-29  
+**測試環境：** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  

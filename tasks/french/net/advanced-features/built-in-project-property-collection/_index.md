@@ -133,6 +133,6 @@ Parcourir la collection vous fournit un instantané complet de chaque champ de m
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-21  
+**Testé avec :** Aspose.Tasks 24.12 for .NET  
+**Auteur :** Aspose  

@@ -161,9 +161,9 @@ Vous avez maintenant maîtrisé **comment obtenir la version du projet** et **r�
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-05-31  
+**Testé avec :** Aspose.Tasks for Java 24.11  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

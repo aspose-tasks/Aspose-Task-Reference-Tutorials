@@ -144,6 +144,6 @@ A: Nem. A metódus csak a WBS karakterláncot frissíti; a feladakhivatkozások 
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-03  
+**Tesztelve:** Aspose.Tasks for Java 24.12 (latest)  
+**Szerző:** Aspose  

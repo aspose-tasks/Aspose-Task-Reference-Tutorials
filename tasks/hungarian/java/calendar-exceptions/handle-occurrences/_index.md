@@ -164,9 +164,9 @@ A **java naptár oktatóanyag** követésével most már tudja, hogyan **hozzon 
 
 ---
 
-**Last Updated:** 2026-07-29  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-29  
+**Tesztelve:** Aspose.Tasks for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

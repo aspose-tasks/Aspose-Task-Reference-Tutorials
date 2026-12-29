@@ -160,9 +160,9 @@ A: हाँ, आप [Aspose.Tasks free trial](https://releases.aspose.com/) प
 
 ---
 
-**Last updated:** 2026-09-30  
-**Tested with:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-09-30  
+**परीक्षित संस्करण:** Aspose.Tasks for Java 24.10  
+**लेखक:** Aspose  
 
 ```java
 project.save(dataDir + "PlainTextExtendedAttribute_out.mpp", SaveFileFormat.Mpp);

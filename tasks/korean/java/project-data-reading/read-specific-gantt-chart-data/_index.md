@@ -196,9 +196,9 @@ A: 수정 후 `project.save("output.mpp");`를 호출하면 변경 내용이 프
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-10-31  
+**테스트 환경:** Aspose.Tasks for Java 24.12  
+**작성자:** Aspose  
 
 ```java
 import com.aspose.tasks.DateLabel;

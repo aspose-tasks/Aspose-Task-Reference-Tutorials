@@ -143,9 +143,9 @@ Je weet nu **hoe resources itereren** — specifiek de niet‑root resources
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-18  
+**Getest met:** Aspose.Tasks for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

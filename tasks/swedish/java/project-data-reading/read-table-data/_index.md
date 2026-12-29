@@ -145,9 +145,9 @@ Genom att följa dessa steg vet du nu hur du **hämtar tabellfält** och läser 
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-05-26  
+**Testad med:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

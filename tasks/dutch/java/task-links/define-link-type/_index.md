@@ -143,9 +143,9 @@ A: Ja. Gebruik `new Project("file.mpp")` om MPP‑bestanden te laden en met hun 
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-29  
+**Getest met:** Aspose.Tasks for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

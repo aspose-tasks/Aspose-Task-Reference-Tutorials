@@ -127,9 +127,9 @@ A: Централизация URL внутри файла проекта соз�
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Последнее обновление:** 2026-06-05  
+**Тестировано с:** Aspose.Tasks for Java 24.12  
+**Автор:** Aspose
 
 ## Связанные руководства
 

@@ -203,9 +203,9 @@ Seguindo estas etapas, você agora sabe **como exportar mpp** arquivos e criar p
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-10-26  
+**Testado com:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

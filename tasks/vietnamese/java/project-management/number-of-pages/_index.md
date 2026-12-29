@@ -123,6 +123,6 @@ Bằng cách nắm vững quy trình **how to count pages**, bạn có thể l�
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks 24.12 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-24  
+**Kiểm tra với:** Aspose.Tasks 24.12 for Java  
+**Tác giả:** Aspose  

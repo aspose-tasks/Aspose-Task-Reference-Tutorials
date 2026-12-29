@@ -105,6 +105,6 @@ Grattis! Du har nu lärt dig hur du **lägger till uppgift i projekt**, skapar e
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-02-28  
+**Testad med:** Aspose.Tasks for Java 24.12  
+**Författare:** Aspose  

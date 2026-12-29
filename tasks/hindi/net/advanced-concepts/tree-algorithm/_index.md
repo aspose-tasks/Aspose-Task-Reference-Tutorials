@@ -156,6 +156,6 @@ Aspose.Tasks .NET Framework 4.5+, .NET Core 3.1+, .NET 5+, और .NET 6+ को
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-19  
+**परीक्षित संस्करण:** Aspose.Tasks 24.11 for .NET  
+**लेखक:** Aspose  

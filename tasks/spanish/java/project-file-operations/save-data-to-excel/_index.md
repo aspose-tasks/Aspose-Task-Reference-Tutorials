@@ -149,9 +149,9 @@ En esta guía demostramos **cómo exportar MPP a Excel** usando Aspose.Tasks for
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Última actualización:** 2026-05-31  
+**Probado con:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

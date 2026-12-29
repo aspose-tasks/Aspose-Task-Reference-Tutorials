@@ -174,9 +174,9 @@ Aspose.Tasks สามารถเก็บ baseline ได้สูงสุด
 
 ---
 
-**Last updated:** 2026-08-29  
-**Tested with:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-08-29  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.12  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

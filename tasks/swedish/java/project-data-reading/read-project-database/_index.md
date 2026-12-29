@@ -194,7 +194,7 @@ Genom att följa den här steg‑för‑steg‑guiden vet du nu hur du **läser 
 
 ---
 
-**Last Updated:** 2026-10-31  
+**Senast uppdaterad:** 2026-10-31  
 **Testad med:** Aspose.Tasks för Java 24.5 (senaste vid skrivande)  
 **Författare:** Aspose
 

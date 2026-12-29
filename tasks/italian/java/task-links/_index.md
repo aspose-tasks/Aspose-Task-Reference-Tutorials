@@ -114,9 +114,9 @@ A: Sì, è possibile esportare il progetto in PDF o HTML dove i collegamenti son
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-20  
+**Testato con:** Aspose.Tasks for Java 24.10  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

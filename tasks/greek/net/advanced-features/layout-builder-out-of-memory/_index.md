@@ -148,6 +148,6 @@ A10: Ναι, το `ImageSaveOptions` υποστηρίζει JPEG, BMP και TIF
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-24  
+**Δοκιμή με:** Aspose.Tasks 24.11 for .NET  
+**Συγγραφέας:** Aspose  

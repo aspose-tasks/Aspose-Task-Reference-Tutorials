@@ -122,6 +122,6 @@ Quản lý các thuộc tính năm tài chính trong Aspose.Tasks for Java rất
 
 ---
 
-**Last Updated:** 2026-04-01  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-01  
+**Kiểm tra với:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose  

@@ -136,6 +136,6 @@ W tym samouczku nauczyliśmy się, jak pobrać **kody konspektu ms project** prz
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-27  
+**Testowano z:** Aspose.Tasks for Java (latest)  
+**Autor:** Aspose  

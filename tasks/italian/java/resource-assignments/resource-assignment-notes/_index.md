@@ -182,9 +182,9 @@ Seguendo questi passaggi ora sai **come aggiungere note alle assegnazioni di ris
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-07-19  
+**Testato con:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

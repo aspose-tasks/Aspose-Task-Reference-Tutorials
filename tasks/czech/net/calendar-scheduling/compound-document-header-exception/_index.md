@@ -110,6 +110,6 @@ A: Knihovna získává pravidelné aktualizace a opravy chyb, aby zůstala kompa
 
 ---
 
-**Last Updated:** 2026-04-30  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-30  
+**Testováno s:** Aspose.Tasks 24.11 for .NET  
+**Autor:** Aspose  

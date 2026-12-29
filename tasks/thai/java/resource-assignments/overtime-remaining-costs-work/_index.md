@@ -187,9 +187,9 @@ A: คุณสามารถซื้อใบอนุญาตได้จ�
 
 ---
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-07-14  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.12  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

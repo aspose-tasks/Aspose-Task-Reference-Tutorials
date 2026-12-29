@@ -153,6 +153,6 @@ A: All recent versions (2022‑2026) support saving as MPP; check the release no
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-23  
+**Test Edilen Versiyon:** Aspose.Tasks for Java 24.11  
+**Yazar:** Aspose  

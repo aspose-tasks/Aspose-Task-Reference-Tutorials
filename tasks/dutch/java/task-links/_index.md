@@ -114,9 +114,9 @@ A: Ja, you can export the project to PDF or HTML where links are rendered as arr
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-20  
+**Getest met:** Aspose.Tasks for Java 24.10  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

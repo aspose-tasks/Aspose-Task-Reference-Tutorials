@@ -145,6 +145,6 @@ A：可以——將 `Task` 替換為 `Resource`，並使用相對應的條件類
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**最後更新：** 2026-03-16  
+**測試環境：** Aspose.Tasks for .NET (latest)  
+**作者：** Aspose  

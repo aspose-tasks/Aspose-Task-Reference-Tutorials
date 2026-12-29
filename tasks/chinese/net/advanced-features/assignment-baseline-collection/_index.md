@@ -147,6 +147,6 @@ A10: 可以，您可以以编程方式比较基线日期与实际日期，并使
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**最后更新：** 2026-03-19  
+**测试环境：** Aspose.Tasks for .NET (latest)  
+**作者：** Aspose  

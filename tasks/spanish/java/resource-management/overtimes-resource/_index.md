@@ -164,9 +164,9 @@ R: Todas las versiones recientes (2022‑2025) admiten los campos de horas extra
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose
+**Última actualización:** 2026-08-24  
+**Probado con:** Aspose.Tasks for Java 24.10  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

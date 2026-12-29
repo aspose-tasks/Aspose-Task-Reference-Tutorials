@@ -182,6 +182,6 @@ A: Schakel de “Risk Analysis”‑weergave in de PDF‑opties in; de API zal d
 
 ---
 
-**Last updated:** 2026-11-06  
-**Tested with:** Aspose.Tasks 24.11 (all supported platforms)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-11-06  
+**Getest met:** Aspose.Tasks 24.11 (all supported platforms)  
+**Auteur:** Aspose

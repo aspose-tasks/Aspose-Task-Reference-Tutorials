@@ -162,9 +162,9 @@ A: 可以，临时许可证适用于短期使用。您可以从 [here](https://p
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-05-20  
+**测试环境：** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  
 
 ## 相关教程
 

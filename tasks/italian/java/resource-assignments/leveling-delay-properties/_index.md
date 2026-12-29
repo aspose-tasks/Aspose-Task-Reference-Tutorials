@@ -160,9 +160,9 @@ A: Sì, una versione di prova completamente funzionale è disponibile dalla [rel
 **Q: Come posso ottenere una licenza temporanea per la valutazione?**  
 A: Richiedi una licenza temporanea dalla [temporary license page](https://purchase.aspose.com/temporary-license/) per eseguire la libreria senza restrizioni di valutazione.
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-05  
+**Testato con:** Aspose.Tasks for Java 24.11  
+**Autore:** Aspose
 
 ## Tutorial Correlati
 

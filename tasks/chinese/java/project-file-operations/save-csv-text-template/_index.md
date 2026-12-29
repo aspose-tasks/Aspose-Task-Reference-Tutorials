@@ -161,9 +161,9 @@ A: 它是完全跨平台的，可在 Windows、macOS 和 Linux 上运行，支�
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest)  
-**Author:** Aspose
+**最后更新：** 2026-05-26  
+**测试环境：** Aspose.Tasks for Java 24.12 (latest)  
+**作者：** Aspose
 
 ## 相关教程
 

@@ -148,6 +148,6 @@ A10: Ya, Anda dapat membandingkan tanggal baseline dengan tanggal aktual secara 
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-19  
+**Diuji Dengan:** Aspose.Tasks for .NET (latest)  
+**Penulis:** Aspose  

@@ -155,9 +155,9 @@ Controlling the **currency symbol after amount** is a vital part of financial re
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-19  
+**ทดสอบด้วย:** Aspose.Tasks 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

@@ -219,9 +219,9 @@ Ora sai **come creare attività**, impostare la directory dei dati, definire e a
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.Tasks Java 24.12 (latest)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-15  
+**Testato con:** Aspose.Tasks Java 24.12 (latest)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

@@ -111,6 +111,6 @@ A: A biblioteca recebe atualizações regulares e correções de bugs para perma
 
 ---
 
-**Last Updated:** 2026-04-30  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-04-30  
+**Testado com:** Aspose.Tasks 24.11 for .NET  
+**Autor:** Aspose  

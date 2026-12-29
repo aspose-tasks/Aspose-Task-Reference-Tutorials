@@ -155,9 +155,9 @@ A: For very large .mpp files, consider batching updates and calling `Project.sav
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Última actualización:** 2026-09-09  
+**Probado con:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

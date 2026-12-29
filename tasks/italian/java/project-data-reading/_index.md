@@ -164,9 +164,9 @@ A: Utilizzando la classe `ProjectDatabase` in Aspose.Tasks, puoi stabilire una c
 **Q: Qual è il modo migliore per **estrarre dati tabella java** per progetti di grandi dimensioni?**  
 A: Recupera l'oggetto `Table`, quindi itera sulla sua collezione `Rows`. Per set di dati massivi, considera lo streaming delle righe per evitare un'elevata consumo di memoria.
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-20  
+**Testato con:** Aspose.Tasks for Java 24.12  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

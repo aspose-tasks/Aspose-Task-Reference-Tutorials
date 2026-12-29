@@ -172,9 +172,9 @@ Vous savez maintenant **comment modifier le symbole monétaire** dans les projet
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-09-09  
+**Testé avec :** Aspose.Tasks for Java 24.11  
+**Auteur :** Aspose  
 
 ```java
 import com.aspose.tasks.CurrencySymbolPositionType;

@@ -150,9 +150,9 @@ Genom att följa dessa steg har du lärt dig hur man **create project object**, 
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-10  
+**Testad med:** Aspose.Tasks for Java 24.10  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -123,6 +123,6 @@ A: DPI 設定（`options.DpiX` と `options.DpiY`）を上げるか、ビュー�
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose
+**最終更新日:** 2026-03-21  
+**テスト環境:** Aspose.Tasks 24.12 for .NET  
+**作者:** Aspose

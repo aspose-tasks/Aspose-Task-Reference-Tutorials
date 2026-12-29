@@ -143,6 +143,6 @@ A: Không. Phương thức chỉ cập nhật chuỗi WBS; các liên kết và 
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-03  
+**Kiểm tra với:** Aspose.Tasks for Java 24.12 (latest)  
+**Tác giả:** Aspose  

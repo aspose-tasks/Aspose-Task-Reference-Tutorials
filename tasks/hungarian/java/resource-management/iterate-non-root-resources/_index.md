@@ -143,9 +143,9 @@ Most már tudja, **hogyan iteráljunk erőforrásokon** — különösen a n
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-18  
+**Tesztelve:** Aspose.Tasks for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

@@ -168,9 +168,9 @@ Anda kini memiliki contoh lengkap yang siap produksi untuk **aspose tasks read a
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-20  
+**Diuji Dengan:** Aspose.Tasks for Java (latest)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

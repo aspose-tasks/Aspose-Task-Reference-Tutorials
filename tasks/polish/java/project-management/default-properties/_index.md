@@ -154,9 +154,9 @@ W tym samouczku omówiliśmy, jak **load MPP file Java** projekty, odczytać i z
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-05-31  
+**Testowano z:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

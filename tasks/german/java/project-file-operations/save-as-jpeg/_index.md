@@ -129,9 +129,9 @@ Wir haben gezeigt, wie man **Projekt‑Snapshot‑JPEG**‑Dateien erstellt und 
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-05-26  
+**Getestet mit:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

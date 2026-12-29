@@ -121,9 +121,9 @@ Dzięki Aspose.Tasks for Java tworzenie pustego pliku Microsoft Project staje si
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-10-20  
+**Testowano z:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose  
 
 ```java
 import com.aspose.tasks.*;

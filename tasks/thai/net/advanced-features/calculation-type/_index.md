@@ -125,6 +125,6 @@ A5: You can explore the documentation and community support forums available on 
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Tasks for .NET (latest release)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-24  
+**ทดสอบด้วย:** Aspose.Tasks for .NET (latest release)  
+**ผู้เขียน:** Aspose  

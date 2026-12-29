@@ -151,7 +151,7 @@ A: Rozhodně. Zavolejte `Project.setCurrencySymbol("$")` (nebo jakýkoli jiný s
 **Q: Existují výkonnostní úvahy při hromadných aktualizacích ve velkých projektech?**  
 A: U velmi velkých .mpp souborů zvažte dávkové aktualizace a volání `Project.save` jen jednou po všech změnách, aby se minimalizovalo I/O zatížení.
 
-**Last Updated:** 2026-09-09  
+**Poslední aktualizace:** 2026-09-09  
 **Testováno s:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose
 

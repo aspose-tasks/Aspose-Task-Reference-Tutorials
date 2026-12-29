@@ -133,6 +133,6 @@ A: はい、開発者は [here](https://releases.aspose.com/) から Aspose.Task
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose
+**最終更新日:** 2026-03-19  
+**テスト環境:** Aspose.Tasks 24.12 for .NET  
+**作者:** Aspose

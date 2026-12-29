@@ -198,9 +198,9 @@ Vous savez maintenant **comment définir le calendrier** dans MS Project, défin
 
 ---
 
-**Last Updated:** 2026-12-14  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-12-14  
+**Testé avec :** Aspose.Tasks for Java 24.11  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

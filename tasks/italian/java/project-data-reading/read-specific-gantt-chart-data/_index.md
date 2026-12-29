@@ -198,9 +198,9 @@ A: Chiama `project.save("output.mpp");` dopo aver apportato modifiche per persis
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-10-31  
+**Testato con:** Aspose.Tasks for Java 24.12  
+**Autore:** Aspose  
 
 ```java
 import com.aspose.tasks.DateLabel;

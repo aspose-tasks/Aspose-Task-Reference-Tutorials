@@ -170,6 +170,6 @@ project.Save(DataDir + "WorkWithBarStyle_out.mpp", options);
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-04-06  
+**تم الاختبار مع:** Aspose.Tasks 24.11 for .NET  
+**المؤلف:** Aspose  

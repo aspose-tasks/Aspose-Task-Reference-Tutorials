@@ -196,9 +196,9 @@ Door deze stappen te volgen weet je nu hoe je **niet‑werkdagen kunt plannen** 
 
 ---
 
-**Last Updated:** 2026-07-29  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-29  
+**Getest met:** Aspose.Tasks for Java 24.11  
+**Auteur:** Aspose
 
 ## Gerelateerde Tutorials
 

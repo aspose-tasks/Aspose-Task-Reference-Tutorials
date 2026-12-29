@@ -83,6 +83,6 @@ Förbättra projektledning med Aspose.Tasks for Java – Frigör VBA‑integrati
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-03-03  
+**Testad med:** Aspose.Tasks for Java 24.12  
+**Författare:** Aspose

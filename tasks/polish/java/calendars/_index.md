@@ -192,9 +192,9 @@ A: Wszystkie recent versions (20.10 i późniejsze) obsługują pełne API dni r
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-11-19  
+**Testowano z:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ## Related Tutorials
 

@@ -115,6 +115,6 @@ Evet, Aspose.Tasks for Java'ın en son sürümünü **[buradan](https://releases
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Tasks latest Java release  
-**Author:** Aspose
+**Son Güncelleme:** 2026-02-20  
+**Test Edilen Versiyon:** Aspose.Tasks latest Java release  
+**Yazar:** Aspose

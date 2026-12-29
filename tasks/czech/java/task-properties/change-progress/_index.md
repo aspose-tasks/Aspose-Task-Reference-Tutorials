@@ -181,9 +181,9 @@ Ovládnutí **how to set progress** v MPP projektu s Javou vám umožní automat
 
 ---
 
-**Last Updated:** 2026-09-30  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-30  
+**Testováno s:** Aspose.Tasks for Java 24.10  
+**Autor:** Aspose
 
 ## Související tutoriály
 

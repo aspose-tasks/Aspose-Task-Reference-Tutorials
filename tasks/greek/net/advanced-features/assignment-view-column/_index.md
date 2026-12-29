@@ -137,6 +137,6 @@ project.Save(OutDir + "UsingSpreadsheet2003SaveOptions_out.xml", options);
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-19  
+**Δοκιμή με:** Aspose.Tasks 24.12 for .NET  
+**Συγγραφέας:** Aspose  

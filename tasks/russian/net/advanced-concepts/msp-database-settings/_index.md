@@ -122,6 +122,6 @@ project.Save(OutDir + "ImportProjectDataFromDatabase_out.mpp", SaveFileFormat.Mp
 
 ---
 
-**Last Updated:** 2026-03-14  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-14  
+**Тестировано с:** Aspose.Tasks 24.12 for .NET  
+**Автор:** Aspose  

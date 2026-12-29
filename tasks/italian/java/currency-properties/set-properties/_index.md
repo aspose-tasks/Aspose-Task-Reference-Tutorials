@@ -170,9 +170,9 @@ Ora sai **come modificare il simbolo della valuta** nei progetti Aspose.Tasks us
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-09-09  
+**Testato con:** Aspose.Tasks for Java 24.11  
+**Autore:** Aspose  
 
 ```java
 import com.aspose.tasks.CurrencySymbolPositionType;

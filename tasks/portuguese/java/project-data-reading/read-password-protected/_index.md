@@ -98,6 +98,6 @@ A: Você pode precisar de uma licença temporária para certas funcionalidades o
 
 ---
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-02-18  
+**Testado com:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose

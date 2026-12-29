@@ -137,6 +137,6 @@ A: Możesz odwiedzić forum Aspose.Tasks [tutaj](https://forum.aspose.com/c/task
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-27  
+**Testowano z:** Aspose.Tasks for Java 24.10  
+**Autor:** Aspose  

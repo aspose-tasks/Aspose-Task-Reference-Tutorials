@@ -148,6 +148,6 @@ A: Có, bạn có thể nhận giấy phép tạm thời [tại đây](https://p
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-03-03  
+**Kiểm tra với:** Aspose.Tasks for Java 24.11 (latest)  
+**Tác giả:** Aspose

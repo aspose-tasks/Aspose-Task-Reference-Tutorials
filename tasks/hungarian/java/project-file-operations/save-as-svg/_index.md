@@ -113,6 +113,6 @@ Most már tudja, hogyan **exportálja az MPP‑t SVG‑be** Java‑ban, és hat�
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-27  
+**Tesztelve:** Aspose.Tasks for Java 24.10  
+**Szerző:** Aspose  

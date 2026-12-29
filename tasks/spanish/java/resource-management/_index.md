@@ -212,9 +212,9 @@ Dominar Aspose.Tasks para Java a través de estos tutoriales te asegura estar bi
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Tasks for Java (latest 2026 release)  
-**Author:** Aspose  
+**Última actualización:** 2026-06-10  
+**Probado con:** Aspose.Tasks for Java (latest 2026 release)  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

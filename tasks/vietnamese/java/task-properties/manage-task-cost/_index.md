@@ -127,6 +127,6 @@ A: Truy cập diễn đàn hỗ trợ **[here](https://forum.aspose.com/c/tasks/
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-20  
+**Kiểm tra với:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose  

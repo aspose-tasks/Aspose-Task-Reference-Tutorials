@@ -150,6 +150,6 @@ A: Yes – modify the `TimeUnitType` argument in `proj.getDuration(value, TimeUn
 **Q: What version of Aspose.Tasks is required to use `SaveFileFormat.Mpp`?**  
 A: All recent versions (2022‑2026) support saving as MPP; check the release notes for any breaking changes.
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-02-23  
+**Testad med:** Aspose.Tasks for Java 24.11  
+**Författare:** Aspose  

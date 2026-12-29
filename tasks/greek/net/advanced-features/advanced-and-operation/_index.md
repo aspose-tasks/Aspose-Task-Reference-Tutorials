@@ -143,6 +143,6 @@ A: Ναι—αντικαταστήστε το `Task` με το `Resource` και
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-16  
+**Δοκιμή με:** Aspose.Tasks for .NET (latest)  
+**Συγγραφέας:** Aspose  

@@ -136,6 +136,6 @@ Trong hướng dẫn này, chúng ta đã học cách truy xuất **ms project o
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-27  
+**Kiểm tra với:** Aspose.Tasks for Java (latest)  
+**Tác giả:** Aspose  

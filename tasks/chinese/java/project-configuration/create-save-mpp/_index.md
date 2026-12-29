@@ -202,9 +202,9 @@ A: Aspose 提供开发者、站点和 OEM 许可证；请访问 Aspose 官网了
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**最后更新：** 2026-10-26  
+**测试环境：** Aspose.Tasks for Java 24.12  
+**作者：** Aspose
 
 ## 相关教程
 

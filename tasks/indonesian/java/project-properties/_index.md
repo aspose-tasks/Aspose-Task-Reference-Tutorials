@@ -146,9 +146,9 @@ Bagi pengembang Java yang ingin menguasai manipulasi informasi MS Project, tutor
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-20  
+**Diuji Dengan:** Aspose.Tasks for Java 24.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -129,9 +129,9 @@ Aspose.Tasks for Java kullanarak **proje anlık görüntüsü JPEG** dosyaları 
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-26  
+**Test Edilen Versiyon:** Aspose.Tasks for Java 24.11  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

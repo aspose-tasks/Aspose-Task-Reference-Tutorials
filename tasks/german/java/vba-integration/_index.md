@@ -83,6 +83,6 @@ Verbessern Sie das Projektmanagement mit Aspose.Tasks für Java – Entfesseln S
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-03-03  
+**Getestet mit:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose

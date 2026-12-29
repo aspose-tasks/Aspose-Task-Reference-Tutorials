@@ -177,7 +177,7 @@ Ano, podporu a komunikaci s ostatními uživateli najdete na fóru Aspose.Tasks 
 
 ---
 
-**Last Updated:** 2026-06-10  
+**Poslední aktualizace:** 2026-06-10  
 **Testováno s:** Aspose.Tasks for Java 24.12 (nejnovější v době psaní)  
 **Autor:** Aspose
 

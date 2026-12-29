@@ -135,9 +135,9 @@ A: Kunjungi forum dukungan Aspose.Tasks **[di sini](https://forum.aspose.com/c/t
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-09  
+**Diuji Dengan:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

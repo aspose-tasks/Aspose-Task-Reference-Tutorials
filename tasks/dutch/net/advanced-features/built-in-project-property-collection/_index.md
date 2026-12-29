@@ -126,6 +126,6 @@ A7: Roep `project.Save("UpdatedProject.mpp")` aan met het gewenste formaat; de b
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-21  
+**Getest met:** Aspose.Tasks 24.12 for .NET  
+**Auteur:** Aspose  

@@ -193,9 +193,9 @@ Dengan mengikuti langkah‑langkah ini Anda kini tahu cara **menjadwalkan hari t
 
 ---
 
-**Last Updated:** 2026-07-29  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-29  
+**Diuji Dengan:** Aspose.Tasks for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

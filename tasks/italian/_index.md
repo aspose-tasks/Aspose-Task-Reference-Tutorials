@@ -182,6 +182,6 @@ No. Una singola licenza Aspose.Tasks copre tutti i linguaggi supportati (.NET, J
 **D: Come posso includere l'analisi del rischio delle risorse nel PDF?**  
 Abilita la vista “Risk Analysis” nelle opzioni PDF; l'API renderizzerà le tabelle di rischio accanto al programma.
 
-**Last updated:** 2026-11-06  
-**Tested with:** Aspose.Tasks 24.11 (all supported platforms)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-11-06  
+**Testato con:** Aspose.Tasks 24.11 (all supported platforms)  
+**Autore:** Aspose

@@ -148,6 +148,6 @@ A: You can access the complete documentation on the [Aspose.Tasks documentation 
 
 ---
 
-**Last Updated:** 2026-03-14  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-03-14  
+**測試環境：** Aspose.Tasks 24.11 for .NET  
+**作者：** Aspose  

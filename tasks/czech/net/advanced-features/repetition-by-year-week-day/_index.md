@@ -143,6 +143,6 @@ Když ovládnete **jak používat Aspose.Tasks** pro scénář **Opakování pod
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-03  
+**Testováno s:** Aspose.Tasks 24.12 for .NET  
+**Autor:** Aspose  

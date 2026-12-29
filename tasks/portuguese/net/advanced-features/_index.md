@@ -149,6 +149,6 @@ A: Consulte os tutoriais “Trabalhando com períodos de disponibilidade” e �
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-03-16  
+**Testado com:** Aspose.Tasks 24.11 for .NET  
+**Autor:** Aspose

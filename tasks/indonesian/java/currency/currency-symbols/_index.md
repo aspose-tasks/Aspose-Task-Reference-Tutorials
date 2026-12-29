@@ -155,9 +155,9 @@ J: Lisensi sementara disediakan di [halaman lisensi sementara Aspose](https://pu
 
 ---
 
-**Last Updated:** 2026-09-20  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-20  
+**Diuji Dengan:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -163,6 +163,6 @@ A5: हाँ, आप Aspose.Tasks का फ्री ट्रायल [here]
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-05  
+**परीक्षित संस्करण:** Aspose.Tasks 24.11 for .NET  
+**लेखक:** Aspose  

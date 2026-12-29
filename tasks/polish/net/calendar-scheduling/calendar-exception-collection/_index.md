@@ -164,6 +164,6 @@ Poprzez **setting a standard calendar** najpierw, a następnie nakładanie włas
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-09  
+**Testowano z:** Aspose.Tasks 24.12 for .NET  
+**Autor:** Aspose  

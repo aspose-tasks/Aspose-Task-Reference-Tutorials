@@ -111,6 +111,6 @@ A: Se recomienda la última versión estable (por ejemplo, Aspose.Tasks 24.12) p
 
 ---
 
-**Last Updated:** 2026-04-01  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2026-04-01  
+**Probado con:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose  

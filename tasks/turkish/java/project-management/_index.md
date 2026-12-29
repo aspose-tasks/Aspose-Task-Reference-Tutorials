@@ -110,6 +110,6 @@ A: Değer atamadan önce nitelik tanımının mevcut olduğundan emin olun; aksi
 **Q: Bu öğreticiler için hangi Aspose.Tasks sürümü önerilir?**  
 A: En son kararlı sürüm (ör. Aspose.Tasks 24.12) önerilir; böylece hata düzeltmelerinden ve yeni özelliklerden faydalanabilirsiniz.
 
-**Last Updated:** 2026-04-01  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-01  
+**Test Edilen Versiyon:** Aspose.Tasks for Java 24.12  
+**Yazar:** Aspose  

@@ -144,9 +144,9 @@ Pour les développeurs Java souhaitant maîtriser la manipulation des informatio
 **Q : Comment gérer les fichiers Project chiffrés lors de la lecture des métadonnées ?**  
 **R :** Ouvrez le fichier avec le mot de passe approprié en utilisant `new Project(filePath, new LoadOptions(password))` avant d’accéder aux propriétés.
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-06-20  
+**Testé avec :** Aspose.Tasks for Java 24.12  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

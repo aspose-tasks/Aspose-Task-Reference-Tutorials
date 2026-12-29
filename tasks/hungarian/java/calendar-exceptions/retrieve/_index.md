@@ -174,9 +174,9 @@ Ebben a **asp tasks java tutorial**‑ban megtanultuk, hogyan kell lekérni a na
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-11-19  
+**Tesztelve:** Aspose.Tasks for Java 24.11  
+**Szerző:** Aspose  
 
 ```java
 import com.aspose.tasks.*;

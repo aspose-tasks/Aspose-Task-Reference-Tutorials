@@ -166,9 +166,9 @@ A: हाँ, आप पूरी तरह कार्यात्मक ट�
 
 ---
 
-**Last Updated:** 2026-07-29  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-07-29  
+**परीक्षित संस्करण:** Aspose.Tasks for Java 24.12  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

@@ -126,6 +126,6 @@ Dalam panduan ini kami membahas **cara melanjutkan tugas** dan **cara menghentik
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-26  
+**Diuji Dengan:** Aspose.Tasks for Java 24.11  
+**Penulis:** Aspose  

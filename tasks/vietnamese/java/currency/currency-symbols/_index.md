@@ -154,7 +154,7 @@ A: Có – bản dùng thử đầy đủ chức năng có thể tải xuống t
 **Q: Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Tasks?**  
 A: Giấy phép tạm thời được cung cấp trên [trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) cho mục đích đánh giá.
 
-**Last Updated:** 2026-09-20  
+**Cập nhật lần cuối:** 2026-09-20  
 **Được kiểm tra với:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Tác giả:** Aspose
 

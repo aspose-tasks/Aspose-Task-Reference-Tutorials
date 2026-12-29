@@ -140,9 +140,9 @@ Nyní jste se naučili, jak **set project start date**, zapisovat základní inf
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-05-15  
+**Testováno s:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 

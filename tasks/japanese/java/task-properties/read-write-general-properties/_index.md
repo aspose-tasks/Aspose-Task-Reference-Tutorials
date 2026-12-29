@@ -138,6 +138,6 @@ A: ドキュメントのサンプルセクションは [こちら](https://refer
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**最終更新日:** 2026-02-26  
+**テスト環境:** Aspose.Tasks for Java 24.12  
+**作者:** Aspose  

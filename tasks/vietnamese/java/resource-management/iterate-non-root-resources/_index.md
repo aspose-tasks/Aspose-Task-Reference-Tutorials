@@ -143,9 +143,9 @@ Bạn đã biết **cách lặp qua các tài nguyên** — cụ thể là các 
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-18  
+**Kiểm tra với:** Aspose.Tasks for Java 24.12  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

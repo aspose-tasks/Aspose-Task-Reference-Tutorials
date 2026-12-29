@@ -150,6 +150,6 @@ A: Sie können Aspose.Tasks für Java [hier](https://purchase.aspose.com/buy) er
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Tasks für Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-02-28  
+**Getestet mit:** Aspose.Tasks für Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  

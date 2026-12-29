@@ -118,6 +118,6 @@ Dengan mengikuti panduan ini, Anda kini tahu **cara menyimpan proyek sebagai pdf
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-27  
+**Diuji Dengan:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose  

@@ -124,6 +124,6 @@ A: Absolut. Sätt `Tsk.IS_CRITICAL`‑flaggan eller ändra uppgiftsformatering v
 
 ---
 
-**Last Updated:** 2026-04-01  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-01  
+**Testad med:** Aspose.Tasks for Java 24.12  
+**Författare:** Aspose  

@@ -138,6 +138,6 @@ Tóm lại, việc sử dụng **use and operator** trong tất cả các điề
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-03-19  
+**Kiểm tra với:** Aspose.Tasks 24.11 for .NET  
+**Tác giả:** Aspose

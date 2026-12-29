@@ -121,9 +121,9 @@ With Aspose.Tasks for Java, creating an empty Microsoft Project file becomes a s
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-10-20  
+**Testováno s:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose  
 
 ```java
 import com.aspose.tasks.*;

@@ -212,9 +212,9 @@ Bu eğitimler sayesinde Aspose.Tasks for Java'ı ustalaştırarak MS Project gel
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Tasks for Java (latest 2026 release)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-10  
+**Test Edilen Versiyon:** Aspose.Tasks for Java (latest 2026 release)  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

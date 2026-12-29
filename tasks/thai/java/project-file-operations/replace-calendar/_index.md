@@ -136,6 +136,6 @@ A: คุณสามารถเยี่ยมชมฟอรั่ม Aspose.
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-27  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.10  
+**ผู้เขียน:** Aspose  

@@ -143,6 +143,6 @@ Padroneggiando **how to use Aspose.Tasks** per lo scenario **Repetition by Year 
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-03  
+**Testato con:** Aspose.Tasks 24.12 for .NET  
+**Autore:** Aspose  

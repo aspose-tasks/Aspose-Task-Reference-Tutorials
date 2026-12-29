@@ -129,9 +129,9 @@ A JPEG minőség beállításával szabályozhatja a kép élessége és a fájl
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-05-26  
+**Tesztelve:** Aspose.Tasks for Java 24.11  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 

@@ -122,6 +122,6 @@ A: Bezoek het [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) voor hul
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks for Java (latest release)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-24  
+**Getest met:** Aspose.Tasks for Java (latest release)  
+**Auteur:** Aspose  

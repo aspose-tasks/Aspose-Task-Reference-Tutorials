@@ -155,6 +155,6 @@ By following these steps, **you now know how to use Aspose.Tasks to extract proj
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-27  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**ผู้เขียน:** Aspose  

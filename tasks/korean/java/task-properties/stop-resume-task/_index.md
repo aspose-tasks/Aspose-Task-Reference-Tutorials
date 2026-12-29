@@ -127,6 +127,6 @@ A: 날짜를 변경한 뒤 `project.calculateCriticalPath();`를 호출해 일�
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-26  
+**테스트 환경:** Aspose.Tasks for Java 24.11  
+**작성자:** Aspose  

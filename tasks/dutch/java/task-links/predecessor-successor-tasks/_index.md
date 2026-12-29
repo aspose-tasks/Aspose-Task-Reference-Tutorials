@@ -160,9 +160,9 @@ A: Ja, download een gratis proefversie via de [Aspose free trial page](https://r
 
 ---
 
-**Last Updated:** 2026-09-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-20  
+**Getest met:** Aspose.Tasks for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

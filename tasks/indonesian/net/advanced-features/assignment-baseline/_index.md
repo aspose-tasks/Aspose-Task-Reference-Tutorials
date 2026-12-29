@@ -135,6 +135,6 @@ A: Ya, pengembang dapat memperoleh versi trial gratis Aspose.Tasks untuk .NET da
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-03-19  
+**Diuji Dengan:** Aspose.Tasks 24.12 for .NET  
+**Penulis:** Aspose

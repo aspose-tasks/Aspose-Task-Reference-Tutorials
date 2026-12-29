@@ -197,6 +197,6 @@ Imparate a gestire le durate in modo efficace in Aspose.Tasks per .NET con tutor
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-06  
+**Testato con:** Aspose.Tasks 24.12 for .NET  
+**Autore:** Aspose  

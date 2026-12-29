@@ -170,9 +170,9 @@ Most már rendelkezik egy teljes, termelés‑kész példával a **aspose tasks 
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-20  
+**Tesztelve:** Aspose.Tasks for Java (latest)  
+**Szerző:** Aspose
 
 ## Kapcsolódó bemutatók
 

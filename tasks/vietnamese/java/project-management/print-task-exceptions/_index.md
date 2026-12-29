@@ -120,6 +120,6 @@ try {
 **H: Aspose.Tasks có hỗ trợ lưu đa luồng không?**  
 Đ: API an toàn với luồng cho các thao tác chỉ đọc; đối với lưu, hãy tuần tự hoá các lời gọi để tránh điều kiện tranh chấp.
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-24  
+**Kiểm tra với:** Aspose.Tasks Java 24.12  
+**Tác giả:** Aspose  

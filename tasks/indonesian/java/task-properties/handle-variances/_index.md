@@ -115,6 +115,6 @@ Ya, unduh versi terbaru Aspose.Tasks untuk Java **[di sini](https://releases.asp
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Tasks latest Java release  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-02-20  
+**Diuji Dengan:** Aspose.Tasks latest Java release  
+**Penulis:** Aspose

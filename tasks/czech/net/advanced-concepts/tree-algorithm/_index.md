@@ -154,6 +154,6 @@ A: Přidejte každý zdroj pomocí `project.ResourceAssignments.Add(task, resour
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-19  
+**Testováno s:** Aspose.Tasks 24.11 for .NET  
+**Autor:** Aspose  

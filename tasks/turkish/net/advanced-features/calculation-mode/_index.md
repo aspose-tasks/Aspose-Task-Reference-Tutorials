@@ -167,6 +167,6 @@ A5: Yes, you can visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-24  
+**Test Edilen Versiyon:** Aspose.Tasks 24.11 for .NET  
+**Yazar:** Aspose  

@@ -157,6 +157,6 @@ A9: Adj minden erőforrást a `project.ResourceAssignments.Add(task, resource)` 
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-19  
+**Tesztelve:** Aspose.Tasks 24.11 for .NET  
+**Szerző:** Aspose  

@@ -167,9 +167,9 @@ Artık **aspose tasks read access**, **convert access to xml** ve **save project
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-20  
+**Test Edilen Versiyon:** Aspose.Tasks for Java (latest)  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

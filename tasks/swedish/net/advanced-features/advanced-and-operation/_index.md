@@ -144,6 +144,6 @@ Genom att följa stegen ovan vet du nu **hur man kombinerar flera villkor** med 
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-16  
+**Testad med:** Aspose.Tasks for .NET (latest)  
+**Författare:** Aspose  

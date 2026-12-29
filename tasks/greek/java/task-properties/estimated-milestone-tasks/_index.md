@@ -169,9 +169,9 @@ A: Μπορείτε να λάβετε προσωρινή άδεια στη [temp
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-10  
+**Δοκιμή με:** Aspose.Tasks for Java 24.11  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

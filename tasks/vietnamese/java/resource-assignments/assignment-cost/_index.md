@@ -171,9 +171,9 @@ A: Chắc chắn. Sử dụng `ra.set(Asn.COST, new BigDecimal("1500"))` và sau
 ### Q: Aspose.Tasks tự động xử lý chuyển đổi tiền tệ không?
 A: Thư viện chỉ lưu trữ các giá trị số nguyên; bạn phải tự áp dụng logic chuyển đổi tiền tệ nếu cần trước khi trình bày.
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-25  
+**Kiểm tra với:** Aspose.Tasks for Java 24.11  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

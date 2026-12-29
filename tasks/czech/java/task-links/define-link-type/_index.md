@@ -143,9 +143,9 @@ A: Ano. Použijte `new Project("file.mpp")` k načtení MPP souborů a práci s 
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-29  
+**Testováno s:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 

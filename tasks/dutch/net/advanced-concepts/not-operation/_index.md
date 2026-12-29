@@ -148,6 +148,6 @@ Door de **filter taken niet‑operatie** onder de knie te krijgen en te leren **
 
 ---
 
-**Last Updated:** 2026-03-14  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-14  
+**Getest met:** Aspose.Tasks 24.11 for .NET  
+**Auteur:** Aspose  

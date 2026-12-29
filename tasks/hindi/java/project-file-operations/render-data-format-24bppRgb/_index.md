@@ -108,6 +108,6 @@ A: हाँ, Aspose.Tasks के कमर्शियल उपयोग क�
 **Q: Aspose.Tasks के लिए सपोर्ट कहाँ मिल सकता है?**  
 A: आप Aspose.Tasks के लिए सपोर्ट [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) से प्राप्त कर सकते हैं।
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-21  
+**परीक्षित संस्करण:** Aspose.Tasks for Java 24.11  
+**लेखक:** Aspose  

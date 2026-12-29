@@ -146,6 +146,6 @@ Seguindo estas etapas, você aprendeu a **criar PDF do projeto** com uma escala 
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose  
+**Última atualização:** 2026-03-29  
+**Testado com:** Aspose.Tasks for Java (latest)  
+**Autor:** Aspose  

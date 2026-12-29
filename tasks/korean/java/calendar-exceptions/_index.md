@@ -163,6 +163,6 @@ A: 현재 안정 버전인 Aspose.Tasks for Java (2025.x)에서 모든 기능을
 
 ---
 
-**Last Updated:** 2026-11-06  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-11-06  
+**테스트 환경:** Aspose.Tasks for Java 24.11  
+**작성자:** Aspose

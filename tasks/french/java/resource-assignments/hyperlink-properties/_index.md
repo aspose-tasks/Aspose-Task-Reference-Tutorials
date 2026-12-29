@@ -127,9 +127,9 @@ En suivant ces étapes, vous savez maintenant **comment définir les propriété
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-06-05  
+**Testé avec :** Aspose.Tasks for Java 24.12  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

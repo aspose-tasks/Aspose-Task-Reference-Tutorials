@@ -135,8 +135,8 @@ Console.WriteLine("Assignment baseline 2 hashcode: " + assignmentBaseline2.GetHa
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-19  
+**Тестировано с:** Aspose.Tasks 24.12 for .NET  
+**Автор:** Aspose  
 
 ---

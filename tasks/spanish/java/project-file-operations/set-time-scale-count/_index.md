@@ -146,6 +146,6 @@ Al seguir estos pasos ha aprendido cómo **crear PDF de proyecto** con una escal
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose  
+**Última actualización:** 2026-03-29  
+**Probado con:** Aspose.Tasks for Java (latest)  
+**Autor:** Aspose  

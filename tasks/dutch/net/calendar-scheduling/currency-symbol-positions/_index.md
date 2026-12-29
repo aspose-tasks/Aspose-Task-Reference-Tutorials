@@ -155,9 +155,9 @@ Het beheersen van het **valutasymbool na het bedrag** is een essentieel onderdee
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-19  
+**Getest met:** Aspose.Tasks 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

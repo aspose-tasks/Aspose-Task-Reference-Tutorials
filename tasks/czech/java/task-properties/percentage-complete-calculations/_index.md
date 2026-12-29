@@ -124,6 +124,6 @@ A: Ano, můžete načíst soubory exportované z Project Online, pokud jsou ulo�
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-02-23  
+**Testováno s:** Aspose.Tasks for Java 24.11 (latest)  
+**Autor:** Aspose  

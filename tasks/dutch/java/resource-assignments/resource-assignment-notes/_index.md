@@ -182,9 +182,9 @@ Door deze stappen te volgen weet je nu **hoe je notities kunt toevoegen aan reso
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-19  
+**Getest met:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

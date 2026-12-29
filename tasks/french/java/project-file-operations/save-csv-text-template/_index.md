@@ -162,9 +162,9 @@ R : Il est entièrement multiplateforme et fonctionne sous Windows, macOS et L
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-05-26  
+**Testé avec :** Aspose.Tasks for Java 24.12 (latest)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

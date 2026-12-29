@@ -184,9 +184,9 @@ A: Ano – dokáže zpracovat projekty až s 10 000 úkoly a 5 000 zdroji p�
 **Q: Jak přeplánuji projekt po změně přiřazení zdrojů?**  
 A: Zavolejte `project.reschedule()` po aktualizaci přiřazení; engine automaticky přepočítá datumy zahájení/dokončení na základě aktivního kalendáře.
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-05-31  
+**Testováno s:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

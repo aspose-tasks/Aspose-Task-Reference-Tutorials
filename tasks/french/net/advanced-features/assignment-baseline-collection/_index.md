@@ -148,6 +148,6 @@ R10: Oui, vous pouvez comparer les dates de base de référence avec les dates r
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-19  
+**Testé avec :** Aspose.Tasks for .NET (latest)  
+**Auteur :** Aspose  

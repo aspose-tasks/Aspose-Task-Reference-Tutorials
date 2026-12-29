@@ -134,6 +134,6 @@ Anda dapat memperoleh lisensi sementara dari [tautan ini](https://purchase.aspos
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-26  
+**Diuji Dengan:** Aspose.Tasks for Java 24.11  
+**Penulis:** Aspose  

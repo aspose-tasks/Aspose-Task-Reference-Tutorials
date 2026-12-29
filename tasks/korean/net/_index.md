@@ -76,6 +76,6 @@ Aspose.Tasks for .NET을 사용해 Microsoft Project PDF의 보안을 강화하�
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Tasks for .NET (latest version)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-05  
+**테스트 환경:** Aspose.Tasks for .NET (latest version)  
+**작성자:** Aspose

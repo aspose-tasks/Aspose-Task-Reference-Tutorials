@@ -135,6 +135,6 @@ Bằng cách làm theo các bước này, bạn đã biết **cách thay thế l
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-27  
+**Kiểm tra với:** Aspose.Tasks for Java 24.10  
+**Tác giả:** Aspose  

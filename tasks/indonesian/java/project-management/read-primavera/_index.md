@@ -135,6 +135,6 @@ Anda sekarang telah mempelajari **cara membaca file primavera xml** dan menarik 
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-24  
+**Diuji Dengan:** Aspose.Tasks for Java 24.11  
+**Penulis:** Aspose  

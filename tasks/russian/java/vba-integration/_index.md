@@ -83,6 +83,6 @@ weight: 35
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Последнее обновление:** 2026-03-03  
+**Тестировано с:** Aspose.Tasks for Java 24.12  
+**Автор:** Aspose

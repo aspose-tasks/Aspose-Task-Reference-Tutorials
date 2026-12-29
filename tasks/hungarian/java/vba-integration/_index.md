@@ -82,6 +82,6 @@ Fejleszd a projektmenedzsmentet az Aspose.Tasks for Java‑val – Engedd szabad
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-03-03  
+**Tesztelve:** Aspose.Tasks for Java 24.12  
+**Szerző:** Aspose

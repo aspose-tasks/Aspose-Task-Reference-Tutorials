@@ -180,6 +180,6 @@ else
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-03-16  
+**Δοκιμή με:** Aspose.Tasks 24.11 for .NET  
+**Συγγραφέας:** Aspose

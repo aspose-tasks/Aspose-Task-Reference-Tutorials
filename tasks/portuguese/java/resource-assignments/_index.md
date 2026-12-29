@@ -150,9 +150,9 @@ A: O Aspose.Tasks pode lidar com projetos com **mais de 500 recursos e mais de 1
 **Q: Preciso de uma licença separada para cada versão do Java?**  
 A: Não – uma única licença do Aspose.Tasks cobre todas as versões Java suportadas (8, 11, 17).
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Última atualização:** 2026-06-05  
+**Testado com:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose  
 
 ## Tutoriais de Atribuições de Recursos
 ### [Dominando a Manipulação do MS Project com Aspose.Tasks para Java](./add-extended-attributes/)

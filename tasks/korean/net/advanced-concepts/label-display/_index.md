@@ -167,6 +167,6 @@ A5: 네, Aspose.Tasks는 다른 프로젝트 관리 도구 및 플랫폼과의 �
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-08  
+**테스트 환경:** Aspose.Tasks 24.11 for .NET  
+**작성자:** Aspose  

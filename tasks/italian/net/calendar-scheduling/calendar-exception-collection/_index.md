@@ -164,6 +164,6 @@ Impostando prima un **calendario standard** e poi aggiungendo eccezioni personal
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-09  
+**Testato con:** Aspose.Tasks 24.12 for .NET  
+**Autore:** Aspose  

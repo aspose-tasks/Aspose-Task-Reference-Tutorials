@@ -121,9 +121,9 @@ Aspose.Tasks поддерживает сохранение в более чем 
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Последнее обновление:** 2026-10-20  
+**Тестировано с:** Aspose.Tasks for Java 24.12  
+**Автор:** Aspose  
 
 ```java
 import com.aspose.tasks.*;

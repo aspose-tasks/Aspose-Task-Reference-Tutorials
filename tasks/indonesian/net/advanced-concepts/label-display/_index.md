@@ -170,6 +170,6 @@ A5: Yes, Aspose.Tasks offers seamless integration capabilities, facilitating int
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-08  
+**Diuji Dengan:** Aspose.Tasks 24.11 for .NET  
+**Penulis:** Aspose  

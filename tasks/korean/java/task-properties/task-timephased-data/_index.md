@@ -148,6 +148,6 @@ A: 구매는 [여기](https://purchase.aspose.com/buy)에서 진행할 수 있�
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-28  
+**테스트 환경:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**작성자:** Aspose  

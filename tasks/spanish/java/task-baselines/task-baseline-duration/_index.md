@@ -191,9 +191,9 @@ Aspose.Tasks funciona con archivos .mpp de un solo proyecto. Para escenarios mul
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Última actualización:** 2026-08-29  
+**Probado con:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

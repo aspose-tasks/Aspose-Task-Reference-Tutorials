@@ -127,6 +127,6 @@ Jeśli Twój projekt ma wiele faz, powtórz Kroki 2‑4 dla każdego zadania. 
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-02-20  
+**Testowano z:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  

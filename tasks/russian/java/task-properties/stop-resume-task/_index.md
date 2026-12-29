@@ -127,6 +127,6 @@ for (Task tsk : collector.getTasks()) {
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Последнее обновление:** 2026-02-26  
+**Тестировано с:** Aspose.Tasks for Java 24.11  
+**Автор:** Aspose  

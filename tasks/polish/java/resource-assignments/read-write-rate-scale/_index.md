@@ -180,9 +180,9 @@ A: Tak, możesz znaleźć wsparcie i interakcję z innymi użytkownikami na foru
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-10  
+**Testowano z:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

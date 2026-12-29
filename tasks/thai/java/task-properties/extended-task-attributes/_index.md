@@ -117,6 +117,6 @@ switch (ea.getAttributeDefinition().getCfType()) {
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Tasks Java API (latest stable release)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-01-28  
+**ทดสอบด้วย:** Aspose.Tasks Java API (latest stable release)  
+**ผู้เขียน:** Aspose  

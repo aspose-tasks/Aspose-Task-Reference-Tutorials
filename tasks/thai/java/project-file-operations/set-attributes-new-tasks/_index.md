@@ -114,6 +114,6 @@ A: แน่นอน – คุณสมบัติเช่น `NEW_TASK_DURA
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-29  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**ผู้เขียน:** Aspose  

@@ -125,9 +125,9 @@ A: 예, Aspose.Tasks 포럼에서 도움을 받을 수 있습니다 [here](https
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-06-20  
+**테스트 환경:** Aspose.Tasks for Java 24.12  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

@@ -149,6 +149,6 @@ Seguendo questi passaggi, **ora sai come utilizzare Aspose.Tasks per estrarre le
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-27  
+**Testato con:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Autore:** Aspose  

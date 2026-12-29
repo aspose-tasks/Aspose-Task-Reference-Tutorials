@@ -176,9 +176,9 @@ A: Bezoek het [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) voor com
 **Q: Kan ik Aspose.Tasks voor Java uitproberen voordat ik het koop?**  
 A: Ja, je kunt een gratis proefversie krijgen op de [Aspose.Tasks gratis proefpagina](https://releases.aspose.com/).
 
-**Last updated:** 2026-09-30  
-**Tested with:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-09-30  
+**Getest met:** Aspose.Tasks for Java 24.10  
+**Auteur:** Aspose  
 
 ```java
 project.save(dataDir + "PlainTextExtendedAttribute_out.mpp", SaveFileFormat.Mpp);

@@ -171,9 +171,9 @@ A: Absolutamente. Use `ra.set(Asn.COST, new BigDecimal("1500"))` y luego llame a
 ### Q: ¿Aspose.Tasks maneja automáticamente la conversión de moneda?
 A: La biblioteca almacena valores numéricos sin procesar; debe aplicar cualquier lógica de conversión requerida usted mismo antes de la presentación.
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Última actualización:** 2026-06-25  
+**Probado con:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

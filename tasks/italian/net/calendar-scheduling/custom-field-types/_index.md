@@ -157,9 +157,9 @@ R: Sì, puoi visitare il [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/1
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-19  
+**Testato con:** Aspose.Tasks 24.12 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

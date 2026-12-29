@@ -140,6 +140,6 @@ Sonuç olarak, Aspose.Tasks for .NET ile tüm koşullarda **use and operator** k
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-03-19  
+**Test Edilen Versiyon:** Aspose.Tasks 24.11 for .NET  
+**Yazar:** Aspose

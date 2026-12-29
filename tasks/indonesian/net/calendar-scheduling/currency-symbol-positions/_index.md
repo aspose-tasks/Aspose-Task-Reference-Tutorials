@@ -155,9 +155,9 @@ Mengontrol **currency symbol after amount** merupakan bagian penting dari pelapo
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-19  
+**Diuji Dengan:** Aspose.Tasks 24.11 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

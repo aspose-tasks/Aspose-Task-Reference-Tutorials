@@ -135,6 +135,6 @@ U heeft nu geleerd **hoe u primavera xml**‑bestanden kunt lezen en gedetaillee
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-24  
+**Getest met:** Aspose.Tasks for Java 24.11  
+**Auteur:** Aspose  

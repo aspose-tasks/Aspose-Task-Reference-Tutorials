@@ -133,6 +133,6 @@ A：您可於 [Aspose.Tasks for Java documentation](https://reference.aspose.com
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**最後更新：** 2026-04-24  
+**測試環境：** Aspose.Tasks for Java 24.11  
+**作者：** Aspose  

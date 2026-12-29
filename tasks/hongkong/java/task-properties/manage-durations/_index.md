@@ -127,6 +127,6 @@ API 會拋出 `ArgumentOutOfRangeException`。請務必驗證結果工期仍為�
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose  
+**最後更新：** 2026-02-20  
+**測試環境：** Aspose.Tasks for Java (latest)  
+**作者：** Aspose  

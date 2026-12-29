@@ -123,6 +123,6 @@ Gerenciar propriedades do ano fiscal no Aspose.Tasks for Java é simples. Seguin
 
 ---
 
-**Last Updated:** 2026-04-01  
+**Última atualização:** 2026-04-01  
 **Testado com:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  

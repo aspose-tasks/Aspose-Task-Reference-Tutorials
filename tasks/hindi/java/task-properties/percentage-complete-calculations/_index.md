@@ -122,6 +122,6 @@ A: हाँ, आप Project Online से एक्सपोर्ट की �
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-23  
+**परीक्षित संस्करण:** Aspose.Tasks for Java 24.11 (latest)  
+**लेखक:** Aspose  

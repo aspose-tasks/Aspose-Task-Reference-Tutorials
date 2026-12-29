@@ -162,9 +162,9 @@ A: ทำงานแบบข้ามแพลตฟอร์มเต็ม�
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-26  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.12 (latest)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

@@ -185,9 +185,9 @@ A: Aspose.Tasks работает в‑процессе и обычно чита�
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-09  
+**Тестировано с:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

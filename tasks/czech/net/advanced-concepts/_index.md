@@ -130,6 +130,6 @@ A: Exportní proces se přeruší a výjimka se propaguje do volajícího kódu,
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-03-05  
+**Testováno s:** Aspose.Tasks 24.11 for .NET  
+**Autor:** Aspose

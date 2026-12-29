@@ -180,9 +180,9 @@ A: Το Aspose.Tasks λειτουργεί εντός της διεργασίας
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-09  
+**Δοκιμή με:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

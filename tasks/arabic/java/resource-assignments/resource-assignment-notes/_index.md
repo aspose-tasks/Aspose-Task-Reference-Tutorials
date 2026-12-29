@@ -179,9 +179,9 @@ System.out.println("Process completed Successfully");
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**آخر تحديث:** 2026-07-19  
+**تم الاختبار مع:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

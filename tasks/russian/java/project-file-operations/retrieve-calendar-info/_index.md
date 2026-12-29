@@ -151,6 +151,6 @@ System.out.println("Process completed Successfully");
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-27  
+**Тестировано с:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose  

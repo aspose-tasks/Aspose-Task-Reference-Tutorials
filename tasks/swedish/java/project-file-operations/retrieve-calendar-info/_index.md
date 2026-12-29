@@ -150,6 +150,6 @@ Genom att följa dessa steg **vet du nu hur du använder Aspose.Tasks för att e
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-27  
+**Testad med:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Författare:** Aspose  

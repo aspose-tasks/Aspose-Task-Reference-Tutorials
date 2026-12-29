@@ -146,6 +146,6 @@ Dengan menguasai **filter tasks not operation** dan mempelajari **cara menggunak
 
 ---
 
-**Last Updated:** 2026-03-14  
-**Tested With:** Aspose.Tasks 24.11 untuk .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-14  
+**Diuji Dengan:** Aspose.Tasks 24.11 untuk .NET  
+**Penulis:** Aspose  

@@ -155,9 +155,9 @@ A: Você pode baixar uma licença de avaliação de 30 dias no site da Aspose 
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-06-15  
+**Testado com:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

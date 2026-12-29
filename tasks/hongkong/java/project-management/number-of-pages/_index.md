@@ -123,6 +123,6 @@ A: 當然可以，您可從 [website](https://releases.aspose.com/) 取得免費
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks 24.12 for Java  
-**Author:** Aspose  
+**最後更新：** 2026-04-24  
+**測試環境：** Aspose.Tasks 24.12 for Java  
+**作者：** Aspose  

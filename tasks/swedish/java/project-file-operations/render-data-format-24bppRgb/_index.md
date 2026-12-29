@@ -110,6 +110,6 @@ A: Du kan få support för Aspose.Tasks via [Aspose.Tasks forum](https://forum.a
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-21  
+**Testad med:** Aspose.Tasks for Java 24.11  
+**Författare:** Aspose  

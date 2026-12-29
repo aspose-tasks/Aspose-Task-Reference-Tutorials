@@ -95,6 +95,6 @@ Aspose.Tasks for Java でタスクノートを管理する手順は、**how to c
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-03  
+**テスト環境:** Aspose.Tasks for Java 24.11 (latest)  
+**作者:** Aspose  

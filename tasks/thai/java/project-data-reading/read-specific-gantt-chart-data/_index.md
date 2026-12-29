@@ -194,9 +194,9 @@ A: แน่นอน. คุณสามารถแก้ไขสไตล์
 **Q: ฉันจะบันทึกการเปลี่ยนแปลงหลังจากแก้ไขมุมมองได้อย่างไร?**  
 A: เรียก `project.save("output.mpp");` หลังจากทำการแก้ไขใด ๆ เพื่อบันทึกการเปลี่ยนแปลงกลับไปยังไฟล์โครงการ.
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-10-31  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.12  
+**ผู้เขียน:** Aspose  
 
 ```java
 import com.aspose.tasks.DateLabel;

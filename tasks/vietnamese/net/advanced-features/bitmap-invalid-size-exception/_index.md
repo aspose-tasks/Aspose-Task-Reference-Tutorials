@@ -125,8 +125,8 @@ Sau khi thực hiện các bước trên, bạn đã biết **cách xuất hình
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-21  
+**Kiểm tra với:** Aspose.Tasks 24.12 for .NET  
+**Tác giả:** Aspose  
 
 ---

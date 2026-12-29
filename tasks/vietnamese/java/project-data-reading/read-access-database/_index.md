@@ -166,9 +166,9 @@ Bạn giờ đã có một ví dụ hoàn chỉnh, sẵn sàng cho môi trườn
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-20  
+**Kiểm tra với:** Aspose.Tasks for Java (latest)  
+**Tác giả:** Aspose
 
 ## Các tutorial liên quan
 

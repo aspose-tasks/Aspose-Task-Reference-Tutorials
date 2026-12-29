@@ -146,9 +146,9 @@ A: Abra el archivo con la contraseña adecuada usando `new Project(filePath, new
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Última actualización:** 2026-06-20  
+**Probado con:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

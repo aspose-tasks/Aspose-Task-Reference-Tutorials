@@ -146,9 +146,9 @@ A: प्रत्येक `TableField` की `getVisible()` मेथड (न
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-05-26  
+**परीक्षित संस्करण:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

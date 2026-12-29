@@ -155,9 +155,9 @@ A: ライセンスは [here](https://purchase.aspose.com/buy) から購入でき
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**最終更新日:** 2026-07-19  
+**テスト環境:** Aspose.Tasks 24.11 for .NET  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

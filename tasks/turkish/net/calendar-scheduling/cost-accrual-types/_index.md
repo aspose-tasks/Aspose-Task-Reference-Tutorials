@@ -162,9 +162,9 @@ A: Kesinlikle. Hem görevler hem de kaynaklar bir `CostAccrualType` özelliği s
 **Q: Aspose.Tasks özel maliyet tahakkuk türlerini destekliyor mu?**  
 A: Hayır, kütüphane şu anda yalnızca dört yerleşik türü desteklemektedir; gerektiğinde özel mantık harici olarak uygulanmalıdır.
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.Tasks 24.8 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-07-05  
+**Test Edilen Versiyon:** Aspose.Tasks 24.8 for .NET  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

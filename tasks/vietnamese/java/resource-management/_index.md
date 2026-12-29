@@ -212,9 +212,9 @@ Việc nắm vững Aspose.Tasks cho Java thông qua các hướng dẫn này s�
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Tasks for Java (latest 2026 release)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-10  
+**Kiểm tra với:** Aspose.Tasks for Java (latest 2026 release)  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

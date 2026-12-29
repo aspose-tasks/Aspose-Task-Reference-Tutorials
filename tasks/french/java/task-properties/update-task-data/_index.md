@@ -150,6 +150,6 @@ R : Oui, vous pouvez obtenir une licence temporaire [ici](https://purchase.asp
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-03-03  
+**Testé avec :** Aspose.Tasks for Java 24.11 (latest)  
+**Auteur :** Aspose

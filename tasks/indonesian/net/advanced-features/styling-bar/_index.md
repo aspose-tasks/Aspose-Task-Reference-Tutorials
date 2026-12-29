@@ -172,6 +172,6 @@ A9: Tidak, gaya diterapkan selama operasi penyimpanan; perhitungan ulang hanya d
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-06  
+**Diuji Dengan:** Aspose.Tasks 24.11 for .NET  
+**Penulis:** Aspose  

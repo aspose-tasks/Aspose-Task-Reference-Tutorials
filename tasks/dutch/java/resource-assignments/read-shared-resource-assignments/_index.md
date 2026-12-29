@@ -126,9 +126,9 @@ U weet nu **hoe toewijzingen te lezen** van gedeelde resources met Aspose.Tasks 
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-20  
+**Getest met:** Aspose.Tasks for Java 24.12  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

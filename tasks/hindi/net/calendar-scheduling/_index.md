@@ -176,6 +176,6 @@ Aspose.Tasks for .NET में ड्यूरेशन को प्रभा�
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-04-06  
+**परीक्षित संस्करण:** Aspose.Tasks 24.12 for .NET  
+**लेखक:** Aspose  

@@ -207,9 +207,9 @@ Dans ce guide, nous avons démontré comment **ajouter un calendrier de jours f�
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-24  
+**Testé avec :** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

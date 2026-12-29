@@ -167,9 +167,9 @@ project.save(dataDir + "project1.xml", SaveFileFormat.Xml);
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-20  
+**تم الاختبار مع:** Aspose.Tasks for Java (latest)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

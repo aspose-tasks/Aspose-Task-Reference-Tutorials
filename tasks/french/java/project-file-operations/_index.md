@@ -184,9 +184,9 @@ A: Yes – it can process projects with up to 10 000 tasks and 5 000 resourc
 **Q: Comment replanifier un projet après avoir modifié les affectations de ressources ?**  
 A: Call `project.reschedule()` after updating assignments; the engine automatically recalculates start/finish dates based on the active calendar.
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-05-31  
+**Testé avec :** Aspose.Tasks for Java 24.11  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

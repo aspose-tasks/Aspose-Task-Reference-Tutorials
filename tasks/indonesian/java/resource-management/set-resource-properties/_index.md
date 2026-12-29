@@ -156,9 +156,9 @@ A: Beli lisensi penuh di [purchase page](https://purchase.aspose.com/buy).
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-24  
+**Diuji Dengan:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

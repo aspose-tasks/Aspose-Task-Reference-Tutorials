@@ -125,6 +125,6 @@ A: Απόλυτα. Ορίστε τη σημαία `Tsk.IS_CRITICAL` ή τροπ�
 
 ---
 
-**Last Updated:** 2026-04-01  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-04-01  
+**Δοκιμή με:** Aspose.Tasks for Java 24.12  
+**Συγγραφέας:** Aspose  

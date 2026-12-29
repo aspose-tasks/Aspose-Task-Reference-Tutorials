@@ -146,6 +146,6 @@ Bằng cách thực hiện các bước trên, bạn đã học cách **tạo PD
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-29  
+**Kiểm tra với:** Aspose.Tasks for Java (latest)  
+**Tác giả:** Aspose  

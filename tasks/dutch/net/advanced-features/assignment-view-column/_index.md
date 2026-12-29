@@ -135,6 +135,6 @@ De tweede parameter van de `AssignmentViewColumn`‑constructor bepaalt de kolom
 ### Q5: Ondersteunt Aspose.Tasks het exporteren van projecten naar andere formaten naast spreadsheets met aangepaste kolommen?
 **A:** Ja, Aspose.Tasks kan exporteren naar PDF, HTML, XML en vele andere formaten terwijl de definities van aangepaste kolommen behouden blijven.
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-19  
+**Getest met:** Aspose.Tasks 24.12 for .NET  
+**Auteur:** Aspose  

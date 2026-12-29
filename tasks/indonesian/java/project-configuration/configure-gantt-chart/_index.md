@@ -220,9 +220,9 @@ Anda sekarang tahu **cara membuat aktivitas**, mengatur direktori data, mendefin
 
 ---
 
-**Last Updated:** 2026-10-15  
-**Tested With:** Aspose.Tasks Java 24.12 (latest)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-15  
+**Diuji Dengan:** Aspose.Tasks Java 24.12 (latest)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -173,9 +173,9 @@ Neste **asp tasks java tutorial** aprendemos como recuperar exceções de calend
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Última atualização:** 2026-11-19  
+**Testado com:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose  
 
 ```java
 import com.aspose.tasks.*;

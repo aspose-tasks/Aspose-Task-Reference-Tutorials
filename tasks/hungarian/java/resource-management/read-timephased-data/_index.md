@@ -155,9 +155,9 @@ Ebben az útmutatóban megtanultuk, hogyan **get resource by id** és hogyan olv
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Tasks 24.11 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-15  
+**Tesztelve:** Aspose.Tasks 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

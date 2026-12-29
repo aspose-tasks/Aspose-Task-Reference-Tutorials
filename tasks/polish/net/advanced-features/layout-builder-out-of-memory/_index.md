@@ -148,6 +148,6 @@ A10: Tak, `ImageSaveOptions` obsługuje JPEG, BMP i TIFF oprócz PNG.
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-24  
+**Testowano z:** Aspose.Tasks 24.11 for .NET  
+**Autor:** Aspose  

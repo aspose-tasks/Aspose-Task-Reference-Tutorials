@@ -143,6 +143,6 @@ Az **how to use Aspose.Tasks** a **Repetition by Year Week Day** szcenárióhoz 
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-04-03  
+**Tesztelve:** Aspose.Tasks 24.12 for .NET  
+**Szerző:** Aspose  

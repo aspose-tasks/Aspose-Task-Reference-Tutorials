@@ -112,6 +112,6 @@ A9: Dönen `Date` nesnesi üzerinde `java.time.format.DateTimeFormatter` kullana
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-26  
+**Test Edilen Versiyon:** Aspose.Tasks for Java 24.12  
+**Yazar:** Aspose  

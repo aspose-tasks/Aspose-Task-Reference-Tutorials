@@ -128,6 +128,6 @@ A: Yes, the same `try/catch` pattern works across all supported .NET runtimes.
 
 ---  
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-08  
+**Getest met:** Aspose.Tasks 24.11 for .NET  
+**Auteur:** Aspose  

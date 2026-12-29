@@ -166,9 +166,9 @@ Ontgrendel de kracht van Aspose.Tasks for Java. Leer tabelgegevens uit bestanden
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-20  
+**Getest met:** Aspose.Tasks for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

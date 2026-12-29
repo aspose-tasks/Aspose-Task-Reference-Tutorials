@@ -127,6 +127,6 @@ In this guide we covered **how to resume task** and **how to stop task** using A
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-26  
+**Test Edilen Versiyon:** Aspose.Tasks for Java 24.11  
+**Yazar:** Aspose  

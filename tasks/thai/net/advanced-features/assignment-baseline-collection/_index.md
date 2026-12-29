@@ -138,6 +138,6 @@ A10: ใช่, คุณสามารถเปรียบเทียบว�
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-19  
+**ทดสอบด้วย:** Aspose.Tasks for .NET (latest)  
+**ผู้เขียน:** Aspose  

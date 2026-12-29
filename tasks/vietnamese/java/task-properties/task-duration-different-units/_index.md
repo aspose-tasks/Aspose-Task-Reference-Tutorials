@@ -135,6 +135,6 @@ Thời lượng ở mức tháng giúp bạn đồng bộ các giai đoạn dự
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-28  
+**Kiểm tra với:** Aspose.Tasks for Java 24.12  
+**Tác giả:** Aspose  

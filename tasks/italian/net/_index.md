@@ -77,6 +77,6 @@ Sblocca la potenza di Aspose.Tasks per .NET con i nostri tutorial completi. Gest
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Tasks for .NET (latest version)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-03-05  
+**Testato con:** Aspose.Tasks for .NET (latest version)  
+**Autore:** Aspose

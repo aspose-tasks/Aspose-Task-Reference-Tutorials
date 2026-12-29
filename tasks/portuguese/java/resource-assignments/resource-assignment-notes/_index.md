@@ -182,9 +182,9 @@ Seguindo estes passos, você agora sabe **como adicionar notas a atribuições d
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Última atualização:** 2026-07-19  
+**Testado com:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

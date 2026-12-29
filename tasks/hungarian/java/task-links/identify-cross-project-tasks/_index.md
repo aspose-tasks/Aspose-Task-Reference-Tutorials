@@ -134,9 +134,9 @@ A: Látogassa meg az Aspose.Tasks támogatási fórumot **[itt](https://forum.as
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-09  
+**Tesztelve:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

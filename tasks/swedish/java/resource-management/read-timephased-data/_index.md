@@ -153,9 +153,9 @@ I den här handledningen har vi lärt oss hur man **get resource by id** och lä
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Tasks 24.11 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-15  
+**Testad med:** Aspose.Tasks 24.11 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

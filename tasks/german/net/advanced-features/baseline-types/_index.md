@@ -101,6 +101,6 @@ A: Ja, Sie können Aspose.Tasks über eine kostenlose Testversion auf der Websit
 
 ---
 
-**Last Updated:** 2026-04-30  
-**Tested With:** Aspose.Tasks for .NET (latest stable release)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-04-30  
+**Getestet mit:** Aspose.Tasks for .NET (latest stable release)  
+**Autor:** Aspose  

@@ -168,9 +168,9 @@ Opanowanie obsługi zadań szacowanych i kamieni milowych w Aspose.Tasks for Jav
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-10  
+**Testowano z:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -193,9 +193,9 @@ A: Καλέστε `resource.getExtendedAttributes()` και επαναλάβετ
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-10  
+**Δοκιμή με:** Aspose.Tasks for Java 24.12  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

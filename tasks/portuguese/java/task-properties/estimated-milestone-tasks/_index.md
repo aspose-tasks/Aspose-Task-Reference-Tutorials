@@ -169,9 +169,9 @@ Dominar o tratamento de tarefas estimadas e marcos no Aspose.Tasks para Java des
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-10-10  
+**Testado com:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

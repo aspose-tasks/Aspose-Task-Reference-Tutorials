@@ -107,6 +107,6 @@ Használja a `java.time.format.DateTimeFormatter`-t a visszaadott `Date` objektu
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-26  
+**Tesztelve:** Aspose.Tasks for Java 24.12  
+**Szerző:** Aspose  

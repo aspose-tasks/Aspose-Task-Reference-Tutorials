@@ -148,9 +148,9 @@ A: 能，您可從 Aspose 官方網站的 [Aspose temporary license page](https:
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose
+**最後更新：** 2026-10-10  
+**測試環境：** Aspose.Tasks for Java 24.10  
+**作者：** Aspose
 
 ## 相關教學
 

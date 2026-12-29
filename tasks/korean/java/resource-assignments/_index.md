@@ -133,9 +133,9 @@ A: Aspose.Tasks는 **500개 이상의 리소스와 10,000개 이상의 작업**�
 **Q: 각 Java 버전마다 별도의 라이선스가 필요합니까?**  
 A: 아니요 – 하나의 Aspose.Tasks 라이선스로 지원되는 모든 Java 버전(8, 11, 17)을 커버합니다.
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-06-05  
+**테스트 환경:** Aspose.Tasks for Java 24.12  
+**작성자:** Aspose  
 
 ## 리소스 할당 튜토리얼
 ### [Aspose.Tasks for Java로 MS Project 조작 마스터하기](./add-extended-attributes/)

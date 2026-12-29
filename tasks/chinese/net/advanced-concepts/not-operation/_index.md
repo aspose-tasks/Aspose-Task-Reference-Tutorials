@@ -144,6 +144,6 @@ A: 请访问[Aspose.Tasks 文档页面](https://reference.aspose.com/tasks/net/)
 
 ---
 
-**Last Updated:** 2026-03-14  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**最后更新：** 2026-03-14  
+**测试环境：** Aspose.Tasks 24.11 for .NET  
+**作者：** Aspose  

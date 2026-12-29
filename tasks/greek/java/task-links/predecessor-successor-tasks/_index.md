@@ -160,9 +160,9 @@ for (TaskLink tsklnk : allinks) {
 
 ---
 
-**Last Updated:** 2026-09-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-20  
+**Δοκιμή με:** Aspose.Tasks for Java 24.12  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

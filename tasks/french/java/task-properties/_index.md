@@ -287,9 +287,9 @@ R : Toute version d'Aspose.Tasks publiée après 2022 prend pleinement en char
 
 ---
 
-**Last updated:** 2026-10-15  
-**Tested with:** Aspose.Tasks 24.11 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-15  
+**Testé avec :** Aspose.Tasks 24.11 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

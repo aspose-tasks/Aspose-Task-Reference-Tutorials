@@ -162,9 +162,9 @@ A: ทุกเวอร์ชันล่าสุด (2022‑2025) รอง�
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-08-24  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.10  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

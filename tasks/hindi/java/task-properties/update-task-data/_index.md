@@ -149,6 +149,6 @@ A: Yes, you can obtain a temporary license [here](https://purchase.aspose.com/te
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-03-03  
+**परीक्षित संस्करण:** Aspose.Tasks for Java 24.11 (latest)  
+**लेखक:** Aspose

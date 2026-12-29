@@ -119,6 +119,6 @@ System.out.println("Calendar: " + project.get(Prj.CALENDAR).getName());
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Последнее обновление:** 2026-04-24  
+**Тестировано с:** Aspose.Tasks for Java 24.10  
+**Автор:** Aspose  

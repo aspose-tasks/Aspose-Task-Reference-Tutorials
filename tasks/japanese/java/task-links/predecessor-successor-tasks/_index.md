@@ -156,9 +156,9 @@ A: はい、[Aspose 無料トライアルページ](https://releases.aspose.com/
 
 ---
 
-**Last Updated:** 2026-09-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**最終更新日:** 2026-09-20  
+**テスト環境:** Aspose.Tasks for Java 24.12  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

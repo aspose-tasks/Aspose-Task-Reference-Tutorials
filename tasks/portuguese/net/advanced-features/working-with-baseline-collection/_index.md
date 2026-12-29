@@ -135,6 +135,6 @@ Neste guia demonstramos como **excluir todas as linhas de base** de um recurso u
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-04-06  
+**Testado com:** Aspose.Tasks 24.12 for .NET  
+**Autor:** Aspose  

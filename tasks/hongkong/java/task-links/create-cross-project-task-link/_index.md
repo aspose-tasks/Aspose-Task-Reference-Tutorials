@@ -187,9 +187,9 @@ A: 此函式庫每個專案可處理 **10,000+ 連結任務**，僅受系統記�
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**最後更新：** 2026-07-05  
+**測試環境：** Aspose.Tasks for Java 24.12  
+**作者：** Aspose
 
 ```java
 import com.aspose.tasks.NullableBool;

@@ -229,9 +229,9 @@ A: Oficiální dokumentace je hostována na webu Aspose v sekci Aspose.Tasks pro
 
 ---
 
-**Last Updated:** 2026-12-14  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-12-14  
+**Testováno s:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

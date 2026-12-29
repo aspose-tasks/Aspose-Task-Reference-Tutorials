@@ -144,9 +144,9 @@ A: Igen, az Aspose.Tasks ingyenes próba verziója elérhető [itt](https://rele
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest release)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-25  
+**Tesztelve:** Aspose.Tasks for Java 24.11 (latest release)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 

@@ -167,9 +167,9 @@ Du har nu ett komplett, produktionsklart exempel på **aspose tasks read access*
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-20  
+**Testad med:** Aspose.Tasks for Java (latest)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

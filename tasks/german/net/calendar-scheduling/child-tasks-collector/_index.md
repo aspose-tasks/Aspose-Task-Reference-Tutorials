@@ -124,6 +124,6 @@ Abschließend durchlaufen wir die gesammelten Aufgaben und geben den Namen jeder
 
 ---
 
-**Last Updated:** 2026-04-13  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-04-13  
+**Getestet mit:** Aspose.Tasks 24.11 for .NET  
+**Autor:** Aspose  

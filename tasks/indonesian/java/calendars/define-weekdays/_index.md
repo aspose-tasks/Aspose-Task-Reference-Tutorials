@@ -197,9 +197,9 @@ Anda kini tahu **cara mengatur kalender** di MS Project, mendefinisikan hari ker
 
 ---
 
-**Last Updated:** 2026-12-14  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-12-14  
+**Diuji Dengan:** Aspose.Tasks for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial terkait
 

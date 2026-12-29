@@ -119,6 +119,6 @@ Postępując zgodnie z tym przewodnikiem, teraz wiesz **jak odczytać projekt** 
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-24  
+**Testowano z:** Aspose.Tasks for Java 24.10  
+**Autor:** Aspose  

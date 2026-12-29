@@ -107,6 +107,6 @@ A9: ใช้ `java.time.format.DateTimeFormatter` กับอ็อบเจ�
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-26  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.12  
+**ผู้เขียน:** Aspose  

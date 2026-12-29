@@ -150,6 +150,6 @@ A: आप पूरी दस्तावेज़ीकरण [Aspose.Tasks doc
 
 ---
 
-**Last Updated:** 2026-03-14  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-14  
+**परीक्षित संस्करण:** Aspose.Tasks 24.11 for .NET  
+**लेखक:** Aspose  

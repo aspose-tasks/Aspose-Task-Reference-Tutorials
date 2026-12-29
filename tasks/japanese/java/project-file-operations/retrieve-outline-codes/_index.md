@@ -135,6 +135,6 @@ A: 詳細な情報は [documentation](https://reference.aspose.com/tasks/java/) 
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-27  
+**テスト環境:** Aspose.Tasks for Java (latest)  
+**作者:** Aspose  

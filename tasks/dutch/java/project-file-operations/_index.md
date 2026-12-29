@@ -186,9 +186,9 @@ A: Call `project.reschedule()` after updating assignments; the engine automatica
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-31  
+**Getest met:** Aspose.Tasks for Java 24.11  
+**Auteur:** Aspose  
 
 ## Gerelateerde handleidingen
 

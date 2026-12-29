@@ -174,6 +174,6 @@ A: Chắc chắn. Thư viện hoạt động liền mạch với các gói .NET 
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-08  
+**Kiểm tra với:** Aspose.Tasks 24.11 for .NET  
+**Tác giả:** Aspose  

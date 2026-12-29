@@ -173,9 +173,9 @@ In questo **asp tasks java tutorial** abbiamo imparato come recuperare le eccezi
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-11-19  
+**Testato con:** Aspose.Tasks for Java 24.11  
+**Autore:** Aspose  
 
 ```java
 import com.aspose.tasks.*;

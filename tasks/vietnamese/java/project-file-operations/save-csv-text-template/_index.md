@@ -162,9 +162,9 @@ A: Nó hoàn toàn đa nền tảng và hoạt động trên Windows, macOS và 
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-05-26  
+**Kiểm tra với:** Aspose.Tasks for Java 24.12 (latest)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

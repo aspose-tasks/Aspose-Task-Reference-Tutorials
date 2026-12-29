@@ -105,6 +105,6 @@ project.save(dataDir + "resFile.tif", options);
 **ถาม: ฉันสามารถรับการสนับสนุนสำหรับ Aspose.Tasks ได้จากที่ไหน?**  
 ตอบ: คุณสามารถรับการสนับสนุนสำหรับ Aspose.Tasks จาก [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).  
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-21  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.11  
+**ผู้เขียน:** Aspose  

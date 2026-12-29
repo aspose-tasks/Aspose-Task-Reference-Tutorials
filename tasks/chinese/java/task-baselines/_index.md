@@ -171,9 +171,9 @@ Aspose.Tasks 可以为每个任务存储多达十个独立基线（Baseline 1�
 
 ---
 
-**Last updated:** 2026-08-29  
-**Tested with:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**最后更新：** 2026-08-29  
+**测试环境：** Aspose.Tasks for Java 24.12  
+**作者：** Aspose
 
 ## 相关教程
 

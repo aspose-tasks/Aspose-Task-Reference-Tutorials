@@ -166,9 +166,9 @@ A: 访问 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 获取社区
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**最后更新：** 2026-09-09  
+**测试环境：** Aspose.Tasks for Java 24.11  
+**作者：** Aspose  
 
 ```java
 import com.aspose.tasks.CurrencySymbolPositionType;

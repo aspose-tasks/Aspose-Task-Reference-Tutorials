@@ -150,6 +150,6 @@ A: You can purchase Aspose.Tasks for Java [here](https://purchase.aspose.com/buy
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-28  
+**Tesztelve:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose  

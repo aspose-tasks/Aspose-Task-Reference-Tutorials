@@ -144,9 +144,9 @@ A: 檢查每個 `TableField` 的 `getVisible()` 方法（在較新版本中提�
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**最後更新：** 2026-05-26  
+**測試環境：** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**作者：** Aspose
 
 ## 相關教學
 

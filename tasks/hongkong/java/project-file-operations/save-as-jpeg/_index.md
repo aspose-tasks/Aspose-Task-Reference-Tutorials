@@ -129,9 +129,9 @@ A: 可考慮降低 JPEG 品質或透過額外的 `ImageSaveOptions` 設定縮放
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**最後更新：** 2026-05-26  
+**測試環境：** Aspose.Tasks for Java 24.11  
+**作者：** Aspose  
 
 ## 相關教學
 

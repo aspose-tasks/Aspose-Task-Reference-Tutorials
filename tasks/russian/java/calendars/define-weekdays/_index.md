@@ -198,9 +198,9 @@ prj.save(dataDir + "project.xml", SaveFileFormat.Xml);
 
 ---
 
-**Last Updated:** 2026-12-14  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**Последнее обновление:** 2026-12-14  
+**Тестировано с:** Aspose.Tasks for Java 24.11  
+**Автор:** Aspose
 
 ## Связанные руководства
 

@@ -155,9 +155,9 @@ A: 您可從 [here](https://purchase.aspose.com/buy) 購買授權。
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**最後更新：** 2026-07-19  
+**測試環境：** Aspose.Tasks 24.11 for .NET  
+**作者：** Aspose
 
 ## 相關教學
 

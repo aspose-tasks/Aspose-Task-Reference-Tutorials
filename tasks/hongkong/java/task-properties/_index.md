@@ -283,9 +283,9 @@ A: 任何 2022 年之後發布的 Aspose.Tasks 版本皆完整支援 Java 11 �
 
 ---
 
-**Last updated:** 2026-10-15  
-**Tested with:** Aspose.Tasks 24.11 for Java  
-**Author:** Aspose
+**最後更新：** 2026-10-15  
+**測試環境：** Aspose.Tasks 24.11 for Java  
+**作者：** Aspose
 
 ## 相關教學
 

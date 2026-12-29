@@ -146,9 +146,9 @@ V: Természetesen. Ugyanaz az API működik mind *.mpp*, mind *.xml* formátumok
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-14  
+**Tesztelve:** Aspose.Tasks for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

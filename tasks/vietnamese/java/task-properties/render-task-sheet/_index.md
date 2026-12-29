@@ -105,6 +105,6 @@ Bằng cách làm theo các bước này, bạn đã học cách **lưu dự án
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-26  
+**Kiểm tra với:** Aspose.Tasks for Java 24.11  
+**Tác giả:** Aspose  

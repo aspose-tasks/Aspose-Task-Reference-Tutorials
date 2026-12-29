@@ -212,9 +212,9 @@ Aspose.Tasks for Java 튜토리얼을 마스터하면 MS Project 개발에서 �
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Tasks for Java (latest 2026 release)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-06-10  
+**테스트 환경:** Aspose.Tasks for Java (latest 2026 release)  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

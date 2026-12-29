@@ -143,6 +143,6 @@ A5: Вы можете обратиться к подробной [докумен
 
 ---
 
-**Last Updated:** 2026-04-01  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-04-01  
+**Тестировано с:** Aspose.Tasks 24.11 for .NET  
+**Автор:** Aspose  

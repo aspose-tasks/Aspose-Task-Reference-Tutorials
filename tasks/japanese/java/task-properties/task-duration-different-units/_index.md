@@ -134,6 +134,6 @@ A: Yes, you can explore a [free trial](https://releases.aspose.com/) to evaluate
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**最終更新日:** 2026-02-28  
+**テスト環境:** Aspose.Tasks for Java 24.12  
+**作者:** Aspose  

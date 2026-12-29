@@ -160,6 +160,6 @@ A10: A könyvtár UTC‑ben tárolja a dátumokat; szükség esetén a szabvány
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-08  
+**Tesztelve:** Aspose.Tasks 24.11 for .NET  
+**Szerző:** Aspose  

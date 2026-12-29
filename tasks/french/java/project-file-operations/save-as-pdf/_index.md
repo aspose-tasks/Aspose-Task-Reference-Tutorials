@@ -118,6 +118,6 @@ En suivant ce guide, vous savez maintenant **comment enregistrer un projet au fo
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-27  
+**Testé avec :** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Auteur :** Aspose  

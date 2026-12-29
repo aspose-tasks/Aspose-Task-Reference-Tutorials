@@ -170,9 +170,9 @@ for (CalendarException calExc1 : cal.getExceptions()) {
 
 ---
 
-**Last Updated:** 2026-11-06  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-11-06  
+**테스트 환경:** Aspose.Tasks for Java 24.11  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

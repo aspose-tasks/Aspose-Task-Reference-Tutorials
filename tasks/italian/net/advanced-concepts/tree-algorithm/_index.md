@@ -157,6 +157,6 @@ A9: Aggiungi ogni risorsa con `project.ResourceAssignments.Add(task, resource)`;
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-19  
+**Testato con:** Aspose.Tasks 24.11 for .NET  
+**Autore:** Aspose  

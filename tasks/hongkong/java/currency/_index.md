@@ -147,9 +147,9 @@ A: 對於非常大的 .mpp 檔案，建議批次更新，並在所有變更完�
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**最後更新：** 2026-09-09  
+**測試環境：** Aspose.Tasks for Java 24.12  
+**作者：** Aspose
 
 ## 相關教學
 

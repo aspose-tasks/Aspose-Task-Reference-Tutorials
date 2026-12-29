@@ -134,6 +134,6 @@ Nyní jste se naučili **jak číst soubory primavera xml** a načíst podrobné
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-24  
+**Testováno s:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose  

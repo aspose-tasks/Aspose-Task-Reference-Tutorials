@@ -171,9 +171,9 @@ A: 커뮤니티 지원을 위해 [Aspose.Tasks community forum](https://forum.as
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-10  
+**테스트 환경:** Aspose.Tasks for Java 24.12  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

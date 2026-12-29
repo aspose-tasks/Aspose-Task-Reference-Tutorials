@@ -176,9 +176,9 @@ A: Możesz odwiedzić [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Tasks 24.10 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-07-24  
+**Testowano z:** Aspose.Tasks 24.10 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);

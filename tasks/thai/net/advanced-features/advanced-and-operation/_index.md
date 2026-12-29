@@ -144,6 +144,6 @@ A: ได้—แทนที่ `Task` ด้วย `Resource` และใช
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-16  
+**ทดสอบด้วย:** Aspose.Tasks for .NET (latest)  
+**ผู้เขียน:** Aspose  

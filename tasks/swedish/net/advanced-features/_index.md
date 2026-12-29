@@ -152,6 +152,6 @@ A: Se handledningarna “Arbeta med tillgänglighetsperioder” och “Samling a
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-03-16  
+**Testad med:** Aspose.Tasks 24.11 for .NET  
+**Författare:** Aspose

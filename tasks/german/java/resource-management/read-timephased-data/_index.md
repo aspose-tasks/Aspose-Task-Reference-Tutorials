@@ -155,9 +155,9 @@ In diesem Tutorial haben wir gelernt, wie man **get resource by id** verwendet u
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Tasks 24.11 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-15  
+**Getestet mit:** Aspose.Tasks 24.11 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

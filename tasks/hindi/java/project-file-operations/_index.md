@@ -186,9 +186,9 @@ Aspose.Tasks का उपयोग करके Java में MPP प्रो
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-05-31  
+**परीक्षित संस्करण:** Aspose.Tasks for Java 24.11  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल्स
 

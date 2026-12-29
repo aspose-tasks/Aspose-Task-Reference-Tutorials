@@ -152,9 +152,9 @@ A: आप समुदाय और सपोर्ट टीम से सह�
 
 ---
 
-**Last Updated:** 2026-06-15  
-**Tested With:** Aspose.Tasks 24.11 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-15  
+**परीक्षित संस्करण:** Aspose.Tasks 24.11 for Java  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

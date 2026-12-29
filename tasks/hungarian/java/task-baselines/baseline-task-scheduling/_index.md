@@ -148,9 +148,9 @@ A: Teljesen lehetséges. Szerezze be az egyes alapvonalakat a `task.getBaselines
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-08-29  
+**Tesztelve:** Aspose.Tasks for Java 24.12  
+**Szerző:** Aspose  
 
 ```java
 System.out.println("Baseline Finish: " + baseline.getFinish());

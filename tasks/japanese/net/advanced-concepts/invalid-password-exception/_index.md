@@ -126,6 +126,6 @@ A: はい、同じ `try/catch` パターンがすべてのサポート対象 .NE
 
 ---  
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-03-08  
+**テスト環境:** Aspose.Tasks 24.11 for .NET  
+**作者:** Aspose  

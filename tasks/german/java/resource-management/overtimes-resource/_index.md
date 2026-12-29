@@ -164,9 +164,9 @@ A: Alle aktuellen Releases (2022‑2025) unterstützen die in diesem Tutorial ve
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-08-24  
+**Getestet mit:** Aspose.Tasks for Java 24.10  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

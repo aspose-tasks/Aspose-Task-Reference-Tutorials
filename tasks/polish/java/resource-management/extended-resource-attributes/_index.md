@@ -195,9 +195,9 @@ A: Wywołaj `resource.getExtendedAttributes()` i iteruj po kolekcji; pobierz prz
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-10  
+**Testowano z:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

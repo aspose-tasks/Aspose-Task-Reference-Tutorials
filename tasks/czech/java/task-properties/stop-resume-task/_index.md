@@ -125,6 +125,6 @@ V tomto průvodci jsme pokryli **jak obnovit úkol** a **jak zastavit úkol** po
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-02-26  
+**Testováno s:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose  

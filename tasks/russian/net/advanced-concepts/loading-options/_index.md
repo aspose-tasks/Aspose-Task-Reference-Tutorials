@@ -177,6 +177,6 @@ A: Aspose.Tasks регулярно получает обновления, кот
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-08  
+**Тестировано с:** Aspose.Tasks 24.11 for .NET  
+**Автор:** Aspose  

@@ -189,9 +189,9 @@ Monitorare gli straordinari, i costi residui e il lavoro è un pilastro del **mo
 
 ---
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-14  
+**Testato con:** Aspose.Tasks for Java 24.12  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

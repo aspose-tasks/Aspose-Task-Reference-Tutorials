@@ -155,9 +155,9 @@ Door deze stappen te volgen weet je nu **how to stop resource assignment java**,
 
 ---
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-14  
+**Getest met:** Aspose.Tasks for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

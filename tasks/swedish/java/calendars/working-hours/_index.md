@@ -204,9 +204,9 @@ I den här guiden demonstrerade vi hur man **add holidays calendar**, **determin
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-24  
+**Testad med:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

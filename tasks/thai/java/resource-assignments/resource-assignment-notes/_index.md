@@ -180,9 +180,9 @@ A: Yes, iterate over `prj.getResourceAssignments()` and set `Asn.NOTES_TEXT` for
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-19  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

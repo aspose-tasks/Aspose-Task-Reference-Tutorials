@@ -170,6 +170,6 @@ A5: Ja, Aspose.Tasks bietet nahtlose Integrationsmöglichkeiten und erleichtert 
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-08  
+**Getestet mit:** Aspose.Tasks 24.11 for .NET  
+**Autor:** Aspose  

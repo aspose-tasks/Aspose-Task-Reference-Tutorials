@@ -168,9 +168,9 @@ A: คุณสามารถขอรับใบอนุญาตชั่�
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-10  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.11  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

@@ -137,6 +137,6 @@ Le deuxième paramètre du constructeur `AssignmentViewColumn` contrôle la larg
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-19  
+**Testé avec :** Aspose.Tasks 24.12 for .NET  
+**Auteur :** Aspose  

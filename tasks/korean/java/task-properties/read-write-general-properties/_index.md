@@ -139,6 +139,6 @@ A: Explore the documentation's examples section [here](https://reference.aspose.
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-26  
+**테스트 환경:** Aspose.Tasks for Java 24.12  
+**작성자:** Aspose  

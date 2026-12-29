@@ -146,9 +146,9 @@ A: Otevřete soubor s příslušným heslem pomocí `new Project(filePath, new L
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-20  
+**Testováno s:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -125,8 +125,8 @@ Yukarıdaki adımları izleyerek artık **bir Project dosyasından görüntü d�
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-21  
+**Test Edilen Versiyon:** Aspose.Tasks 24.12 for .NET  
+**Yazar:** Aspose  
 
 ---

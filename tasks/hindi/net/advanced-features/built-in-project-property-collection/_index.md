@@ -124,6 +124,6 @@ A6: निर्मित प्रॉपर्टीज़ प्रोजे�
 
 A7: इच्छित फ़ॉर्मेट निर्दिष्ट करके `project.Save("UpdatedProject.mpp")` कॉल करें; लाइब्रेरी सभी बदलावों को फ़ाइल में वापस लिख देगी।
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-21  
+**परीक्षित संस्करण:** Aspose.Tasks 24.12 for .NET  
+**लेखक:** Aspose  

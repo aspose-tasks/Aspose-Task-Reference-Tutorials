@@ -108,5 +108,5 @@ A9: लौटाए गए `Date` ऑब्जेक्ट पर `java.time.for
 ---
 
 **अंतिम अपडेट:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**परीक्षित संस्करण:** Aspose.Tasks for Java 24.12  
+**लेखक:** Aspose  

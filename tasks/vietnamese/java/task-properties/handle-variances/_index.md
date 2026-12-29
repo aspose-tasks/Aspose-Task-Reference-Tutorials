@@ -115,6 +115,6 @@ Có, tải phiên bản mới nhất của Aspose.Tasks cho Java **[tại đây]
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Tasks latest Java release  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-02-20  
+**Kiểm tra với:** Aspose.Tasks latest Java release  
+**Tác giả:** Aspose

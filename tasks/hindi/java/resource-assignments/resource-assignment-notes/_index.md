@@ -180,9 +180,9 @@ System.out.println("Process completed Successfully");
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-07-19  
+**परीक्षित संस्करण:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

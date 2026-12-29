@@ -127,9 +127,9 @@ Dengan mengikuti langkah-langkah ini Anda kini mengetahui **cara mengatur hyperl
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-05  
+**Diuji Dengan:** Aspose.Tasks for Java 24.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

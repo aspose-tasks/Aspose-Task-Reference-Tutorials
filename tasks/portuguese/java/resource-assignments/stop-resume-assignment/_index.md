@@ -156,9 +156,9 @@ Seguindo estas etapas, você agora sabe **como interromper a atribuição de rec
 
 ---
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-07-14  
+**Testado com:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

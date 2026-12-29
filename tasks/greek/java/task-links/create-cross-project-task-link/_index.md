@@ -189,9 +189,9 @@ A: Η βιβλιοθήκη μπορεί να διαχειριστεί **10.000+ 
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-07-05  
+**Δοκιμή με:** Aspose.Tasks for Java 24.12  
+**Συγγραφέας:** Aspose
 
 ```java
 import com.aspose.tasks.NullableBool;

@@ -135,6 +135,6 @@ Teraz nauczyłeś się **jak odczytać pliki primavera xml** i pobrać szczegó�
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-24  
+**Testowano z:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose  

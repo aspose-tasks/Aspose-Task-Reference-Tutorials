@@ -112,6 +112,6 @@ Bây giờ bạn đã biết cách **xuất MPP sang SVG** trong Java và hiệu
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-27  
+**Kiểm tra với:** Aspose.Tasks for Java 24.10  
+**Tác giả:** Aspose  

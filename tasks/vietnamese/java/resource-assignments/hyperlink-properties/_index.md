@@ -127,9 +127,9 @@ Bằng cách thực hiện các bước này, bạn đã biết **cách đặt s
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-05  
+**Kiểm tra với:** Aspose.Tasks for Java 24.12  
+**Tác giả:** Aspose
 
 ## Hướng Dẫn Liên Quan
 

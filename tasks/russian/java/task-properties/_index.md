@@ -287,9 +287,9 @@ A: Любая версия Aspose.Tasks, выпущенная после 2022 г
 
 ---
 
-**Last updated:** 2026-10-15  
-**Tested with:** Aspose.Tasks 24.11 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-15  
+**Тестировано с:** Aspose.Tasks 24.11 for Java  
+**Автор:** Aspose
 
 ## Связанные учебники
 

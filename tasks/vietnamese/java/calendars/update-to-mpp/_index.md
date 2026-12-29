@@ -221,9 +221,9 @@ System.out.println("Process completed Successfully");
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-08-13  
+**Kiểm tra với:** Aspose.Tasks for Java 24.12  
+**Tác giả:** Aspose  
 
 ## Các hướng dẫn liên quan
 

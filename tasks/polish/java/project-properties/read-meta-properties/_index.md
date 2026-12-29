@@ -122,6 +122,6 @@ A: Odwiedź [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15), aby uzysk
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks for Java (latest release)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-24  
+**Testowano z:** Aspose.Tasks for Java (latest release)  
+**Autor:** Aspose  

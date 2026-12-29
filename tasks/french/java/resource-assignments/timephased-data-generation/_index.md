@@ -217,9 +217,9 @@ R : Oui, vous pouvez visiter le [Aspose.Tasks forum](https://forum.aspose.com/
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Tasks for Java (latest release)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-06-10  
+**Testé avec :** Aspose.Tasks for Java (latest release)  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

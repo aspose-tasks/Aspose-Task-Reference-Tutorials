@@ -175,9 +175,9 @@ Aspose.Tasks ile Java'da boş MS Project dosyalarını bir akışa nasıl oluşt
 **Q: Akış dışa aktarımı için özel bir lisansa ihtiyacım var mı?**  
 **A:** Standart bir Aspose.Tasks lisansı, akış işlemleri dahil tüm dışa aktarma işlevlerini kapsar.
 
-**Last Updated:** 2026-10-05  
-**Tested With:** Aspose.Tasks for Java latest release  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-10-05  
+**Test Edilen Versiyon:** Aspose.Tasks for Java latest release  
+**Yazar:** Aspose  
 
 ```java
 import com.aspose.tasks.*;

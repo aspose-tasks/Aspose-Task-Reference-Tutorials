@@ -117,6 +117,6 @@ A: 지원 및 도움을 위해 공식 [Aspose.Tasks 포럼](https://forum.aspo
 
 ---
 
-**Last Updated:** 2026-03-27  
+**마지막 업데이트:** 2026-03-27  
 **테스트 대상:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **작성자:** Aspose  

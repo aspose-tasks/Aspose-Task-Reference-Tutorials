@@ -127,6 +127,6 @@ A5: Ya, lisensi sementara tersedia [here](https://purchase.aspose.com/temporary-
 
 ---
 
-**Last Updated:** 2026-04-06  
+**Terakhir Diperbarui:** 2026-04-06  
 **Diuji Dengan:** Aspose.Tasks untuk .NET (rilisan stabil terbaru)  
 **Penulis:** Aspose  

@@ -158,9 +158,9 @@ A: Yes, you can avail of a free trial of Aspose.Tasks from [here](https://releas
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Tasks 24.12 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-20  
+**Getest met:** Aspose.Tasks 24.12 for Java  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

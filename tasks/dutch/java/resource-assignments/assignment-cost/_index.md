@@ -171,9 +171,9 @@ A: Absoluut. Gebruik `ra.set(Asn.COST, new BigDecimal("1500"))` en roep daarna `
 ### Q: Handelt Aspose.Tasks automatisch valuta‑conversie af?
 A: De bibliotheek slaat ruwe numerieke waarden op; je moet eventuele benodigde conversielogica zelf toepassen vóór weergave.
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-25  
+**Getest met:** Aspose.Tasks for Java 24.11  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

@@ -167,6 +167,6 @@ Ovládnutím **jak nastavit popisek** v Aspose.Tasks získáte detailní kontrol
 
 ---
 
-**Last Updated:** 2026-03-08  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-08  
+**Testováno s:** Aspose.Tasks 24.11 for .NET  
+**Autor:** Aspose  

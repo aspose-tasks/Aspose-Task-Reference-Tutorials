@@ -164,6 +164,6 @@ Nejprve **nastavením standardního kalendáře** a následným přidáním vlas
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-09  
+**Testováno s:** Aspose.Tasks 24.12 for .NET  
+**Autor:** Aspose  

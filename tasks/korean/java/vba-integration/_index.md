@@ -82,6 +82,6 @@ Aspose.Tasks for Java를 사용해 프로젝트 관리를 강화하고, 원활�
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-03  
+**테스트 환경:** Aspose.Tasks for Java 24.12  
+**작성자:** Aspose

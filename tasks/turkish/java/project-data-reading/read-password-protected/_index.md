@@ -98,6 +98,6 @@ A: Belirli işlevler veya değerlendirme süresi boyunca geçici bir lisans gere
 
 ---
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Son Güncelleme:** 2026-02-18  
+**Test Edilen Versiyon:** Aspose.Tasks for Java 24.12  
+**Yazar:** Aspose

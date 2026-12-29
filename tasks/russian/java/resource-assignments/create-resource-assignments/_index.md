@@ -144,9 +144,9 @@ A: Вы можете посетить [форум Aspose.Tasks](https://forum.as
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Последнее обновление:** 2026-05-20  
+**Тестировано с:** Aspose.Tasks for Java 24.12  
+**Автор:** Aspose  
 
 ```java
 ResourceAssignment assn = project.getResourceAssignments().add(task, rsc);

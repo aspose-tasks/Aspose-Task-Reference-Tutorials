@@ -113,6 +113,6 @@ for (ProjectInfo p : reader.getProjectList()) {
 **Q:** What support options are available for Aspose.Tasks for Java?  
 **A:** หากคุณพบปัญหาหรือมีคำถาม สามารถขอความช่วยเหลือจากฟอรั่มชุมชน Aspose.Tasks [here](https://forum.aspose.com/c/tasks/15)
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-18  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
+**ผู้เขียน:** Aspose  

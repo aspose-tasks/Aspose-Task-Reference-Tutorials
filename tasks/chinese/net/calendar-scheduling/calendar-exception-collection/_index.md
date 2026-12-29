@@ -163,6 +163,6 @@ foreach (var calendarException in exceptions)
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**最后更新：** 2026-04-09  
+**测试环境：** Aspose.Tasks 24.12 for .NET  
+**作者：** Aspose  

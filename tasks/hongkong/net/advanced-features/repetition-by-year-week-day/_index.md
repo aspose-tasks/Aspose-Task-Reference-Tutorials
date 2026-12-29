@@ -141,6 +141,6 @@ A: 使用 `new Project("Existing.mpp")` 載入現有專案，將 `RecurringTaskP
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-04-03  
+**測試環境：** Aspose.Tasks 24.12 for .NET  
+**作者：** Aspose  

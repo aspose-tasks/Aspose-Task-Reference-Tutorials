@@ -153,9 +153,9 @@ In questo tutorial abbiamo coperto come **load MPP file Java** progetti, leggere
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-05-31  
+**Testato con:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

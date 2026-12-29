@@ -124,6 +124,6 @@ A5：您可以於 [Aspose.Tasks for .NET](https://reference.aspose.com/tasks/net
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Tasks for .NET (latest release)  
-**Author:** Aspose  
+**最後更新：** 2026-03-24  
+**測試環境：** Aspose.Tasks for .NET (latest release)  
+**作者：** Aspose  

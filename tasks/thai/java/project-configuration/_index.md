@@ -175,9 +175,9 @@ A: ลิขสิทธิ์มาตรฐานของ Aspose.Tasks คร
 
 ---
 
-**Last Updated:** 2026-10-05  
-**Tested With:** Aspose.Tasks for Java latest release  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-10-05  
+**ทดสอบด้วย:** Aspose.Tasks for Java latest release  
+**ผู้เขียน:** Aspose  
 
 ```java
 import com.aspose.tasks.*;

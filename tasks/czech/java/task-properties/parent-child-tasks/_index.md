@@ -153,6 +153,6 @@ A: Všechny recentní verze (2022‑2026) podporují ukládání jako MPP; zkont
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-02-23  
+**Testováno s:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose  

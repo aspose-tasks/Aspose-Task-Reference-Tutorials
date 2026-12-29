@@ -136,6 +136,6 @@ In this tutorial, we have learned how to retrieve **ms project outline codes** u
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-27  
+**Testad med:** Aspose.Tasks for Java (latest)  
+**Författare:** Aspose  

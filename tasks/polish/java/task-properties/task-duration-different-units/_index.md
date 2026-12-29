@@ -136,6 +136,6 @@ A: Tak, możesz wypróbować [bezpłatną wersję próbną](https://releases.asp
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-02-28  
+**Testowano z:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose  

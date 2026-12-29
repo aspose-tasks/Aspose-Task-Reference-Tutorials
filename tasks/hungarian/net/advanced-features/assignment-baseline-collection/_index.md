@@ -148,6 +148,6 @@ A10: Igen, programozottan összehasonlíthatja az alapvonal dátumokat a tényle
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-19  
+**Tesztelve:** Aspose.Tasks for .NET (latest)  
+**Szerző:** Aspose  

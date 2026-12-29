@@ -195,9 +195,9 @@ A: 能，您可以使用 `RecurringTask` 类创建和编辑循环任务。
 
 ---
 
-**Last Updated:** 2026-12-14  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**最后更新：** 2026-12-14  
+**测试环境：** Aspose.Tasks for Java 24.11  
+**作者：** Aspose
 
 ## 相关教程
 

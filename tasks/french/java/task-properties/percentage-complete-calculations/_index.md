@@ -122,6 +122,6 @@ A : You could parse the .mpp binary yourself, but Aspose.Tasks provides a reliab
 **Q : Does Aspose.Tasks support reading Project Online files?**  
 A : Yes, you can load files exported from Project Online as long as they are saved in the .mpp format.
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-02-23  
+**Testé avec :** Aspose.Tasks for Java 24.11 (latest)  
+**Auteur :** Aspose  

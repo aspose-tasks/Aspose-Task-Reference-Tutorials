@@ -109,6 +109,6 @@ catch (TasksException ex)
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Tasks for .NET (latest version)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-04-09  
+**ทดสอบด้วย:** Aspose.Tasks for .NET (latest version)  
+**ผู้เขียน:** Aspose  

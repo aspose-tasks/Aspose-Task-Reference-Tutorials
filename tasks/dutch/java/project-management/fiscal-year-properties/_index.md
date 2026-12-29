@@ -123,6 +123,6 @@ Het beheren van fiscale jaar‑eigenschappen in Aspose.Tasks for Java is eenvoud
 
 ---
 
-**Last Updated:** 2026-04-01  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-01  
+**Getest met:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose  

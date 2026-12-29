@@ -170,9 +170,9 @@ Aspose.Tasks for Java에서 추정 작업 및 마일스톤 작업을 다루는 �
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-10  
+**테스트 환경:** Aspose.Tasks for Java 24.11  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

@@ -176,9 +176,9 @@ public IActionResult ExportResources()
 
 ---
 
-**Last Updated:** 2026-07-24  
-**Tested With:** Aspose.Tasks 24.10 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-07-24  
+**Тестировано с:** Aspose.Tasks 24.10 for .NET  
+**Автор:** Aspose  
 
 ```csharp
 project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);

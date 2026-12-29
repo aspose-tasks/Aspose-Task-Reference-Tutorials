@@ -149,6 +149,6 @@ A: Je kunt Aspose.Tasks for Java kopen [hier](https://purchase.aspose.com/buy).
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-02-28  
+**Getest met:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose  

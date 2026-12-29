@@ -115,6 +115,6 @@ Ahora ha aprendido **cómo crear proyecto aspose.tasks**, establecer fechas de i
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Última actualización:** 2026-03-29  
+**Probado con:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  

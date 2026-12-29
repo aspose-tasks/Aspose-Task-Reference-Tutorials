@@ -114,6 +114,6 @@ A: 当然——诸如 `NEW_TASK_DURATION`、`NEW_TASK_COST` 和 `NEW_TASK_PRIORI
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-03-29  
+**测试环境：** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  

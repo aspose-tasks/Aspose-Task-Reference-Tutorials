@@ -162,9 +162,9 @@ A: Den är fullt plattformsoberoende och fungerar på Windows, macOS och Linux m
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-05-26  
+**Testad med:** Aspose.Tasks for Java 24.12 (latest)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

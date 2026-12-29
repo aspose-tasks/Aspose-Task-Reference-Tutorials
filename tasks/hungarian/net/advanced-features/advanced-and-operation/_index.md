@@ -146,6 +146,6 @@ A fenti lépések követésével most már tudja, **hogyan kombinálhat több fe
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-16  
+**Tesztelve:** Aspose.Tasks for .NET (latest)  
+**Szerző:** Aspose  

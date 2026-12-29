@@ -105,6 +105,6 @@ A: 예. 필요에 따라 원하는 만큼 `Calendar` 객체를 생성하고 각 
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-28  
+**테스트 환경:** Aspose.Tasks for Java 24.12  
+**작성자:** Aspose  

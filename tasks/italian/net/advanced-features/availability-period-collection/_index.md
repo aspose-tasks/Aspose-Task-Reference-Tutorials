@@ -165,6 +165,6 @@ In questa guida abbiamo coperto tutto ciò che serve per gestire la **disponibil
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Tasks for .NET (latest release)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-21  
+**Testato con:** Aspose.Tasks for .NET (latest release)  
+**Autore:** Aspose  

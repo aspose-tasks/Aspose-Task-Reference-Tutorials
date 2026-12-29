@@ -127,6 +127,6 @@ A: Látogasd meg a támogatási fórumot **[here](https://forum.aspose.com/c/tas
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-20  
+**Tesztelve:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose  

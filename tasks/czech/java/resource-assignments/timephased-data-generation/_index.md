@@ -215,9 +215,9 @@ A: Ano, můžete navštívit [Aspose.Tasks fórum](https://forum.aspose.com/c/ta
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Tasks pro Java (nejnovější verze)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-06-10  
+**Testováno s:** Aspose.Tasks pro Java (nejnovější verze)  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

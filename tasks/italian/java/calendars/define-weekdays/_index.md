@@ -197,9 +197,9 @@ Ora sai **come impostare il calendario** in MS Project, definire i giorni ferial
 
 ---
 
-**Last Updated:** 2026-12-14  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-14  
+**Testato con:** Aspose.Tasks for Java 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

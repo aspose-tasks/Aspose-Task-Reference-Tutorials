@@ -153,7 +153,7 @@ A: Tak – w pełni funkcjonalną wersję próbną można pobrać ze [strony Asp
 **Q: Jak mogę uzyskać tymczasową licencję na Aspose.Tasks?**  
 A: Tymczasowe licencje są dostępne na [stronie tymczasowych licencji Aspose](https://purchase.aspose.com/temporary-license/) w celu oceny.
 
-**Last Updated:** 2026-09-20  
+**Ostatnia aktualizacja:** 2026-09-20  
 **Testowano z:** Aspose.Tasks for Java 24.12 (najnowsza w momencie pisania)  
 **Autor:** Aspose
 

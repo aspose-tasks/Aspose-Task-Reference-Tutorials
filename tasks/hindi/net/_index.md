@@ -77,6 +77,6 @@ Aspose.Tasks for .NET का उपयोग करके अपने Microsoft
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Tasks for .NET (latest version)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-03-05  
+**परीक्षित संस्करण:** Aspose.Tasks for .NET (latest version)  
+**लेखक:** Aspose

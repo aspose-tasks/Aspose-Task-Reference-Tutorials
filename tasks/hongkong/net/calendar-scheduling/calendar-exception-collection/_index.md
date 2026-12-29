@@ -163,6 +163,6 @@ A: 可以，您可以在例外內為個別日期指定自訂工作時間，以�
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-04-09  
+**測試環境：** Aspose.Tasks 24.12 for .NET  
+**作者：** Aspose  

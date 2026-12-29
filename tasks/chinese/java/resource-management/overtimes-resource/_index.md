@@ -158,9 +158,9 @@ A: 所有近期版本（2022‑2025）均支持本教程中使用的加班字段
 
 ---
 
-**Last Updated:** 2026-08-24  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose
+**最后更新：** 2026-08-24  
+**测试环境：** Aspose.Tasks for Java 24.10  
+**作者：** Aspose
 
 ## 相关教程
 

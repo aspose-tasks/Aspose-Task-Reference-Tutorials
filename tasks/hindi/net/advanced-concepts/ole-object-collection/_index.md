@@ -123,6 +123,6 @@ A: You can seek support and ask questions on the Aspose.Tasks forum [here](https
 
 ---
 
-**Last Updated:** 2026-03-14  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-14  
+**परीक्षित संस्करण:** Aspose.Tasks 24.11 for .NET  
+**लेखक:** Aspose  

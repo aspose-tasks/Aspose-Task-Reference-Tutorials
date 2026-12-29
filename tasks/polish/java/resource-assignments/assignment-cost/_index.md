@@ -171,9 +171,9 @@ A: Oczywiście. Użyj `ra.set(Asn.COST, new BigDecimal("1500"))` i następnie wy
 ### Q: Czy Aspose.Tasks automatycznie obsługuje konwersję walut?
 A: Biblioteka przechowuje surowe wartości liczbowe; wszelką wymaganą konwersję musisz zastosować samodzielnie przed prezentacją.
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-25  
+**Testowano z:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

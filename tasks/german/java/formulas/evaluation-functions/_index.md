@@ -152,9 +152,9 @@ Durch das Befolgen dieser Schritte haben Sie gelernt, wie man **create project o
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-10  
+**Getestet mit:** Aspose.Tasks for Java 24.10  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

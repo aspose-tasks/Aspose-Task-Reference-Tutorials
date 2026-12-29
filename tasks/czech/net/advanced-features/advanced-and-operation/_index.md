@@ -148,6 +148,6 @@ Po provedení výše uvedených kroků nyní víte **jak kombinovat více podmí
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-16  
+**Testováno s:** Aspose.Tasks for .NET (latest)  
+**Autor:** Aspose  

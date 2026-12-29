@@ -179,9 +179,9 @@ A: Ja, du kan hitta support och interagera med andra användare på Aspose.Tasks
 
 ---
 
-**Last Updated:** 2026-06-10  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-10  
+**Testad med:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

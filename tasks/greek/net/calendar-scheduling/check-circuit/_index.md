@@ -109,6 +109,6 @@ A: Μπορείτε να αγοράσετε την πλήρη έκδοση το�
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Tasks for .NET (latest version)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-04-09  
+**Δοκιμή με:** Aspose.Tasks for .NET (latest version)  
+**Συγγραφέας:** Aspose  

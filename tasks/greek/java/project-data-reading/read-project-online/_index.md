@@ -114,6 +114,6 @@ for (ProjectInfo p : reader.getProjectList()) {
 **Q:** What support options are available for Aspose.Tasks for Java?  
 **A:** If you encounter any issues or have queries, you can seek assistance from the Aspose.Tasks community forum [εδώ](https://forum.aspose.com/c/tasks/15).
 
-**Last Updated:** 2026-02-18  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-02-18  
+**Δοκιμή με:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
+**Συγγραφέας:** Aspose  

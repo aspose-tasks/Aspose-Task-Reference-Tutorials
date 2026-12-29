@@ -169,9 +169,9 @@ Quản lý các ngoại lệ lịch là điều thiết yếu để có được
 
 ---
 
-**Last Updated:** 2026-11-06  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-11-06  
+**Kiểm tra với:** Aspose.Tasks for Java 24.11  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

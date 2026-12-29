@@ -158,9 +158,9 @@ A: Yes, download a free trial from the [Aspose free trial page](https://releases
 
 ---
 
-**Last Updated:** 2026-09-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-20  
+**Kiểm tra với:** Aspose.Tasks for Java 24.12  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

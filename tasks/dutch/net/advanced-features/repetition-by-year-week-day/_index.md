@@ -143,6 +143,6 @@ Door **how to use Aspose.Tasks** voor het **Repetition by Year Week Day** scenar
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-03  
+**Getest met:** Aspose.Tasks 24.12 for .NET  
+**Auteur:** Aspose  

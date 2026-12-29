@@ -105,6 +105,6 @@ tsk.set(Tsk.CALENDAR, cal);
 
 ---
 
-**Last Updated:** 2026-02-28  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**آخر تحديث:** 2026-02-28  
+**تم الاختبار مع:** Aspose.Tasks for Java 24.12  
+**المؤلف:** Aspose  

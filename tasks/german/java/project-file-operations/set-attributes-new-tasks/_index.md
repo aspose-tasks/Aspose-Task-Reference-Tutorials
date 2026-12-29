@@ -117,6 +117,6 @@ Sie haben nun gelernt, **wie man Projekt aspose.tasks erstellt**, Standard‑Sta
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-29  
+**Getestet mit:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  

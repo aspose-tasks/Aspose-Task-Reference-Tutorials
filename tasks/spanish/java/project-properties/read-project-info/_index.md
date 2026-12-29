@@ -119,6 +119,6 @@ Al seguir esta guía ahora sabe **how to read project** información como el ori
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Última actualización:** 2026-04-24  
+**Probado con:** Aspose.Tasks for Java 24.10  
+**Autor:** Aspose  

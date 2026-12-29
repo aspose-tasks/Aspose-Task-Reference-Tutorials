@@ -169,9 +169,9 @@ A: 完全可以——只需将项目保存到 `MemoryStream` 并获取底层字�
 **Q: 流导出需要特殊许可证吗？**  
 A: 标准的 Aspose.Tasks 许可证涵盖所有导出功能，包括流操作。
 
-**Last Updated:** 2026-10-05  
-**Tested With:** Aspose.Tasks for Java latest release  
-**Author:** Aspose  
+**最后更新：** 2026-10-05  
+**测试环境：** Aspose.Tasks for Java latest release  
+**作者：** Aspose  
 
 ```java
 import com.aspose.tasks.*;

@@ -126,6 +126,6 @@ A5: Du kan utforska dokumentationen och community‑supportforum som finns på [
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.Tasks for .NET (latest release)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-24  
+**Testad med:** Aspose.Tasks for .NET (latest release)  
+**Författare:** Aspose  

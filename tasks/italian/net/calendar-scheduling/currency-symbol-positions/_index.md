@@ -155,9 +155,9 @@ Controllare il **currency symbol after amount** è una parte fondamentale della 
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-07-19  
+**Testato con:** Aspose.Tasks 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

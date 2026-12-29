@@ -162,9 +162,9 @@ A: Je plně multiplatformní a funguje na Windows, macOS i Linuxu s libovolným 
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-05-26  
+**Testováno s:** Aspose.Tasks for Java 24.12 (latest)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -182,9 +182,9 @@ A: Aspose.Tasks trasmette i dati in streaming e può elaborare file MPP di centi
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.Tasks 24.11 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-20  
+**Testato con:** Aspose.Tasks 24.11 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

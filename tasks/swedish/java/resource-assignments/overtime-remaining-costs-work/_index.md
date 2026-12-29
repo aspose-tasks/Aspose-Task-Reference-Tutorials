@@ -188,9 +188,9 @@ Att övervaka övertid, återstående kostnader och arbete är en grundpelare i 
 
 ---
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-07-14  
+**Testad med:** Aspose.Tasks for Java 24.12  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

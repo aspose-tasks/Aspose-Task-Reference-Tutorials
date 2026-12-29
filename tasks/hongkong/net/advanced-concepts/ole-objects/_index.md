@@ -198,6 +198,6 @@ A: 請參閱官方 Aspose.Tasks 文件與 `OleObject`、`VisualObjectsPlacements
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**最後更新：** 2026-03-16  
+**測試環境：** Aspose.Tasks 24.11 for .NET  
+**作者：** Aspose

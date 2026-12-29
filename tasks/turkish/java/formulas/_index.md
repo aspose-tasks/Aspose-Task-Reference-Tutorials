@@ -173,9 +173,9 @@ A: MS Project'e yeni işlev adları ekleyemesiniz de, mevcut işlevleri birleşt
 **Q: Büyük projeler (10k+ görev) için en iyi uygulama nedir?**  
 A: Görevleri toplu olarak işleyin, tek bir `FormulaEvaluator` örneğini yeniden kullanın ve bellek kullanımını düşük tutmak için döngüler içinde projeyi yeniden yüklemekten kaçının.
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-14  
+**Test Edilen Versiyon:** Aspose.Tasks for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

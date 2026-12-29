@@ -125,6 +125,6 @@ A: サポートフォーラムは **[here](https://forum.aspose.com/c/tasks/15)*
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最終更新日:** 2026-02-20  
+**テスト環境:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**作者:** Aspose  

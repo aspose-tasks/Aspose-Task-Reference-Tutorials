@@ -130,6 +130,6 @@ API bir `ArgumentOutOfRangeException` fırlatır. Sonucun pozitif kalmasını he
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-20  
+**Test Edilen Versiyon:** Aspose.Tasks for Java (latest)  
+**Yazar:** Aspose  

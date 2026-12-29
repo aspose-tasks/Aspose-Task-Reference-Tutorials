@@ -126,9 +126,9 @@ Most már tudja, **hogyan olvassuk a hozzárendeléseket** a megosztott erőforr
 
 ---
 
-**Last Updated:** 2026-06-20  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-20  
+**Tesztelve:** Aspose.Tasks for Java 24.12  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

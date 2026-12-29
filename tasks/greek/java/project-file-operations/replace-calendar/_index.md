@@ -137,6 +137,6 @@ A: Μπορείτε να επισκεφθείτε το φόρουμ Aspose.Tasks
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-27  
+**Δοκιμή με:** Aspose.Tasks for Java 24.10  
+**Συγγραφέας:** Aspose  

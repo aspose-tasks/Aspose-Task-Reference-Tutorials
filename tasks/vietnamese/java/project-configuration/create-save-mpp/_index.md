@@ -203,9 +203,9 @@ Bằng cách thực hiện các bước trên, bạn đã biết **cách xuất 
 
 ---
 
-**Last Updated:** 2026-10-26  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-26  
+**Kiểm tra với:** Aspose.Tasks for Java 24.12  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

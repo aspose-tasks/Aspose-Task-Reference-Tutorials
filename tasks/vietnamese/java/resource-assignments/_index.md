@@ -151,9 +151,9 @@ A: Aspose.Tasks có thể xử lý các dự án với **hơn 500 tài nguyên v
 **Q: Tôi có cần giấy phép riêng cho mỗi phiên bản Java không?**  
 A: Không – một giấy phép Aspose.Tasks duy nhất bao phủ tất cả các phiên bản Java được hỗ trợ (8, 11, 17).
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-05  
+**Kiểm tra với:** Aspose.Tasks for Java 24.12  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn phân công tài nguyên
 ### [Thành thạo việc thao tác MS Project với Aspose.Tasks cho Java](./add-extended-attributes/)

@@ -209,9 +209,9 @@ A: แน่นอน—Aspose.Tasks มีอ็อบเจกต์ `GanttCha
 **Q: จะหาเอกสาร API ล่าสุดได้จากที่ไหน?**  
 A: เอกสารอย่างเป็นทางการโฮสต์บนเว็บไซต์ของ Aspose ภายใต้ส่วน Aspose.Tasks for Java.
 
-**Last Updated:** 2026-12-14  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-12-14  
+**ทดสอบด้วย:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

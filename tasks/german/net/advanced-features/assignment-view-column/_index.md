@@ -137,6 +137,6 @@ Der zweite Parameter des `AssignmentViewColumn`‑Konstruktors steuert die Spalt
 
 ---
 
-**Last Updated:** 2026-03-19  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-19  
+**Getestet mit:** Aspose.Tasks 24.12 for .NET  
+**Autor:** Aspose  

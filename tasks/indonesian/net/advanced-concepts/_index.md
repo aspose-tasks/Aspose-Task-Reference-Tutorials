@@ -92,9 +92,9 @@ A: Proses ekspor dibatalkan dan pengecualian tersebut diteruskan ke kode pemangg
 
 ---
 
-**Last Updated:** 2026-03-05  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-03-05  
+**Diuji Dengan:** Aspose.Tasks 24.11 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Konsep Lanjutan
 ### [Menangani Penyimpanan Gambar di Aspose.Tasks](./image-saving/)

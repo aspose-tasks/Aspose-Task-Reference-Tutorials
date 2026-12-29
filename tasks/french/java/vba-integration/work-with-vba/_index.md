@@ -147,6 +147,6 @@ Oui, vous pouvez obtenir une licence temporaire [here](https://purchase.aspose.c
 
 ---
 
-**Last Updated:** 2026-03-14  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-14  
+**Testé avec :** Aspose.Tasks for Java 24.12  
+**Auteur :** Aspose  

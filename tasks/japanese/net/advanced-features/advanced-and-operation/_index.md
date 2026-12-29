@@ -153,6 +153,6 @@ A: Yes—replace `Task` with `Resource` and use the corresponding condition clas
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks for .NET (latest)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-16  
+**テスト環境:** Aspose.Tasks for .NET (latest)  
+**作者:** Aspose  

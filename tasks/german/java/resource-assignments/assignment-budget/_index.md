@@ -167,9 +167,9 @@ A: Ja – verwenden Sie `ra.set(Asn.BUDGET_COST, newValue)` und rufen Sie anschl
 ### Q: Unterstützt Aspose.Tasks Multi‑Währungs‑Budgets?
 A: Budgetwerte werden als numerische Beträge gespeichert; Sie können in Ihrem Code vor der Anzeige eine Währungsumrechnung vornehmen.
 
-**Last Updated:** 2026-07-14  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-07-14  
+**Getestet mit:** Aspose.Tasks for Java 24.12 (latest)  
+**Autor:** Aspose  
 
 ```xml
 <dependency>

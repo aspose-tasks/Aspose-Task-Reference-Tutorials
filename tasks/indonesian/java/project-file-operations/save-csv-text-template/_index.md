@@ -162,9 +162,9 @@ A: Ia sepenuhnya lintas‑platform dan bekerja di Windows, macOS, dan Linux deng
 
 ---
 
-**Last Updated:** 2026-05-26  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-05-26  
+**Diuji Dengan:** Aspose.Tasks for Java 24.12 (latest)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

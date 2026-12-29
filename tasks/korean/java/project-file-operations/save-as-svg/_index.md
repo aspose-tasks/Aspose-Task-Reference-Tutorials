@@ -112,6 +112,6 @@ A: 커뮤니티 포럼 **[here](https://forum.aspose.com/c/tasks/15)**에서 질
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-27  
+**테스트 환경:** Aspose.Tasks for Java 24.10  
+**작성자:** Aspose  

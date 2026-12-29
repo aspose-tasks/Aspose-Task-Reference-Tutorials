@@ -124,6 +124,6 @@ Door de **hoe pagina's te tellen** workflow onder de knie te krijgen, kun je pro
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks 24.12 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-24  
+**Getest met:** Aspose.Tasks 24.12 for Java  
+**Auteur:** Aspose  

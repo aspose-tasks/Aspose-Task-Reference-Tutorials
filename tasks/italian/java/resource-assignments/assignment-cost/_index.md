@@ -171,9 +171,9 @@ A: La libreria memorizza valori numerici grezzi; devi applicare tu stesso qualsi
 
 ---
 
-**Last Updated:** 2026-06-25  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-25  
+**Testato con:** Aspose.Tasks for Java 24.11  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

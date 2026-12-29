@@ -146,9 +146,9 @@ A: Wsparcie znajdziesz na [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/
 
 ---
 
-**Last updated:** 2026-09-14  
-**Tested with:** Aspose.Tasks for Java (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-14  
+**Testowano z:** Aspose.Tasks for Java (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

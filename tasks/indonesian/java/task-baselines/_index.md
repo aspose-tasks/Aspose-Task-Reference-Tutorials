@@ -175,9 +175,9 @@ Pelajari cara mengelola baseline tugas secara efisien di MS Project menggunakan 
 
 ---
 
-**Last updated:** 2026-08-29  
-**Tested with:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-29  
+**Diuji Dengan:** Aspose.Tasks for Java 24.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

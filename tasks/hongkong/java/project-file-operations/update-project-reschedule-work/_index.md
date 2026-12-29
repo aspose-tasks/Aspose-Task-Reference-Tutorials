@@ -118,6 +118,6 @@ A: 當然。使用 `SaveFileFormat.MPP` 可儲存為原生 Microsoft Project 格
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**最後更新：** 2026-03-29  
+**測試環境：** Aspose.Tasks for Java 24.11  
+**作者：** Aspose  

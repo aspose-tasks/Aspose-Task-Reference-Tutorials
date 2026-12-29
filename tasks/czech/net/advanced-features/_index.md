@@ -149,6 +149,6 @@ A: Podívejte se na tutoriály „Práce s obdobími dostupnosti“ a „Kolekce
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-03-16  
+**Testováno s:** Aspose.Tasks 24.11 for .NET  
+**Autor:** Aspose

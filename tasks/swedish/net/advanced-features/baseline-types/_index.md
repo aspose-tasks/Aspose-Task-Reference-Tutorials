@@ -99,6 +99,6 @@ A: Aspose.Tasks tillhandahåller omfattande dokumentation och supportforum för 
 **Q: Kan jag prova Aspose.Tasks innan jag köper?**  
 A: Ja, du kan utforska Aspose.Tasks genom en gratis provversion som finns på webbplatsen, så att du kan uppleva dess funktioner direkt.
 
-**Last Updated:** 2026-04-30  
-**Tested With:** Aspose.Tasks for .NET (latest stable release)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-30  
+**Testad med:** Aspose.Tasks for .NET (latest stable release)  
+**Författare:** Aspose  

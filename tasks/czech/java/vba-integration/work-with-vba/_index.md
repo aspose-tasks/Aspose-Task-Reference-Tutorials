@@ -146,6 +146,6 @@ Ano, dočasnou licenci můžete získat [zde](https://purchase.aspose.com/tempor
 
 ---
 
-**Last Updated:** 2026-03-14  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-14  
+**Testováno s:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose  

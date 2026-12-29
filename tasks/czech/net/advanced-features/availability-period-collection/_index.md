@@ -163,6 +163,6 @@ V tomto průvodci jsme pokryli vše, co potřebujete vědět pro správu **dostu
 
 ---
 
-**Last Updated:** 2026-03-21  
-**Tested With:** Aspose.Tasks for .NET (latest release)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-21  
+**Testováno s:** Aspose.Tasks for .NET (latest release)  
+**Autor:** Aspose  

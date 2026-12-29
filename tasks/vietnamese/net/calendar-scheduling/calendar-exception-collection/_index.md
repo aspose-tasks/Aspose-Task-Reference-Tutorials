@@ -164,6 +164,6 @@ Bằng cách **set standard calendar** trước và sau đó thêm các ngoại 
 
 ---
 
-**Last Updated:** 2026-04-09  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-09  
+**Kiểm tra với:** Aspose.Tasks 24.12 for .NET  
+**Tác giả:** Aspose  

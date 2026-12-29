@@ -173,9 +173,9 @@ I detta **custom field formula example** gick vi igenom hur man **save project f
 
 ---
 
-**Last Updated:** 2026-10-10  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-10  
+**Testad med:** Aspose.Tasks for Java 24.12  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

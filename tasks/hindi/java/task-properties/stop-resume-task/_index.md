@@ -126,6 +126,6 @@ A: तिथियों को बदलने के बाद, शेड्�
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-26  
+**परीक्षित संस्करण:** Aspose.Tasks for Java 24.11  
+**लेखक:** Aspose  

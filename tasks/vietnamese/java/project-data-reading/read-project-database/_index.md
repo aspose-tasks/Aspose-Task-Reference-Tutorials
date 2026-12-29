@@ -194,9 +194,9 @@ Bằng cách làm theo hướng dẫn từng bước này, bạn đã biết cá
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.Tasks for Java 24.5 (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-31  
+**Kiểm tra với:** Aspose.Tasks for Java 24.5 (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

@@ -148,6 +148,6 @@ weight: 21
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**آخر تحديث:** 2026-03-16  
+**تم الاختبار مع:** Aspose.Tasks 24.11 for .NET  
+**المؤلف:** Aspose

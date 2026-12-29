@@ -153,9 +153,9 @@ A: Tentu saja. Panggil `Project.setCurrencySymbol("$")` (atau simbol lain) dan s
 **Q: Apakah ada pertimbangan kinerja untuk pembaruan massal pada proyek besar?**  
 A: Untuk file .mpp yang sangat besar, pertimbangkan melakukan batch pembaruan dan memanggil `Project.save` hanya sekali setelah semua perubahan untuk meminimalkan beban I/O.
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-09  
+**Diuji Dengan:** Aspose.Tasks for Java 24.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -119,6 +119,6 @@ A: 물론입니다. `SaveFileFormat.MPP`를 사용하면 기본 Microsoft Projec
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-29  
+**테스트 환경:** Aspose.Tasks for Java 24.11  
+**작성자:** Aspose  

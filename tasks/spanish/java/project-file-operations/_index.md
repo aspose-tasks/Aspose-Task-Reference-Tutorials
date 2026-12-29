@@ -184,9 +184,9 @@ A: Sí – puede procesar proyectos con hasta 10 000 tareas y 5 000 recursos
 **Q: ¿Cómo reprogramo un proyecto después de cambiar asignaciones de recursos?**  
 A: Llama a `project.reschedule()` después de actualizar las asignaciones; el motor recalcula automáticamente las fechas de inicio/fin basándose en el calendario activo.
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Última actualización:** 2026-05-31  
+**Probado con:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

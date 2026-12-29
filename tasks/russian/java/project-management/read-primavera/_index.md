@@ -135,6 +135,6 @@ for (Task task : project.enumerateAllChildTasks()) {
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Последнее обновление:** 2026-04-24  
+**Тестировано с:** Aspose.Tasks for Java 24.11  
+**Автор:** Aspose  

@@ -123,6 +123,6 @@ A: Có, bạn có thể tải các tệp được xuất từ Project Online mi�
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.Tasks for Java 24.11 (latest)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-02-23  
+**Kiểm tra với:** Aspose.Tasks for Java 24.11 (latest)  
+**Tác giả:** Aspose  

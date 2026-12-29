@@ -155,9 +155,9 @@ project.Set(Prj.CurrencySymbolPosition, CurrencySymbolPositionType.Before);
 
 ---
 
-**Last Updated:** 2026-07-19  
-**Tested With:** Aspose.Tasks 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-07-19  
+**Δοκιμή με:** Aspose.Tasks 24.11 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά μαθήματα
 

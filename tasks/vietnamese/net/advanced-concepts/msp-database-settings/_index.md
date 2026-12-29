@@ -122,6 +122,6 @@ A: Tăng giá trị `ConnectTimeout` trong connection string và cân nhắc t�
 
 ---
 
-**Last Updated:** 2026-03-14  
-**Tested With:** Aspose.Tasks 24.12 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-14  
+**Kiểm tra với:** Aspose.Tasks 24.12 for .NET  
+**Tác giả:** Aspose  

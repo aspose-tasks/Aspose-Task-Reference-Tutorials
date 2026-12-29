@@ -185,9 +185,9 @@ A: Alle aktuellen Versionen (20.10 und später) unterstützen die vollständigen
 
 ---
 
-**Last Updated:** 2026-11-19  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-11-19  
+**Getestet mit:** Aspose.Tasks for Java 24.12  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

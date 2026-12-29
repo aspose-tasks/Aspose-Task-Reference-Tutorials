@@ -151,6 +151,6 @@ Podle těchto kroků **nyní víte, jak použít Aspose.Tasks k extrahování in
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-27  
+**Testováno s:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  

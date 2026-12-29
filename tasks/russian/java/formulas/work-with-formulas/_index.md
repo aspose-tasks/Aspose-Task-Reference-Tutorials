@@ -182,9 +182,9 @@ A: Временная лицензия доступна для краткоср�
 
 ---
 
-**Last Updated:** 2026-10-05  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-05  
+**Тестировано с:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

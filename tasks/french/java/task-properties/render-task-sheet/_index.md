@@ -107,6 +107,6 @@ En suivant ces étapes, vous avez appris comment **save project as PDF**, en par
 
 ---
 
-**Last Updated:** 2026-02-26  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-02-26  
+**Testé avec :** Aspose.Tasks for Java 24.11  
+**Auteur :** Aspose  

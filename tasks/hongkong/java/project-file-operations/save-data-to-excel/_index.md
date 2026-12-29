@@ -149,9 +149,9 @@ A: 可以，臨時授權可從 [here](https://purchase.aspose.com/temporary-lice
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**最後更新：** 2026-05-31  
+**測試環境：** Aspose.Tasks for Java 24.12 (latest at time of writing)  
+**作者：** Aspose
 
 ## 相關教學
 

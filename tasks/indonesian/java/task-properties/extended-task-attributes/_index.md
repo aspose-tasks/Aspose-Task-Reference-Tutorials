@@ -116,6 +116,6 @@ Anda dapat membeli versi lengkap [di sini](https://purchase.aspose.com/buy).
 
 ---
 
-**Last Updated:** 2026-01-28  
-**Tested With:** Aspose.Tasks Java API (latest stable release)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-01-28  
+**Diuji Dengan:** Aspose.Tasks Java API (latest stable release)  
+**Penulis:** Aspose  

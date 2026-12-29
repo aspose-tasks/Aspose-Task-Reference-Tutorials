@@ -166,9 +166,9 @@ A: [Aspose.Tasks purchase page](https://purchase.aspose.com/buy)에서 구매할
 
 ---
 
-**Last Updated:** 2026-10-20  
-**Tested With:** Aspose.Tasks for Java (latest)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-20  
+**테스트 환경:** Aspose.Tasks for Java (latest)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

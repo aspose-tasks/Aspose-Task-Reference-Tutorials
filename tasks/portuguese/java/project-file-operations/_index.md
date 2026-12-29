@@ -186,9 +186,9 @@ A: Chame `project.reschedule()` após atualizar as atribuições; o mecanismo re
 
 ---
 
-**Last Updated:** 2026-05-31  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose  
+**Última atualização:** 2026-05-31  
+**Testado com:** Aspose.Tasks for Java 24.11  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

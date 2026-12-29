@@ -127,6 +127,6 @@ A5: Có, giấy phép tạm thời có sẵn [here](https://purchase.aspose.com/
 
 ---
 
-**Last Updated:** 2026-04-06  
-**Tested With:** Đã kiểm tra với: Aspose.Tasks cho .NET (phiên bản ổn định mới nhất)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-06  
+**Kiểm tra với:** Đã kiểm tra với: Aspose.Tasks cho .NET (phiên bản ổn định mới nhất)  
+**Tác giả:** Aspose  

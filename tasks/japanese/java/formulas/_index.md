@@ -175,9 +175,9 @@ Aspose.Tasks for Java を使って MS Project の数式を書き読み取りを�
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.Tasks for Java 24.11  
-**Author:** Aspose
+**最終更新日:** 2026-09-14  
+**テスト環境:** Aspose.Tasks for Java 24.11  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

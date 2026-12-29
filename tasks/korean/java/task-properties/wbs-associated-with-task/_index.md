@@ -143,6 +143,6 @@ A: 영향을 주지 않습니다. 이 메서드는 WBS 문자열만 업데이트
 
 ---
 
-**Last Updated:** 2026-03-03  
-**Tested With:** Aspose.Tasks for Java 24.12 (latest)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-03  
+**테스트 환경:** Aspose.Tasks for Java 24.12 (latest)  
+**작성자:** Aspose  

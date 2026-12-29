@@ -126,9 +126,9 @@ A: 將 URL 集中於專案檔內，可建立可搜尋的「Java 專案超連結�
 
 ---
 
-**Last Updated:** 2026-06-05  
-**Tested With:** Aspose.Tasks for Java 24.12  
-**Author:** Aspose
+**最後更新：** 2026-06-05  
+**測試環境：** Aspose.Tasks for Java 24.12  
+**作者：** Aspose
 
 ## 相關教學
 

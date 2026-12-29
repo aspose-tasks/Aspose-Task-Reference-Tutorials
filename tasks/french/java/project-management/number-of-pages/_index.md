@@ -124,6 +124,6 @@ En maîtrisant le flux de travail **how to count pages**, vous pouvez détermine
 
 ---
 
-**Last Updated:** 2026-04-24  
-**Tested With:** Aspose.Tasks 24.12 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-04-24  
+**Testé avec :** Aspose.Tasks 24.12 for Java  
+**Auteur :** Aspose  

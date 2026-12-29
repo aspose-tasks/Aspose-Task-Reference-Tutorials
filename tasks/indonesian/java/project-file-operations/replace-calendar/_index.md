@@ -137,6 +137,6 @@ A: Anda dapat mengunjungi forum Aspose.Tasks [di sini](https://forum.aspose.com/
 
 ---
 
-**Last Updated:** 2026-03-27  
-**Tested With:** Aspose.Tasks for Java 24.10  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-27  
+**Diuji Dengan:** Aspose.Tasks for Java 24.10  
+**Penulis:** Aspose  
