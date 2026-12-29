@@ -7,10 +7,6 @@ weight: 11
 url: /ja/net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks で MS Project PDF 暗号化の詳細を構成する
 
 ## 導入
@@ -74,9 +70,3 @@ A: いいえ、PDF が暗号化されて保存されると、暗号化の詳細�
 A: Aspose.Tasks によって課される特定の制限はありませんが、セキュリティを強化するために強力なパスワードを使用することをお勧めします。
 ### Q: 暗号化された PDF をプログラムで復号化できますか?
 A: Aspose.Tasks は、暗号化された PDF を操作するための API を提供し、適切な資格情報を使用して復号化できるようにします。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

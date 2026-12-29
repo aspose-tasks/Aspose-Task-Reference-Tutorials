@@ -41,10 +41,6 @@ url: /sv/java/project-file-operations/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera MS Project-schema – Projektfiloperationer
 
 ## Introduktion
@@ -192,14 +188,8 @@ A: Anropa `project.reschedule()` efter att ha uppdaterat tilldelningarna; motorn
 **Testad med:** Aspose.Tasks for Java 24.11  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man exporterar MPP till Excel med Aspose.Tasks för Java](/tasks/java/project-file-operations/save-data-to-excel/)
 - [Hur man exporterar PDF i Aspose.Tasks – Spara som PDF](/tasks/java/project-file-operations/save-as-pdf/)
 - [Ställ in projektets startdatum i MS Project med Aspose.Tasks för Java](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

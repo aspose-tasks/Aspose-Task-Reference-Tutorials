@@ -67,10 +67,6 @@ url: /zh-hant/java/resource-assignments/resource-assignment-notes/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 中為資源指派新增備註
 
 ## 介紹
@@ -191,11 +187,3 @@ A: 可以，遍歷 `prj.getResourceAssignments()`，對每筆指派使用 `Asn.N
 - [Add resource to project with Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [How to Add Resource to Project and Handle Leveling Delay Properties in Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
 - [How to Stop Assignment and Resume Resource Assignments in Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

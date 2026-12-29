@@ -7,10 +7,6 @@ weight: 19
 url: /ko/net/project-management-integration/project-file-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 MS 프로젝트 파일 정보 검색
 
 ## 소개
@@ -64,9 +60,3 @@ Console.WriteLine("ProjectFileFormat: " + info.ProjectFileFormat);
  예, Aspose.Tasks의 무료 평가판에 액세스할 수 있습니다.[여기](https://releases.aspose.com/).
 ### Aspose.Tasks에 대한 지원은 어디서 받을 수 있나요?
  Aspose.Tasks에 대한 지원은 다음을 통해 받을 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15).## 완전한 소스 코드
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /nl/java/project-configuration/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genereer MPP‑bestanden met de Aspose.Tasks projectmanagement‑API
 
 ## Introductie
@@ -107,25 +103,25 @@ De API kan **hetzelfde project exporteren naar PDF, HTML, XML of een byte‑arra
 
 **GanttChartView** is de klasse die het uiterlijk van het Gantt‑diagram in een Aspose.Tasks‑project regelt. Leer hoe je Gantt‑diagramweergaven in Aspose.Tasks met Java kunt configureren. In deze tutorial begeleiden we je bij het aanpassen van de visuele weergave van je project, inclusief balkkleuren, lettertypen en tijdschaalinstellingen, zodat je Gantt‑diagrammen precies de informatie tonen die je nodig hebt.
 
-Klaar om de eerste stap te zetten? [Configureer Gantt‑diagramweergave‑tutorial]({{< relref "configure-gantt-chart" >}})
+Klaar om de eerste stap te zetten? [Configureer Gantt‑diagramweergave‑tutorial](configure-gantt-chart/)
 
 ## Hoe een leeg MS Project‑bestand te maken in Aspose.Tasks
 
 `Project` is de kernklasse die een Microsoft Project‑bestand vertegenwoordigt in Aspose.Tasks. Begin je reis om efficiënt Microsoft Project‑bestanden in Java te beheren. Deze tutorial biedt eenvoudige stappen om lege MS Project‑bestanden (MPP) te maken met Aspose.Tasks, waarmee je een basis legt voor elke project‑managementoplossing.
 
-Klaar om je lege projectbestand te maken? [Leeg MS Project‑bestand‑tutorial]({{< relref "create-empty-project-file" >}})
+Klaar om je lege projectbestand te maken? [Leeg MS Project‑bestand‑tutorial](create-empty-project-file/)
 
 ## Hoe een leeg project te maken & opslaan in MPP‑formaat met Aspose.Tasks
 
 Vereenvoudig je projectmanagementtaken met Aspose.Tasks voor Java. Leer hoe je **een leeg MS Project‑bestand in MPP‑formaat kunt maken en opslaan** zonder moeite. Onze tutorial leidt je stap voor stap, zodat je soepel de mogelijkheden van Aspose.Tasks kunt verkennen.
 
-Klaar om projectmanagement te vereenvoudigen? [Maak & sla leeg project op‑tutorial]({{< relref "create-save-mpp" >}})
+Klaar om projectmanagement te vereenvoudigen? [Maak & sla leeg project op‑tutorial](create-save-mpp/)
 
 ## Hoe een leeg project te maken en op te slaan naar een stream in Aspose.Tasks
 
 `MemoryStream` (of `ByteArrayOutputStream` in Java) is een in‑memory‑stream die binaire data vasthoudt zonder naar schijf te schrijven. Stroomlijn moeiteloos je projectmanagementtaken door te leren hoe je een project opslaat naar een stream in Java met Aspose.Tasks. Deze tutorial biedt duidelijke stappen, zodat je het proces gemakkelijk kunt doorlopen en later het project naar andere systemen kunt exporteren.
 
-Klaar om je taken te stroomlijnen? [Maak en sla op naar stream‑tutorial]({{< relref "create-save-stream" >}})
+Klaar om je taken te stroomlijnen? [Maak en sla op naar stream‑tutorial](create-save-stream/)
 
 ## Exporteer project naar PDF, HTML en XML
 
@@ -146,16 +142,16 @@ Wanneer je **project opslaat naar een stream**, krijg je flexibiliteit om:
 Vergeet niet de stream correct te sluiten om geheugenlekken te voorkomen, vooral in services met hoge doorvoer.
 
 ## Projectconfiguratie‑tutorials
-### [Configureer Gantt‑diagramweergave in Aspose.Tasks‑projecten]({{< relref "configure-gantt-chart" >}})
+### [Configureer Gantt‑diagramweergave in Aspose.Tasks‑projecten](configure-gantt-chart/)
 Leer hoe je de Gantt‑MS‑Project‑diagramweergave in Aspose.Tasks met Java kunt configureren. Pas projecten aan en visualiseer ze in het Gantt‑diagram stap‑voor‑stap.
 
-### [Leeg MS Project‑bestand maken in Aspose.Tasks]({{< relref "create-empty-project-file" >}})
+### [Leeg MS Project‑bestand maken in Aspose.Tasks](create-empty-project-file/)
 Leer hoe je lege Microsoft Project‑bestanden in Java maakt met Aspose.Tasks. Eenvoudige stappen voor naadloze integratie.
 
-### [Maak & sla leeg project op in MPP‑formaat met Aspose.Tasks]({{< relref "create-save-mpp" >}})
+### [Maak & sla leeg project op in MPP‑formaat met Aspose.Tasks](create-save-mpp/)
 Leer hoe je een leeg MS Project‑bestand (MPP) maakt en opslaat met Aspose.Tasks voor Java. Vereenvoudig projectmanagementtaken moeiteloos.
 
-### [Maak en sla leeg project op naar stream in Aspose.Tasks]({{< relref "create-save-stream" >}})
+### [Maak en sla leeg project op naar stream in Aspose.Tasks](create-save-stream/)
 Leer hoe je lege MS Project‑bestanden opslaat naar een stream in Java met Aspose.Tasks, waardoor projectmanagementtaken moeiteloos worden vereenvoudigd.
 
 ## Voorbeeldcode: een MPP‑bestand maken en opslaan
@@ -200,21 +196,8 @@ A: Een standaard Aspose.Tasks‑licentie dekt alle exportfunctionaliteiten, incl
 **Getest met:** Aspose.Tasks for Java nieuwste release  
 **Auteur:** Aspose  
 
-
-
-
-
-
-
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe een leeg projectbestand te maken in Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Nieuwe activiteit maken en gegevensdirectory instellen met Aspose.Tasks voor Java](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Project‑startdatum instellen in MS Project met Aspose.Tasks voor Java](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/vba-module-reference/vba-module-collections/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ bộ sưu tập mô-đun VBA trong Aspose.Tasks
 
 ## Giới thiệu
@@ -78,9 +74,3 @@ Aspose.Tasks chủ yếu hỗ trợ các ngôn ngữ .NET như C#. Tuy nhiên, c
  Có, bạn có thể có được giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể tìm tài liệu chi tiết về Aspose.Tasks ở đâu?
  Khám phá tài liệu[đây](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/license-management/managing-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks .NET में MS प्रोजेक्ट लाइसेंस का प्रबंधन
 
 ## परिचय
@@ -104,9 +100,3 @@ public void ApplyLicenseUsingStream()
 ### प्रश्न: क्या मैं एक ही लाइसेंस फ़ाइल का उपयोग एकाधिक अनुप्रयोगों के लिए कर सकता हूँ?
 
 उ: हां, आप एक ही लाइसेंसधारी द्वारा विकसित कई अनुप्रयोगों में एक ही लाइसेंस फ़ाइल का उपयोग कर सकते हैं। हालाँकि, सुनिश्चित करें कि आपका लाइसेंस Aspose द्वारा निर्दिष्ट उपयोग की शर्तों का अनुपालन करता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

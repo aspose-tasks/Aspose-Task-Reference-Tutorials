@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/text-view-configuration/text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí přizpůsobení stylu textu v Aspose.Tasks
 
 ## Úvod
@@ -71,9 +67,3 @@ Samozřejmě můžete buď vynechat kód přizpůsobení, nebo explicitně nasta
 Ano, Aspose.Tasks podporuje různé výstupní formáty, jako je XLSX, PNG a HTML. Podle toho upravte možnosti uložení.
 ### Existuje komunita, kde mohu vyhledat pomoc nebo sdílet zkušenosti související s Aspose.Tasks?
  Rozhodně, navštivte[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) za podporu komunity a diskuze.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

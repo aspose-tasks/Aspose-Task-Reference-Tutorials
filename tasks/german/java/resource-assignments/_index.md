@@ -39,10 +39,6 @@ url: /de/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ressourcenzuweisungen
 
 ## Einführung
@@ -142,8 +138,6 @@ A: Nein – eine einzige Aspose.Tasks‑Lizenz deckt alle unterstützten Java‑
 **Getestet mit:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Ressourcenzuweisungs‑Tutorials
 ### [Beherrschung der MS‑Project‑Manipulation mit Aspose.Tasks für Java](./add-extended-attributes/)
 Entdecken Sie, wie Sie MS‑Project‑Informationen effizient mit Aspose.Tasks für Java schreiben. Schritt‑für‑Schritt‑Leitfaden für Java‑Entwickler.  
@@ -179,8 +173,3 @@ Erfahren Sie, wie Sie zeitphasenbezogene Daten für Ressourcenzuweisungen mit As
 - [Wie man Kostenvarianz berechnet und Zuweisungskosten mit Aspose.Tasks verwaltet](/tasks/java/resource-assignments/assignment-cost/)
 - [Zuweisungsbudget in Java mit Aspose.Tasks verwalten](/tasks/java/resource-assignments/assignment-budget/)
 - [Ressourcenprozentsatz in Java mit Aspose.Tasks berechnen](/tasks/java/resource-management/percentage-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 25
 url: /cs/net/outline-code-page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Outline Code a Nastavení stránky
 
 ## Úvod
@@ -77,9 +73,3 @@ Naučte se, jak upravit okraje stránek v souborech Microsoft Project pomocí As
 Naučte se konfigurovat nastavení stránky MS Project pomocí Aspose.Tasks for .NET. Přizpůsobte si orientaci, velikost a další pomocí jednoduchých kroků.
 ### [Přizpůsobte nastavení zobrazení stránky MS Project v Aspose.Tasks](./page-view-settings/)
 Naučte se, jak nakonfigurovat nastavení zobrazení stránky v Aspose.Tasks for .NET, abyste přizpůsobili formát tisku vašich dokumentů Microsoft Project.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

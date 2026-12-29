@@ -7,10 +7,6 @@ weight: 12
 url: /es/net/saving-options/mpp-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guarde sin esfuerzo las opciones de MS Project para Aspose.Tasks
 
 ## Introducción
@@ -73,9 +69,3 @@ Para obtener asistencia técnica, puede visitar el foro de Aspose.Tasks[aquí](h
  Una licencia temporal le permite evaluar Aspose.Tasks para .NET sin limitaciones. Puede adquirir una licencia temporal de[aquí](https://purchase.aspose.com/temporary-license/).
 ### ¿Dónde puedo comprar una versión con licencia de Aspose.Tasks para .NET?
  Puede adquirir una versión con licencia de Aspose.Tasks para .NET en[aquí](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

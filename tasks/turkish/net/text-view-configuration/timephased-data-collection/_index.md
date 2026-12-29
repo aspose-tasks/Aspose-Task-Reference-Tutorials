@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/text-view-configuration/timephased-data-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Zaman Aşamalı Veri Toplama konusunda Uzmanlaşmak
 
 ## giriiş
@@ -127,9 +123,3 @@ Aspose.Tasks farklı boyutlardaki projeleri yönetir ve kaynak ve görev sayıs�
  Evet, Aspose.Tasks for .NET'in özelliklerini şu adrese erişerek keşfedebilirsiniz:[ücretsiz deneme](https://releases.aspose.com/).
 ### Aspose.Tasks for .NET lisansını nereden satın alabilirim?
 Aspose.Tasks for .NET için bir lisans satın alabilirsiniz[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

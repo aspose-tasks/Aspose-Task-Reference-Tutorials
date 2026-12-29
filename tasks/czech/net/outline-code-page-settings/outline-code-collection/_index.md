@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/outline-code-page-settings/outline-code-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kolekce MS Project osnovových kódů v Aspose.Tasks
 
 ## Úvod
@@ -101,9 +97,3 @@ Odpověď: Ano, Aspose.Tasks for .NET podporuje různé verze Microsoft Project,
 Odpověď: Aspose.Tasks for .NET samozřejmě poskytuje rozsáhlé možnosti přizpůsobení výstupního formátu podle vašich požadavků.
 ### Otázka: Kde najdu další podporu nebo zdroje pro Aspose.Tasks pro .NET?
  A: Můžete navštívit[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) pro jakoukoli pomoc nebo dotazy týkající se Aspose.Tasks for .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

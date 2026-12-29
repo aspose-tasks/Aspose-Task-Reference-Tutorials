@@ -56,10 +56,6 @@ url: /it/java/calendars/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calendari
 
 ## Introduzione
@@ -205,10 +201,3 @@ Tutte le versioni recenti (20.10 e successive) supportano le API complete per i 
 - [Aggiungere calendario al progetto con Aspose.Tasks per Java](/tasks/java/calendars/create/)
 - [Determinare giorni lavorativi e ore lavorative con Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [Creare eccezioni di calendario personalizzate con Aspose.Tasks per Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

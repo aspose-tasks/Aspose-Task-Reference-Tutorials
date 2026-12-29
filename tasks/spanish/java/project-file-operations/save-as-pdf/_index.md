@@ -10,10 +10,6 @@ url: /es/java/project-file-operations/save-as-pdf/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar proyecto como PDF con Aspise.Tasks – Guía de exportación
 
 ## Introducción
@@ -125,10 +121,3 @@ Al seguir esta guía, ahora sabes **cómo guardar proyecto como pdf** desde cual
 **Última actualización:** 2026-03-27  
 **Probado con:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ url: /id/java/resource-assignments/timephased-data-generation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengubah Kontur di Aspose.Tasks untuk Data Berwaktu
 
 ## Pendahuluan
@@ -224,15 +220,8 @@ A: Ya, Anda dapat mengunjungi [forum Aspose.Tasks](https://forum.aspose.com/c/ta
 **Diuji Dengan:** Aspose.Tasks untuk Java (rilis terbaru)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Penugasan Sumber Daya di Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Baca Data Berwaktu untuk Sumber Daya di Aspose.Tasks](/tasks/java/resource-management/read-timephased-data/)
 - [Cara Menghentikan Penugasan dan Melanjutkan Penugasan Sumber Daya di Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

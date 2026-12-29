@@ -15,10 +15,6 @@ url: /hi/net/advanced-features/baseline-types/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में विभिन्न प्रकार के बेसलाइन
 
 ## परिचय
@@ -106,10 +102,3 @@ A: हाँ, आप वेबसाइट पर उपलब्ध मुफ�
 **अंतिम अपडेट:** 2026-04-30  
 **परीक्षित संस्करण:** Aspose.Tasks for .NET (latest stable release)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

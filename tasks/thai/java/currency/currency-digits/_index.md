@@ -62,10 +62,6 @@ url: /th/java/currency/currency-digits/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีรับสกุลเงินของ ms project ด้วย Aspose.Tasks
 
 ## บทนำ
@@ -154,11 +150,3 @@ A: คุณสามารถหาการสนับสนุนได้�
 - [คุณสมบัติโปรเจกต์ Java – ดึงสัญลักษณ์สกุลเงินจาก MPP ด้วย Aspose.Tasks for Java](/tasks/java/currency/currency-symbols/)
 - [วิธีดึงสกุลเงินจาก MS Project ด้วย Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [คุณสมบัติโปรเจกต์ Java – อ่าน Metadata ด้วย Aspose.Tasks](/tasks/java/project-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

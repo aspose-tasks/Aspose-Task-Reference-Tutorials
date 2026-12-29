@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/vba-module-reference/vba-module-collections/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение коллекций модулей VBA в Aspose.Tasks
 
 ## Введение
@@ -78,9 +74,3 @@ Aspose.Tasks в первую очередь поддерживает языки 
  Да, вы можете получить временную лицензию[здесь](https://purchase.aspose.com/temporary-license/).
 ### Где я могу найти подробную документацию по Aspose.Tasks?
  Изучите документацию[здесь](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

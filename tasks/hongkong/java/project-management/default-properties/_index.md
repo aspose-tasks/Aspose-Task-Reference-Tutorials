@@ -36,10 +36,6 @@ url: /zh-hant/java/project-management/default-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入 MPP 檔案 Java – 使用 Aspose.Tasks 管理專案屬性
 
 ## 介紹
@@ -159,15 +155,8 @@ System.out.println("Process completed Successfully");
 **測試環境：** Aspose.Tasks for Java 24.12（撰寫時的最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.Tasks for Java 設定 MS Project 專案開始日期](/tasks/java/project-properties/write-project-info/)
 - [如何使用 Aspose.Tasks for Java 設定專案行事曆](/tasks/java/calendars/properties/)
 - [如何建立 MPP 檔案 – 使用 Aspose.Tasks 建立與儲存空白 MPP 專案](/tasks/java/project-configuration/create-save-mpp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

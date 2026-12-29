@@ -7,10 +7,6 @@ weight: 16
 url: /sv/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Server Spara MS Project Alternativ för Aspose.Tasks
 
 ## Introduktion
@@ -77,9 +73,3 @@ S: Ja, Aspose.Tasks är designat för att vara trådsäkert, vilket tillåter sa
 S: Ja, du kan skräddarsy sparalternativ som projektnamn, timeout och pollingintervall för att passa dina krav.
 ### F: Var kan jag hitta support för Aspose.Tasks?
  S: Du kan hitta stöd och hjälp på[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /sv/java/project-management/critical-path/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kritisk väg MS Project – Aspose.Tasks Java-handledning
 
 ## Introduktion
@@ -128,10 +124,3 @@ A: Absolut. Sätt `Tsk.IS_CRITICAL`‑flaggan eller ändra uppgiftsformatering v
 **Last Updated:** 2026-04-01  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

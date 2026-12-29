@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/time-recurrence-configuration/working-times/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định cấu hình thời gian làm việc trong Aspose.Tasks
 
 ## Giới thiệu
@@ -90,9 +86,3 @@ Có, Aspose.Tasks tạo điều kiện tích hợp với nhiều công cụ qu�
 Aspose.Tasks hỗ trợ nhiều định dạng tệp, cho phép các hoạt động nhập/xuất dữ liệu dự án liền mạch.
 ### Tần suất phát hành các bản cập nhật Aspose.Tasks như thế nào?
 Các bản cập nhật được phát hành thường xuyên để đảm bảo khả năng tương thích với các công nghệ mới nhất và giải quyết phản hồi của người dùng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

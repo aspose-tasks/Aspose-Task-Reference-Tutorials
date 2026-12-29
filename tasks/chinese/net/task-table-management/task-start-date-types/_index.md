@@ -7,10 +7,6 @@ weight: 23
 url: /zh/net/task-table-management/task-start-date-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中配置任务开始日期类型
 
 在项目管理的动态世界中，为任务设置正确的开始日期至关重要。 Aspose.Tasks for .NET 提供了一个强大的解决方案来轻松配置任务开始日期类型。在本教程中，我们将指导您完成整个过程，将其分解为简单的步骤，以确保无缝集成。
@@ -58,9 +54,3 @@ project.Save(DataDir + "SetAttributesForNewTasks_out.xml", SaveFileFormat.Xml);
 参考文档[这里](https://reference.aspose.com/tasks/net/)深入了解 Aspose.Tasks for .NET。
 ### Q5：我可以获得 Aspose.Tasks 的临时许可证吗？
 是的，您可以获得临时许可证[这里](https://purchase.aspose.com/temporary-license/)用于测试和评估目的。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

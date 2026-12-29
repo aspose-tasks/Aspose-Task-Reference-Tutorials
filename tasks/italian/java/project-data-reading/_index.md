@@ -54,10 +54,6 @@ url: /it/java/project-data-reading/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Connettersi a Project Online e leggere i file MS Project in Java
 
 ## Introduzione
@@ -177,10 +173,3 @@ A: Recupera l'oggetto `Table`, quindi itera sulla sua collezione `Rows`. Per set
 - [Come ottenere i campi della tabella e leggere i dati della tabella in Aspose.Tasks](/tasks/java/project-data-reading/read-table-data/)
 - [Come leggere i dati di definizione del gruppo in Aspose.Tasks](/tasks/java/project-data-reading/read-group-definition/)
 - [Come leggere i file MPP in Java – Tutorial Aspose Tasks](/tasks/java/project-data-reading/read-password-protected/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

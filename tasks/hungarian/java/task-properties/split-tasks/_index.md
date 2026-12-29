@@ -10,10 +10,6 @@ url: /hu/java/task-properties/split-tasks/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan oszthatók fel a feladatok az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -141,10 +137,3 @@ Ideiglenes licencet szerezhetsz a [this link](https://purchase.aspose.com/tempor
 **Utoljára frissítve:** 2026-02-26  
 **Tesztelve:** Aspose.Tasks for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

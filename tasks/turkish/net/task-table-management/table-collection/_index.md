@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/task-table-management/table-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Mastering Tablo Koleksiyonları Kılavuzu
 
 ## giriiş
@@ -101,9 +97,3 @@ C: En son sürüm itibariyle tablo sayısında önceden tanımlanmış bir sın�
 C: Evet, oturum sırasında yapılan değişiklikleri geri almak için project.Undo() işlevini kullanabilirsiniz.
 ### S: Büyük projelerle çalışırken herhangi bir performans hususu var mı?
 C: Optimum performans için toplu işlemleri göz önünde bulundurun ve gereksiz yinelemelerden kaçının.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

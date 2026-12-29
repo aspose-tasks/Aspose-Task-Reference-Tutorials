@@ -65,10 +65,6 @@ url: /fr/java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calculer le travail supplémentaire pour les ressources avec Aspose.Tasks
 
 ## Introduction
@@ -177,10 +173,3 @@ Calculer efficacement le **travail supplémentaire** pour les ressources MS Proj
 - [Ajouter une ressource au projet avec Aspose.Tasks pour Java](/tasks/java/resource-management/create-resources/)
 - [Surveillance des coûts du projet avec Aspose.Tasks – Heures supplémentaires et travail](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Gérer les coûts des ressources MS Project avec Aspose.Tasks pour Java](/tasks/java/resource-management/resource-cost/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

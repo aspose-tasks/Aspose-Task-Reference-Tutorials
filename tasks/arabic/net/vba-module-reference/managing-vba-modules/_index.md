@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/vba-module-reference/managing-vba-modules/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة وحدات VBA في Aspose.Tasks
 
 ## مقدمة
@@ -80,9 +76,3 @@ foreach (var module in project.VbaProject.Modules)
 نعم، يمكنك الوصول إلى النسخة التجريبية المجانية[هنا](https://releases.aspose.com/).
 ### كيف يمكنني الحصول على الدعم أو طلب المساعدة في أي مشكلة تتعلق بـ Aspose.Tasks؟
 لا تتردد في زيارة[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15) لدعم المجتمع.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

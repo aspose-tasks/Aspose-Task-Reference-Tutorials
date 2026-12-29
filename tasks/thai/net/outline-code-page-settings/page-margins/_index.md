@@ -7,10 +7,6 @@ weight: 19
 url: /th/net/outline-code-page-settings/page-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าระยะขอบของหน้าโครงการ MS ได้อย่างง่ายดายด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -79,9 +75,3 @@ project.Save(DataDir + "WorkWithPageMargins_out.mpp", SaveFileFormat.Mpp);
 ตอบ: ใช่ Aspose.Tasks นำเสนอชุดคุณสมบัติที่ครอบคลุมสำหรับการจัดการโครงการ ซึ่งรวมถึงการกำหนดเวลางาน การจัดสรรทรัพยากร และการรายงาน
 ### ถาม: ฉันสามารถรวม Aspose.Tasks เข้ากับเว็บแอปพลิเคชันได้หรือไม่
 ตอบ: แน่นอน! Aspose.Tasks สำหรับ .NET สามารถผสานรวมเข้ากับเว็บแอปพลิเคชันได้อย่างราบรื่น เพื่อเพิ่มขีดความสามารถในการจัดการโครงการ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

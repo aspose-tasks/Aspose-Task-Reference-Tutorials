@@ -35,10 +35,6 @@ url: /zh/java/project-management/filter-data/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks for Java 过滤 MPP 文件
 
 ## 介绍
@@ -117,12 +113,6 @@ import java.util.List;
 - [加载 MPP 文件 Java - 使用 Aspose.Tasks 管理项目属性](/tasks/java/project-management/default-properties/)
 - [Aspose.Tasks Java - 轻松读取 MS Project 在线数据](/tasks/java/project-data-reading/read-project-online/)
 - [使用 Aspose.Tasks for Java 设置 MS Project 项目开始日期](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.tasks.Filter;

@@ -70,10 +70,6 @@ url: /vi/java/formulas/write-read-formulas/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo trường tùy chỉnh aspose và lưu tệp dự án
 
 ## Giới thiệu
@@ -186,11 +182,3 @@ Trong **ví dụ công thức trường tùy chỉnh** này, chúng ta đã đ�
 - [Cách tạo tệp MPP – Tạo & Lưu dự án trống ở định dạng MPP với Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Cách tạo dự án aspose.tasks – Đặt thuộc tính cho nhiệm vụ mới](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Đọc thuộc tính nhiệm vụ mở rộng với Aspose.Tasks cho Java](/tasks/java/task-properties/extended-task-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

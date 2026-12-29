@@ -62,10 +62,6 @@ url: /vi/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Các Phụ Thuộc Nhiệm Vụ Quản Lý Dự Án trong Aspose.Tasks
 
 ## Giới thiệu
@@ -176,9 +172,3 @@ A: Đảm bảo sở hữu bản sao bằng cách truy cập [trang mua hàng](h
 - [Tạo Nhiệm vụ Aspose Java – Thuộc tính Nhiệm vụ](/tasks/java/task-properties/)
 - [Cơ sở Dự án Quản lý – Lập lịch Nhiệm vụ với Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Cách Tạo Tài nguyên – Quản lý Tài nguyên với Aspose.Tasks cho Java](/tasks/java/resource-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

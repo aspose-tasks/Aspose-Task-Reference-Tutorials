@@ -12,10 +12,6 @@ url: /zh-hant/net/advanced-features/repetition-by-year-day/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 專案管理任務排程與年度日期重複於 Aspose.Tasks
 
 ## 介紹
@@ -134,10 +130,3 @@ project.Save(DataDir + "CanAddRecurringTask_Years_YearDay_EndByRecurrenceRange_T
 **最後更新：** 2026-04-03  
 **測試環境：** Aspose.Tasks 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

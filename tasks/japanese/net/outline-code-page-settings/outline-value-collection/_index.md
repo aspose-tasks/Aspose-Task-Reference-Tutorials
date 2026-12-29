@@ -7,10 +7,6 @@ weight: 17
 url: /ja/net/outline-code-page-settings/outline-value-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用して MS プロジェクトのアウトライン値を管理する
 
 ## 導入
@@ -114,9 +110,3 @@ A: try-catch ブロックなどのエラー処理メカニズムを実装して�
 A: はい、Aspose.Tasks は、要件に応じてアウトライン値の外観と動作をカスタマイズするための広範な API を提供します。
 ### Q: Aspose.Tasks の追加リソースとサポートはどこで入手できますか?
  A: にアクセスできます。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)コミュニティのサポートを求めて、[ドキュメンテーション](https://reference.aspose.com/tasks/net/) API と機能の詳細については、こちらをご覧ください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

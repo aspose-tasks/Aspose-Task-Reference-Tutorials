@@ -37,10 +37,6 @@ schemas:
       to determine whether the column is displayed in the UI.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to get table fields and read table data in Aspose.Tasks
 
 ## Introduction
@@ -157,9 +153,3 @@ By following these steps you now know how to **get table fields** and read table
 - [How to Read Project Information from Microsoft Project with Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [Read microsoft project database with Aspose.Tasks for Java](/tasks/java/project-data-reading/read-project-database/)
 - [java read access database: Read Project Data with Aspose.Tasks](/tasks/java/project-data-reading/read-access-database/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

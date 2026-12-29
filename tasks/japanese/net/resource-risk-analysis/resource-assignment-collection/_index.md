@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/resource-risk-analysis/resource-assignment-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のリソース割り当てのコレクション
 
 ## 導入
@@ -100,9 +96,3 @@ A: はい、Aspose.Tasks for .NET は、MPP、MPT、XML 形式など、さまざ
  A: はい、一時ライセンスは評価目的で利用できます。から1つを入手できます[ここ](https://purchase.aspose.com/temporary-license/).
 ### Q: Aspose.Tasks for .NET のフル ライセンスはどこで購入できますか?
  A: Aspose オンライン ストアから完全なライセンスを購入できます。[ここ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

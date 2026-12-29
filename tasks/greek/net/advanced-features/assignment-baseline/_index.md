@@ -10,10 +10,6 @@ url: /el/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Βάσης Έργου – Διαχείριση Βάσης Ανάθεσης στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -136,13 +132,6 @@ Console.WriteLine("Assignment baseline 2 hashcode: " + assignmentBaseline2.GetHa
 
 **Ε: Υπάρχει διαθέσιμη δοκιμαστική έκδοση του Aspose.Tasks για .NET;**  
 Α: Ναι, οι προγραμματιστές μπορούν να αποκτήσουν δωρεάν δοκιμαστική έκδοση του Aspose.Tasks για .NET από [εδώ](https://releases.aspose.com/), ώστε να αξιολογήσουν τις δυνατότητες πριν αποφασίσουν για αγορά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

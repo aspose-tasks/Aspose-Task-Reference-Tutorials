@@ -9,10 +9,6 @@ url: /tr/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET ile Projeyi PDF Olarak Kaydet – Kapsamlı Eğitimler
 
 ## Introduction
@@ -78,13 +74,6 @@ Aspose.Tasks dosya formatı seçeneklerini keşfedin ve Aspose.Tasks .NET'te XAM
 Aspose.Tasks for .NET kullanarak Microsoft Project PDF'lerinizin güvenliğini nasıl artıracağınızı keşfedin. Dijital imza ve şifreleme tekniklerini öğrenin.
 ### [Aspose.Tasks Lisans Yönetimi](./license-management/)
 Aspose.Tasks for .NET'in gücünü kapsamlı eğitimlerimizle ortaya çıkarın. Lisansları yönetin ve MS Project kullanımını verimli bir şekilde optimize edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,10 +7,6 @@ weight: 15
 url: /ru/net/rate-recurring-tasks/removing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление задач MS Project с помощью Aspose.Tasks
 
 ## Введение
@@ -81,9 +77,3 @@ foreach (var task in project.RootTask.SelectAllChildTasks())
 О: Конечно, Aspose.Tasks предлагает комплексную поддержку сложных структур проектов, позволяя вам с легкостью манипулировать задачами, ресурсами и другими элементами проекта.
 ### Вопрос: Доступна ли пробная версия для Aspose.Tasks?
  О: Да, вы можете скачать бесплатную пробную версию Aspose.Tasks с сайта[здесь](https://releases.aspose.com/tasks/net/) чтобы изучить его возможности перед покупкой.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

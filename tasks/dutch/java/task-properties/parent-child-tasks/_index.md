@@ -10,10 +10,6 @@ url: /nl/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel project startdatum in en beheer ouder‑ en kindtaken in Aspose.Tasks
 
 ## Introduction
@@ -161,10 +157,3 @@ A: Alle recente versies (2022‑2026) ondersteunen het opslaan als MPP; controle
 **Last Updated:** 2026-02-23  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

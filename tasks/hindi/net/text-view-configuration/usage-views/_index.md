@@ -7,10 +7,6 @@ weight: 17
 url: /hi/net/text-view-configuration/usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में उपयोग दृश्य कॉन्फ़िगर करना
 
 ## परिचय
@@ -78,9 +74,3 @@ project.Save(DataDir + "task_usage2_out.pdf", SaveFileFormat.Pdf);
  हां, नि:शुल्क परीक्षण का अन्वेषण करें[यहाँ](https://releases.aspose.com/).
 ### प्रश्न: समर्थन की आवश्यकता है या प्रश्न हैं?
  सहायता फ़ोरम पर जाएँ[यहाँ](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

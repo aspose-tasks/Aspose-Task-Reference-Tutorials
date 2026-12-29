@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/task-table-management/table-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatmezők kezelése az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -78,9 +74,3 @@ legújabb verziótól kezdve nincs szigorú korlátozás a táblamezők számár
 Az Aspose.Tasks frissítései rendszeresen megjelennek a kompatibilitás biztosítása és az új szolgáltatások bevezetése érdekében.
 ### Létezik közösségi fórum az Aspose.Tasks támogatására?
  Igen, találhat segítséget és beszélgetéseket a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

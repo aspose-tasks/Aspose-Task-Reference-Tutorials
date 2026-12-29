@@ -10,10 +10,6 @@ url: /fr/java/project-file-operations/render-data-format-24bppRgb/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Améliorer la qualité d'image – Enregistrer l'image du projet (24bppRgb) avec Aspose.Tasks
 
 ## Introduction
@@ -117,10 +113,3 @@ R : Vous pouvez obtenir de l'assistance pour Aspose.Tasks sur le [Aspose.Tasks
 **Dernière mise à jour :** 2026-03-21  
 **Testé avec :** Aspose.Tasks for Java 24.11  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

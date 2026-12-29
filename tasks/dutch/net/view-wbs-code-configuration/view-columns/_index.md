@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/view-wbs-code-configuration/view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheersing van MS Project View-kolommen met Aspose.Tasks voor .NET
 
 ## Invoering
@@ -86,9 +82,3 @@ A: Aspose.Tasks richt zich voornamelijk op Microsoft Project-bestanden; U kunt e
  EEN: De`MyTextStyleCallback` class laat zien hoe u tekststijlen kunt aanpassen voor een betere visuele weergave in specifieke weergaven.
 ### Vraag: Waar kan ik aanvullende bronnen en documentatie voor Aspose.Tasks vinden?
  A: Raadpleeg de[Aspose.Tasks-documentatie](https://reference.aspose.com/tasks/net/) voor diepgaande begeleiding en hulpmiddelen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

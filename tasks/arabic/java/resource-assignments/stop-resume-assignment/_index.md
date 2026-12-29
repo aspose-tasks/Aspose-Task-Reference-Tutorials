@@ -50,10 +50,6 @@ url: /ar/java/resource-assignments/stop-resume-assignment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إيقاف تعيين المورد في Java – الاستئناف باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -165,8 +161,3 @@ for (ResourceAssignment ra : prj.getResourceAssignments()) {
 - [إنشاء تعيينات الموارد في Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [كيفية حساب فرق التكلفة وإدارة تكاليف التعيين باستخدام Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [كيفية إضافة ملاحظات إلى تعيينات الموارد في Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

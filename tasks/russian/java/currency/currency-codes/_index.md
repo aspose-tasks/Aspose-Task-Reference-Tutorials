@@ -76,10 +76,6 @@ url: /ru/java/currency/currency-codes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить код валюты java из MS Project с помощью Aspose.Tasks
 
 ## Введение
@@ -184,11 +180,3 @@ System.out.println(prj.get(Prj.CURRENCY_CODE));
 - [Project Properties Java – Read Metadata with Aspose.Tasks](/tasks/java/project-properties/)
 - [How to Read Project Information from Microsoft Project with Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [Retrieve MS Project Outline Codes in Aspose.Tasks](/tasks/java/project-file-operations/retrieve-outline-codes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

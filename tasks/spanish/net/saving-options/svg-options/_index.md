@@ -7,10 +7,6 @@ weight: 20
 url: /es/net/saving-options/svg-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generación de SVG sin esfuerzo para Aspose.Tasks
 
 ## Introducción
@@ -72,9 +68,3 @@ R: Sí, Aspose.Tasks ofrece amplias opciones de personalización para adaptar la
 
 ### P: ¿Hay soporte técnico disponible para los usuarios de Aspose.Tasks?
 R: Sí, los usuarios pueden acceder al soporte técnico a través del foro Aspose.Tasks o comunicándose directamente con el equipo de soporte para obtener ayuda con cualquier consulta o problema.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

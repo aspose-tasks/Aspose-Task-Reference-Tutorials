@@ -7,10 +7,6 @@ weight: 17
 url: /el/net/outline-code-page-settings/outline-value-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχειριστείτε τις τιμές περίληψης έργου MS με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -114,9 +110,3 @@ foreach (var outlineValue in outlineValues)
 Α: Ναι, το Aspose.Tasks παρέχει εκτεταμένα API για την προσαρμογή της εμφάνισης και της συμπεριφοράς των τιμών περίγραμμα σύμφωνα με τις απαιτήσεις σας.
 ### Ε: Πού μπορώ να βρω πρόσθετους πόρους και υποστήριξη για το Aspose.Tasks;
  Α: Μπορείτε να επισκεφθείτε το[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15) για υποστήριξη της κοινότητας και να εξερευνήσετε το[τεκμηρίωση](https://reference.aspose.com/tasks/net/) για λεπτομερείς πληροφορίες σχετικά με τα API και τις δυνατότητες.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

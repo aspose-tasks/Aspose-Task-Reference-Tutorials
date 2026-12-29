@@ -10,10 +10,6 @@ url: /fr/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paramètres pour la base de données Microsoft Project dans Aspose.Tasks
 
 ## Introduction
@@ -138,10 +134,3 @@ Dans ce tutoriel, vous avez appris comment **spécifier le schéma de la base de
 **Dernière mise à jour :** 2026-03-14  
 **Testé avec :** Aspose.Tasks 24.12 pour .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

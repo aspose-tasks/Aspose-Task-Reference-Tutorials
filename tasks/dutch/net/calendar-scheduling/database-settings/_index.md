@@ -7,10 +7,6 @@ weight: 29
 url: /nl/net/calendar-scheduling/database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Database-instellingen in Aspose.Tasks
 
 ## Invoering
@@ -106,9 +102,3 @@ A1: Ja, u kunt projecten van verschillende databaseproviders importeren door de 
 ### V5: Heb ik een tijdelijke licentie nodig om Aspose.Tasks voor .NET te gebruiken?
 
  A5: Als u de volledige functionaliteit van de bibliotheek wilt evalueren, kunt u een tijdelijke licentie verkrijgen bij[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

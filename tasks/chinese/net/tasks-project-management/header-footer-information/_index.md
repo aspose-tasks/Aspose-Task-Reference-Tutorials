@@ -7,10 +7,6 @@ weight: 29
 url: /zh/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 提取页眉和页脚信息
 
 ## 介绍
@@ -76,9 +72,3 @@ Console.WriteLine("Footer right image size: {0} ", info.Footer.RightImageSize);
 您可以找到 Aspose.Tasks 的文档[这里](https://reference.aspose.com/tasks/net/).
 ### 我如何获得 Aspose.Tasks 的支持？
 您可以通过访问获取 Aspose.Tasks 支持[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

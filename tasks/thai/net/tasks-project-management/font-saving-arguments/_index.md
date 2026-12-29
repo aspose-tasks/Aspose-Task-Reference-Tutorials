@@ -7,10 +7,6 @@ weight: 19
 url: /th/net/tasks-project-management/font-saving-arguments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการแบบอักษรในโครงการ MS สำหรับ Aspose.Tasks
 
 ## การแนะนำ
@@ -78,9 +74,3 @@ Aspose.Tasks สำหรับ .NET รองรับรูปแบบไฟ�
 ใช่ Aspose.Tasks สำหรับ .NET สามารถใช้ได้ทั้งในเดสก์ท็อปและเว็บแอปพลิเคชันที่พัฒนาโดยใช้เฟรมเวิร์ก .NET
 ### ฉันจะค้นหาการสนับสนุนและทรัพยากรเพิ่มเติมสำหรับ Aspose.Tasks สำหรับ .NET ได้ที่ไหน
  ท่านสามารถเยี่ยมชมได้ที่[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15) เพื่อรับการสนับสนุน เข้าถึงเอกสารประกอบได้ที่[หน้าเอกสาร](https://reference.aspose.com/tasks/net/)และสำรวจบทช่วยสอนและตัวอย่างบนเว็บไซต์ Aspose.Tasks
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

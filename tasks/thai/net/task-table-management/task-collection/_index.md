@@ -7,10 +7,6 @@ weight: 18
 url: /th/net/task-table-management/task-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการคอลเลกชันงานใน Aspose.Tasks
 
 ## การแนะนำ
@@ -101,9 +97,3 @@ foreach (var task in tasks)
  ใช่ คุณสามารถหาการสนับสนุนและมีส่วนร่วมกับชุมชนได้ที่[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 ### ฉันสามารถขอรับใบอนุญาตชั่วคราวสำหรับ Aspose.Tasks ได้หรือไม่
  ใช่ คุณสามารถรับใบอนุญาตชั่วคราวได้[ที่นี่](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

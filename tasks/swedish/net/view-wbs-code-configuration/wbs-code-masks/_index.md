@@ -7,10 +7,6 @@ weight: 14
 url: /sv/net/view-wbs-code-configuration/wbs-code-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Steg-för-steg WBS-kodkonfiguration i Aspose.Tasks .NET
 
 ## Introduktion
@@ -97,9 +93,3 @@ I den här handledningen har vi utforskat processen steg-för-steg för att konf
  Ja, den omfattande dokumentationen finns tillgänglig[här](https://reference.aspose.com/tasks/net/).
 ### Var kan jag köpa Aspose.Tasks?
  Köp Aspose.Tasks[här](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

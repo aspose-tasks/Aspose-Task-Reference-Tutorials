@@ -57,10 +57,6 @@ url: /hu/java/resource-assignments/deal-with-variances/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kezeljük a projekteltéréseket az Aspose.Tasks for Java segítségével
 
 ## Bevezetés
@@ -168,15 +164,8 @@ V: Igen, ingyenes próbaverziót tölthet le az Aspose.Tasks‑ből [innen](http
 **Tesztelve:** Aspose.Tasks 24.12 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Projekt költségfigyelés Aspose.Tasks használatával – Túlóra és munka](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [MS Project erőforrásköltségek kezelése Aspose.Tasks for Java használatával](/tasks/java/resource-management/resource-cost/)
 - [Projekt kezdődátum beállítása MS Projectben az Aspose.Tasks for Java segítségével](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

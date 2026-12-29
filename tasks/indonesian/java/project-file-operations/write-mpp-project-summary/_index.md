@@ -10,10 +10,6 @@ url: /id/java/project-file-operations/write-mpp-project-summary/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Kata Kunci dalam Ringkasan Proyek MPP dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -137,10 +133,3 @@ A: Anda dapat mendapatkan dukungan dari forum komunitas Aspose.Tasks [here](http
 **Terakhir Diperbarui:** 2026-03-29  
 **Diuji Dengan:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

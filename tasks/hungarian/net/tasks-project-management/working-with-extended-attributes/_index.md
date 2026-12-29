@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/tasks-project-management/working-with-extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulálja az MS Project kiterjesztett attribútumait az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -78,9 +74,3 @@ Igen, licencet kell vásárolnia az Aspose.Tasks for .NET kereskedelmi használa
 Igen, az Aspose.Tasks for .NET kiterjedt lehetőségeket kínál a kiterjesztett attribútumok testreszabásához a projekt speciális igényei szerint.
 ### Hol kaphatok támogatást, ha problémákat tapasztalok az Aspose.Tasks for .NET használata során?
  Támogatást kaphat az Aspose.Tasks közösségi fórumtól[itt](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

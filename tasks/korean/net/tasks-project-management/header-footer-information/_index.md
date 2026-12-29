@@ -7,10 +7,6 @@ weight: 29
 url: /ko/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 머리글 및 바닥글 정보 추출
 
 ## 소개
@@ -76,9 +72,3 @@ Console.WriteLine("Footer right image size: {0} ", info.Footer.RightImageSize);
  Aspose.Tasks에 대한 문서를 찾을 수 있습니다.[여기](https://reference.aspose.com/tasks/net/).
 ### Aspose.Tasks에 대한 지원은 어떻게 받을 수 있나요?
  Aspose.Tasks에 대한 지원은 다음 사이트를 방문하여 받을 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /th/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างการเชื่อมโยงงานการจัดการโครงการใน Aspose.Tasks
 
 ## บทนำ
@@ -175,8 +171,3 @@ A: ซื้อได้โดยเยี่ยมชม [purchase page](https:
 - [สร้างงาน Aspose Java – คุณสมบัติงาน](/tasks/java/task-properties/)
 - [Baseline การจัดการโครงการ – การกำหนดเวลางานด้วย Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [วิธีสร้างทรัพยากร – การจัดการทรัพยากรด้วย Aspose.Tasks สำหรับ Java](/tasks/java/resource-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

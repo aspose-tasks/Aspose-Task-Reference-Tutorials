@@ -72,10 +72,6 @@ url: /ko/java/formulas/work-with-formulas/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 테스트 프로젝트 생성 및 날짜 사이 일수 계산
 
 이 튜토리얼에서는 **테스트 프로젝트를 생성**하고 **날짜 사이 일수를 계산**하기 위해 사용자 정의 필드를 추가하고, 확장 속성을 정의하며, Aspose.Tasks Java 라이브러리를 통해 Microsoft Project 수식을 적용합니다. 일정 생성, 마감일 계산 또는 보고서 자동화가 필요하든, Aspose.Tasks는 데스크톱 설치 없이도 프로젝트 데이터를 프로그래밍 방식으로 조작할 수 있게 하며, 50개 이상의 입력 및 출력 형식을 지원하고 메모리 효율 모드에서 수백 페이지 파일을 처리합니다.
@@ -192,11 +188,3 @@ A: 단기 테스트를 위한 임시 라이선스가 제공되며, [임시 라�
 - [MPP 파일 만들기 – Aspose.Tasks로 빈 프로젝트를 MPP 형식으로 생성 및 저장](/tasks/java/project-configuration/create-save-mpp/)
 - [Aspose.Tasks for Java를 사용하여 MS Project에서 프로젝트 시작 날짜 설정](/tasks/java/project-properties/write-project-info/)
 - [Aspose.Tasks와 Java로 확장 속성 만들기](/tasks/java/resource-management/extended-resource-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /ja/java/project-properties/write-project-info/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java を使用して MS Project のプロジェクト開始日を設定する
 
 ## はじめに
@@ -154,9 +150,3 @@ A: はい、短期利用向けの一時ライセンスが利用可能です。�
 - [Aspose.Tasks for Java を使用してプロジェクトカレンダーを設定する方法](/tasks/java/calendars/properties/)
 - [Aspose.Tasks for Java で Microsoft Project からプロジェクト情報を読み取る方法](/tasks/java/project-properties/read-project-info/)
 - [Java で MPP ファイルをロード - Aspose.Tasks でプロジェクトプロパティを管理する](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

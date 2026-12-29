@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/text-view-configuration/text-item-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में टेक्स्ट आइटम प्रकार अनुकूलन गाइड
 
 ## परिचय
@@ -80,9 +76,3 @@ project.Save(DataDir + "CustomizeTextStyle_out.pdf", options);
 उत्तर: Aspose.Tasks दस्तावेज़ में अधिक ट्यूटोरियल देखें।
 ### प्रश्न: मैं .NET के लिए Aspose.Tasks कहां से खरीद सकता हूं?
  उ: पुस्तकालय खरीदें[यहाँ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

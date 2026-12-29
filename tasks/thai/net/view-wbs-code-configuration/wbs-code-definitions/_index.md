@@ -7,10 +7,6 @@ weight: 13
 url: /th/net/view-wbs-code-configuration/wbs-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดคำจำกัดความรหัส WBS ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -85,9 +81,3 @@ Aspose.Tasks นำเสนอความสามารถในการป�
  ฟอรัม Aspose.Tasks (ลิงก์ไปยัง[สนับสนุน](https://forum.aspose.com/c/tasks/15)) เป็นทรัพยากรที่มีคุณค่าในการขอความช่วยเหลือและแก้ไขปัญหาข้อสงสัย
 ### มีเวอร์ชันทดลองใช้ก่อนที่จะซื้อ Aspose.Tasks หรือไม่
  ใช่ คุณสามารถสำรวจคุณสมบัติและความสามารถของ Aspose.Tasks ได้โดยเข้าไปที่[ทดลองฟรี](https://releases.aspose.com/) รุ่น
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

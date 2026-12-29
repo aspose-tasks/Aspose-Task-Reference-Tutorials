@@ -81,10 +81,6 @@ url: /el/java/calendars/update-to-mpp/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη αργιών στο ημερολόγιο και αποθήκευση ως MPP με Aspose.Tasks
 
 ## Εισαγωγή
@@ -229,15 +225,8 @@ A: Προσωρινές άδειες μπορούν να ζητηθούν μέσ
 **Δοκιμάστηκε με:** Aspose.Tasks for Java 24.12  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Add calendar to project with Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [How to Define Weekdays in MS Project Calendars – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Create Custom Calendar Exceptions with Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

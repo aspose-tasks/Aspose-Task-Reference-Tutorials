@@ -7,10 +7,6 @@ weight: 16
 url: /zh/net/resource-risk-analysis/resource-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中资源使用视图字段的集合
 
 ## 介绍
@@ -73,9 +69,3 @@ foreach (var field in fields)
 答：是的，您可以从以下位置访问免费试用版：[网站](https://releases.aspose.com/).
 ### 问：如何获得 Aspose.Tasks for .NET 的临时许可证？
 答：您可以从以下机构获得临时许可证：[购买页面](https://purchase.aspose.com/temporary-license/)出于评估目的。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

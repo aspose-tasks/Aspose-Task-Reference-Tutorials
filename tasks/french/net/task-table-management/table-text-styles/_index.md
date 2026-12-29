@@ -7,10 +7,6 @@ weight: 14
 url: /fr/net/task-table-management/table-text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnalisation du guide des styles de texte de tableau dans Aspose.Tasks
 
 ## Introduction
@@ -83,9 +79,3 @@ La personnalisation des styles de texte de tableau dans Aspose.Tasks pour .NET o
 Oui, Aspose.Tasks propose diverses fonctionnalités de visualisation pour répondre aux différents besoins de gestion de projet.
 ### Puis-je personnaliser les styles pour des types de tâches spécifiques ?
 Absolument, vous pouvez étendre la personnalisation à différents types de tâches en ajustant les paramètres de champ et de police en conséquence.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

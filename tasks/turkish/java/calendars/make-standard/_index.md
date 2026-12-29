@@ -77,10 +77,6 @@ url: /tr/java/calendars/make-standard/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da varsayılan takvim aspose.tasks ekleme
 
 ## Giriş
@@ -197,10 +193,3 @@ A: Evet, [Aspose web sitesinde](https://purchase.aspose.com/buy) bulunan ücrets
 - [Aspose.Tasks for Java ile projeye takvim ekleme](/tasks/java/calendars/create/)
 - [Aspose.Tasks ile Java'da Proje Takvimini Ayarlama](/tasks/java/calendars/properties/)
 - [Aspose.Tasks for Java ile Özel Takvim İstisnaları Oluşturma](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

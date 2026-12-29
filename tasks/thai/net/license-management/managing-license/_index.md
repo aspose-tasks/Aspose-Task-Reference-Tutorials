@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/license-management/managing-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการใบอนุญาตโครงการ MS ใน Aspose.Tasks .NET
 
 ## การแนะนำ
@@ -104,9 +100,3 @@ public void ApplyLicenseUsingStream()
 ### ถาม: ฉันสามารถใช้ไฟล์ลิขสิทธิ์เดียวกันสำหรับหลายแอปพลิเคชันได้หรือไม่
 
 ตอบ: ได้ คุณสามารถใช้ไฟล์ลิขสิทธิ์เดียวกันในแอพพลิเคชั่นหลายตัวที่พัฒนาโดยผู้รับอนุญาตรายเดียวกัน อย่างไรก็ตาม ตรวจสอบให้แน่ใจว่าใบอนุญาตของคุณเป็นไปตามข้อกำหนดการใช้งานที่ระบุโดย Aspose
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /fr/java/project-configuration/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer des fichiers MPP avec l'API de gestion de projet Aspose.Tasks
 
 ## Introduction
@@ -107,25 +103,25 @@ L'API peut **exporter le même projet en PDF, HTML, XML ou sous forme de tableau
 
 **GanttChartView** est la classe qui contrôle l'apparence du diagramme de Gantt dans un projet Aspose.Tasks. Apprenez l'art de configurer les vues du diagramme de Gantt dans Aspose.Tasks en utilisant Java. Dans ce tutoriel, nous vous guiderons à travers la personnalisation de la représentation visuelle de votre projet, y compris les couleurs des barres, les polices et les paramètres d'échelle de temps, afin que vos diagrammes de Gantt transmettent exactement les informations dont vous avez besoin.
 
-Prêt à faire le premier pas ? [Tutoriel de configuration de la vue du diagramme de Gantt]({{< relref "configure-gantt-chart" >}})
+Prêt à faire le premier pas ? [Tutoriel de configuration de la vue du diagramme de Gantt](configure-gantt-chart/)
 
 ## Comment créer un fichier MS Project vide dans Aspose.Tasks
 
 `Project` est la classe centrale représentant un fichier Microsoft Project dans Aspose.Tasks. Lancez votre parcours pour gérer efficacement les fichiers Microsoft Project en Java. Ce tutoriel fournit des étapes simples pour créer des fichiers MS Project vides (MPP) à l'aide d'Aspose.Tasks, posant les bases de toute solution de gestion de projet.
 
-Prêt à créer votre fichier de projet vide ? [Tutoriel de création d'un fichier MS Project vide]({{< relref "create-empty-project-file" >}})
+Prêt à créer votre fichier de projet vide ? [Tutoriel de création d'un fichier MS Project vide](create-empty-project-file/)
 
 ## Comment créer et enregistrer un projet vide au format MPP avec Aspose.Tasks
 
 Simplifiez vos tâches de gestion de projet avec Aspose.Tasks pour Java. Apprenez à **créer et enregistrer un fichier MS Project vide au format MPP** sans effort. Notre tutoriel vous guide à travers les étapes, assurant une expérience fluide tandis que vous explorez les capacités d'Aspose.Tasks.
 
-Prêt à simplifier la gestion de projet ? [Tutoriel de création et d'enregistrement d'un projet vide]({{< relref "create-save-mpp" >}})
+Prêt à simplifier la gestion de projet ? [Tutoriel de création et d'enregistrement d'un projet vide](create-save-mpp/)
 
 ## Comment créer et enregistrer un projet vide dans un flux avec Aspose.Tasks
 
 `MemoryStream` (ou `ByteArrayOutputStream` en Java) est un flux en mémoire qui contient des données binaires sans écrire sur le disque. Rationalisez vos tâches de gestion de projet en apprenant à enregistrer un projet dans un flux en Java avec Aspose.Tasks. Ce tutoriel fournit des étapes claires, vous permettant de naviguer facilement dans le processus et d'exporter ultérieurement le projet vers d'autres systèmes.
 
-Prêt à rationaliser vos tâches ? [Tutoriel de création et d'enregistrement dans un flux]({{< relref "create-save-stream" >}})
+Prêt à rationaliser vos tâches ? [Tutoriel de création et d'enregistrement dans un flux](create-save-stream/)
 
 ## Exporter le projet en PDF, HTML et XML
 
@@ -146,16 +142,16 @@ Lorsque vous **enregistrez le projet dans un flux**, vous gagnez en flexibilité
 N'oubliez pas de libérer correctement le flux pour éviter les fuites de mémoire, surtout dans les services à haut débit.
 
 ## Tutoriels de configuration de projet
-### [Configurer la vue du diagramme de Gantt dans les projets Aspose.Tasks]({{< relref "configure-gantt-chart" >}})
+### [Configurer la vue du diagramme de Gantt dans les projets Aspose.Tasks](configure-gantt-chart/)
 Apprenez à configurer la vue du diagramme de Gantt de MS Project dans Aspose.Tasks en utilisant Java. Personnalisez le projet et visualisez‑le dans le diagramme de Gantt étape par étape.
 
-### [Créer un fichier MS Project vide dans Aspose.Tasks]({{< relref "create-empty-project-file" >}})
+### [Créer un fichier MS Project vide dans Aspose.Tasks](create-empty-project-file/)
 Apprenez à créer des fichiers Microsoft Project vides en Java avec Aspose.Tasks. Des étapes simples pour une intégration fluide.
 
-### [Créer et enregistrer un projet vide au format MPP avec Aspose.Tasks]({{< relref "create-save-mpp" >}})
+### [Créer et enregistrer un projet vide au format MPP avec Aspose.Tasks](create-save-mpp/)
 Apprenez à créer et enregistrer un fichier MS Project vide (MPP) en utilisant Aspose.Tasks pour Java. Simplifiez les tâches de gestion de projet sans effort.
 
-### [Créer et enregistrer un projet vide dans un flux avec Aspose.Tasks]({{< relref "create-save-stream" >}})
+### [Créer et enregistrer un projet vide dans un flux avec Aspose.Tasks](create-save-stream/)
 Apprenez à créer et enregistrer des fichiers MS Project vides dans un flux en Java avec Aspose.Tasks, simplifiant les tâches de gestion de projet sans effort.
 
 ## Exemple de code : créer et enregistrer un fichier MPP
@@ -183,12 +179,6 @@ R : Une licence standard d'Aspose.Tasks couvre toutes les fonctionnalités d'exp
 **Testé avec :** Aspose.Tasks for Java dernière version  
 **Auteur :** Aspose  
 
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 
@@ -211,11 +201,3 @@ public class CreateMpp {
 - [Comment créer un fichier de projet vide dans Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Créer une nouvelle activité et définir le répertoire de données avec Aspose.Tasks pour Java](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Définir la date de début du projet dans MS Project avec Aspose.Tasks pour Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

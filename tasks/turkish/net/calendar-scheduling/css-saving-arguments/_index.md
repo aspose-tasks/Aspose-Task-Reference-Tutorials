@@ -33,10 +33,6 @@ url: /tr/net/calendar-scheduling/css-saving-arguments/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projeleri Aspose.Tasks ile Kaydederken CSS Nasıl Özelleştirilir
 
 Bu rehberde, Aspose.Tasks for .NET kullanarak bir Microsoft Project dosyasının HTML dışa aktarımı sırasında **CSS nasıl özelleştirilir** keşfedeceksiniz. CSS kaydetme argümanlarını ayarlayarak, oluşturulan HTML sayfalarının görsel stilini tam olarak kontrol edebilir, çıktıyı markanıza veya raporlama standartlarınıza uygun hale getirebilirsiniz.
@@ -197,12 +193,3 @@ C: Evet, stil sayfasını satır içi yapmak için `HtmlSaveOptions.EmbeddedCss 
 - [MS Project'i Aspose.Tasks ile HTML olarak Kaydet](/tasks/net/saving-options/html-save-options/)
 - [Aspose.Tasks'te Sayfa Kaydetme Geri Aramasını Uygulama](/tasks/net/advanced-concepts/page-saving-callback/)
 - [Aspose.Tasks'te Görüntü Kaydetmeyi Yönetme](/tasks/net/advanced-concepts/image-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

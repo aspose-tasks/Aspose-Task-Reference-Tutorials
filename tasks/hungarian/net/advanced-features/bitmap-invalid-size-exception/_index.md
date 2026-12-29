@@ -10,10 +10,6 @@ url: /hu/net/advanced-features/bitmap-invalid-size-exception/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk képet – Bitmap Invalid Size kivétel kezelése az Aspose.Tasks-ben
 
 Ebben az útmutatóban megtanulja, **hogyan exportáljon képet** egy Microsoft Project fájlból az Aspose.Tasks for .NET segítségével, és ami még fontosabb, hogyan kezelje a `BitmapInvalidSizeException` kivételt, amely a folyamat során előfordulhat. A projekt képként történő exportálása gyakori igény jelentésműszerfalakhoz, dokumentációhoz vagy egyszerűen egy ütemterv vizuális pillanatképe megosztásához. A végére képes lesz **projekt mentésére képként** megbízhatóan, és akár **projekt exportálására PNG** formátumba is, váratlan összeomlások nélkül.
@@ -126,13 +122,6 @@ Növelje a DPI beállításokat (`options.DpiX` és `options.DpiY`) vagy módos�
 
 ## Összegzés
 A fenti lépések követésével most már tudja, **hogyan exportáljon képet** egy projektfájlból, hogyan **mentse a projektet képként**, és hogyan kezelje elegánsan a `BitmapInvalidSizeException` kivételt. Ezek a technikák megerősítik a jelentéskészítési folyamatokat, és biztosítják, hogy a vizuális exportok megbízhatóan működjenek különböző projektméretek és időskálák esetén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

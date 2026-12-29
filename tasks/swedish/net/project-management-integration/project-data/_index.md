@@ -7,10 +7,6 @@ weight: 16
 url: /sv/net/project-management-integration/project-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra projektdata med Aspose.Tasks
 
 ## Introduktion
@@ -98,9 +94,3 @@ S: Absolut, Aspose.Tasks integreras sömlöst med andra .NET-bibliotek, vilket g
 S: Ja, Aspose.Tasks inkluderar avancerade schemaläggningsalgoritmer som hjälper dig att optimera projekttidslinjer och resursutnyttjande.
 ### F: Finns det ett communityforum för Aspose.Tasks-användare?
  S: Ja, du kan hitta användbara resurser och engagera dig med andra Aspose.Tasks-användare på[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

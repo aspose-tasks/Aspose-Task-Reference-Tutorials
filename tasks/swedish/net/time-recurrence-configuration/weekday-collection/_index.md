@@ -7,10 +7,6 @@ weight: 11
 url: /sv/net/time-recurrence-configuration/weekday-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Att bemästra veckodagar i Aspose.Tasks
 
 ## Introduktion
@@ -101,9 +97,3 @@ S: Aspose.Tasks stöder i första hand .NET-språk, men det erbjuder även versi
  S: Se[Aspose.Tasks för .NET-dokumentation](https://reference.aspose.com/tasks/net/) för detaljerad information.
 ### F: Hur får jag en tillfällig licens för Aspose.Tasks för .NET?
  S: Du kan skaffa en tillfällig licens från[sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

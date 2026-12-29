@@ -7,10 +7,6 @@ weight: 16
 url: /es/net/outline-code-page-settings/outline-values/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominar los valores del esquema de MS Project con Aspose.Tasks
 
 ## Introducción
@@ -82,9 +78,3 @@ R: Sí, Aspose.Tasks es compatible con varios marcos .NET, lo que garantiza flex
 R: Sí, puede comprar una licencia temporal para Aspose.Tasks en[aquí](https://purchase.aspose.com/temporary-license/).
 ### P: ¿Dónde puedo encontrar documentación detallada para Aspose.Tasks?
  R: Puede consultar la documentación completa disponible[aquí](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

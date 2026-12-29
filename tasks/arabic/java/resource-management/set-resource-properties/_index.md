@@ -62,10 +62,6 @@ url: /ar/java/resource-management/set-resource-properties/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مورد ms project وتعيين السعر في Aspose.Tasks
 
 ## مقدمة
@@ -167,11 +163,3 @@ rsc.set(Rsc.OVERTIME_RATE, BigDecimal.valueOf(20));
 - [كيفية إنشاء الموارد – إدارة الموارد باستخدام Aspose.Tasks لـ Java](/tasks/java/resource-management/)
 - [إضافة مورد إلى المشروع باستخدام Aspose.Tasks لـ Java](/tasks/java/resource-management/create-resources/)
 - [كيفية إضافة مورد إلى المشروع ومعالجة خصائص تأخير التسوية في Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

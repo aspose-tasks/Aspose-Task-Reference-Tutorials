@@ -7,10 +7,6 @@ weight: 18
 url: /el/net/outline-code-page-settings/page-legend/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση παραμέτρων του MS Project Legends στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -91,9 +87,3 @@ project.Save(DataDir + "WorkWithPageLegend_out.mpp", SaveFileFormat.Mpp);
 Α: Οπωσδήποτε, το Aspose.Tasks για .NET προσφέρει εκτενείς επιλογές προσαρμογής, επιτρέποντάς σας να προσαρμόσετε τους μύθους σελίδων σύμφωνα με τις συγκεκριμένες απαιτήσεις του έργου σας.
 ### Ε: Πού μπορώ να βρω φόρουμ υποστήριξης ή κοινότητας για το Aspose.Tasks για .NET;
  Α: Μπορείτε να αναζητήσετε υποστήριξη και να συνεργαστείτε με την κοινότητα στο[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15), όπου μπορείτε να βρείτε απαντήσεις σε ερωτήματα και να αλληλεπιδράσετε με άλλους προγραμματιστές.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

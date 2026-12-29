@@ -62,10 +62,6 @@ url: /id/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Ketergantungan Tugas Manajemen Proyek di Aspose.Tasks
 
 ## Pendahuluan
@@ -176,9 +172,3 @@ A: Amankan salinan Anda dengan mengunjungi [purchase page](https://purchase.aspo
 - [Buat Tugas Aspose Java – Properti Tugas](/tasks/java/task-properties/)
 - [Baseline Manajemen Proyek – Penjadwalan Tugas dengan Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Cara Membuat Sumber Daya – Manajemen Sumber Daya dengan Aspose.Tasks untuk Java](/tasks/java/resource-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

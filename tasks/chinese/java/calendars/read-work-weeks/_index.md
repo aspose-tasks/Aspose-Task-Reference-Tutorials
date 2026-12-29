@@ -66,10 +66,6 @@ url: /zh/java/calendars/read-work-weeks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 从 MS 日历读取工作周
 
 ## 介绍
@@ -180,16 +176,8 @@ A: Aspose 社区论坛是最佳地点： [Aspose.Tasks forum](https://forum.aspo
 **测试环境：** Aspose.Tasks for Java 24.12（撰写时的最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Tasks for Java 将日历添加到项目](/tasks/java/calendars/create/)
 - [使用 Aspose.Tasks 检索日历例外 – Aspose.Tasks Java 教程](/tasks/java/calendar-exceptions/retrieve/)
 - [如何在 MS Project 中使用 Aspose.Tasks 设置日历并定义工作日](/tasks/java/calendars/define-weekdays/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

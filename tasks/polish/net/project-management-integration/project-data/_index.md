@@ -7,10 +7,6 @@ weight: 16
 url: /pl/net/project-management-integration/project-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowywanie danych projektu za pomocą Aspose.Tasks
 
 ## Wstęp
@@ -98,9 +94,3 @@ O: Oczywiście, Aspose.Tasks bezproblemowo integruje się z innymi bibliotekami 
 O: Tak, Aspose.Tasks zawiera zaawansowane algorytmy planowania, które pomogą Ci zoptymalizować harmonogram projektów i wykorzystanie zasobów.
 ### P: Czy istnieje forum społecznościowe dla użytkowników Aspose.Tasks?
  O: Tak, możesz znaleźć pomocne zasoby i nawiązać kontakt z innymi użytkownikami Aspose.Tasks na stronie[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 28
 url: /pl/net/rate-recurring-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Zarządzanie stawkami i zadania cykliczne
-
 
 ## Wstęp
 
@@ -73,9 +68,3 @@ Dowiedz się, jak zapisywać pliki MS Project w różnych formatach przy użyciu
 Dowiedz się, jak efektywnie obsługiwać podzielone części MS Project za pomocą Aspose.Tasks dla .NET. Usprawnij przepływ pracy w zarządzaniu projektami.
 ### [Zbierz projekt MS dotyczący podzielonych części w Aspose.Tasks](./split-part-collection/)
 Dowiedz się, jak zbierać podzielone części w MS Project przy użyciu Aspose.Tasks dla .NET. Ten kompleksowy samouczek przeprowadzi Cię przez proces krok po kroku.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /vi/java/project-management/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý dự án
 
 ## Giới thiệu
@@ -116,10 +112,3 @@ Trả lời: Bản phát hành ổn định mới nhất (ví dụ, Aspose.Tasks
 **Cập nhật lần cuối:** 2026-04-01  
 **Kiểm tra với:** Aspose.Tasks for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

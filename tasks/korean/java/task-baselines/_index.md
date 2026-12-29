@@ -62,10 +62,6 @@ url: /ko/java/task-baselines/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 작업 기준선
 
 ## 소개
@@ -186,11 +182,3 @@ Aspose.Tasks for Java를 활용해 MS Project에서 작업 기준선을 효율�
 - [Aspose.Tasks와 함께하는 프로젝트 관리 기준선 – 작업 일정](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Aspose.Tasks for Java에서 기준선 기간 설정 방법](/tasks/java/task-baselines/task-baseline-duration/)
 - [MPP 프로젝트 Java 만들기 – Aspose.Tasks로 작업 진행률 변경](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /th/java/project-properties/read-meta-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านคุณสมบัติโครงการ Java ด้วย Aspose.Tasks
 
 ## บทนำ
@@ -126,10 +122,3 @@ A: เยี่ยมชม [Aspose.Tasks forum](https://forum.aspose.com/c/task
 **อัปเดตล่าสุด:** 2026-04-24  
 **ทดสอบด้วย:** Aspose.Tasks for Java (latest release)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

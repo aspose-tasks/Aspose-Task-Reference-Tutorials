@@ -7,10 +7,6 @@ weight: 19
 url: /vi/net/resource-risk-analysis/risk-analysis-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định cấu hình Phân tích rủi ro dự án MS trong Aspose.Tasks
 
 ## Giới thiệu
@@ -118,9 +114,3 @@ Trả lời: Hoàn toàn có thể, Aspose.Tasks tích hợp liền mạch với
 Trả lời: Có, Aspose.Tasks cung cấp tài liệu, hướng dẫn toàn diện và diễn đàn hỗ trợ chuyên dụng để hỗ trợ người dùng sử dụng hiệu quả các tính năng của nó và giải quyết mọi vấn đề gặp phải.
 ### Câu hỏi: Có phiên bản dùng thử cho Aspose.Tasks không?
 Trả lời: Có, người dùng có thể sử dụng phiên bản dùng thử miễn phí của Aspose.Tasks để khám phá các khả năng của nó và xác định tính phù hợp của nó với yêu cầu dự án của họ trước khi mua hàng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

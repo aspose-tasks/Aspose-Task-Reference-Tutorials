@@ -13,10 +13,6 @@ url: /sv/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort kalenderundantag med Aspose.Tasks
 
 ## Introduktion
@@ -193,10 +189,3 @@ Vi har gått igenom hela livscykeln för **delete calendar exception**-operation
 **Senast uppdaterad:** 2026-04-13  
 **Testad med:** Aspose.Tasks för .NET (senaste version)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ url: /zh-hant/java/project-file-operations/save-as-jpeg/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立專案快照 JPEG – 使用 Aspose.Tasks 調整品質
 
 ## 簡介
@@ -137,15 +133,8 @@ A: 可考慮降低 JPEG 品質或透過額外的 `ImageSaveOptions` 設定縮放
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何建立 MPP 檔案 – 使用 Aspose.Tasks 建立與儲存空白 MPP 專案](/tasks/java/project-configuration/create-save-mpp/)
 - [使用 Aspose.Tasks for Java 將專案儲存為範本、CSV 與文字檔](/tasks/java/project-file-operations/save-csv-text-template/)
 - [在 Aspose.Tasks 中建立空白 MS Project 檔案](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

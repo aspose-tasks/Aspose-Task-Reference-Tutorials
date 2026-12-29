@@ -38,10 +38,6 @@ url: /el/java/resource-assignments/calculate-percentages/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να υπολογίσετε το ποσοστό ολοκληρωμένης εργασίας για πόρους με Aspose.Tasks
 
 ## Εισαγωγή
@@ -150,15 +146,8 @@ A: Ναι, μπορείτε να εξερευνήσετε το Aspose.Tasks με
 **Δοκιμή με:** Aspose.Tasks for Java 24.11 (latest release)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να δημιουργήσετε πόρους – Διαχείριση πόρων με Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [Προσθήκη πόρου στο έργο με Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [Διαχείριση κόστους πόρων MS Project με Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

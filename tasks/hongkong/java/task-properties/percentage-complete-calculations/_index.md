@@ -8,10 +8,6 @@ url: /zh-hant/java/task-properties/percentage-complete-calculations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 專案管理 Java：使用 Aspose.Tasks 計算工作完成百分比
 
 ## 介紹
@@ -129,10 +125,3 @@ A: 支援，只要檔案以 .mpp 格式匯出，即可載入。
 **最後更新：** 2026-02-23  
 **測試環境：** Aspose.Tasks for Java 24.11（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

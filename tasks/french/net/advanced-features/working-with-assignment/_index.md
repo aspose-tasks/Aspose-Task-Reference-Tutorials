@@ -7,10 +7,6 @@ weight: 13
 url: /fr/net/advanced-features/working-with-assignment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Travailler avec l'affectation dans Aspose.Tasks
 
 ## Introduction
@@ -115,9 +111,3 @@ A4 : Oui, comme démontré dans ce didacticiel, vous pouvez définir différents
 ### Q5 : Où puis-je trouver de l'aide pour les requêtes liées à Aspose.Tasks ?
 
 A5 : Vous pouvez trouver de l'aide sur le[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) où les experts et les membres de la communauté participent activement aux discussions.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

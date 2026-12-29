@@ -7,10 +7,6 @@ weight: 26
 url: /es/net/resource-risk-analysis/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Gestión de Recursos y Análisis de Riesgos
 
 ## Introducción
@@ -96,9 +92,3 @@ Aprenda a recopilar estadísticas de elementos de riesgo de archivos de MS Proje
 Aprenda a gestionar eficazmente los patrones de riesgo en archivos de Microsoft Project utilizando Aspose.Tasks para .NET. Mejore los resultados del proyecto con potentes herramientas de análisis de riesgos.
 ### [Administre patrones de riesgo en MS Project con Aspose.Tasks](./risk-pattern-collection/)
 Aprenda a analizar y manipular eficazmente patrones de riesgo en archivos de Microsoft Project utilizando Aspose.Tasks para .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

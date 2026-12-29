@@ -41,10 +41,6 @@ url: /ru/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление бюджетом назначения Java с Aspose.Tasks
 
 ## Введение
@@ -186,11 +182,3 @@ A: Значения бюджета хранятся как числовые су
 - [Как рассчитать отклонение стоимости и управлять затратами назначений с Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Мониторинг стоимости проекта с Aspose.Tasks — сверхурочная работа и работа](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Управление затратами ресурсов MS Project с Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

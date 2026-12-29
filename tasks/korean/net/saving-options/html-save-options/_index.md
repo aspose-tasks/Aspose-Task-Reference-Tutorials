@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/saving-options/html-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 MS 프로젝트를 HTML로 저장
 
 ## 소개
@@ -63,9 +59,3 @@ A: 예, Aspose.Tasks는 광범위한 Microsoft Project 파일 버전을 지원�
 A: 물론, 요구 사항에 따라 프로젝트의 특정 페이지나 섹션을 추출하고 포함할 수 있습니다.
 ### Q: Aspose.Tasks에 사용할 수 있는 평가판이 있나요?
 A: 예, Aspose.Tasks의 무료 평가판에 액세스하여 구매하기 전에 기능을 살펴볼 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

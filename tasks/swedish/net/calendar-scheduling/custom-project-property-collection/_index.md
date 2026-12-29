@@ -75,10 +75,6 @@ url: /sv/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så lägger du till en anpassad egenskap i Aspose.Tasks för .NET
 
 ## Introduktion
@@ -235,9 +231,3 @@ A: Du kan besöka Aspose.Tasks‑forumet [Aspose.Tasks forum](https://forum.aspo
 - [Hur man läser inbyggda projektegenskaper med Aspose.Tasks för .NET](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [Hantera MS Project‑attributsamling i Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [Aspose.Tasks anpassade fälttyper – Kalender och schemaläggning](/tasks/net/calendar-scheduling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

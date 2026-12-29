@@ -14,10 +14,6 @@ url: /fr/net/calendar-scheduling/calendar-exception-collection/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le calendrier standard et gérer les exceptions dans Aspose.Tasks
 
 ## Introduction
@@ -172,10 +168,3 @@ En **définissant d’abord un calendrier standard** puis en superposant des exc
 **Dernière mise à jour :** 2026-04-09  
 **Testé avec :** Aspose.Tasks 24.12 pour .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

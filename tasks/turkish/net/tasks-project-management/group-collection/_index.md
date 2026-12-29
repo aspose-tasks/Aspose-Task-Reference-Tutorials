@@ -7,10 +7,6 @@ weight: 26
 url: /tr/net/tasks-project-management/group-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Proje Koleksiyonlarını Yönetme
 
 ## giriiş
@@ -114,9 +110,3 @@ Aspose.Tasks for .NET öncelikle .NET çerçevesini hedefler ancak .NET Core ve 
  Aspose.Tasks for .NET için destek alabilirsiniz.[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15).
 ### Aspose.Tasks for .NET'in deneme sürümü mevcut mu?
  Evet, Aspose.Tasks for .NET'in ücretsiz deneme sürümünü şu adresten indirebilirsiniz:[İnternet sitesi](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

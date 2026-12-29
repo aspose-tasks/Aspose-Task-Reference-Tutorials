@@ -7,10 +7,6 @@ weight: 17
 url: /ja/net/resource-risk-analysis/resource-view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks の MS Project リソース ビュー列をカスタマイズする
 
 ## 導入
@@ -100,9 +96,3 @@ MS Project のリソース ビュー列のカスタマイズは、プロジェ�
 はい、基礎となるプロジェクト データが変更されるたびに、カスタム ビューを更新して再生成できます。
 ### Aspose.Tasks はクロスプラットフォーム開発をサポートしていますか?
 Aspose.Tasks for .NET は主に .NET プラットフォームをターゲットとしていますが、Java やその他のプラットフォームで利用できるバージョンもあります。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/project-management-integration/primavera-database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين قاعدة بيانات MS Project Primavera في Aspose.Tasks
 
 ## مقدمة
@@ -79,9 +75,3 @@ Console.WriteLine("Project UID to read: " + settings.ProjectId);
 ج: بالتأكيد! يوفر Aspose.Tasks for .NET مجموعة غنية من واجهات برمجة التطبيقات لقراءة بيانات المشروع وكتابتها ومعالجتها بتنسيقات مختلفة.
 ### س: هل يوجد منتدى مجتمعي أو قناة دعم متاحة لـ Aspose.Tasks لمستخدمي .NET؟
  ج: نعم، يمكنك زيارة[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15)لدعم المجتمع ومساعدته في أي مشكلات أو استفسارات قد تكون لديك.## أكمل كود المصدر
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

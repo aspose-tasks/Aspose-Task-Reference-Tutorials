@@ -10,10 +10,6 @@ url: /pt/net/advanced-concepts/ole-object-collection/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Arquivos Incorporados de Objetos OLE em Aspose.Tasks
 
 ## Introdução
@@ -130,10 +126,3 @@ R: Você pode buscar suporte e fazer perguntas no fórum do Aspose.Tasks [aqui](
 **Última atualização:** 2026-03-14  
 **Testado com:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

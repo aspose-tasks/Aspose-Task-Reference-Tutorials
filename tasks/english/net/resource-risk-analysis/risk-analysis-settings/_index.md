@@ -7,10 +7,6 @@ weight: 19
 url: /net/resource-risk-analysis/risk-analysis-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuring MS Project Risk Analysis in Aspose.Tasks
 
 ## Introduction
@@ -118,10 +114,3 @@ A: Absolutely, Aspose.Tasks seamlessly integrates with other .NET applications, 
 A: Yes, Aspose.Tasks offers comprehensive documentation, tutorials, and a dedicated support forum to assist users in effectively utilizing its features and resolving any issues encountered.
 ### Q: Is there a trial version available for Aspose.Tasks?
 A: Yes, users can avail of a free trial version of Aspose.Tasks to explore its capabilities and determine its suitability for their project requirements before making a purchase.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

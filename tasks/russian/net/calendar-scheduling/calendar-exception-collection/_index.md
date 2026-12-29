@@ -13,10 +13,6 @@ url: /ru/net/calendar-scheduling/calendar-exception-collection/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить стандартный календарь и обрабатывать исключения в Aspose.Tasks
 
 ## Введение
@@ -171,10 +167,3 @@ A: Да, вы можете указать пользовательские ра�
 **Последнее обновление:** 2026-04-09  
 **Тестировано с:** Aspose.Tasks 24.12 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

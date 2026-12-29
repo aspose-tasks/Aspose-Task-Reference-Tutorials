@@ -38,10 +38,6 @@ url: /ar/java/resource-assignments/leveling-delay-properties/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تعيين مورد باستخدام Aspose.Tasks للغة Java
 
 في هذا الدليل الشامل ستتعلم **كيفية إنشاء تعيين مورد aspotasks** باستخدام مكتبة Aspose.Tasks للغة Java. سواء كنت تبني محرك جدولة مخصص، أو تقوم بأتمتة تحديثات المشاريع الضخمة، أو تحتاج ببساطة إلى التعامل مع ملفات Microsoft Project دون تطبيق سطح المكتب، فإن إتقان هذه الخطوات يتيح لك الحفاظ على دقة بيانات مشروعك والتحكم الكامل فيها.
@@ -174,11 +170,3 @@ System.out.println("Process completed Successfully");
 - [إنشاء تعيينات موارد في Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [إدارة ميزانية التعيين Java باستخدام Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [كيفية إيقاف التعيين واستئناف تعيينات الموارد في Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

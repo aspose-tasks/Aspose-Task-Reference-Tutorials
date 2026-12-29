@@ -68,10 +68,6 @@ url: /it/java/task-baselines/task-baseline-duration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare la durata della baseline per monitorare l'avanzamento del progetto
 
 ## Introduzione
@@ -206,11 +202,3 @@ A: Aspose.Tasks funziona con file .mpp a progetto singolo. Per scenari multi‑p
 - [Crea elenco attività Java – Baseline MS Project usando Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
 - [Crea progetto MPP Java – Modifica avanzamento attività con Aspose.Tasks](/tasks/java/task-properties/change-progress/)
 - [Baseline di gestione progetto – Pianificazione attività con Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

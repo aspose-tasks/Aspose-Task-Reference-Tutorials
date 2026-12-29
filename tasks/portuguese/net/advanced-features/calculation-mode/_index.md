@@ -9,10 +9,6 @@ url: /pt/net/advanced-features/calculation-mode/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Definir o Modo de Cálculo no Aspose.Tasks para .NET
 
 ## Introdução
@@ -175,10 +171,3 @@ A5: Sim, você pode visitar o [Aspose.Tasks forum](https://forum.aspose.com/c/ta
 **Última atualização:** 2026-03-24  
 **Testado com:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

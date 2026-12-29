@@ -52,10 +52,6 @@ url: /vi/java/calendar-exceptions/add-remove/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xóa ngoại lệ trong lịch dự án bằng Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -182,10 +178,3 @@ Quản lý các ngoại lệ lịch là điều thiết yếu để có được
 - [Tạo Lịch Dự Án Aspose – Xác Định Ngày Trong Tuần cho Ngoại Lệ Lịch](/tasks/java/calendar-exceptions/define-weekdays/)
 - [Truy Xuất Ngoại Lệ Lịch với Aspose.Tasks – hướng dẫn asp tasks java](/tasks/java/calendar-exceptions/retrieve/)
 - [Thêm lịch vào dự án với Aspose.Tasks cho Java](/tasks/java/calendars/create/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

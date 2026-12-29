@@ -11,10 +11,6 @@ url: /es/java/task-properties/render-task-sheet/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar proyecto como PDF – Renderizar hoja de tareas en Aspose.Tasks
 
 ## Introducción
@@ -114,10 +110,3 @@ Al seguir estos pasos ha aprendido cómo **guardar proyecto como PDF**, específ
 **Última actualización:** 2026-02-26  
 **Probado con:** Aspose.Tasks para Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

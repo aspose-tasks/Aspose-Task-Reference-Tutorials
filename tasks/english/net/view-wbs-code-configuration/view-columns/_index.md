@@ -7,10 +7,6 @@ weight: 12
 url: /net/view-wbs-code-configuration/view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering MS Project View Columns with Aspose.Tasks for .NET
 
 ## Introduction
@@ -86,9 +82,3 @@ A: Yes, you can download a free trial version from [here](https://releases.aspos
 A: The `MyTextStyleCallback` class demonstrates how to customize text styles for improved visual representation in specific views.
 ### Q: Where can I find additional resources and documentation for Aspose.Tasks?
 A: Refer to the [Aspose.Tasks documentation](https://reference.aspose.com/tasks/net/) for in-depth guidance and resources.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ url: /el/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διαβάσετε και να Γράψετε την Κλίμακα Ρυθμού για Αναθέσεις Πόρων στο Aspose.Tasks
 
 Σε αυτό το σεμινάριο θα ανακαλύψετε **πώς να διαβάζετε** τις ρυθμίσεις κλίμακας ρυθμού και να τις προσαρμόζετε για αναθέσεις πόρων χρησιμοποιώντας το Aspose.Tasks για Java. Είτε δημιουργείτε ένα πρόγραμμα χρονοπρογραμματισμού, ένα εργαλείο αναφορών, είτε απλώς χρειάζεστε αυτοματοποίηση ενημερώσεων έργου, η κατανόηση της διαχείρισης της κλίμακας ρυθμού σας δίνει ακριβή έλεγχο πάνω σε υλικά και εργασιακούς πόρους.
@@ -190,11 +186,3 @@ A: Ναι, μπορείτε να βρείτε υποστήριξη και να �
 - [Δημιουργία Αναθέσεων Πόρων στο Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Πώς να Τροποποιήσετε τις Αναθέσεις – Ανάγνωση Κοινόχρηστων Πόρων με Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Πώς να Προσθέσετε Σημειώσεις σε Αναθέσεις Πόρων στο Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

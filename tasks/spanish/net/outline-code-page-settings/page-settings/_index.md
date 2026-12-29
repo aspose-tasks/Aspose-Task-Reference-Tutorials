@@ -7,10 +7,6 @@ weight: 20
 url: /es/net/outline-code-page-settings/page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar los ajustes de la página de MS Project con Aspose.Tasks
 
 ## Introducción
@@ -83,9 +79,3 @@ R: Aspose.Tasks admite una amplia gama de tamaños de papel, incluidos tamaños 
 R: Ciertamente, puede integrar esta funcionalidad en el flujo de trabajo de su aplicación para automatizar la configuración de la página.
 ### P: ¿Aspose.Tasks ofrece soporte para diferentes formatos de archivo además de .mpp?
 R: Sí, Aspose.Tasks admite varios formatos de archivo como XML, MPT y HTML, entre otros.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

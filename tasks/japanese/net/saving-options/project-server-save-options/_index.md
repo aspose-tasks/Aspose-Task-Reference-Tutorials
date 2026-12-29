@@ -7,10 +7,6 @@ weight: 16
 url: /ja/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のサーバー保存 MS プロジェクト オプション
 
 ## 導入
@@ -77,9 +73,3 @@ A: はい、Aspose.Tasks はスレッドセーフになるように設計され�
 A: はい、要件に合わせて、プロジェクト名、タイムアウト、ポーリング間隔などの保存オプションを調整できます。
 ### Q: Aspose.Tasks のサポートはどこで見つけられますか?
  A: 次のサイトでサポートと支援を見つけることができます。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

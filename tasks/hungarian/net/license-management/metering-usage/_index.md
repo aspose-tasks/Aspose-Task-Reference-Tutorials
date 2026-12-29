@@ -7,10 +7,6 @@ weight: 17
 url: /hu/net/license-management/metering-usage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az MS Project használatának mérése az Aspose.Tasks segítségével .NET-hez
 
 ## Bevezetés
@@ -83,9 +79,3 @@ V: Igen, internetkapcsolat szükséges az Aspose szervereivel való kommunikáci
 V: Igen, valós időben nyomon követheti a felhasználást az elköltött kreditek és a felhasznált bájtok időszakos ellenőrzésével.
 ### K: A mérési MS Project használat elérhető a próbaverzióban?
 V: Igen, az MS Project használatának mérése az Aspose.Tasks for .NET próbaverziójában és licencelt verziójában is elérhető.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

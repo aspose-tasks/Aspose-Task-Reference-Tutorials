@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/advanced-features/working-with-assignment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Работа с назначениями в Aspose.Tasks
 
 ## Введение
@@ -115,9 +111,3 @@ resourceAssignment.Set(Asn.WorkContour, WorkContourType.Turtle);
 ### Вопрос 5: Где я могу найти поддержку по запросам, связанным с Aspose.Tasks?
 
 A5: Вы можете найти поддержку на[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15) где эксперты и члены сообщества активно участвуют в дискуссиях.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

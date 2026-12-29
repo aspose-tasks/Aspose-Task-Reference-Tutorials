@@ -11,10 +11,6 @@ url: /id/java/project-file-operations/update-project-reschedule-work/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jadwalkan Ulang Pekerjaan yang Belum Selesai dan Perbarui File MS Project dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -126,10 +122,3 @@ A: Tentu saja. Gunakan `SaveFileFormat.MPP` untuk menyimpan dalam format native 
 **Terakhir Diperbarui:** 2026-03-29  
 **Diuji Dengan:** Aspose.Tasks untuk Java 24.11  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

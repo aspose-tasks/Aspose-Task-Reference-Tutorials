@@ -7,10 +7,6 @@ weight: 14
 url: /th/net/task-table-management/table-text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับแต่งคำแนะนำสไตล์ข้อความตารางใน Aspose.Tasks
 
 ## การแนะนำ
@@ -83,9 +79,3 @@ catch (NotSupportedException ex)
 ใช่ Aspose.Tasks นำเสนอฟีเจอร์การแสดงภาพที่หลากหลายเพื่อตอบสนองความต้องการการจัดการโครงการที่แตกต่างกัน
 ### ฉันสามารถปรับแต่งสไตล์สำหรับประเภทงานเฉพาะได้หรือไม่?
 แน่นอน คุณสามารถขยายการปรับแต่งไปยังงานประเภทต่างๆ ได้โดยการปรับการตั้งค่าฟิลด์และแบบอักษรให้สอดคล้องกัน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

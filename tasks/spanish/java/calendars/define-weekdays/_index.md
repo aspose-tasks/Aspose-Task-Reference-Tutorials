@@ -76,10 +76,6 @@ url: /es/java/calendars/define-weekdays/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer el calendario en MS Project y definir los días laborables
 
 En este tutorial aprenderá **cómo establecer el calendario** en un archivo de MS Project de forma programática, definirá los días laborables y configurará días laborables personalizados usando la biblioteca Aspose.Tasks para Java. Ya sea que esté construyendo un motor de programación, integrándose con sistemas ERP, o necesite generar un plan de proyecto sin abrir Microsoft Project, los pasos a continuación le mostrarán cómo crear un calendario, establecer horas laborables diarias y agregar días laborables de fin de semana en solo unas pocas líneas de código.
@@ -210,10 +206,3 @@ Ahora sabe **cómo establecer el calendario** en MS Project, definir los días l
 - [Agregar calendario al proyecto con Aspose.Tasks para Java](/tasks/java/calendars/create/)
 - [Determinar días laborables y horas laborables con Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [Agregar festivos al calendario y guardar como MPP con Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

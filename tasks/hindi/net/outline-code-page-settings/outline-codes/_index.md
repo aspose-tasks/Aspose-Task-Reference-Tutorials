@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/outline-code-page-settings/outline-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Tasks में प्रोजेक्ट आउटलाइन कोड प्रबंधित करें
 
 ## परिचय
@@ -77,9 +73,3 @@ foreach (var task in project.RootTask.SelectAllChildTasks())
 उ: हाँ, आप इसकी विशेषताओं और क्षमताओं का मूल्यांकन करने के लिए वेबसाइट से Aspose.Tasks का निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं।
 ### प्रश्न: मुझे Aspose.Tasks के लिए सहायता कहाँ से मिल सकती है?
  उत्तर: आप यहां फोरम पर जाकर Aspose.Tasks के लिए समर्थन प्राप्त कर सकते हैं[Aspose.कार्य फोरम](https://forum.aspose.com/c/tasks/15).## संपूर्ण स्रोत कोड
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ url: /ja/java/resource-management/extended-resource-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.Tasks で拡張属性を作成する方法
 
 ## はじめに
@@ -204,9 +200,3 @@ A: `resource.getExtendedAttributes()` を呼び出してコレクションを反
 - [リソースの作成方法 – Aspose.Tasks for Java によるリソース管理](/tasks/java/resource-management/)
 - [カスタムフィールドの作成 – 拡張属性の処理](/tasks/java/project-management/extended-attributes/)
 - [プロジェクトの作成方法 – Aspose.Tasks で新しいタスク属性を設定](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

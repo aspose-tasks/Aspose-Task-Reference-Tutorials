@@ -62,10 +62,6 @@ url: /zh/java/resource-management/set-resource-properties/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 添加资源 ms 项目并在 Aspose.Tasks 中设置费率
 
 ## 介绍
@@ -167,10 +163,3 @@ rsc.set(Rsc.OVERTIME_RATE, BigDecimal.valueOf(20));
 - [如何创建资源 – 使用 Aspose.Tasks for Java 进行资源管理](/tasks/java/resource-management/)
 - [使用 Aspose.Tasks for Java 向项目添加资源](/tasks/java/resource-management/create-resources/)
 - [如何在 Aspose.Tasks 中向项目添加资源并处理平衡延迟属性](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

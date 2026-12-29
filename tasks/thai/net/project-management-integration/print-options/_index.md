@@ -7,10 +7,6 @@ weight: 14
 url: /th/net/project-management-integration/print-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดค่าตัวเลือกการพิมพ์โครงการ MS ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -67,9 +63,3 @@ if (project.GetPageCount(Timescale.ThirdsOfMonths) <= 280)
  ตอบ: ได้ ผู้ใช้สามารถเข้าถึงการสนับสนุนทางเทคนิคที่ครอบคลุมผ่านทาง[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15)โดยสามารถขอความช่วยเหลือและคำแนะนำจากผู้เชี่ยวชาญได้
 ### ถาม: ฉันสามารถประเมิน Aspose.Tasks สำหรับ .NET ก่อนตัดสินใจซื้อได้หรือไม่
  ตอบ: แน่นอน! คุณสามารถทดลองใช้ Aspose.Tasks สำหรับ .NET ฟรีได้จาก[ที่นี่](https://releases.aspose.com/) เพื่อสำรวจคุณสมบัติและฟังก์ชันการทำงานก่อนตัดสินใจ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

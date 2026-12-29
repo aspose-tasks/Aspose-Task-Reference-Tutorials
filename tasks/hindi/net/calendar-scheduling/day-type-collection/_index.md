@@ -7,10 +7,6 @@ weight: 28
 url: /hi/net/calendar-scheduling/day-type-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में दिवस प्रकार संग्रह का प्रबंधन
 
 ## परिचय
@@ -147,9 +143,3 @@ A2: हाँ, .NET के लिए Aspose.Tasks .NET कोर और .NET फ
 ### Q5: क्या मैं .NET के लिए Aspose.Tasks के लिए एक अस्थायी लाइसेंस खरीद सकता हूँ?
 
  A5: हाँ, अस्थायी लाइसेंस खरीद के लिए उपलब्ध हैं[Aspose वेबसाइट](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

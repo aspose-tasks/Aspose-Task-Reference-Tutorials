@@ -10,10 +10,6 @@ url: /hu/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt alapvonal beállítása – Feladat alapvonal kezelése az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -136,13 +132,6 @@ A: Igen, a fejlesztők hozzáférhetnek átfogó dokumentációhoz, útmutatókh
 
 **Q: Elérhető-e próbaverzió az Aspose.Tasks for .NET-hez?**  
 A: Igen, a fejlesztők ingyenes próbaverziót szerezhetnek az Aspose.Tasks for .NET-ből [itt](https://releases.aspose.com/), lehetővé téve a funkciók és képességek értékelését vásárlási döntés előtt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

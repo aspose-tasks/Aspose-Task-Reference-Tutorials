@@ -49,10 +49,6 @@ url: /th/java/task-properties/add-extended-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแอตทริบิวต์ขยายของงานด้วย Aspose.Tasks Java
 
 ## บทนำ
@@ -192,11 +188,3 @@ project.save(dataDir + "PlainTextExtendedAttribute_out.mpp", SaveFileFormat.Mpp)
 - [คอลัมน์แบบกำหนดเองและแอตทริบิวต์ขยายในการจัดการโครงการ Java](/tasks/java/project-management/extended-attributes/)
 - [อ่านแอตทริบิวต์งานที่ขยายด้วย Aspose.Tasks for Java](/tasks/java/task-properties/extended-task-attributes/)
 - [วิธีสร้าง Project aspose.tasks – ตั้งค่าแอตทริบิวต์งานใหม่](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

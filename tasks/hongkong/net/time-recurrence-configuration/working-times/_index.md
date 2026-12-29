@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/time-recurrence-configuration/working-times/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中配置工作時間
 
 ## 介紹
@@ -90,9 +86,3 @@ foreach (var day in weekDays)
 Aspose.Tasks支援多種檔案格式，實現專案資料的無縫匯入/匯出操作。
 ### Aspose.Tasks 更新發佈的頻率是多少？
 定期發布更新以確保與最新技術的兼容性並解決用戶回饋。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

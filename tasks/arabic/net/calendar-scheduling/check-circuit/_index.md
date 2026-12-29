@@ -14,10 +14,6 @@ url: /ar/net/calendar-scheduling/check-circuit/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية فحص الدائرة في Aspose.Tasks
 
 ## مقدمة
@@ -116,10 +112,3 @@ catch (TasksException ex)
 **آخر تحديث:** 2026-04-09  
 **تم الاختبار مع:** Aspose.Tasks for .NET (latest version)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

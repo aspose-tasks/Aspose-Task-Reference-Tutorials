@@ -68,10 +68,6 @@ url: /th/java/calendar-exceptions/retrieve/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงข้อมูลข้อยกเว้นของปฏิทินใน Java ด้วย Aspose.Tasks
 
 ## บทนำ
@@ -180,13 +176,6 @@ for (Calendar cal : project.getCalendars()) {
 **ทดสอบด้วย:** Aspose.Tasks for Java 24.11  
 **ผู้เขียน:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 ```
@@ -214,11 +203,3 @@ for (Calendar cal : project.getCalendars()) {
 - [สร้างข้อยกเว้นของปฏิทินแบบกำหนดเองด้วย Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
 - [วิธีใช้ Aspose.Tasks เพื่อดึงข้อมูลปฏิทิน MS Project](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [วิธีอ่าน Workweeks Java จากปฏิทิน MS Project ด้วย Aspose.Tasks](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

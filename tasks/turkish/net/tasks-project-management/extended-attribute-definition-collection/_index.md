@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Master Genişletilmiş Nitelik Tanımları MS Projesi
 
 ## giriiş
@@ -98,9 +94,3 @@ C: Kesinlikle, tanımladığınız belirli kriterlere göre özel alanları hesa
 C: Aspose.Tasks çeşitli .NET çerçeveleriyle uyumludur, esneklik ve entegrasyon kolaylığı sağlar.
 ### S: Aspose.Tasks için daha fazla kaynağı ve desteği nerede bulabilirim?
  C: Ziyaret edebilirsiniz[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) destek için ve belgeleri inceleyin[Burada](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

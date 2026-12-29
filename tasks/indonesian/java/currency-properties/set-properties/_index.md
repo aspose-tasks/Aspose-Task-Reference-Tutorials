@@ -80,10 +80,6 @@ url: /id/java/currency-properties/set-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengubah simbol mata uang di Aspose.Tasks – Panduan Java
 
 ## Pendahuluan
@@ -176,13 +172,6 @@ Anda kini tahu **cara mengubah simbol mata uang** dalam proyek Aspose.Tasks meng
 **Diuji Dengan:** Aspose.Tasks for Java 24.11  
 **Penulis:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.CurrencySymbolPositionType;
 import com.aspose.tasks.Prj;
@@ -218,11 +207,3 @@ System.out.println("Process completed Successfully");
 - [properti proyek java – Ekstrak simbol mata uang dari MPP menggunakan Aspose.Tasks untuk Java](/tasks/java/currency/currency-symbols/)
 - [Baca Properti Mata Uang Java dengan Proyek Aspose.Tasks](/tasks/java/currency-properties/read-properties/)
 - [Kelola Kode Mata Uang Java dengan Aspose.Tasks](/tasks/java/currency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

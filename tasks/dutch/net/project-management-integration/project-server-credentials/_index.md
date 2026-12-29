@@ -7,10 +7,6 @@ weight: 22
 url: /nl/net/project-management-integration/project-server-credentials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Server-referenties beheren in Aspose.Tasks
 
 ## Invoering
@@ -89,9 +85,3 @@ A: Absoluut, Aspose.Tasks voor .NET biedt uitgebreide ondersteuning voor de toeg
 A: Ja, Aspose.Tasks voor .NET biedt flexibele licentieopties, inclusief tijdelijke licenties voor proefdoeleinden en volledige licenties voor commercieel gebruik.
 ### Vraag: Waar kan ik hulp of ondersteuning zoeken voor Aspose.Tasks voor .NET?
  A: Voor vragen of hulp met betrekking tot Aspose.Tasks voor .NET kunt u het ondersteuningsforum bezoeken op[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15).## Volledige broncode
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

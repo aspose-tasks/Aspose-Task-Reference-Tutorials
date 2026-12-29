@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/rate-recurring-tasks/handling-rates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการอัตราโครงการ MS ด้วย Aspose.Tasks สำหรับ .NET
 
 ## การแนะนำ
@@ -83,9 +79,3 @@ rate2.CostPerUse = 2m;
 ตอบ: ได้ คุณสามารถใช้การคำนวณอัตราแบบกำหนดเองได้โดยใช้ Aspose.Tasks เพื่อให้ตรงตามข้อกำหนดเฉพาะของโปรเจ็กต์
 ### ถาม: มีฟอรัมชุมชนหรือการสนับสนุนสำหรับผู้ใช้ Aspose.Tasks หรือไม่
  ตอบ: ได้ คุณสามารถเยี่ยมชมได้[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15)เพื่อขอความช่วยเหลือและโต้ตอบกับผู้ใช้รายอื่น
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

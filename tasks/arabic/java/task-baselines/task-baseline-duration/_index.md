@@ -65,10 +65,6 @@ url: /ar/java/task-baselines/task-baseline-duration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين مدة الخط الأساسي لتتبع تقدم المشروع
 
 ## مقدمة
@@ -202,11 +198,3 @@ for (TimephasedData data : baseline.getTimephasedData()) {
 - [إنشاء قائمة مهام Java – خط أساسي لمشروع MS باستخدام Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
 - [إنشاء مشروع MPP Java – تغيير تقدم المهمة باستخدام Aspose.Tasks](/tasks/java/task-properties/change-progress/)
 - [خط أساسي لإدارة المشروع – جدولة المهام باستخدام Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

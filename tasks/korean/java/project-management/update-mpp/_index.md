@@ -52,10 +52,6 @@ url: /ko/java/project-management/update-mpp/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 작업 추가 및 MPP 파일 업데이트 방법
 
 ## 소개
@@ -171,11 +167,3 @@ A: 예—`project.save("output.pdf", SaveFileFormat.Pdf);` 또는 `SaveFileForma
 - [MPP 파일 만들기 – Aspose.Tasks로 빈 프로젝트를 만들고 MPP 형식으로 저장](/tasks/java/project-configuration/create-save-mpp/)
 - [프로젝트 만들기 – Aspose.Tasks로 새 작업 속성 설정](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Java 작업 목록 만들기 – Aspose.Tasks를 사용한 MS Project 기준선](/tasks/java/task-baselines/create-task-baseline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

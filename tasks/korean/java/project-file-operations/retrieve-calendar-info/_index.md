@@ -9,10 +9,6 @@ url: /ko/java/project-file-operations/retrieve-calendar-info/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 MS Project 캘린더 정보 검색하는 방법
 
 ## 소개
@@ -157,10 +153,3 @@ A: 문서는 [여기](https://reference.aspose.com/tasks/java/)에서 확인할 
 **Last Updated:** 2026-03-27  
 **Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

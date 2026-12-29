@@ -7,10 +7,6 @@ weight: 17
 url: /zh-hant/net/outline-code-page-settings/outline-value-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 管理 MS 專案大綱值
 
 ## 介紹
@@ -114,9 +110,3 @@ foreach (var outlineValue in outlineValues)
 答：是的，Aspose.Tasks 提供了廣泛的 API，可以根據您的要求自訂大綱值的外觀和行為。
 ### Q：在哪裡可以找到 Aspose.Tasks 的其他資源和支援？
 答：您可以訪問[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15)尋求社區支持並探索[文件](https://reference.aspose.com/tasks/net/)有關 API 和功能的詳細資訊。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

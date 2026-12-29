@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/text-view-configuration/timeline-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Proje Zaman Çizelgesi Görünümlerinde Uzmanlaşma
 
 ## giriiş
@@ -82,9 +78,3 @@ Kesinlikle! Aspose.Tasks, zaman çizelgesi görünümünde her görevin görün�
  Evet, ücretsiz deneme sürümünü keşfedebilirsiniz[Burada](https://releases.aspose.com/).
 ### Aspose.Tasks için geçici lisansı nasıl edinebilirim?
  Geçici lisans alın[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

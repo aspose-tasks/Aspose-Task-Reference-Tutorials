@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/outline-code-page-settings/outline-code-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรวบรวมโครงการ MS ของรหัสเค้าร่างใน Aspose.Tasks
 
 ## การแนะนำ
@@ -101,9 +97,3 @@ Console.WriteLine("Is outline codes contains the inserted value: " + task.Outlin
 ตอบ: แน่นอนว่า Aspose.Tasks สำหรับ .NET มีตัวเลือกมากมายสำหรับการปรับแต่งรูปแบบเอาต์พุตตามความต้องการของคุณ
 ### ถาม: ฉันจะค้นหาการสนับสนุนหรือแหล่งข้อมูลเพิ่มเติมสำหรับ Aspose.Tasks สำหรับ .NET ได้ที่ไหน
  ตอบ: คุณสามารถเยี่ยมชมได้ที่[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15) สำหรับความช่วยเหลือหรือข้อสงสัยเกี่ยวกับ Aspose.Tasks สำหรับ .NET
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

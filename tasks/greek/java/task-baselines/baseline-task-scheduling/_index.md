@@ -51,10 +51,6 @@ url: /el/java/task-baselines/baseline-task-scheduling/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε τη βάση αναφοράς και να προγραμματίσετε εργασίες με Aspose.Tasks
 
 Σε αυτόν τον οδηγό θα ανακαλύψετε **πώς να διαβάσετε τη βάση αναφοράς** πληροφορίες και να προγραμματίσετε εργασίες προγραμματιστικά χρησιμοποιώντας το Aspose.Tasks για Java. Στο τέλος του σεμιναρίου, θα μπορείτε να καταγράψετε το αρχικό σχέδιο του έργου, να το συγκρίνετε με την πραγματική πρόοδο και να δημιουργήσετε αναφορές διακύμανσης — όλα χωρίς να χρειάζεται εγκατεστημένο το Microsoft Project.
@@ -169,11 +165,3 @@ System.out.println("Baseline Finish: " + baseline.getFinish());
 - [Δημιουργία λίστας εργασιών Java – Βάση MS Project χρησιμοποιώντας Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
 - [Πώς να ορίσετε τη διάρκεια βάσης στο Aspose.Tasks για Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Δημιουργία έργου MPP Java – Αλλαγή προόδου εργασίας με Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -82,10 +82,6 @@ url: /fr/java/project-data-reading/read-group-definition/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lire les données de définition de groupe dans Aspose.Tasks pour Java
 
 ## Introduction
@@ -222,11 +218,3 @@ Dans ce tutoriel, nous avons parcouru **comment lire les données de définition
 - [Comment lire les informations du projet depuis Microsoft Project avec Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [Comment obtenir les champs de tableau et lire les données de tableau dans Aspose.Tasks](/tasks/java/project-data-reading/read-table-data/)
 - [read gantt chart java – Extraire des données Gantt spécifiques](/tasks/java/project-data-reading/read-specific-gantt-chart-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ schemas:
       logic must be implemented externally if required.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Track Project Budget with Cost Accrual Types in Aspose.Tasks
 
 ## Introduction
@@ -171,15 +167,8 @@ A: No, the library currently supports the four built‑in types only; custom log
 **Tested With:** Aspose.Tasks 24.8 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Aspose.Tasks Calendar and Scheduling](/tasks/net/calendar-scheduling/)
 - [Handling MS Project Rates with Aspose.Tasks for .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [Effortlessly Manage MS Project Resources with Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

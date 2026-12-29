@@ -39,10 +39,6 @@ url: /pt/java/resource-assignments/leveling-delay-properties/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Atribuição de Recurso com Aspose.Tasks para Java
 
 Neste guia abrangente, você aprenderá **como criar atribuição de recurso aspotasks** usando a biblioteca Aspose.Tasks para Java. Seja construindo um mecanismo de agendamento personalizado, automatizando atualizações em massa de projetos, ou simplesmente precisando manipular arquivos do Microsoft Project sem o aplicativo de desktop, dominar estas etapas permite que você mantenha os dados do seu projeto precisos e totalmente controláveis.
@@ -173,11 +169,3 @@ A: Solicite uma licença temporária na [temporary license page](https://purchas
 - [Criar Atribuições de Recurso no Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Gerenciar Orçamento de Atribuição Java usando Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Como Parar Atribuição e Retomar Atribuições de Recurso no Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

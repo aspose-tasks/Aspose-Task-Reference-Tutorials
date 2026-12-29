@@ -41,10 +41,6 @@ url: /ar/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة مقياس المعدل وكتابة مقياس المعدل لتعيينات الموارد في Aspose.Tasks
 
 في هذا البرنامج التعليمي ستكتشف **كيفية قراءة المعدل** وضبطه لتعيينات الموارد باستخدام Aspose.Tasks للـ Java. سواء كنت تبني أداة جدولة، أو أداة تقارير، أو تحتاج ببساطة إلى أتمتة تحديثات المشروع، فإن إتقان تعديل مقياس المعدل يمنحك تحكمًا دقيقًا في الموارد المادية والعملية.
@@ -192,11 +188,3 @@ ResourceAssignment resavedNonMaterialResourceAssignment = resavedProject.getReso
 - [إنشاء تعيينات الموارد في Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [كيفية تعديل التعيينات – قراءة الموارد المشتركة مع Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [كيفية إضافة ملاحظات إلى تعيينات الموارد في Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

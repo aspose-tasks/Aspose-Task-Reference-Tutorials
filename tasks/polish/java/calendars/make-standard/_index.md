@@ -77,10 +77,6 @@ url: /pl/java/calendars/make-standard/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać domyślny kalendarz aspose.tasks w Javie
 
 ## Wprowadzenie
@@ -195,10 +191,3 @@ O: Tak, możesz wypróbować darmową wersję próbną dostępną na [stronie As
 - [Dodaj kalendarz do projektu przy użyciu Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Jak ustawić kalendarz projektu w Javie z Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Utwórz własne wyjątki kalendarza przy użyciu Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

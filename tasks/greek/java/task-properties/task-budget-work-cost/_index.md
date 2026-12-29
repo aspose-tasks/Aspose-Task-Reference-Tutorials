@@ -11,10 +11,6 @@ url: /el/java/task-properties/task-budget-work-cost/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διαχειριστείτε τον Προϋπολογισμό, την Εργασία και το Κόστος στο Aspose.Tasks Java
 
 Η διαχείριση των οικονομικών ενός έργου είναι βασική ευθύνη για κάθε διαχειριστή έργου. Σε αυτό το σεμινάριο θα ανακαλύψετε **πώς να διαχειριστείτε τον προϋπολογισμό** για εργασίες, εργασία και πόρους χρησιμοποιώντας το Aspose.Tasks Java API, και επίσης θα δείτε πώς να **υπολογίσετε το κόστος της εργασίας** όταν χρειάζεστε ακριβή οικονομική αναφορά. Στο τέλος του οδηγού θα μπορείτε να διαβάζετε, να εμφανίζετε και να χειρίζεστε πεδία σχετιζόμενα με τον προϋπολογισμό απευθείας από τα αρχεία Microsoft Project σας.
@@ -117,10 +113,3 @@ A: Ανατρέξτε στην τεκμηρίωση **[εδώ](https://reference
 **Τελευταία Ενημέρωση:** 2026-02-28  
 **Δοκιμάστηκε Με:** Aspose.Tasks for Java 24.10  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

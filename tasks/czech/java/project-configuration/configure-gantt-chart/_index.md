@@ -83,10 +83,6 @@ url: /cs/java/project-configuration/configure-gantt-chart/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit aktivitu a nastavit adresář dat pomocí Aspose.Tasks pro Java
 
 ## Úvod
@@ -232,11 +228,3 @@ Nyní víte **jak vytvořit aktivitu**, nastavit adresář dat, definovat a při
 - [Jak vytvořit prázdný soubor projektu v Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Jak vytvořit soubor MPP – Vytvořit a uložit prázdný projekt ve formátu MPP pomocí Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Jak vytvořit projekt aspose.tasks – Nastavit nové atributy úkolu](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

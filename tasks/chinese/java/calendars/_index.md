@@ -54,10 +54,6 @@ url: /zh/java/calendars/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 日历
 
 ## 介绍
@@ -201,10 +197,3 @@ Learn how to update MS Project calendars to MPP format effortlessly using Aspose
 - [使用 Aspose.Tasks for Java 将日历添加到项目](/tasks/java/calendars/create/)
 - [使用 Aspose.Tasks 确定工作日和工作时间](/tasks/java/calendars/working-hours/)
 - [使用 Aspose.Tasks for Java 创建自定义日历例外](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ar/java/vba-integration/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ماكرو VBA Java – تكامل VBA
 
 ## مقدمة
@@ -83,12 +79,6 @@ weight: 35
 ## دروس تكامل VBA
 ### [العمل مع تكامل VBA في Aspose.Tasks](./work-with-vba/)
 حسّن إدارة المشاريع باستخدام Aspose.Tasks for Java - أطلق تكامل VBA لسير عمل مبسط. استكشف الآن لتتبع مهام فعال!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

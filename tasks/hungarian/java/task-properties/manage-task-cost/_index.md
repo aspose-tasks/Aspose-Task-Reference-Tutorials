@@ -10,10 +10,6 @@ url: /hu/java/task-properties/manage-task-cost/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt költségeltérés kiszámítása az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -134,10 +130,3 @@ A: Látogasd meg a támogatási fórumot **[here](https://forum.aspose.com/c/tas
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

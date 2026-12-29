@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/time-recurrence-configuration/defining-weekdays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET'te Hafta İçi Günlerde Uzmanlaşmak
 
 ## giriiş
@@ -122,9 +118,3 @@ Gerektiğinde hafta içi günleri kaldırmak için Aspose.Tasks kütüphanesi ta
 Evet, hafta içi günlerde yapılan değişiklikler kaydedildiğinde proje dosyasına yansıtılır.
 ### Aspose.Tasks'ı diğer programlama dilleriyle kullanabilir miyim?
 Aspose.Tasks çeşitli programlama dillerini destekler ancak buradaki örnekler özellikle .NET içindir.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

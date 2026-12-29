@@ -7,10 +7,6 @@ weight: 25
 url: /id/net/advanced-features/repetition-by-month-day/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengulangan berdasarkan Hari Bulan di Aspose.Tugas
 
 ## Perkenalan
@@ -111,9 +107,3 @@ A3: Tentu saja, Aspose.Tasks menawarkan berbagai fitur untuk manajemen proyek, t
 ### Q5: Di mana saya bisa mencari bantuan jika saya menemui masalah atau memiliki pertanyaan?
 
  A5: Anda dapat mengunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) untuk mencari dukungan dari komunitas atau tim Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/resource-risk-analysis/managing-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Aspose.Tasks segítségével könnyedén kezelheti az MS Project erőforrásait
 
 ## Bevezetés
@@ -68,9 +64,3 @@ V: Természetesen az Aspose.Tasks for .NET kiterjedt funkcionalitást kínál az
 V: Igen, az Aspose.Tasks for .NET támogatja a projektadatok exportálását különféle formátumokba, többek között MPP, PDF, XLSX és HTML formátumokba.
 ### K: Hol találhatok további segítséget vagy támogatást az Aspose.Tasks for .NET-hez?
  V: További segítségért vagy támogatásért keresse fel a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) vagy hivatkozzon a[dokumentáció](https://reference.aspose.com/tasks/net/) az Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

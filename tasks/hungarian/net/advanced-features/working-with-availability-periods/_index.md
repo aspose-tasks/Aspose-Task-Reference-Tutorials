@@ -14,10 +14,6 @@ url: /hu/net/advanced-features/working-with-availability-periods/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erőforrás hozzáadása a projekthez és elérhetőség beállítása az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -134,10 +130,3 @@ A5: Igen, ideiglenes licencek elérhetők [itt](https://purchase.aspose.com/temp
 **Utolsó frissítés:** 2026-04-06  
 **Tesztelve ezzel:** Aspose.Tasks for .NET (legújabb stabil kiadás)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

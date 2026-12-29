@@ -78,10 +78,6 @@ url: /vi/java/calendars/create/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm lịch vào MS Project với Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -189,17 +185,8 @@ A: Diễn đàn cộng đồng Aspose.Tasks là một nguồn tài nguyên tuy�
 **Được kiểm tra với:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Tác giả:** Aspose  
 
-
-
 ## Các hướng dẫn liên quan
 
 - [Cách xác định các ngày trong tuần trong Lịch MS Project – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Cách đặt Lịch dự án Java với Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Tạo ngoại lệ Lịch tùy chỉnh với Aspose.Tasks cho Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

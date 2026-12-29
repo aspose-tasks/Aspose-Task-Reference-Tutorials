@@ -7,10 +7,6 @@ weight: 25
 url: /el/net/tasks-project-management/grouping-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποτελεσματική ομαδοποίηση εργασιών MS Project με Aspose.Tasks
 
 ## Εισαγωγή
@@ -90,9 +86,3 @@ foreach (var criterion in group.GroupCriteria)
 Οπωσδήποτε, το Aspose.Tasks παρέχει επιλογές για την προσαρμογή της εμφάνισης ομαδοποιημένων εργασιών, συμπεριλαμβανομένων των χρωμάτων κελιών, των γραμματοσειρών και των στυλ.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Tasks για .NET;
  Μπορείτε να βρείτε υποστήριξη και βοήθεια για το Aspose.Tasks για .NET στο[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

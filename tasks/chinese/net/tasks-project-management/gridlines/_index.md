@@ -7,10 +7,6 @@ weight: 23
 url: /zh/net/tasks-project-management/gridlines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 MS Project 中为 Aspose.Tasks 自定义网格线
 
 ## 介绍
@@ -119,9 +115,3 @@ project.Save(DataDir + "PrintProjectPagesToSeparateFiles_out.png", options);
 ### Q5：Aspose.Tasks for .NET 有试用版吗？
 
 答：是的，您可以下载免费试用版[Aspose.Tasks for .NET 来自](https://forum.aspose.com/c/tasks/15)。在购买之前探索其功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

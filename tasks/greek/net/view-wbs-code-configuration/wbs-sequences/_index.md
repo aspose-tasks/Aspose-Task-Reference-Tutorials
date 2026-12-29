@@ -7,10 +7,6 @@ weight: 16
 url: /el/net/view-wbs-code-configuration/wbs-sequences/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering WBS Sequences με Aspose.Tasks για .NET
 
 ## Εισαγωγή
@@ -80,9 +76,3 @@ project.Save(DataDir + @"AddWBSCodes_out.xml", SaveFileFormat.Xml);
  Επισκέψου το[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15) να συνδεθείτε με την κοινότητα και να αναζητήσετε βοήθεια.
 ### Διατίθενται προσωρινές άδειες;
  Ναι, μπορείτε να αποκτήσετε ένα[προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για δοκιμαστικούς σκοπούς.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /hu/net/project-management-integration/project-file-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az MS Project fájl adatainak lekérése az Aspose.Tasks alkalmazásban
 
 ## Bevezetés
@@ -64,9 +60,3 @@ Természetesen az Aspose.Tasks kiterjedt lehetőségeket biztosít a projektadat
  Igen, hozzáférhet az Aspose.Tasks ingyenes próbaverziójához[itt](https://releases.aspose.com/).
 ### Hol kaphatok támogatást az Aspose.Tasks programhoz?
  Az Aspose.Tasks-hoz a következőn keresztül kaphat támogatást[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15).## Teljes forráskód
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

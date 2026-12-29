@@ -47,10 +47,6 @@ url: /hu/java/project-configuration/create-empty-project-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres MS Project fájl létrehozása az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -156,11 +152,3 @@ System.out.println("Project file generated Successfully");
 - [Hogyan hozhat létre MPP fájlt – Üres projekt létrehozása és mentése MPP formátumban az Aspose.Tasks segítségével](/tasks/java/project-configuration/create-save-mpp/)
 - [Az Aspose.Tasks használata: Üres projekt létrehozása és mentése stream-be](/tasks/java/project-configuration/create-save-stream/)
 - [Projekt kezdő dátum beállítása MS Projectben az Aspose.Tasks for Java használatával](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

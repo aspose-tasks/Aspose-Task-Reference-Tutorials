@@ -42,10 +42,6 @@ url: /ja/java/task-links/identify-cross-project-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks でクロスプロジェクト タスクを識別する
 
 ## はじめに
@@ -144,11 +140,3 @@ A: Aspose.Tasks のサポート フォーラムは **[here](https://forum.aspose
 - [Aspose.Tasks でプロジェクト管理タスクの依存関係を作成する](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks でプロジェクト開始日を設定し、親子タスクを管理する](/tasks/java/task-properties/parent-child-tasks/)
 - [Java で MPP プロジェクトを作成 – Aspose.Tasks でタスクの進捗を変更する](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

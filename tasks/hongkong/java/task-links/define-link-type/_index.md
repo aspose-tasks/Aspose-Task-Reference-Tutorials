@@ -44,10 +44,6 @@ url: /zh-hant/java/task-links/define-link-type/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks for Java 中設定連結類型
 
 ## 簡介
@@ -157,10 +153,3 @@ A: 支援。使用 `new Project("file.mpp")` 即可載入 MPP 檔，並如同上
 - [在 Aspose.Tasks 中建立跨專案任務連結](/tasks/java/task-links/create-cross-project-task-link/)
 - [設定專案開始日期及管理父子任務於 Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [載入 MPP 檔案（Java）- 使用 Aspose.Tasks 管理專案屬性](/tasks/java/project-management/default-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

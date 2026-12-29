@@ -42,10 +42,6 @@ url: /de/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Rate‑Skala liest und schreibt für Ressourcen‑Zuweisungen in Aspose.Tasks
 
 In diesem Tutorial erfahren Sie **wie man die Rate‑Skala** liest und sie für Ressourcen‑Zuweisungen mit Aspose.Tasks für Java anpasst. Egal, ob Sie einen Scheduler, ein Reporting‑Tool erstellen oder einfach Projekt‑Updates automatisieren müssen, das Beherrschen der Manipulation von Rate‑Skalen gibt Ihnen eine feinkörnige Kontrolle über Material‑ und Arbeitsressourcen.
@@ -193,11 +189,3 @@ A: Ja, Sie finden Unterstützung und können mit anderen Benutzern im Aspose.Tas
 - [Ressourcen‑Zuweisungen in Aspose.Tasks erstellen](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Wie man Zuweisungen ändert – Gemeinsame Ressourcen mit Aspose lesen](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Wie man Notizen zu Ressourcen‑Zuweisungen in Aspose.Tasks hinzufügt](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

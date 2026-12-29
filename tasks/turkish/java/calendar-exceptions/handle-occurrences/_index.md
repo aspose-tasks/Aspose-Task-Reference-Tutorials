@@ -70,10 +70,6 @@ url: /tr/java/calendar-exceptions/handle-occurrences/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Takvim İstisnası Oluştur
 
 ## Giriş
@@ -177,10 +173,3 @@ Bu **java calendar tutorial** sayesinde artık **create calendar exception java*
 - [Create Calendar Exception Aspose for Java](/tasks/java/calendar-exceptions/add-remove/)
 - [Retrieve Calendar Exceptions with Aspose.Tasks – asp tasks java tutorial](/tasks/java/calendar-exceptions/retrieve/)
 - [Create Custom Calendar Exceptions with Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

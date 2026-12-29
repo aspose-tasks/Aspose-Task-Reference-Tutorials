@@ -69,10 +69,6 @@ url: /hu/java/task-baselines/task-baseline-duration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az alapvonal időtartamát a projekt előrehaladásának nyomon követéséhez
 
 ## Bevezetés
@@ -206,11 +202,3 @@ A: Az Aspose.Tasks egy‑projekt .mpp fájlokkal dolgozik. Több projekt esetén
 - [Feladatlista létrehozása Java – MS Project alapvonal Aspose.Tasks használatával](/tasks/java/task-baselines/create-task-baseline/)
 - [MPP projekt létrehozása Java – Feladat előrehaladás módosítása Aspose.Tasks segítségével](/tasks/java/task-properties/change-progress/)
 - [Projektmenedzsment alapvonal – Feladat ütemezés Aspose.Tasks segítségével](/tasks/java/task-baselines/baseline-task-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

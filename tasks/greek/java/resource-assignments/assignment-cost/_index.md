@@ -55,10 +55,6 @@ url: /el/java/resource-assignments/assignment-cost/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Υπολογίσετε τη Διακύμανση και να Διαχειριστείτε τα Κόστη Ανάθεσης με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -178,15 +174,8 @@ for (ResourceAssignment ra : project.getResourceAssignments()) {
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Διαχείριση Προϋπολογισμού Ανάθεσης Java χρησιμοποιώντας Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Διαχείριση Κόστους Πόρων MS Project με Aspose.Tasks για Java](/tasks/java/resource-management/resource-cost/)
 - [Δημιουργία Αναθέσεων Πόρων στο Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

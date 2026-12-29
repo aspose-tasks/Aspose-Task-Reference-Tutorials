@@ -59,10 +59,6 @@ url: /cs/java/resource-management/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit zdroje v MS Project pomocí Aspose.Tasks pro Java
 
 ## Úvod
@@ -201,15 +197,8 @@ Ovládnutí Aspose.Tasks pro Java prostřednictvím těchto tutoriálů vám zaj
 **Testováno s:** Aspose.Tasks for Java (nejnovější verze 2026)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Spravovat náklady zdrojů MS Project s Aspose.Tasks pro Java](/tasks/java/resource-management/resource-cost/)
 - [Jak vypočítat odchylku nákladů a spravovat náklady přiřazení s Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Jak přidat zdroj do projektu a zvládnout vlastnosti zpoždění vyrovnání v Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

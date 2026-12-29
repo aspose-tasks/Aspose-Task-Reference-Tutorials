@@ -12,10 +12,6 @@ url: /zh-hant/java/project-management/print-task-exceptions/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出專案為 PDF 並處理 Aspose.Tasks 中的任務寫入例外
 
 ## 介紹
@@ -127,10 +123,3 @@ A: 該 API 在唯讀操作時是執行緒安全的；在儲存時請序列化呼
 **最後更新：** 2026-04-24  
 **測試環境：** Aspose.Tasks Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

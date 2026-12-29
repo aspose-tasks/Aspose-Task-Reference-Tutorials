@@ -34,10 +34,6 @@ url: /sv/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs delade resursuppdrag i Aspose.Tasks
 
 ## Introduktion
@@ -133,15 +129,8 @@ Du vet nu **hur man läser uppdrag** från delade resurser med Aspose.Tasks för
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man ändrar uppdrag – Läs delade resurser med Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Skapa resursuppdrag i Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Hur man lägger till anteckningar till resursuppdrag i Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

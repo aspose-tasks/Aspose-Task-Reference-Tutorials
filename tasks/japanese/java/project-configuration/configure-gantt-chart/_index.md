@@ -80,10 +80,6 @@ url: /ja/java/project-configuration/configure-gantt-chart/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java を使用してアクティビティを作成し、データ ディレクトリを設定する方法
 
 ## はじめに
@@ -227,10 +223,3 @@ A: はい、**temporary license request page** から一時ライセンスを取
 - [Aspose.Tasks で空のプロジェクト ファイルを作成する方法 (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [MPP ファイルの作成 – Aspose.Tasks を使用して空のプロジェクトを MPP 形式で作成・保存する方法](/tasks/java/project-configuration/create-save-mpp/)
 - [Aspose.Tasks でプロジェクトを作成 – 新しいタスク属性の設定](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

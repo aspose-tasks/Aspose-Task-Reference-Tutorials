@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/outline-code-page-settings/outline-code-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks .NET में रूपरेखा कोड परिभाषाओं का संग्रह
 
 ## परिचय
@@ -89,9 +85,3 @@ project.Save(DataDir + "ModifiedOutlineCodes.mpp", SaveFileFormat.MPP);
 उ: .NET के लिए Aspose.Tasks किसी प्रोजेक्ट में आपके द्वारा जोड़ी जा सकने वाली आउटलाइन कोड परिभाषाओं की संख्या पर कोई विशिष्ट सीमा नहीं लगाता है। हालाँकि, बड़ी संख्या में परिभाषाओं के साथ काम करते समय प्रदर्शन निहितार्थ पर विचार करें।
 ### प्रश्न: क्या मैं कस्टम मानदंडों के आधार पर कार्यों को समूहीकृत करने के लिए आउटलाइन कोड परिभाषाओं का उपयोग कर सकता हूँ?
 उत्तर: हाँ, आउटलाइन कोड परिभाषाएँ आपको कस्टम मानदंडों के आधार पर कार्यों को वर्गीकृत करने की अनुमति देती हैं, जिससे प्रोजेक्ट डेटा को व्यवस्थित करने में लचीलापन मिलता है।## पूर्ण स्रोत कोड
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

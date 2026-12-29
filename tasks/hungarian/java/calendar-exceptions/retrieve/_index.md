@@ -70,10 +70,6 @@ url: /hu/java/calendar-exceptions/retrieve/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet lekérni a naptárkivételes napokat Java-ban az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -182,13 +178,6 @@ Ebben a **asp tasks java tutorial**‑ban megtanultuk, hogyan kell lekérni a na
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 ```
@@ -216,11 +205,3 @@ for (Calendar cal : project.getCalendars()) {
 - [Egyedi naptárkivételes napok létrehozása Aspose.Tasks for Java‑val](/tasks/java/calendar-exceptions/)
 - [Hogyan használja az Aspose.Tasks‑et a MS Project naptárinformációk lekéréséhez](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Hogyan olvassa be a munkahét adatokat Java-ban a MS Project naptárból az Aspose.Tasks‑el](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

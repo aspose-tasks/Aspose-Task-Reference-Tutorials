@@ -7,10 +7,6 @@ weight: 14
 url: /ja/net/text-view-configuration/timephased-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET を使用したタイムスケール データ処理のマスター
 
 ## 導入
@@ -96,9 +92,3 @@ Aspose.Tasks は主に .NET 開発用に設計されています。ただし、�
 一時ライセンスについて学ぶ[ここ](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Tasks for .NET のドキュメントはどこで見つけられますか?
 総合的なものを参照してください[ドキュメンテーション](https://reference.aspose.com/tasks/net/)詳細については。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /id/net/resource-risk-analysis/resource-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kumpulan Bidang Tampilan Penggunaan Sumber Daya di Aspose.Tasks
 
 ## Perkenalan
@@ -73,9 +69,3 @@ J: Tentu saja! Aspose.Tasks untuk .NET menyediakan fungsionalitas luas untuk mel
  J: Ya, Anda dapat mengakses versi uji coba gratis dari[situs web](https://releases.aspose.com/).
 ### T: Bagaimana cara mendapatkan lisensi sementara Aspose.Tasks untuk .NET?
  J: Anda dapat memperoleh lisensi sementara dari[halaman pembelian](https://purchase.aspose.com/temporary-license/) untuk tujuan evaluasi.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

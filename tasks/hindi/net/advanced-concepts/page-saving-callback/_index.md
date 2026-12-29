@@ -9,10 +9,6 @@ url: /hi/net/advanced-concepts/page-saving-callback/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में पेज सहेजने के कॉलबैक को लागू करें
 
 ## परिचय
@@ -144,10 +140,3 @@ A: आप सहायता के लिए [Aspose.Tasks forum](https://forum
 **अंतिम अपडेट:** 2026-03-16  
 **परीक्षण किया गया:** Aspose.Tasks 24.12 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

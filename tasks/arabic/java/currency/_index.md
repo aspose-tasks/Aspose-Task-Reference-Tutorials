@@ -9,10 +9,6 @@ url: /ar/java/currency/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة رموز العملات Java باستخدام Aspose.Tasks
 
 ## مقدمة  
@@ -111,10 +107,3 @@ A: بالنسبة لملفات .mpp الضخمة جدًا، فكر في تجمي
 **آخر تحديث:** 2026-02-07  
 **تم الاختبار مع:** Aspose.Tasks for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

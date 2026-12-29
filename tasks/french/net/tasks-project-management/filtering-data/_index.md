@@ -7,10 +7,6 @@ weight: 16
 url: /fr/net/tasks-project-management/filtering-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filtrage efficace des données avec Aspose.Tasks
 
 ## Introduction
@@ -84,9 +80,3 @@ R : Absolument, vous pouvez combiner plusieurs filtres pour affiner l'extraction
  R : Oui, vous pouvez vous référer au document complet[Documentation](https://reference.aspose.com/tasks/net/) fourni par Aspose.Tasks pour des conseils détaillés.
 ### Q : Le support technique est-il disponible pour les utilisateurs d'Aspose.Tasks ?
  R : Oui, vous pouvez accéder à l'assistance technique via le[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) pour toute question ou problème que vous rencontrez.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

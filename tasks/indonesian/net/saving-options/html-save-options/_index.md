@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/saving-options/html-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Proyek MS sebagai HTML dengan Aspose.Tasks
 
 ## Perkenalan
@@ -63,9 +59,3 @@ J: Ya, Aspose.Tasks mendukung berbagai versi file Microsoft Project, memastikan 
 J: Tentu saja, Anda dapat mengekstrak dan memasukkan halaman atau bagian tertentu dari proyek Anda berdasarkan kebutuhan Anda.
 ### T: Apakah ada versi uji coba yang tersedia untuk Aspose.Tasks?
 J: Ya, Anda dapat mengakses uji coba gratis Aspose.Tasks untuk menjelajahi fitur-fiturnya sebelum melakukan pembelian.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

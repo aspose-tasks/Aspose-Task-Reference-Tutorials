@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/text-view-configuration/timeline-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững các chế độ xem mốc thời gian của dự án trong Aspose.Tasks
 
 ## Giới thiệu
@@ -82,9 +78,3 @@ Tuyệt đối! Aspose.Tasks cung cấp tính linh hoạt để tùy chỉnh gia
  Có, bạn có thể khám phá bản dùng thử miễn phí[đây](https://releases.aspose.com/).
 ### Làm cách nào để có được giấy phép tạm thời cho Aspose.Tasks?
  Nhận giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

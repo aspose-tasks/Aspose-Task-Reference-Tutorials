@@ -10,10 +10,6 @@ url: /it/java/project-file-operations/set-time-scale-count/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF del progetto – Personalizza la scala temporale del diagramma di Gantt
 
 ## Introduzione
@@ -153,10 +149,3 @@ Seguendo questi passaggi hai imparato a **creare PDF del progetto** con una scal
 **Ultimo aggiornamento:** 2026-03-29  
 **Testato con:** Aspose.Tasks per Java (ultima versione)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

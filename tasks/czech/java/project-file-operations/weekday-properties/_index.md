@@ -10,10 +10,6 @@ url: /cs/java/project-file-operations/weekday-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna počtu dnů v měsíci pomocí vlastností pracovních dnů v Aspose.Tasks
 
 ## Úvod
@@ -124,10 +120,3 @@ A: Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Tasks pro Java 
 **Poslední aktualizace:** 2026-03-29  
 **Testováno s:** Aspose.Tasks pro Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 26
 url: /vi/net/resource-risk-analysis/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Quản lý tài nguyên và phân tích rủi ro
 
 ## Giới thiệu
@@ -96,9 +92,3 @@ Tìm hiểu cách thu thập số liệu thống kê về mục rủi ro từ c�
 Tìm hiểu cách quản lý hiệu quả các mẫu rủi ro trong tệp Microsoft Project bằng Aspose.Tasks cho .NET. Cải thiện kết quả dự án bằng các công cụ phân tích rủi ro mạnh mẽ.
 ### [Quản lý các mẫu rủi ro trong MS Project với Aspose.Tasks](./risk-pattern-collection/)
 Tìm hiểu cách phân tích và xử lý hiệu quả các mẫu rủi ro trong tệp Microsoft Project bằng Aspose.Tasks cho .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

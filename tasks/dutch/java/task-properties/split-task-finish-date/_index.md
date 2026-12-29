@@ -20,9 +20,7 @@ Will translate bullet points, Q&A.
 
 Make sure code block placeholders remain unchanged.
 
-Let's craft final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final output.
 
 # Splitsen van de einddatum van een taak in Aspose.Tasks
 
@@ -126,10 +124,3 @@ A: Gebruik `java.time.format.DateTimeFormatter` op het geretourneerde `Date`‑o
 **Laatst bijgewerkt:** 2026-02-26  
 **Getest met:** Aspose.Tasks voor Java 24.12  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

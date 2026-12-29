@@ -7,10 +7,6 @@ weight: 12
 url: /ko/net/time-recurrence-configuration/workgroup-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Tasks를 사용한 간편한 작업 그룹 처리
 
 ## 소개
@@ -52,9 +48,3 @@ resource.Set(Rsc.Workgroup, WorkGroupType.Web);
  예, 다음에서 무료 평가판에 액세스할 수 있습니다.[여기](https://releases.aspose.com/).
 ### Aspose.Tasks에 대한 임시 라이선스를 어떻게 얻을 수 있나요?
  임시면허를 취득할 수 있습니다.[여기](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

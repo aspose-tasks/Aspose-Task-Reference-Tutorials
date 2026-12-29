@@ -7,10 +7,6 @@ weight: 22
 url: /zh-hant/net/project-management-integration/project-server-credentials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中管理 MS Project Server 憑證
 
 ## 介紹
@@ -89,9 +85,3 @@ foreach (var info in list)
 答：是的，Aspose.Tasks for .NET 提供靈活的許可選項，包括用於試用目的的臨時許可證和用於商業用途的完整許可證。
 ### Q：我可以在哪裡尋求 Aspose.Tasks for .NET 的協助或支援？
 答：有關 Aspose.Tasks for .NET 的任何問題或協助，您可以造訪支援論壇：[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15).## 完整原始碼
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

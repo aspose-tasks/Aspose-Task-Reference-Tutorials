@@ -37,10 +37,6 @@ url: /zh-hant/java/task-links/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks for Java 連結任務
 
 ## 簡介
@@ -120,15 +116,8 @@ Aspose.Tasks 支援 **20 種以上的連結類型**，且可處理包含 **多�
 **測試環境：** Aspose.Tasks for Java 24.10  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [在 Aspose.Tasks 中建立任務連結](/tasks/java/task-links/create-task-link/)
 - [如何在 Aspose.Tasks for Java 中設定連結類型](/tasks/java/task-links/define-link-type/)
 - [在 Aspose.Tasks 中建立跨專案任務連結](/tasks/java/task-links/create-cross-project-task-link/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

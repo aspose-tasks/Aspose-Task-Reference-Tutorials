@@ -50,10 +50,6 @@ url: /vi/java/task-baselines/create-task-baseline/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm nhiệm vụ vào dự án trong Java và thiết lập baseline
 
 ## Giới thiệu
@@ -159,11 +155,3 @@ Bằng cách thực hiện các bước này, bạn đã học cách **thêm nhi
 - [Cách tạo dự án aspose.tasks – Đặt thuộc tính nhiệm vụ mới](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Cách đặt thời lượng baseline trong Aspose.Tasks cho Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Tạo nhiệm vụ Aspose Java – Thuộc tính nhiệm vụ](/tasks/java/task-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

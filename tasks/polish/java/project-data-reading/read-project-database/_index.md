@@ -74,10 +74,6 @@ url: /pl/java/project-data-reading/read-project-database/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz projekt jako PDF i odczytaj bazę danych Microsoft Project przy użyciu Aspose.Tasks dla Javy
 
 ## Wprowadzenie
@@ -207,11 +203,3 @@ Korzystając z tego przewodnika krok po kroku, teraz wiesz, jak **odczytać baz�
 - [Jak zapisać projekt jako PDF przy użyciu Aspose.Tasks – przewodnik eksportu](/tasks/java/project-file-operations/save-as-pdf/)
 - [Zapisz projekt jako PDF – renderowanie arkusza zadań przy użyciu Aspose.Tasks dla Javy](/tasks/java/task-properties/render-task-sheet/)
 - [Eksportuj projekt do PDF i zmniejsz odstęp między listą zadań a stopką w Aspose.Tasks](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

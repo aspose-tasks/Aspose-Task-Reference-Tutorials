@@ -58,10 +58,6 @@ url: /ja/java/resource-management/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java を使用した MS Project のリソース作成方法
 
 ## はじめに
@@ -217,15 +213,8 @@ Duplicate link for completeness。
 **テスト環境:** Aspose.Tasks for Java（2026 年最新リリース）  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Tasks for Java を使用した MS Project リソースコストの管理](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks を使用したコスト差異の計算と割り当てコストの管理方法](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks でプロジェクトにリソースを追加し、レベリング遅延プロパティを処理する方法](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

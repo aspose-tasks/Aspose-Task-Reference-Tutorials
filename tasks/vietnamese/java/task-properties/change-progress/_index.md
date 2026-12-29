@@ -71,10 +71,6 @@ url: /vi/java/task-properties/change-progress/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt tiến độ trong dự án MPP bằng Java và Aspose.Tasks
 
 ## Giới thiệu
@@ -193,11 +189,3 @@ Việc nắm vững **how to set progress** trong một dự án MPP bằng Java
 - [Quản lý dự án Java: % Hoàn thành công việc bằng Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Cách cập nhật dữ liệu công việc sang định dạng MPP với Aspose.Tasks cho Java](/tasks/java/task-properties/update-task-data/)
 - [Đọc và đặt mức ưu tiên công việc với Aspose.Tasks cho Java](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

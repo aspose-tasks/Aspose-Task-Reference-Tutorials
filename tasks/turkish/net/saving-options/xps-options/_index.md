@@ -7,10 +7,6 @@ weight: 21
 url: /tr/net/saving-options/xps-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile MSP'yi XPS Seçenekleri'ne dönüştürün
 
 ## giriiş
@@ -66,9 +62,3 @@ C: Evet, Aspose.Tasks for .NET, diğerlerinin yanı sıra PDF, HTML, PNG ve JPEG
 C: Kesinlikle, Aspose.Tasks for .NET, işleme parametrelerini ihtiyaçlarınıza göre özelleştirmek için kapsamlı seçenekler sunuyor.
 ### S: Aspose.Tasks for .NET için nereden ek destek veya yardım bulabilirim?
  C: Ziyaret edebilirsiniz[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) Aspose.Tasks for .NET ile ilgili sorularınız veya yardım için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

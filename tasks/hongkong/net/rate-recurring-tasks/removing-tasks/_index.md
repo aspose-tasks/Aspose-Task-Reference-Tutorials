@@ -7,10 +7,6 @@ weight: 15
 url: /zh-hant/net/rate-recurring-tasks/removing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 刪除 MS Project 任務
 
 ## 介紹
@@ -81,9 +77,3 @@ foreach (var task in project.RootTask.SelectAllChildTasks())
 答：當然，Aspose.Tasks 為複雜的專案結構提供全面的支持，讓您輕鬆操縱任務、資源和其他專案元素。
 ### Q：Aspose.Tasks 有試用版嗎？
 答：是的，您可以從以下位置下載 Aspose.Tasks 的免費試用版：[這裡](https://releases.aspose.com/tasks/net/)在購買之前探索其功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

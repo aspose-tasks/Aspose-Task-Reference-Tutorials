@@ -7,10 +7,6 @@ weight: 29
 url: /fr/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire les informations d'en-tête et de pied de page avec Aspose.Tasks
 
 ## Introduction
@@ -76,9 +72,3 @@ Oui, Aspose.Tasks prend en charge divers formats de fichiers de projet, notammen
  Vous pouvez trouver la documentation pour Aspose.Tasks[ici](https://reference.aspose.com/tasks/net/).
 ### Comment puis-je obtenir de l'aide pour Aspose.Tasks ?
  Vous pouvez obtenir de l'aide pour Aspose.Tasks en visitant le[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

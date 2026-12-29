@@ -8,10 +8,6 @@ url: /zh-hant/java/project-file-operations/retrieve-outline-codes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中取得 MS Project 大綱代碼
 
 ## 介紹
@@ -142,10 +138,3 @@ A: 請參考 [文件說明](https://reference.aspose.com/tasks/java/) 取得詳�
 **最後更新：** 2026-03-27  
 **測試環境：** Aspose.Tasks for Java（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

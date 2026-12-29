@@ -80,10 +80,6 @@ url: /tr/java/task-links/create-cross-project-task-link/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projeler Arasında Görev Bağlantılarını Aspose.Tasks for Java Kullanarak Bağlama
 
 ## Giriş
@@ -241,11 +237,3 @@ System.out.println("Process completed Successfully");
 - [Aspose.Tasks'te Görev Bağlantısı Oluşturma](/tasks/java/task-links/create-task-link/)
 - [Aspose Java’da Görev Oluşturma – Görev Özellikleri](/tasks/java/task-properties/)
 - [Aspose.Tasks'te Boş MS Project Dosyası Oluşturma](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

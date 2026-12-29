@@ -10,10 +10,6 @@ url: /vi/java/project-file-operations/render-data-format-24bppRgb/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tăng Chất Lượng Hình Ảnh – Lưu Hình Ảnh Dự Án (24bppRgb) với Aspose.Tasks
 
 ## Giới thiệu
@@ -113,10 +109,3 @@ A: Bạn có thể nhận hỗ trợ cho Aspose.Tasks từ [Aspose.Tasks forum](
 **Cập nhật lần cuối:** 2026-03-21  
 **Kiểm tra với:** Aspose.Tasks for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

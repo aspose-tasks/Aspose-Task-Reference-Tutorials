@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/time-recurrence-configuration/defining-weekdays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET で平日をマスターする
 
 ## 導入
@@ -122,9 +118,3 @@ calendar.WeekDays.Add(sunday);
 はい、平日への変更は保存時にプロジェクト ファイルに反映されます。
 ### Aspose.Tasks を他のプログラミング言語で使用できますか?
 Aspose.Tasks はさまざまなプログラミング言語をサポートしていますが、ここでの例は .NET に特化しています。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

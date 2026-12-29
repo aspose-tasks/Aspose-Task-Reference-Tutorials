@@ -65,10 +65,6 @@ url: /th/java/currency/currency-symbols/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงสัญลักษณ์สกุลเงินจากไฟล์ mpp ด้วย Aspose.Tasks สำหรับ Java
 
 ## บทนำ
@@ -165,11 +161,3 @@ System.out.println(project.get(Prj.CURRENCY_SYMBOL));
 - [Project Properties Java – อ่าน Metadata ด้วย Aspose.Tasks](/tasks/java/project-properties/)
 - [วิธีดึงสกุลเงินจาก MS Project ด้วย Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [ตั้งค่า Project Start Date ใน MS Project ด้วย Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /fr/net/task-table-management/task-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des collections de tâches dans Aspose.Tasks
 
 ## Introduction
@@ -101,9 +97,3 @@ Absolument! Aspose.Tasks propose des options d'exportation polyvalentes, notamme
  Oui, vous pouvez trouver du soutien et interagir avec la communauté sur[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 ### Puis-je obtenir une licence temporaire pour Aspose.Tasks ?
  Oui, vous pouvez obtenir une licence temporaire[ici](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

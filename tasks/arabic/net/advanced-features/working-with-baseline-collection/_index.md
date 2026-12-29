@@ -13,10 +13,6 @@ url: /ar/net/advanced-features/working-with-baseline-collection/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف جميع الخطوط الأساسية باستخدام مجموعة Baseline من Aspose.Tasks
 
 ## مقدمة
@@ -144,10 +140,3 @@ foreach (var baseline in baselines)
 **آخر تحديث:** 2026-04-06  
 **تم الاختبار مع:** Aspose.Tasks 24.12 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

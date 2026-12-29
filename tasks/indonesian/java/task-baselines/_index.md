@@ -65,10 +65,6 @@ url: /id/java/task-baselines/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baseline Tugas
 
 ## Pendahuluan
@@ -188,11 +184,3 @@ Pelajari cara mengelola baseline tugas secara efisien di MS Project menggunakan 
 - [Baseline Manajemen Proyek – Penjadwalan Tugas dengan Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Cara Menetapkan Durasi Baseline di Aspose.Tasks untuk Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Buat Proyek MPP Java – Ubah Progres Tugas dengan Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

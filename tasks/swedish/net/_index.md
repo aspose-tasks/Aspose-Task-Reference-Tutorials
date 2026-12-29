@@ -9,10 +9,6 @@ url: /sv/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara projekt som PDF med Aspose.Tasks för .NET – Omfattande handledningar
 
 ## Introduktion
@@ -78,13 +74,6 @@ Utforska Aspose.Tasks filformatalternativ och behärska konfiguration av XAML‑
 Upptäck hur du förbättrar säkerheten för dina Microsoft Project‑PDF‑filer med Aspose.Tasks för .NET. Lär dig digitala signaturer och krypteringstekniker.
 ### [Aspose.Tasks licenshantering](./license-management/)
 Lås upp kraften i Aspose.Tasks för .NET med våra omfattande handledningar. Hantera licenser och optimera användningen av MS Project för effektiv projektledning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

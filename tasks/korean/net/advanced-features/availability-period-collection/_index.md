@@ -9,10 +9,6 @@ url: /ko/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로젝트 리소스 가용성: Aspose.Tasks에서 가용 기간 컬렉션
 
 **프로젝트 리소스 가용성**을 관리하는 것은 성공적인 프로젝트 계획의 핵심 요소입니다. 이 튜토리얼에서는 Aspose.Tasks for .NET API를 사용하여 프로젝트를 로드하고 리소스 간 기간을 복사하는 단계별 방법으로 **가용성을 관리하는 방법**을 배웁니다.
@@ -169,10 +165,3 @@ A: 하드코딩된 제한은 없지만, 매우 큰 컬렉션은 성능에 영향
 **Last Updated:** 2026-03-21  
 **Tested With:** Aspose.Tasks for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ url: /id/java/task-links/identify-cross-project-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifikasi tugas lintas proyek di Aspose.Tasks
 
 ## Pendahuluan
@@ -148,11 +144,3 @@ A: Kunjungi forum dukungan Aspose.Tasks **[di sini](https://forum.aspose.com/c/t
 - [Buat Ketergantungan Tugas Manajemen Proyek di Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Atur Tanggal Mulai Proyek dan Kelola Tugas Induk serta Anak di Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Buat Proyek MPP Java – Ubah Progres Tugas dengan Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

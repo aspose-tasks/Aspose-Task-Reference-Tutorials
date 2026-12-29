@@ -36,10 +36,6 @@ schemas:
       for testing and evaluation purposes.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load MPP File Java – Manage Project Properties with Aspose.Tasks
 
 ## Introduction
@@ -159,15 +155,8 @@ In this tutorial we covered how to **load MPP file Java** projects, read and mod
 **Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
-- [Set Project Start Date in MS Project using Aspose.Tasks for Java]({{< relref "java/project-properties/write-project-info/_index.md" >}})
-- [How to Set Project Calendar with Aspose.Tasks for Java]({{< relref "java/calendars/properties/_index.md" >}})
-- [How to Create MPP File – Create & Save Empty Project in MPP Format with Aspose.Tasks]({{< relref "java/project-configuration/create-save-mpp/_index.md" >}})
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
+- [Set Project Start Date in MS Project using Aspose.Tasks for Java](../../project-properties/write-project-info/)
+- [How to Set Project Calendar with Aspose.Tasks for Java](../../calendars/properties/)
+- [How to Create MPP File – Create & Save Empty Project in MPP Format with Aspose.Tasks](../../project-configuration/create-save-mpp/)

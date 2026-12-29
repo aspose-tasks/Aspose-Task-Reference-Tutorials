@@ -20,10 +20,6 @@ Now produce final content with translations.
 
 Let's construct.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 中使用可空布尔
 
 在本教程中，我们将展示 **如何使用可空** 布尔值来操作 Aspose.Tasks .NET API。可空布尔提供了三种可能的状态——`true`、`false` 或 *未定义*——这在可能未显式指定的项目级设置中尤为方便。您将看到如何创建、转换以及 **设置可空布尔** 值，并了解正确处理可空布尔如何防止调度应用程序中出现意外行为。
@@ -186,10 +182,3 @@ A: 您可以在 [here](https://reference.aspose.com/tasks/net/) 找到详细文�
 **最后更新:** 2026-03-14  
 **测试环境:** Aspose.Tasks for .NET (latest release)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

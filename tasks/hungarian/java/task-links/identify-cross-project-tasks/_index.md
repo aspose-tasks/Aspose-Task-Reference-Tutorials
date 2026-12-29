@@ -45,10 +45,6 @@ url: /hu/java/task-links/identify-cross-project-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keresztprojekt feladatok azonosítása az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -147,11 +143,3 @@ A: Látogassa meg az Aspose.Tasks támogatási fórumot **[itt](https://forum.as
 - [Projektmenedzsment feladatfüggőségek létrehozása az Aspose.Tasks-ben](/tasks/java/task-links/create-task-link/)
 - [Projekt kezdő dátum beállítása és szülő‑gyermek feladatok kezelése az Aspose.Tasks-ben](/tasks/java/task-properties/parent-child-tasks/)
 - [MPP projekt létrehozása Java‑ban – Feladat előrehaladás módosítása az Aspose.Tasks segítségével](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /cs/java/task-baselines/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Základní linie úkolů
 
 ## Úvod
@@ -187,11 +183,3 @@ Naučte se efektivně spravovat základní linie úkolů v MS Project pomocí As
 - [Základní linie řízení projektů – Plánování úkolů s Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Jak nastavit trvání základní linie v Aspose.Tasks pro Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Vytvořit MPP projekt v Javě – Změna postupu úkolu s Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

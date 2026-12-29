@@ -11,10 +11,6 @@ url: /cs/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte datum zahájení projektu a spravujte nadřazené a podřazené úkoly v Aspose.Tasks
 
 ## Úvod
@@ -160,10 +156,3 @@ A: Všechny recentní verze (2022‑2026) podporují ukládání jako MPP; zkont
 **Last Updated:** 2026-02-23  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

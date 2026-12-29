@@ -48,10 +48,6 @@ url: /vi/java/project-file-operations/save-csv-text-template/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất MPP sang CSV, Văn bản & Mẫu với Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -175,9 +171,3 @@ A: Nó hoàn toàn đa nền tảng và hoạt động trên Windows, macOS và 
 - [Cách tạo tệp MPP – Tạo & Lưu dự án trống ở định dạng MPP với Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Tải tệp MPP Java - Quản lý thuộc tính dự án với Aspose.Tasks](/tasks/java/project-management/default-properties/)
 - [Cách xuất MPP sang Excel với Aspose.Tasks cho Java](/tasks/java/project-file-operations/save-data-to-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 29
 url: /ja/net/task-table-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks タスク管理とテーブルの書式設定
 
 ## 導入
@@ -97,9 +93,3 @@ Aspose.Tasks for .NET を調べて、タスクの開始日のタイプを簡単�
 Aspose.Tasks for .NET を探索して、プロジェクト データを簡単に管理および視覚化します。タスク配分状況ビューのフィールドを詳しく調べて、プロジェクトの洞察を強化します。
 ### [Aspose.Tasks のタスク使用状況ビュー フィールドのコレクション](./task-usage-view-fields/)
 Aspose.Tasks for .NET を調べて、タスクの使用状況ビューを構成する方法を学びます。タイムスケール設定をカスタマイズし、プロジェクト管理のビジュアルを強化します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

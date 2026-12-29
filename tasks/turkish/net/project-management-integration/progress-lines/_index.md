@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/project-management-integration/progress-lines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile MS Project İlerleme Satırlarını Yönetme
 
 ## giriiş
@@ -102,9 +98,3 @@ C: Kesinlikle, Aspose.Tasks diğer .NET kitaplıklarıyla sorunsuz bir şekilde 
  C: Evet, Aspose.Tasks forumunda faydalı kaynaklar bulabilir ve yardım alabilirsiniz.[Burada](https://forum.aspose.com/c/tasks/15).
 ### S: Aspose.Tasks değerlendirme amaçlı geçici lisanslar sunuyor mu?
  C: Evet, değerlendirme için geçici bir lisans alabilirsiniz.[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

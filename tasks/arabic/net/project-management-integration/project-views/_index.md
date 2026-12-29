@@ -7,10 +7,6 @@ weight: 24
 url: /ar/net/project-management-integration/project-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص طرق عرض مشروع MS في Aspose.Tasks
 
 ## مقدمة
@@ -66,9 +62,3 @@ project.Save(OutDir + "WorkWithProjectView_AssignmentView_out.pdf", options);
  نعم، يوفر Aspose.Tasks for .NET توثيقًا شاملاً ودعمًا من خلاله[المنتدى](https://forum.aspose.com/c/tasks/15) و[بوابة التوثيق](https://reference.aspose.com/tasks/net/).
 ### 5. هل يمكنني تجربة Aspose.Tasks لـ .NET قبل الشراء؟
  نعم يمكنك الاستفادة من[تجربة مجانية](https://releases.aspose.com/) Aspose.Tasks لـ .NET لتقييم ميزاته وإمكانياته قبل اتخاذ قرار الشراء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

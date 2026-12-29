@@ -9,10 +9,6 @@ url: /sv/java/task-properties/render-task-sheet/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara projekt som PDF – Rendera uppgiftsschema i Aspose.Tasks
 
 ## Introduktion
@@ -112,10 +108,3 @@ Genom att följa dessa steg har du lärt dig hur du **save project as PDF**, spe
 **Senast uppdaterad:** 2026-02-26  
 **Testat med:** Aspose.Tasks for Java 24.11  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

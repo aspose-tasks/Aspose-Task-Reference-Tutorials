@@ -74,10 +74,6 @@ url: /sv/java/calendar-exceptions/define-weekdays/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schemalägg icke‑arbetsdagar – Skapa projektkalender Aspose
 
 ### Introduktion
@@ -205,11 +201,3 @@ Genom att följa dessa steg vet du nu hur du **schemalägger icke‑arbetsdagar*
 - [Lägg till kalender i projekt med Aspose.Tasks för Java](/tasks/java/calendars/create/)
 - [Skapa kalenderundantag Aspose för Java](/tasks/java/calendar-exceptions/add-remove/)
 - [Hur man ställer in kalender och definierar veckodagar i MS Project med Aspose.Tasks](/tasks/java/calendars/define-weekdays/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

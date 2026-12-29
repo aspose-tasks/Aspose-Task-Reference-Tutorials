@@ -9,10 +9,6 @@ url: /id/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Proyek sebagai PDF dengan Aspose.Tasks untuk .NET – Tutorial Komprehensif
 
 ## Pendahuluan
@@ -99,13 +95,6 @@ Temukan cara meningkatkan keamanan PDF Microsoft Project Anda menggunakan Aspose
 
 ### [Manajemen Lisensi Aspose.Tasks](./license-management/)
 Buka kekuatan Aspose.Tasks untuk .NET dengan tutorial komprehensif kami. Kelola lisensi dan optimalkan penggunaan MS Project untuk manajemen proyek yang efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

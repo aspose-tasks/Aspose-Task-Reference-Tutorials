@@ -49,10 +49,6 @@ url: /vi/java/resource-management/write-updated-resource-data/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật nhiều tài nguyên trong Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -170,15 +166,8 @@ A: Đặt thuộc tính `Resource.Group` trên mỗi đối tượng `Resource` 
 **Kiểm tra với:** Aspose.Tasks for Java 24.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Thêm tài nguyên vào dự án với Aspose.Tasks cho Java](/tasks/java/resource-management/create-resources/)
 - [Quản lý chi phí tài nguyên MS Project với Aspose.Tasks cho Java](/tasks/java/resource-management/resource-cost/)
 - [Cách xuất MPP sang Excel với Aspose.Tasks cho Java](/tasks/java/project-file-operations/save-data-to-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

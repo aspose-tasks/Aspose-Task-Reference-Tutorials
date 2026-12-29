@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/file-format-options/configuring-xlsx-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET'te MS Project XLSX Seçeneklerini Yapılandırma
 
 ## giriiş
@@ -96,9 +92,3 @@ C: Aspose.Tasks for .NET öncelikle Windows platformları için tasarlanmıştı
 ### S: Test amaçlı herhangi bir geçici lisans seçeneği var mı?
 
  C: Evet, geçici lisansı şu adresten alabilirsiniz:[Aspose.Tasks geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

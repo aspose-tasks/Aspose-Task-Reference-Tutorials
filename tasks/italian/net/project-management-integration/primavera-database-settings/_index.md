@@ -7,10 +7,6 @@ weight: 11
 url: /it/net/project-management-integration/primavera-database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configura il database MS Project Primavera in Aspose.Tasks
 
 ## introduzione
@@ -79,9 +75,3 @@ R: Aspose.Tasks per .NET si concentra principalmente su soluzioni di gestione de
 R: Assolutamente! Aspose.Tasks per .NET fornisce un ricco set di API per leggere, scrivere e manipolare i dati di progetto in vari formati.
 ### D: È disponibile un forum della community o un canale di supporto per Aspose.Tasks per gli utenti .NET?
  R: Sì, puoi visitare il[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15)per il supporto della comunità e l'assistenza per eventuali problemi o domande che potresti avere.## Codice sorgente completo
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

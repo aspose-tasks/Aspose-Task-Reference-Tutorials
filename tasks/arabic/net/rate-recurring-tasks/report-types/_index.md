@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/rate-recurring-tasks/report-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان إعداد تقارير مشروع MS باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -61,9 +57,3 @@ using (var stream = new FileStream(OutDir + "Burndown_out.pdf", FileMode.Create)
  ج: يمكنك الحصول على الدعم من المجتمع[هنا](https://forum.aspose.com/c/tasks/15).
 ### س5: كيف يمكنني تنزيل Aspose.Tasks لـ .NET؟
  ج: يمكنك تنزيل Aspose.Tasks لـ .NET من[هنا](https://releases.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ url: /ja/java/resource-management/read-timephased-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のリソースの時間別データを読み取る
 
 ## はじめに
@@ -166,11 +162,3 @@ A: [Aspose.Tasks フォーラム](https://forum.aspose.com/c/tasks/15) でコミ
 - [Aspose.Tasks for Java を使用してプロジェクトにリソースを追加する](/tasks/java/resource-management/create-resources/)
 - [Aspose.Tasks for Java で MS Project のリソース コストを管理する](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks で MS Project カレンダーから Java の作業週を読み取る](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

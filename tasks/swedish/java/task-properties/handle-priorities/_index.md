@@ -7,10 +7,6 @@ weight: 17
 url: /sv/java/task-properties/handle-priorities/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera uppgiftsprioriteringar i Aspose.Tasks
 
 ## Introduktion
@@ -62,9 +58,3 @@ Ja, Aspose.Tasks för Java är lämplig för både skrivbords- och webbapplikati
  Ja, du kan få tillfälliga licenser[här](https://purchase.aspose.com/temporary-license/).
 ### F: Var kan jag hitta detaljerad dokumentation?
  Se dokumentationen[här](https://reference.aspose.com/tasks/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /pl/net/calendar-scheduling/child-tasks-collector/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kolektor zadań podrzędnych w Aspose.Tasks
 
 ## Wprowadzenie
@@ -131,10 +127,3 @@ A: Oczywiście! Darmowa wersja próbna jest dostępna na [release page](https://
 **Ostatnia aktualizacja:** 2026-04-13  
 **Testowano z:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,9 +15,7 @@ weight: 22
 
 Make sure markdown formatting preserved.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Как удалить OLE‑объекты в Aspose.Tasks для .NET
 
@@ -186,13 +184,6 @@ else
 ## Заключение
 
 Мы рассмотрели всё, что необходимо для **удаления OLE‑объектов** и управления OLE‑контентом в Aspose.Tasks для .NET. Следуя пошаговым примерам, вы сможете просматривать, очищать и настраивать визуальное размещение OLE‑объектов, делая файлы проектов более лёгкими и сфокусированными.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,10 +7,6 @@ weight: 19
 url: /hu/net/resource-risk-analysis/risk-analysis-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project kockázatelemzés konfigurálása az Aspose.Tasks programban
 
 ## Bevezetés
@@ -118,9 +114,3 @@ V: Az Aspose.Tasks zökkenőmentesen integrálható más .NET-alkalmazásokkal, 
 V: Igen, az Aspose.Tasks átfogó dokumentációt, oktatóanyagokat és egy dedikált támogatási fórumot kínál, hogy segítse a felhasználókat a funkciók hatékony használatában és a felmerülő problémák megoldásában.
 ### K: Elérhető az Aspose.Tasks próbaverziója?
 V: Igen, a felhasználók igénybe vehetik az Aspose.Tasks ingyenes próbaverzióját, hogy vásárlás előtt feltárják a képességeit, és meghatározzák, hogy megfelel-e a projekt követelményeinek.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

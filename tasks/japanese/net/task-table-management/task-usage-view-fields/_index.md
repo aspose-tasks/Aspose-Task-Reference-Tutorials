@@ -7,10 +7,6 @@ weight: 25
 url: /ja/net/task-table-management/task-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のタスク使用状況ビュー フィールドの公開
 
 ## 導入
@@ -70,9 +66,3 @@ Aspose.Tasks は主に .NET アプリケーションに焦点を当てていま�
 はい、一時ライセンスを取得できます[ここ](https://purchase.aspose.com/temporary-license/)短期間の使用に。
 ### プロジェクト ドキュメントではどのようなファイル形式がサポートされていますか?
 Aspose.Tasks for .NET は、MPP、XML、CSV などのさまざまな形式をサポートしています。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /el/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master Extended Attribute Definitions MS Project στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -98,9 +94,3 @@ project.ExtendedAttributes.RemoveAt(0);
 Α: Το Aspose.Tasks είναι συμβατό με διάφορα πλαίσια .NET, εξασφαλίζοντας ευελιξία και ευκολία ενσωμάτωσης.
 ### Ε: Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη για το Aspose.Tasks;
  Α: Μπορείτε να επισκεφθείτε το[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15) για υποστήριξη και εξερευνήστε την τεκμηρίωση[εδώ](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

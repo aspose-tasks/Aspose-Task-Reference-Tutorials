@@ -10,10 +10,6 @@ url: /tr/java/project-file-operations/replace-calendar/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Takvim Değiştirme Aspose.Tasks – MS Project'e Takvim Ekle
 
 ## Giriş
@@ -144,10 +140,3 @@ C: Topluluktan destek ve rehberlik almak için Aspose.Tasks forumunu [burada](ht
 **Son Güncelleme:** 2026-03-27  
 **Test Edilen Versiyon:** Aspose.Tasks for Java 24.10  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

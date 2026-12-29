@@ -7,10 +7,6 @@ weight: 20
 url: /vi/net/saving-options/svg-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo SVG dễ dàng cho Aspose.Tasks
 
 ## Giới thiệu
@@ -72,9 +68,3 @@ Trả lời: Có, Aspose.Tasks cung cấp các tùy chọn tùy chỉnh mở r�
 
 ### Câu hỏi: Người dùng Aspose.Tasks có được hỗ trợ kỹ thuật không?
 Trả lời: Có, người dùng có thể truy cập hỗ trợ kỹ thuật thông qua diễn đàn Aspose.Tasks hoặc bằng cách liên hệ trực tiếp với nhóm hỗ trợ để được hỗ trợ về bất kỳ thắc mắc hoặc vấn đề nào.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

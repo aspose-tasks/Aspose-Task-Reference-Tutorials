@@ -12,10 +12,6 @@ keywords:
   - read project name
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Microsoft Project File and Handle CompoundDocumentHeaderException in Aspose.Tasks
 
 ## Introduction
@@ -115,10 +111,3 @@ A: The library receives regular updates and bug‑fix releases to stay compatibl
 **Last Updated:** 2026-04-30  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

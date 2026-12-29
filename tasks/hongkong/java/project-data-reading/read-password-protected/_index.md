@@ -8,10 +8,6 @@ url: /zh-hant/java/project-data-reading/read-password-protected/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Tasks 讀取 MPP 檔案
 
 ## 簡介
@@ -104,10 +100,3 @@ A: 某些功能或評估期間可能需要臨時授權。請於此取得 [here](
 **最後更新：** 2026-02-18  
 **測試環境：** Aspose.Tasks for Java 24.12  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

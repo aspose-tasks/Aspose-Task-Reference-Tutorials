@@ -38,10 +38,6 @@ schemas:
       for assistance from the community and support team.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Timephased Data for Resources in Aspose.Tasks
 
 ## Introduction
@@ -165,11 +161,3 @@ In this tutorial, we have learned how to **get resource by id** and read its tim
 - [Add resource to project with Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [Manage MS Project Resource Costs with Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [Read Work Weeks Java from MS Project Calendar Aspose.Tasks](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

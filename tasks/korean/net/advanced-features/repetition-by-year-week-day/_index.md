@@ -13,10 +13,6 @@ url: /ko/net/advanced-features/repetition-by-year-week-day/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 연도 주 요일별 반복
 
 ## 소개
@@ -149,10 +145,3 @@ A: Load the existing project with `new Project("Existing.mpp")`, add the `Recurr
 **마지막 업데이트:** 2026-04-03  
 **테스트 환경:** Aspose.Tasks 24.12 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

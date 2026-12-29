@@ -54,10 +54,6 @@ url: /ar/java/resource-management/resource-cost/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدارة التكاليف في MS Project باستخدام Aspose.Tasks للغة Java
 
 ## مقدمة
@@ -167,8 +163,3 @@ if (res.get(Rsc.NAME) != null) {
 - [كيفية حساب فرق التكلفة وإدارة تكاليف التعيين باستخدام Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [إدارة الميزانية والعمل والتكلفة للمهام في Aspose.Tasks](/tasks/java/task-properties/task-budget-work-cost/)
 - [إضافة مورد إلى المشروع باستخدام Aspose.Tasks للغة Java](/tasks/java/resource-management/create-resources/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

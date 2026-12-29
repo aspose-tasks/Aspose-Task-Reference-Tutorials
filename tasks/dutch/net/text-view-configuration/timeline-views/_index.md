@@ -7,10 +7,6 @@ weight: 13
 url: /nl/net/text-view-configuration/timeline-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projecttijdlijnweergaven beheersen in Aspose.Tasks
 
 ## Invoering
@@ -82,9 +78,3 @@ Absoluut! Aspose.Tasks biedt flexibiliteit om het uiterlijk van elke taak in de 
  Ja, u kunt een gratis proefperiode uitproberen[hier](https://releases.aspose.com/).
 ### Hoe verkrijg ik een tijdelijke licentie voor Aspose.Tasks?
  Vraag een tijdelijke licentie aan[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

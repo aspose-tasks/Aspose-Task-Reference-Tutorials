@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/text-view-configuration/timephased-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освойте повременную обработку данных с помощью Aspose.Tasks для .NET
 
 ## Введение
@@ -96,9 +92,3 @@ Aspose.Tasks в первую очередь предназначен для ра
  Узнайте о временных лицензиях[здесь](https://purchase.aspose.com/temporary-license/).
 ### Где я могу найти документацию по Aspose.Tasks для .NET?
  Обратитесь к комплексному[документация](https://reference.aspose.com/tasks/net/) для получения подробной информации.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

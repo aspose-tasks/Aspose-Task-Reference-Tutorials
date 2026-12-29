@@ -7,10 +7,6 @@ weight: 12
 url: /net/resource-risk-analysis/resource-assignment-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Collection of Resource Assignments in Aspose.Tasks
 
 ## Introduction
@@ -100,10 +96,3 @@ A: You can seek support from the Aspose.Tasks forum [here](https://forum.aspose.
 A: Yes, temporary licenses are available for evaluation purposes. You can get one from [here](https://purchase.aspose.com/temporary-license/).
 ### Q: Where can I purchase a full license for Aspose.Tasks for .NET?
 A: You can purchase a full license from the Aspose online store [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

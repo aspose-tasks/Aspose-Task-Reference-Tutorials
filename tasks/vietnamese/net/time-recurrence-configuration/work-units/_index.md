@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững cách xử lý đơn vị công việc trong Aspose.Tasks
 
 ## Giới thiệu
@@ -63,9 +59,3 @@ Tóm lại, Aspose.Tasks for .NET trao quyền cho các nhà phát triển xử 
  Nhận giấy phép tạm thời cho Aspose.Tasks bằng cách truy cập[trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Tasks mang lại lợi ích gì cho việc xử lý các đơn vị công việc?
 Aspose.Tasks cung cấp một bộ chức năng mạnh mẽ để làm việc với các đơn vị công việc, cho phép kiểm soát chính xác các mốc thời gian của dự án, phân bổ nguồn lực và quản lý dự án tổng thể.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ar/java/task-properties/update-task-data/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث بيانات المهمة إلى تنسيق MPP في Aspose.Tasks
 
 ## المقدمة
@@ -149,13 +145,6 @@ project.save(dataDir + "WritingUpdatedTaskDataToMpp.mpp", SaveFileFormat.Mpp);
 
 ### س: هل تقدمون تراخيص مؤقتة لأغراض الاختبار؟
 ج: نعم، يمكنك الحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

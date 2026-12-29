@@ -7,10 +7,6 @@ weight: 15
 url: /ja/net/vba-module-reference/vba-references/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBA 参照処理をマスターする - ステップバイステップ ガイド
 
 ## 導入
@@ -85,9 +81,3 @@ A: Aspose.Tasks は主に .NET 言語をサポートしていますが、さま�
  A: ドキュメントは入手可能です[ここ](https://reference.aspose.com/tasks/net/).
 ### Q: Aspose.Tasks を購入できますか?
 答え: はい、購入できます[ここ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

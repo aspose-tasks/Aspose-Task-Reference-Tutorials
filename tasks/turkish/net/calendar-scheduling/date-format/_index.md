@@ -7,10 +7,6 @@ weight: 27
 url: /tr/net/calendar-scheduling/date-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Tarih Formatı
 
 ## giriiş
@@ -106,9 +102,3 @@ Cevap4: Evet, Aspose.Tasks for .NET, geliştiricilerin özelliklerini etkili bir
 ### S5: Aspose.Tasks for .NET'i satın almadan önce deneyebilir miyim?
 
 Cevap5: Kesinlikle Aspose.Tasks for .NET'in ücretsiz denemesinden yararlanarak özelliklerini keşfedebilir ve satın alma kararını vermeden önce proje gereksinimlerinize uygunluğunu değerlendirebilirsiniz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /pl/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Główne rozszerzone definicje atrybutów MS Project w Aspose.Tasks
 
 ## Wstęp
@@ -98,9 +94,3 @@ O: Oczywiście, atrybuty rozszerzone mogą być używane do obliczania pól nies
 O: Aspose.Tasks jest kompatybilny z różnymi frameworkami .NET, zapewniając elastyczność i łatwość integracji.
 ### P: Gdzie mogę znaleźć więcej zasobów i wsparcia dla Aspose.Tasks?
  O: Możesz odwiedzić[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) uzyskać wsparcie i zapoznać się z dokumentacją[Tutaj](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

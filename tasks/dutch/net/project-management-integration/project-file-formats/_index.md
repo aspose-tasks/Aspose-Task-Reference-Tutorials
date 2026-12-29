@@ -7,10 +7,6 @@ weight: 18
 url: /nl/net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheersing van de verwerking van MS-projectbestanden met Aspose.Tasks
 
 ## Invoering
@@ -58,9 +54,3 @@ A: Absoluut, Aspose.Tasks biedt uitgebreide functionaliteit om projectgegevens t
 A: Ja, u kunt met Aspose.Tasks met aangepaste projectvelden werken en bewerkingen uitvoeren zoals het toevoegen, bijwerken of verwijderen van aangepaste velden.
 ### Vraag: Kan ik projectrapporten genereren met Aspose.Tasks?
 A: Ja, met Aspose.Tasks kunt u programmatisch verschillende soorten projectrapporten genereren.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ url: /zh-hant/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for .NET 將專案儲存為 PDF – 全面教學
 
 ## 介紹
@@ -96,13 +92,6 @@ weight: 10
 
 ### [Aspose.Tasks 授權管理](./license-management/)
 透過我們的完整教學，發揮 Aspose.Tasks for .NET 的強大功能。管理授權並最佳化 MS Project 使用，以提升專案管理效率。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

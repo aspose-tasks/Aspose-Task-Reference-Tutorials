@@ -56,10 +56,6 @@ url: /ja/java/project-configuration/create-save-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose の使用方法：空のプロジェクトを作成してストリームに保存する
 
 ## はじめに
@@ -185,11 +181,3 @@ A: `Xml` 形式で保存する際、ライブラリは自動的に公式スキ�
 - [Aspose.Tasks for Java を使用して MS Project の開始日を設定する](/tasks/java/project-properties/write-project-info/)
 - [Aspose.Tasks でプロジェクトを PDF として保存する方法 – エクスポートガイド](/tasks/java/project-file-operations/save-as-pdf/)
 - [Aspose.Tasks でプロジェクトを作成する – 新しいタスク属性の設定](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

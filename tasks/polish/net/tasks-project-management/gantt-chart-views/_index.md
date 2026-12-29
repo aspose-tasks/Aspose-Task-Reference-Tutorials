@@ -7,10 +7,6 @@ weight: 22
 url: /pl/net/tasks-project-management/gantt-chart-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie widoków wykresu Gantta w Aspose.Tasks
 
 ## Wstęp
@@ -115,9 +111,3 @@ O: Oczywiście, Aspose.Tasks obsługuje eksportowanie widoków wykresów Gantta 
 Odp.: Tak, Aspose.Tasks zapewnia zaawansowane algorytmy planowania do skutecznej obsługi złożonych harmonogramów projektów.
 ### P: Czy istnieje forum społeczności, na którym mogę szukać pomocy lub podzielić się swoimi doświadczeniami z Aspose.Tasks?
  Odpowiedź: Tak, możesz odwiedzić[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) aby nawiązać kontakt z innymi użytkownikami, zadawać pytania i znajdować rozwiązania na swoje pytania.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

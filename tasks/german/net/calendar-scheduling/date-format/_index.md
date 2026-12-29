@@ -7,10 +7,6 @@ weight: 27
 url: /de/net/calendar-scheduling/date-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datumsformat in Aspose.Tasks
 
 ## Einführung
@@ -106,9 +102,3 @@ A4: Ja, Aspose.Tasks für .NET bietet umfassende Dokumentation, Tutorials und sp
 ### F5: Kann ich Aspose.Tasks für .NET testen, bevor ich es kaufe?
 
 A5: Natürlich können Sie eine kostenlose Testversion von Aspose.Tasks für .NET nutzen, um die Funktionen zu erkunden und die Eignung für Ihre Projektanforderungen zu bewerten, bevor Sie eine Kaufentscheidung treffen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

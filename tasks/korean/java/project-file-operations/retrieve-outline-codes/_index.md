@@ -9,10 +9,6 @@ url: /ko/java/project-file-operations/retrieve-outline-codes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 MS Project 개요 코드 가져오기
 
 ## 소개
@@ -144,10 +140,3 @@ A: Aspose.Tasks for Java 사용에 대한 자세한 정보는 [문서](https://r
 **마지막 업데이트:** 2026-03-27  
 **테스트 대상:** Aspose.Tasks for Java (latest)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

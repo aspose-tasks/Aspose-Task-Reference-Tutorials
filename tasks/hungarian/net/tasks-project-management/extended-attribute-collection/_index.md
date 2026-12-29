@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/tasks-project-management/extended-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Attributes Collection kezelése az Aspose.Tasks alkalmazásban
 
 ## Bevezetés
@@ -111,9 +107,3 @@ V: Abszolút! Az Aspose.Tasks for .NET lehetővé teszi egyéni kiterjesztett at
 V: Igen, az Aspose.Tasks for .NET támogatja az MS Project fájlformátumokat a különböző verziókban.
 ### K: Elérhető az Aspose.Tasks próbaverziója .NET-hez?
  V: Igen, letölthet egy ingyenes próbaverziót a webhelyről[itt](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

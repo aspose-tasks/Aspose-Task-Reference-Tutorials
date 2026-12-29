@@ -7,10 +7,6 @@ weight: 23
 url: /cs/net/resource-risk-analysis/managing-risk-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa rizikových vzorů MS Project v Aspose.Tasks
 
 ## Úvod
@@ -126,9 +122,3 @@ Odpověď: Aspose.Tasks rozhodně umožňuje rozsáhlé přizpůsobení vzorců 
 ### Q5: Je k dispozici zkušební verze pro Aspose.Tasks?
 
  Odpověď: Ano, máte přístup k bezplatné zkušební verzi Aspose.Tasks z[webová stránka](https://releases.aspose.com/) k prozkoumání jeho funkcí před nákupem.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

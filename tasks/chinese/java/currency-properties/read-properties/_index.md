@@ -71,10 +71,6 @@ url: /zh/java/currency-properties/read-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks 获取货币符号（Java）
 
 ## 介绍
@@ -196,10 +192,3 @@ A: Aspose.Tasks 在进程内运行，通常在几毫秒内读取标准 .mpp 文�
 - [currency code java – How to Set in Aspose.Tasks Projects](/tasks/java/currency-properties/set-properties/)
 - [java project properties – Extract currency symbol from MPP using Aspose.Tasks for Java](/tasks/java/currency/currency-symbols/)
 - [Manage Currency Codes Java with Aspose.Tasks](/tasks/java/currency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

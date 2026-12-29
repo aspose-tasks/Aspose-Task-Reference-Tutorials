@@ -7,10 +7,6 @@ weight: 16
 url: /ko/net/task-table-management/task-baselines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Tasks에서 작업 기준 마스터하기
 
 ## 소개
@@ -78,9 +74,3 @@ A: Aspose.Tasks는 여러 .NET 프레임워크와 호환되므로 개발 환경�
  A: 탐색해 보세요.[선적 서류 비치](https://reference.aspose.com/tasks/net/) Aspose.Tasks 기능에 대한 다양한 튜토리얼을 확인하세요.
 ### Q: .NET용 Aspose.Tasks는 어디서 구매할 수 있나요?
  A: Aspose.Tasks를 편리하게 구매할 수 있습니다.[여기](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

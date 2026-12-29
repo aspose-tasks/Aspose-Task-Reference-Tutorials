@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/vba-module-reference/vba-projects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ các dự án VBA dễ dàng với Aspose.Tasks
 
 ## Giới thiệu
@@ -85,9 +81,3 @@ Trả lời: Có, Aspose.Tasks tích hợp liền mạch với bất kỳ dự �
  A: Bạn có thể nhận được giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
 ### Câu hỏi: Tôi có thể mua Aspose.Tasks ở đâu?
  A: Mua Aspose.Tasks[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /th/net/advanced-features/baseline-types/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ประเภทต่าง ๆ ของ Baseline ใน Aspose.Tasks
 
 ## บทนำ
@@ -107,10 +103,3 @@ A: ได้, คุณสามารถสำรวจ Aspose.Tasks ผ่า�
 **อัปเดตล่าสุด:** 2026-04-30  
 **ทดสอบกับ:** Aspose.Tasks for .NET (latest stable release)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

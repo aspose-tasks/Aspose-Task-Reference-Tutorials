@@ -7,10 +7,6 @@ weight: 19
 url: /el/net/resource-risk-analysis/risk-analysis-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση ανάλυσης κινδύνου έργου MS στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -118,9 +114,3 @@ analysisResult.SaveReport(DataDir + "AnalysisReport_out.pdf");
 Α: Ναι, το Aspose.Tasks προσφέρει ολοκληρωμένη τεκμηρίωση, σεμινάρια και ένα ειδικό φόρουμ υποστήριξης για να βοηθήσει τους χρήστες να χρησιμοποιήσουν αποτελεσματικά τις δυνατότητές του και να επιλύσουν τυχόν προβλήματα που αντιμετωπίζουν.
 ### Ε: Υπάρχει διαθέσιμη δοκιμαστική έκδοση για το Aspose.Tasks;
 Α: Ναι, οι χρήστες μπορούν να επωφεληθούν από μια δωρεάν δοκιμαστική έκδοση του Aspose.Tasks για να εξερευνήσουν τις δυνατότητές του και να προσδιορίσουν την καταλληλότητά του για τις απαιτήσεις του έργου τους πριν κάνουν μια αγορά.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

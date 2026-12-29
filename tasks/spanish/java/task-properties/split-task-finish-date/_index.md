@@ -15,9 +15,7 @@ weight: 28
 
 Make sure to keep all shortcodes exactly.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Dividir la fecha de finalización de la tarea en Aspose.Tasks
 
@@ -120,10 +118,3 @@ R: Utilice `java.time.format.DateTimeFormatter` sobre el objeto `Date` devuelto 
 **Última actualización:** 2026-02-26  
 **Probado con:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

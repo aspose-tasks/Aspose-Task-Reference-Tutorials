@@ -69,10 +69,6 @@ url: /nl/java/calendar-exceptions/retrieve/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe kalenderuitzonderingen ophalen in Java met Aspose.Tasks
 
 ## Inleiding
@@ -181,13 +177,6 @@ In deze **asp tasks java tutorial** hebben we geleerd hoe we kalenderuitzonderin
 **Getest met:** Aspose.Tasks for Java 24.11  
 **Auteur:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 ```
@@ -215,11 +204,3 @@ for (Calendar cal : project.getCalendars()) {
 - [Aangepaste kalenderuitzonderingen maken met Aspose.Tasks voor Java](/tasks/java/calendar-exceptions/)
 - [Hoe Aspose.Tasks te gebruiken om MS Project‑kalenderinformatie op te halen](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Hoe werkweken in Java te lezen uit MS Project‑kalender met Aspose.Tasks](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

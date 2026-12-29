@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/text-view-configuration/timephased-data-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में समयबद्ध डेटा संग्रह में महारत हासिल करना
 
 ## परिचय
@@ -127,9 +123,3 @@ Aspose.Tasks विभिन्न आकारों की परियोज�
  हां, आप एक्सेस करके .NET के लिए Aspose.Tasks की सुविधाओं का पता लगा सकते हैं[मुफ्त परीक्षण](https://releases.aspose.com/).
 ### मैं .NET के लिए Aspose.Tasks का लाइसेंस कहां से खरीद सकता हूं?
 आप .NET के लिए Aspose.Tasks का लाइसेंस खरीद सकते हैं[यहाँ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

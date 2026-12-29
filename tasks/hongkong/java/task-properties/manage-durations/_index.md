@@ -8,10 +8,6 @@ url: /zh-hant/java/task-properties/manage-durations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新增任務至專案並使用 Aspose.Tasks 管理工期
 
 ## 介紹
@@ -136,10 +132,3 @@ A: API 會拋出 `ArgumentOutOfRangeException`。請務必驗證結果工期仍�
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Tasks for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

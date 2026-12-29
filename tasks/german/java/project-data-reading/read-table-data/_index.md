@@ -39,10 +39,6 @@ url: /de/java/project-data-reading/read-table-data/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Tabellenspalten abruft und Tabellendaten in Aspose.Tasks liest
 
 ## Einführung
@@ -159,8 +155,3 @@ Durch das Befolgen dieser Schritte wissen Sie nun, wie Sie **get table fields** 
 - [Wie man Projektinformationen aus Microsoft Project mit Aspose.Tasks für Java liest](/tasks/java/project-properties/read-project-info/)
 - [Microsoft‑Project‑Datenbank mit Aspose.Tasks für Java lesen](/tasks/java/project-data-reading/read-project-database/)
 - [Java Access‑Datenbank lesen: Projektdaten mit Aspose.Tasks lesen](/tasks/java/project-data-reading/read-access-database/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

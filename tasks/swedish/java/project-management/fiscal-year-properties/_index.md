@@ -13,10 +13,6 @@ url: /sv/java/project-management/fiscal-year-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar XML & hanterar räkenskapsår i Aspose.Tasks
 
 ## Introduktion
@@ -129,10 +125,3 @@ Att hantera egenskaper för räkenskapsår i Aspose.Tasks för Java är enkelt. 
 **Senast uppdaterad:** 2026-04-01  
 **Testat med:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

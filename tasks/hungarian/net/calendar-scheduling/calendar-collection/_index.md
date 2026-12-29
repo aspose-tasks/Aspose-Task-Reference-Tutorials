@@ -15,10 +15,6 @@ url: /hu/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkaidő beállítása az Aspose.Tasks naptárgyűjteményben
 
 Ebben az útmutatóban megtanulja, hogyan **állíthat be munkaidőt**, és kezelheti a naptárgyűjteményeket az Aspose.Tasks for .NET segítségével. A naptárak meghatározzák a munkanapokat, ünnepnapokat és kivételeket, így azok elsajátítása lehetővé teszi a projekt ütemezésének pontos irányítását. Bemutatjuk továbbá, hogyan importálhat naptárakat a Microsoft Projectből, hogyan távolíthat el egy naptárat egy projektből, és hogyan kérhet le egy naptárat név alapján.
@@ -211,10 +207,3 @@ A: Igen – a naptárhoz kapcsolt feladatok a projekt mentése után tükrözik 
 **Utolsó frissítés:** 2026-04-13  
 **Tesztelve:** Aspose.Tasks 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

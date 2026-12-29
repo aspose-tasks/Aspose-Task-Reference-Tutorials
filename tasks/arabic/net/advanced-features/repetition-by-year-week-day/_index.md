@@ -13,10 +13,6 @@ url: /ar/net/advanced-features/repetition-by-year-week-day/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التكرار حسب السنة الأسبوع اليوم في Aspose.Tasks
 
 ## مقدمة
@@ -145,10 +141,3 @@ project.Save(DataDir + "CanAddRecurringTask_Years_YearWeekDay_EndByRecurrenceRan
 **آخر تحديث:** 2026-04-03  
 **تم الاختبار مع:** Aspose.Tasks 24.12 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

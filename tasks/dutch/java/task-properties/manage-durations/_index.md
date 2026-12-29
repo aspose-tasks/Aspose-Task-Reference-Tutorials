@@ -14,10 +14,6 @@ weight: 20
 
 Let's craft translation.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Taak toevoegen aan project en duur beheren met Aspose.Tasks
 
 ## Inleiding
@@ -142,10 +138,3 @@ A: De API zal een `ArgumentOutOfRangeException` werpen. Valideer altijd dat de r
 **Laatst bijgewerkt:** 2026-02-20  
 **Getest met:** Aspose.Tasks voor Java (latest)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -17,10 +17,6 @@ Technical terms: Aspose.Tasks, .NET, .NET Core, .NET Framework, .NET 5/6, API, S
 
 Now produce final content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обрабатывать исключение неверного пароля в Aspose.Tasks
 
 В этом руководстве вы узнаете **как обрабатывать исключение неверного пароля** при работе с Aspose.Tasks для .NET. Исключения — обычная часть разработки, но правильная их обработка сохраняет стабильность приложения и удовлетворённость пользователей. Когда файл проекта защищён паролем, Aspose.Tasks генерирует `InvalidPasswordException`. Мы пройдём по точным шагам, которые позволяют перехватить и корректно обработать эту ситуацию.
@@ -142,10 +138,3 @@ A5: Да, вы можете скачать бесплатную trial‑верс
 **Последнее обновление:** 2026-03-08  
 **Тестировано с:** Aspose.Tasks 24.11 для .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

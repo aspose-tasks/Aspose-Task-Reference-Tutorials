@@ -10,10 +10,6 @@ url: /hi/java/task-properties/tasks-and-calendars/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोजेक्ट में टास्क जोड़ें और Aspose.Tasks for Java के साथ कैलेंडर प्रबंधित करें
 
 ## परिचय
@@ -112,10 +108,3 @@ A: हाँ। आप आवश्यकतानुसार कई `Calendar`
 **अंतिम अपडेट:** 2026-02-28  
 **परीक्षण किया गया:** Aspose.Tasks for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

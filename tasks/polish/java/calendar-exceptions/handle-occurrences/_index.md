@@ -70,10 +70,6 @@ url: /pl/java/calendar-exceptions/handle-occurrences/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wyjątek kalendarza w Javie
 
 ## Wprowadzenie
@@ -177,10 +173,3 @@ Stosując ten **java calendar tutorial** teraz wiesz, jak **create calendar exce
 - [Utwórz wyjątek kalendarza Aspose dla Javy](/tasks/java/calendar-exceptions/add-remove/)
 - [Pobierz wyjątki kalendarza za pomocą Aspose.Tasks – samouczek asp tasks java](/tasks/java/calendar-exceptions/retrieve/)
 - [Utwórz niestandardowe wyjątki kalendarza z Aspose.Tasks dla Javy](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

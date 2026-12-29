@@ -52,10 +52,6 @@ url: /ko/java/project-data-reading/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Project Online에 연결하고 Java에서 MS Project 파일 읽기
 
 ## 소개
@@ -177,10 +173,3 @@ A: `Table` 객체를 가져온 뒤 `Rows` 컬렉션을 반복합니다. 대용�
 - [Aspose.Tasks에서 테이블 필드를 가져오고 테이블 데이터를 읽는 방법](/tasks/java/project-data-reading/read-table-data/)
 - [Aspose.Tasks에서 그룹 정의 데이터 읽는 방법](/tasks/java/project-data-reading/read-group-definition/)
 - [Java에서 MPP 파일 읽는 방법 – Aspose Tasks 튜토리얼](/tasks/java/project-data-reading/read-password-protected/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

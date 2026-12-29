@@ -15,10 +15,6 @@ url: /tr/java/project-management/number-of-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.Tasks ile Sayfa Sayısını Nasıl Sayabilirsiniz
 
 ## Giriş
@@ -127,10 +123,3 @@ C: Kesinlikle, [web sitesinden](https://releases.aspose.com/) ücretsiz bir dene
 **Son Güncelleme:** 2026-04-24  
 **Test Edilen:** Aspose.Tasks 24.12 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /ja/net/tasks-project-management/field-helper/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks でのフィールド ヘルパー MS プロジェクトの統合
 
 ## 導入
@@ -80,9 +76,3 @@ A: はい、Aspose.Tasks for .NET はさまざまなバージョンの Microsoft
 ### Q5: Aspose.Tasks for .NET のライセンスはどこで購入できますか?
 
  A: Aspose Web サイトから Aspose.Tasks for .NET のライセンスを購入できます。[ここ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

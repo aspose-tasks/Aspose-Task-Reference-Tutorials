@@ -50,10 +50,6 @@ url: /hi/java/task-baselines/create-task-baseline/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में प्रोजेक्ट में टास्क जोड़ने और बेसलाइन सेट करने का तरीका
 
 ## परिचय
@@ -163,10 +159,3 @@ A: हाँ, आप [support forum](https://forum.aspose.com/c/tasks/15) के
 - [प्रोजेक्ट aspose.tasks कैसे बनाएं – नई टास्क विशेषताएँ सेट करें](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Aspose.Tasks for Java में बेसलाइन अवधि कैसे सेट करें](/tasks/java/task-baselines/task-baseline-duration/)
 - [Aspose Java में टास्क बनाएं – टास्क प्रॉपर्टीज़](/tasks/java/task-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

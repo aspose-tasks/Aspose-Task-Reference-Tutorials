@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/time-recurrence-configuration/weekday-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí všedních dnů v Aspose.Tasks
 
 ## Úvod
@@ -101,9 +97,3 @@ A: Aspose.Tasks primárně podporuje jazyky .NET, ale nabízí i verze pro Javu.
  A: Viz[Aspose.Tasks pro dokumentaci .NET](https://reference.aspose.com/tasks/net/) pro podrobné informace.
 ### Otázka: Jak získám dočasnou licenci pro Aspose.Tasks pro .NET?
  Odpověď: Můžete získat dočasnou licenci z[dočasná licenční stránka](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

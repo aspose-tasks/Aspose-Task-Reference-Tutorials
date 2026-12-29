@@ -9,10 +9,6 @@ url: /th/java/task-properties/manage-task-cost/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คำนวณส่วนต่างต้นทุนโครงการด้วย Aspose.Tasks
 
 ## บทนำ
@@ -132,10 +128,3 @@ A: เยี่ยมชมฟอรั่มสนับสนุน **[ที�
 **อัปเดตล่าสุด:** 2026-02-20  
 **ทดสอบกับ:** Aspose.Tasks for Java 24.12 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

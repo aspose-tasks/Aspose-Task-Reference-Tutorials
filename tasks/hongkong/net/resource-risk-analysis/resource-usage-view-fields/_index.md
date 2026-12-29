@@ -7,10 +7,6 @@ weight: 16
 url: /zh-hant/net/resource-risk-analysis/resource-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中資源使用視圖欄位的集合
 
 ## 介紹
@@ -73,9 +69,3 @@ foreach (var field in fields)
 答：是的，您可以從以下位置存取免費試用版：[網站](https://releases.aspose.com/).
 ### Q：如何取得 Aspose.Tasks for .NET 的臨時授權？
 答：您可以從以下機構獲得臨時許可證：[購買頁面](https://purchase.aspose.com/temporary-license/)出於評估目的。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

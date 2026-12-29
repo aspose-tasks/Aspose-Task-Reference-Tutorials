@@ -10,10 +10,6 @@ url: /el/java/task-properties/manage-task-cost/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υπολογισμός Απόκλισης Κόστους Έργου με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -134,10 +130,3 @@ System.out.println("Project Cost Variance: " + project.getRootTask().get(Tsk.COS
 **Τελευταία Ενημέρωση:** 2026-02-20  
 **Δοκιμάστηκε Με:** Aspose.Tasks for Java 24.12 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

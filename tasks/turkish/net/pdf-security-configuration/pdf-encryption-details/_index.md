@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Project PDF Şifreleme Ayrıntılarını Yapılandırma
 
 ## giriiş
@@ -74,9 +70,3 @@ C: Hayır, PDF şifrelenip kaydedildikten sonra şifreleme ayrıntıları deği�
 C: Aspose.Tasks'ın getirdiği özel bir sınırlama olmasa da gelişmiş güvenlik için güçlü şifreler kullanılması tavsiye edilir.
 ### S: Şifrelenmiş PDF'lerin şifresi program aracılığıyla çözülebilir mi?
 C: Aspose.Tasks, API'lerin şifrelenmiş PDF'lerle çalışmasını sağlayarak uygun kimlik bilgileri kullanılarak şifrenin çözülmesine olanak tanır.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

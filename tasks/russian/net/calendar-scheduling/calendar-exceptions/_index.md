@@ -13,10 +13,6 @@ url: /ru/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление исключения календаря с Aspose.Tasks
 
 ## Введение
@@ -193,10 +189,3 @@ A: Да. После создания исключения заполните е�
 **Последнее обновление:** 2026-04-13  
 **Тестировано с:** Aspose.Tasks for .NET (latest release)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

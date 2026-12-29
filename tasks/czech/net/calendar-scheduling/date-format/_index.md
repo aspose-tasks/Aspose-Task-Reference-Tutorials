@@ -7,10 +7,6 @@ weight: 27
 url: /cs/net/calendar-scheduling/date-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formát data v Aspose.Tasks
 
 ## Úvod
@@ -106,9 +102,3 @@ Odpověď 4: Ano, Aspose.Tasks for .NET poskytuje komplexní dokumentaci, výuko
 ### Q5: Mohu vyzkoušet Aspose.Tasks pro .NET před jeho zakoupením?
 
 Odpověď 5: Určitě můžete využít bezplatnou zkušební verzi Aspose.Tasks for .NET, abyste prozkoumali její funkce a vyhodnotili její vhodnost pro požadavky vašeho projektu před rozhodnutím o nákupu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

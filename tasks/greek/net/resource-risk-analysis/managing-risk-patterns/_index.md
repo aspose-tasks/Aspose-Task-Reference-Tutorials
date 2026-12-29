@@ -7,10 +7,6 @@ weight: 23
 url: /el/net/resource-risk-analysis/managing-risk-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση προτύπων κινδύνου έργου MS στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -126,9 +122,3 @@ A: Το Aspose.Tasks είναι βελτιστοποιημένο για να χ�
 ### Ε5: Υπάρχει διαθέσιμη δοκιμαστική έκδοση για το Aspose.Tasks;
 
  Α: Ναι, μπορείτε να αποκτήσετε πρόσβαση σε μια δωρεάν δοκιμή του Aspose.Tasks από το[δικτυακός τόπος](https://releases.aspose.com/) για να εξερευνήσετε τα χαρακτηριστικά του πριν κάνετε μια αγορά.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

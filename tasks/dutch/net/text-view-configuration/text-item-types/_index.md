@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/text-view-configuration/text-item-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handleiding voor het aanpassen van tekstitemtypes in Aspose.Tasks
 
 ## Invoering
@@ -80,9 +76,3 @@ Gefeliciteerd! U heeft zojuist de oppervlakte bereikt van het omgaan met tekstit
 A: Ontdek meer tutorials in de Aspose.Tasks-documentatie.
 ### Vraag: Waar kan ik Aspose.Tasks voor .NET kopen?
  A: Koop de bibliotheek[hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

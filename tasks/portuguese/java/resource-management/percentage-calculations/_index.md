@@ -36,10 +36,6 @@ url: /pt/java/resource-management/percentage-calculations/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # calcular percentual de recurso java com Aspose.Tasks
 
 ## Introdução
@@ -156,11 +152,3 @@ Neste guia demonstramos **como calcular o percentual de recurso java** usando o 
 - [Adicionar recurso ao projeto com Aspose.Tasks para Java](/tasks/java/resource-management/create-resources/)
 - [Gerenciar Custos de Recursos do MS Project com Aspose.Tasks para Java](/tasks/java/resource-management/resource-cost/)
 - [Cálculos de Percentual Concluído para Tarefas no Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

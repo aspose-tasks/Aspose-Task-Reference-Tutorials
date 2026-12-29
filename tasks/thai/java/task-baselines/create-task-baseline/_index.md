@@ -49,10 +49,6 @@ url: /th/java/task-baselines/create-task-baseline/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มงานในโครงการด้วย Java และตั้งค่า baseline
 
 ## บทนำ
@@ -158,11 +154,3 @@ A: มี, คุณสามารถขอความช่วยเหลื
 - [วิธีสร้าง Project aspose.tasks – ตั้งค่าคุณลักษณะงานใหม่](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [วิธีตั้งค่า Baseline Duration ใน Aspose.Tasks สำหรับ Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [สร้างงาน Aspose Java – คุณสมบัติงาน](/tasks/java/task-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

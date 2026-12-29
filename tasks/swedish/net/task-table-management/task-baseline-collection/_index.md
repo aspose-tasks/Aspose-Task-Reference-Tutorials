@@ -7,10 +7,6 @@ weight: 17
 url: /sv/net/task-table-management/task-baseline-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samling av Task Baselines i Aspose.Tasks
 
 ## Introduktion
@@ -74,9 +70,3 @@ S: Aspose.Tasks för .NET sätter inga strikta gränser för antalet uppgifter, 
 A: Absolut! Du har full kontroll över formateringen när du skriver ut baslinjedetaljer, vilket gör att du kan skräddarsy den efter dina specifika krav.
 ### F: Var kan jag söka hjälp om jag stöter på problem eller har ytterligare frågor?
  A: Besök[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) för dedikerat stöd och samhällsstöd.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /nl/java/task-properties/render-task-sheet/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Project opslaan als PDF – Taakblad weergeven in Aspose.Tasks
 
 ## Introductie
@@ -112,10 +108,3 @@ Door deze stappen te volgen heb je geleerd hoe je **project opslaat als PDF**, s
 **Last Updated:** 2026-02-26  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

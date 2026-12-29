@@ -7,10 +7,6 @@ weight: 17
 url: /zh-hant/net/resource-risk-analysis/resource-view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自訂 Aspose.Tasks 中的 MS Project 資源視圖列
 
 ## 介紹
@@ -100,9 +96,3 @@ project.Save("Output_PDF_File_Path.pdf", options);
 是的，只要基礎專案資料發生變化，您就可以更新並重新產生自訂視圖。
 ### Aspose.Tasks支援跨平台開發嗎？
 Aspose.Tasks for .NET 主要針對 .NET 平台，但也有 Java 和其他平台的版本。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

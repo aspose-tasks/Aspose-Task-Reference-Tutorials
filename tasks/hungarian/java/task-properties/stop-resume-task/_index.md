@@ -10,10 +10,6 @@ url: /hu/java/task-properties/stop-resume-task/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan folytassuk a feladatot és állítsuk le a feladatot az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -135,10 +131,3 @@ Ebben az útmutatóban bemutattuk, **hogyan folytassuk a feladatot** és **hogya
 **Utolsó frissítés:** 2026-02-26  
 **Tesztelt verzió:** Aspose.Tasks for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /ja/net/task-table-management/managing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks でのタスクの管理
 
 ## 導入
@@ -150,9 +146,3 @@ A: はい、Aspose.Tasks はさまざまな .NET フレームワークをサポ�
 A: もちろんです！ Aspose.Tasks は、タスク プロパティの広範なカスタマイズ オプションを提供します。詳細については、ドキュメントを確認してください。
 ### Q: Aspose.Tasks のサポートを受けるにはどうすればよいですか?
  A: にアクセスしてください。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)コミュニティのサポートとディスカッションのために。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /zh/net/time-recurrence-configuration/working-time-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Tasks 的工作时间
 
 ## 介绍
@@ -120,9 +116,3 @@ foreach (var day in calendar.WeekDays)
 是的，您可以通过访问免费试用来探索 Aspose.Tasks[这个链接](https://releases.aspose.com/).
 ### 我在哪里可以寻求 Aspose.Tasks 的支持？
 如有任何疑问或帮助，请访问[Aspose.Tasks 支持论坛](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

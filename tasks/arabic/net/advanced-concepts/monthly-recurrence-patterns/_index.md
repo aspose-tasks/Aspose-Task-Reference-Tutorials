@@ -9,10 +9,6 @@ url: /ar/net/advanced-concepts/monthly-recurrence-patterns/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مهمة متكررة شهرية باستخدام Aspose.Tasks
 
 ## المقدمة
@@ -166,10 +162,3 @@ project.Save(OutDir + "CanAddRecurringTask_Months_EndByRecurrenceRange_Test_out.
 **آخر تحديث:** 2026-03-08  
 **تم الاختبار مع:** Aspose.Tasks 24.11 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

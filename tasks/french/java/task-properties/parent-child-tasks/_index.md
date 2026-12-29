@@ -11,10 +11,6 @@ url: /fr/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la date de début du projet et gérer les tâches parent et enfant dans Aspose.Tasks
 
 ## Introduction
@@ -164,10 +160,3 @@ R : Toutes les versions récentes (2022‑2026) supportent l’enregistrement 
 **Dernière mise à jour** : 2026-02-23  
 **Testé avec** : Aspose.Tasks pour Java 24.11  
 **Auteur** : Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /zh-hant/java/resource-assignments/deal-with-variances/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks for Java 處理專案變異
 
 ## 介紹
@@ -165,15 +161,8 @@ A: 可以，您可從 [此處](https://releases.aspose.com/) 取得 Aspose.Tasks
 **測試環境：** Aspose.Tasks 24.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.Tasks 監控專案成本 - 加班與工作](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [使用 Aspose.Tasks for Java 管理 MS Project 資源成本](/tasks/java/resource-management/resource-cost/)
 - [使用 Aspose.Tasks for Java 在 MS Project 中設定專案開始日期](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

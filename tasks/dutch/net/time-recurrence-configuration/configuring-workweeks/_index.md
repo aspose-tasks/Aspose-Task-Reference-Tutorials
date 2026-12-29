@@ -7,10 +7,6 @@ weight: 16
 url: /nl/net/time-recurrence-configuration/configuring-workweeks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheersing van de werkweekconfiguratie in Aspose.Tasks
 
 ## Invoering
@@ -96,9 +92,3 @@ Hoewel Aspose.Tasks robuuste import-/exportmogelijkheden biedt, zijn werkweken m
 Vanaf de huidige versie is er geen vooraf gedefinieerde limiet op het aantal werkweken dat u in een project kunt configureren.
 ### Zijn er ingebouwde sjablonen voor gewone werkweken?
 Ja, Aspose.Tasks bevat een standaard kalendersjabloon dat u als uitgangspunt voor uw project kunt gebruiken.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

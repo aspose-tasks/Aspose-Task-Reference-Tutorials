@@ -7,10 +7,6 @@ weight: 29
 url: /hi/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ शीर्ष लेख और पाद लेख जानकारी निकालें
 
 ## परिचय
@@ -76,9 +72,3 @@ Console.WriteLine("Footer right image size: {0} ", info.Footer.RightImageSize);
  आप Aspose.Tasks के लिए दस्तावेज़ पा सकते हैं[यहाँ](https://reference.aspose.com/tasks/net/).
 ### मैं Aspose.Tasks के लिए समर्थन कैसे प्राप्त कर सकता हूँ?
  आप पर जाकर Aspose.Tasks के लिए समर्थन प्राप्त कर सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

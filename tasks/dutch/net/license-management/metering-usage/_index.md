@@ -7,10 +7,6 @@ weight: 17
 url: /nl/net/license-management/metering-usage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meten van MS-projectgebruik met Aspose.Tasks voor .NET
 
 ## Invoering
@@ -83,9 +79,3 @@ A: Ja, er is een internetverbinding vereist om te communiceren met de servers va
 A: Ja, u kunt het gebruik in realtime volgen door periodiek de uitgegeven credits en verbruikte bytes te controleren.
 ### Vraag: Is het meten van MS Project-gebruik beschikbaar in de proefversie?
 A: Ja, het meten van MS Project-gebruik is beschikbaar in zowel proefversies als gelicentieerde versies van Aspose.Tasks voor .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

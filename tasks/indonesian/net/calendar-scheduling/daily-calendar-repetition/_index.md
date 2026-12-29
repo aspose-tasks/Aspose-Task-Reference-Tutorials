@@ -7,10 +7,6 @@ weight: 25
 url: /id/net/calendar-scheduling/daily-calendar-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengulangan Kalender Harian di Aspose.Tugas
 
 ## Perkenalan
@@ -123,9 +119,3 @@ A4: Tentu saja, Aspose.Tasks menawarkan opsi visualisasi untuk membantu Anda men
 ### Q5: Apakah ada versi uji coba yang tersedia untuk Aspose.Tasks?
 
  A5: Ya, Anda dapat memanfaatkan uji coba gratis Aspose.Tasks dari[Di Sini](https://releases.aspose.com/) untuk menjelajahi fitur-fiturnya sebelum melakukan pembelian.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

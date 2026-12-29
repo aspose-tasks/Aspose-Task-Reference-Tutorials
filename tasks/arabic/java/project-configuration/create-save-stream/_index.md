@@ -58,10 +58,6 @@ url: /ar/java/project-configuration/create-save-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام aspose: إنشاء وحفظ مشروع فارغ إلى تدفق
 
 ## مقدمة
@@ -187,11 +183,3 @@ System.out.println("Project file generated Successfully");
 - [تعيين تاريخ بدء المشروع في MS Project باستخدام Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
 - [كيفية حفظ المشروع كملف PDF باستخدام Aspose.Tasks – دليل التصدير](/tasks/java/project-file-operations/save-as-pdf/)
 - [كيفية إنشاء مشروع aspose.tasks – تعيين سمات المهمة الجديدة](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

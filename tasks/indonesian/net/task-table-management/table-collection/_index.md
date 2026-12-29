@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/task-table-management/table-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Panduan Menguasai Koleksi Tabel di Aspose.Tasks
 
 ## Perkenalan
@@ -101,9 +97,3 @@ J: Pada versi terbaru, tidak ada batasan standar mengenai jumlah tabel.
 J: Ya, Anda dapat menggunakan project.Undo() untuk mengembalikan perubahan yang dibuat selama sesi.
 ### T: Apakah ada pertimbangan kinerja saat mengerjakan proyek besar?
 J: Untuk performa optimal, pertimbangkan operasi batching dan hindari iterasi yang tidak perlu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

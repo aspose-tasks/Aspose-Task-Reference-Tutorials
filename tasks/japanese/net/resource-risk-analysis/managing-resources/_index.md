@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/resource-risk-analysis/managing-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用して MS プロジェクトのリソースを簡単に管理
 
 ## 導入
@@ -68,9 +64,3 @@ A: もちろん、Aspose.Tasks for .NET は、可用性、コストなどを含�
 A: はい、Aspose.Tasks for .NET は、MPP、PDF、XLSX、HTML などのさまざまな形式へのプロジェクト データのエクスポートをサポートしています。
 ### Q: Aspose.Tasks for .NET に関するさらなるサポートやサポートはどこで入手できますか?
  A: さらに支援やサポートが必要な場合は、次のサイトにアクセスしてください。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)または、を参照してください。[ドキュメンテーション](https://reference.aspose.com/tasks/net/) Aspose によって提供されます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

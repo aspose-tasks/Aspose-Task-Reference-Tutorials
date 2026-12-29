@@ -75,10 +75,6 @@ url: /hi/java/calendar-exceptions/define-weekdays/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # गैर-कार्य दिवस निर्धारित करें – Aspose के साथ प्रोजेक्ट कैलेंडर बनाएं
 
 ### परिचय
@@ -206,11 +202,3 @@ A: हाँ, आप मुफ्त ट्रायल को [Aspose.Tasks Jav
 - [Aspose.Tasks for Java के साथ प्रोजेक्ट में कैलेंडर जोड़ें](/tasks/java/calendars/create/)
 - [Aspose for Java में कैलेंडर अपवाद बनाएं](/tasks/java/calendar-exceptions/add-remove/)
 - [Aspose.Tasks के साथ MS Project में कैलेंडर सेट करना और weekdays परिभाषित करना](/tasks/java/calendars/define-weekdays/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/project-management-integration/presentation-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatteer MS-projectpresentatie in Aspose.Tasks
 
 ## Invoering
@@ -96,9 +92,3 @@ A: Absoluut, Aspose.Tasks blijft bijgewerkt om compatibiliteit met de nieuwste v
 
 ### Vraag 5: Heb ik een tijdelijke licentie nodig voor testdoeleinden?
  A: Als u een tijdelijke licentie nodig heeft voor test- of evaluatiedoeleinden, kunt u er een verkrijgen bij de[tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) op de Aspose-website.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

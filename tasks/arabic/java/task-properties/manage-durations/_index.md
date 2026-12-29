@@ -9,10 +9,6 @@ url: /ar/java/task-properties/manage-durations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مهمة إلى المشروع وإدارة الفترات الزمنية باستخدام Aspose.Tasks
 
 ## المقدمة
@@ -137,10 +133,3 @@ Aspose.Tasks متوافق مع Java 6 والإصدارات الأحدث.
 **آخر تحديث:** 2026-02-20  
 **تم الاختبار مع:** Aspose.Tasks للغة Java (الأحدث)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

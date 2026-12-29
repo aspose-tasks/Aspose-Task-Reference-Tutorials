@@ -7,10 +7,6 @@ weight: 10
 url: /net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Working with Calendar in Aspose.Tasks
 
 ## Introduction
@@ -503,10 +499,3 @@ A4: Yes, you can create custom calendars like night shift calendars using Aspose
 ### Q5: Can I retrieve information about calendar exceptions from project files?
 
 A5: Yes, you can easily retrieve information about calendar exceptions from project files using Aspose.Tasks for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

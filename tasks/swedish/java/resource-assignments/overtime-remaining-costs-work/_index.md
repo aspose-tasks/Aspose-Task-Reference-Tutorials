@@ -66,10 +66,6 @@ url: /sv/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man övervakar övertid och arbetskostnader med Aspose.Tasks
 
 I den här handledningen kommer du att lära dig **hur man övervakar övertid** och arbetskostnader med Aspose.Tasks för Java. Vi går igenom hur man laddar en MPP-fil, itererar över resursuppdrag och extraherar data om övertid, återstående arbete och kostnad så att du kan hålla projekten i tidplanen och inom budgeten.
@@ -196,15 +192,8 @@ Att övervaka övertid, återstående kostnader och arbete är en grundpelare i 
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hantera MS Project-resurskostnader med Aspose.Tasks för Java](/tasks/java/resource-management/resource-cost/)
 - [Hur man beräknar kostnadsavvikelse och hanterar uppdragskostnader med Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Lägg till resurs i projekt med Aspose.Tasks för Java](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

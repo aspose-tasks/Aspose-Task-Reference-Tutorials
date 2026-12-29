@@ -7,10 +7,6 @@ weight: 18
 url: /nl/net/task-table-management/task-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Taakverzamelingen beheren in Aspose.Tasks
 
 ## Invoering
@@ -101,9 +97,3 @@ Absoluut! Aspose.Tasks biedt veelzijdige exportopties, waaronder PDF, XLSX en MP
  Ja, je kunt ondersteuning vinden en in contact komen met de gemeenschap op[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15).
 ### Kan ik een tijdelijke licentie verkrijgen voor Aspose.Tasks?
  Ja, u kunt een tijdelijke licentie krijgen[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

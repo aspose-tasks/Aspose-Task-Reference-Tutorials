@@ -15,10 +15,6 @@ url: /sv/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in arbetstimmar i Aspose.Tasks kalenderkollektion
 
 I den här handledningen kommer du att lära dig hur du **ställer in arbetstimmar** och hanterar kalenderkollektioner med Aspose.Tasks för .NET. Kalendrar definierar arbetsdagar, helgdagar och undantag, så att behärska dem låter dig kontrollera projektscheman exakt. Vi kommer också att visa hur du importerar kalendrar från Microsoft Project, tar bort en kalender från ett projekt och hämtar en kalender efter namn.
@@ -206,10 +202,3 @@ A: Ja—uppgifter som är länkade till en kalender återspeglar de uppdaterade 
 **Senast uppdaterad:** 2026-04-13  
 **Testad med:** Aspose.Tasks 24.11 for .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

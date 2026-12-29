@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/outline-code-page-settings/outline-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение масок контуров Microsoft Project в Aspose.Tasks
 
 ## Введение
@@ -82,9 +78,3 @@ A: Действительно, вы можете посетить[Форум Asp
  А: Конечно! Вы можете получить доступ к бесплатной пробной версии Aspose.Tasks.[здесь](https://releases.aspose.com/).
 ### Вопрос: Где я могу получить временную лицензию на Aspose.Tasks?
  О: Если вам нужна временная лицензия для целей оценки или тестирования, вы можете получить ее.[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

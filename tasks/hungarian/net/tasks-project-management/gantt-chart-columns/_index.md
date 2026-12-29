@@ -7,10 +7,6 @@ weight: 21
 url: /hu/net/tasks-project-management/gantt-chart-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Testreszabhatja a Gantt-diagram oszlopait az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -105,9 +101,3 @@ V: Az Aspose.Tasks for .NET átfogó API-kat és szolgáltatásokat kínál öss
 V: Az Aspose.Tasks for .NET kiterjedt testreszabási lehetőségeket kínál, lehetővé téve, hogy jelentős számú oszlopot adjon hozzá a Gantt-diagramokhoz korlátozás nélkül.
 ### K: Hol találok további támogatást és forrásokat az Aspose.Tasks for .NET-hez?
 V: Fedezze fel az Aspose.Tasks for .NET által biztosított dokumentációt, közösségi fórumokat és támogatási csatornákat, hogy átfogó forrásokhoz és segítséghez férhessen hozzá.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

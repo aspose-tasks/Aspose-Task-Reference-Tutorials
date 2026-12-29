@@ -8,10 +8,6 @@ url: /zh/net/advanced-features/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置计算模式 – Aspose.Tasks 高级功能
 
 ## 介绍
@@ -131,13 +127,6 @@ Aspose.Tasks 为开发者提供对 Microsoft Project 文件的细粒度控制，
 了解如何在 Aspose.Tasks for .NET 中有效管理计算模式，以简化项目调度和任务依赖关系。
 ### [Calculation Type in Aspose.Tasks](./calculation-type/)
 了解如何在 .NET 项目中使用 Aspose.Tasks 库的 Calculation Type 自定义数值计算。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 常见问题
 

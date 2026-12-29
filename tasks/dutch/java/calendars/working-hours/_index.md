@@ -66,10 +66,6 @@ url: /nl/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een vakantiekalender toe te voegen en werkdagen te bepalen
 
 Het beheren van projectkalenders is een kernonderdeel van succesvolle projectplanning. In deze tutorial voeg je **een vakantiekalender toe**, **bepaal je werkdagen** voor elke taak, en **haal je werkuren** uit een MS Project‑kalender met behulp van Aspose.Tasks for Java. Aan het einde van de gids kun je **de taakduur berekenen**, werkuren aanpassen, en betrouwbaar **een MPP‑bestand laden** om de benodigde gegevens op te halen — zonder Microsoft Project te installeren.
@@ -219,11 +215,3 @@ In deze gids hebben we laten zien hoe je **een vakantiekalender toevoegt**, **we
 - [Kalender toevoegen aan project met Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Vakanties toevoegen aan kalender en opslaan als MPP met Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
 - [Aangepaste kalenderuitzonderingen maken met Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

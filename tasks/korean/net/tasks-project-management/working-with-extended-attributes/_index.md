@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/tasks-project-management/working-with-extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 MS 프로젝트 확장 속성 조작
 
 ## 소개
@@ -78,9 +74,3 @@ foreach (var task in project.RootTask.Children)
 예, Aspose.Tasks for .NET은 프로젝트의 특정 요구 사항에 맞게 확장 속성을 사용자 정의할 수 있는 광범위한 기능을 제공합니다.
 ### .NET용 Aspose.Tasks를 사용하는 동안 문제가 발생하면 어디서 지원을 받을 수 있나요?
  Aspose.Tasks 커뮤니티 포럼에서 지원을 받을 수 있습니다.[여기](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

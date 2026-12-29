@@ -8,10 +8,6 @@ url: /zh-hant/java/task-properties/split-task-finish-date/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中拆分任務完成日期
 
 ## 簡介
@@ -117,10 +113,3 @@ A：使用 `java.time.format.DateTimeFormatter` 於返回的 `Date` 物件上，
 **最後更新：** 2026-02-26  
 **測試環境：** Aspose.Tasks for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

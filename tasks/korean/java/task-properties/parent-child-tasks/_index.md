@@ -9,10 +9,6 @@ url: /ko/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 프로젝트 시작 날짜 설정 및 부모·자식 작업 관리
 
 ## 소개
@@ -158,10 +154,3 @@ A: 2022‑2026 모든 최신 버전이 MPP 저장을 지원합니다; 파괴적�
 **마지막 업데이트:** 2026-02-23  
 **테스트 환경:** Aspose.Tasks for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

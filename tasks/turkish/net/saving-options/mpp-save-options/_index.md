@@ -7,10 +7,6 @@ weight: 12
 url: /tr/net/saving-options/mpp-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks için MS Proje Seçeneklerini Zahmetsizce Kaydedin
 
 ## giriiş
@@ -73,9 +69,3 @@ Teknik yardım için Aspose.Tasks forumunu ziyaret edebilirsiniz.[Burada](https:
  Geçici bir lisans, Aspose.Tasks for .NET'i herhangi bir sınırlama olmadan değerlendirmenize olanak tanır. adresinden geçici lisans alabilirsiniz.[Burada](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Tasks for .NET'in lisanslı sürümünü nereden satın alabilirim?
  Aspose.Tasks for .NET'in lisanslı sürümünü şu adresten satın alabilirsiniz:[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

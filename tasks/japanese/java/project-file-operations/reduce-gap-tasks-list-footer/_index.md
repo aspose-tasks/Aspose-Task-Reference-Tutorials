@@ -41,10 +41,6 @@ url: /ja/java/project-file-operations/reduce-gap-tasks-list-footer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TasksでプロジェクトをPDFにエクスポートし、タスク一覧とフッター間の余白を削減する
 
 ## はじめに  
@@ -192,8 +188,3 @@ A: Aspose.Tasks はデータをストリーミングし、数百ページに及�
 - [プロジェクトを画像として保存 – 24bppRgb 形式 (Aspose.Tasks)](/tasks/java/project-file-operations/render-data-format-24bppRgb/)
 - [プロジェクトをテンプレート、CSV、テキストとして保存 (Aspose.Tasks for Java)](/tasks/java/project-file-operations/save-csv-text-template/)
 - [MPP ファイルの作成方法 – 空のプロジェクトを MPP 形式で作成・保存 (Aspose.Tasks)]( /tasks/java/project-configuration/create-save-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

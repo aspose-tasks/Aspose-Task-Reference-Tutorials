@@ -57,10 +57,6 @@ url: /ru/java/resource-assignments/deal-with-variances/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обрабатывать отклонения проекта с помощью Aspose.Tasks для Java
 
 ## Введение
@@ -168,15 +164,8 @@ System.out.println(ra.get(Asn.FINISH_VARIANCE));
 **Тестировано с:** Aspose.Tasks 24.12 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Мониторинг затрат проекта с Aspose.Tasks — Сверхурочная работа и работа](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Управление затратами ресурсов MS Project с Aspose.Tasks для Java](/tasks/java/resource-management/resource-cost/)
 - [Установка даты начала проекта в MS Project с помощью Aspose.Tasks для Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

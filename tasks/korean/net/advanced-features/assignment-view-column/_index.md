@@ -9,10 +9,6 @@ url: /ko/net/advanced-features/assignment-view-column/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 할당 보기(Assignment View)에 다중 사용자 정의 열 추가하기
 
 ## 소개
@@ -143,10 +139,3 @@ project.Save(OutDir + "UsingSpreadsheet2003SaveOptions_out.xml", options);
 **마지막 업데이트:** 2026-03-19  
 **테스트 환경:** Aspose.Tasks 24.12 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

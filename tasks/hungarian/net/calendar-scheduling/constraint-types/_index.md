@@ -48,10 +48,6 @@ url: /hu/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korlátozási típus beállítása C#-ban az Aspose.Tasks segítségével
 
 Amikor egy projekt ütemezésben **set constraint type C#**-t kell beállítania, az Aspose.Tasks for .NET tiszta, programozott módot biztosít a feladatok dátumainak vezérlésére. Ebben az útmutatóban végigvezetjük a pontos lépéseken – a projekt betöltése, a korlátozás alkalmazása és az eredmény mentése – hogy magabiztosan kezelhesse az egyszerű és összetett ütemezéseket.
@@ -155,8 +151,6 @@ A: Támogatást kaphat a [fórumuk](https://forum.aspose.com/c/tasks/15) felkere
 **Tesztelve ezzel:** Aspose.Tasks 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -169,8 +163,3 @@ using Aspose.Tasks.Visualization;
 - [Aspose.Tasks naptár és ütemezés](/tasks/net/calendar-scheduling/)
 - [Feladat kezdő dátumtípusok konfigurálása az Aspose.Tasks-ben](/tasks/net/task-table-management/task-start-date-types/)
 - [MS Project fájl információk lekérése az Aspose.Tasks-ben](/tasks/net/project-management-integration/project-file-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

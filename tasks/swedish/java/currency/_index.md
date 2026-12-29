@@ -10,10 +10,6 @@ url: /sv/java/currency/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera valutakoder i Java med Aspose.Tasks
 
 ## Introduction  
@@ -114,10 +110,3 @@ A: För mycket stora .mpp‑filer, överväg att batcha uppdateringar och anropa
 **Senast uppdaterad:** 2026-02-07  
 **Testad med:** Aspose.Tasks for Java 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

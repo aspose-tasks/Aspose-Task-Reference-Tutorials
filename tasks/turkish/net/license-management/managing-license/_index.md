@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/license-management/managing-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks .NET'te MS Project Lisansını Yönetme
 
 ## giriiş
@@ -104,9 +100,3 @@ C: Geçerli bir lisans olmadan Aspose.Tasks, çıktı dosyalarına belge boyutu 
 ### S: Aynı lisans dosyasını birden fazla uygulama için kullanabilir miyim?
 
 C: Evet, aynı lisans dosyasını aynı lisans sahibi tarafından geliştirilen birden fazla uygulamada kullanabilirsiniz. Ancak lisansınızın Aspose tarafından belirlenen kullanım koşullarına uygun olduğundan emin olun.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /sv/net/calendar-scheduling/check-circuit/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kontrollerar krets i Aspose.Tasks
 
 ## Introduktion
@@ -116,10 +112,3 @@ Genom att följa den här guiden har du lärt dig **hur man kontrollerar krets**
 **Senast uppdaterad:** 2026-04-09  
 **Testad med:** Aspose.Tasks för .NET (senaste versionen)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

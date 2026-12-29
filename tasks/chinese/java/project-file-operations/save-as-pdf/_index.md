@@ -8,10 +8,6 @@ url: /zh/java/project-file-operations/save-as-pdf/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspise.Tasks 将项目保存为 PDF – 导出指南
 
 ## 介绍
@@ -123,10 +119,3 @@ A: 请访问官方的 [Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/1
 **最后更新：** 2026-03-27  
 **测试环境：** Aspose.Tasks for Java 24.12（撰写时的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

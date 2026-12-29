@@ -9,10 +9,6 @@ url: /th/java/project-file-operations/retrieve-outline-codes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงรหัสโครงร่างของ MS Project ด้วย Aspose.Tasks
 
 ## บทนำ
@@ -143,10 +139,3 @@ for (OutlineValue v1 : ocd.getValues()) {
 **อัปเดตล่าสุด:** 2026-03-27  
 **ทดสอบกับ:** Aspose.Tasks สำหรับ Java (ล่าสุด)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

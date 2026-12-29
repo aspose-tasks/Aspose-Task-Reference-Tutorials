@@ -38,10 +38,6 @@ url: /el/java/project-management/default-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση αρχείου MPP Java – Διαχείριση ιδιοτήτων έργου με Aspose.Tasks
 
 ## Εισαγωγή
@@ -161,15 +157,8 @@ System.out.println("Process completed Successfully");
 **Δοκιμάστηκε με:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Set Project Start Date in MS Project using Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
 - [How to Set Project Calendar with Aspose.Tasks for Java](/tasks/java/calendars/properties/)
 - [How to Create MPP File – Create & Save Empty Project in MPP Format with Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

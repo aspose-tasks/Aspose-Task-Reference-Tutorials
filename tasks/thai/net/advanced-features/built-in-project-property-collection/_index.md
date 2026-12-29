@@ -9,10 +9,6 @@ url: /th/net/advanced-features/built-in-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คอลเลกชันคุณสมบัติโปรเจกต์ในตัวของ Aspose.Tasks
 
 ## บทนำ
@@ -133,10 +129,3 @@ A7: เรียก `project.Save("UpdatedProject.mpp")` โดยระบุ�
 **อัปเดตล่าสุด:** 2026-03-21  
 **ทดสอบกับ:** Aspose.Tasks 24.12 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

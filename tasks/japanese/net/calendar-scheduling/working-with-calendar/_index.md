@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks でのカレンダーの操作
 
 ## 導入
@@ -503,9 +499,3 @@ A4: はい、Aspose.Tasks for .NET API を使用して、夜勤カレンダー�
 ### Q5: カレンダーの例外に関する情報をプロジェクト ファイルから取得できますか?
 
 A5: はい、Aspose.Tasks for .NET を使用すると、プロジェクト ファイルからカレンダーの例外に関する情報を簡単に取得できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

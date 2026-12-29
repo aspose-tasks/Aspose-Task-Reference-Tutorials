@@ -7,10 +7,6 @@ weight: 18
 url: /ko/net/task-table-management/task-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 작업 컬렉션 관리
 
 ## 소개
@@ -101,9 +97,3 @@ foreach (var task in tasks)
  예, 다음에서 지원을 받고 커뮤니티에 참여할 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15).
 ### Aspose.Tasks에 대한 임시 라이선스를 얻을 수 있나요?
  네, 임시면허증을 받으실 수 있습니다[여기](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /fr/java/task-properties/update-task-data/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre à jour les données de tâche au format MPP dans Aspose.Tasks
 
 ## Introduction
@@ -151,13 +147,6 @@ R : Visitez le forum de support [ici](https://forum.aspose.com/c/tasks/15).
 
 ### Q : Proposez‑vous des licences temporaires à des fins de test ?
 R : Oui, vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

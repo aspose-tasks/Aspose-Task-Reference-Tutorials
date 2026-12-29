@@ -15,10 +15,6 @@ url: /nl/net/calendar-scheduling/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Aangepaste Veldtypen – Kalender en Planning
 
 ## Introductie
@@ -182,10 +178,3 @@ Learn how to import projects from a Primavera database using Aspose.Tasks for .N
 **Laatst bijgewerkt:** 2026-04-06  
 **Getest met:** Aspose.Tasks 24.12 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

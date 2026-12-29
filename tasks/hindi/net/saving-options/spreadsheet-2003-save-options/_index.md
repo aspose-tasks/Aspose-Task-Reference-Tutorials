@@ -7,10 +7,6 @@ weight: 19
 url: /hi/net/saving-options/spreadsheet-2003-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के लिए स्प्रेडशीट 2003 विकल्पों के साथ एमएस प्रोजेक्ट
 
 ## परिचय
@@ -71,9 +67,3 @@ project.Save(DataDir + "UsingSpreadsheet2003SaveOptions_out.xml", options);
  उत्तर: बिल्कुल! आप Aspose.Tasks फोरम पर व्यापक समर्थन और संसाधन पा सकते हैं[https://forum.aspose.com/c/tasks/15](https://forum.aspose.com/c/tasks/15), जहां आपके सामने आने वाले किसी भी प्रश्न या चुनौती को हल करने में सहायता के लिए विशेषज्ञ और समुदाय के सदस्य उपलब्ध हैं।
 ### प्रश्न: मैं .NET के लिए Aspose.Tasks के लिए अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूं?
  उ: आप .NET के लिए Aspose.Tasks के लिए एक अस्थायी लाइसेंस प्राप्त कर सकते हैं[खरीद पृष्ठ](https://purchase.aspose.com/temporary-license/), आपको लाइब्रेरी की पूर्ण क्षमताओं का मूल्यांकन करने में सक्षम बनाता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

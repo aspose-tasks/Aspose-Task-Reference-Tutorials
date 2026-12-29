@@ -51,10 +51,6 @@ url: /id/java/currency-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca properti mata uang Java dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -161,9 +157,3 @@ A: Tentu saja. API yang sama bekerja untuk format *.mpp* dan *.xml*.
 - [properti proyek java – Ekstrak simbol mata uang dari MPP menggunakan Aspose.Tasks untuk Java](/tasks/java/currency/currency-symbols/)
 - [Cara Mengambil Mata Uang dari MS Project dengan Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Properti Proyek Java – Baca Metadata dengan Aspose.Tasks](/tasks/java/project-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

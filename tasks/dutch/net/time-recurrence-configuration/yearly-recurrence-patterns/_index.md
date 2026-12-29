@@ -7,10 +7,6 @@ weight: 18
 url: /nl/net/time-recurrence-configuration/yearly-recurrence-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheers jaarlijkse herhalingspatronen in Aspose.Tasks voor .NET
 
 ## Invoering
@@ -75,9 +71,3 @@ In deze zelfstudie hebben we het proces van het configureren van jaarlijkse herh
  Bezoek de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) voor steun en hulp van de gemeenschap.
 ### Kan ik Aspose.Tasks gratis uitproberen voordat ik een aankoop doe?
  Ja, u kunt een gratis proefperiode uitproberen[hier](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

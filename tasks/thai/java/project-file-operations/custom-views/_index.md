@@ -39,10 +39,6 @@ url: /th/java/project-file-operations/custom-views/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มมุมมองลงในโครงการด้วย Aspose.Tasks
 
 ## บทนำ
@@ -195,11 +191,3 @@ A: มี, คุณสามารถขอความช่วยเหลื
 - [How to Create MPP File – Create & Save Empty Project in MPP Format with Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Set Data Directory for Gantt Chart View in Aspose.Tasks](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Load MPP File Java - Manage Project Properties with Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

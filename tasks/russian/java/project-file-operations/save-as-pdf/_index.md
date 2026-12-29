@@ -9,10 +9,6 @@ url: /ru/java/project-file-operations/save-as-pdf/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить проект в PDF с помощью Aspise.Tasks – Руководство по экспорту
 
 ## Введение
@@ -124,10 +120,3 @@ project1.save(dataDir + "result_months_WithoutLegend.pdf", o);
 **Последнее обновление:** 2026-03-27  
 **Тестировано с:** Aspose.Tasks for Java 24.12 (последняя на момент написания)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

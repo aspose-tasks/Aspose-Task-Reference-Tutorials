@@ -7,10 +7,6 @@ weight: 26
 url: /fr/net/tasks-project-management/group-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des collections de projets dans Aspose.Tasks
 
 ## Introduction
@@ -114,9 +110,3 @@ Aspose.Tasks for .NET cible principalement le framework .NET, mais il peut être
  Vous pouvez obtenir une assistance pour Aspose.Tasks pour .NET via le[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 ### Existe-t-il une version d’essai disponible pour Aspose.Tasks pour .NET ?
  Oui, vous pouvez télécharger une version d'essai gratuite d'Aspose.Tasks pour .NET à partir du[site web](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

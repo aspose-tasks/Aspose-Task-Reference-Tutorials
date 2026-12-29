@@ -13,10 +13,6 @@ url: /nl/net/advanced-features/repetition-by-month-week-day/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe herhaling instellen in Aspose.Tasks (Maand, Week, Dag)
 
 ## Inleiding
@@ -152,10 +148,3 @@ A5: Je kunt de gedetailleerde [documentation](https://reference.aspose.com/tasks
 **Laatste update:** 2026-04-01  
 **Getest met:** Aspose.Tasks 24.11 voor .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

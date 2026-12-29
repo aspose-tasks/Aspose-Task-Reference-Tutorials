@@ -9,10 +9,6 @@ url: /tr/java/project-file-operations/retrieve-outline-codes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Taslak Kodlarını Aspose.Tasks ile Almak
 
 ## Giriş
@@ -143,10 +139,3 @@ Bu öğreticide, Aspose.Tasks for Java kullanarak **ms project outline kodların
 **Son Güncelleme:** 2026-03-27  
 **Test Edilen Versiyon:** Aspose.Tasks for Java (latest)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

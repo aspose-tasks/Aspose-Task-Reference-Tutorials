@@ -41,10 +41,6 @@ url: /tr/java/resource-assignments/timephased-data-generation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks için Zaman Aşamalı Verilerde Konturu Değiştirme
 
 ## Giriş
@@ -222,15 +218,8 @@ A: Evet, destek, tartışmalar ve hem Aspose mühendislerinden hem de topluluk �
 **Test Edilen:** Aspose.Tasks for Java (latest release)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Tasks'te Kaynak Atamaları Oluştur](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks'te Kaynaklar için Zaman Aşamalı Verileri Okuma](/tasks/java/resource-management/read-timephased-data/)
 - [Aspose.Tasks'te Atamayı Durdurma ve Kaynak Atamalarını Yeniden Başlatma](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

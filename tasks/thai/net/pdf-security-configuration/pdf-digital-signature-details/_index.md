@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/pdf-security-configuration/pdf-digital-signature-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดค่าลายเซ็นดิจิทัล MS Project PDF ด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -90,9 +86,3 @@ project.Save(DataDir + "WorkWithPdfEncryptionDetails_out.pdf", options);
 ตอบ: ไม่ได้ เมื่อใช้ลายเซ็นดิจิทัลกับ PDF แล้ว จะไม่สามารถลบหรืออัปเดตได้ อย่างไรก็ตาม คุณสามารถเพิ่มลายเซ็นเพิ่มเติมได้หากจำเป็น
 ### ถาม: มีข้อจำกัดเกี่ยวกับขนาดหรือความซับซ้อนของไฟล์ Microsoft Project หรือไม่
 ตอบ: Aspose.Tasks สามารถจัดการไฟล์ Microsoft Project ในขนาดและความซับซ้อนต่างๆ ได้โดยไม่มีข้อจำกัด อย่างไรก็ตาม ประสิทธิภาพอาจแตกต่างกันไปขึ้นอยู่กับฮาร์ดแวร์และทรัพยากรที่มีอยู่
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

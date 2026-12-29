@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Table Field Collections στο Aspose.Tasks για .NET
 
 ## Εισαγωγή
@@ -117,9 +113,3 @@ else
  Επισκέψου το[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15)για να λάβετε υποστήριξη, να κάνετε ερωτήσεις και να συνεργαστείτε με την κοινότητα.
 ### Υπάρχει διαθέσιμη δωρεάν δοκιμή για το Aspose.Tasks για .NET;
  Ναι, μπορείτε να εξερευνήσετε τις δυνατότητες του Aspose.Tasks για .NET με μια δωρεάν δοκιμή. Κατέβασέ το[εδώ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

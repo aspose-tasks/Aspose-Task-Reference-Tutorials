@@ -69,10 +69,6 @@ url: /zh/java/task-properties/change-progress/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 和 Aspose.Tasks 在 MPP 项目中设置进度
 
 ## 介绍
@@ -195,10 +191,3 @@ System.out.println(task.get(Tsk.PERCENT_COMPLETE));
 - [Java 项目管理：使用 Aspose.Tasks 的任务完成百分比](/tasks/java/task-properties/percentage-complete-calculations/)
 - [如何使用 Aspose.Tasks for Java 将任务数据更新为 MPP 格式](/tasks/java/task-properties/update-task-data/)
 - [使用 Aspose.Tasks for Java 读取和设置任务优先级](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

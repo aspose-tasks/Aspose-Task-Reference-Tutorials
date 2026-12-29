@@ -70,10 +70,6 @@ url: /hu/java/task-links/predecessor-successor-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt feladatfüggőségek kezelése az Aspose.Tasks for Java segítségével
 
 ## Bevezetés
@@ -173,11 +169,3 @@ A: Igen, töltsön le egy ingyenes próbaverziót a [Aspose free trial page](htt
 - [Projektmenedzsment feladatfüggőségek létrehozása az Aspose.Tasks-ben](/tasks/java/task-links/create-task-link/)
 - [Projekt kezdődátum beállítása és szülő-gyermek feladatok kezelése az Aspose.Tasks-ben](/tasks/java/task-properties/parent-child-tasks/)
 - [Feladatprioritások olvasása és beállítása az Aspose.Tasks for Java segítségével](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

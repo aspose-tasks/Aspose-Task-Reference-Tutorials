@@ -11,10 +11,6 @@ url: /fr/java/task-properties/task-timephased-data/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Aspose.Tasks pour les données temporelles des tâches
 
 ## Introduction
@@ -157,10 +153,3 @@ R: Vous pouvez acheter Aspose.Tasks for Java [here](https://purchase.aspose.com/
 **Dernière mise à jour :** 2026-02-28  
 **Testé avec :** Aspose.Tasks for Java 24.12 (le plus récent au moment de la rédaction)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

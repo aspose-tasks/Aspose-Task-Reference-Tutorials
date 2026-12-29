@@ -15,10 +15,6 @@ url: /el/java/project-management/critical-path/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κρίσιμη Διαδρομή MS Project – Aspose.Tasks Java Tutorial
 
 ## Εισαγωγή
@@ -129,10 +125,3 @@ A: Απόλυτα. Ορίστε τη σημαία `Tsk.IS_CRITICAL` ή τροπ�
 **Last Updated:** 2026-04-01  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /el/net/project-management-integration/project-file-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση πληροφοριών αρχείου MS Project στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -64,9 +60,3 @@ Console.WriteLine("ProjectFileFormat: " + info.ProjectFileFormat);
  Ναι, μπορείτε να έχετε πρόσβαση σε μια δωρεάν δοκιμή του Aspose.Tasks[εδώ](https://releases.aspose.com/).
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Tasks;
  Μπορείτε να λάβετε υποστήριξη για το Aspose.Tasks μέσω του[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15).## Ολοκληρώστε τον πηγαίο κώδικα
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

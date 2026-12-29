@@ -35,10 +35,6 @@ url: /vi/java/project-management/filter-data/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lọc tệp MPP bằng Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -117,12 +113,6 @@ Quá trình lọc chạy hoàn toàn trong bộ nhớ và thường xử lý m�
 - [Tải tệp MPP Java - Quản lý thuộc tính dự án với Aspose.Tasks](/tasks/java/project-management/default-properties/)
 - [Aspose.Tasks Java - Đọc dữ liệu MS Project Online một cách dễ dàng](/tasks/java/project-data-reading/read-project-online/)
 - [Đặt ngày bắt đầu dự án trong MS Project bằng Aspose.Tasks cho Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.tasks.Filter;

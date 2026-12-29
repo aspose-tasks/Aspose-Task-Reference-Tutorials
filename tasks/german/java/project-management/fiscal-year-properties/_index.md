@@ -14,10 +14,6 @@ url: /de/java/project-management/fiscal-year-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man XML speichert & das Geschäftsjahr in Aspose.Tasks
 
 ## Einführung
@@ -130,10 +126,3 @@ Die Verwaltung von Geschäftsjahreseigenschaften in Aspose.Tasks für Java ist u
 **Zuletzt aktualisiert:** 2026-04-01  
 **Getestet mit:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

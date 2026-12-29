@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/view-wbs-code-configuration/wbs-code-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пошаговая настройка кода WBS в Aspose.Tasks .NET
 
 ## Введение
@@ -97,9 +93,3 @@ project.Save(DataDir + @"AddWBSCodes_out.xml", SaveFileFormat.Xml);
  Да, полная документация доступна[здесь](https://reference.aspose.com/tasks/net/).
 ### Где я могу приобрести Aspose.Tasks?
  Купить Aspose.Tasks[здесь](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

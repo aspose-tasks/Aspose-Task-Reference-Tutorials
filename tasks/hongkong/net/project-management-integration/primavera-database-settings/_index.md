@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/project-management-integration/primavera-database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中配置 MS Project Primavera 資料庫
 
 ## 介紹
@@ -79,9 +75,3 @@ Console.WriteLine("Project UID to read: " + settings.ProjectId);
 答：當然！ Aspose.Tasks for .NET 提供了一組豐富的 API，用於讀取、寫入和操作各種格式的項目資料。
 ### Q：是否有適用於 .NET 使用者的 Aspose.Tasks 的社群論壇或支援管道？
 答： 是的，您可以訪問[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15)對於您可能遇到的任何問題或疑問，尋求社群支援和協助。## 完整原始碼
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

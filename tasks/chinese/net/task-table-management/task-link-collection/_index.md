@@ -7,10 +7,6 @@ weight: 19
 url: /zh/net/task-table-management/task-link-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 处理 Aspose.Tasks 中的任务链接
 
 ## 介绍
@@ -91,9 +87,3 @@ foreach (var link in taskLinks)
 Aspose.Tasks 可以有效地处理大型项目文件，同时对性能的影响最小。
 ### 是否有 Aspose.Tasks 支持的社区论坛？
 是的，您可以在以下位置找到支持并与社区互动[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /vi/java/project-management/print-task-exceptions/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Dự Án sang PDF và Xử Lý Ngoại Lệ Khi Ghi Tác Vụ trong Aspose.Tasks
 
 ## Giới thiệu
@@ -127,10 +123,3 @@ try {
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Tasks Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

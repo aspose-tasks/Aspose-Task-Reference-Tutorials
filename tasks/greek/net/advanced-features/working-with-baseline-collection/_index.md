@@ -13,10 +13,6 @@ url: /el/net/advanced-features/working-with-baseline-collection/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή Όλων των Baselines με τη Συλλογή Baseline του Aspose.Tasks
 
 ## Εισαγωγή
@@ -144,10 +140,3 @@ A: Επισκεφθείτε το [Aspose.Tasks forum](https://forum.aspose.com/c
 **Last Updated:** 2026-04-06  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

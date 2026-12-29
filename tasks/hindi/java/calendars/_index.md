@@ -56,10 +56,6 @@ url: /hi/java/calendars/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैलेंडर
 
 ## परिचय
@@ -204,10 +200,3 @@ A: सभी नवीनतम संस्करण (20.10 और बाद �
 - [Aspose.Tasks for Java के साथ प्रोजेक्ट में कैलेंडर जोड़ें](/tasks/java/calendars/create/)
 - [Aspose.Tasks के साथ कार्य दिवस और कार्य घंटे निर्धारित करें](/tasks/java/calendars/working-hours/)
 - [Aspose.Tasks for Java के साथ कस्टम कैलेंडर अपवाद बनाएं](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

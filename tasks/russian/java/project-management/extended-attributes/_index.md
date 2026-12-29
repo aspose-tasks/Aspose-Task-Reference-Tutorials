@@ -7,10 +7,6 @@ weight: 13
 url: /ru/java/project-management/extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка расширенных атрибутов в проектах Aspose.Tasks
 
 ## Введение
@@ -92,9 +88,3 @@ prj.save(dataDir + "project5.xml", SaveFileFormat.Xml);
  О: Подробную документацию можно найти на сайте Aspose.Tasks.[документация](https://reference.aspose.com/tasks/java/).
 ### Вопрос: Доступна ли техническая поддержка для пользователей Aspose.Tasks?
  О: Да, вы можете получить доступ к технической поддержке через форум Aspose.Tasks.[Веб-сайт](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

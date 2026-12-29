@@ -48,10 +48,6 @@ url: /tr/java/resource-management/iterate-non-root-resources/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java ile kaynakları yineleme
 
 ## Giriş
@@ -155,11 +151,3 @@ Artık Aspose.Tasks for Java kullanarak **how to iterate resources**—özellikl
 - [Aspose.Tasks for Java ile Kaynak Oluşturma – Kaynak Yönetimi](/tasks/java/resource-management/)
 - [Aspose.Tasks for Java ile projeye kaynak ekleme](/tasks/java/resource-management/create-resources/)
 - [Aspose.Tasks for Java ile MS Project Kaynak Maliyetlerini Yönetme](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

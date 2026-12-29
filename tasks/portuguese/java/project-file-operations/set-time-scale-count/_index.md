@@ -10,10 +10,6 @@ url: /pt/java/project-file-operations/set-time-scale-count/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF do Projeto – Personalizar Escala de Tempo do Gráfico de Gantt
 
 ## Introdução
@@ -153,10 +149,3 @@ Seguindo estas etapas, você aprendeu a **criar PDF do projeto** com uma escala 
 **Last Updated:** 2026-03-29  
 **Tested With:** Aspose.Tasks for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

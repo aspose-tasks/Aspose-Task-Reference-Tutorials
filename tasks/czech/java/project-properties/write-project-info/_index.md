@@ -47,10 +47,6 @@ url: /cs/java/project-properties/write-project-info/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení počátečního data projektu v MS Project pomocí Aspose.Tasks pro Java
 
 ## Úvod
@@ -153,9 +149,3 @@ Nyní jste se naučili, jak **set project start date**, zapisovat základní inf
 - [Jak nastavit kalendář projektu pomocí Aspose.Tasks pro Java](/tasks/java/calendars/properties/)
 - [Jak načíst informace o projektu z Microsoft Project pomocí Aspose.Tasks pro Java](/tasks/java/project-properties/read-project-info/)
 - [Načtení MPP souboru v Javě – Správa vlastností projektu s Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

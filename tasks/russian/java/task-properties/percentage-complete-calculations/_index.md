@@ -24,10 +24,6 @@ Also keep markdown links format.
 
 Let's write.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление проектами Java: вычисление процента завершения задачи с Aspose.Tasks
 
 ## Введение
@@ -145,10 +141,3 @@ for (Task tsk : alTasks) {
 **Последнее обновление:** 2026-02-23  
 **Тестировано с:** Aspose.Tasks for Java 24.11 (latest)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

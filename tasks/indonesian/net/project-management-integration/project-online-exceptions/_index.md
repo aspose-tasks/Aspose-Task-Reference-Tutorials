@@ -7,10 +7,6 @@ weight: 21
 url: /id/net/project-management-integration/project-online-exceptions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Pengecualian Online Proyek MS di Aspose.Tasks
 
 ## Perkenalan
@@ -80,9 +76,3 @@ J: Ya, Aspose.Tasks memberikan dukungan ekstensif untuk bekerja dengan berbagai 
 J: Anda bisa mendapatkan dukungan dari forum komunitas Aspose.Tasks[Di Sini](https://forum.aspose.com/c/tasks/15).
 ### T: Bagaimana cara membeli lisensi Aspose.Tasks?
  J: Anda dapat membeli lisensi untuk Aspose.Tasks dari[halaman pembelian](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

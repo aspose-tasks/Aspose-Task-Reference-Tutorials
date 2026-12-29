@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/outline-code-page-settings/outline-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera projektöversiktskoder i Aspose.Tasks för .NET
 
 ## Introduktion
@@ -77,9 +73,3 @@ S: Ja, en giltig licens krävs för kommersiell användning av Aspose.Tasks. Du 
 S: Ja, du kan ladda ner en gratis testversion av Aspose.Tasks från webbplatsen för att utvärdera dess funktioner och möjligheter.
 ### F: Var kan jag få support för Aspose.Tasks?
  S: Du kan få support för Aspose.Tasks genom att besöka forumet på[Aspose.Tasks Forum](https://forum.aspose.com/c/tasks/15).## Komplett källkod
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

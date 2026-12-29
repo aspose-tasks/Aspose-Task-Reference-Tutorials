@@ -11,10 +11,6 @@ url: /el/java/task-properties/tasks-and-calendars/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Εργασίας σε Έργο και Διαχείριση Ημερολογίων με Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -115,10 +111,3 @@ tsk.set(Tsk.CALENDAR, cal);
 **Τελευταία ενημέρωση:** 2026-02-28  
 **Δοκιμή με:** Aspose.Tasks for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

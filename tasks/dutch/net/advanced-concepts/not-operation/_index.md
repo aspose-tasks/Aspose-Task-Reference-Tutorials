@@ -10,9 +10,7 @@ url: /nl/net/advanced-concepts/not-operation/
 weight: 20
 ---
 
- produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+ produce final content.
 
 # filter taken niet‑operatie in Aspose.Tasks
 
@@ -153,10 +151,3 @@ Door de **filter taken niet‑operatie** onder de knie te krijgen en te leren **
 **Last Updated:** 2026-03-14  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

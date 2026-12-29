@@ -61,10 +61,6 @@ url: /nl/net/calendar-scheduling/currency-symbol-positions/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe plaats je het valutasymbool na het bedrag in Aspose.Tasks
 
 ## Introductie
@@ -168,11 +164,3 @@ Het beheersen van het **valutasymbool na het bedrag** is een essentieel onderdee
 - [Managing Calendar Collection in Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-collection/)
 - [Collection of Calendar Exceptions in Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-exception-collection/)
 - [Handling MS Project Rates with Aspose.Tasks for .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

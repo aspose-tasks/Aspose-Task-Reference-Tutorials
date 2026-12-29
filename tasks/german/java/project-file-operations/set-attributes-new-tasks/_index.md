@@ -11,10 +11,6 @@ url: /de/java/project-file-operations/set-attributes-new-tasks/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Projekt aspose.tasks erstellt – Neue Aufgabeneigenschaften festlegt
 
 ## Einführung
@@ -124,10 +120,3 @@ Sie haben nun gelernt, **wie man Projekt aspose.tasks erstellt**, Standard‑Sta
 **Last Updated:** 2026-03-29  
 **Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /id/java/currency-properties/read-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mendapatkan simbol mata uang java menggunakan Aspose.Tasks
 
 ## Pendahuluan
@@ -200,10 +196,3 @@ Anda kini telah mempelajari cara **mendapatkan simbol mata uang java** dan **men
 - [kode mata uang java – Cara Menetapkan di Proyek Aspose.Tasks](/tasks/java/currency-properties/set-properties/)
 - [properti proyek java – Ekstrak simbol mata uang dari MPP menggunakan Aspose.Tasks untuk Java](/tasks/java/currency/currency-symbols/)
 - [Kelola Kode Mata Uang Java dengan Aspose.Tasks](/tasks/java/currency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

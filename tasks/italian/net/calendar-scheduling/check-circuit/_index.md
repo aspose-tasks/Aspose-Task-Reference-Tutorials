@@ -14,10 +14,6 @@ url: /it/net/calendar-scheduling/check-circuit/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come verificare il circuito in Aspose.Tasks
 
 ## Introduzione
@@ -116,10 +112,3 @@ Seguendo questa guida, hai imparato **how to check circuit** in un progetto Aspo
 **Ultimo aggiornamento:** 2026-04-09  
 **Tested With:** Aspose.Tasks per .NET (ultima versione)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

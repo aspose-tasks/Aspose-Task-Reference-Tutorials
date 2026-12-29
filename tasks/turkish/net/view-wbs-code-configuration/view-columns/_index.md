@@ -7,10 +7,6 @@ weight: 12
 url: /tr/net/view-wbs-code-configuration/view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET ile MS Project View Sütunlarında Uzmanlaşmak
 
 ## giriiş
@@ -86,9 +82,3 @@ C: Aspose.Tasks öncelikle Microsoft Project dosyalarına odaklanır; ancak proj
  C:`MyTextStyleCallback` sınıf, belirli görünümlerde gelişmiş görsel temsil için metin stillerinin nasıl özelleştirileceğini gösterir.
 ### S: Aspose.Tasks için ek kaynakları ve belgeleri nerede bulabilirim?
  C: Bkz.[Aspose.Tasks belgeleri](https://reference.aspose.com/tasks/net/) Ayrıntılı rehberlik ve kaynaklar için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

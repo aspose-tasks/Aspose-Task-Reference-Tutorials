@@ -13,10 +13,6 @@ url: /vi/net/advanced-features/styling-bar/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thay Đổi Kiểu Định Dạng Thanh trong Aspose.Tasks
 
 ## Giới thiệu
@@ -175,10 +171,3 @@ A: Không, các kiểu được áp dụng trong quá trình lưu; việc tính 
 **Cập nhật lần cuối:** 2026-04-06  
 **Kiểm tra với:** Aspose.Tasks 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

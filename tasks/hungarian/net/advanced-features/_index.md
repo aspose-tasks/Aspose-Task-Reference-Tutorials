@@ -10,10 +10,6 @@ url: /hu/net/advanced-features/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Számítási mód beállítása – Aspose.Tasks haladó funkciók
 
 ## Bevezetés
@@ -133,13 +129,6 @@ Fedezd fel az Aspose.Tasks for .NET erejét az ismétlődő feladatok hatékony 
 Tanuld meg, hogyan kezeld hatékonyan a számítási módokat az Aspose.Tasks for .NET-ben, hogy egyszerűsítsd a projekt ütemezést és feladatfüggőségeket.
 ### [Számítási típus az Aspose.Tasks-ben](./calculation-type/)
 Tanuld meg, hogyan testre szabhatod az érték számításokat .NET projektekben a Calculation Type segítségével az Aspose.Tasks könyvtárban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Gyakran Ismételt Kérdések
 

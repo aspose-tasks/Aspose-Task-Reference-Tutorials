@@ -9,10 +9,6 @@ url: /hi/net/advanced-features/assignment-view-column/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में असाइनमेंट व्यू में कई कस्टम कॉलम जोड़ें
 
 ## परिचय
@@ -143,10 +139,3 @@ project.Save(OutDir + "UsingSpreadsheet2003SaveOptions_out.xml", options);
 **अंतिम अपडेट:** 2026-03-19  
 **परीक्षण किया गया:** Aspose.Tasks 24.12 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

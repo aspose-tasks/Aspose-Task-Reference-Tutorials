@@ -51,10 +51,6 @@ url: /id/java/task-baselines/baseline-task-scheduling/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membaca baseline dan menjadwalkan tugas dengan Aspose.Tasks
 
 Dalam panduan ini Anda akan menemukan **cara membaca informasi baseline** dan menjadwalkan tugas secara programatis menggunakan Aspose.Tasks untuk Java. Pada akhir tutorial, Anda akan dapat menangkap rencana proyek asli, membandingkannya dengan kemajuan aktual, dan menghasilkan laporan variasi—semua tanpa perlu menginstal Microsoft Project.
@@ -163,13 +159,6 @@ A: Tentu saja. Ambil setiap baseline melalui `task.getBaselines().get(index)` da
 **Diuji Dengan:** Aspose.Tasks for Java 24.12  
 **Penulis:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 System.out.println("Baseline Finish: " + baseline.getFinish());
 ```
@@ -179,11 +168,3 @@ System.out.println("Baseline Finish: " + baseline.getFinish());
 - [Buat Daftar Tugas Java – Baseline MS Project menggunakan Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
 - [Cara Menetapkan Durasi Baseline di Aspose.Tasks untuk Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Buat Proyek MPP Java – Ubah Progres Tugas dengan Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

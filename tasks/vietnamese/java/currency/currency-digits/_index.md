@@ -63,10 +63,6 @@ url: /vi/java/currency/currency-digits/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy tiền tệ của ms project bằng Aspose.Tasks
 
 ## Giới thiệu
@@ -158,11 +154,3 @@ A: Bạn có thể tìm hỗ trợ trên [diễn đàn Aspose.Tasks](https://for
 - [java project properties – Trích xuất ký hiệu tiền tệ từ MPP bằng Aspose.Tasks cho Java](/tasks/java/currency/currency-symbols/)
 - [Cách lấy tiền tệ từ MS Project bằng Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Thuộc tính Project Java – Đọc siêu dữ liệu với Aspose.Tasks](/tasks/java/project-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

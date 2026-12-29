@@ -76,10 +76,6 @@ url: /zh-hant/java/currency-properties/set-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks – Java 指南中更改貨幣符號
 
 ## 介紹
@@ -174,13 +170,6 @@ A: 前往 [Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15) 取得社�
 **測試環境：** Aspose.Tasks for Java 24.11  
 **作者：** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.CurrencySymbolPositionType;
 import com.aspose.tasks.Prj;
@@ -216,11 +205,3 @@ System.out.println("Process completed Successfully");
 - [java project properties – 使用 Aspose.Tasks for Java 從 MPP 取出貨幣符號](/tasks/java/currency/currency-symbols/)
 - [Read Currency Properties Java with Aspose.Tasks Projects](/tasks/java/currency-properties/read-properties/)
 - [Manage Currency Codes Java with Aspose.Tasks](/tasks/java/currency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

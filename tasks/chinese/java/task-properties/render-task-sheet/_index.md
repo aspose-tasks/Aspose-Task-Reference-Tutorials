@@ -8,10 +8,6 @@ url: /zh/java/task-properties/render-task-sheet/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保存项目为 PDF – 在 Aspose.Tasks 中渲染任务表
 
 ## 介绍
@@ -111,10 +107,3 @@ A: 在[此处](https://purchase.aspose.com/buy)购买 Aspose.Tasks for Java。
 **最后更新：** 2026-02-26  
 **测试环境：** Aspose.Tasks for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

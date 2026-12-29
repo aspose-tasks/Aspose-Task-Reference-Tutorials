@@ -73,10 +73,6 @@ url: /ru/java/task-properties/create-tasks/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать график проекта с помощью Aspose.Tasks для Java
 
 ## Введение
@@ -199,10 +195,3 @@ Task subtask = task.getChildren().add("Subtask1");
 - [Установить дату начала проекта в MS Project с помощью Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
 - [Создать зависимости задач в Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Как добавить ресурс в проект и создать назначения ресурсов в Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

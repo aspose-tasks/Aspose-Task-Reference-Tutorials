@@ -7,10 +7,6 @@ weight: 17
 url: /cs/net/task-table-management/task-baseline-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kolekce směrných plánů úkolů v Aspose.Tasks
 
 ## Úvod
@@ -74,9 +70,3 @@ Odpověď: Aspose.Tasks for .NET neklade přísná omezení na počet úloh, co�
 A: Rozhodně! Při tisku základních podrobností máte plnou kontrolu nad formátováním, což vám umožňuje přizpůsobit jej vašim konkrétním požadavkům.
 ### Otázka: Kde mohu vyhledat pomoc, pokud narazím na problémy nebo mám další otázky?
  A: Navštivte[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) za specializovanou podporu a pomoc komunity.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

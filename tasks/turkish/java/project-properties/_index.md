@@ -61,10 +61,6 @@ url: /tr/java/project-properties/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proje Özellikleri
 
 ## Giriş
@@ -159,11 +155,3 @@ A: Özelliklere erişmeden önce `new Project(filePath, new LoadOptions(password
 - [Microsoft Project'ten Proje Bilgilerini Okuma (Aspose.Tasks for Java)](/tasks/java/project-properties/read-project-info/)
 - [MPP Dosyasını Java'da Yükle - Aspose.Tasks ile Proje Özelliklerini Yönet](/tasks/java/project-management/default-properties/)
 - [MS Project'te Proje Başlangıç Tarihini Aspose.Tasks for Java ile Ayarlama](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /fr/net/saving-options/primavera-xml-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer MS Project dans Primavera XML pour Aspose.Tasks
 
 ## Introduction
@@ -62,9 +58,3 @@ R : Oui, Aspose.Tasks for .NET prend en charge l'intégration avec divers outils
  R : Diverses options de licence, y compris des licences temporaires, sont disponibles pour Aspose.Tasks pour .NET. Explorer les détails de la licence[ici](https://purchase.aspose.com/buy).
 ### Q : Puis-je personnaliser les options d'enregistrement pour le format XML Primavera ?
 : Oui, Aspose.Tasks pour .NET offre une flexibilité dans la configuration des options de sauvegarde, permettant une personnalisation en fonction des exigences spécifiques du projet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

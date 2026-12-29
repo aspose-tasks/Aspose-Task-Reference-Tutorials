@@ -10,10 +10,6 @@ url: /hu/java/task-properties/read-write-general-properties/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feladat létrehozása Aspose Java – A feladat tulajdonságok elsajátítása
 
 ## Bevezetés
@@ -147,10 +143,3 @@ Ebben a tutorialban áttekintettük az alapvető lépéseket a **task Aspose Jav
 **Utoljára frissítve:** 2026-02-26  
 **Tesztelve:** Aspose.Tasks for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

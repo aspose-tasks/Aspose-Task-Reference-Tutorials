@@ -7,10 +7,6 @@ weight: 15
 url: /sv/net/saving-options/primavera-xml-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara MS Project i Primavera XML för Aspose.Tasks
 
 ## Introduktion
@@ -62,9 +58,3 @@ S: Ja, Aspose.Tasks för .NET stöder integration med olika projekthanteringsver
  S: Olika licensalternativ, inklusive tillfälliga licenser, finns tillgängliga för Aspose.Tasks för .NET. Utforska licensinformation[här](https://purchase.aspose.com/buy).
 ### F: Kan jag anpassa sparalternativen för Primavera XML-format?
 S: Ja, Aspose.Tasks för .NET ger flexibilitet när det gäller att konfigurera sparalternativ, vilket möjliggör anpassning enligt specifika projektkrav.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

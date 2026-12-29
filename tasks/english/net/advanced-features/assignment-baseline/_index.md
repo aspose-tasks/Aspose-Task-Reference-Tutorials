@@ -8,10 +8,6 @@ url: /net/advanced-features/assignment-baseline/
 date: 2026-03-19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Project Baseline – Managing Assignment Baseline in Aspose.Tasks
 
 ## Introduction
@@ -135,13 +131,6 @@ A: Yes, developers can access comprehensive documentation, tutorials, and forums
 **Q: Is there a trial version available for Aspose.Tasks for .NET?**  
 A: Yes, developers can obtain a free trial version of Aspose.Tasks for .NET from [download the free trial version](https://releases.aspose.com/), allowing them to evaluate its features and capabilities before making a purchase decision.
 
-
-
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-03-19  
@@ -149,10 +138,3 @@ A: Yes, developers can obtain a free trial version of Aspose.Tasks for .NET from
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

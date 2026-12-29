@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/text-view-configuration/text-item-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks의 텍스트 항목 유형 사용자 정의 가이드
 
 ## 소개
@@ -80,9 +76,3 @@ project.Save(DataDir + "CustomizeTextStyle_out.pdf", options);
 A: Aspose.Tasks 문서에서 더 많은 튜토리얼을 살펴보세요.
 ### Q: .NET용 Aspose.Tasks는 어디서 구매할 수 있나요?
  A: 도서관을 구입하세요[여기](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

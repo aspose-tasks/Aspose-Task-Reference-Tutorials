@@ -7,10 +7,6 @@ weight: 17
 url: /id/net/project-management-integration/project-display-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonfigurasi Opsi Tampilan Proyek MS di Aspose.Tasks
 
 ## Perkenalan
@@ -91,9 +87,3 @@ J: Tidak, beberapa opsi mungkin spesifik untuk versi MS Project tertentu. Lihat 
 J: Ya, Anda dapat mengatur ulang opsi tampilan ke nilai defaultnya menggunakan Aspose.Tasks API.
 ### T: Apakah ada batasan dalam menyesuaikan opsi tampilan secara terprogram?
 J: Meskipun Aspose.Tasks menyediakan kemampuan penyesuaian yang luas, opsi tampilan tertentu mungkin tidak dapat diakses secara terprogram karena keterbatasan dalam format file MS Project.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

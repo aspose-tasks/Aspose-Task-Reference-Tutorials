@@ -72,10 +72,6 @@ url: /id/java/calendar-exceptions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat pengecualian kalender dengan Aspose.Tasks untuk Java
 
 ## Pendahuluan
@@ -173,10 +169,3 @@ A: Semua fitur tersedia dalam rilis stabil terbaru Aspose.Tasks untuk Java (2025
 **Terakhir Diperbarui:** 2026-11-06  
 **Diuji Dengan:** Aspose.Tasks for Java 24.11  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

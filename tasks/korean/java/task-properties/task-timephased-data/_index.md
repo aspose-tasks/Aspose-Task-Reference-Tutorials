@@ -9,10 +9,6 @@ url: /ko/java/task-properties/task-timephased-data/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 작업 시간 구간 데이터 활용 방법
 
 ## Introduction
@@ -155,10 +151,3 @@ A: 구매는 [여기](https://purchase.aspose.com/buy)에서 진행할 수 있�
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

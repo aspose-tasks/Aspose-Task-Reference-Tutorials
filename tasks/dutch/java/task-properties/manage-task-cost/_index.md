@@ -10,10 +10,6 @@ url: /nl/java/task-properties/manage-task-cost/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bereken projectkostvariatie met Aspose.Tasks
 
 ## Inleiding
@@ -134,10 +130,3 @@ A: Bezoek het ondersteuningsforum **[hier](https://forum.aspose.com/c/tasks/15)*
 **Laatst bijgewerkt:** 2026-02-20  
 **Getest met:** Aspose.Tasks for Java 24.12 (latest op het moment van schrijven)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

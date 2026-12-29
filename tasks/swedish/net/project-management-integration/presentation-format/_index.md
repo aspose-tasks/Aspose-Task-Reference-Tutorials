@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/project-management-integration/presentation-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format MS Project Presentation i Aspose.Tasks
 
 ## Introduktion
@@ -96,9 +92,3 @@ S: Absolut, Aspose.Tasks förblir uppdaterade för att säkerställa kompatibili
 
 ### F5: Behöver jag en tillfällig licens för teständamål?
  S: Om du behöver en tillfällig licens för test- eller utvärderingsändamål kan du få en från[sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) på Asposes hemsida.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

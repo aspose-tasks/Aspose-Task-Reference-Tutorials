@@ -7,10 +7,6 @@ weight: 17
 url: /zh/java/task-properties/handle-priorities/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中处理任务优先级
 
 ## 介绍
@@ -62,9 +58,3 @@ for (Task tsk : collector.getTasks()) {
 是的，您可以获得临时许可证[这里](https://purchase.aspose.com/temporary-license/).
 ### 问：在哪里可以找到详细的文档？
 参考文档[这里](https://reference.aspose.com/tasks/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

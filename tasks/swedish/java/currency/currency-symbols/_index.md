@@ -65,10 +65,6 @@ url: /sv/java/currency/currency-symbols/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera valutasymbol mpp med Aspose.Tasks för Java
 
 ## Introduktion
@@ -167,10 +163,3 @@ A: Tillfälliga licenser tillhandahålls på [Aspose temporary‑license page](h
 - [Projektegenskaper Java – Läs metadata med Aspose.Tasks](/tasks/java/project-properties/)
 - [Hur man hämtar valuta från MS Project med Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Ställ in projektets startdatum i MS Project med Aspose.Tasks för Java](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

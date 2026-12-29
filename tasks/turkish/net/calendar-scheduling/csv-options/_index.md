@@ -52,10 +52,6 @@ url: /tr/net/calendar-scheduling/csv-options/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kaynakları CSV'ye Dışa Aktarma Aspose.Tasks
 
 ## Giriş
@@ -185,8 +181,6 @@ C: [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) adresini ziyaret ed
 **Test Edilen Versiyon:** Aspose.Tasks 24.10 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 ```
@@ -196,8 +190,3 @@ project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 - [Aspose.Tasks ile MS Project Kaynaklarını Sorunsuz Yönetme](/tasks/net/resource-risk-analysis/managing-resources/)
 - [Aspose.Tasks ile Proje Verilerini Ustalıkla Kullanma](/tasks/net/project-management-integration/project-data/)
 - [Aspose.Tasks Dosya Formatı Seçenekleri](/tasks/net/file-format-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

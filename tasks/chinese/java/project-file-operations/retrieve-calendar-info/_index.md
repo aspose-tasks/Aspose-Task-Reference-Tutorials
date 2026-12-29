@@ -8,10 +8,6 @@ url: /zh/java/project-file-operations/retrieve-calendar-info/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks 检索 MS Project 日历信息
 
 ## 介绍
@@ -156,10 +152,3 @@ System.out.println("Process completed Successfully");
 **最后更新：** 2026-03-27  
 **测试环境：** Aspose.Tasks for Java 24.12（撰写时的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

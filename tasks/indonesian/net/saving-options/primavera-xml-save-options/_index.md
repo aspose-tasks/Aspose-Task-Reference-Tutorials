@@ -7,10 +7,6 @@ weight: 15
 url: /id/net/saving-options/primavera-xml-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Proyek MS di Primavera XML untuk Aspose.Tasks
 
 ## Perkenalan
@@ -62,9 +58,3 @@ J: Ya, Aspose.Tasks untuk .NET mendukung integrasi dengan berbagai alat manajeme
  J: Berbagai opsi lisensi, termasuk lisensi sementara, tersedia untuk Aspose.Tasks untuk .NET. Jelajahi detail lisensi[Di Sini](https://purchase.aspose.com/buy).
 ### T: Dapatkah saya menyesuaikan opsi penyimpanan untuk format Primavera XML?
 J: Ya, Aspose.Tasks untuk .NET memberikan fleksibilitas dalam mengonfigurasi opsi penyimpanan, memungkinkan penyesuaian sesuai dengan kebutuhan proyek tertentu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

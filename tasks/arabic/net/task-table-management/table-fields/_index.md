@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/task-table-management/table-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعامل مع حقول الجدول في Aspose.Tasks
 
 ## مقدمة
@@ -78,9 +74,3 @@ foreach (var field in table.TableFields)
 يتم إصدار تحديثات Aspose.Tasks بانتظام لضمان التوافق وتقديم ميزات جديدة.
 ### هل يوجد منتدى مجتمعي لدعم Aspose.Tasks؟
  نعم، يمكنك العثور على المساعدة والمناقشات حول[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

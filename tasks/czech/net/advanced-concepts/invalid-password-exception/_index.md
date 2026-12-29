@@ -9,10 +9,6 @@ url: /cs/net/advanced-concepts/invalid-password-exception/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zacházet s výjimkou neplatného hesla v Aspose.Tasks
 
 V tomto průvodci se naučíte **jak zacházet s výjimkou neplatného hesla** při práci s Aspose.Tasks pro .NET. Výjimky jsou běžnou součástí vývoje, ale jejich správné zpracování udržuje aplikaci stabilní a uživatele spokojené. Když je soubor projektu chráněn heslem, Aspose.Tasks vyhodí `InvalidPasswordException`. Provedeme vás přesné kroky, které potřebujete k zachycení a elegantnímu zvládnutí této situace.
@@ -134,10 +130,3 @@ A: Ano, stejný vzor `try/catch` funguje na všech podporovaných .NET runtimech
 **Poslední aktualizace:** 2026-03-08  
 **Testováno s:** Aspose.Tasks 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

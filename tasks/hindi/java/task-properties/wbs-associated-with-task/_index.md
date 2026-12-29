@@ -10,10 +10,6 @@ url: /hi/java/task-properties/wbs-associated-with-task/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java में WBS को पुनः क्रमांकित कैसे करें
 
 ## परिचय
@@ -151,10 +147,3 @@ A: नहीं। यह मेथड केवल WBS स्ट्रिंग
 **अंतिम अपडेट:** 2026-03-03  
 **परीक्षित संस्करण:** Aspose.Tasks for Java 24.12 (latest)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

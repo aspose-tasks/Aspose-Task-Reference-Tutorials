@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/vba-module-reference/vba-references/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering VBA Reference Handling - Ένας βήμα προς βήμα οδηγός
 
 ## Εισαγωγή
@@ -85,9 +81,3 @@ foreach (var reference in project.VbaProject.References)
  Α: Η τεκμηρίωση είναι διαθέσιμη[εδώ](https://reference.aspose.com/tasks/net/).
 ### Ε: Μπορώ να αγοράσω το Aspose.Tasks;
  Α: Ναι, μπορείτε να το αγοράσετε[εδώ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

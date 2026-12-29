@@ -7,10 +7,6 @@ weight: 24
 url: /sv/net/project-management-integration/project-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa MS Project Views i Aspose.Tasks
 
 ## Introduktion
@@ -66,9 +62,3 @@ Du kan integrera skräddarsydda projektvyer genom att införliva Aspose.Tasks f�
  Ja, Aspose.Tasks för .NET tillhandahåller omfattande dokumentation och support genom sin[forum](https://forum.aspose.com/c/tasks/15) och[dokumentationsportal](https://reference.aspose.com/tasks/net/).
 ### 5. Kan jag prova Aspose.Tasks för .NET innan jag köper?
  Ja, du kan använda en[gratis provperiod](https://releases.aspose.com/) av Aspose.Tasks för .NET för att utvärdera dess funktioner och möjligheter innan du fattar ett köpbeslut.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

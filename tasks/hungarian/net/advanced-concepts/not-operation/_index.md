@@ -12,9 +12,7 @@ weight: 20
 
 Make sure to keep placeholders {{CODE_BLOCK_X}} unchanged.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # feladatok szűrése NOT művelettel az Aspose.Tasks-ben
 
@@ -153,10 +151,3 @@ A **feladatok NOT szűrésének** elsajátításával és a **NOT szűrő haszn�
 **Legutóbb frissítve:** 2026-03-14  
 **Tesztelve:** Aspose.Tasks 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

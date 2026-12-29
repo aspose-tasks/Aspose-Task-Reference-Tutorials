@@ -8,10 +8,6 @@ url: /zh/java/task-properties/wbs-associated-with-task/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks for Java 中重新编号 WBS
 
 ## 介绍
@@ -149,10 +145,3 @@ for (Task task : tasks) {
 **最后更新：** 2026-03-03  
 **测试环境：** Aspose.Tasks for Java 24.12（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

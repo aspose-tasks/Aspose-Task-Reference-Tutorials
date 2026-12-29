@@ -7,10 +7,6 @@ weight: 25
 url: /id/net/tasks-project-management/grouping-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengelompokan Tugas Proyek MS yang Efisien dengan Aspose.Tasks
 
 ## Perkenalan
@@ -90,9 +86,3 @@ Ya, Aspose.Tasks mendukung berbagai versi file MS Project, memastikan kompatibil
 Tentu saja, Aspose.Tasks menyediakan opsi untuk menyesuaikan tampilan tugas yang dikelompokkan, termasuk warna sel, font, dan gaya.
 ### Di mana saya dapat menemukan dukungan untuk Aspose.Tasks untuk .NET?
  Anda dapat menemukan dukungan dan bantuan untuk Aspose.Tasks untuk .NET di[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

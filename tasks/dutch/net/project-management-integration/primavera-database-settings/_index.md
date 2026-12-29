@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/project-management-integration/primavera-database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configureer MS Project Primavera-database in Aspose.Tasks
 
 ## Invoering
@@ -79,9 +75,3 @@ A: Aspose.Tasks voor .NET richt zich primair op lokale projectbeheeroplossingen,
 EEN: Absoluut! Aspose.Tasks voor .NET biedt een uitgebreide set API's voor het lezen, schrijven en manipuleren van projectgegevens in verschillende formaten.
 ### Vraag: Is er een communityforum of ondersteuningskanaal beschikbaar voor Aspose.Tasks voor .NET-gebruikers?
  A: Ja, u kunt de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15)voor gemeenschapsondersteuning en hulp bij eventuele problemen of vragen die u heeft.## Volledige broncode
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

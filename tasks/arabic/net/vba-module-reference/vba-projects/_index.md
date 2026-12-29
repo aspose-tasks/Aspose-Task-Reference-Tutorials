@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/vba-module-reference/vba-projects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أصبح إتقان مشاريع VBA أمرًا سهلاً باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -85,9 +81,3 @@ foreach (var reference in project.VbaProject.References)
  ج: يمكنك الحصول على ترخيص مؤقت[هنا](https://purchase.aspose.com/temporary-license/).
 ### س: أين يمكنني شراء Aspose.Tasks؟
  ج: شراء Aspose.Tasks[هنا](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

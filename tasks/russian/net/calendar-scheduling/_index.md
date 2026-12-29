@@ -16,10 +16,6 @@ url: /ru/net/calendar-scheduling/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Пользовательские типы полей – Календарь и планирование
 
 ## Введение
@@ -184,10 +180,3 @@ Aspose.Tasks предлагает мощный API для создания, ре
 **Последнее обновление:** 2026-04-06  
 **Тестировано с:** Aspose.Tasks 24.12 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /hu/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erőforrás‑hozzárendelések
 
 ## Bevezetés
@@ -161,8 +157,6 @@ A: Nem – egyetlen Aspose.Tasks licenc lefedi az összes támogatott Java verzi
 **Tesztelve:** Aspose.Tasks for Java 24.12  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Erőforrás‑hozzárendelések oktatóanyagok
 ### [Az MS Project manipulációjának elsajátítása az Aspose.Tasks for Java‑val](./add-extended-attributes/)
 Tanuld meg, hogyan írj hatékonyan MS Project információkat az Aspose.Tasks for Java használatával. Lépésről‑lépésre útmutató Java fejlesztőknek.  
@@ -198,7 +192,3 @@ Tanuld meg, hogyan generálj időszakos adatokat az erőforrás‑hozzárendelé
 - [Hogyan számítsuk ki a költség varianciát és kezeljük a hozzárendelési költségeket az Aspose.Tasks segítségével](/tasks/java/resource-assignments/assignment-cost/)
 - [Hozzárendelés költségvetés kezelése Java‑ban az Aspose.Tasks használatával](/tasks/java/resource-assignments/assignment-budget/)
 - [erőforrás százalék számítása Java‑ban az Aspose.Tasks használatával](/tasks/java/resource-management/percentage-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

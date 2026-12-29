@@ -65,10 +65,6 @@ url: /hu/java/task-baselines/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feladat alapvonalak
 
 ## Bevezetés
@@ -188,11 +184,3 @@ Tanulja meg, hogyan kezelje hatékonyan a feladat alapvonalakat az MS Projectben
 - [Projektmenedzsment alapvonal – Feladat ütemezés az Aspose.Tasks segítségével](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Hogyan állítsuk be az alapvonal időtartamát az Aspose.Tasks for Java-ban](/tasks/java/task-baselines/task-baseline-duration/)
 - [MPP projekt létrehozása Java‑ban – Feladat előrehaladás módosítása az Aspose.Tasks segítségével](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

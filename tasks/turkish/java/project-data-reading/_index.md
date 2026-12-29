@@ -54,10 +54,6 @@ url: /tr/java/project-data-reading/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Project Online'a Bağlanın ve Java'da MS Project dosyalarını okuyun
 
 ## Giriş
@@ -177,11 +173,3 @@ C: `Table` nesnesini alın, ardından `Rows` koleksiyonunu yineleyin. Çok büy�
 - [Aspose.Tasks'te tablo alanlarını nasıl alır ve tablo verilerini okursunuz](/tasks/java/project-data-reading/read-table-data/)
 - [Aspose.Tasks'te Grup Tanımı Verilerini Nasıl Okursunuz](/tasks/java/project-data-reading/read-group-definition/)
 - [Java'da MPP Dosyalarını Nasıl Okursunuz – Aspose Tasks Öğreticisi](/tasks/java/project-data-reading/read-password-protected/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

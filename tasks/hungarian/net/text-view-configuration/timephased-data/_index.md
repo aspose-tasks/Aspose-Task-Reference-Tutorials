@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/text-view-configuration/timephased-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master Timephased Data Handling Aspose.Tasks for .NET
 
 ## Bevezetés
@@ -96,9 +92,3 @@ Az Aspose.Tasks elsősorban .NET fejlesztésre készült. Funkciói azonban kieg
  További információ az ideiglenes licencekről[itt](https://purchase.aspose.com/temporary-license/).
 ### Hol találom az Aspose.Tasks for .NET dokumentációját?
  Lásd az átfogó[dokumentáció](https://reference.aspose.com/tasks/net/) részletes információkért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

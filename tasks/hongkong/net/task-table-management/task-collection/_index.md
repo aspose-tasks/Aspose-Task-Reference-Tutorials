@@ -7,10 +7,6 @@ weight: 18
 url: /zh-hant/net/task-table-management/task-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中管理任務集合
 
 ## 介紹
@@ -101,9 +97,3 @@ foreach (var task in tasks)
 是的，您可以在以下位置找到支持並與社區互動：[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15).
 ### 我可以獲得 Aspose.Tasks 的臨時許可證嗎？
 是的，您可以獲得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

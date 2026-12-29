@@ -48,10 +48,6 @@ url: /tr/java/project-file-operations/save-csv-text-template/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MPP'yi CSV, Metin ve Şablon Olarak Aspose.Tasks for Java ile Dışa Aktarma
 
 ## Giriş
@@ -173,8 +169,3 @@ C: Tamamen çapraz‑platformdur; Windows, macOS ve Linux'ta herhangi bir Java�
 - [MPP Dosyası Nasıl Oluşturulur – Aspose.Tasks ile Boş Projeyi MPP Formatında Oluşturma ve Kaydetme](/tasks/java/project-configuration/create-save-mpp/)
 - [MPP Dosyasını Java'da Yükle – Aspose.Tasks ile Proje Özelliklerini Yönetme](/tasks/java/project-management/default-properties/)
 - [MPP'yi Excel'e Nasıl Dışa Aktarılır – Aspose.Tasks for Java ile](/tasks/java/project-file-operations/save-data-to-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

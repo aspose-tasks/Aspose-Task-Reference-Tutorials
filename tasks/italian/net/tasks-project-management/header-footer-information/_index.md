@@ -7,10 +7,6 @@ weight: 29
 url: /it/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai le informazioni di intestazione e piè di pagina con Aspose.Tasks
 
 ## introduzione
@@ -76,9 +72,3 @@ Sì, Aspose.Tasks supporta vari formati di file di progetto, inclusi MPP, XML e 
  È possibile trovare la documentazione per Aspose.Tasks[Qui](https://reference.aspose.com/tasks/net/).
 ### Come posso ottenere supporto per Aspose.Tasks?
  È possibile ottenere supporto per Aspose.Tasks visitando il sito[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/rate-recurring-tasks/recurring-task-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất thông tin tác vụ định kỳ trong Aspose.Tasks
 
 ## Giới thiệu
@@ -68,9 +64,3 @@ Trả lời: Có, Aspose.Tasks hỗ trợ nhiều định dạng tệp dự án 
  A: Bạn có thể tìm tài liệu[đây](https://reference.aspose.com/tasks/net/).
 ### Câu hỏi: Làm cách nào tôi có thể nhận được hỗ trợ kỹ thuật cho Aspose.Tasks cho .NET?
  Trả lời: Bạn có thể nhận hỗ trợ kỹ thuật từ diễn đàn Aspose.Tasks[đây](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

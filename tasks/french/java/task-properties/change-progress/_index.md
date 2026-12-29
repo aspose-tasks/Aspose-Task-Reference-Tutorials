@@ -73,10 +73,6 @@ url: /fr/java/task-properties/change-progress/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir la progression dans un projet MPP avec Java et Aspose.Tasks
 
 ## Introduction
@@ -195,11 +191,3 @@ Maîtriser **how to set progress** dans un projet MPP avec Java vous permet d’
 - [Gestion de projet Java : % d’achèvement de tâche avec Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Comment mettre à jour les données de tâche au format MPP avec Aspose.Tasks pour Java](/tasks/java/task-properties/update-task-data/)
 - [Lire et définir les priorités des tâches avec Aspose.Tasks pour Java](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

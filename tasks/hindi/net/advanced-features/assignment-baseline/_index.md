@@ -10,10 +10,6 @@ url: /hi/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोजेक्ट बेसलाइन सेट करें – Aspose.Tasks में असाइनमेंट बेसलाइन प्रबंधन
 
 ## परिचय
@@ -136,13 +132,6 @@ Console.WriteLine("Assignment baseline 2 hashcode: " + assignmentBaseline2.GetHa
 
 **प्र: क्या Aspose.Tasks for .NET का ट्रायल वर्ज़न उपलब्ध है?**  
 उ: हाँ, डेवलपर्स [यहाँ](https://releases.aspose.com/) से Aspose.Tasks for .NET का फ्री ट्रायल वर्ज़न प्राप्त कर सकते हैं, जिससे वे खरीद निर्णय से पहले इसकी फीचर्स और क्षमताओं का मूल्यांकन कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

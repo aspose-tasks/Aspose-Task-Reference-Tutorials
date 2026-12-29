@@ -65,10 +65,6 @@ url: /vi/java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tính công việc làm thêm giờ cho nguồn lực với Aspose.Tasks
 
 ## Giới thiệu
@@ -175,11 +171,3 @@ A: Tất cả các bản phát hành gần đây (2022‑2025) đều hỗ trợ
 - [Thêm nguồn lực vào dự án với Aspose.Tasks cho Java](/tasks/java/resource-management/create-resources/)
 - [Giám sát chi phí dự án với Aspose.Tasks - Làm thêm giờ & Công việc](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Quản lý chi phí nguồn lực MS Project với Aspose.Tasks cho Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

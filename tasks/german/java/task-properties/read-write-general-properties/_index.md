@@ -24,10 +24,6 @@ Make sure not to translate URLs.
 
 Let's craft.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aufgabe erstellen Aspose Java – Beherrschung von Aufgabeneigenschaften
 
 ## Einführung
@@ -161,10 +157,3 @@ In diesem Tutorial haben wir die grundlegenden Schritte zum **Erstellen von Aspo
 **Zuletzt aktualisiert:** 2026-02-26  
 **Getestet mit:** Aspose.Tasks für Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

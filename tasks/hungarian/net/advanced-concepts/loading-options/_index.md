@@ -10,10 +10,6 @@ url: /hu/net/advanced-concepts/loading-options/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektfájl importálása – Betöltési beállítások az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -185,10 +181,3 @@ A: Az Aspose.Tasks rendszeres frissítéseket kap, amelyek új funkciókat adnak
 **Utoljára frissítve:** 2026-03-08  
 **Tesztelve a következővel:** Aspose.Tasks 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

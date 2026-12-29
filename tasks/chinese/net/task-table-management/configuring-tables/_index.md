@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/task-table-management/configuring-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET 中的主表配置
 
 ## 介绍
@@ -74,9 +70,3 @@ project.Save(DataDir + "WorkWithTable_out.mpp", SaveFileFormat.Mpp);
 答：是的，您可以探索免费试用版[这里](https://releases.aspose.com/).
 ### 问：哪里可以购买 Aspose.Tasks？
 答：您可以购买完整许可证[这里](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

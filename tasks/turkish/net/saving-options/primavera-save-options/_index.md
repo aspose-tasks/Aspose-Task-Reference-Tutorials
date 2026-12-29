@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/saving-options/primavera-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile MS Project Options Primavera'yı kaydedin
 
 ## giriiş
@@ -65,9 +61,3 @@ C: Kesinlikle, Aspose.Tasks, her boyutta proje üzerinde çalışan geliştirici
  C: Evet, Aspose.Tasks'ın ücretsiz deneme sürümünü şu adresten indirebilirsiniz:[Burada](https://releases.aspose.com/) özelliklerini ve yeteneklerini keşfetmek için.
 ### S: Aspose.Tasks'ı kullanırken sorunlarla karşılaşırsam veya sorularım olursa nereden destek alabilirim?
  C: Aspose.Tasks topluluğundan ve destek ekibinden yardım isteyebilirsiniz.[forum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /zh/net/resource-risk-analysis/resource-assignment-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中资源分配的集合
 
 ## 介绍
@@ -100,9 +96,3 @@ foreach (var ra in resourceAssignments)
 答：是的，临时许可证可用于评估目的。您可以从以下位置获取一个[这里](https://purchase.aspose.com/temporary-license/).
 ### 问：在哪里可以购买 Aspose.Tasks for .NET 的完整许可证？
 答：您可以从 Aspose 在线商店购买完整许可证[这里](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

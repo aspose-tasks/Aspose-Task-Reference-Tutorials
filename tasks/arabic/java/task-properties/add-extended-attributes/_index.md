@@ -49,10 +49,6 @@ url: /ar/java/task-properties/add-extended-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء سمة موسعة للمهمة باستخدام Aspose.Tasks Java
 
 ## مقدمة
@@ -193,11 +189,3 @@ project.save(dataDir + "PlainTextExtendedAttribute_out.mpp", SaveFileFormat.Mpp)
 - [الأعمدة المخصصة والسمات الموسعة في إدارة مشاريع Java](/tasks/java/project-management/extended-attributes/)
 - [قراءة السمات الموسعة للمهام باستخدام Aspose.Tasks for Java](/tasks/java/task-properties/extended-task-attributes/)
 - [كيفية إنشاء مشروع aspose.tasks – تعيين سمات مهام جديدة](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

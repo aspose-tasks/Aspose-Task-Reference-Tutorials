@@ -39,10 +39,6 @@ url: /id/java/project-data-reading/read-table-data/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mendapatkan bidang tabel dan membaca data tabel di Aspose.Tasks
 
 ## Pendahuluan
@@ -159,9 +155,3 @@ Dengan mengikuti langkah‑langkah ini Anda kini tahu cara **mengambil bidang ta
 - [Cara Membaca Informasi Proyek dari Microsoft Project dengan Aspose.Tasks untuk Java](/tasks/java/project-properties/read-project-info/)
 - [Baca basis data proyek Microsoft dengan Aspose.Tasks untuk Java](/tasks/java/project-data-reading/read-project-database/)
 - [java baca database akses: Baca Data Proyek dengan Aspose.Tasks](/tasks/java/project-data-reading/read-access-database/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -65,10 +65,6 @@ url: /fr/net/calendar-scheduling/custom-field-types/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter des types de champs personnalisés dans Aspose.Tasks
 
 ## Introduction
@@ -168,14 +164,8 @@ R : Oui, vous pouvez visiter le [forum Aspose.Tasks](https://forum.aspose.com/
 **Testé avec :** Aspose.Tasks 24.12 pour .NET  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Maîtriser les définitions d'attributs étendus MS Project dans Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-definition-collection/)
 - [Manipuler les attributs étendus MS Project avec Aspose.Tasks](/tasks/net/tasks-project-management/working-with-extended-attributes/)
 - [Intégration du Field Helper MS Project dans Aspose.Tasks](/tasks/net/tasks-project-management/field-helper/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

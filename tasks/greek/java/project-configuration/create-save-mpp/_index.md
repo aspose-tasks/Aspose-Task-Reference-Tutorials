@@ -72,10 +72,6 @@ url: /el/java/project-configuration/create-save-mpp/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε mpp, δημιουργήστε ένα κενό έργο με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -216,10 +212,3 @@ System.out.println("Project file generated Successfully");
 - [Πώς να χρησιμοποιήσετε το Aspose.Tasks: Δημιουργία και αποθήκευση κενής εργασίας σε ροή](/tasks/java/project-configuration/create-save-stream/)
 - [Πώς να αποθηκεύσετε το έργο ως PDF με το Aspose.Tasks – Οδηγός εξαγωγής](/tasks/java/project-file-operations/save-as-pdf/)
 - [Ορισμός ημερομηνίας έναρξης έργου στο MS Project χρησιμοποιώντας το Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

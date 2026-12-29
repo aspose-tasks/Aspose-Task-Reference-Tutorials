@@ -7,10 +7,6 @@ weight: 18
 url: /vi/net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững cách xử lý tệp dự án MS với Aspose.Tasks
 
 ## Giới thiệu
@@ -58,9 +54,3 @@ Trả lời: Hoàn toàn có thể, Aspose.Tasks cung cấp chức năng mở r�
 Trả lời: Có, bạn có thể làm việc với các trường dự án tùy chỉnh bằng Aspose.Tasks và thực hiện các thao tác như thêm, cập nhật hoặc xóa các trường tùy chỉnh.
 ### Câu hỏi: Tôi có thể tạo báo cáo dự án bằng Aspose.Tasks không?
 Trả lời: Có, Aspose.Tasks cho phép bạn tạo nhiều loại báo cáo dự án khác nhau theo chương trình.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

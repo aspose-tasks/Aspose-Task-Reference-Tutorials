@@ -7,10 +7,6 @@ weight: 28
 url: /ar/net/calendar-scheduling/day-type-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة مجموعة أنواع اليوم في Aspose.Tasks
 
 ## مقدمة
@@ -147,9 +143,3 @@ foreach (var dayType in exc3.DaysOfWeek)
 ### س5: هل يمكنني شراء ترخيص مؤقت لـ Aspose.Tasks لـ .NET؟
 
  ج5: نعم، التراخيص المؤقتة متاحة للشراء من[موقع أسبوز](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

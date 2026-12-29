@@ -36,10 +36,6 @@ schemas:
     answer: Yes, you can explore Aspose.Tasks with a free trial available [Aspose.Tasks free trial page](https://releases.aspose.com/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Calculate Percentage of Work Completed for Resources with Aspose.Tasks
 
 ## Introduction
@@ -148,15 +144,8 @@ A: Yes, you can explore Aspose.Tasks with a free trial available [Aspose.Tasks f
 **Tested With:** Aspose.Tasks for Java 24.11 (latest release)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Create Resources – Resource Management with Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [Add resource to project with Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [Manage MS Project Resource Costs with Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

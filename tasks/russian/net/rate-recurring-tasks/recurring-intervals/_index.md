@@ -7,10 +7,6 @@ weight: 12
 url: /ru/net/rate-recurring-tasks/recurring-intervals/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Простые повторяющиеся интервалы проекта MS в Aspose.Tasks
 
 ## Введение
@@ -109,9 +105,3 @@ project.Save(DataDir + "WorkWithRecurringInterval_out.pdf", SaveFileFormat.Pdf);
  Да, вы можете приобрести временную лицензию у[здесь](https://purchase.aspose.com/temporary-license/).
 ### Где я могу найти полную документацию по Aspose.Tasks для .NET?
  Полную документацию можно найти[здесь](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

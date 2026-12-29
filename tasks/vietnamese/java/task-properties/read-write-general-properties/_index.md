@@ -12,10 +12,6 @@ weight: 26
 
 Proceed.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Task Aspose Java – Nắm Vững Thuộc Tính Task
 
 ## Giới thiệu
@@ -149,10 +145,3 @@ Trong tutorial này, chúng ta đã khám phá các bước cơ bản để **t�
 **Cập nhật lần cuối:** 2026-02-26  
 **Đã kiểm tra với:** Aspose.Tasks for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

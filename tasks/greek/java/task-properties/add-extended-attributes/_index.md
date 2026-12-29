@@ -53,10 +53,6 @@ url: /el/java/task-properties/add-extended-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εκτεταμένο χαρακτηριστικό εργασίας με το Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -197,11 +193,3 @@ project.save(dataDir + "PlainTextExtendedAttribute_out.mpp", SaveFileFormat.Mpp)
 - [Προσαρμοσμένες στήλες και εκτεταμένα χαρακτηριστικά σε Java διαχείριση έργων](/tasks/java/project-management/extended-attributes/)
 - [Ανάγνωση εκτεταμένων χαρακτηριστικών εργασίας με Aspose.Tasks για Java](/tasks/java/task-properties/extended-task-attributes/)
 - [Πώς να δημιουργήσετε Project aspose.tasks – Ορισμός νέων χαρακτηριστικών εργασίας](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

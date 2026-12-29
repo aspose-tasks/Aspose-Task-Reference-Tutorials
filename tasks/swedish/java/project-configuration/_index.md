@@ -61,10 +61,6 @@ url: /sv/java/project-configuration/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera MPP-filer med Aspose.Tasks projektlednings-API
 
 ## Introduktion
@@ -111,25 +107,25 @@ API:et kan **exportera samma projekt till PDF, HTML, XML eller en byte‑array**
 
 **GanttChartView** är klassen som styr utseendet på Gantt‑diagrammet i ett Aspose.Tasks‑projekt. Lär dig konsten att konfigurera Gantt‑diagramvyer i Aspose.Tasks med Java. I den här handledningen guidar vi dig genom att anpassa ditt projekts visuella representation, inklusive stapelfärger, typsnitt och tidslinjeinställningar, så att dina Gantt‑diagram förmedlar exakt den information du behöver.
 
-Redo att ta första steget? [Handledning för att konfigurera Gantt-diagramvy]({{< relref "configure-gantt-chart" >}})
+Redo att ta första steget? [Handledning för att konfigurera Gantt-diagramvy](configure-gantt-chart/)
 
 ## Hur man skapar en tom MS Project‑fil i Aspose.Tasks
 
 `Project` är kärnklassen som representerar en Microsoft Project‑fil i Aspose.Tasks. Påbörja din resa för att effektivt hantera Microsoft Project‑filer i Java. Denna handledning ger enkla steg för att skapa tomma MS Project‑filer (MPP) med Aspose.Tasks, vilket lägger grunden för vilken projektledningslösning som helst.
 
-Redo att skapa din tomma projektfil? [Handledning för att skapa tom MS Project‑fil]({{< relref "create-empty-project-file" >}})
+Redo att skapa din tomma projektfil? [Handledning för att skapa tom MS Project‑fil](create-empty-project-file/)
 
 ## Hur man skapar och sparar ett tomt projekt i MPP‑format med Aspose.Tasks
 
 Förenkla dina projektledningsuppgifter med Aspose.Tasks för Java. Lär dig hur du **skapar och sparar en tom MS Project‑fil i MPP‑format** utan ansträngning. Vår handledning guidar dig genom stegen och säkerställer en smidig upplevelse när du utforskar Aspose.Tasks‑funktionerna.
 
-Redo att förenkla projektledning? [Handledning för att skapa och spara tomt projekt]({{< relref "create-save-mpp" >}})
+Redo att förenkla projektledning? [Handledning för att skapa och spara tomt projekt](create-save-mpp/)
 
 ## Hur man skapar och sparar ett tomt projekt till en ström i Aspose.Tasks
 
 `MemoryStream` (eller `ByteArrayOutputStream` i Java) är en minnesström som lagrar binär data utan att skriva till disk. Förenkla dina projektledningsuppgifter genom att lära dig hur du sparar ett projekt till en ström i Java med Aspose.Tasks. Denna handledning ger tydliga steg, så att du enkelt kan navigera processen och senare exportera projektet till andra system.
 
-Redo att effektivisera dina uppgifter? [Handledning för att skapa och spara till ström]({{< relref "create-save-stream" >}})
+Redo att effektivisera dina uppgifter? [Handledning för att skapa och spara till ström](create-save-stream/)
 
 ## Exportera projekt till PDF, HTML och XML
 
@@ -150,16 +146,16 @@ När du **sparar projekt till en ström** får du flexibiliteten att:
 Kom ihåg att korrekt disponera strömmen för att undvika minnesläckor, särskilt i tjänster med hög genomströmning.
 
 ## Projektkonfigurationshandledningar
-### [Konfigurera Gantt-diagramvy i Aspose.Tasks‑projekt]({{< relref "configure-gantt-chart" >}})
+### [Konfigurera Gantt-diagramvy i Aspose.Tasks‑projekt](configure-gantt-chart/)
 Lär dig hur du konfigurerar Gantt MS Project‑diagramvyn i Aspose.Tasks med Java. Anpassa projektet och visualisera dem i Gantt‑diagrammet steg för steg.
 
-### [Skapa tom MS Project‑fil i Aspose.Tasks]({{< relref "create-empty-project-file" >}})
+### [Skapa tom MS Project‑fil i Aspose.Tasks](create-empty-project-file/)
 Lär dig hur du skapar tomma Microsoft Project‑filer i Java med Aspose.Tasks. Enkla steg för sömlös integration.
 
-### [Skapa och spara tomt projekt i MPP‑format med Aspose.Tasks]({{< relref "create-save-mpp" >}})
+### [Skapa och spara tomt projekt i MPP‑format med Aspose.Tasks](create-save-mpp/)
 Lär dig hur du skapar och sparar en tom MS Project‑fil (MPP) med Aspose.Tasks för Java. Förenkla projektledningsuppgifter utan ansträngning.
 
-### [Skapa och spara tomt projekt till en ström i Aspose.Tasks]({{< relref "create-save-stream" >}})
+### [Skapa och spara tomt projekt till en ström i Aspose.Tasks](create-save-stream/)
 Lär dig att skapa och spara tomma MS Project‑filer till en ström i Java med Aspose.Tasks, vilket förenklar projektledningsuppgifter utan ansträngning.
 
 ## Exempelkod: skapa och spara en MPP‑fil
@@ -189,12 +185,6 @@ A: En standard Aspose.Tasks‑licens täcker alla exportfunktioner, inklusive st
 **Testad med:** Aspose.Tasks för Java senaste versionen  
 **Författare:** Aspose  
 
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 
@@ -217,11 +207,3 @@ public class CreateMpp {
 - [Hur man skapar tom projektfil i Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Skapa ny aktivitet och ange datakatalog med Aspose.Tasks för Java](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Ställ in projektets startdatum i MS Project med Aspose.Tasks för Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /de/net/outline-code-page-settings/page-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legen Sie mühelos MS Project-Seitenränder mit Aspose.Tasks fest
 
 ## Einführung
@@ -79,9 +75,3 @@ A: Aspose.Tasks bietet Flexibilität beim Festlegen von Randwerten, sodass Sie p
 A: Ja, Aspose.Tasks bietet eine umfassende Suite von Funktionen für das Projektmanagement, einschließlich Aufgabenplanung, Ressourcenzuweisung und Berichterstellung.
 ### F: Kann ich Aspose.Tasks in Webanwendungen integrieren?
 A: Auf jeden Fall! Aspose.Tasks für .NET kann nahtlos in Webanwendungen integriert werden, um die Projektmanagementfunktionen zu verbessern.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

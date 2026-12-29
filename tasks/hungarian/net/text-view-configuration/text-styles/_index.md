@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/text-view-configuration/text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A szövegstílus testreszabásának elsajátítása az Aspose.Tasks programban
 
 ## Bevezetés
@@ -71,9 +67,3 @@ Természetesen elhagyhatja a testreszabási kódot, vagy kifejezetten visszaáll
 Igen, az Aspose.Tasks különféle kimeneti formátumokat támogat, például XLSX, PNG és HTML. Ennek megfelelően állítsa be a mentési beállításokat.
 ### Van olyan közösség, ahol segítséget kérhetek, vagy megoszthatok tapasztalatokat az Aspose.Tasks-szal kapcsolatban?
  Feltétlenül látogassa meg a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) közösségi támogatásra és beszélgetésekre.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

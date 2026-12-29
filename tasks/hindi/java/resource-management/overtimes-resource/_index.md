@@ -65,10 +65,6 @@ url: /hi/java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ संसाधनों के ओवरटाइम कार्य की गणना करें
 
 ## परिचय
@@ -175,11 +171,3 @@ A: सभी हालिया रिलीज़ (2022‑2025) इस ट्�
 - [Aspose.Tasks for Java के साथ प्रोजेक्ट में संसाधन जोड़ें](/tasks/java/resource-management/create-resources/)
 - [Aspose.Tasks के साथ प्रोजेक्ट लागत मॉनिटरिंग - ओवरटाइम और कार्य](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Aspose.Tasks for Java के साथ MS Project संसाधन लागत प्रबंधन](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

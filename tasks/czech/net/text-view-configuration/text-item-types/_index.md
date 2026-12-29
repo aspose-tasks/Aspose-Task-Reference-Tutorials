@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/text-view-configuration/text-item-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Průvodce přizpůsobením typu textové položky v Aspose.Tasks
 
 ## Úvod
@@ -80,9 +76,3 @@ Gratulujeme! Právě jste poškrábali povrch manipulace s typy textových polo�
 Odpověď: Prozkoumejte další výukové programy v dokumentaci Aspose.Tasks.
 ### Otázka: Kde mohu zakoupit Aspose.Tasks pro .NET?
  A: Kupte si knihovnu[tady](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

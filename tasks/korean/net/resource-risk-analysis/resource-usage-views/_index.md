@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/resource-risk-analysis/resource-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 MS 프로젝트 자원 사용량 보기 구성
 
 ## 소개
@@ -64,9 +60,3 @@ A: 예, Aspose.Tasks는 XLSX, MPP, XML, HTML 등을 포함한 다양한 출력 �
  A: 네, 방문하실 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15) 질문, 토론 또는 지원이 필요한 경우.
 ### Q: 구매하기 전에 Aspose.Tasks를 사용해 볼 수 있나요?
  A: 물론 무료 평가판을 통해 Aspose.Tasks를 탐색할 수 있습니다.[여기](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

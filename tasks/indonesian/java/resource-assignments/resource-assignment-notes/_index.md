@@ -71,10 +71,6 @@ url: /id/java/resource-assignments/resource-assignment-notes/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Catatan ke Penugasan Sumber Daya di Aspose.Tasks
 
 ## Pendahuluan
@@ -193,10 +189,3 @@ Dengan mengikuti langkah‑langkah ini Anda kini tahu **cara menambahkan catatan
 - [Tambahkan sumber daya ke proyek dengan Aspose.Tasks untuk Java](/tasks/java/resource-management/create-resources/)
 - [Cara Menambahkan Sumber Daya ke Proyek dan Menangani Properti Penundaan Leveling di Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
 - [Cara Menghentikan Penugasan dan Melanjutkan Penugasan Sumber Daya di Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

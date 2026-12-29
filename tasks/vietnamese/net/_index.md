@@ -9,10 +9,6 @@ url: /vi/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Dự Án dưới dạng PDF với Aspose.Tasks cho .NET – Hướng Dẫn Toàn Diện
 
 ## Introduction
@@ -78,13 +74,6 @@ Khám phá các tùy chọn định dạng file của Aspose.Tasks và thành th
 Khám phá cách tăng cường bảo mật cho file PDF Microsoft Project của bạn bằng Aspose.Tasks cho .NET. Học các kỹ thuật chữ ký số và mã hoá.
 ### [Aspose.Tasks License Management](./license-management/)
 Mở khóa sức mạnh của Aspose.Tasks cho .NET với các hướng dẫn toàn diện của chúng tôi. Quản lý giấy phép và tối ưu việc sử dụng MS Project để quản lý dự án hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -52,10 +52,6 @@ url: /zh/java/calendars/properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks 在 Java 中编辑 MS Project 日历
 
 ## 介绍
@@ -190,11 +186,3 @@ Aspose.Tasks 支持 **30 多种输入和输出格式**，并且能够在不将�
 - [创建 Java 项目日历 – Aspose.Tasks for Java 指南](/tasks/java/)
 - [在 Java 中加载项目文件并管理项目属性](/tasks/java/project-management/default-properties/)
 - [使用 Aspose.Tasks for Java 在 MS Project 中设置项目开始日期](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /el/java/task-properties/estimated-milestone-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κρίσιμων εργασιών σε Java με Aspose.Tasks
 
 ## Εισαγωγή
@@ -182,11 +178,3 @@ A: Μπορείτε να λάβετε προσωρινή άδεια στη [temp
 - [Critical Path MS Project – Aspose.Tasks Java Tutorial](/tasks/java/project-management/critical-path/)
 - [Project Management Java: Task % Complete using Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
 - [How to Handle Project Variances with Aspose.Tasks for Java](/tasks/java/resource-assignments/deal-with-variances/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

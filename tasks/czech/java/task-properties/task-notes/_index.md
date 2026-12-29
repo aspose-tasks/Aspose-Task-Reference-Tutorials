@@ -10,10 +10,6 @@ url: /cs/java/task-properties/task-notes/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření projektového úkolu Java – Poznámky k úkolům s Aspose.Tasks
 
 ## Úvod
@@ -104,10 +100,3 @@ Správa poznámek k úkolům v Aspose.Tasks for Java je jednoduchý proces, jakm
 **Poslední aktualizace:** 2026-03-03  
 **Testováno s:** Aspose.Tasks for Java 24.11 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

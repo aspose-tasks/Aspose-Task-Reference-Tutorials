@@ -7,10 +7,6 @@ weight: 12
 url: /ru/net/time-recurrence-configuration/workgroup-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удобная работа с рабочими группами с помощью Aspose.Tasks для .NET
 
 ## Введение
@@ -52,9 +48,3 @@ resource.Set(Rsc.Workgroup, WorkGroupType.Web);
  Да, вы можете получить доступ к бесплатной пробной версии на[здесь](https://releases.aspose.com/).
 ### Как я могу получить временную лицензию для Aspose.Tasks?
  Вы можете получить временную лицензию[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

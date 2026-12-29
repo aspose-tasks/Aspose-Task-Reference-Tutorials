@@ -9,10 +9,6 @@ url: /es/java/project-data-reading/read-password-protected/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo leer archivos MPP en Java con Aspose.Tasks
 
 ## Introducción
@@ -105,10 +101,3 @@ A: Puede que necesites una licencia temporal para ciertas funcionalidades o dura
 **Última actualización:** 2026-02-18  
 **Probado con:** Aspose.Tasks para Java 24.12  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

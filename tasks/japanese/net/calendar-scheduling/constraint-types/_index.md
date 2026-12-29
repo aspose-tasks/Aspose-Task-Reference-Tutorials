@@ -46,10 +46,6 @@ url: /ja/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks で C# の制約タイプを設定する
 
 プロジェクトスケジュールで **set constraint type C#** を設定する必要がある場合、Aspose.Tasks for .NET はタスクの日付を制御するためのクリーンでプログラム的な方法を提供します。このチュートリアルでは、プロジェクトの読み込み、制約の適用、結果の保存という正確な手順を順に解説し、シンプルなスケジュールから複雑なスケジュールまで自信を持って管理できるようにします。
@@ -153,8 +149,6 @@ A: 公式 [フォーラム](https://forum.aspose.com/c/tasks/15) でサポート
 **テスト環境:** Aspose.Tasks 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -167,8 +161,3 @@ using Aspose.Tasks.Visualization;
 - [Aspose.Tasks カレンダーとスケジューリング](/tasks/net/calendar-scheduling/)
 - [Aspose.Tasks でタスク開始日タイプを構成する](/tasks/net/task-table-management/task-start-date-types/)
 - [Aspose.Tasks で MS Project ファイル情報を取得する](/tasks/net/project-management-integration/project-file-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

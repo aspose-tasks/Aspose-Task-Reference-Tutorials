@@ -10,10 +10,6 @@ url: /tr/net/advanced-concepts/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te Sayfa Kaydetme Geri Çağrısını Uygulama
 
 ## Giriş
@@ -102,12 +98,6 @@ Aspose.Tasks for .NET'te nullable boolean'ları etkili bir şekilde yönetin. `N
 Aspose.Tasks kullanarak .NET uygulamalarında OLE nesneleriyle verimli bir şekilde çalışın, proje yönetimi yeteneklerinizi artırın.
 ### [Aspose.Tasks'te OLE Nesneleri Koleksiyonu](./ole-object-collection/)
 Aspose.Tasks for .NET'te OLE nesnelerini bu kapsamlı öğreticiyle yönetin. Gömülü dosyaların yönetiminde uzmanlaşın ve OLE nesnelerinin projelerinize sorunsuz entegrasyonunu sağlayın.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Sıkça Sorulan Sorular
 

@@ -7,10 +7,6 @@ weight: 19
 url: /sv/net/tasks-project-management/font-saving-arguments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Font Manipulation i MS Project för Aspose.Tasks
 
 ## Introduktion
@@ -78,9 +74,3 @@ Ja, Aspose.Tasks för .NET tillhandahåller ett brett utbud av funktioner för a
 Ja, Aspose.Tasks för .NET kan användas i både skrivbords- och webbapplikationer utvecklade med .NET framework.
 ### Var kan jag hitta ytterligare support och resurser för Aspose.Tasks för .NET?
  Du kan besöka[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) för support, tillgång till dokumentation på[dokumentationssida](https://reference.aspose.com/tasks/net/), och utforska handledningar och exempel på Aspose.Tasks-webbplatsen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

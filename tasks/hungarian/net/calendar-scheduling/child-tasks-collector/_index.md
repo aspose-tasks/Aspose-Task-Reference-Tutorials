@@ -15,10 +15,6 @@ url: /hu/net/calendar-scheduling/child-tasks-collector/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gyermekfeladat-gyűjtő létrehozása az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -129,10 +125,3 @@ A: Természetesen! Ingyenes próba elérhető a [kiadási oldalon](https://relea
 **Utoljára frissítve:** 2026-04-13  
 **Tesztelve a következővel:** Aspose.Tasks 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /nl/java/project-file-operations/write-mpp-project-summary/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe trefwoorden instellen in MPP‑projectsamenvatting met Aspose.Tasks
 
 ## Introductie
@@ -136,10 +132,3 @@ A: Je kunt ondersteuning krijgen via het Aspose.Tasks‑communityforum [hier](ht
 **Laatst bijgewerkt:** 2026-03-29  
 **Getest met:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

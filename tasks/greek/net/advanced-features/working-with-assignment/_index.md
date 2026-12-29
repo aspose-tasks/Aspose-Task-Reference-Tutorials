@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/advanced-features/working-with-assignment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εργασία με Ανάθεση στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -115,9 +111,3 @@ A4: Ναι, όπως αποδεικνύεται σε αυτό το σεμινά�
 ### Ε5: Πού μπορώ να βρω υποστήριξη για ερωτήματα που σχετίζονται με το Aspose.Tasks;
 
 A5: Μπορείτε να βρείτε υποστήριξη στο[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15) όπου ειδικοί και μέλη της κοινότητας συμμετέχουν ενεργά σε συζητήσεις.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /ko/net/advanced-features/assignment-baseline-collection/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 이용한 프로젝트 관리 베이스라인
 
 ## 소개
@@ -151,10 +147,3 @@ A: 예, 베이스라인 날짜와 실제 날짜를 프로그래밍 방식으로 
 **마지막 업데이트:** 2026-03-19  
 **테스트 환경:** Aspose.Tasks for .NET (latest)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

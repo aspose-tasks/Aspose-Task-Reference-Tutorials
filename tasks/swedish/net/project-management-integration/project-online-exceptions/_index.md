@@ -7,10 +7,6 @@ weight: 21
 url: /sv/net/project-management-integration/project-online-exceptions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera MS Project Online-undantag i Aspose.Tasks
 
 ## Introduktion
@@ -80,9 +76,3 @@ S: Ja, Aspose.Tasks ger omfattande stöd för att arbeta med olika filformat fö
 S: Du kan få stöd från Aspose.Tasks communityforum[här](https://forum.aspose.com/c/tasks/15).
 ### F: Hur köper jag en licens för Aspose.Tasks?
  S: Du kan köpa en licens för Aspose.Tasks från[köpsidan](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /ru/java/calendar-exceptions/retrieve/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить исключения календаря java с помощью Aspose.Tasks
 
 ## Введение
@@ -181,13 +177,6 @@ for (Calendar cal : project.getCalendars()) {
 **Тестировано с:** Aspose.Tasks for Java 24.11  
 **Автор:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 ```
@@ -215,11 +204,3 @@ for (Calendar cal : project.getCalendars()) {
 - [Создать пользовательские исключения календаря с Aspose.Tasks для Java](/tasks/java/calendar-exceptions/)
 - [Как использовать Aspose.Tasks для получения информации о календаре MS Project](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Как прочитать рабочие недели Java из календаря MS Project с Aspose.Tasks](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

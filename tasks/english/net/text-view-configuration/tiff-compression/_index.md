@@ -7,10 +7,6 @@ weight: 12
 url: /net/text-view-configuration/tiff-compression/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiff Compression Guide in Aspose.Tasks
 
 ## Introduction
@@ -62,10 +58,3 @@ Certainly! You can access the free trial version [here](https://releases.aspose.
 For any queries or discussions, visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
 ### How can I obtain a temporary license for Aspose.Tasks?
 To get a temporary license, visit the [temporary license page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

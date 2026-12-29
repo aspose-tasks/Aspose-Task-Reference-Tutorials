@@ -35,10 +35,6 @@ url: /fr/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lire les affectations de ressources partagées dans Aspose.Tasks
 
 ## Introduction
@@ -134,15 +130,8 @@ Vous savez maintenant **comment lire les affectations** à partir de ressources 
 **Testé avec:** Aspose.Tasks for Java 24.12  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment modifier les affectations – Lire les ressources partagées avec Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Créer des affectations de ressources dans Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Comment ajouter des notes aux affectations de ressources dans Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

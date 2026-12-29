@@ -7,10 +7,6 @@ weight: 16
 url: /zh-hant/net/text-view-configuration/timescale-tiers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中配置甘特圖時間刻度層
 
 ## 介紹
@@ -92,9 +88,3 @@ project.Save(DataDir+ "CustomizeTimescaleTierLabels_out.pdf", pdfSaveOptions);
 當然，您可以探索時間刻度表示的各種格式和樣式，以最適合您的專案環境。
 ### 是否有 Aspose.Tasks 支援的社群論壇？
 是的，請訪問[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15)以獲得社區支持和討論。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

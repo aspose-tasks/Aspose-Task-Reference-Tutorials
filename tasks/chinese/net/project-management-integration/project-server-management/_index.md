@@ -7,10 +7,6 @@ weight: 23
 url: /zh/net/project-management-integration/project-server-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 管理 MS Project Server
 
 ## 介绍
@@ -77,9 +73,3 @@ manager.CreateNewProject(project, options);
 答：是的，Aspose.Tasks 使您能够根据项目数据自动生成自定义报告，从而促进高效的项目监控和分析。
 ### 问：我可以在购买之前试用 Aspose.Tasks 吗？
 答：是的，您可以通过访问免费试用版来探索 Aspose.Tasks 的功能[网站](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

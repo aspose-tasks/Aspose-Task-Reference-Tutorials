@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/license-management/managing-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks .NET 中管理 MS 项目许可证
 
 ## 介绍
@@ -104,9 +100,3 @@ public void ApplyLicenseUsingStream()
 ### 问：我可以为多个应用程序使用同一个许可证文件吗？
 
 答：是的，您可以在同一被许可人开发的多个应用程序中使用相同的许可证文件。但是，请确保您的许可证符合 Aspose 指定的使用条款。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

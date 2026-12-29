@@ -74,10 +74,6 @@ url: /tr/java/formulas/work-with-formulas/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Test projesi oluşturma ve tarihler arasındaki günleri hesaplama
 
 Bu öğreticide **test projesi oluşturacak** ve **tarihler arasındaki günleri hesaplayacaksınız** özel bir alan ekleyerek, genişletilmiş bir öznitelik tanımlayarak ve Java için Aspose.Tasks kütüphanesi aracılığıyla bir Microsoft Project formülü uygulayarak. Programlama yoluyla takvimler oluşturmanız, son tarihleri hesaplamanız veya raporlamayı otomatikleştirmeniz gerekirse, Aspose.Tasks, masaüstü kurulumu olmadan Project verilerini programlı olarak manipüle etmenizi sağlar, 50+ giriş ve çıkış formatını destekler ve çok sayfalı dosyaları bellek‑verimli modda işler.
@@ -195,11 +191,3 @@ C: Kısa vadeli testler için geçici bir lisans mevcuttur; bunu [geçici lisans
 - [MPP Dosyası Oluşturma – Aspose.Tasks ile Boş Proje Oluşturma ve MPP Formatında Kaydetme](/tasks/java/project-configuration/create-save-mpp/)
 - [Aspose.Tasks for Java kullanarak MS Project'te Proje Başlangıç Tarihini Ayarlama](/tasks/java/project-properties/write-project-info/)
 - [Aspose.Tasks ile Java'da Genişletilmiş Öznitelik Oluşturma](/tasks/java/resource-management/extended-resource-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

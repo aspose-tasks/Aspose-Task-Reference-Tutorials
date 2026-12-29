@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/outline-code-page-settings/outline-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Masker Garis Besar Proyek Microsoft di Aspose.Tasks
 
 ## Perkenalan
@@ -82,9 +78,3 @@ A: Memang benar, Anda dapat mengunjungi[Forum Aspose.Tugas](https://forum.aspose
  J: Tentu saja! Anda dapat mengakses uji coba gratis Aspose.Tasks[Di Sini](https://releases.aspose.com/).
 ### T: Di mana saya bisa mendapatkan lisensi sementara untuk Aspose.Tasks?
  J: Jika Anda memerlukan lisensi sementara untuk tujuan evaluasi atau pengujian, Anda bisa mendapatkannya[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

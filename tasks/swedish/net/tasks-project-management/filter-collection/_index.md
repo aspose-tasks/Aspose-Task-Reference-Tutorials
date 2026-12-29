@@ -7,10 +7,6 @@ weight: 17
 url: /sv/net/tasks-project-management/filter-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera MS Project Filter effektivt med Aspose.Tasks
 
 ## Introduktion
@@ -108,9 +104,3 @@ A: Absolut! Aspose.Tasks låter utvecklare skapa anpassade filter skräddarsydda
 S: Ja, Aspose.Tasks erbjuder omfattande dokumentation, tutorials och ett dedikerat supportforum för att hjälpa utvecklare i varje steg av deras projektimplementering.
 ### F: Finns det en testversion tillgänglig för Aspose.Tasks?
 S: Ja, utvecklare kan få tillgång till en gratis testversion av Aspose.Tasks för att utforska dess funktioner innan de fattar ett köpbeslut.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

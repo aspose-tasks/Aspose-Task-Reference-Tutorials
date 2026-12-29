@@ -10,10 +10,6 @@ url: /sv/java/task-properties/handle-variances/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange projektets startdatum & hantera uppgiftsavvikelser Aspose.Tasks
 
 ## Introduction
@@ -116,13 +112,6 @@ För support och diskussioner, besök Aspose.Tasks‑forumet **[here](https://fo
 
 ### Kan jag ladda ner Aspose.Tasks för Java?
 Ja, ladda ner den senaste versionen av Aspose.Tasks för Java **[here](https://releases.aspose.com/tasks/java/)**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

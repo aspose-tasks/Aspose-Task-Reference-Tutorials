@@ -7,10 +7,6 @@ weight: 10
 url: /net/time-recurrence-configuration/defining-weekdays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Weekdays in Aspose.Tasks for .NET
 
 ## Introduction
@@ -122,10 +118,3 @@ Utilize the appropriate methods provided by the Aspose.Tasks library to remove w
 Yes, any modifications to weekdays are reflected in the project file when saved.
 ### Can I use Aspose.Tasks with other programming languages?
 Aspose.Tasks supports various programming languages, but the examples here are specifically for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 24
 url: /id/net/resource-risk-analysis/risk-pattern-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelola Pola Risiko di Proyek MS dengan Aspose.Tasks
 
 ## Perkenalan
@@ -112,9 +108,3 @@ J: Tentu saja, Aspose.Tasks terintegrasi secara mulus dengan kerangka kerja .NET
  J: Ya, Anda dapat mengakses uji coba gratis Aspose.Tasks dari[Di Sini](https://releases.aspose.com/)memungkinkan Anda menjelajahi fitur-fiturnya sebelum melakukan pembelian.
 ### T: Di mana saya dapat menemukan dukungan untuk Aspose.Tasks?
  J: Anda dapat menemukan dukungan dan bantuan komprehensif di forum Aspose.Tasks[Di Sini](https://forum.aspose.com/c/tasks/15), tempat Anda dapat berinteraksi dengan pakar dan sesama pengguna untuk menyelesaikan pertanyaan dan masalah.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

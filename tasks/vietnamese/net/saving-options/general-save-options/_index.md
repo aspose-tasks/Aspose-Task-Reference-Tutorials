@@ -7,10 +7,6 @@ weight: 17
 url: /vi/net/saving-options/general-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ các tùy chọn lưu dự án MS cho Aspose.Tasks
 
 ## Giới thiệu
@@ -74,9 +70,3 @@ Trả lời: Có, Aspose.Tasks hỗ trợ nhiều phiên bản khác nhau của 
  Đáp: Giấy phép tạm thời có sẵn cho mục đích đánh giá[đây](https://purchase.aspose.com/temporary-license/).
 ### Câu hỏi: Tôi có thể tìm kiếm hỗ trợ cho các truy vấn liên quan đến Aspose.Tasks ở đâu?
  Trả lời: Bạn có thể tham gia diễn đàn cộng đồng Aspose.Tasks[đây](https://forum.aspose.com/c/tasks/15)để nhận được sự hỗ trợ từ các chuyên gia và các nhà phát triển đồng nghiệp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

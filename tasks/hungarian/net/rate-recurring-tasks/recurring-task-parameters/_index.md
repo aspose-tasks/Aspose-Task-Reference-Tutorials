@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/rate-recurring-tasks/recurring-task-parameters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ismétlődő feladatparaméterek beállítása az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -85,9 +81,3 @@ Igen, az Aspose.Tasks különféle projektfájlformátumokat támogat, beleértv
 Igen, felkeresheti az Aspose.Tasks fórumot, ha segítségre van szüksége a közösségtől, vagy kapcsolatba léphet az ügyfélszolgálattal közvetlen segítségért.
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Tasks számára?
  Ideiglenes engedélyt szerezhet a[weboldal](https://purchase.aspose.com/temporary-license/) tesztelési célokra.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

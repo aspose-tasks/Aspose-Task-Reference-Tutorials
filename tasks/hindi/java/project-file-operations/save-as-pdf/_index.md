@@ -10,10 +10,6 @@ url: /hi/java/project-file-operations/save-as-pdf/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ प्रोजेक्ट को PDF के रूप में सहेजें – निर्यात गाइड
 
 ## परिचय
@@ -125,10 +121,3 @@ project1.save(dataDir + "result_months_WithoutLegend.pdf", o);
 **अंतिम अपडेट:** 2026-03-27  
 **परीक्षित संस्करण:** Aspose.Tasks for Java 24.12 (लेखन समय पर नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

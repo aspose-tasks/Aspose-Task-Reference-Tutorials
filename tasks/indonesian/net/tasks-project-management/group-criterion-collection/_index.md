@@ -7,10 +7,6 @@ weight: 28
 url: /id/net/tasks-project-management/group-criterion-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelola Kriteria Grup Proyek MS dengan Aspose.Tasks
 
 ## Perkenalan
@@ -132,9 +128,3 @@ J: Tentu saja, Anda dapat menambahkan beberapa kriteria ke grup dengan mengulang
 ### Q5: Bagaimana saya bisa mendapatkan dukungan jika saya mengalami masalah?
 
  J: Jika Anda memiliki pertanyaan atau menghadapi masalah apa pun, Anda dapat mencari dukungan dari forum Aspose.Tasks[Di Sini](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

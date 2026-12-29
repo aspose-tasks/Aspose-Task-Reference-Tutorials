@@ -9,10 +9,6 @@ url: /hi/java/task-properties/extended-task-attributes/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java के साथ विस्तारित टास्क एट्रिब्यूट पढ़ें
 
 ## परिचय
@@ -124,10 +120,3 @@ switch (ea.getAttributeDefinition().getCfType()) {
 **अंतिम अपडेट:** 2026-01-28  
 **टेस्टेड विथ:** Aspose.Tasks Java API (नवीनतम स्थिर रिलीज)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

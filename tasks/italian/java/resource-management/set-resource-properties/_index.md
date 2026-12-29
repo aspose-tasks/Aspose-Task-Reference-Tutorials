@@ -64,10 +64,6 @@ url: /it/java/resource-management/set-resource-properties/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi resource ms project e imposta la tariffa in Aspose.Tasks
 
 ## Introduzione
@@ -167,11 +163,3 @@ A: Acquista una licenza completa dalla [pagina di acquisto](https://purchase.asp
 - [Come creare risorse – Gestione delle risorse con Aspose.Tasks per Java](/tasks/java/resource-management/)
 - [Aggiungi risorsa al progetto con Aspose.Tasks per Java](/tasks/java/resource-management/create-resources/)
 - [Come aggiungere risorsa al progetto e gestire le proprietà di ritardo di livellamento in Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

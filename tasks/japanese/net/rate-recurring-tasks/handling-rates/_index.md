@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/rate-recurring-tasks/handling-rates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET による MS プロジェクト レートの処理
 
 ## 導入
@@ -83,9 +79,3 @@ A: もちろんです！ Aspose.Tasks を使用すると、既存のレートを
 A: はい、Aspose.Tasks を使用してカスタム レート計算を実装し、特定のプロジェクト要件を満たすことができます。
 ### Q: Aspose.Tasks ユーザーが利用できるコミュニティ フォーラムやサポートはありますか?
  A: はい、次のサイトにアクセスできます。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)支援を求めたり、他のユーザーと交流したりするため。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

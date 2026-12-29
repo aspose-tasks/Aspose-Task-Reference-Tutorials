@@ -7,10 +7,6 @@ weight: 29
 url: /ru/net/task-table-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Управление задачами и форматирование таблиц
 
 ## Введение
@@ -97,9 +93,3 @@ Aspose.Tasks для .NET совершает революцию в управле
 Изучите Aspose.Tasks для .NET, чтобы легко управлять и визуализировать данные проекта. Погрузитесь в поля просмотра использования задач, чтобы получить более подробную информацию о проекте.
 ### [Коллекция полей просмотра использования задач в Aspose.Tasks](./task-usage-view-fields/)
 Изучите Aspose.Tasks для .NET и узнайте, как настраивать представления использования задач. Настройте параметры шкалы времени и улучшите визуальные эффекты управления проектами.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

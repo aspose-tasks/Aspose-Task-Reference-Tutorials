@@ -63,10 +63,6 @@ url: /ar/java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احسب العمل الإضافي للموارد باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -173,10 +169,3 @@ if (res.get(Rsc.NAME) != null) {
 - [إضافة مورد إلى المشروع باستخدام Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [مراقبة تكلفة المشروع باستخدام Aspose.Tasks - العمل الإضافي والعمل](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [إدارة تكاليف موارد MS Project باستخدام Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

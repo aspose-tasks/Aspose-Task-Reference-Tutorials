@@ -73,10 +73,6 @@ url: /hi/java/task-properties/create-tasks/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java के साथ प्रोजेक्ट शेड्यूल कैसे बनाएं
 
 ## परिचय
@@ -199,10 +195,3 @@ Task subtask = task.getChildren().add("Subtask1");
 - [Aspose.Tasks for Java का उपयोग करके MS Project में प्रोजेक्ट स्टार्ट डेट सेट करें](/tasks/java/project-properties/write-project-info/)
 - [Aspose.Tasks में प्रोजेक्ट मैनेजमेंट टास्क डिपेंडेंसी बनाएं](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks में प्रोजेक्ट में रिसोर्स जोड़ना और रिसोर्स असाइनमेंट बनाना](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

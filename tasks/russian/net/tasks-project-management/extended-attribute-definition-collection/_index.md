@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Мастер определений расширенных атрибутов MS Project в Aspose.Tasks
 
 ## Введение
@@ -98,9 +94,3 @@ project.ExtendedAttributes.RemoveAt(0);
 О: Aspose.Tasks совместим с различными платформами .NET, обеспечивая гибкость и простоту интеграции.
 ### Вопрос: Где я могу найти дополнительные ресурсы и поддержку для Aspose.Tasks?
  О: Вы можете посетить[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15) для поддержки и изучения документации[здесь](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

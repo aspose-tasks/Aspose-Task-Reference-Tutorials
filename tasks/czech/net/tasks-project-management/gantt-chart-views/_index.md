@@ -7,10 +7,6 @@ weight: 22
 url: /cs/net/tasks-project-management/gantt-chart-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí zobrazení Ganttova diagramu v Aspose.Tasks
 
 ## Úvod
@@ -115,9 +111,3 @@ Odpověď: Aspose.Tasks rozhodně podporuje export zobrazení Ganttova diagramu 
 Odpověď: Ano, Aspose.Tasks poskytuje pokročilé plánovací algoritmy pro efektivní zpracování složitých projektových plánů.
 ### Otázka: Existuje komunitní fórum, kde mohu hledat pomoc nebo sdílet své zkušenosti s Aspose.Tasks?
  Odpověď: Ano, můžete navštívit[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) komunikovat s ostatními uživateli, klást otázky a hledat řešení vašich dotazů.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

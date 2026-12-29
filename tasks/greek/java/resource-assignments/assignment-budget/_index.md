@@ -43,10 +43,6 @@ url: /el/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση Προϋπολογισμού Ανάθεσης Java με Aspose.Tasks
 
 ## Εισαγωγή
@@ -189,11 +185,3 @@ A: Οι τιμές προϋπολογισμού αποθηκεύονται ως 
 - [Πώς να Υπολογίσετε τη Διαφορά Κόστους και να Διαχειριστείτε τα Κόστη Ανάθεσης με το Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Παρακολούθηση Κόστους Έργου με το Aspose.Tasks - Υπέρταση & Εργασία](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Διαχείριση Κόστους Πόρων MS Project με το Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /ru/net/text-view-configuration/usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка представлений использования в Aspose.Tasks
 
 ## Введение
@@ -78,9 +74,3 @@ project.Save(DataDir + "task_usage2_out.pdf", SaveFileFormat.Pdf);
  Да, изучите бесплатную пробную версию[здесь](https://releases.aspose.com/).
 ### В: Нужна поддержка или есть вопросы?
  Посетите форум поддержки[здесь](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

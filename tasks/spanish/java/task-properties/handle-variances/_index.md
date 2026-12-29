@@ -13,10 +13,6 @@ weight: 19
 
  produce final output.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer la fecha de inicio del proyecto y gestionar variaciones de tareas Aspose.Tasks
 
 ## Introducción
@@ -119,13 +115,6 @@ Para soporte y discusiones, visita el foro de Aspose.Tasks **[aquí](https://for
 
 ### ¿Puedo descargar Aspose.Tasks para Java?
 Sí, descarga la última versión de Aspose.Tasks para Java **[aquí](https://releases.aspose.com/tasks/java/)**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,10 +7,6 @@ weight: 13
 url: /hu/java/project-management/extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kezelje a kiterjesztett attribútumokat az Aspose.Tasks projektekben
 
 ## Bevezetés
@@ -92,9 +88,3 @@ V: Természetesen az Aspose.Tasks lehetővé teszi egyedi kiterjesztett attribú
  V: Az Aspose.Tasks webhelyen átfogó dokumentációt találhat[dokumentáció](https://reference.aspose.com/tasks/java/).
 ### K: Elérhető technikai támogatás az Aspose.Tasks felhasználók számára?
  V: Igen, az Aspose.Tasks fórumon keresztül elérheti a technikai támogatást[weboldal](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /net/text-view-configuration/timephased-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master Timephased Data Handling with Aspose.Tasks for .NET
 
 ## Introduction
@@ -96,10 +92,3 @@ Visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) for communit
 Learn about temporary licenses [here](https://purchase.aspose.com/temporary-license/).
 ### Where can I find the documentation for Aspose.Tasks for .NET?
 Refer to the comprehensive [documentation](https://reference.aspose.com/tasks/net/) for detailed information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

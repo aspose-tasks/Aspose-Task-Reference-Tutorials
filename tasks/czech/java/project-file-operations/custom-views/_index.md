@@ -40,10 +40,6 @@ url: /cs/java/project-file-operations/custom-views/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat pohled do projektu s Aspose.Tasks
 
 ## Úvod
@@ -196,10 +192,3 @@ A: Ano, můžete získat pomoc od ostatních vývojářů a zaměstnanců Aspose
 - [Jak vytvořit soubor MPP – Vytvořit a uložit prázdný projekt ve formátu MPP s Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Nastavení adresáře dat pro Gantt Chart View v Aspose.Tasks](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Načtení souboru MPP v Javě – Správa vlastností projektu s Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

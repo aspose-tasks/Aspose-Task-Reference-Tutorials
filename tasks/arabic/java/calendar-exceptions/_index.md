@@ -70,10 +70,6 @@ url: /ar/java/calendar-exceptions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء استثناءات التقويم باستخدام Aspose.Tasks للـ Java
 
 ## المقدمة
@@ -171,10 +167,3 @@ weight: 20
 **آخر تحديث:** 2026-11-06  
 **تم الاختبار مع:** Aspose.Tasks للـ Java 24.11  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

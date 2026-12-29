@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/task-table-management/table-text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل تخصيص أنماط نص الجدول في Aspose.Tasks
 
 ## مقدمة
@@ -83,9 +79,3 @@ catch (NotSupportedException ex)
 نعم، يقدم Aspose.Tasks ميزات تصور متنوعة لتلبية احتياجات إدارة المشاريع المختلفة.
 ### هل يمكنني تخصيص الأنماط لأنواع مهام محددة؟
 بالتأكيد، يمكنك توسيع التخصيص ليشمل أنواع المهام المختلفة عن طريق ضبط إعدادات الحقل والخط وفقًا لذلك.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

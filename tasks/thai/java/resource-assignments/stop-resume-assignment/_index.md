@@ -49,10 +49,6 @@ url: /th/java/resource-assignments/stop-resume-assignment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีหยุดการมอบหมายทรัพยากรใน Java – ทำการต่อเนื่องด้วย Aspose.Tasks
 
 ## บทนำ
@@ -168,8 +164,3 @@ A: แน่นอน. Enum `Asn` มีค่าคงที่สำหรั�
 - [สร้างการมอบหมายทรัพยากรใน Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [วิธีคำนวณส่วนต่างต้นทุนและจัดการค่าใช้จ่ายการมอบหมายด้วย Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [วิธีเพิ่มบันทึกย่อในการมอบหมายทรัพยากรใน Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

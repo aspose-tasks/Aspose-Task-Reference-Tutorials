@@ -7,10 +7,6 @@ weight: 21
 url: /nl/net/outline-code-page-settings/page-view-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pas de MS Project-paginaweergave-instellingen aan in Aspose.Tasks
 
 ## Invoering
@@ -82,9 +78,3 @@ A: Ja, u kunt de paginaweergave-instellingen afzonderlijk aanpassen voor elk pro
 A: Aspose.Tasks biedt compatibiliteit met Microsoft Project 2003 en latere versies.
 ### Vraag: Waar kan ik verdere hulp of ondersteuning vinden voor Aspose.Tasks?
  A: U kunt een bezoek brengen aan de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) voor eventuele vragen of problemen die u tegenkomt tijdens het gebruik.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

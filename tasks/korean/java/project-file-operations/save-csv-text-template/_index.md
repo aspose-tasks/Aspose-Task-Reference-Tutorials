@@ -48,10 +48,6 @@ url: /ko/java/project-file-operations/save-csv-text-template/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java를 사용한 MPP를 CSV, 텍스트 및 템플릿으로 내보내기
 
 ## 소개
@@ -175,8 +171,3 @@ A: 완전한 크로스‑플랫폼을 지원하며, Windows, macOS 및 Linux에�
 - [MPP 파일 만들기 – Aspose.Tasks를 사용하여 빈 프로젝트를 MPP 형식으로 생성 및 저장](/tasks/java/project-configuration/create-save-mpp/)
 - [MPP 파일 로드 Java - Aspose.Tasks로 프로젝트 속성 관리](/tasks/java/project-management/default-properties/)
 - [Aspose.Tasks for Java를 사용하여 MPP를 Excel로 내보내는 방법](/tasks/java/project-file-operations/save-data-to-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

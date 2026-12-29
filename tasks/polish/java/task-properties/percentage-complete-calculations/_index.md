@@ -9,10 +9,6 @@ url: /pl/java/task-properties/percentage-complete-calculations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie Projektami Java: Obliczanie Procentu Ukończenia Zadania przy użyciu Aspose.Tasks
 
 ## Wprowadzenie
@@ -130,10 +126,3 @@ A: Tak, możesz ładować pliki wyeksportowane z Project Online, pod warunkiem �
 **Ostatnia aktualizacja:** 2026-02-23  
 **Testowane z:** Aspose.Tasks for Java 24.11 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

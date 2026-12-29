@@ -47,10 +47,6 @@ schemas:
       any Java 8+ runtime.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export MPP to CSV, Text & Template with Aspose.Tasks for Java
 
 ## Introduction
@@ -174,9 +170,3 @@ A: It is fully cross‑platform and works on Windows, macOS, and Linux with any 
 - [How to Create MPP File – Create & Save Empty Project in MPP Format with Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Load MPP File Java - Manage Project Properties with Aspose.Tasks](/tasks/java/project-management/default-properties/)
 - [How to Export MPP to Excel with Aspose.Tasks for Java](/tasks/java/project-file-operations/save-data-to-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

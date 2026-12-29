@@ -9,10 +9,6 @@ url: /ar/java/project-file-operations/retrieve-outline-codes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استرجاع رموز المخطط التفصيلي لمشروع MS في Aspose.Tasks
 
 ## المقدمة
@@ -143,10 +139,3 @@ for (OutlineValue v1 : ocd.getValues()) {
 **آخر تحديث:** 2026-03-27  
 **تم الاختبار مع:** Aspose.Tasks للغة Java (أحدث نسخة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

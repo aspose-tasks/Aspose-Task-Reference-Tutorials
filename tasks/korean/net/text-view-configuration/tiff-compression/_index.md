@@ -7,10 +7,6 @@ weight: 12
 url: /ko/net/text-view-configuration/tiff-compression/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks의 Tiff 압축 가이드
 
 ## 소개
@@ -62,9 +58,3 @@ Aspose.Tasks는 주로 .NET 통합에 중점을 둡니다. 그러나 API 기능�
  질문이나 토론이 있는 경우 다음을 방문하세요.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15).
 ### Aspose.Tasks에 대한 임시 라이선스를 어떻게 얻을 수 있나요?
  임시면허증을 받으시려면[임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

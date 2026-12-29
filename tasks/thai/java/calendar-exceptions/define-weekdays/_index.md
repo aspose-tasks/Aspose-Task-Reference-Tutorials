@@ -73,10 +73,6 @@ url: /th/java/calendar-exceptions/define-weekdays/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดวันไม่ทำงาน – สร้างปฏิทินโครงการ Aspose
 
 ### บทนำ
@@ -203,10 +199,3 @@ A: ใช่, คุณสามารถดาวน์โหลดรุ่น
 - [เพิ่มปฏิทินในโครงการด้วย Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [สร้างข้อยกเว้นของปฏิทิน Aspose for Java](/tasks/java/calendar-exceptions/add-remove/)
 - [วิธีตั้งค่าปฏิทินและกำหนดวันทำงานใน MS Project ด้วย Aspose.Tasks](/tasks/java/calendars/define-weekdays/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /es/net/task-table-management/table-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guía de dominio de colecciones de tablas en Aspose.Tasks
 
 ## Introducción
@@ -101,9 +97,3 @@ R: A partir de la última versión, no hay limitaciones predefinidas en la canti
 R: Sí, puedes usar project.Undo() para revertir los cambios realizados durante la sesión.
 ### P: ¿Existen consideraciones de rendimiento al trabajar con proyectos grandes?
 R: Para un rendimiento óptimo, considere operaciones por lotes y evite iteraciones innecesarias.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

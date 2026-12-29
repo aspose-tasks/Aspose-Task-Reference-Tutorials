@@ -7,10 +7,6 @@ weight: 15
 url: /zh/net/saving-options/primavera-xml-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Primavera XML 中为 Aspose.Tasks 保存 MS 项目
 
 ## 介绍
@@ -62,9 +58,3 @@ project.Save(DataDir + "UsingPrimaveraXMLSaveOptions_out.xml", options);
 答：Aspose.Tasks for .NET 提供各种许可选项，包括临时许可证。探索许可详细信息[这里](https://purchase.aspose.com/buy).
 ### 问：我可以自定义 Primavera XML 格式的保存选项吗？
 答：是的，Aspose.Tasks for .NET 提供了配置保存选项的灵活性，允许根据特定项目要求进行定制。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /hi/net/rate-recurring-tasks/report-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ मास्टर एमएस प्रोजेक्ट रिपोर्टिंग
 
 ## परिचय
@@ -61,9 +57,3 @@ using (var stream = new FileStream(OutDir + "Burndown_out.pdf", FileMode.Create)
  उत्तर: आप समुदाय से समर्थन प्राप्त कर सकते हैं[यहाँ](https://forum.aspose.com/c/tasks/15).
 ### Q5: मैं .NET के लिए Aspose.Tasks कैसे डाउनलोड करूं?
  उ: आप .NET के लिए Aspose.Tasks डाउनलोड कर सकते हैं[यहाँ](https://releases.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

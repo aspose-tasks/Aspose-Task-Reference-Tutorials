@@ -9,10 +9,6 @@ url: /ko/java/project-file-operations/weekday-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 요일 속성으로 월별 일수 변경
 
 ## 소개
@@ -124,10 +120,3 @@ A: 예, 구매 전에 기능을 살펴볼 수 있도록 [website](https://refere
 **마지막 업데이트:** 2026-03-29  
 **테스트 환경:** Aspose.Tasks for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

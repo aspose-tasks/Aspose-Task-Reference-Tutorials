@@ -7,10 +7,6 @@ weight: 17
 url: /net/rate-recurring-tasks/save-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Saving MS Project Files in various Formats in Aspose.Tasks
 
 ## Introduction
@@ -61,10 +57,3 @@ A: You can get support from the Aspose.Tasks community forum [here](https://foru
 A: Yes, temporary licenses are available for evaluation purposes. You can obtain one [here](https://purchase.aspose.com/temporary-license/).
 ### Q: What is the pricing for Aspose.Tasks?
 A: Pricing information can be found on the Aspose.Tasks purchase page [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

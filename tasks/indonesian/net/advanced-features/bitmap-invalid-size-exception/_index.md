@@ -10,10 +10,6 @@ url: /id/net/advanced-features/bitmap-invalid-size-exception/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Gambar – Menangani Pengecualian Ukuran Tidak Valid untuk Bitmap di Aspose.Tasks
 
 Dalam tutorial ini Anda akan belajar **cara mengekspor gambar** dari file Microsoft Project menggunakan Aspose.Tasks untuk .NET dan, yang lebih penting, cara menangkap `BitmapInvalidSizeException` yang dapat terjadi selama proses. Mengekspor proyek sebagai gambar adalah kebutuhan umum untuk dasbor pelaporan, dokumentasi, atau sekadar berbagi snapshot visual dari jadwal. Pada akhir panduan ini Anda akan dapat **menyimpan proyek sebagai gambar** dengan andal dan bahkan **mengekspor proyek ke format PNG** tanpa crash yang tidak terduga.
@@ -126,13 +122,6 @@ A: Tingkatkan pengaturan DPI (`options.DpiX` dan `options.DpiY`) atau sesuaikan 
 
 ## Kesimpulan
 Dengan mengikuti langkah-langkah di atas Anda kini tahu **cara mengekspor gambar** dari file Project, cara **menyimpan proyek sebagai gambar**, dan cara menangani `BitmapInvalidSizeException` dengan elegan. Teknik ini membuat alur pelaporan Anda lebih kuat dan memastikan bahwa ekspor visual berfungsi secara andal di berbagai ukuran proyek dan skala waktu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -10,10 +10,6 @@ url: /cs/net/advanced-concepts/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace zpětného volání při ukládání stránky v Aspose.Tasks
 
 ## Úvod
@@ -114,12 +110,6 @@ Naučte se efektivně zpracovávat nullable booleany v Aspose.Tasks pro .NET s t
 Naučte se efektivně pracovat s OLE objekty v .NET aplikacích pomocí Aspose.Tasks, čímž rozšíříte své schopnosti řízení projektů.
 ### [Kolekce OLE objektů v Aspose.Tasks](./ole-object-collection/)
 Naučte se spravovat OLE objekty v Aspose.Tasks pro .NET s tímto komplexním tutoriálem. Ovládněte manipulaci s vloženými soubory v projektových dokumentech bez námahy.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Často kladené otázky
 

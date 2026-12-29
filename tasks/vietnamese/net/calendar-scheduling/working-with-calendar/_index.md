@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với Lịch trong Aspose.Tasks
 
 ## Giới thiệu
@@ -503,9 +499,3 @@ Câu trả lời 4: Có, bạn có thể tạo lịch tùy chỉnh như lịch c
 ### Câu hỏi 5: Tôi có thể truy xuất thông tin về các ngoại lệ của lịch từ các tệp dự án không?
 
 Câu trả lời 5: Có, bạn có thể dễ dàng truy xuất thông tin về các ngoại lệ của lịch từ các tệp dự án bằng Aspose.Tasks cho .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

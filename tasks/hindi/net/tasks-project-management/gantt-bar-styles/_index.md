@@ -7,10 +7,6 @@ weight: 20
 url: /hi/net/tasks-project-management/gantt-bar-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ गैंट बार शैलियों को अनुकूलित करना
 
 ## परिचय
@@ -74,9 +70,3 @@ Console.WriteLine("Style1.RightField: {0}", style1.RightField);
 उत्तर: हाँ, आप Aspose.Tasks API का उपयोग करके नई कस्टम बार शैलियाँ बना सकते हैं और अपने प्रोजेक्ट की आवश्यकताओं के अनुसार उनकी संपत्तियों को अनुकूलित कर सकते हैं।
 ### प्रश्न: क्या Aspose.Tasks गैंट चार्ट के अलावा अन्य परियोजना प्रबंधन कार्यात्मकताओं का समर्थन करता है?
 उत्तर: हाँ, Aspose.Tasks कार्य शेड्यूलिंग, संसाधन प्रबंधन और परियोजना विश्लेषण सहित परियोजना प्रबंधन डेटा के साथ काम करने के लिए सुविधाओं का एक व्यापक सेट प्रदान करता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

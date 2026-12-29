@@ -7,10 +7,6 @@ weight: 12
 url: /pl/net/rate-recurring-tasks/recurring-intervals/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bezproblemowe powtarzające się interwały projektu MS w Aspose.Tasks
 
 ## Wstęp
@@ -109,9 +105,3 @@ Tak, Aspose.Tasks dla .NET może być używany z dowolnym językiem obsługiwany
  Tak, możesz kupić tymczasową licencję od[Tutaj](https://purchase.aspose.com/temporary-license/).
 ### Gdzie mogę znaleźć pełną dokumentację Aspose.Tasks dla .NET?
  Można znaleźć pełną dokumentację[Tutaj](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

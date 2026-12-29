@@ -70,10 +70,6 @@ url: /nl/java/calendar-exceptions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je agenda‑uitzonderingen met Aspose.Tasks voor Java
 
 ## Inleiding
@@ -169,10 +165,3 @@ A: Alle functies zijn beschikbaar in de huidige stabiele release van Aspose.Task
 **Laatst bijgewerkt:** 2026-11-06  
 **Getest met:** Aspose.Tasks for Java 24.11  
 **Auteur:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

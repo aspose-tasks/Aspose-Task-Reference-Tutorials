@@ -14,9 +14,7 @@ top-button >}}
 
 Make sure to preserve all.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Gestion de projet Java : Calculer le pourcentage d'achèvement des tâches avec Aspose.Tasks
 
@@ -133,10 +131,3 @@ A : Yes, you can load files exported from Project Online as long as they are sav
 **Last Updated:** 2026-02-23  
 **Tested With:** Aspose.Tasks for Java 24.11 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

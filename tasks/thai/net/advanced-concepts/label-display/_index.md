@@ -9,10 +9,6 @@ url: /th/net/advanced-concepts/label-display/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าการแสดงป้ายใน Aspose.Tasks สำหรับ .NET
 
 ## Introduction
@@ -174,10 +170,3 @@ A5: ใช่, Aspose.Tasks มีความสามารถในการ�
 **อัปเดตล่าสุด:** 2026-03-08  
 **ทดสอบด้วย:** Aspose.Tasks 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

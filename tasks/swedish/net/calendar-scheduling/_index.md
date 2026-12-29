@@ -15,10 +15,6 @@ url: /sv/net/calendar-scheduling/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks anpassade fälttyper – Kalender och schemaläggning
 
 ## Introduktion
@@ -183,10 +179,3 @@ Learn how to handle durations effectively in Aspose.Tasks for .NET with step‑b
 **Senast uppdaterad:** 2026-04-06  
 **Testat med:** Aspose.Tasks 24.12 for .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

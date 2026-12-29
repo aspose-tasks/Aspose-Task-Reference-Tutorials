@@ -36,10 +36,6 @@ url: /ar/java/resource-management/percentage-calculations/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حساب نسبة الموارد في جافا باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -157,11 +153,3 @@ if (res.get(Rsc.NAME) != null) {
 - [إضافة مورد إلى المشروع باستخدام Aspose.Tasks للغة جافا](/tasks/java/resource-management/create-resources/)
 - [إدارة تكاليف موارد MS Project باستخدام Aspose.Tasks للغة جافا](/tasks/java/resource-management/resource-cost/)
 - [حسابات النسبة المكتملة للمهام في Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

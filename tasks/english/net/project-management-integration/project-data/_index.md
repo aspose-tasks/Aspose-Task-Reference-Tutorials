@@ -7,10 +7,6 @@ weight: 16
 url: /net/project-management-integration/project-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Project Data with Aspose.Tasks
 
 ## Introduction
@@ -98,10 +94,3 @@ A: Absolutely, Aspose.Tasks seamlessly integrates with other .NET libraries, pro
 A: Yes, Aspose.Tasks includes advanced scheduling algorithms to help you optimize project timelines and resource utilization.
 ### Q: Is there a community forum for Aspose.Tasks users?
 A: Yes, you can find helpful resources and engage with other Aspose.Tasks users on the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

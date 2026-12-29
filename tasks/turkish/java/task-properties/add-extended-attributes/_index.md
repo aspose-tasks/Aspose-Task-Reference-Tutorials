@@ -49,10 +49,6 @@ url: /tr/java/task-properties/add-extended-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Java ile görev genişletilmiş özniteliği nasıl oluşturulur
 
 ## Giriş
@@ -195,11 +191,3 @@ project.save(dataDir + "PlainTextExtendedAttribute_out.mpp", SaveFileFormat.Mpp)
 - [Java proje yönetiminde özel sütunlar ve genişletilmiş öznitelikler](/tasks/java/project-management/extended-attributes/)
 - [Aspose.Tasks for Java ile Genişletilmiş Görev Özniteliklerini Okuma](/tasks/java/task-properties/extended-task-attributes/)
 - [Project aspose.tasks – Yeni Görev Öznitelikleri Ayarlama](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

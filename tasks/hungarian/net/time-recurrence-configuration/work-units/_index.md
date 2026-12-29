@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkaegység-kezelés elsajátítása az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -63,9 +59,3 @@ Ismételje meg ezeket a lépéseket, ha szükséges az adott projekt követelmé
  Szerezzen ideiglenes licencet az Aspose.Tasks számára a webhely felkeresésével[ideiglenes licenc oldal](https://purchase.aspose.com/temporary-license/).
 ### Milyen előnyöket kínál az Aspose.Tasks a munkaegységek kezeléséhez?
 Az Aspose.Tasks robusztus funkcionalitáskészletet biztosít a munkaegységekkel való munkavégzéshez, lehetővé téve a projektek ütemezésének, az erőforrások elosztásának és az általános projektmenedzsmentnek a pontos vezérlését.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

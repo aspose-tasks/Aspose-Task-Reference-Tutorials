@@ -73,10 +73,6 @@ url: /th/java/formulas/work-with-formulas/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างโครงการทดสอบและคำนวณจำนวนวันระหว่างวันที่
 
 ในบทแนะนำนี้คุณจะ **สร้างโครงการทดสอบ** และ **คำนวณจำนวนวันระหว่างวันที่** โดยการเพิ่มฟิลด์กำหนดเอง, กำหนดแอตทริบิวต์ขยาย, และใช้สูตร Microsoft Project ผ่านไลบรารี Aspose.Tasks สำหรับ Java ไม่ว่าคุณจะต้องการสร้างตารางเวลา, คำนวณกำหนดส่ง, หรืออัตโนมัติการรายงาน, Aspose.Tasks ช่วยให้คุณจัดการข้อมูล Project ด้วยโปรแกรมโดยไม่ต้องติดตั้งบนเดสก์ท็อป, รองรับรูปแบบเข้า‑ออกกว่า 50 แบบและจัดการไฟล์หลายร้อยหน้าในโหมดใช้หน่วยความจำอย่างมีประสิทธิภาพ
@@ -194,11 +190,3 @@ A: มีลิขสิทธิ์ชั่วคราวสำหรับ�
 - [How to Create MPP File – Create & Save Empty Project in MPP Format with Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Set Project Start Date in MS Project using Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
 - [How to create extended attribute in Java with Aspose.Tasks](/tasks/java/resource-management/extended-resource-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

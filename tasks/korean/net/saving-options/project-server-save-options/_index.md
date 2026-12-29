@@ -7,10 +7,6 @@ weight: 16
 url: /ko/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에 대한 서버 저장 MS 프로젝트 옵션
 
 ## 소개
@@ -77,9 +73,3 @@ A: 예, Aspose.Tasks는 스레드로부터 안전하도록 설계되어 프로�
 A: 예, 프로젝트 이름, 시간 초과, 폴링 간격 등의 저장 옵션을 요구 사항에 맞게 맞춤 설정할 수 있습니다.
 ### Q: Aspose.Tasks에 대한 지원은 어디서 찾을 수 있나요?
  답변: 다음 웹사이트에서 지원과 도움을 받으실 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /vi/net/advanced-concepts/nullable-booleans/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Nullable Booleans trong Aspose.Tasks
 
 Trong hướng dẫn này, chúng tôi sẽ chỉ **cách sử dụng nullable** booleans khi làm việc với API Aspose.Tasks .NET. Nullable booleans cung cấp ba trạng thái có thể — `true`, `false`, hoặc *undefined* — rất hữu ích cho các cài đặt cấp dự án có thể không được chỉ định rõ ràng. Bạn sẽ thấy cách tạo, chuyển đổi và **đặt giá trị nullable boolean**, và tại sao việc xử lý nullable booleans đúng cách có thể ngăn ngừa hành vi không mong muốn trong các ứng dụng lập lịch của bạn.
@@ -176,10 +172,3 @@ Console.WriteLine("Bool 2: {0} Hash Code 1: {1}", bool2.ToString(), bool2.GetHas
 **Cập nhật lần cuối:** 2026-03-14  
 **Đã kiểm tra với:** Aspose.Tasks for .NET (phiên bản mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

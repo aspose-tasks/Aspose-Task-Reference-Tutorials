@@ -10,10 +10,6 @@ url: /it/java/task-properties/read-write-general-properties/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare Task Aspose Java – Padronanza delle Proprietà dei Task
 
 ## Introduzione
@@ -147,10 +143,3 @@ In questo tutorial abbiamo esaminato i passaggi fondamentali per **creare task A
 **Ultimo aggiornamento:** 2026-02-26  
 **Testato con:** Aspose.Tasks per Java 24.12  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

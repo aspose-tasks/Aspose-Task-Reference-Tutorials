@@ -14,10 +14,6 @@ url: /sv/net/advanced-features/repetition-by-year-week-day/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upprepning per år veckodag i Aspose.Tasks
 
 ## Introduktion
@@ -148,10 +144,3 @@ Genom att behärska **how to use Aspose.Tasks** för **Repetition by Year Week D
 **Senast uppdaterad:** 2026-04-03  
 **Testad med:** Aspose.Tasks 24.12 för .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

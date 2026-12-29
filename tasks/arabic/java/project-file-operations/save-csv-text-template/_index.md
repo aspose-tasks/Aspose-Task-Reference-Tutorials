@@ -48,10 +48,6 @@ url: /ar/java/project-file-operations/save-csv-text-template/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير MPP إلى CSV، نص وقالب باستخدام Aspose.Tasks للـ Java
 
 ## مقدمة
@@ -175,8 +171,3 @@ project.saveAsTemplate(templateName, options);
 - [كيفية إنشاء ملف MPP – إنشاء وحفظ مشروع فارغ بصيغة MPP باستخدام Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [تحميل ملف MPP في Java - إدارة خصائص المشروع باستخدام Aspose.Tasks](/tasks/java/project-management/default-properties/)
 - [كيفية تصدير MPP إلى Excel باستخدام Aspose.Tasks للـ Java](/tasks/java/project-file-operations/save-data-to-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

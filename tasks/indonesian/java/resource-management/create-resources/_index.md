@@ -69,10 +69,6 @@ url: /id/java/resource-management/create-resources/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan sumber daya ms project dengan Aspose.Tasks untuk Java
 
 ## Pendahuluan
@@ -159,11 +155,3 @@ J: Contoh ini bekerja dengan semua rilis terbaru; kami mengujinya dengan Aspose.
 - [Cara Membuat Sumber Daya – Manajemen Sumber Daya dengan Aspose.Tasks untuk Java](/tasks/java/resource-management/)
 - [Kelola Biaya Sumber Daya MS Project dengan Aspose.Tasks untuk Java](/tasks/java/resource-management/resource-cost/)
 - [Cara Menambahkan Sumber Daya ke Proyek dan Menangani Properti Penundaan Leveling dalam Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

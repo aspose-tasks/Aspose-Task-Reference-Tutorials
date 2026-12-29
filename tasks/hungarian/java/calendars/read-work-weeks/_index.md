@@ -68,10 +68,6 @@ url: /hu/java/calendars/read-work-weeks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk be a munkahét adatokat az MS naptárból az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -184,16 +180,8 @@ I: A legjobb hely a közösségi fórum: [Aspose.Tasks forum](https://forum.aspo
 **Tesztelve:** Aspose.Tasks for Java 24.12 (a legújabb a írás időpontjában)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Naptár hozzáadása projekthez az Aspose.Tasks for Java segítségével](/tasks/java/calendars/create/)
 - [Naptárkivétel lekérése az Aspose.Tasks segítségével – asp tasks java tutorial](/tasks/java/calendar-exceptions/retrieve/)
 - [Hogyan állítsunk be naptárt és definiáljunk hétköznapokat MS Projectben az Aspose.Tasks segítségével](/tasks/java/calendars/define-weekdays/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

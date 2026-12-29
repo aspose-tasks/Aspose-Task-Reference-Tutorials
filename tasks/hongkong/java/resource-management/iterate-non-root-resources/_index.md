@@ -45,10 +45,6 @@ url: /zh-hant/java/resource-management/iterate-non-root-resources/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks for Java 迭代資源
 
 ## 介紹
@@ -153,11 +149,3 @@ A: 有。產品內含完整的 API 文件、程式碼範例，以及專屬支援
 - [如何建立資源 – 使用 Aspose.Tasks for Java 進行資源管理](/tasks/java/resource-management/)
 - [使用 Aspose.Tasks for Java 為專案新增資源](/tasks/java/resource-management/create-resources/)
 - [使用 Aspose.Tasks for Java 管理 MS Project 資源成本](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

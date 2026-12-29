@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/project-management-integration/primavera-data-reading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membaca Data MS Project Primavera dengan Aspose.Tasks
 
 ## Perkenalan
@@ -73,9 +69,3 @@ J: Tentu saja! Aspose.Tasks memungkinkan Anda tidak hanya membaca tetapi juga me
  J: Ya, Anda dapat memanfaatkan uji coba gratis Aspose.Tasks dari[Di Sini](https://releases.aspose.com/)untuk menjelajahi fitur dan kemampuannya sebelum melakukan pembelian.
 ### T: Di mana saya bisa mendapatkan dukungan untuk Aspose.Tasks?
  J: Untuk pertanyaan atau bantuan apa pun mengenai Aspose.Tasks, Anda dapat mengunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) dimana anda bisa mendapatkan bantuan dari komunitas atau staf pendukung Aspose.## Source Code Lengkap
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

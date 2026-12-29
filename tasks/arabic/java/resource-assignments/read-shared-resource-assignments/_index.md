@@ -34,10 +34,6 @@ url: /ar/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة تعيينات الموارد المشتركة في Aspose.Tasks
 
 ## المقدمة
@@ -133,14 +129,8 @@ Double units = resource.get(Rsc.PEAK_UNITS);
 **تم الاختبار مع:** Aspose.Tasks for Java 24.12  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية تعديل التعيينات – قراءة الموارد المشتركة باستخدام Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [إنشاء تعيينات الموارد في Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [كيفية إضافة ملاحظات إلى تعيينات الموارد في Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

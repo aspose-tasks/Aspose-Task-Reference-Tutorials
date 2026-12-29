@@ -68,10 +68,6 @@ url: /el/java/task-baselines/task-baseline-duration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε τη διάρκεια της βάσης για την παρακολούθηση της προόδου του έργου
 
 ## Εισαγωγή
@@ -205,11 +201,3 @@ for (TimephasedData data : baseline.getTimephasedData()) {
 - [Δημιουργία λίστας εργασιών Java – Βάση MS Project χρησιμοποιώντας Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
 - [Δημιουργία έργου MPP Java – Αλλαγή προόδου εργασίας με Aspose.Tasks](/tasks/java/task-properties/change-progress/)
 - [Βάση διαχείρισης έργου – Προγραμματισμός εργασιών με Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

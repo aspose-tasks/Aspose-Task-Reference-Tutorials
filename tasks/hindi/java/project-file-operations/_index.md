@@ -41,10 +41,6 @@ url: /hi/java/project-file-operations/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project शेड्यूल अपडेट करें – प्रोजेक्ट फ़ाइल ऑपरेशन्स
 
 ## परिचय
@@ -194,15 +190,8 @@ Aspose.Tasks का उपयोग करके Java में MPP प्रो
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [How to Export MPP to Excel with Aspose.Tasks for Java](/tasks/java/project-file-operations/save-data-to-excel/)
 - [How to Export PDF in Aspose.Tasks – Save As PDF](/tasks/java/project-file-operations/save-as-pdf/)
 - [Set Project Start Date in MS Project using Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

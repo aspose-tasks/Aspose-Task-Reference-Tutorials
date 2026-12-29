@@ -65,10 +65,6 @@ url: /nl/java/resource-management/render-resource-usage-sheet-view/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MPP naar PDF converteren en Resource Usage‑weergave renderen – Aspose.Tasks
 
 ## Snelle antwoorden
@@ -180,9 +176,3 @@ A: Ondersteuning is beschikbaar via het [Aspose.Tasks‑forum](https://forum.asp
 - [Resource Usage en Sheet‑weergave renderen in Aspose.Tasks](/tasks/java/resource-management/render-resource-usage-sheet-view/)
 - [Hoe PDF exporteren in Aspose.Tasks – Opslaan als PDF](/tasks/java/project-file-operations/save-as-pdf/)
 - [Hoe MPP‑bestanden maken met Aspose.Tasks voor Java](/tasks/java/project-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

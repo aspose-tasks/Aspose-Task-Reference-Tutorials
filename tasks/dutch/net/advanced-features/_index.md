@@ -18,9 +18,7 @@ Translate labels maybe keep English? Should translate "Last Updated", "Tested Wi
 
 Now ensure all markdown formatting preserved.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Instelling Berekeningsmodus – Aspose.Tasks Geavanceerde Functies
 
@@ -141,13 +139,6 @@ Ontdek de kracht van Aspose.Tasks voor .NET bij het efficiënt beheren van terug
 Leer hoe u berekeningsmodi effectief beheert in Aspose.Tasks voor .NET om projectplanning en taakafhankelijkheden te stroomlijnen.
 ### [Calculation Type in Aspose.Tasks](./calculation-type/)
 Leer hoe u waardeberekeningen aanpast in .NET‑projecten met Calculation Type in de Aspose.Tasks‑bibliotheek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Veelgestelde Vragen
 

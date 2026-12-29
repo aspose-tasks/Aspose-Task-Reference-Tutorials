@@ -7,10 +7,6 @@ weight: 14
 url: /hi/net/view-wbs-code-configuration/wbs-code-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks .NET में चरण-दर-चरण WBS कोड कॉन्फ़िगरेशन
 
 ## परिचय
@@ -97,9 +93,3 @@ project.Save(DataDir + @"AddWBSCodes_out.xml", SaveFileFormat.Xml);
  हाँ, व्यापक दस्तावेज़ उपलब्ध है[यहाँ](https://reference.aspose.com/tasks/net/).
 ### मैं Aspose.Tasks कहाँ से खरीद सकता हूँ?
  Aspose.कार्य खरीदें[यहाँ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

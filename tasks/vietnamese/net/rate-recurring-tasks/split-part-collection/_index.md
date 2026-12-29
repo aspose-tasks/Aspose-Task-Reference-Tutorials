@@ -7,10 +7,6 @@ weight: 19
 url: /vi/net/rate-recurring-tasks/split-part-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thu thập dự án MS của các bộ phận phân chia trong Aspose.Tasks
 
 ## Giới thiệu
@@ -72,9 +68,3 @@ Trả lời: Aspose.Tasks hỗ trợ nhiều phiên bản khác nhau của tệp
  Đáp: Giấy phép tạm thời có thể được lấy từ[đây](https://purchase.aspose.com/temporary-license/) để sử dụng trong thời gian ngắn.
 ### Câu hỏi: Tôi có thể tìm kiếm trợ giúp hoặc hỗ trợ về Aspose.Tasks ở đâu?
  Trả lời: Bạn có thể truy cập diễn đàn Aspose.Tasks[đây](https://forum.aspose.com/c/tasks/15)để tìm kiếm sự hỗ trợ từ cộng đồng hoặc nhóm hỗ trợ Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

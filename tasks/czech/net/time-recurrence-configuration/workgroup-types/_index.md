@@ -7,10 +7,6 @@ weight: 12
 url: /cs/net/time-recurrence-configuration/workgroup-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Snadná manipulace s pracovní skupinou pomocí Aspose.Tasks pro .NET
 
 ## Úvod
@@ -52,9 +48,3 @@ Ano, v různých fázích projektu můžete pro zdroj nastavit různé typy prac
  Ano, máte přístup k bezplatné zkušební verzi z[tady](https://releases.aspose.com/).
 ### Jak mohu získat dočasnou licenci pro Aspose.Tasks?
  Můžete získat dočasnou licenci[tady](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

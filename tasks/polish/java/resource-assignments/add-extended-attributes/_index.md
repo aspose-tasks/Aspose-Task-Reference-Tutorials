@@ -61,10 +61,6 @@ url: /pl/java/resource-assignments/add-extended-attributes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie manipulacji MS Project przy użyciu Aspose.Tasks dla Javy
 
 ## Wprowadzenie
@@ -171,15 +167,8 @@ O: Tak, tymczasowe licencje są dostępne na krótkoterminowe użycie. Możesz j
 **Testowano z:** Aspose.Tasks dla Javy 24.12 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak dodać notatki do przydziałów zasobów w Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Jak odczytać i zapisać skalę stawek dla przydziałów zasobów w Aspose.Tasks](/tasks/java/resource-assignments/read-write-rate-scale/)
 - [Jak dodać zasób do projektu i obsłużyć właściwości opóźnienia poziomowania w Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

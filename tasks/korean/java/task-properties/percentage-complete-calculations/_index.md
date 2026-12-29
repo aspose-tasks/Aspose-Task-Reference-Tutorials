@@ -11,9 +11,7 @@ weight: 25
 
  all shortcodes unchanged.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # 프로젝트 관리 Java: Aspose.Tasks를 사용한 작업 완료 비율 계산
 
@@ -132,10 +130,3 @@ A: 예, .mpp 형식으로 저장된 경우 Project Online에서 내보낸 파일
 **마지막 업데이트:** 2026-02-23  
 **테스트 환경:** Aspose.Tasks for Java 24.11 (latest)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

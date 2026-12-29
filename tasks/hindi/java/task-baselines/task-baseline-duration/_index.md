@@ -67,10 +67,6 @@ url: /hi/java/task-baselines/task-baseline-duration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोजेक्ट प्रगति को ट्रैक करने के लिए बेसलाइन अवधि कैसे सेट करें
 
 ## परिचय
@@ -204,11 +200,3 @@ A: Aspose.Tasks सिंगल‑प्रोजेक्ट .mpp फ़ाइ�
 - [टास्क लिस्ट जावा बनाएं – Aspose.Tasks का उपयोग करके MS Project बेसलाइन](/tasks/java/task-baselines/create-task-baseline/)
 - [MPP प्रोजेक्ट जावा बनाएं – Aspose.Tasks के साथ टास्क प्रोग्रेस बदलें](/tasks/java/task-properties/change-progress/)
 - [प्रोजेक्ट मैनेजमेंट बेसलाइन – Aspose.Tasks के साथ टास्क शेड्यूलिंग](/tasks/java/task-baselines/baseline-task-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

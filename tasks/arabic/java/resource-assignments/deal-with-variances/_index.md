@@ -57,10 +57,6 @@ url: /ar/java/resource-assignments/deal-with-variances/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعامل مع تباينات المشروع باستخدام Aspose.Tasks للـ Java
 
 ## مقدمة
@@ -167,15 +163,8 @@ System.out.println(ra.get(Asn.FINISH_VARIANCE));
 **تم الاختبار مع:** Aspose.Tasks 24.12 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [مراقبة تكلفة المشروع باستخدام Aspose.Tasks - الوقت الإضافي والعمل](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [إدارة تكاليف موارد MS Project باستخدام Aspose.Tasks للـ Java](/tasks/java/resource-management/resource-cost/)
 - [تعيين تاريخ بدء المشروع في MS Project باستخدام Aspose.Tasks للـ Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

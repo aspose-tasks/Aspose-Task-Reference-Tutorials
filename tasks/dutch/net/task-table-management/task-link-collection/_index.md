@@ -7,10 +7,6 @@ weight: 19
 url: /nl/net/task-table-management/task-link-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Taakkoppelingen verwerken in Aspose.Tasks
 
 ## Invoering
@@ -91,9 +87,3 @@ Momenteel ondersteunt Aspose.Tasks standaard taakkoppelingstypen, en aangepaste 
 Aspose.Tasks kan grote projectbestanden efficiënt verwerken met minimale impact op de prestaties.
 ### Is er een communityforum voor Aspose.Tasks-ondersteuning?
  Ja, je kunt ondersteuning vinden en in contact komen met de gemeenschap op de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /th/net/calendar-scheduling/copy-options/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอกข้อมูลโครงการด้วยตัวเลือกการคัดลอกใน Aspose.Tasks
 
 ## บทนำ
@@ -211,14 +207,8 @@ copyToOptions.CopyViewData = false;
 project.CopyTo(mppProject, copyToOptions);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [เชี่ยวชาญข้อมูลโครงการด้วย Aspose.Tasks](/tasks/net/project-management-integration/project-data/)
 - [เชี่ยวชาญตัวเลือกการบันทึก MS Project สำหรับ Aspose.Tasks](/tasks/net/saving-options/general-save-options/)
 - [ปฏิทินและการกำหนดเวลาใน Aspose.Tasks](/tasks/net/calendar-scheduling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

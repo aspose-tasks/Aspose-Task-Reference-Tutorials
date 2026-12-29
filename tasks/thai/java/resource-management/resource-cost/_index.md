@@ -54,10 +54,6 @@ url: /th/java/resource-management/resource-cost/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจัดการต้นทุนใน MS Project ด้วย Aspose.Tasks for Java
 
 ## บทนำ
@@ -163,9 +159,3 @@ A: คุณสามารถดาวน์โหลดใบอนุญา�
 - [วิธีคำนวณความแปรผันของต้นทุนและจัดการต้นทุนการมอบหมายด้วย Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [การจัดการงบประมาณ งาน และต้นทุนสำหรับงานใน Aspose.Tasks](/tasks/java/task-properties/task-budget-work-cost/)
 - [เพิ่มทรัพยากรลงในโครงการด้วย Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

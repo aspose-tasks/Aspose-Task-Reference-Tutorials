@@ -40,10 +40,6 @@ url: /id/java/resource-assignments/hyperlink-properties/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Properti Hyperlink untuk Penugasan di Aspose.Tasks
 
 ## Pendahuluan
@@ -140,13 +136,6 @@ Dengan mengikuti langkah-langkah ini Anda kini mengetahui **cara mengatur hyperl
 - [Buat Penugasan Sumber Daya di Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Cara Menambahkan Catatan ke Penugasan Sumber Daya di Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Kelola Anggaran Penugasan Java menggunakan Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.tasks.Asn;

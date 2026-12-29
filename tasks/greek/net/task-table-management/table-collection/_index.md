@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/task-table-management/table-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγός Mastering Table Collections στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -101,9 +97,3 @@ foreach (var table in list)
 Α: Ναι, μπορείτε να χρησιμοποιήσετε το project.Undo() για να επαναφέρετε τις αλλαγές που έγιναν κατά τη διάρκεια της συνεδρίας.
 ### Ε: Υπάρχουν ζητήματα απόδοσης όταν εργάζεστε με μεγάλα έργα;
 Α: Για βέλτιστη απόδοση, εξετάστε τις λειτουργίες παρτίδας και αποφύγετε τις περιττές επαναλήψεις.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

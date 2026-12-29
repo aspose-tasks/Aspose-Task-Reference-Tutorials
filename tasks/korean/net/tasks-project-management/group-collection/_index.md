@@ -7,10 +7,6 @@ weight: 26
 url: /ko/net/tasks-project-management/group-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 프로젝트 컬렉션 관리
 
 ## 소개
@@ -114,9 +110,3 @@ foreach (var group in groupsToDelete)
  .NET용 Aspose.Tasks에 대한 지원은 다음을 통해 얻을 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15).
 ### .NET용 Aspose.Tasks에 사용할 수 있는 평가판이 있습니까?
  예, 다음에서 .NET용 Aspose.Tasks의 무료 평가판을 다운로드할 수 있습니다.[웹사이트](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-features/and-operator-all-conditions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 AND 運算子於所有條件（Aspose.Tasks）
 
 ## 介紹
@@ -138,13 +134,6 @@ A: 有，您可前往 Aspose.Tasks 社群論壇 [此處](https://forum.aspose.co
 ## 結論
 
 總結來說，於 Aspose.Tasks for .NET 中使用 **所有條件的 AND 運算子**，可讓您同時依多項條件高效篩選專案工作。依照本教學提供的步驟操作，您即可將此功能順利整合至專案管理流程中，提升生產力與組織效率。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,10 +7,6 @@ weight: 19
 url: /net/task-table-management/task-link-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handling Task Links in Aspose.Tasks
 
 ## Introduction
@@ -91,10 +87,3 @@ You can apply constraints using the `ConstraintType` property of the `Task` clas
 Aspose.Tasks can handle large project files efficiently with minimal performance impact.
 ### Is there a community forum for Aspose.Tasks support?
 Yes, you can find support and engage with the community on the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

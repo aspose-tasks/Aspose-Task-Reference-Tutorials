@@ -7,10 +7,6 @@ weight: 14
 url: /hi/net/task-table-management/table-text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में टेबल टेक्स्ट स्टाइल गाइड को कस्टमाइज़ करना
 
 ## परिचय
@@ -83,9 +79,3 @@ catch (NotSupportedException ex)
 हाँ, Aspose.Tasks विभिन्न परियोजना प्रबंधन आवश्यकताओं को पूरा करने के लिए विभिन्न विज़ुअलाइज़ेशन सुविधाएँ प्रदान करता है।
 ### क्या मैं विशिष्ट कार्य प्रकारों के लिए शैलियों को अनुकूलित कर सकता हूँ?
 बिल्कुल, आप फ़ील्ड और फ़ॉन्ट सेटिंग्स को तदनुसार समायोजित करके अनुकूलन को विभिन्न कार्य प्रकारों तक बढ़ा सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

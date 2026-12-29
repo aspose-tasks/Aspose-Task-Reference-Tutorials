@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Máy chủ Lưu tùy chọn dự án MS cho Aspose.Tasks
 
 ## Giới thiệu
@@ -77,9 +73,3 @@ Trả lời: Có, Aspose.Tasks được thiết kế an toàn theo luồng, cho 
 Trả lời: Có, bạn có thể điều chỉnh các tùy chọn lưu như tên dự án, thời gian chờ và khoảng thời gian bỏ phiếu cho phù hợp với yêu cầu của bạn.
 ### Câu hỏi: Tôi có thể tìm hỗ trợ cho Aspose.Tasks ở đâu?
  Đáp: Bạn có thể tìm thấy sự hỗ trợ và trợ giúp trên[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

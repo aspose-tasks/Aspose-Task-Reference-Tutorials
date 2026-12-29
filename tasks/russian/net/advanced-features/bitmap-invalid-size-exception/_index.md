@@ -10,10 +10,6 @@ url: /ru/net/advanced-features/bitmap-invalid-size-exception/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать изображение – обработка исключения неверного размера битмапа в Aspose.Tasks
 
 В этом руководстве вы узнаете **как экспортировать изображение** из файла Microsoft Project с помощью Aspose.Tasks для .NET и, что более важно, как отлавливать `BitmapInvalidSizeException`, которое может возникнуть в процессе. Экспорт проекта в виде изображения часто требуется для панелей отчетности, документации или просто для обмена визуальным снимком расписания. К концу этого руководства вы сможете **надёжно сохранять проект как изображение** и даже **экспортировать проект в формат PNG** без неожиданных сбоев.
@@ -126,13 +122,6 @@ catch (BitmapInvalidSizeException ex)
 
 ## Заключение
 Следуя приведённым выше шагам, вы теперь знаете **как экспортировать изображение** из файла проекта, как **сохранить проект как изображение**, а также как корректно обрабатывать `BitmapInvalidSizeException`. Эти приёмы делают ваши конвейеры отчётности более надёжными и гарантируют, что визуальный экспорт будет работать стабильно при разных размерах проектов и масштабах времени.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

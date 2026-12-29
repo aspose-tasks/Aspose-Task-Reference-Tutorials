@@ -47,10 +47,6 @@ url: /th/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดประเภทข้อจำกัด C# ด้วย Aspose.Tasks
 
 เมื่อคุณต้องการ **set constraint type C#** ในกำหนดการของโครงการ, Aspose.Tasks สำหรับ .NET จะมอบวิธีการที่สะอาดและเป็นโปรแกรมเมติกเพื่อควบคุมวันที่ของงาน ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนที่ชัดเจน—การโหลดโครงการ, การใช้ข้อจำกัด, และการบันทึกผลลัพธ์—เพื่อให้คุณจัดการกำหนดการทั้งแบบง่ายและซับซ้อนได้อย่างมั่นใจ.
@@ -145,8 +141,6 @@ A: คุณสามารถรับการสนับสนุนโด�
 **ทดสอบด้วย:** Aspose.Tasks 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -159,8 +153,3 @@ using Aspose.Tasks.Visualization;
 - [ปฏิทินและการกำหนดเวลา Aspose.Tasks](/tasks/net/calendar-scheduling/)
 - [กำหนดประเภทวันที่เริ่มต้นของงานใน Aspose.Tasks](/tasks/net/task-table-management/task-start-date-types/)
 - [ดึงข้อมูลไฟล์ MS Project ใน Aspose.Tasks](/tasks/net/project-management-integration/project-file-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

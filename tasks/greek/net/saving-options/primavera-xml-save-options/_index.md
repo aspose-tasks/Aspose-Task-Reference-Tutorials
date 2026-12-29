@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/saving-options/primavera-xml-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθηκεύστε το MS Project στο Primavera XML για Aspose.Tasks
 
 ## Εισαγωγή
@@ -62,9 +58,3 @@ project.Save(DataDir + "UsingPrimaveraXMLSaveOptions_out.xml", options);
  Α: Διάφορες επιλογές αδειοδότησης, συμπεριλαμβανομένων των προσωρινών αδειών, είναι διαθέσιμες για το Aspose.Tasks για .NET. Εξερευνήστε τις λεπτομέρειες αδειοδότησης[εδώ](https://purchase.aspose.com/buy).
 ### Ε: Μπορώ να προσαρμόσω τις επιλογές αποθήκευσης για τη μορφή Primavera XML;
 Α: Ναι, το Aspose.Tasks για .NET παρέχει ευελιξία στη διαμόρφωση των επιλογών αποθήκευσης, επιτρέποντας την προσαρμογή σύμφωνα με συγκεκριμένες απαιτήσεις του έργου.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /ja/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasksでプロジェクト管理タスクの依存関係を作成する
 
 ## はじめに
@@ -171,9 +167,3 @@ A: [purchase page](https://purchase.aspose.com/buy) にアクセスし、ライ�
 - [タスク作成 Aspose Java – タスクプロパティ](/tasks/java/task-properties/)
 - [プロジェクト管理ベースライン – Aspose.Tasks を使用したタスクスケジューリング](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [リソース作成方法 – Aspose.Tasks for Java を使用したリソース管理](/tasks/java/resource-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

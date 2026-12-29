@@ -10,10 +10,6 @@ url: /hu/java/project-file-operations/render-data-format-24bppRgb/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képminőség növelése – Projektkép mentése (24bppRgb) az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -117,10 +113,3 @@ A: Támogatást az Aspose.Tasks-hez a [Aspose.Tasks fórumon](https://forum.aspo
 **Utolsó frissítés:** 2026-03-21  
 **Tesztelve:** Aspose.Tasks for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

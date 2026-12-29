@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/project-management-integration/presentation-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Project Sunumunu Formatlama
 
 ## giriiş
@@ -96,9 +92,3 @@ C: Kesinlikle, Aspose.Tasks, MS Project'in en son sürümleriyle uyumluluğu sa�
 
 ### S5: Test amacıyla geçici bir lisansa ihtiyacım var mı?
  C: Test veya değerlendirme amacıyla geçici bir lisansa ihtiyacınız varsa, buradan bir lisans alabilirsiniz.[geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Aspose'un web sitesinde.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

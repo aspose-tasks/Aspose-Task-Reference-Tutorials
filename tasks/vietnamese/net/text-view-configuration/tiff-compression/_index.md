@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/text-view-configuration/tiff-compression/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn nén Tiff trong Aspose.Tasks
 
 ## Giới thiệu
@@ -62,9 +58,3 @@ Aspose.Tasks chủ yếu tập trung vào tích hợp .NET. Tuy nhiên, bạn c�
  Đối với bất kỳ câu hỏi hoặc thảo luận nào, hãy truy cập[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 ### Làm cách nào tôi có thể nhận được giấy phép tạm thời cho Aspose.Tasks?
  Để có được giấy phép tạm thời, hãy truy cập[trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

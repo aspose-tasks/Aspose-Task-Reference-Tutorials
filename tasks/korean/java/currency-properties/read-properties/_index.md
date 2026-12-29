@@ -72,10 +72,6 @@ url: /ko/java/currency-properties/read-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 Java에서 통화 기호 가져오기
 
 ## 소개
@@ -198,10 +194,3 @@ A: Aspose.Tasks는 인‑프로세스 방식으로 동작하며 일반적인 .mp
 - [currency code java – Aspose.Tasks 프로젝트에서 설정하는 방법](/tasks/java/currency-properties/set-properties/)
 - [java project properties – Aspose.Tasks for Java를 사용하여 MPP에서 통화 기호 추출](/tasks/java/currency/currency-symbols/)
 - [Aspose.Tasks로 Java에서 통화 코드 관리](/tasks/java/currency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

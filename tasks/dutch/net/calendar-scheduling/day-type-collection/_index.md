@@ -7,10 +7,6 @@ weight: 28
 url: /nl/net/calendar-scheduling/day-type-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verzameling van dagtypes beheren in Aspose.Tasks
 
 ## Invoering
@@ -147,9 +143,3 @@ A2: Ja, Aspose.Tasks voor .NET ondersteunt zowel .NET Core als .NET Framework.
 ### V5: Kan ik een tijdelijke licentie kopen voor Aspose.Tasks voor .NET?
 
  A5: Ja, tijdelijke licenties zijn te koop bij de[Aspose-website](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

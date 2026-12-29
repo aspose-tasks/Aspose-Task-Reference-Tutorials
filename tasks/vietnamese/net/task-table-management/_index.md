@@ -7,10 +7,6 @@ weight: 29
 url: /vi/net/task-table-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Quản lý tác vụ và định dạng bảng
 
 ## Giới thiệu
@@ -97,9 +93,3 @@ Khám phá Aspose.Tasks for .NET để dễ dàng định cấu hình các loạ
 Khám phá Aspose.Tasks dành cho .NET để dễ dàng quản lý và trực quan hóa dữ liệu dự án. Đi sâu vào các trường xem sử dụng nhiệm vụ để hiểu rõ hơn về dự án.
 ### [Bộ sưu tập các trường xem sử dụng tác vụ trong Aspose.Tasks](./task-usage-view-fields/)
 Khám phá Aspose.Tasks cho .NET và tìm hiểu cách định cấu hình chế độ xem sử dụng tác vụ. Tùy chỉnh cài đặt thang thời gian và nâng cao hình ảnh quản lý dự án của bạn.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

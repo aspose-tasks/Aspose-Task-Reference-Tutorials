@@ -17,10 +17,6 @@ Be careful to preserve markdown formatting.
 
 Let's craft translation.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xóa Các Đối Tượng OLE trong Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -188,13 +184,6 @@ else
 ## Kết luận
 
 Chúng ta đã bao quát mọi thứ cần thiết để **xóa các đối tượng OLE** và quản lý nội dung OLE trong Aspose.Tasks cho .NET. Bằng cách làm theo các ví dụ từng bước, bạn có thể kiểm tra, xóa và điều chỉnh vị trí hiển thị của các đối tượng OLE, giúp các tệp dự án của bạn gọn nhẹ và tập trung hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -21,9 +21,7 @@ Make sure to keep code block placeholders unchanged.
 
 Also keep markdown links unchanged.
 
-Let's produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's produce final content.
 
 # Inställningar för Microsoft Project-databas i Aspose.Tasks
 
@@ -141,10 +139,3 @@ A: Öka `ConnectTimeout`‑värdet i anslutningssträngen och överväg att ladd
 **Senast uppdaterad:** 2026-03-14  
 **Testad med:** Aspose.Tasks 24.12 för .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

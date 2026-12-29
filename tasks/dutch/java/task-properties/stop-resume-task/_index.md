@@ -9,10 +9,6 @@ url: /nl/java/task-properties/stop-resume-task/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een taak te hervatten en te stoppen in Aspose.Tasks
 
 ## Introductie
@@ -134,10 +130,3 @@ In deze gids hebben we **hoe een taak te hervatten** en **hoe een taak te stoppe
 **Laatst bijgewerkt:** 2026-02-26  
 **Getest met:** Aspose.Tasks for Java 24.11  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

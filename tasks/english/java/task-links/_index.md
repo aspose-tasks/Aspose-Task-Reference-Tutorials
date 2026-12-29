@@ -37,10 +37,6 @@ schemas:
       as arrows.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Link Tasks with Aspose.Tasks for Java
 
 ## Introduction
@@ -120,15 +116,8 @@ A: Yes, you can export the project to PDF or HTML where links are rendered as ar
 **Tested With:** Aspose.Tasks for Java 24.10  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Create Task Link in Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [How to Set Link Types in Aspose.Tasks for Java](/tasks/java/task-links/define-link-type/)
 - [Create Cross-Project Task Link in Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

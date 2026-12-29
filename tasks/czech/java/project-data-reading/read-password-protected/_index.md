@@ -9,10 +9,6 @@ url: /cs/java/project-data-reading/read-password-protected/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst soubory MPP v Javě s Aspose.Tasks
 
 ## Úvod
@@ -103,10 +99,3 @@ A: Pro některé funkce nebo během evaluačního období můžete potřebovat d
 **Poslední aktualizace:** 2026-02-18  
 **Testováno s:** Aspose.Tasks pro Javu 24.12  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

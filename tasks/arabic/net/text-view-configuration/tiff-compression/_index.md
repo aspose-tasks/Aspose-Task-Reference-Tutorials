@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/text-view-configuration/tiff-compression/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل ضغط Tiff في Aspose.Tasks
 
 ## مقدمة
@@ -62,9 +58,3 @@ project.Save(DataDir + "RenderMultipageTIFF_comp_rle_out.tif", options);
  لأية استفسارات أو مناقشات، قم بزيارة[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15).
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Tasks؟
  للحصول على ترخيص مؤقت، قم بزيارة[صفحة الترخيص المؤقتة](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

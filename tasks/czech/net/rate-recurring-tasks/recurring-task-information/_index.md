@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/rate-recurring-tasks/recurring-task-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování informací o opakované úloze v Aspose.Tasks
 
 ## Úvod
@@ -68,9 +64,3 @@ Odpověď: Ano, Aspose.Tasks podporuje různé formáty projektových souborů, 
  Odpověď: Můžete najít dokumentaci[tady](https://reference.aspose.com/tasks/net/).
 ### Otázka: Jak mohu získat technickou podporu pro Aspose.Tasks pro .NET?
  Odpověď: Technickou podporu můžete získat na fóru Aspose.Tasks[tady](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

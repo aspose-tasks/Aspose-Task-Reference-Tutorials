@@ -7,10 +7,6 @@ weight: 11
 url: /zh/net/rate-recurring-tasks/rate-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 掌握 MS 项目费率
 
 ## 介绍
@@ -116,9 +112,3 @@ foreach (var rt in list)
 答：是的，您可以免费试用 Aspose.Tasks for .NET 来评估其功能以及与您的要求的兼容性。
 ### 问：如何购买 Aspose.Tasks for .NET 的许可证？
 答：您可以从 Aspose.Tasks for .NET 购买许可证[网站](https://purchase.aspose.com/temporary-license/)，它提供了灵活的许可选项来满足您的需求。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

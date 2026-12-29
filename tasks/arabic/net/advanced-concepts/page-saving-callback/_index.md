@@ -19,9 +19,7 @@ Make sure to keep all shortcodes unchanged.
 
 Now produce final content with Arabic translations, preserving markdown.
 
-Let's construct final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's construct final answer.
 
 # تنفيذ رد نداء حفظ الصفحة في Aspose.Tasks
 
@@ -154,10 +152,3 @@ private sealed class CustomPageSavingCallback : IPageSavingCallback
 **آخر تحديث:** 2026-03-16  
 **تم الاختبار مع:** Aspose.Tasks 24.12 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

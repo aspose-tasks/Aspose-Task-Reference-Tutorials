@@ -39,10 +39,6 @@ url: /pl/java/task-links/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak łączyć zadania z Aspose.Tasks for Java
 
 ## Wprowadzenie
@@ -122,15 +118,8 @@ Uzyskaj praktyczne wskazówki dotyczące obsługi relacji poprzednik‑następca
 **Testowano przy użyciu:** Aspose.Tasks for Java 24.10  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Utwórz link zadania w Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Jak ustawić typy linków w Aspose.Tasks for Java](/tasks/java/task-links/define-link-type/)
 - [Utwórz link zadania międzyprojektowego w Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -13,10 +13,6 @@ url: /pl/net/advanced-features/working-with-baseline-collection/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń wszystkie linie bazowe przy użyciu kolekcji Baseline w Aspose.Tasks
 
 ## Wprowadzenie
@@ -144,10 +140,3 @@ W tym przewodniku pokazaliśmy, jak **delete all baselines** z zasobu przy użyc
 **Ostatnia aktualizacja:** 2026-04-06  
 **Testowano z:** Aspose.Tasks 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

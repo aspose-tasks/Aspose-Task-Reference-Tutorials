@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/project-management-integration/project-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ dữ liệu dự án với Aspose.Tasks
 
 ## Giới thiệu
@@ -98,9 +94,3 @@ Trả lời: Hoàn toàn có thể, Aspose.Tasks tích hợp liền mạch với
 Trả lời: Có, Aspose.Tasks bao gồm các thuật toán lập lịch nâng cao để giúp bạn tối ưu hóa tiến trình dự án và việc sử dụng tài nguyên.
 ### Câu hỏi: Có diễn đàn cộng đồng nào dành cho người dùng Aspose.Tasks không?
  Trả lời: Có, bạn có thể tìm thấy các tài nguyên hữu ích và tương tác với những người dùng Aspose.Tasks khác trên[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

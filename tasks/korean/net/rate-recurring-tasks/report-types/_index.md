@@ -7,10 +7,6 @@ weight: 16
 url: /ko/net/rate-recurring-tasks/report-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용한 마스터 MS 프로젝트 보고
 
 ## 소개
@@ -61,9 +57,3 @@ A: 예, 상업용 프로젝트에서 Aspose.Tasks for .NET을 사용할 수 있�
  A: 커뮤니티로부터 지원을 받을 수 있습니다.[여기](https://forum.aspose.com/c/tasks/15).
 ### Q5: .NET용 Aspose.Tasks를 어떻게 다운로드하나요?
  A: .NET용 Aspose.Tasks를 다운로드할 수 있습니다.[여기](https://releases.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

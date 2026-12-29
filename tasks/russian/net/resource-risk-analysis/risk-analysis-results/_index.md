@@ -7,10 +7,6 @@ weight: 18
 url: /ru/net/resource-risk-analysis/risk-analysis-results/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Эффективный анализ рисков с помощью Aspose.Tasks
 
 ## Введение
@@ -95,9 +91,3 @@ using (var stream = new FileStream(OutDir + "AnalysisResult_out1.pdf", FileMode.
 О: Конечно, Aspose.Tasks позволяет широко настраивать параметры анализа рисков в соответствии с различными сценариями проекта.
 ### Вопрос: Доступна ли техническая поддержка для пользователей Aspose.Tasks?
  О: Да, пользователи могут получить доступ к комплексной технической поддержке через[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

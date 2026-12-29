@@ -47,10 +47,6 @@ url: /ar/java/resource-management/iterate-non-root-resources/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تكرار الموارد باستخدام Aspose.Tasks for Java
 
 ## المقدمة
@@ -153,11 +149,3 @@ for (Resource res : prj.getResources()) {
 - [كيفية إنشاء موارد – إدارة الموارد مع Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [إضافة مورد إلى المشروع باستخدام Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [إدارة تكاليف موارد MS Project مع Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

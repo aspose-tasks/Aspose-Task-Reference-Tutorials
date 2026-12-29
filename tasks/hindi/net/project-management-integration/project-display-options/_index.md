@@ -7,10 +7,6 @@ weight: 17
 url: /hi/net/project-management-integration/project-display-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में MS प्रोजेक्ट डिस्प्ले विकल्प कॉन्फ़िगर करना
 
 ## परिचय
@@ -91,9 +87,3 @@ project.Save(DataDir + "ModifiedProjectFile.mpp", SaveFileFormat.Mpp);
 उ: हाँ, आप Aspose.Tasks API का उपयोग करके प्रदर्शन विकल्पों को उनके डिफ़ॉल्ट मानों पर रीसेट कर सकते हैं।
 ### प्रश्न: क्या प्रदर्शन विकल्पों को प्रोग्रामेटिक रूप से अनुकूलित करने की कोई सीमाएँ हैं?
 उ: जबकि Aspose.Tasks व्यापक अनुकूलन क्षमताएं प्रदान करता है, एमएस प्रोजेक्ट फ़ाइल प्रारूप में सीमाओं के कारण कुछ प्रदर्शन विकल्प प्रोग्रामेटिक रूप से पहुंच योग्य नहीं हो सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

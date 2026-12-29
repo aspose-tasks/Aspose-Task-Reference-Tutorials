@@ -13,10 +13,6 @@ url: /zh-hant/java/project-management/critical-path/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 關鍵路徑 MS Project – Aspose.Tasks Java 教程
 
 ## 介紹
@@ -129,10 +125,3 @@ A: 完全可以。設定 `Tsk.IS_CRITICAL` 標誌或透過 API 修改工作格�
 **最後更新：** 2026-04-01  
 **測試環境：** Aspose.Tasks for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

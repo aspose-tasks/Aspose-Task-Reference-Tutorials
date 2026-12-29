@@ -10,10 +10,6 @@ url: /ru/java/project-file-operations/retrieve-calendar-info/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Aspose.Tasks для получения информации о календаре MS Project
 
 ## Введение
@@ -158,10 +154,3 @@ System.out.println("Process completed Successfully");
 **Last Updated:** 2026-03-27  
 **Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

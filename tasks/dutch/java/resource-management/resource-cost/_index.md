@@ -55,10 +55,6 @@ url: /nl/java/resource-management/resource-cost/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe kosten beheren in MS Project met Aspose.Tasks voor Java
 
 ## Introductie
@@ -168,9 +164,3 @@ Aspose.Tasks ondersteunt **30+ bestandsformaten** (inclusief `.mpp`, `.xml` en `
 - [Hoe kostenvariatie te berekenen en toewijzingskosten te beheren met Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Budget-, werk- en kostenbeheer voor taken in Aspose.Tasks](/tasks/java/task-properties/task-budget-work-cost/)
 - [Resource toevoegen aan project met Aspose.Tasks voor Java](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

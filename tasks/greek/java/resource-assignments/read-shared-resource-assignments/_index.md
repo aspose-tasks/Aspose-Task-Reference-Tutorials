@@ -35,10 +35,6 @@ url: /el/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαβάστε τις Κοινές Αναθέσεις Πόρων στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -134,15 +130,8 @@ A: Ναι, μπορείτε να λάβετε βοήθεια από το φόρ�
 **Δοκιμή με:** Aspose.Tasks for Java 24.12  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικές Εκπαιδεύσεις
 
 - [Πώς να τροποποιήσετε τις αναθέσεις – Διαβάστε κοινά πόρους με Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Δημιουργία Αναθέσεων Πόρων στο Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Πώς να προσθέσετε σημειώσεις σε αναθέσεις πόρων στο Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

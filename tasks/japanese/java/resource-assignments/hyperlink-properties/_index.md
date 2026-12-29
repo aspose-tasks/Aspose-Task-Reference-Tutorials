@@ -38,10 +38,6 @@ url: /ja/java/resource-assignments/hyperlink-properties/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks の割り当てにハイパーリンク プロパティを設定する方法
 
 ## はじめに
@@ -138,13 +134,6 @@ A: プロジェクト ファイル内に URL を集中させることで、検�
 - [Aspose.Tasks でリソース割り当てを作成する](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks でリソース割り当てにノートを追加する方法](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Aspose.Tasks を使用したリソース割り当て予算の管理（Java）](/tasks/java/resource-assignments/assignment-budget/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.tasks.Asn;

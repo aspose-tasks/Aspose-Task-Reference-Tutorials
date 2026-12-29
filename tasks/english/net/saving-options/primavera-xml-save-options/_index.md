@@ -7,10 +7,6 @@ weight: 15
 url: /net/saving-options/primavera-xml-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save MS Project in Primavera XML for Aspose.Tasks
 
 ## Introduction
@@ -62,9 +58,3 @@ A: You can seek technical assistance and engage with the community at the Aspose
 A: Various licensing options, including temporary licenses, are available for Aspose.Tasks for .NET. Explore licensing details [here](https://purchase.aspose.com/buy).
 ### Q: Can I customize the saving options for Primavera XML format?
 A: Yes, Aspose.Tasks for .NET provides flexibility in configuring save options, allowing customization according to specific project requirements.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

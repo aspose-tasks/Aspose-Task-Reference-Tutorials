@@ -7,10 +7,6 @@ weight: 23
 url: /sv/net/project-management-integration/project-server-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera MS Project Server med Aspose.Tasks
 
 ## Introduktion
@@ -77,9 +73,3 @@ S: Absolut, Aspose.Tasks erbjuder omfattande stöd för projektschemaläggning, 
 S: Ja, Aspose.Tasks låter dig automatisera genereringen av anpassade rapporter baserade på projektdata, vilket underlättar effektiv projektövervakning och analys.
 ### F: Kan jag prova Aspose.Tasks innan jag köper det?
  S: Ja, du kan utforska funktionerna i Aspose.Tasks genom att få tillgång till en gratis provperiod från[hemsida](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

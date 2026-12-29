@@ -12,9 +12,7 @@ weight: 14
 
  them.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Hoe MPP-bestanden lezen in Java met Aspose.Tasks
 
@@ -108,10 +106,3 @@ A: Voor bepaalde functionaliteiten of tijdens de evaluatieperiode kan een tijdel
 **Laatst bijgewerkt:** 2026-02-18  
 **Getest met:** Aspose.Tasks for Java 24.12  
 **Auteur:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

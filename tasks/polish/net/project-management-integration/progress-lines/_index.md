@@ -7,10 +7,6 @@ weight: 15
 url: /pl/net/project-management-integration/progress-lines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa linii postępu projektu MS za pomocą Aspose.Tasks
 
 ## Wstęp
@@ -102,9 +98,3 @@ O: Oczywiście, Aspose.Tasks zaprojektowano tak, aby bezproblemowo integrował s
  Odp.: Tak, możesz znaleźć pomocne zasoby i poprosić o pomoc na forum Aspose.Tasks[Tutaj](https://forum.aspose.com/c/tasks/15).
 ### P: Czy Aspose.Tasks oferuje licencje tymczasowe do celów ewaluacyjnych?
  Odpowiedź: Tak, możesz uzyskać tymczasową licencję do oceny od[Tutaj](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

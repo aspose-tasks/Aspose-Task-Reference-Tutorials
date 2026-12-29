@@ -74,10 +74,6 @@ url: /ko/java/calendars/define-weekdays/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project에서 캘린더 설정 및 평일 정의 방법
 
 이 튜토리얼에서는 Aspose.Tasks for Java 라이브러리를 사용하여 MS Project 파일에서 프로그래밍 방식으로 **캘린더 설정 방법**을 배우고, 평일을 정의하며, 사용자 지정 작업일을 구성하는 방법을 배웁니다. 일정 엔진을 구축하거나 ERP 시스템과 통합하거나 Microsoft Project를 열지 않고 프로젝트 계획을 생성해야 할 경우, 아래 단계에서는 몇 줄의 코드만으로 캘린더를 만들고, 일일 작업 시간을 설정하며, 주말 작업일을 추가하는 방법을 보여줍니다.
@@ -208,10 +204,3 @@ A: 예, `RecurringTask` 클래스를 사용해 반복 작업을 생성하고 편
 - [Aspose.Tasks for Java로 프로젝트에 캘린더 추가](/tasks/java/calendars/create/)
 - [Aspose.Tasks로 작업일 및 작업 시간 결정](/tasks/java/calendars/working-hours/)
 - [Aspose.Tasks로 캘린더에 휴일 추가 및 MPP로 저장](/tasks/java/calendars/update-to-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

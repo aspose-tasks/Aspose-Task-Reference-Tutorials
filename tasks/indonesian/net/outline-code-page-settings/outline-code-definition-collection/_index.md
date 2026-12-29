@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/outline-code-page-settings/outline-code-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kumpulan Definisi Kode Garis Besar di Aspose.Tasks .NET
 
 ## Perkenalan
@@ -89,9 +85,3 @@ J: Jika definisi kode outline bersifat baca-saja, Anda tidak akan dapat mengubah
 J: Aspose.Tasks untuk .NET tidak menerapkan batasan spesifik apa pun pada jumlah definisi kode kerangka yang dapat Anda tambahkan ke proyek. Namun, pertimbangkan implikasi kinerja ketika bekerja dengan sejumlah besar definisi.
 ### T: Dapatkah saya menggunakan definisi kode kerangka untuk mengelompokkan tugas berdasarkan kriteria khusus?
 J: Ya, definisi kode kerangka memungkinkan Anda mengkategorikan tugas berdasarkan kriteria khusus, memberikan fleksibilitas dalam mengatur data proyek.## Kode Sumber Lengkap
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

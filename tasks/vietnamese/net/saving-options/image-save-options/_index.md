@@ -7,12 +7,7 @@ weight: 11
 url: /vi/net/saving-options/image-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu hình ảnh Tùy chọn dự án MS cho Aspose.Tasks
-
 
 ## Giới thiệu
 Trong thế giới phát triển phần mềm, việc xử lý các nhiệm vụ dự án một cách hiệu quả là rất quan trọng để quản lý dự án thành công. Aspose.Tasks for .NET cung cấp một giải pháp mạnh mẽ cho các nhà phát triển làm việc với các tệp Microsoft Project, cho phép họ thao tác, chuyển đổi và quản lý các tác vụ dự án một cách liền mạch trong các ứng dụng .NET của họ.
@@ -82,9 +77,3 @@ Trả lời: Có, Aspose.Tasks cho .NET tương thích với nhiều khung .NET 
 Trả lời: Có, bạn có thể tùy chỉnh các tùy chọn lưu hình ảnh theo yêu cầu cụ thể của mình, chẳng hạn như điều chỉnh kích thước trang, độ phân giải hoặc định dạng đầu ra.
 ### Câu hỏi 5: Tôi có thể tìm hỗ trợ cho Aspose.Tasks cho .NET ở đâu?
  Trả lời: Bạn có thể tìm thấy sự hỗ trợ và trợ giúp dành cho Aspose.Tasks for .NET trên[diễn đàn](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

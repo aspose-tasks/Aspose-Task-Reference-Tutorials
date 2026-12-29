@@ -34,9 +34,7 @@ Check for any missed items: The block after tutorials list includes also "## Wor
 
 Make sure we didn't miss any code blocks; there are none.
 
-Now produce final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final output.
 
 # Ustaw Tryb Obliczeń – Zaawansowane Funkcje Aspose.Tasks
 
@@ -157,13 +155,6 @@ Poznaj możliwości Aspose.Tasks dla .NET w efektywnym zarządzaniu powtarzając
 Dowiedz się, jak skutecznie zarządzać trybami obliczeń w Aspose.Tasks dla .NET, aby usprawnić harmonogramowanie projektu i zależności zadań.
 ### [Typ obliczeń w Aspose.Tasks](./calculation-type/)
 Dowiedz się, jak dostosować obliczenia wartości w projektach .NET przy użyciu typu Calculation Type w bibliotece Aspose.Tasks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Najczęściej Zadawane Pytania
 

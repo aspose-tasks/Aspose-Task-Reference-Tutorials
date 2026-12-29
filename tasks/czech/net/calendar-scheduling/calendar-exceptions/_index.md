@@ -13,10 +13,6 @@ url: /cs/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění výjimky kalendáře pomocí Aspose.Tasks
 
 ## Úvod
@@ -193,10 +189,3 @@ Prošli jsme kompletním životním cyklem operací **odstranění výjimky kale
 **Poslední aktualizace:** 2026-04-13  
 **Testováno s:** Aspose.Tasks for .NET (nejnovější verze)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

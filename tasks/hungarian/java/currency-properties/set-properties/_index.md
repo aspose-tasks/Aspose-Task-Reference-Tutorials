@@ -81,10 +81,6 @@ url: /hu/java/currency-properties/set-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan változtassuk meg a pénznem szimbólumát az Aspose.Tasks – Java útmutatóban
 
 ## Bevezetés
@@ -179,13 +175,6 @@ Most már tudja, **hogyan változtassa meg a pénznem szimbólumát** az Aspose.
 **Tesztelve ezzel:** Aspose.Tasks for Java 24.11  
 **Szerző:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.CurrencySymbolPositionType;
 import com.aspose.tasks.Prj;
@@ -221,11 +210,3 @@ System.out.println("Process completed Successfully");
 - [java projekt tulajdonságok – Pénznem szimbólum kinyerése MPP-ből az Aspose.Tasks for Java használatával](/tasks/java/currency/currency-symbols/)
 - [Pénznem tulajdonságok olvasása Java-ban az Aspose.Tasks projektek segítségével](/tasks/java/currency-properties/read-properties/)
 - [Pénznem kódok kezelése Java-ban az Aspose.Tasks használatával](/tasks/java/currency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ date: 2026-03-14
 url: /net/advanced-concepts/nullable-booleans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Nullable Booleans in Aspose.Tasks
 
 In this tutorial we’ll show **how to use nullable** booleans when working with the Aspose.Tasks .NET API. Nullable booleans give you three possible states—`true`, `false`, or *undefined*—which is especially handy for project‑level settings that may not be explicitly specified. You’ll see how to create, convert, and **set nullable boolean** values, and why handling nullable booleans correctly can prevent unexpected behavior in your scheduling applications.
@@ -174,10 +170,3 @@ A: You can find detailed documentation [here](https://reference.aspose.com/tasks
 **Last Updated:** 2026-03-14  
 **Tested With:** Aspose.Tasks for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

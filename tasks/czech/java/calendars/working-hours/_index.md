@@ -66,10 +66,6 @@ url: /cs/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat kalendář svátků a určit pracovní dny
 
 Správa kalendářů projektů je základní součástí úspěšného plánování projektů. V tomto tutoriálu **přidáte kalendář svátků**, **určíte pracovní dny** pro jakýkoli úkol a **extrahujete pracovní hodiny** z kalendáře MS Project pomocí Aspose.Tasks pro Java. Na konci průvodce budete schopni **vypočítat dobu trvání úkolu**, přizpůsobit pracovní hodiny a spolehlivě **načíst soubor MPP** k získání potřebných dat – vše bez instalace Microsoft Project.
@@ -219,11 +215,3 @@ V tomto průvodci jsme ukázali, jak **přidat kalendář svátků**, **určovat
 - [Přidat kalendář do projektu pomocí Aspose.Tasks pro Java](/tasks/java/calendars/create/)
 - [Přidat svátky do kalendáře a uložit jako MPP pomocí Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
 - [Vytvořit vlastní výjimky kalendáře pomocí Aspose.Tasks pro Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

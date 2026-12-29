@@ -7,10 +7,6 @@ weight: 19
 url: /net/outline-code-page-settings/page-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effortlessly Set MS Project Page Margins with Aspose.Tasks
 
 ## Introduction
@@ -79,10 +75,3 @@ A: Aspose.Tasks provides flexibility in setting margin values, allowing you to s
 A: Yes, Aspose.Tasks offers a comprehensive suite of features for project management, including task scheduling, resource allocation, and reporting.
 ### Q: Can I integrate Aspose.Tasks into web applications?
 A: Absolutely! Aspose.Tasks for .NET can be seamlessly integrated into web applications to enhance project management capabilities.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

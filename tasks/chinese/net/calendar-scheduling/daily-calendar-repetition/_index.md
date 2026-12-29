@@ -7,10 +7,6 @@ weight: 25
 url: /zh/net/calendar-scheduling/daily-calendar-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中的每日日历重复
 
 ## 介绍
@@ -123,9 +119,3 @@ A4：当然，Aspose.Tasks 提供可视化选项来帮助您有效地分析和�
 ### Q5：Aspose.Tasks 有试用版吗？
 
  A5：是的，您可以免费试用 Aspose.Tasks[这里](https://releases.aspose.com/)在购买之前探索其功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

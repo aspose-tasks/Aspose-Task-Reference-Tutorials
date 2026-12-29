@@ -7,10 +7,6 @@ weight: 24
 url: /ru/net/tasks-project-management/gridlines-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройте линии сетки проекта с помощью Aspose.Tasks для .NET
 
 ## Введение
@@ -75,9 +71,3 @@ project.Save(dataDir + "WorkWithGridlines_out.mpp", SaveFileFormat.Mpp);
 А: Конечно. С помощью Aspose.Tasks вы можете включить логику для динамической настройки параметров линии сетки на основе данных проекта или определяемых пользователем критериев.
 ### Вопрос: Где я могу найти дополнительные ресурсы и поддержку Aspose.Tasks для .NET?
  О: Вы можете изучить[документация](https://reference.aspose.com/tasks/net/) для получения подробных руководств посетите[форум поддержки](https://forum.aspose.com/c/tasks/15) за помощью или рассмотрите возможность получения[временная лицензия](https://purchase.aspose.com/temporary-license/) для расширенной оценки.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

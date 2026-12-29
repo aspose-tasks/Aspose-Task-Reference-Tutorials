@@ -7,10 +7,6 @@ weight: 35
 url: /zh/net/pdf-security-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks PDF 安全配置
 
 ## 介绍
@@ -42,9 +38,3 @@ Aspose.Tasks 使您能够通过强大的加密来控制对项目数据的访问�
 了解如何使用 Aspose.Tasks for .NET 配置 Microsoft Project PDF 数字签名详细信息。确保项目文件的安全性和真实性。
 ### [在 Aspose.Tasks 中配置 MS Project PDF 加密详细信息](./pdf-encryption-details/)
 了解如何在 Aspose.Tasks for .NET 中配置 MS Project PDF 加密详细信息。使用用户和所有者密码保护您的项目文件。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

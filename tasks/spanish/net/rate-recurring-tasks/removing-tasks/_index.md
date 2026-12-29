@@ -7,10 +7,6 @@ weight: 15
 url: /es/net/rate-recurring-tasks/removing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminación de tareas de MS Project con Aspose.Tasks
 
 ## Introducción
@@ -81,9 +77,3 @@ R: Aspose.Tasks proporciona una funcionalidad sólida para deshacer operaciones.
 R: Por supuesto, Aspose.Tasks ofrece soporte integral para estructuras de proyectos complejas, lo que le permite manipular tareas, recursos y otros elementos del proyecto con facilidad.
 ### P: ¿Existe una versión de prueba disponible para Aspose.Tasks?
  R: Sí, puede descargar una versión de prueba gratuita de Aspose.Tasks desde[aquí](https://releases.aspose.com/tasks/net/) para explorar sus características antes de realizar una compra.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

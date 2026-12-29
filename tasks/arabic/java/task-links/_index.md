@@ -39,10 +39,6 @@ url: /ar/java/task-links/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ربط المهام باستخدام Aspose.Tasks للـ Java
 
 ## مقدمة
@@ -122,14 +118,8 @@ Aspose.Tasks يدعم **أكثر من 20 نوعًا من الروابط** ويم
 **تم الاختبار مع:** Aspose.Tasks for Java 24.10  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء رابط مهمة في Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [كيفية ضبط أنواع الروابط في Aspose.Tasks للـ Java](/tasks/java/task-links/define-link-type/)
 - [إنشاء رابط مهمة عبر المشروع في Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

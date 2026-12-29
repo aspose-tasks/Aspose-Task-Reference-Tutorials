@@ -24,10 +24,6 @@ Be careful to preserve markdown formatting exactly.
 
 Let's craft translation.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать файлы MPP в Java с Aspose.Tasks
 
 ## Введение
@@ -118,10 +114,3 @@ A: Для некоторых функций или в период оценки 
 **Последнее обновление:** 2026-02-18  
 **Тестировано с:** Aspose.Tasks for Java 24.12  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

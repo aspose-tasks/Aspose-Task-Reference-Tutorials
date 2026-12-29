@@ -10,10 +10,6 @@ url: /id/net/advanced-concepts/ole-objects/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghapus OLE Objects di Aspose.Tasks untuk .NET
 
 ## Introduction
@@ -215,13 +211,6 @@ A: Check the official Aspose.Tasks documentation and the API reference for the `
 ## Kesimpulan
 
 Kami telah membahas semua yang Anda perlukan untuk **menghapus objek OLE** dan mengelola konten OLE di Aspose.Tasks untuk .NET. Dengan mengikuti contoh langkah demi langkah, Anda dapat memeriksa, menghapus, dan menyesuaikan penempatan visual objek OLE, sehingga file proyek Anda tetap ringan dan terfokus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

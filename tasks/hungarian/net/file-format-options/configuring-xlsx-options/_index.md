@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/file-format-options/configuring-xlsx-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurálja az MS Project XLSX beállításait az Aspose.Tasks for .NET-ben
 
 ## Bevezetés
@@ -96,9 +92,3 @@ V: Az Aspose.Tasks for .NET elsősorban Windows-platformokhoz készült, de megt
 ### K: Vannak-e ideiglenes licenclehetőségek tesztelési célból?
 
  V: Igen, ideiglenes engedélyt kaphat a[Az Aspose.Tasks ideiglenes licenc oldala](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

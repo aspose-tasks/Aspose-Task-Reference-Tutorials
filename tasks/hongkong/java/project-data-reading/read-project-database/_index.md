@@ -70,10 +70,6 @@ url: /zh-hant/java/project-data-reading/read-project-database/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for Java 將專案儲存為 PDF 並讀取 Microsoft Project 資料庫
 
 ## 介紹
@@ -203,11 +199,3 @@ A: 如需更多協助，請造訪 Aspose.Tasks 論壇或在網站上查閱文件
 - [如何使用 Aspose.Tasks 將專案儲存為 PDF – 匯出指南](/tasks/java/project-file-operations/save-as-pdf/)
 - [將專案儲存為 PDF – 使用 Aspose.Tasks for Java 渲染任務表](/tasks/java/task-properties/render-task-sheet/)
 - [將專案匯出為 PDF 並減少任務清單與頁腳之間的間距 – Aspose.Tasks](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

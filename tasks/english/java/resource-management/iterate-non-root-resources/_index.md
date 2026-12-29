@@ -50,10 +50,6 @@ url: /java/resource-management/iterate-non-root-resources/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to iterate resources with Aspose.Tasks for Java
 
 ## Introduction
@@ -158,11 +154,3 @@ You now know **how to iterate resources**—specifically the non‑root ones—u
 - [How to Create Resources – Resource Management with Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [Add resource to project with Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [Manage MS Project Resource Costs with Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

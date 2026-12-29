@@ -7,10 +7,6 @@ weight: 14
 url: /sv/net/outline-code-page-settings/outline-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra Microsoft Project Outline Masks i Aspose.Tasks
 
 ## Introduktion
@@ -82,9 +78,3 @@ A: Du kan faktiskt besöka[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/
  A: Självklart! Du kan få tillgång till en gratis testversion av Aspose.Tasks[här](https://releases.aspose.com/).
 ### F: Var kan jag få en tillfällig licens för Aspose.Tasks?
  S: Om du behöver en tillfällig licens för utvärdering eller testning kan du få en[här](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

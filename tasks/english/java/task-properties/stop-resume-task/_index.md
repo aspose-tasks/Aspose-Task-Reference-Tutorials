@@ -8,10 +8,6 @@ url: /java/task-properties/stop-resume-task/
 date: 2026-02-26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Resume Task and Stop Task in Aspose.Tasks
 
 ## Introduction
@@ -133,10 +129,3 @@ In this guide we covered **how to resume task** and **how to stop task** using A
 **Last Updated:** 2026-02-26  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

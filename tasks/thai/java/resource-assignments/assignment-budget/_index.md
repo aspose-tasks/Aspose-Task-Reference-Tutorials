@@ -40,10 +40,6 @@ url: /th/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการงบประมาณการมอบหมาย Java ด้วย Aspose.Tasks
 
 ## บทนำ
@@ -187,11 +183,3 @@ A: ค่างบประมาณจะถูกเก็บเป็นจ�
 - [วิธีคำนวณส่วนต่างค่าใช้จ่ายและจัดการค่าใช้จ่ายการมอบหมายด้วย Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [การติดตามค่าใช้จ่ายโครงการด้วย Aspose.Tasks - งานล่วงเวลา & งาน](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [จัดการค่าใช้จ่ายทรัพยากร MS Project ด้วย Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

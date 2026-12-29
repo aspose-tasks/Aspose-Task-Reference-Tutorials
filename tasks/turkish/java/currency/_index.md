@@ -50,10 +50,6 @@ url: /tr/java/currency/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da para birimi simgesini değiştirme Aspose.Tasks ile
 
 ## Giriş  
@@ -166,11 +162,3 @@ A: Çok büyük .mpp dosyaları için, güncellemeleri toplu olarak yapmayı ve 
 - [Aspose.Tasks ile Java'da Para Birimi Kodlarını Yönetme](/tasks/java/currency/)
 - [MS Project'ten Para Birimini Aspose.Tasks ile Alma](/tasks/java/currency/currency-codes/)
 - [Aspose.Tasks kullanarak MS Project'ten Para Birimini Alma](/tasks/java/currency/currency-digits/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

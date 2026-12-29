@@ -7,10 +7,6 @@ weight: 19
 url: /hu/net/outline-code-page-settings/page-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könnyedén állítsa be az MS Project oldalmargóit az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -79,9 +75,3 @@ V: Az Aspose.Tasks rugalmasságot biztosít a margóértékek beállításában,
 V: Igen, az Aspose.Tasks szolgáltatások átfogó csomagját kínálja a projektmenedzsmenthez, beleértve a feladatütemezést, az erőforrások elosztását és a jelentéskészítést.
 ### K: Integrálhatom az Aspose.Tasks-t webes alkalmazásokba?
 V: Abszolút! Az Aspose.Tasks for .NET zökkenőmentesen integrálható webalkalmazásokba a projektkezelési képességek javítása érdekében.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

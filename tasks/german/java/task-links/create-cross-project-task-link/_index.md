@@ -80,10 +80,6 @@ url: /de/java/task-links/create-cross-project-task-link/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aufgaben über Projekte hinweg verknüpfen mit Aspose.Tasks für Java
 
 ## Einführung
@@ -243,11 +239,3 @@ System.out.println("Process completed Successfully");
 - [Aufgabenlink in Aspose.Tasks erstellen](/tasks/java/task-links/create-task-link/)
 - [Aufgaben in Aspose Java erstellen – Aufgabeneigenschaften](/tasks/java/task-properties/)
 - [Leere MS Project-Datei in Aspose.Tasks erstellen](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ url: /sv/java/project-file-operations/save-as-jpeg/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa projektögonblicksbild JPEG – Justera kvalitet med Aspose.Tasks
 
 ## Introduktion
@@ -136,15 +132,8 @@ Vi har gått igenom hur man **skapar projektögonblicksbild JPEG**‑filer och j
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man skapar MPP‑fil – Skapa & spara tomt projekt i MPP‑format med Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Spara projekt som mall, CSV och text med Aspose.Tasks för Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Skapa tom MS Project‑fil i Aspose.Tasks](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

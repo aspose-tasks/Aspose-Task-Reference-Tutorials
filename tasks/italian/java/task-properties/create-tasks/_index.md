@@ -73,10 +73,6 @@ url: /it/java/task-properties/create-tasks/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un programma di progetto con Aspose.Tasks per Java
 
 ## Introduzione
@@ -199,10 +195,3 @@ Task subtask = task.getChildren().add("Subtask1");
 - [Imposta la data di inizio del progetto in MS Project usando Aspose.Tasks per Java](/tasks/java/project-properties/write-project-info/)
 - [Crea dipendenze tra attività di gestione progetto in Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Come aggiungere risorse al progetto e creare assegnazioni di risorse in Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

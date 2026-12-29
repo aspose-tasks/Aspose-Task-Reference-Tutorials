@@ -10,10 +10,6 @@ url: /el/net/advanced-features/bitmap-invalid-size-exception/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Εικόνα – Διαχείριση Εξαίρεσης Μη Έγκυρου Μεγέθους Bitmap στο Aspose.Tasks
 
 Σε αυτό το tutorial θα μάθετε **πώς να εξάγετε εικόνα** από ένα αρχείο Microsoft Project χρησιμοποιώντας το Aspose.Tasks για .NET και, πιο σημαντικό, πώς να πιάσετε την `BitmapInvalidSizeException` που μπορεί να προκύψει κατά τη διαδικασία. Η εξαγωγή ενός έργου ως εικόνα είναι συχνή απαίτηση για πίνακες αναφορών, τεκμηρίωση ή απλώς για την κοινή χρήση ενός οπτικού στιγμιότυπου ενός χρονοδιαγράμματος. Στο τέλος αυτού του οδηγού θα μπορείτε να **αποθηκεύσετε το έργο ως εικόνα** αξιόπιστα και ακόμη να **εξάγετε το έργο σε μορφή PNG** χωρίς απρόσμενα σφάλματα.
@@ -126,13 +122,6 @@ catch (BitmapInvalidSizeException ex)
 
 ## Συμπέρασμα
 Ακολουθώντας τα παραπάνω βήματα, τώρα γνωρίζετε **πώς να εξάγετε εικόνα** από ένα αρχείο Project, πώς να **αποθηκεύσετε το έργο ως εικόνα**, και πώς να διαχειριστείτε ομαλά την `BitmapInvalidSizeException`. Αυτές οι τεχνικές κάνουν τις διαδικασίες αναφοράς πιο ανθεκτικές και εξασφαλίζουν ότι οι οπτικές εξαγωγές λειτουργούν αξιόπιστα σε διαφορετικά μεγέθη έργων και χρονικές κλίμακες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

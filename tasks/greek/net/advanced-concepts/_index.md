@@ -10,10 +10,6 @@ url: /el/net/advanced-concepts/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υλοποίηση Callback Αποθήκευσης Σελίδας στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -114,12 +110,6 @@ weight: 24
 Μάθετε πώς να εργάζεστε αποδοτικά με OLE objects σε .NET εφαρμογές χρησιμοποιώντας το Aspose.Tasks, ενισχύοντας τις δυνατότητες διαχείρισης έργων.
 ### [Συλλογή OLE Objects στο Aspose.Tasks](./ole-object-collection/)
 Μάθετε πώς να διαχειρίζεστε OLE objects στο Aspose.Tasks για .NET με αυτό το ολοκληρωμένο tutorial. Κατακτήστε τη διαχείριση ενσωματωμένων αρχείων μέσα σε έγγραφα έργου χωρίς κόπο.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Συχνές Ερωτήσεις
 

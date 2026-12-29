@@ -42,10 +42,6 @@ url: /pl/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie budżetem przydziału w Javie z Aspose.Tasks
 
 ## Wprowadzenie
@@ -191,11 +187,3 @@ A: Wartości budżetu są przechowywane jako liczby; możesz zastosować konwers
 - [Jak obliczyć odchylenie kosztów i zarządzać kosztami przydziałów przy użyciu Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Monitorowanie kosztów projektu z Aspose.Tasks – Nadgodziny i praca](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Zarządzanie kosztami zasobów MS Project przy użyciu Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

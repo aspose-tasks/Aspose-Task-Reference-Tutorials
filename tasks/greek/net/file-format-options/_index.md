@@ -7,12 +7,7 @@ weight: 34
 url: /el/net/file-format-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επιλογές μορφής αρχείου Aspose.Tasks
-
 
 ## Εισαγωγή
 
@@ -33,9 +28,3 @@ url: /el/net/file-format-options/
 Μάθετε πώς να διαμορφώνετε τις επιλογές του MS Project XAML στο Aspose.Tasks για .NET. Βελτιώστε την ευελιξία διαχείρισης έργου και την προσαρμογή με καθοδήγηση βήμα προς βήμα.
 ### [Διαμόρφωση επιλογών XLSX στο Aspose.Tasks](./configuring-xlsx-options/)
 Μάθετε πώς να διαμορφώνετε τις επιλογές του MS Project XLSX στο Aspose.Tasks για .NET. Προσαρμόστε στήλες, κωδικοποίηση και πιο εύκολα.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

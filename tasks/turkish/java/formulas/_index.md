@@ -79,10 +79,6 @@ url: /tr/java/formulas/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ms project formül sözdizimini Aspose.Tasks for Java ile Kullanma
 
 Bu kapsamlı rehberde Aspose.Tasks for Java kullanarak **MS Project formülleri** oluşturacaksınız, bu sayede **MS Project dosyalarını** programlı olarak **manipüle edebilir** ve **görev değerlerini** hesaplayabilirsiniz. İster maliyet hesaplamalarını otomatikleştiren bir proje yöneticisi olun, ister MS Project'in yeteneklerini genişleten bir geliştirici olun, bugün uygulayabileceğiniz gerçek dünya senaryolarını adım adım göreceksiniz.
@@ -186,10 +182,3 @@ A: Görevleri toplu olarak işleyin, tek bir `FormulaEvaluator` örneğini yenid
 - [Aspose.Tasks Java API Kullanarak Tarihler Arasındaki Günleri Hesaplama](/tasks/java/formulas/work-with-formulas/)
 - [Aspose.Tasks (MS Project) içinde Boş Proje Dosyası Nasıl Oluşturulur](/tasks/java/project-configuration/create-empty-project-file/)
 - [MPP Projesi Java Oluşturma – Aspose.Tasks ile Görev İlerlemesini Değiştirme](/tasks/java/task-properties/change-progress/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

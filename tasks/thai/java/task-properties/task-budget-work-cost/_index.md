@@ -9,10 +9,6 @@ url: /th/java/task-properties/task-budget-work-cost/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจัดการงบประมาณ งาน และค่าใช้จ่ายใน Aspose.Tasks Java
 
 การจัดการการเงินของโครงการเป็นหน้าที่หลักของผู้จัดการโครงการทุกคน ในบทแนะนำนี้คุณจะได้ค้นพบ **วิธีจัดการงบประมาณ** สำหรับ tasks, work, และ resources โดยใช้ Aspose.Tasks Java API และยังจะเห็นวิธี **คำนวณค่าใช้จ่ายของงาน** เมื่อคุณต้องการรายงานการเงินที่แม่นยำ เมื่อจบคู่มือคุณจะสามารถอ่าน แสดง และจัดการฟิลด์ที่เกี่ยวกับงบประมาณโดยตรงจากไฟล์ Microsoft Project ของคุณได้
@@ -116,10 +112,3 @@ A: ดูเอกสาร **[here](https://reference.aspose.com/tasks/java/)**
 **อัปเดตล่าสุด:** 2026-02-28  
 **ทดสอบด้วย:** Aspose.Tasks for Java 24.10  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

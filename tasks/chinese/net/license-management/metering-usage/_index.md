@@ -7,10 +7,6 @@ weight: 17
 url: /zh/net/license-management/metering-usage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for .NET 计量 MS 项目使用情况
 
 ## 介绍
@@ -83,9 +79,3 @@ metered.ResetMeteredKey();
 答：是的，您可以通过定期检查消耗的积分和消耗的字节来实时跟踪使用情况。
 ### 问：试用版中是否可以计量 MS Project 使用情况？
 答：是的，Aspose.Tasks for .NET 的试用版和许可版均提供计量 MS Project 使用情况。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

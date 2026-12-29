@@ -7,10 +7,6 @@ weight: 24
 url: /net/resource-risk-analysis/risk-pattern-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manage Risk Patterns in MS Project with Aspose.Tasks
 
 ## Introduction
@@ -112,10 +108,3 @@ A: Certainly, Aspose.Tasks seamlessly integrates with other .NET frameworks, all
 A: Yes, you can access a free trial of Aspose.Tasks from [here](https://releases.aspose.com/), enabling you to explore its features before making a purchase.
 ### Q: Where can I find support for Aspose.Tasks?
 A: You can find comprehensive support and assistance on the Aspose.Tasks forum [here](https://forum.aspose.com/c/tasks/15), where you can interact with experts and fellow users to resolve queries and issues.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /hi/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में प्रोजेक्ट मैनेजमेंट टास्क डिपेंडेंसीज़ बनाएं
 
 ## परिचय
@@ -176,9 +172,3 @@ System.out.println("Task Link Creation Process Completed Successfully");
 - [टास्क प्रॉपर्टीज़ – Aspose Java में टास्क बनाएं](/tasks/java/task-properties/)
 - [प्रोजेक्ट मैनेजमेंट बेसलाइन – Aspose.Tasks के साथ टास्क शेड्यूलिंग](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [रिसोर्स बनाना – Aspose.Tasks for Java के साथ रिसोर्स मैनेजमेंट](/tasks/java/resource-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

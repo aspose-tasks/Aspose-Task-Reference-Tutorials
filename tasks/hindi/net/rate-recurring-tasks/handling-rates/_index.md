@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/rate-recurring-tasks/handling-rates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Tasks के साथ MS प्रोजेक्ट दरों को संभालना
 
 ## परिचय
@@ -83,9 +79,3 @@ rate2.CostPerUse = 2m;
 उत्तर: हां, आप विशिष्ट परियोजना आवश्यकताओं को पूरा करने के लिए Aspose.Tasks का उपयोग करके कस्टम दर गणना लागू कर सकते हैं।
 ### प्रश्न: क्या Aspose.Tasks उपयोगकर्ताओं के लिए कोई सामुदायिक मंच या सहायता उपलब्ध है?
  उत्तर: हां, आप यहां जा सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15)सहायता लेने और अन्य उपयोगकर्ताओं के साथ बातचीत करने के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

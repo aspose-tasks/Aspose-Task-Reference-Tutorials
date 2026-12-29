@@ -13,10 +13,6 @@ url: /ko/java/project-management/fiscal-year-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML 저장 및 Aspose.Tasks에서 회계연도 관리 방법
 
 ## 소개
@@ -130,10 +126,3 @@ Aspose.Tasks for Java에서 회계연도 속성을 관리하는 것은 간단합
 **마지막 업데이트:** 2026-04-01  
 **테스트 대상:** Aspose.Tasks for Java 24.12 (작성 시 최신)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

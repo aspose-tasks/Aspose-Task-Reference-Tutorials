@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/pdf-security-configuration/pdf-digital-signature-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skonfiguruj podpis cyfrowy PDF MS Project za pomocą Aspose.Tasks
 
 ## Wstęp
@@ -90,9 +86,3 @@ Odp.: Tak, możesz dostosować wygląd podpisu cyfrowego, w tym tekst, czcionkę
 Odpowiedź: Nie, po zastosowaniu podpisu cyfrowego do pliku PDF nie można go usunąć ani zaktualizować. W razie potrzeby możesz jednak dodać dodatkowe podpisy.
 ### P: Czy istnieją jakieś ograniczenia dotyczące rozmiaru lub złożoności pliku programu Microsoft Project?
 Odp.: Aspose.Tasks może bez ograniczeń obsługiwać pliki Microsoft Project o różnych rozmiarach i złożoności. Jednak wydajność może się różnić w zależności od dostępnego sprzętu i zasobów.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

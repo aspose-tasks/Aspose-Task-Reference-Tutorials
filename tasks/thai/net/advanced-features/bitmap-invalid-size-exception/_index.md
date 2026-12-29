@@ -9,10 +9,6 @@ url: /th/net/advanced-features/bitmap-invalid-size-exception/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออกภาพ – การจัดการข้อยกเว้นขนาดไม่ถูกต้องสำหรับ Bitmap ใน Aspose.Tasks
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้ **วิธีการส่งออกภาพ** จากไฟล์ Microsoft Project ด้วย Aspose.Tasks สำหรับ .NET และที่สำคัญกว่าคือวิธีการดักจับ `BitmapInvalidSizeException` ที่อาจเกิดขึ้นระหว่างกระบวนการ การส่งออกโครงการเป็นภาพเป็นความต้องการทั่วไปสำหรับแดชบอร์ดรายงาน, เอกสาร, หรือเพียงแค่การแชร์ภาพสแนปช็อตของตารางเวลา เมื่อคุณอ่านจบคู่มือนี้แล้วคุณจะสามารถ **บันทึกโครงการเป็นภาพ** ได้อย่างน่าเชื่อถือและแม้กระทั่ง **ส่งออกโครงการเป็นรูปแบบ PNG** โดยไม่มีการหยุดทำงานที่ไม่คาดคิด
@@ -125,13 +121,6 @@ catch (BitmapInvalidSizeException ex)
 
 ## สรุป
 โดยทำตามขั้นตอนข้างต้น คุณจะรู้ **วิธีการส่งออกภาพ** จากไฟล์ Project, **วิธีบันทึกโครงการเป็นภาพ**, และวิธีจัดการ `BitmapInvalidSizeException` อย่างราบรื่น เทคนิคเหล่านี้ทำให้สายงานการรายงานของคุณแข็งแรงขึ้นและรับประกันว่าการส่งออกเชิงภาพทำงานได้อย่างน่าเชื่อถือในทุกขนาดโครงการและช่วงเวลา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

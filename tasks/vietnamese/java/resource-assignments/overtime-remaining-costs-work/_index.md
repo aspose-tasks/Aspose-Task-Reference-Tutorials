@@ -66,10 +66,6 @@ url: /vi/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Giám sát Thời gian làm thêm và Chi phí Công việc với Aspose.Tasks
 
 Trong hướng dẫn này, bạn sẽ học **cách giám sát thời gian làm thêm** và chi phí công việc bằng cách sử dụng Aspose.Tasks cho Java. Chúng tôi sẽ hướng dẫn cách tải tệp MPP, lặp qua các phân công tài nguyên, và trích xuất dữ liệu thời gian làm thêm, công việc còn lại và chi phí để bạn có thể giữ dự án đúng tiến độ và trong ngân sách.
@@ -196,14 +192,8 @@ Giám sát thời gian làm thêm, chi phí còn lại và công việc là nề
 **Kiểm tra với:** Aspose.Tasks for Java 24.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Quản lý Chi phí Tài nguyên MS Project với Aspose.Tasks cho Java](/tasks/java/resource-management/resource-cost/)
 - [Cách tính Độ lệch Chi phí và Quản lý Chi phí Phân công với Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Thêm tài nguyên vào dự án với Aspose.Tasks cho Java](/tasks/java/resource-management/create-resources/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

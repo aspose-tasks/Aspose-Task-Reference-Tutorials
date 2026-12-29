@@ -7,10 +7,6 @@ weight: 14
 url: /cs/net/outline-code-page-settings/outline-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí masky osnovy Microsoft Project v Aspose.Tasks
 
 ## Úvod
@@ -82,9 +78,3 @@ A: Opravdu, můžete navštívit[Fórum Aspose.Tasks](https://forum.aspose.com/c
  A: Samozřejmě! Máte přístup k bezplatné zkušební verzi Aspose.Tasks[tady](https://releases.aspose.com/).
 ### Otázka: Kde mohu získat dočasnou licenci pro Aspose.Tasks?
  Odpověď: Pokud potřebujete dočasnou licenci pro účely hodnocení nebo testování, můžete si ji pořídit[tady](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /zh-hant/java/currency/currency-digits/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks 取得 MS Project 貨幣設定
 
 ## 簡介
@@ -156,10 +152,3 @@ System.out.println(project.get(Prj.CURRENCY_DIGITS));
 - [Java 專案屬性 – 使用 Aspose.Tasks for Java 從 MPP 提取貨幣符號](/tasks/java/currency/currency-symbols/)
 - [如何使用 Aspose.Tasks 從 MS Project 取得貨幣](/tasks/java/currency/currency-codes/)
 - [Project 屬性 Java – 使用 Aspose.Tasks 讀取中繼資料](/tasks/java/project-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

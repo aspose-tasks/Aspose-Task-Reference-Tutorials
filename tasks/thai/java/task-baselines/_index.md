@@ -64,10 +64,6 @@ url: /th/java/task-baselines/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baseline งาน
 
 ## บทนำ
@@ -187,10 +183,3 @@ Aspose.Tasks สามารถเก็บ baseline ได้สูงสุด
 - [Project Management Baseline – Task Scheduling with Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [How to Set Baseline Duration in Aspose.Tasks for Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Create MPP Project Java – Change Task Progress with Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

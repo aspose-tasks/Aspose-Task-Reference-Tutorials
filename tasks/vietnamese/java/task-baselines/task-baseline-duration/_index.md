@@ -67,10 +67,6 @@ url: /vi/java/task-baselines/task-baseline-duration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt thời lượng baseline để theo dõi tiến độ dự án
 
 ## Giới thiệu
@@ -204,11 +200,3 @@ A: Aspose.Tasks làm việc với các tệp .mpp đơn dự án. Đối với c
 - [Tạo danh sách nhiệm vụ Java – Baseline MS Project bằng Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
 - [Tạo dự án MPP Java – Thay đổi tiến độ nhiệm vụ với Aspose.Tasks](/tasks/java/task-properties/change-progress/)
 - [Baseline quản lý dự án – Lập lịch nhiệm vụ với Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

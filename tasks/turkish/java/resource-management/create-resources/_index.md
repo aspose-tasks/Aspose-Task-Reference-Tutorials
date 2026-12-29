@@ -69,10 +69,6 @@ url: /tr/java/resource-management/create-resources/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java ile MS Project'e kaynak ekleme
 
 ## Giriş
@@ -157,11 +153,3 @@ C: Örnek, tüm yeni sürümlerle çalışır; Java için Aspose.Tasks 24.x ile 
 - [Kaynak Oluşturma – Aspose.Tasks for Java ile Kaynak Yönetimi](/tasks/java/resource-management/)
 - [Aspose.Tasks for Java ile MS Project Kaynak Maliyetlerini Yönetme](/tasks/java/resource-management/resource-cost/)
 - [Projeye Kaynak Ekleme ve Aspose.Tasks'te Dengeleme Gecikme Özelliklerini Yönetme](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

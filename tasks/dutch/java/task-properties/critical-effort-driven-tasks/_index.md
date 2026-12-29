@@ -51,10 +51,6 @@ url: /nl/java/task-properties/critical-effort-driven-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer kritieke en inspanningsgestuurde taken in Java met Aspose.Tasks
 
 In modern projectmanagement is **manage critical tasks java** een dagelijkse uitdaging voor ontwikkelaars die schema's op schema moeten houden terwijl ze inspanningsgestuurde werkitems behandelen. Aspose.Tasks for Java biedt een schone, programmeerbare manier om kritieke en inspanningsgestuurde taken te identificeren, inspecteren en bijwerken zonder handmatig spreadsheets te moeten jongleren.
@@ -179,11 +175,3 @@ for (Task tsk : collector.getTasks()) {
 - [Kritiek Pad MS Project – Aspose.Tasks Java Tutorial](/tasks/java/project-management/critical-path/)
 - [Maak Projectmanagement Taakafhankelijkheden in Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Projectmanagement Java: Taak % Voltooid met Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

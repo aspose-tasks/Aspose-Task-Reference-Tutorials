@@ -8,10 +8,6 @@ url: /zh/java/task-properties/stop-resume-task/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 中恢复任务和停止任务
 
 ## 介绍
@@ -133,10 +129,3 @@ for (Task tsk : collector.getTasks()) {
 **最后更新：** 2026-02-26  
 **测试环境：** Aspose.Tasks for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ url: /sv/java/task-links/identify-cross-project-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifiera projektöverskridande uppgifter i Aspose.Tasks
 
 ## Introduktion
@@ -145,11 +141,3 @@ A: Besök Aspose.Tasks supportforum **[here](https://forum.aspose.com/c/tasks/15
 - [Skapa projektledningsuppgiftsberoenden i Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Ställ in projektets startdatum och hantera föräldra- och barnuppgifter i Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Skapa MPP-projekt Java – Ändra uppgiftens framsteg med Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

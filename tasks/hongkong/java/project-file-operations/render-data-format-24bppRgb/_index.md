@@ -8,10 +8,6 @@ url: /zh-hant/java/project-file-operations/render-data-format-24bppRgb/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提升圖像品質 – 使用 Aspose.Tasks 儲存專案圖像 (24bppRgb)
 
 ## 簡介
@@ -113,10 +109,3 @@ A: 您可在 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 獲得支
 **最後更新：** 2026-03-21  
 **測試環境：** Aspose.Tasks for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

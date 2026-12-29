@@ -49,10 +49,6 @@ url: /hi/java/currency/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.Tasks के साथ मुद्रा प्रतीक कैसे बदलें
 
 ## परिचय  
@@ -168,10 +164,3 @@ A: बहुत बड़े .mpp फ़ाइलों के लिए, अप
 - [Aspose.Tasks के साथ जावा में मुद्रा कोड प्रबंधित करें](/tasks/java/currency/)
 - [Aspose.Tasks के साथ MS Project से मुद्रा प्राप्त करने का तरीका](/tasks/java/currency/currency-codes/)
 - [Aspose.Tasks का उपयोग करके MS Project से मुद्रा प्राप्त करने का तरीका](/tasks/java/currency/currency-digits/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

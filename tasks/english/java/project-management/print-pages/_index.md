@@ -14,10 +14,6 @@ keywords:
   - export mpp to png
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Legend to Image: Print Pages to Separate Image
 
 In this tutorial you'll learn **how to add legend to image** while printing pages to separate images using Aspose.Tasks for Java. This technique is ideal when you need to **save project as image** for reporting, presentations, or sharing project snapshots with stakeholders. We'll walk through every step, from loading your MPP file to customizing gridlines and finally exporting each page as its own high‑quality PNG file.
@@ -145,16 +141,8 @@ We've covered everything you need to **add legend to image** and **print pages t
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Save Project as Image – 24bppRgb Format with Aspose.Tasks](/tasks/java/project-file-operations/render-data-format-24bppRgb/)
 - [Export Project to PDF and Reduce Gap Between Tasks List and Footer in Aspose.Tasks](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
 - [How to Create MPP File – Create & Save Empty Project in MPP Format with Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

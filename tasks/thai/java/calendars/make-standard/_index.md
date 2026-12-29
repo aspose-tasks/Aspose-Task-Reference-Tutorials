@@ -75,10 +75,6 @@ url: /th/java/calendars/make-standard/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มปฏิทินเริ่มต้น aspose.tasks ใน Java
 
 ## บทนำ
@@ -193,10 +189,3 @@ A: ได้, คุณสามารถสำรวจเวอร์ชัน
 - [เพิ่มปฏิทินลงในโครงการด้วย Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [วิธีตั้งค่าปฏิทินโครงการใน Java ด้วย Aspose.Tasks](/tasks/java/calendars/properties/)
 - [สร้างข้อยกเว้นปฏิทินแบบกำหนดเองด้วย Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

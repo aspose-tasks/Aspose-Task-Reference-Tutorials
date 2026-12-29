@@ -64,10 +64,6 @@ url: /sv/net/calendar-scheduling/custom-field-types/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till anpassade fälttyper i Aspose.Tasks
 
 ## Introduktion
@@ -165,14 +161,8 @@ A: Ja, du kan besöka [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 
 **Testad med:** Aspose.Tasks 24.12 för .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Behärska definitioner av utökade attribut i MS Project med Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-definition-collection/)
 - [Manipulera utökade attribut i MS Project med Aspose.Tasks](/tasks/net/tasks-project-management/working-with-extended-attributes/)
 - [Fält‑hjälp MS Project‑integration i Aspose.Tasks](/tasks/net/tasks-project-management/field-helper/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

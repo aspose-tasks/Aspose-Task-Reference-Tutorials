@@ -67,10 +67,6 @@ url: /th/java/resource-management/create-resources/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มทรัพยากร ms project ด้วย Aspose.Tasks สำหรับ Java
 
 ## บทนำ
@@ -157,11 +153,3 @@ Resource resource = project.getResources().add("ResourceName");
 - [วิธีสร้างทรัพยากร – การจัดการทรัพยากรด้วย Aspose.Tasks สำหรับ Java](/tasks/java/resource-management/)
 - [จัดการค่าใช้จ่ายทรัพยากร MS Project ด้วย Aspose.Tasks สำหรับ Java](/tasks/java/resource-management/resource-cost/)
 - [วิธีเพิ่มทรัพยากรลงในโครงการและจัดการคุณสมบัติการหน่วงเวลาเลเวลใน Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

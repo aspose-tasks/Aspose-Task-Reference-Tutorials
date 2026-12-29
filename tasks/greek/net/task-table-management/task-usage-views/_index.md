@@ -7,10 +7,6 @@ weight: 24
 url: /el/net/task-table-management/task-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Task Usage Views στο Aspose.Tasks για .NET
 
 ## Εισαγωγή
@@ -81,9 +77,3 @@ project.Save(DataDir + outputProject, options);
 Οπωσδήποτε, μπορείτε να προσαρμόσετε τις ρυθμίσεις χρονικής κλίμακας για μεμονωμένες εργασίες εντός του έργου σας.
 ### Πώς μπορώ να λάβω υποστήριξη ή να ζητήσω βοήθεια για το Aspose.Tasks;
  Επισκέψου το[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15) για κοινοτική υποστήριξη και καθοδήγηση.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

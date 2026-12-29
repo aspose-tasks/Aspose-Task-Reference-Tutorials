@@ -7,10 +7,6 @@ weight: 17
 url: /vi/net/rate-recurring-tasks/save-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tệp dự án MS ở các định dạng khác nhau trong Aspose.Tasks
 
 ## Giới thiệu
@@ -61,9 +57,3 @@ Trả lời: Bạn có thể nhận hỗ trợ từ diễn đàn cộng đồng 
  Đáp: Có, giấy phép tạm thời được cấp cho mục đích đánh giá. Bạn có thể có được một[đây](https://purchase.aspose.com/temporary-license/).
 ### Câu hỏi: Giá của Aspose.Tasks là bao nhiêu?
  Trả lời: Bạn có thể tìm thấy thông tin về giá trên trang mua hàng Aspose.Tasks[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

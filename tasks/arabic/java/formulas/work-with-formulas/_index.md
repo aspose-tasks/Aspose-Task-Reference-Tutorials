@@ -73,10 +73,6 @@ url: /ar/java/formulas/work-with-formulas/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مشروع اختبار وحساب عدد الأيام بين التواريخ
 
 في هذا الدرس سوف **تنشئ مشروع اختبار** وتقوم **بحساب عدد الأيام بين التواريخ** عن طريق إضافة حقل مخصص، تعريف سمة موسعة، وتطبيق صيغة Microsoft Project عبر مكتبة Aspose.Tasks للغة Java. سواء كنت بحاجة إلى إنشاء جداول زمنية، حساب مواعيد نهائية، أو أتمتة التقارير، تتيح لك Aspose.Tasks تعديل بيانات Project برمجياً دون الحاجة لتثبيت سطح المكتب، وتدعم أكثر من 50 تنسيق إدخال وإخراج وتتعامل مع ملفات مئات الصفحات في وضع توفير الذاكرة.
@@ -192,10 +188,3 @@ project.save("SaveFile.mpp", SaveFileFormat.Mpp);
 - [كيفية إنشاء ملف MPP – إنشاء وحفظ مشروع فارغ بتنسيق MPP باستخدام Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [تعيين تاريخ بدء المشروع في MS Project باستخدام Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
 - [كيفية إنشاء سمة موسعة في Java مع Aspose.Tasks](/tasks/java/resource-management/extended-resource-attributes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

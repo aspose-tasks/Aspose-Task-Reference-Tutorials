@@ -10,10 +10,6 @@ url: /it/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come gestire gli straordinari nelle attività con Aspose.Tasks
 
 ## Introduction
@@ -113,10 +109,3 @@ Aspose.Tasks per Java semplifica **come gestire gli straordinari** nelle attivit
 **Ultimo aggiornamento:** 2026-02-23  
 **Testato con:** Aspose.Tasks for Java (ultima versione)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

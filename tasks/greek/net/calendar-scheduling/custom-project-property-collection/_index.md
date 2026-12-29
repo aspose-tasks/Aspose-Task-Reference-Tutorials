@@ -75,10 +75,6 @@ url: /el/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε προσαρμοσμένη ιδιότητα στο Aspose.Tasks για .NET
 
 ## Εισαγωγή
@@ -235,10 +231,3 @@ A: Μπορείτε να επισκεφθείτε το φόρουμ Aspose.Tasks
 - [Πώς να διαβάσετε ενσωματωμένες ιδιότητες έργου χρησιμοποιώντας Aspose.Tasks για .NET](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [Διαχείριση Συλλογής Χαρακτηριστικών MS Project στο Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [Τύποι Προσαρμοσμένων Πεδίων Aspose.Tasks – Ημερολόγιο και Προγραμματισμός](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

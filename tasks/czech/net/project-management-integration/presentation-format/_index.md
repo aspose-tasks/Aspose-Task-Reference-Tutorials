@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/project-management-integration/presentation-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formát prezentace MS Project v Aspose.Tasks
 
 ## Úvod
@@ -96,9 +92,3 @@ A: Absolutně, Aspose.Tasks zůstává aktualizován, aby byla zajištěna kompa
 
 ### Q5: Potřebuji dočasnou licenci pro testovací účely?
  Odpověď: Pokud požadujete dočasnou licenci pro účely testování nebo hodnocení, můžete ji získat na webu[dočasná licenční stránka](https://purchase.aspose.com/temporary-license/) na webu Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

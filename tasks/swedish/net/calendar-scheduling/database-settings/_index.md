@@ -7,10 +7,6 @@ weight: 29
 url: /sv/net/calendar-scheduling/database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Databasinställningar i Aspose.Tasks
 
 ## Introduktion
@@ -106,9 +102,3 @@ S1: Ja, du kan importera projekt från olika databasleverantörer genom att just
 ### F5: Behöver jag en tillfällig licens för att använda Aspose.Tasks för .NET?
 
  S5: Om du vill utvärdera bibliotekets fulla funktionalitet kan du få en tillfällig licens från[här](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

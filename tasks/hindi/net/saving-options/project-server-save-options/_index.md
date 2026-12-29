@@ -7,10 +7,6 @@ weight: 16
 url: /hi/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के लिए सर्वर MS प्रोजेक्ट विकल्प सहेजें
 
 ## परिचय
@@ -77,9 +73,3 @@ manager.CreateNewProject(project, options);
 उत्तर: हां, आप अपनी आवश्यकताओं के अनुरूप प्रोजेक्ट नाम, टाइमआउट और मतदान अंतराल जैसे विकल्पों को सहेज सकते हैं।
 ### प्रश्न: मुझे Aspose.Tasks के लिए समर्थन कहां मिल सकता है?
  उत्तर: आप इस पर समर्थन और सहायता पा सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

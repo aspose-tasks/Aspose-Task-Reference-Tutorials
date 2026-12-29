@@ -7,10 +7,6 @@ weight: 23
 url: /cs/net/tasks-project-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Project Management and Customization
 
 ## Úvod
@@ -136,9 +132,3 @@ Prozkoumejte, jak programově manipulovat se soubory MS Project v .NET pomocí A
 Zjistěte, jak spravovat kolekci Group Criterion MS Project pomocí Aspose.Tasks for .NET. Podrobný průvodce pro vývojáře.
 ### [Extrahujte informace o záhlaví a zápatí pomocí Aspose.Tasks](./header-footer-information/)
 Naučte se extrahovat informace o záhlaví a zápatí ze souborů MS Project pomocí Aspose.Tasks for .NET. Snadné, efektivní a pro vývojáře přátelské řešení.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

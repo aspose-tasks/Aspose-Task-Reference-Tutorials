@@ -7,10 +7,6 @@ weight: 16
 url: /th/net/project-management-integration/project-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้ข้อมูลโปรเจ็กต์ด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -98,9 +94,3 @@ project.Save(DataDir + "ProjectCreation_out.xml", SaveFileFormat.Xml);
 ตอบ: ใช่ Aspose.Tasks มีอัลกอริธึมการจัดกำหนดการขั้นสูงเพื่อช่วยคุณปรับไทม์ไลน์ของโครงการและการใช้ทรัพยากรให้เหมาะสม
 ### ถาม: มีฟอรัมชุมชนสำหรับผู้ใช้ Aspose.Tasks หรือไม่
  ตอบ: ได้ คุณสามารถค้นหาแหล่งข้อมูลที่เป็นประโยชน์และมีส่วนร่วมกับผู้ใช้ Aspose.Tasks คนอื่นๆ ได้บน[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

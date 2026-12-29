@@ -47,10 +47,6 @@ url: /ja/java/task-properties/critical-effort-driven-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.Tasksを使用してクリティカルおよびエフォート駆動タスクを管理する
 
 In modern project management, **manage critical tasks java** は、スケジュールを維持しながらエフォート駆動の作業項目を扱う必要がある開発者にとって日々の課題です。Aspose.Tasks for Java は、手動でスプレッドシートを操作することなく、クリティカルおよびエフォート駆動タスクを識別、検査、更新するためのクリーンでプログラム的な方法を提供します。
@@ -175,10 +171,3 @@ for (Task tsk : collector.getTasks()) {
 - [クリティカルパス MS Project – Aspose.Tasks Java チュートリアル](/tasks/java/project-management/critical-path/)
 - [Aspose.Tasks でプロジェクト管理タスクの依存関係を作成する](/tasks/java/task-links/create-task-link/)
 - [プロジェクト管理 Java: Aspose.Tasks を使用したタスクの完了率 (%)](/tasks/java/task-properties/percentage-complete-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

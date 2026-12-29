@@ -10,10 +10,6 @@ url: /vi/java/project-file-operations/set-attributes-new-tasks/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Dự Án aspose.tasks – Đặt Thuộc Tính Nhiệm Vụ Mới
 
 ## Giới thiệu
@@ -121,10 +117,3 @@ Bạn đã học được **how to create project aspose.tasks**, đặt ngày b
 **Cập nhật lần cuối:** 2026-03-29  
 **Kiểm tra với:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /sv/net/tasks-project-management/gantt-bar-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa Gantts barstilar med Aspose.Tasks
 
 ## Introduktion
@@ -74,9 +70,3 @@ S: Aspose.Tasks erbjuder kompatibilitet med olika versioner av Microsoft Project
 S: Ja, du kan skapa nya anpassade barstilar och anpassa deras egenskaper efter dina projektbehov med hjälp av Aspose.Tasks API:er.
 ### F: Stöder Aspose.Tasks andra projektledningsfunktioner förutom Gantt-diagram?
 S: Ja, Aspose.Tasks tillhandahåller en omfattande uppsättning funktioner för att arbeta med projektledningsdata, inklusive uppgiftsschemaläggning, resurshantering och projektanalys.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

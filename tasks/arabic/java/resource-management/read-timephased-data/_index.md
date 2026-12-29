@@ -39,10 +39,6 @@ url: /ar/java/resource-management/read-timephased-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة البيانات الزمنية للموارد في Aspose.Tasks
 
 ## مقدمة
@@ -163,10 +159,3 @@ for (TimephasedData td : resource.getTimephasedData(project.get(Prj.START_DATE),
 - [إضافة مورد إلى المشروع باستخدام Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [إدارة تكاليف موارد MS Project باستخدام Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [قراءة أسابيع العمل Java من تقويم MS Project باستخدام Aspose.Tasks](/tasks/java/calendars/read-work-weeks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

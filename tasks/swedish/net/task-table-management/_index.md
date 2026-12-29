@@ -7,10 +7,6 @@ weight: 29
 url: /sv/net/task-table-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Task Management och tabellformatering
 
 ## Introduktion
@@ -97,9 +93,3 @@ Utforska Aspose.Tasks för .NET för att enkelt konfigurera uppgifternas startda
 Utforska Aspose.Tasks för .NET för att enkelt hantera och visualisera projektdata. Dyk in i Task Usage View Fields för förbättrade projektinsikter.
 ### [Samling av fält för uppgiftsanvändning i Aspose.Tasks](./task-usage-view-fields/)
 Utforska Aspose.Tasks för .NET och lär dig hur du konfigurerar uppgiftsanvändningsvyer. Anpassa tidsskalainställningar och förbättra dina projektledningsbilder.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

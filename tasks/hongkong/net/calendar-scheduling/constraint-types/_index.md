@@ -46,10 +46,6 @@ url: /zh-hant/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定約束類型 C#（使用 Aspose.Tasks）
 
 當您需要在專案排程中 **設定約束類型 C#** 時，Aspose.Tasks for .NET 提供了一種簡潔且程式化的方式來控制工作項目日期。在本教學中，我們將逐步說明完整流程——載入專案、套用約束、以及儲存結果——讓您能自信地管理簡單與複雜的排程。
@@ -150,8 +146,6 @@ A: 您可前往他們的 [forum](https://forum.aspose.com/c/tasks/15) 取得支�
 **測試環境：** Aspose.Tasks 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -164,8 +158,3 @@ using Aspose.Tasks.Visualization;
 - [Aspose.Tasks Calendar and Scheduling](/tasks/net/calendar-scheduling/)
 - [Configuring Task Start Date Types in Aspose.Tasks](/tasks/net/task-table-management/task-start-date-types/)
 - [Retrieve MS Project File Information in Aspose.Tasks](/tasks/net/project-management-integration/project-file-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

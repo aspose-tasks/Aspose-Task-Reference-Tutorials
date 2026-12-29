@@ -7,10 +7,6 @@ weight: 18
 url: /ar/net/saving-options/save-template-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احفظ ملفات مشروع MS كقوالب باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -82,9 +78,3 @@ Console.WriteLine("Project File Format: " + templateFileInfo.ProjectFileFormat);
 ج: تم تصميم Aspose.Tasks for .NET بشكل أساسي لتطبيقات .NET Framework التي تعمل على أنظمة Windows الأساسية.
 ### س: هل يتوفر الدعم الفني لـ Aspose.Tasks لـ .NET؟
  ج: نعم، يمكنك طلب المساعدة الفنية والتوجيه من مجتمع Aspose.Tasks[المنتديات](https://forum.aspose.com/c/tasks/15)أو اتصل بفريق الدعم مباشرة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

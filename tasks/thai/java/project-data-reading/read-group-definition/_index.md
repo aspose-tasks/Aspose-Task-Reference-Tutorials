@@ -82,10 +82,6 @@ url: /th/java/project-data-reading/read-group-definition/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านข้อมูลการกำหนดกลุ่มใน Aspose.Tasks สำหรับ Java
 
 ## บทนำ
@@ -222,10 +218,3 @@ A: เยี่ยมชม [Aspose.Tasks for Java documentation](https://refere
 - [วิธีอ่านข้อมูลโครงการจาก Microsoft Project ด้วย Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [วิธีรับฟิลด์ตารางและอ่านข้อมูลตารางใน Aspose.Tasks](/tasks/java/project-data-reading/read-table-data/)
 - [อ่านแผนภูมิแกนท์ Java – สกัดข้อมูลแกนท์เฉพาะ](/tasks/java/project-data-reading/read-specific-gantt-chart-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

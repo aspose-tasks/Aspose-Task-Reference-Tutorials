@@ -15,10 +15,6 @@ url: /vi/net/calendar-scheduling/child-tasks-collector/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Bộ Thu Thập Nhiệm Vụ Con trong Aspose.Tasks
 
 ## Giới thiệu
@@ -129,10 +125,3 @@ A: Chắc chắn! Bạn có thể dùng bản dùng thử miễn phí từ [rele
 **Last Updated:** 2026-04-13  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

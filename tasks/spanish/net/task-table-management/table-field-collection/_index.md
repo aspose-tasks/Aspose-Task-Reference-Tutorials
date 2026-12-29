@@ -7,10 +7,6 @@ weight: 13
 url: /es/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominar las colecciones de campos de tablas en Aspose.Tasks para .NET
 
 ## Introducción
@@ -117,9 +113,3 @@ Sí, Aspose.Tasks admite varias versiones de archivos de Microsoft Project, lo q
  Visita el[Foro Aspose.Tasks](https://forum.aspose.com/c/tasks/15)para obtener soporte, hacer preguntas y colaborar con la comunidad.
 ### ¿Hay una prueba gratuita disponible para Aspose.Tasks para .NET?
  Sí, puede explorar las funciones de Aspose.Tasks para .NET con una prueba gratuita. Descargalo[aquí](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

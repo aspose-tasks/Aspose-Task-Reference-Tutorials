@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/view-wbs-code-configuration/wbs-code-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Tasks के साथ WBS कोड मास्क में महारत हासिल करना
 
 ## परिचय
@@ -145,9 +141,3 @@ foreach (var childTask in otherChildTasks)
 ए: डब्ल्यूबीएस कोड परियोजना कार्यों को पदानुक्रमित रूप से व्यवस्थित और संरचना करने में मदद करते हैं, जो परियोजना नियोजन के लिए एक व्यवस्थित दृष्टिकोण प्रदान करते हैं।
 ### प्रश्न: क्या मैं .NET के लिए Aspose.Tasks में WBS कोड के प्रारूप को अनुकूलित कर सकता हूँ?
 उ: बिल्कुल, .NET के लिए Aspose.Tasks का उपयोग करके WBS कोड के प्रारूप और संरचना पर आपका पूर्ण नियंत्रण है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

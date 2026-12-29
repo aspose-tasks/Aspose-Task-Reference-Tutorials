@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/text-view-configuration/timescale-tiers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace vrstev časové osy Ganttova diagramu v Aspose.Tasks
 
 ## Úvod
@@ -92,9 +88,3 @@ Aspose.Tasks rozhodně poskytuje rozsáhlé možnosti přizpůsobení pro zobraz
 Jistě můžete prozkoumat různé formáty a styly pro reprezentaci časové osy, aby co nejlépe odpovídaly kontextu vašeho projektu.
 ### Existuje komunitní fórum pro podporu Aspose.Tasks?
  Ano, navštivte[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) za podporu komunity a diskuze.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /tr/net/text-view-configuration/timescale-tiers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Gantt Grafiği Zaman Ölçeği Katmanlarını Yapılandırma
 
 ## giriiş
@@ -92,9 +88,3 @@ Kesinlikle Aspose.Tasks, Gantt Grafiği görünümünün çeşitli proje gereksi
 Elbette, projenizin bağlamına en iyi şekilde uyacak zaman ölçeği gösterimi için çeşitli formatları ve stilleri keşfedebilirsiniz.
 ### Aspose.Tasks desteği için bir topluluk forumu var mı?
  Evet, ziyaret edin[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) topluluk desteği ve tartışmalar için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /ru/java/project-management/determine-version/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить версию проекта – учебник Aspose Tasks для Java
 
 В этом **учебнике Aspose Tasks для Java** вы узнаете, **как получить версию проекта** Microsoft Project и также, как **получить дату последнего сохранения**, используя библиотеку Aspose.Tasks для Java. Знание версии файла и метки времени сохранения помогает избежать проблем совместимости, обеспечить политику миграции и вести точные журналы аудита. Мы пройдем каждый шаг — от настройки окружения до вывода версии и даты — чтобы вы могли внедрить эту проверку в любое Java‑приложение с уверенностью.
@@ -173,15 +169,8 @@ A: Загрузите старый файл, затем сохраните ег�
 **Тестировано с:** Aspose.Tasks for Java 24.11  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебники
 
 - [Установить дату начала проекта в MS Project с помощью Aspose.Tasks для Java](/tasks/java/project-properties/write-project-info/)
 - [Прочитать базу данных Microsoft Project с Aspose.Tasks для Java](/tasks/java/project-data-reading/read-project-database/)
 - [Сохранить проект как шаблон, CSV и текст с Aspose.Tasks для Java](/tasks/java/project-file-operations/save-csv-text-template/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

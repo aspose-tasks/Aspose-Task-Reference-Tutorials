@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/saving-options/html-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile MS Project'i HTML olarak kaydedin
 
 ## giriiş
@@ -63,9 +59,3 @@ C: Evet, Aspose.Tasks, çok çeşitli Microsoft Project dosya sürümlerini dest
 C: Kesinlikle, gereksinimlerinize göre projenizin belirli sayfalarını veya bölümlerini çıkarabilir ve ekleyebilirsiniz.
 ### S: Aspose.Tasks'ın deneme sürümü mevcut mu?
 C: Evet, satın almadan önce özelliklerini keşfetmek için Aspose.Tasks'ın ücretsiz deneme sürümüne erişebilirsiniz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

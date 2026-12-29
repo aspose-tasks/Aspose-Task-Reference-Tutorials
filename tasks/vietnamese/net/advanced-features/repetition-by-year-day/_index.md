@@ -13,10 +13,6 @@ url: /vi/net/advanced-features/repetition-by-year-day/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lập lịch công việc quản lý dự án với việc lặp lại ngày trong năm trong Aspose.Tasks
 
 ## Giới thiệu
@@ -140,10 +136,3 @@ A: Thực tế, Aspose.Tasks được thiết kế để đáp ứng nhu cầu c
 **Cập nhật lần cuối:** 2026-04-03  
 **Kiểm thử với:** Aspose.Tasks 24.12 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

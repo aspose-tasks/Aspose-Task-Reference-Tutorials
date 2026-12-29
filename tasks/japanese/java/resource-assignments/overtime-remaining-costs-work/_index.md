@@ -64,10 +64,6 @@ url: /ja/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasksで残業と作業コストを監視する方法
 
 このチュートリアルでは、Aspose.Tasks for Java を使用して **残業の監視** と作業コストの監視方法を学びます。MPP ファイルの読み込み、リソース割り当ての反復、残業、残作業、コストデータの抽出を順に解説し、プロジェクトをスケジュール通りかつ予算内に保つことができます。
@@ -194,15 +190,8 @@ A: ライセンスは [here](https://purchase.aspose.com/buy) から購入でき
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Tasks for Java を使用した MS Project リソースコストの管理](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks を使用したコスト差異の計算と割り当てコストの管理方法](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks for Java でプロジェクトにリソースを追加する](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

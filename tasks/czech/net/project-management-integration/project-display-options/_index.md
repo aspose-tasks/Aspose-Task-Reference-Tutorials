@@ -7,10 +7,6 @@ weight: 17
 url: /cs/net/project-management-integration/project-display-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace možností zobrazení MS Project v Aspose.Tasks
 
 ## Úvod
@@ -91,9 +87,3 @@ Odpověď: Ne, některé možnosti mohou být specifické pro určité verze MS 
 Odpověď: Ano, můžete resetovat možnosti zobrazení na jejich výchozí hodnoty pomocí Aspose.Tasks API.
 ### Otázka: Existují nějaká omezení programového přizpůsobení možností zobrazení?
 Odpověď: Přestože Aspose.Tasks poskytuje rozsáhlé možnosti přizpůsobení, určité možnosti zobrazení nemusí být programově dostupné kvůli omezením ve formátu souboru MS Project.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

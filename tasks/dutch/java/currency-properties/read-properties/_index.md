@@ -74,10 +74,6 @@ url: /nl/java/currency-properties/read-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe krijg je valutateken java met Aspose.Tasks
 
 ## Inleiding
@@ -202,10 +198,3 @@ Je hebt nu geleerd hoe je **get currency symbol java** en **extract currency cod
 - [currency code java – Hoe instellen in Aspose.Tasks-projecten](/tasks/java/currency-properties/set-properties/)
 - [java project properties – Valutasymbool extraheren uit MPP met Aspose.Tasks voor Java](/tasks/java/currency/currency-symbols/)
 - [Currency Codes Java beheren met Aspose.Tasks](/tasks/java/currency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

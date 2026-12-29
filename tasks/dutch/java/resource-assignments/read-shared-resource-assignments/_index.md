@@ -35,10 +35,6 @@ url: /nl/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lees gedeelde resource‑toewijzingen in Aspose.Tasks
 
 ## Introductie
@@ -134,15 +130,8 @@ U weet nu **hoe toewijzingen te lezen** van gedeelde resources met Aspose.Tasks 
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe toewijzingen te wijzigen – Gedeelde resources lezen met Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Resource‑toewijzingen maken in Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Hoe notities toe te voegen aan resource‑toewijzingen in Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

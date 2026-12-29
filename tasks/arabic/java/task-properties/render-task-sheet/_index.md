@@ -15,10 +15,6 @@ Also code block placeholders remain.
 
 Let's produce final content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المشروع كملف PDF – إنشاء ورقة مهام في Aspose.Tasks
 
 ## المقدمة
@@ -118,10 +114,3 @@ project.save(dataDir + "taskSheet.pdf", options);
 **آخر تحديث:** 2026-02-26  
 **تم الاختبار مع:** Aspose.Tasks for Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

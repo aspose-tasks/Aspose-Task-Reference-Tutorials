@@ -9,10 +9,6 @@ url: /it/net/advanced-features/advanced-and-operation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operazione AND avanzata in Aspose.Tasks
 
 ## Introduzione
@@ -153,10 +149,3 @@ Seguendo i passaggi sopra, ora sai **come combinare più condizioni** usando l'*
 **Ultimo aggiornamento:** 2026-03-16  
 **Testato con:** Aspose.Tasks per .NET (ultima versione)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,10 +77,6 @@ url: /hu/java/calendars/make-standard/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre naptárat – szabványos naptár készítése az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -194,11 +190,3 @@ V: Igen, ingyenes próba verziót tesztelhet a [weboldalon](https://purchase.asp
 - [Naptár hozzáadása projekthez az Aspose.Tasks for Java-val](/tasks/java/calendars/create/)
 - [Hogyan állítsuk be a projekt naptárát Java‑ban az Aspose.Tasks segítségével](/tasks/java/calendars/properties/)
 - [Egyéni naptárkivételek létrehozása az Aspose.Tasks for Java-val](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

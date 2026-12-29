@@ -7,10 +7,6 @@ weight: 19
 url: /ja/net/saving-options/spreadsheet-2003-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project とスプレッドシート 2003 の Aspose.Tasks オプション
 
 ## 導入
@@ -71,9 +67,3 @@ A: Aspose.Tasks for .NET は、最小限の制限付きで、ビュー列の広�
  A: もちろんです！ Aspose.Tasks フォーラムで包括的なサポートとリソースを見つけることができます。[https://forum.aspose.com/c/tasks/15](https://forum.aspose.com/c/tasks/15)では、専門家やコミュニティのメンバーが、直面する可能性のある質問や課題の解決を支援します。
 ### Q: Aspose.Tasks for .NET の一時ライセンスを取得するにはどうすればよいですか?
  A: Aspose.Tasks for .NET の一時ライセンスは、[購入ページ](https://purchase.aspose.com/temporary-license/)を使用すると、ライブラリの全機能を評価できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

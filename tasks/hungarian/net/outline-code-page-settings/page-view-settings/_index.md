@@ -7,10 +7,6 @@ weight: 21
 url: /hu/net/outline-code-page-settings/page-view-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Testreszabhatja az MS Project oldalnézeti beállításait az Aspose.Tasks alkalmazásban
 
 ## Bevezetés
@@ -82,9 +78,3 @@ V: Igen, az oldalnézet beállításait függetlenül módosíthatja minden egye
 V: Az Aspose.Tasks kompatibilis a Microsoft Project 2003 és újabb verzióival.
 ### K: Hol találhatok további segítséget vagy támogatást az Aspose.Tasks-hoz?
  V: Meglátogathatja a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) bármilyen kérdés vagy probléma esetén, amellyel a használat során találkozik.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

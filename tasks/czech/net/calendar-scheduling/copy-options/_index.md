@@ -58,10 +58,6 @@ url: /cs/net/calendar-scheduling/copy-options/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkopírovat data projektu s možnostmi kopírování v Aspose.Tasks
 
 ## Úvod
@@ -213,15 +209,8 @@ copyToOptions.CopyViewData = false;
 project.CopyTo(mppProject, copyToOptions);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Ovládání dat projektu s Aspose.Tasks](/tasks/net/project-management-integration/project-data/)
 - [Ovládání možností ukládání MS Project pro Aspose.Tasks](/tasks/net/saving-options/general-save-options/)
 - [Kalendář a plánování v Aspose.Tasks](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

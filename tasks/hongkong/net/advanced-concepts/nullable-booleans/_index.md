@@ -8,9 +8,7 @@ url: /zh-hant/net/advanced-concepts/nullable-booleans/
 weight: 21
 ---
 
- produce final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+ produce final output.
 
 # 如何在 Aspose.Tasks 中使用可空布林值
 
@@ -172,10 +170,3 @@ A: 您可以在 [here](https://reference.aspose.com/tasks/net/) 找到詳細文�
 **最後更新：** 2026-03-14  
 **測試環境：** Aspose.Tasks for .NET（最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /hu/java/currency-properties/read-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet Java-ban lekérni a pénznem szimbólumát az Aspose.Tasks használatával
 
 ## Bevezetés
@@ -200,10 +196,3 @@ Most már megtanulta, hogyan **get currency symbol java** és **extract currency
 - [currency code java – hogyan állítsuk be az Aspose.Tasks projektekben](/tasks/java/currency-properties/set-properties/)
 - [java project properties – pénznem szimbólum kinyerése MPP-ből az Aspose.Tasks for Java használatával](/tasks/java/currency/currency-symbols/)
 - [Pénznem kódok kezelése Java-val az Aspose.Tasks segítségével](/tasks/java/currency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

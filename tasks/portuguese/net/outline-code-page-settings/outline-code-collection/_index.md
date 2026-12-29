@@ -7,10 +7,6 @@ weight: 11
 url: /pt/net/outline-code-page-settings/outline-code-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Coleção MS Project de códigos de contorno em Aspose.Tasks
 
 ## Introdução
@@ -101,9 +97,3 @@ R: Sim, Aspose.Tasks for .NET oferece suporte a várias versões do Microsoft Pr
 R: Com certeza, Aspose.Tasks for .NET oferece amplas opções para personalizar o formato de saída de acordo com suas necessidades.
 ### P: Onde posso encontrar suporte ou recursos adicionais para Aspose.Tasks for .NET?
  R: Você pode visitar o[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) para qualquer assistência ou dúvida sobre Aspose.Tasks for .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

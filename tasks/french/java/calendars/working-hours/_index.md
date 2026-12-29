@@ -67,10 +67,6 @@ url: /fr/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un calendrier de jours fériés et déterminer les jours ouvrés
 
 La gestion des calendriers de projet est une partie essentielle d’une planification de projet réussie. Dans ce tutoriel, vous allez **ajouter un calendrier de jours fériés**, **déterminer les jours ouvrés** pour toute tâche, et **extraire les heures de travail** d’un calendrier MS Project en utilisant Aspose.Tasks for Java. À la fin du guide, vous pourrez **calculer la durée d’une tâche**, personnaliser les heures de travail, et charger de manière fiable un **fichier MPP** pour récupérer les données dont vous avez besoin — le tout sans installer Microsoft Project.
@@ -220,11 +216,3 @@ Dans ce guide, nous avons démontré comment **ajouter un calendrier de jours f�
 - [Ajouter un calendrier au projet avec Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Ajouter des jours fériés au calendrier et enregistrer en MPP avec Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
 - [Créer des exceptions de calendrier personnalisées avec Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

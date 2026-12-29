@@ -7,10 +7,6 @@ weight: 22
 url: /tr/java/project-management/print-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Sayfaları Ayrı Görüntüye Yazdır
 
 ## giriiş
@@ -83,9 +79,3 @@ C: Evet, Aspose.Tasks for Java'yı Maven veya Gradle projenize uygun bağımlıl
 C: Evet, Aspose.Tasks for Java, proje verilerinin PDF, HTML, XLSX vb. gibi çeşitli formatlara aktarılmasını destekleyerek veri görselleştirme ve raporlamada esneklik sağlar.
 ### S: Aspose.Tasks for Java için topluluk desteği mevcut mu?
  C: Evet, topluluk desteği bulabilir, sorular sorabilir ve diğer kullanıcılarla iletişim kurabilirsiniz.[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

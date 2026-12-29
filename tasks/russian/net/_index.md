@@ -9,10 +9,6 @@ url: /ru/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить проект в PDF с Aspose.Tasks для .NET – Полные руководства
 
 ## Введение
@@ -78,13 +74,6 @@ weight: 10
 Узнайте, как повысить безопасность ваших PDF‑файлов Microsoft Project с помощью Aspose.Tasks для .NET. Изучите техники цифровой подписи и шифрования.
 ### [Aspose.Tasks Управление лицензиями](./license-management/)
 Разблокируйте возможности Aspose.Tasks для .NET с нашими всесторонними руководствами. Управляйте лицензиями и оптимизируйте использование MS Project для эффективного управления проектами.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

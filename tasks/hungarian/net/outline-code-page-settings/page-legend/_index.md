@@ -7,10 +7,6 @@ weight: 18
 url: /hu/net/outline-code-page-settings/page-legend/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Legends konfigurálása az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -91,9 +87,3 @@ V: Az ideiglenes licencek teljes hozzáférést biztosítanak az Aspose.Tasks-ho
 V: Természetesen az Aspose.Tasks for .NET kiterjedt testreszabási lehetőségeket kínál, amelyek lehetővé teszik az oldalak jelmagyarázatainak testreszabását az adott projekt követelményei szerint.
 ### K: Hol találok támogatást vagy közösségi fórumokat az Aspose.Tasks for .NET-hez?
  V: Támogatást kérhet, és kapcsolatba léphet a közösséggel a webhelyen[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15), ahol válaszokat találhat kérdéseire, és kapcsolatba léphet más fejlesztőkkel.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

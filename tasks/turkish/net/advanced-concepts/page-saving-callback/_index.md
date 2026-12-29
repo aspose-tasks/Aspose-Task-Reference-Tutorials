@@ -12,9 +12,7 @@ weight: 12
 
 quote > **Pro tip:** translation.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Aspose.Tasks'te Sayfa Kaydetme Geri Çağrısını Uygulama
 
@@ -147,10 +145,3 @@ C: Yardım için [Aspose.Tasks forumunu](https://forum.aspose.com/c/tasks/15) zi
 **Son Güncelleme:** 2026-03-16  
 **Test Edilen Sürüm:** Aspose.Tasks 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

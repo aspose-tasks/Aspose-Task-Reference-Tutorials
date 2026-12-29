@@ -68,10 +68,6 @@ url: /th/java/project-data-reading/read-specific-gantt-chart-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก gantt เป็น pdf ใน Java – ดึงข้อมูลเฉพาะ
 
 ## บทนำ
@@ -202,8 +198,6 @@ A: เรียก `project.save("output.mpp");` หลังจากทำก�
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-
-
 ```java
 import com.aspose.tasks.DateLabel;
 import com.aspose.tasks.DayType;
@@ -275,11 +269,3 @@ System.out.println("BottomTimescaleTier.Count: " + view.getBottomTimescaleTier()
 - [วิธีบันทึกโครงการเป็น PDF ด้วย Aspose.Tasks – คู่มือการส่งออก](/tasks/java/project-file-operations/save-as-pdf/)
 - [สร้าง PDF โครงการ – ปรับแต่งสเกลเวลาของแผนภูมิ Gantt](/tasks/java/project-file-operations/set-time-scale-count/)
 - [ส่งออกโครงการเป็น PDF และลดช่องว่างระหว่างรายการงานกับส่วนท้ายใน Aspose.Tasks](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

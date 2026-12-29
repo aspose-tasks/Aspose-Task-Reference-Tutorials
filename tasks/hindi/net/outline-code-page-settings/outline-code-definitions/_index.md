@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/outline-code-page-settings/outline-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में MS प्रोजेक्ट आउटलाइन कोड हैंडलिंग परिभाषाएँ
 
 ## परिचय
@@ -97,9 +93,3 @@ outline.Values.Add(value);
 उत्तर: बिल्कुल, .NET के लिए Aspose.Tasks MS प्रोजेक्ट फ़ाइलों से आउटलाइन कोड सहित कस्टम फ़ील्ड को पढ़ने और लिखने का समर्थन करता है।
 ### Q5: क्या .NET के लिए Aspose.Tasks के लिए कोई सामुदायिक मंच है?
  उत्तर: हां, आप .NET के लिए Aspose.Tasks के सामुदायिक मंच में शामिल हो सकते हैं[यहाँ](https://forum.aspose.com/c/tasks/15) प्रश्न पूछने, ज्ञान साझा करने और अन्य डेवलपर्स के साथ सहयोग करने के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

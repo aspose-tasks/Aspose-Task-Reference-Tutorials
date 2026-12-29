@@ -9,10 +9,6 @@ url: /hi/net/advanced-concepts/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में पेज सेविंग कॉलबैक लागू करें
 
 ## परिचय
@@ -75,13 +71,6 @@ Aspose.Tasks का उपयोग करके .NET एप्लिकेश�
 
 ## Aspose.Tasks में OLE ऑब्जेक्ट्स का संग्रह
 Aspose.Tasks for .NET में OLE ऑब्जेक्ट्स को इस व्यापक ट्यूटोरियल के साथ मैनेज करें। प्रोजेक्ट दस्तावेज़ों में एम्बेडेड फ़ाइलों को संभालने में विशेषज्ञता प्राप्त करें, जिससे OLE ऑब्जेक्ट्स का आपके प्रोजेक्ट्स में सहज इंटीग्रेशन सुनिश्चित हो। [Read more](./ole-object-collection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## अक्सर पूछे जाने वाले प्रश्न
 

@@ -7,10 +7,6 @@ weight: 17
 url: /sv/net/text-view-configuration/usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera användningsvyer i Aspose.Tasks
 
 ## Introduktion
@@ -78,9 +74,3 @@ Grattis! Du har framgångsrikt konfigurerat användningsvyer i Aspose.Tasks. Den
  Ja, utforska den kostnadsfria provperioden[här](https://releases.aspose.com/).
 ### F: Behöver du support eller har frågor?
  Besök supportforumet[här](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

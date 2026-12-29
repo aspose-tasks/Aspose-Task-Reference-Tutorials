@@ -41,10 +41,6 @@ url: /hu/java/project-file-operations/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project ütemezés frissítése – Projektfájl műveletek
 
 ## Bevezetés
@@ -176,14 +172,8 @@ A: Hívd meg a `project.reschedule()` metódust a hozzárendelések frissítése
 **Tesztelve:** Aspose.Tasks for Java 24.11  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó tutorialok
 
 - [Hogyan exportáljunk MPP-t Excel-be az Aspose.Tasks for Java‑val](/tasks/java/project-file-operations/save-data-to-excel/)
 - [Hogyan exportáljunk PDF-et az Aspose.Tasks‑ben – Mentés PDF‑ként](/tasks/java/project-file-operations/save-as-pdf/)
 - [Projekt kezdődátum beállítása MS Projectben az Aspose.Tasks for Java‑val](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

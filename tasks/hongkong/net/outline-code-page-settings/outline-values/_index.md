@@ -7,10 +7,6 @@ weight: 16
 url: /zh-hant/net/outline-code-page-settings/outline-values/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 掌握 MS 專案大綱值
 
 ## 介紹
@@ -82,9 +78,3 @@ outline2.Values.Add(value2);
 答：是的，您可以從以下位置購買 Aspose.Tasks 的臨時許可證：[這裡](https://purchase.aspose.com/temporary-license/).
 ### Q：在哪裡可以找到 Aspose.Tasks 的詳細文件？
 答：您可以參考可用的綜合文檔[這裡](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

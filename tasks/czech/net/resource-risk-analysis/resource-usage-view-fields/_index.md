@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/resource-risk-analysis/resource-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kolekce polí zobrazení využití zdrojů v Aspose.Tasks
 
 ## Úvod
@@ -73,9 +69,3 @@ A: Rozhodně! Aspose.Tasks for .NET poskytuje rozsáhlé funkce pro provádění
  Odpověď: Ano, máte přístup k bezplatné zkušební verzi z[webová stránka](https://releases.aspose.com/).
 ### Otázka: Jak mohu získat dočasnou licenci pro Aspose.Tasks pro .NET?
  Odpověď: Můžete získat dočasnou licenci z[nákupní stránku](https://purchase.aspose.com/temporary-license/) pro účely hodnocení.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 21
 url: /net/project-management-integration/project-online-exceptions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Managing MS Project Online Exceptions in Aspose.Tasks
 
 ## Introduction
@@ -80,10 +76,3 @@ A: Detailed documentation for Aspose.Tasks is available [here](https://reference
 A: You can get support from the Aspose.Tasks community forum [here](https://forum.aspose.com/c/tasks/15).
 ### Q: How do I purchase a license for Aspose.Tasks?
 A: You can purchase a license for Aspose.Tasks from the [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

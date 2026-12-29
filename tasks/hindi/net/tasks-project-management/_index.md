@@ -7,10 +7,6 @@ weight: 23
 url: /hi/net/tasks-project-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.कार्य परियोजना प्रबंधन और अनुकूलन
 
 ## परिचय
@@ -136,9 +132,3 @@ Aspose.Tasks का उपयोग करके .NET में MS प्रो�
 .NET के लिए Aspose.Tasks का उपयोग करके समूह मानदंड MS प्रोजेक्ट संग्रह को प्रबंधित करना सीखें। डेवलपर्स के लिए चरण-दर-चरण मार्गदर्शिका.
 ### [Aspose.Tasks के साथ शीर्ष लेख और पाद लेख जानकारी निकालें](./header-footer-information/)
 .NET के लिए Aspose.Tasks का उपयोग करके MS प्रोजेक्ट फ़ाइलों से हेडर और फ़ुटर जानकारी निकालना सीखें। आसान, कुशल और डेवलपर-अनुकूल समाधान।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

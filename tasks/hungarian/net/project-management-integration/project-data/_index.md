@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/project-management-integration/project-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektadatok elsajátítása az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -98,9 +94,3 @@ V: Természetesen az Aspose.Tasks zökkenőmentesen integrálódik más .NET-kö
 V: Igen, az Aspose.Tasks fejlett ütemező algoritmusokat tartalmaz, amelyek segítenek optimalizálni a projektek ütemezését és az erőforrás-felhasználást.
 ### K: Létezik közösségi fórum az Aspose.Tasks felhasználók számára?
  V: Igen, találhat hasznos forrásokat, és kapcsolatba léphet más Aspose.Tasks-felhasználókkal a webhelyen[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

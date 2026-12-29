@@ -8,10 +8,6 @@ url: /zh-hant/java/project-file-operations/update-project-reschedule-work/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 重新排程未完成工作並使用 Aspose.Tasks 更新 MS Project 檔案
 
 ## 簡介
@@ -127,10 +123,3 @@ A：當然。使用 `SaveFileFormat.MPP` 可儲存為原生 Microsoft Project �
 **Last Updated:** 2026-03-29  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

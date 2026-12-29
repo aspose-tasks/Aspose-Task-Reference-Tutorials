@@ -7,10 +7,6 @@ weight: 27
 url: /hi/net/tasks-project-management/group-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में MS प्रोजेक्ट ग्रुप मानदंड का हेरफेर
 
 ## परिचय
@@ -84,9 +80,3 @@ Aspose.Tasks को उच्च प्रदर्शन और विश्व
 हां, Aspose.Tasks .NET फ्रेमवर्क, .NET कोर और .NET स्टैंडर्ड सहित कई .NET प्लेटफार्मों का समर्थन करता है।
 ### क्या Aspose.Tasks के लिए कोई सामुदायिक मंच है जहां मैं सहायता मांग सकता हूं?
  हां, आप यहां जा सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15) प्रश्न पूछने, ज्ञान साझा करने और अन्य उपयोगकर्ताओं के साथ सहयोग करने के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

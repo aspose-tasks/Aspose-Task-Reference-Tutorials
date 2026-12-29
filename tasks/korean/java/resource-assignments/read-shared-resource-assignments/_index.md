@@ -34,10 +34,6 @@ url: /ko/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 공유 리소스 할당 읽기
 
 ## 소개
@@ -133,14 +129,8 @@ A: 예, Aspose.Tasks 포럼에서 도움을 받을 수 있습니다 [here](https
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [할당 수정 방법 – Aspose와 함께 공유 리소스 읽기](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Aspose.Tasks에서 리소스 할당 만들기](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks에서 리소스 할당에 메모 추가하는 방법](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

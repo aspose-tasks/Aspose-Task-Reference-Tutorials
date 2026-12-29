@@ -54,10 +54,6 @@ url: /pl/java/resource-assignments/assignment-cost/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obliczyć odchylenie i zarządzać kosztami przydziałów przy użyciu Aspose.Tasks
 
 ## Wprowadzenie
@@ -177,15 +173,8 @@ A: Biblioteka przechowuje surowe wartości liczbowe; wszelką wymaganą konwersj
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Zarządzaj budżetem przydziałów Java przy użyciu Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Zarządzaj kosztami zasobów MS Project przy użyciu Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [Tworzenie przydziałów zasobów w Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

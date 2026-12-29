@@ -49,10 +49,6 @@ url: /vi/java/task-properties/add-extended-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo thuộc tính mở rộng cho tác vụ với Aspose.Tasks Java
 
 ## Giới thiệu
@@ -193,11 +189,3 @@ project.save(dataDir + "PlainTextExtendedAttribute_out.mpp", SaveFileFormat.Mpp)
 - [Các cột tùy chỉnh và thuộc tính mở rộng trong quản lý dự án Java](/tasks/java/project-management/extended-attributes/)
 - [Đọc thuộc tính mở rộng của tác vụ với Aspose.Tasks cho Java](/tasks/java/task-properties/extended-task-attributes/)
 - [Cách tạo dự án aspose.tasks – Đặt thuộc tính mới cho tác vụ](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

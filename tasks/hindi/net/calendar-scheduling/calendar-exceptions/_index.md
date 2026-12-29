@@ -13,10 +13,6 @@ url: /hi/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ कैलेंडर अपवाद हटाएँ
 
 ## परिचय
@@ -193,10 +189,3 @@ public void DefineCalendarExceptions()
 **अंतिम अद्यतन:** 2026-04-13  
 **परीक्षित संस्करण:** Aspose.Tasks for .NET (latest release)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

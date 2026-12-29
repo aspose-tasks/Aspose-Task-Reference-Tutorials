@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/outline-code-page-settings/outline-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks for .NET 中管理项目大纲代码
 
 ## 介绍
@@ -77,9 +73,3 @@ foreach (var task in project.RootTask.SelectAllChildTasks())
 答：是的，您可以从网站下载 Aspose.Tasks 的免费试用版来评估其特性和功能。
 ### 问：我在哪里可以获得 Aspose.Tasks 的支持？
 答：您可以通过访问论坛获得 Aspose.Tasks 的支持：[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15).## 完整源代码
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /vi/java/resource-assignments/leveling-delay-properties/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Phân công Nguồn lực với Aspose.Tasks cho Java
 
 Trong hướng dẫn toàn diện này, bạn sẽ học **how to create resource assignment aspotasks** bằng cách sử dụng thư viện Aspose.Tasks cho Java. Cho dù bạn đang xây dựng một công cụ lập lịch tùy chỉnh, tự động hoá việc cập nhật dự án hàng loạt, hoặc chỉ đơn giản cần thao tác các tệp Microsoft Project mà không cần ứng dụng desktop, việc nắm vững các bước này sẽ giúp bạn giữ dữ liệu dự án chính xác và hoàn toàn kiểm soát được.
@@ -174,11 +170,3 @@ A: Yêu cầu giấy phép tạm thời từ [temporary license page](https://pu
 - [Tạo Phân công Nguồn lực trong Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Quản lý Ngân sách Phân công Java bằng Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Cách Dừng Phân công và Tiếp tục Phân công Nguồn lực trong Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

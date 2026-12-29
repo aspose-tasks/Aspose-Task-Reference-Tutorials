@@ -74,10 +74,6 @@ url: /pl/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać własną właściwość w Aspose.Tasks dla .NET
 
 ## Wprowadzenie
@@ -233,10 +229,3 @@ A: Możesz odwiedzić forum Aspose.Tasks [Aspose.Tasks forum](https://forum.aspo
 - [Jak odczytać wbudowane właściwości projektu przy użyciu Aspose.Tasks dla .NET](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [Zarządzaj kolekcją atrybutów MS Project w Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [Typy własnych pól Aspose.Tasks – Kalendarz i harmonogramowanie](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

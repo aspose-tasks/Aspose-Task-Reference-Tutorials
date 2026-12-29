@@ -7,10 +7,6 @@ weight: 16
 url: /tr/net/project-management-integration/project-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Proje Verilerinde Uzmanlaşmak
 
 ## giriiş
@@ -98,9 +94,3 @@ C: Aspose.Tasks kesinlikle diğer .NET kütüphaneleriyle sorunsuz bir şekilde 
 C: Evet, Aspose.Tasks, proje zaman çizelgelerini ve kaynak kullanımını optimize etmenize yardımcı olacak gelişmiş planlama algoritmaları içerir.
 ### S: Aspose.Tasks kullanıcıları için bir topluluk forumu var mı?
  C: Evet, yararlı kaynaklar bulabilir ve diğer Aspose.Tasks kullanıcılarıyla iletişim kurabilirsiniz.[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

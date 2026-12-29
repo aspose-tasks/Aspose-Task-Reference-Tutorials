@@ -74,10 +74,6 @@ url: /vi/java/project-data-reading/read-project-database/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu dự án dưới dạng PDF và đọc cơ sở dữ liệu Microsoft Project bằng Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -207,11 +203,3 @@ Bằng cách làm theo hướng dẫn từng bước này, bạn đã biết cá
 - [Cách lưu dự án dưới dạng PDF với Aspose.Tasks – Hướng dẫn xuất](/tasks/java/project-file-operations/save-as-pdf/)
 - [Lưu dự án dưới dạng PDF – Render Task Sheet với Aspose.Tasks cho Java](/tasks/java/task-properties/render-task-sheet/)
 - [Xuất dự án ra PDF và giảm khoảng cách giữa danh sách tác vụ và chân trang trong Aspose.Tasks](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /pt/java/project-data-reading/read-specific-gantt-chart-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar gantt para pdf em Java – extrair dados específicos
 
 ## Introdução
@@ -277,11 +273,3 @@ System.out.println("BottomTimescaleTier.Count: " + view.getBottomTimescaleTier()
 - [Como salvar projeto como PDF com Aspose.Tasks – Guia de Exportação](/tasks/java/project-file-operations/save-as-pdf/)
 - [Criar PDF de Projeto – Personalizar escala de tempo do diagrama de Gantt](/tasks/java/project-file-operations/set-time-scale-count/)
 - [Exportar projeto para PDF e reduzir espaço entre lista de tarefas e rodapé no Aspose.Tasks](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

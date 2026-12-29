@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/task-table-management/configuring-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasi Tabel Master di Aspose.Tasks untuk .NET
 
 ## Perkenalan
@@ -74,9 +70,3 @@ Selamat! Anda telah berhasil mengonfigurasi tabel di Aspose.Tasks untuk .NET. Tu
  A: Ya, Anda dapat menjelajahi versi uji coba gratisnya[Di Sini](https://releases.aspose.com/).
 ### T: Di mana saya dapat membeli Aspose.Tasks?
  A: Anda dapat membeli lisensi penuhnya[Di Sini](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

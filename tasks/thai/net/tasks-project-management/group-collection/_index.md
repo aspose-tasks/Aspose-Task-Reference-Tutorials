@@ -7,10 +7,6 @@ weight: 26
 url: /th/net/tasks-project-management/group-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการคอลเลกชันโครงการใน Aspose.Tasks
 
 ## การแนะนำ
@@ -114,9 +110,3 @@ Aspose.Tasks สำหรับ .NET กำหนดเป้าหมายไ�
  คุณสามารถรับการสนับสนุนสำหรับ Aspose.Tasks สำหรับ .NET ผ่านทาง[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 ### มีรุ่นทดลองใช้สำหรับ Aspose.Tasks สำหรับ .NET หรือไม่
  ใช่ คุณสามารถดาวน์โหลด Aspose.Tasks สำหรับ .NET เวอร์ชันทดลองใช้ฟรีได้จาก[เว็บไซต์](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

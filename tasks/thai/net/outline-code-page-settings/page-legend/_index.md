@@ -7,10 +7,6 @@ weight: 18
 url: /th/net/outline-code-page-settings/page-legend/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดค่า MS Project Legends ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -91,9 +87,3 @@ project.Save(DataDir + "WorkWithPageLegend_out.mpp", SaveFileFormat.Mpp);
 ตอบ: แน่นอนว่า Aspose.Tasks สำหรับ .NET มีตัวเลือกการปรับแต่งที่หลากหลาย ซึ่งช่วยให้คุณปรับแต่งคำอธิบายเพจตามความต้องการของโปรเจ็กต์เฉพาะของคุณได้
 ### ถาม: ฉันจะหาการสนับสนุนหรือฟอรัมชุมชนสำหรับ Aspose.Tasks สำหรับ .NET ได้ที่ไหน
  ตอบ: คุณสามารถขอรับการสนับสนุนและมีส่วนร่วมกับชุมชนได้ที่[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15)ซึ่งคุณสามารถค้นหาคำตอบสำหรับคำถามและโต้ตอบกับนักพัฒนาคนอื่นๆ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

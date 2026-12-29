@@ -7,10 +7,6 @@ weight: 17
 url: /vi/net/task-table-management/task-baseline-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bộ sưu tập các đường cơ sở của nhiệm vụ trong Aspose.Tasks
 
 ## Giới thiệu
@@ -74,9 +70,3 @@ Trả lời: Aspose.Tasks cho .NET không áp đặt giới hạn nghiêm ngặt
 Đ: Chắc chắn rồi! Bạn có toàn quyền kiểm soát định dạng khi in chi tiết cơ bản, cho phép bạn điều chỉnh nó theo yêu cầu cụ thể của mình.
 ### Hỏi: Tôi có thể tìm kiếm trợ giúp ở đâu nếu gặp phải vấn đề hoặc có thêm câu hỏi?
  Đáp: Hãy ghé thăm[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) để được hỗ trợ tận tình và hỗ trợ cộng đồng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

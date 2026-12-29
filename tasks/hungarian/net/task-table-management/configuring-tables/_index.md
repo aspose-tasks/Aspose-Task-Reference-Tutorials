@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/task-table-management/configuring-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master Table Configuration in Aspose.Tasks for .NET
 
 ## Bevezetés
@@ -74,9 +70,3 @@ Gratulálunk! Sikeresen konfigurálta a táblákat az Aspose.Tasks for .NET-ben.
  V: Igen, felfedezheti az ingyenes próbaverziót[itt](https://releases.aspose.com/).
 ### K: Hol vásárolhatom meg az Aspose.Tasks-t?
  V: Megvásárolhatja a teljes licencet[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

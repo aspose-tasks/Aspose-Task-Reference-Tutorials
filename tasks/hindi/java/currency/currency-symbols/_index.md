@@ -65,10 +65,6 @@ url: /hi/java/currency/currency-symbols/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java का उपयोग करके mpp से मुद्रा प्रतीक निकालें
 
 ## परिचय
@@ -163,10 +159,3 @@ A: मूल्यांकन उद्देश्यों के लिए �
 - [Project Properties Java – Aspose.Tasks के साथ मेटाडेटा पढ़ें](/tasks/java/project-properties/)
 - [Aspose.Tasks के साथ MS Project से मुद्रा कैसे प्राप्त करें](/tasks/java/currency/currency-codes/)
 - [Aspose.Tasks for Java का उपयोग करके MS Project में प्रोजेक्ट प्रारंभ तिथि सेट करें](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

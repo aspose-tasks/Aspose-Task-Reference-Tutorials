@@ -7,10 +7,6 @@ weight: 12
 url: /th/net/rate-recurring-tasks/recurring-intervals/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ช่วงเวลาที่เกิดซ้ำของโครงการ MS ได้อย่างง่ายดายใน Aspose.Tasks
 
 ## การแนะนำ
@@ -109,9 +105,3 @@ project.Save(DataDir + "WorkWithRecurringInterval_out.pdf", SaveFileFormat.Pdf);
  ใช่ คุณสามารถซื้อใบอนุญาตชั่วคราวได้จาก[ที่นี่](https://purchase.aspose.com/temporary-license/).
 ### ฉันจะหาเอกสารฉบับสมบูรณ์สำหรับ Aspose.Tasks for .NET ได้ที่ไหน
  สามารถดูเอกสารฉบับสมบูรณ์ได้[ที่นี่](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/rate-recurring-tasks/report-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master MS Project Reporting s Aspose.Tasks
 
 ## Úvod
@@ -61,9 +57,3 @@ Odpověď: Ano, Aspose.Tasks pro .NET můžete používat v komerčních projekt
  Odpověď: Můžete získat podporu od komunity[tady](https://forum.aspose.com/c/tasks/15).
 ### Q5: Jak stáhnu Aspose.Tasks for .NET?
  A: Aspose.Tasks pro .NET si můžete stáhnout z[tady](https://releases.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

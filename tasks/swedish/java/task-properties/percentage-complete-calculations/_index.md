@@ -9,10 +9,6 @@ url: /sv/java/task-properties/percentage-complete-calculations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektledning Java: Beräkna uppgiftens färdighetsprocent med Aspose.Tasks
 
 ## Introduktion
@@ -130,10 +126,3 @@ A: Ja, du kan ladda filer som exporterats från Project Online så länge de spa
 **Senast uppdaterad:** 2026-02-23  
 **Testat med:** Aspose.Tasks for Java 24.11 (latest)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

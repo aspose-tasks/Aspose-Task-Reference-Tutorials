@@ -7,10 +7,6 @@ weight: 10
 url: /net/task-table-management/configuring-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master Table Configuration in Aspose.Tasks for .NET
 
 ## Introduction
@@ -74,10 +70,3 @@ A: Refer to the [Aspose.Tasks .NET documentation](https://reference.aspose.com/t
 A: Yes, you can explore the free trial version [here](https://releases.aspose.com/).
 ### Q: Where can I purchase Aspose.Tasks?
 A: You can buy the full license [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

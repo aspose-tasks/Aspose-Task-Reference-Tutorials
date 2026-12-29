@@ -66,10 +66,6 @@ url: /zh-hant/java/resource-management/create-resources/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.Tasks 為 Microsoft Project 添加資源
 
 ## 簡介
@@ -154,10 +150,3 @@ A: 此範例相容於所有近期版本；我們測試於 Aspose.Tasks 24.x for 
 - [如何建立資源 – 使用 Aspose.Tasks for Java 的資源管理](/tasks/java/resource-management/)
 - [使用 Aspose.Tasks for Java 管理 Microsoft Project 資源成本](/tasks/java/resource-management/resource-cost/)
 - [如何在 Aspose.Tasks 中添加資源至專案並處理層級延遲屬性](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

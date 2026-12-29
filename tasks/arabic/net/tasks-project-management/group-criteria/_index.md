@@ -7,10 +7,6 @@ weight: 27
 url: /ar/net/tasks-project-management/group-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التلاعب بمعايير مجموعة مشروع MS في Aspose.Tasks
 
 ## مقدمة
@@ -84,9 +80,3 @@ Console.WriteLine("Ascending/Descending: " + criterion.Ascending);
 نعم، يدعم Aspose.Tasks منصات .NET المتعددة بما في ذلك .NET Framework و.NET Core و.NET Standard.
 ### هل يوجد منتدى مجتمعي لـ Aspose.Tasks حيث يمكنني طلب المساعدة؟
  نعم يمكنك زيارة[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15) لطرح الأسئلة ومشاركة المعرفة والتعاون مع المستخدمين الآخرين.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

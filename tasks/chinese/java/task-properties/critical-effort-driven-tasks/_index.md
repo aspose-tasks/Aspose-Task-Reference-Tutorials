@@ -48,10 +48,6 @@ url: /zh/java/task-properties/critical-effort-driven-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.Tasks 管理关键任务和工作量驱动任务
 
 ## 快速答案
@@ -176,11 +172,3 @@ for (Task tsk : collector.getTasks()) {
 - [关键路径 MS Project – Aspose.Tasks Java 教程](/tasks/java/project-management/critical-path/)
 - [在 Aspose.Tasks 中创建项目管理任务依赖关系](/tasks/java/task-links/create-task-link/)
 - [项目管理 Java：使用 Aspose.Tasks 的任务完成百分比](/tasks/java/task-properties/percentage-complete-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

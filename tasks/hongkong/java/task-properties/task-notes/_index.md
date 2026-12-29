@@ -8,10 +8,6 @@ url: /zh-hant/java/task-properties/task-notes/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立專案任務 Java – 任務備註與 Aspose.Tasks
 
 ## 介紹
@@ -102,10 +98,3 @@ A: Yes, as long as the RTF string is encoded correctly (UTF‑8) and the appropr
 **最後更新：** 2026-03-03  
 **測試環境：** Aspose.Tasks for Java 24.11 (latest)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

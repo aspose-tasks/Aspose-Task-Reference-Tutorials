@@ -7,10 +7,6 @@ weight: 16
 url: /de/net/view-wbs-code-configuration/wbs-sequences/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beherrschen von WBS-Sequenzen mit Aspose.Tasks für .NET
 
 ## Einführung
@@ -80,9 +76,3 @@ Absolut! Aspose.Tasks bietet Flexibilität bei der Definition von WBS-Codes ents
  Besuche den[Aspose.Tasks-Forum](https://forum.aspose.com/c/tasks/15) um mit der Community in Kontakt zu treten und Hilfe zu suchen.
 ### Sind temporäre Lizenzen verfügbar?
  Ja, Sie können eine erhalten[temporäre Lizenz](https://purchase.aspose.com/temporary-license/) zu Testzwecken.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

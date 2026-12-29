@@ -7,10 +7,6 @@ weight: 21
 url: /zh-hant/net/outline-code-page-settings/page-view-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中自訂 MS Project 頁面視圖設定
 
 ## 介紹
@@ -82,9 +78,3 @@ project.Save(DataDir + "ProjectWithComments_out.pdf", SaveFileFormat.Pdf);
 答：Aspose.Tasks 提供與 Microsoft Project 2003 及更高版本的兼容性。
 ### Q：我可以在哪裡找到有關 Aspose.Tasks 的進一步幫助或支援？
 答：您可以訪問[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15)對於您在使用過程中遇到的任何疑問或問題。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

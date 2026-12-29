@@ -55,10 +55,6 @@ url: /ja/java/resource-assignments/deal-with-variances/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java を使用したプロジェクトのばらつきの処理方法
 
 ## はじめに
@@ -165,15 +161,8 @@ A: はい、[here](https://releases.aspose.com/) から Aspose.Tasks の無料�
 **テスト環境:** Aspose.Tasks 24.12 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Tasks を使用したプロジェクトコスト監視 - 残業と作業](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Aspose.Tasks for Java を使用した MS Project リソースコストの管理](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks for Java を使用して MS Project のプロジェクト開始日を設定する](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

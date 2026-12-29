@@ -10,10 +10,6 @@ url: /fr/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment gérer les heures supplémentaires dans les tâches avec Aspose.Tasks
 
 ## Introduction
@@ -111,10 +107,3 @@ Aspose.Tasks for Java simplifie **la gestion des heures supplémentaires** dans 
 **Dernière mise à jour :** 2026-02-23  
 **Testé avec :** Aspose.Tasks for Java (latest version)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /sv/net/advanced-features/working-with-availability-periods/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till resurs i projekt och ange tillgänglighet i Aspose.Tasks
 
 ## Introduktion
@@ -134,10 +130,3 @@ A5: Ja, tillfälliga licenser finns tillgängliga [här](https://purchase.aspose
 **Senast uppdaterad:** 2026-04-06  
 **Testad med:** Aspose.Tasks för .NET (senaste stabila versionen)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

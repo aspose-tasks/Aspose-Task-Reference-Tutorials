@@ -60,10 +60,6 @@ url: /zh-hant/java/project-properties/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 專案屬性
 
 ## 介紹
@@ -155,11 +151,3 @@ A: 在存取屬性之前，使用 `new Project(filePath, new LoadOptions(passwor
 - [如何使用 Aspose.Tasks for Java 讀取 Microsoft Project 的專案資訊](/tasks/java/project-properties/read-project-info/)
 - [在 Java 中載入 MPP 檔案 - 使用 Aspose.Tasks 管理專案屬性](/tasks/java/project-management/default-properties/)
 - [使用 Aspose.Tasks for Java 設定 MS Project 的專案開始日期](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

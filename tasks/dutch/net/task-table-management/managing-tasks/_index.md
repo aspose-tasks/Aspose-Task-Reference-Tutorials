@@ -7,10 +7,6 @@ weight: 15
 url: /nl/net/task-table-management/managing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Taken beheren in Aspose.Tasks
 
 ## Invoering
@@ -150,9 +146,3 @@ A: Ja, Aspose.Tasks ondersteunt verschillende .NET-frameworks, waardoor compatib
 EEN: Absoluut! Aspose.Tasks biedt uitgebreide aanpassingsmogelijkheden voor taakeigenschappen. Raadpleeg de documentatie voor meer details.
 ### Vraag: Hoe krijg ik ondersteuning voor Aspose.Tasks?
  A: Bezoek de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) voor gemeenschapsondersteuning en discussies.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

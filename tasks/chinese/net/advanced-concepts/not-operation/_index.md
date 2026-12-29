@@ -8,10 +8,6 @@ url: /zh/net/advanced-concepts/not-operation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中的过滤任务非操作
 
 ## Introduction
@@ -151,10 +147,3 @@ A: 请访问[Aspose.Tasks 文档页面](https://reference.aspose.com/tasks/net/)
 **Last Updated:** 2026-03-14  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

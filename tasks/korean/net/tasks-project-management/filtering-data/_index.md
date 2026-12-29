@@ -7,10 +7,6 @@ weight: 16
 url: /ko/net/tasks-project-management/filtering-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용한 효율적인 데이터 필터링
 
 ## 소개
@@ -84,9 +80,3 @@ A: 물론 여러 필터를 결합하여 Aspose.Tasks에서 데이터 추출 및 
  A: 그렇습니다, 당신은 포괄적인 내용을 참조할 수 있습니다[선적 서류 비치](https://reference.aspose.com/tasks/net/) 자세한 안내는 Aspose.Tasks에서 제공됩니다.
 ### Q: Aspose.Tasks 사용자에게 기술 지원이 제공됩니까?
  A: 예, 다음을 통해 기술 지원을 받을 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15) 귀하가 직면하는 모든 질문이나 문제에 대해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

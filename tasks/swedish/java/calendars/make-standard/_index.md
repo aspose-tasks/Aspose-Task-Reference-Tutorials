@@ -77,10 +77,6 @@ url: /sv/java/calendars/make-standard/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till standardkalender aspose.tasks i Java
 
 ## Introduktion
@@ -197,10 +193,3 @@ A: Ja, du kan utforska en gratis provversion som finns på [Aspose‑webbplatsen
 - [Lägg till kalender i projekt med Aspose.Tasks för Java](/tasks/java/calendars/create/)
 - [Hur man ställer in projektkalender i Java med Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Skapa anpassade kalenderexceptioner med Aspose.Tasks för Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

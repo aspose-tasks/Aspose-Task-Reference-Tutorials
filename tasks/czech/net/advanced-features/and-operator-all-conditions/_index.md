@@ -9,10 +9,6 @@ url: /cs/net/advanced-features/and-operator-all-conditions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití operátoru AND ve všech podmínkách s Aspose.Tasks
 
 ## Úvod
@@ -139,13 +135,6 @@ A: Ano, můžete přistupovat ke komunitnímu fóru Aspose.Tasks [here](https://
 ## Závěr
 
 Na závěr, využití **use and operator** ve všech podmínkách s Aspose.Tasks pro .NET vám umožňuje efektivně filtrovat úkoly projektu na základě více kritérií současně. Dodržením krok‑za‑krokem průvodce v tomto tutoriálu můžete tuto funkci bez problémů začlenit do svého pracovního postupu projektového řízení, čímž zvýšíte produktivitu a organizaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

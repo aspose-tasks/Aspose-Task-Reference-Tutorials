@@ -13,10 +13,6 @@ url: /cs/net/advanced-features/repetition-by-year-day/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Plánování úkolů v projektovém řízení s opakováním podle dne v roce v Aspose.Tasks
 
 ## Úvod
@@ -133,10 +129,3 @@ A: Ano, Aspose.Tasks je navržen tak, aby vyhovoval potřebám vývojářů prac
 **Poslední aktualizace:** 2026-04-03  
 **Testováno s:** Aspose.Tasks 24.12 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

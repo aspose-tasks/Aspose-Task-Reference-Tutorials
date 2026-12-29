@@ -74,10 +74,6 @@ url: /tr/java/project-data-reading/read-project-database/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projeyi PDF olarak kaydedin ve Microsoft Project veritabanını Aspose.Tasks for Java ile okuyun
 
 ## Giriş
@@ -205,10 +201,3 @@ Bu adım‑adım kılavuzu izleyerek artık **read Microsoft Project database**,
 - [Aspose.Tasks ile Projeyi PDF Olarak Kaydetme – Dışa Aktarma Kılavuzu](/tasks/java/project-file-operations/save-as-pdf/)
 - [Projeyi PDF Olarak Kaydet – Aspose.Tasks for Java ile Görev Sayfasını Oluşturma](/tasks/java/task-properties/render-task-sheet/)
 - [Projeyi PDF Olarak Dışa Aktar ve Aspose.Tasks'te Görev Listesi ile Altbilgi Arasındaki Boşluğu Azalt](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

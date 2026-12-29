@@ -7,10 +7,6 @@ weight: 14
 url: /ko/net/outline-code-page-settings/outline-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 Microsoft 프로젝트 개요 마스크 마스터하기
 
 ## 소개
@@ -82,9 +78,3 @@ A: 실제로, 다음을 방문하실 수 있습니다.[Aspose.Tasks 포럼](http
  답: 물론이죠! Aspose.Tasks의 무료 평가판에 액세스할 수 있습니다.[여기](https://releases.aspose.com/).
 ### Q: Aspose.Tasks에 대한 임시 라이선스는 어디서 얻을 수 있나요?
  A: 평가 또는 테스트 목적으로 임시 라이선스가 필요한 경우 임시 라이선스를 얻을 수 있습니다.[여기](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

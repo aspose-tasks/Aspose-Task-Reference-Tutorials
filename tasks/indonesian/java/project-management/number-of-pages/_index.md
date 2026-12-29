@@ -15,10 +15,6 @@ url: /id/java/project-management/number-of-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghitung Halaman di Java dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -131,10 +127,3 @@ Dengan menguasai alur kerja **how to count pages**, Anda dapat secara programati
 **Terakhir Diperbarui:** 2026-04-24  
 **Diuji Dengan:** Aspose.Tasks 24.12 for Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

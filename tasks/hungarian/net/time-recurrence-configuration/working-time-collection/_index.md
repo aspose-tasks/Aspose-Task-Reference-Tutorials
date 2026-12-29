@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/time-recurrence-configuration/working-time-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A munkaidő elsajátítása az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -120,9 +116,3 @@ Biztosan! Az Aspose.Tasks zökkenőmentesen integrálható más .NET-könyvtára
  Igen, az Aspose.Tasks szolgáltatást ingyenes próbaverzióval fedezheti fel, ha ellátogat[ez a link](https://releases.aspose.com/).
 ### Hol kérhetek támogatást az Aspose.Tasks-hoz?
  Bármilyen kérdéssel vagy segítséggel kapcsolatban keresse fel a[Aspose.Tasks támogatási fórum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

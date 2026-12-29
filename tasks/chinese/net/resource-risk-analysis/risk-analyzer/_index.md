@@ -7,10 +7,6 @@ weight: 20
 url: /zh/net/resource-risk-analysis/risk-analyzer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 分析 MS 项目风险
 
 ## 介绍
@@ -104,9 +100,3 @@ analysisResult.SaveReport(DataDir + "AnalysisReport_out.pdf");
 答：Aspose.Tasks 主要针对 .NET 语言，但它也提供对 Java 的支持。
 ### 问：在哪里可以找到对 Aspose.Tasks 的额外支持？
 答：您可以浏览 Aspose.Tasks 文档或访问支持[论坛]( https://forum.aspose.com/c/tasks/15)寻求帮助。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

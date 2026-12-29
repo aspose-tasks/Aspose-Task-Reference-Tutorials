@@ -13,10 +13,6 @@ url: /hi/java/project-management/fiscal-year-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में XML कैसे सहेजें और वित्तीय वर्ष प्रबंधित करें
 
 ## परिचय
@@ -130,10 +126,3 @@ Aspose.Tasks for Java में वित्तीय वर्ष गुणो�
 **अंतिम अपडेट:** 2026-04-01  
 **परीक्षण किया गया:** Aspose.Tasks for Java 24.12 (लेखन के समय नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

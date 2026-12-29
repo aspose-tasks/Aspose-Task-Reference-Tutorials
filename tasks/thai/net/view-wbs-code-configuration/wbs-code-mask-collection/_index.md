@@ -7,10 +7,6 @@ weight: 15
 url: /th/net/view-wbs-code-configuration/wbs-code-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้มาสก์โค้ด WBS ด้วย Aspose.Tasks สำหรับ .NET
 
 ## การแนะนำ
@@ -145,9 +141,3 @@ foreach (var childTask in otherChildTasks)
 ตอบ: รหัส WBS ช่วยจัดระเบียบและจัดโครงสร้างงานโครงการตามลำดับชั้น ซึ่งเป็นแนวทางที่เป็นระบบในการวางแผนโครงการ
 ### ถาม: ฉันสามารถปรับแต่งรูปแบบของรหัส WBS ใน Aspose.Tasks สำหรับ .NET ได้หรือไม่
 ตอบ: แน่นอน คุณสามารถควบคุมรูปแบบและโครงสร้างของโค้ด WBS ได้อย่างสมบูรณ์โดยใช้ Aspose.Tasks สำหรับ .NET
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

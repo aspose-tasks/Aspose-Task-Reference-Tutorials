@@ -41,10 +41,6 @@ url: /vi/java/project-file-operations/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật Lịch trình MS Project – Các thao tác tệp dự án
 
 ## Giới thiệu
@@ -194,15 +190,8 @@ Học cách viết tóm tắt dự án MPP trong Java sử dụng Aspose.Tasks. 
 **Kiểm tra với:** Aspose.Tasks for Java 24.11  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách xuất MPP sang Excel với Aspose.Tasks cho Java](/tasks/java/project-file-operations/save-data-to-excel/)
 - [Cách xuất PDF trong Aspose.Tasks – Save As PDF](/tasks/java/project-file-operations/save-as-pdf/)
 - [Đặt Ngày Bắt đầu Dự án trong MS Project bằng Aspose.Tasks cho Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

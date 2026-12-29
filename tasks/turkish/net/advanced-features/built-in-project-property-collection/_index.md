@@ -10,10 +10,6 @@ url: /tr/net/advanced-features/built-in-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te Dahili Proje Özellikleri Toplamı
 
 ## Giriş
@@ -134,10 +130,3 @@ A7: İstediğiniz formatı belirterek `project.Save("UpdatedProject.mpp")` çağ
 **Son Güncelleme:** 2026-03-21  
 **Test Edilen Sürüm:** Aspose.Tasks 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

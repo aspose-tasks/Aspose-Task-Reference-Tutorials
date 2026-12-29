@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/text-view-configuration/text-item-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Panduan Kustomisasi Jenis Item Teks di Aspose.Tasks
 
 ## Perkenalan
@@ -80,9 +76,3 @@ Selamat! Anda baru saja mempelajari permukaan penanganan tipe item teks di Aspos
 J: Jelajahi tutorial lainnya di dokumentasi Aspose.Tasks.
 ### T: Di mana saya dapat membeli Aspose.Tasks untuk .NET?
  A: Beli perpustakaan[Di Sini](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

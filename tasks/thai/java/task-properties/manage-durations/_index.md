@@ -15,9 +15,7 @@ Check any other text: "step-by-step" not needed.
 
 Make sure we keep markdown formatting.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # เพิ่มงานลงในโครงการและจัดการระยะเวลาโดยใช้ Aspose.Tasks
 
@@ -143,10 +141,3 @@ A: API จะโยน `ArgumentOutOfRangeException` ตรวจสอบให
 **อัปเดตล่าสุด:** 2026-02-20  
 **ทดสอบด้วย:** Aspose.Tasks for Java (latest)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

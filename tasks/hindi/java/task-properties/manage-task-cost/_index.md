@@ -10,10 +10,6 @@ url: /hi/java/task-properties/manage-task-cost/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ प्रोजेक्ट लागत विचलन की गणना करें
 
 ## परिचय
@@ -134,10 +130,3 @@ System.out.println("Project Cost Variance: " + project.getRootTask().get(Tsk.COS
 **अंतिम अपडेट:** 2026-02-20  
 **परीक्षित संस्करण:** Aspose.Tasks for Java 24.12 (लेखन समय पर नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

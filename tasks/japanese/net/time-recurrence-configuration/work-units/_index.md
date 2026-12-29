@@ -7,10 +7,6 @@ weight: 15
 url: /ja/net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks でのワークユニット処理をマスターする
 
 ## 導入
@@ -63,9 +59,3 @@ Console.WriteLine("Working hours: " + workUnit.WorkingHours);
 次のサイトにアクセスして、Aspose.Tasks の一時ライセンスを取得します。[一時ライセンスのページ](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Tasks はワークユニットの処理にどのような利点をもたらしますか?
 Aspose.Tasks は、作業単位を操作するための堅牢な機能セットを提供し、プロジェクトのタイムライン、リソース割り当て、および全体的なプロジェクト管理を正確に制御できるようにします。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

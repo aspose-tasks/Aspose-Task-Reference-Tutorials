@@ -7,10 +7,6 @@ weight: 17
 url: /nl/net/rate-recurring-tasks/save-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS-projectbestanden opslaan in verschillende formaten in Aspose.Tasks
 
 ## Invoering
@@ -61,9 +57,3 @@ A: U kunt ondersteuning krijgen van het Aspose.Tasks-communityforum[hier](https:
  A: Ja, er zijn tijdelijke licenties beschikbaar voor evaluatiedoeleinden. Je kunt er een verkrijgen[hier](https://purchase.aspose.com/temporary-license/).
 ### Vraag: Wat zijn de prijzen voor Aspose.Tasks?
  A: Prijsinformatie is te vinden op de aankooppagina van Aspose.Tasks[hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

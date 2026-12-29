@@ -57,10 +57,6 @@ url: /ru/java/project-file-operations/save-data-to-excel/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать MPP в Excel с помощью Aspose.Tasks для Java
 
 ## Введение
@@ -162,9 +158,3 @@ A: Да, временную лицензию можно получить по [h
 - [Как создать файл MPP – создать и сохранить пустой проект в формате MPP с помощью Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Сохранить проект как шаблон, CSV и текст с Aspose.Tasks для Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Установить дату начала проекта в MS Project с помощью Aspose.Tasks для Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

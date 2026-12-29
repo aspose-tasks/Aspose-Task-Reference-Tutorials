@@ -7,10 +7,6 @@ weight: 25
 url: /ru/net/calendar-scheduling/daily-calendar-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Повторение ежедневного календаря в Aspose.Tasks
 
 ## Введение
@@ -123,9 +119,3 @@ project.Save(OutDir + "CanAddRecurringTask_Days_CalendarDays_24h_Test_out.mpp", 
 ### В5: Доступна ли пробная версия для Aspose.Tasks?
 
  О5: Да, вы можете воспользоваться бесплатной пробной версией Aspose.Tasks от[здесь](https://releases.aspose.com/) чтобы изучить его возможности перед покупкой.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

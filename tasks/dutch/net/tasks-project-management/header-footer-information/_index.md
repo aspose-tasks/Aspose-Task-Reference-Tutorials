@@ -7,10 +7,6 @@ weight: 29
 url: /nl/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraheer kop- en voettekstinformatie met Aspose.Tasks
 
 ## Invoering
@@ -76,9 +72,3 @@ Ja, Aspose.Tasks ondersteunt verschillende projectbestandsindelingen, waaronder 
  U kunt de documentatie voor Aspose.Tasks vinden[hier](https://reference.aspose.com/tasks/net/).
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Tasks?
  U kunt ondersteuning krijgen voor Aspose.Tasks door naar de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

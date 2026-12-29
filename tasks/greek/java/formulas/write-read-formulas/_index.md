@@ -72,10 +72,6 @@ url: /el/java/formulas/write-read-formulas/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε προσαρμοσμένο πεδίο aspose και να αποθηκεύσετε αρχείο έργου
 
 ## Εισαγωγή
@@ -188,10 +184,3 @@ A: Επισκεφθείτε το [Aspose.Tasks community forum](https://forum.as
 - [Πώς να δημιουργήσετε αρχείο MPP – Δημιουργία & αποθήκευση κεντρικού έργου σε μορφή MPP με Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Πώς να δημιουργήσετε Project aspose.tasks – Ορισμός νέων χαρακτηριστικών εργασίας](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Ανάγνωση επεκτεινόμενων χαρακτηριστικών εργασίας με Aspose.Tasks for Java](/tasks/java/task-properties/extended-task-attributes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

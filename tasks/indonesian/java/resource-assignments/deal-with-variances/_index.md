@@ -57,10 +57,6 @@ url: /id/java/resource-assignments/deal-with-variances/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menangani Variansi Proyek dengan Aspose.Tasks untuk Java
 
 ## Pendahuluan
@@ -168,15 +164,8 @@ A: Ya, Anda dapat memanfaatkan percobaan gratis Aspose.Tasks dari [here](https:/
 **Diuji Dengan:** Aspose.Tasks 24.12 for Java  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Pemantauan Biaya Proyek dengan Aspose.Tasks - Lembur & Pekerjaan](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Kelola Biaya Sumber Daya MS Project dengan Aspose.Tasks untuk Java](/tasks/java/resource-management/resource-cost/)
 - [Atur Tanggal Mulai Proyek di MS Project menggunakan Aspose.Tasks untuk Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -39,10 +39,6 @@ url: /id/java/task-links/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menautkan Tugas dengan Aspose.Tasks untuk Java
 
 ## Pendahuluan
@@ -122,15 +118,8 @@ A: Ya, Anda dapat mengekspor proyek ke PDF atau HTML dimana tautan ditampilkan s
 **Diuji Dengan:** Aspose.Tasks for Java 24.10  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Tautan Tugas di Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Cara Mengatur Jenis Tautan di Aspose.Tasks untuk Java](/tasks/java/task-links/define-link-type/)
 - [Buat Tautan Tugas Lintas-Proyek di Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

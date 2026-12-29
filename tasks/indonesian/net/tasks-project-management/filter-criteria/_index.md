@@ -7,10 +7,6 @@ weight: 18
 url: /id/net/tasks-project-management/filter-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Kriteria Filter Proyek MS dengan Aspose.Tasks
 
 ## Perkenalan
@@ -95,9 +91,3 @@ J: Aspose.Tasks mendukung .NET Framework, .NET Core, dan .NET Standard, memastik
 J: Tentu saja, Anda dapat menyesuaikan kriteria filter secara terprogram berdasarkan parameter dinamis, sehingga memungkinkan analisis data proyek adaptif.
 ### T: Di mana saya dapat mencari bantuan jika saya mengalami masalah dengan Aspose.Tasks?
  A: Anda dapat mengunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) untuk mencari dukungan dari komunitas atau langsung menghubungi dukungan Aspose.Tasks untuk bantuan yang dipersonalisasi.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

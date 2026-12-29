@@ -80,10 +80,6 @@ url: /sv/java/task-links/create-cross-project-task-link/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Länka uppgifter över projekt med Aspose.Tasks för Java
 
 ## Introduktion
@@ -241,11 +237,3 @@ System.out.println("Process completed Successfully");
 - [Skapa uppgiftslänk i Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Skapa uppgifter Aspose Java – Uppgiftsegenskaper](/tasks/java/task-properties/)
 - [Skapa tom MS Project‑fil i Aspose.Tasks](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

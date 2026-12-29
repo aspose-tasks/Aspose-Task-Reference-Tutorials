@@ -7,10 +7,6 @@ weight: 11
 url: /sv/net/view-wbs-code-configuration/view-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enkel MS Project Views Management med Aspose.Tasks .NET
 
 ## Introduktion
@@ -101,9 +97,3 @@ Ja, du kan få tillgång till en gratis provperiod[här](https://releases.aspose
  Engagera dig med Aspose.Tasks-communityt på[forum](https://forum.aspose.com/c/tasks/15) för eventuella frågor eller hjälp.
 ### Finns tillfälliga licenser tillgängliga för Aspose.Tasks?
  Ja, utforska tillfälliga licenser[här](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

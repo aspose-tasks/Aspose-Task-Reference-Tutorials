@@ -8,10 +8,6 @@ url: /ja/java/vba-integration/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBAマクロ（Java）作成 – VBA統合
 
 ## はじめに
@@ -84,12 +80,6 @@ Aspose.Tasks for Java の VBA 統合の全機能を解き放ちたいですか�
 ## VBA統合チュートリアル
 ### [Aspose.TasksでVBA統合を使用する](./work-with-vba/)
 Aspose.Tasks for Java を活用してプロジェクト管理を強化し、VBA 統合でワークフローをスムーズにします。今すぐチェックして、効率的なタスク追跡を実現しましょう！
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -72,10 +72,6 @@ url: /tr/java/task-properties/change-progress/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ve Aspose.Tasks kullanarak bir MPP projesinde ilerlemeyi ayarlama
 
 ## Giriş
@@ -198,11 +194,3 @@ A: `project.save(...)` çağırmadan önce `project.setPassword("yourPassword");
 - [Java Proje Yönetimi: Aspose.Tasks ile Görev % Tamamlanması](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Aspose.Tasks for Java ile Görev Verilerini MPP Formatına Güncelleme](/tasks/java/task-properties/update-task-data/)
 - [Aspose.Tasks for Java ile Görev Önceliklerini Okuma ve Ayarlama](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

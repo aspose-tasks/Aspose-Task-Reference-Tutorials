@@ -7,10 +7,6 @@ weight: 17
 url: /net/saving-options/general-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering MS Project Save Options for Aspose.Tasks
 
 ## Introduction
@@ -74,10 +70,3 @@ A: Detailed documentation can be found [here](https://reference.aspose.com/tasks
 A: Temporary licenses are available for evaluation purposes [here](https://purchase.aspose.com/temporary-license/).
 ### Q: Where can I seek support for Aspose.Tasks-related queries?
 A: You can join the Aspose.Tasks community forum [here](https://forum.aspose.com/c/tasks/15) to get assistance from experts and fellow developers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

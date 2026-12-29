@@ -9,10 +9,6 @@ url: /ar/java/task-properties/task-budget-work-cost/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدارة الميزانية والعمل والتكلفة في Aspose.Tasks Java
 
 إدارة مالية المشروع هي مسؤولية أساسية لأي مدير مشروع. في هذا البرنامج التعليمي ستكتشف **كيفية إدارة الميزانية** للمهام والعمل والموارد باستخدام Aspose.Tasks Java API، وسترى أيضًا **كيفية حساب تكلفة المهمة** عندما تحتاج إلى تقارير مالية دقيقة. في نهاية الدليل ستكون قادرًا على قراءة وعرض وتعديل الحقول المتعلقة بالميزانية مباشرةً من ملفات Microsoft Project الخاصة بك.
@@ -115,10 +111,3 @@ for (ResourceAssignment assn : projSummary.getAssignments()) {
 **آخر تحديث:** 2026-02-28  
 **تم الاختبار مع:** Aspose.Tasks for Java 24.10  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

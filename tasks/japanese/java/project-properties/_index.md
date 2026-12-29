@@ -60,10 +60,6 @@ url: /ja/java/project-properties/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プロジェクト プロパティ
 
 ## はじめに
@@ -163,11 +159,3 @@ A: プロパティにアクセスする前に、`new Project(filePath, new LoadO
 - [Aspose.Tasks for Java で Microsoft Project からプロジェクト情報を読み取る方法](/tasks/java/project-properties/read-project-info/)
 - [MPP ファイルを Java でロード - Aspose.Tasks でプロジェクト プロパティを管理する](/tasks/java/project-management/default-properties/)
 - [Aspose.Tasks for Java を使用して MS Project のプロジェクト開始日を設定する](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,9 +11,7 @@ weight: 21
 
  shortcodes unchanged.
 
-Now produce final output with all translated content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final output with all translated content.
 
 # Hoe nullable booleans te gebruiken in Aspose.Tasks
 
@@ -177,10 +175,3 @@ A: Gedetailleerde documentatie vind je [hier](https://reference.aspose.com/tasks
 **Laatst bijgewerkt:** 2026-03-14  
 **Getest met:** Aspose.Tasks for .NET (latest release)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

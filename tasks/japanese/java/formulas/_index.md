@@ -75,10 +75,6 @@ url: /ja/java/formulas/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java を使用した MS Project の数式構文
 
 この包括的なガイドでは、Aspose.Tasks for Java を使用して **MS Project の数式** を作成し、**MS Project ファイルを操作** したり **タスクの値をプログラムで計算** できるようにします。コスト計算を自動化するプロジェクトマネージャーでも、MS Project の機能を拡張する開発者でも、すぐに適用できる実践的なシナリオを順に解説します。
@@ -188,11 +184,3 @@ Aspose.Tasks for Java を使って MS Project の数式を書き読み取りを�
 - [Aspose.Tasks Java API を使用した日付間の日数計算](/tasks/java/formulas/work-with-formulas/)
 - [Aspose.Tasks（MS Project）で空のプロジェクト ファイルを作成する方法](/tasks/java/project-configuration/create-empty-project-file/)
 - [MPP プロジェクト Java を作成 – Aspose.Tasks でタスクの進捗を変更](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

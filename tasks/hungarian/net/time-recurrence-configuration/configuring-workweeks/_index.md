@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/time-recurrence-configuration/configuring-workweeks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A munkahét konfigurálásának elsajátítása az Aspose.Tasks programban
 
 ## Bevezetés
@@ -96,9 +92,3 @@ Míg az Aspose.Tasks robusztus import/exportálási lehetőségeket biztosít, a
 A jelenlegi verziótól kezdve nincs előre meghatározott korlát a projektben konfigurálható munkahetek számára.
 ### Vannak beépített sablonok a hétköznapi munkahetekhez?
 Igen, az Aspose.Tasks tartalmaz egy szabványos naptársablont, amelyet projektje kiindulási pontjaként használhat.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /pl/java/project-file-operations/replace-calendar/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastąp kalendarz w Aspose.Tasks – Dodaj kalendarz MS Project
 
 ## Introduction
@@ -144,10 +140,3 @@ A: Możesz odwiedzić forum Aspose.Tasks [tutaj](https://forum.aspose.com/c/task
 **Last Updated:** 2026-03-27  
 **Tested With:** Aspose.Tasks for Java 24.10  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

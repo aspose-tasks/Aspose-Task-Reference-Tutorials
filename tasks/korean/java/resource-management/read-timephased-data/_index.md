@@ -39,10 +39,6 @@ url: /ko/java/resource-management/read-timephased-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 리소스의 시간별 데이터 읽기
 
 ## 소개
@@ -166,11 +162,3 @@ A: [Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15)에서 커뮤니티
 - [Aspose.Tasks for Java를 사용하여 프로젝트에 리소스 추가](/tasks/java/resource-management/create-resources/)
 - [Aspose.Tasks for Java로 MS Project 리소스 비용 관리](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks에서 MS Project 캘린더의 작업 주 읽기 (Java)](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/text-view-configuration/text-item-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn tùy chỉnh loại mục văn bản trong Aspose.Tasks
 
 ## Giới thiệu
@@ -80,9 +76,3 @@ Chúc mừng! Bạn vừa mới bắt đầu xử lý các loại mục văn b�
 Đáp: Khám phá thêm hướng dẫn trong tài liệu Aspose.Tasks.
 ### Câu hỏi: Tôi có thể mua Aspose.Tasks cho .NET ở đâu?
  A: Mua thư viện[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

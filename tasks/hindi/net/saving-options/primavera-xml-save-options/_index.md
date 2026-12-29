@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/saving-options/primavera-xml-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के लिए प्राइमेरा XML में MS प्रोजेक्ट सहेजें
 
 ## परिचय
@@ -62,9 +58,3 @@ project.Save(DataDir + "UsingPrimaveraXMLSaveOptions_out.xml", options);
  उ: .NET के लिए Aspose.Tasks के लिए अस्थायी लाइसेंस सहित विभिन्न लाइसेंसिंग विकल्प उपलब्ध हैं। लाइसेंसिंग विवरण का अन्वेषण करें[यहाँ](https://purchase.aspose.com/buy).
 ### प्रश्न: क्या मैं प्रिमावेरा XML प्रारूप के लिए बचत विकल्पों को अनुकूलित कर सकता हूँ?
 उत्तर: हां, .NET के लिए Aspose.Tasks सेव विकल्पों को कॉन्फ़िगर करने में लचीलापन प्रदान करता है, जिससे विशिष्ट प्रोजेक्ट आवश्यकताओं के अनुसार अनुकूलन की अनुमति मिलती है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

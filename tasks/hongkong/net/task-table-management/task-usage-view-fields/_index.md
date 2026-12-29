@@ -7,10 +7,6 @@ weight: 25
 url: /zh-hant/net/task-table-management/task-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 揭示 Aspose.Tasks 中的任務使用視圖字段
 
 ## 介紹
@@ -70,9 +66,3 @@ Aspose.Tasks 主要關注.NET 應用程式。但是，您可以將資料匯出�
 是的，您可以獲得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/)供短期使用。
 ### 專案文檔支援哪些文件格式？
 Aspose.Tasks for .NET 支援各種格式，包括 MPP、XML 和 CSV。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

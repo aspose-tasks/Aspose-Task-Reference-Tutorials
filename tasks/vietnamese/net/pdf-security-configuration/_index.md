@@ -7,10 +7,6 @@ weight: 35
 url: /vi/net/pdf-security-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình bảo mật Aspose.Tasks PDF
 
 ## Giới thiệu
@@ -42,9 +38,3 @@ Trong một thế giới mà bảo mật dữ liệu là không thể thương l
 Tìm hiểu cách định cấu hình chi tiết chữ ký số Microsoft Project PDF bằng Aspose.Tasks cho .NET. Đảm bảo tính bảo mật và tính xác thực của các tệp dự án của bạn.
 ### [Định cấu hình chi tiết mã hóa MS Project PDF trong Aspose.Tasks](./pdf-encryption-details/)
 Tìm hiểu cách định cấu hình chi tiết mã hóa MS Project PDF trong Aspose.Tasks cho .NET. Bảo mật các tệp dự án của bạn bằng mật khẩu người dùng và chủ sở hữu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

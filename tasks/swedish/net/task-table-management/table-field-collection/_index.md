@@ -7,10 +7,6 @@ weight: 13
 url: /sv/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra tabellfältsamlingar i Aspose.Tasks för .NET
 
 ## Introduktion
@@ -117,9 +113,3 @@ Absolut! Som visas i handledningen kan du lägga till, infoga, redigera och ta b
  Besök[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15)att få stöd, ställa frågor och samarbeta med samhället.
 ### Finns det en gratis testversion tillgänglig för Aspose.Tasks för .NET?
  Ja, du kan utforska funktionerna i Aspose.Tasks för .NET med en gratis provperiod. Ladda ner det[här](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

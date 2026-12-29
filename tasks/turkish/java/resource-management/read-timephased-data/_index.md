@@ -41,10 +41,6 @@ url: /tr/java/resource-management/read-timephased-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaman Aşamalı Verileri Kaynaklar İçin Aspose.Tasks'te Okuma
 
 ## Giriş
@@ -168,11 +164,3 @@ Bu öğreticide, Aspose.Tasks for Java kullanarak **get resource by id** yöntem
 - [Aspose.Tasks for Java ile projeye kaynak ekleme](/tasks/java/resource-management/create-resources/)
 - [Aspose.Tasks for Java ile MS Project kaynak maliyetlerini yönetme](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks ile MS Project takviminden Java iş haftalarını okuma](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

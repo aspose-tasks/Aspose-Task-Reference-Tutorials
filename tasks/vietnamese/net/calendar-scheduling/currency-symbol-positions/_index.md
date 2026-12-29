@@ -61,10 +61,6 @@ url: /vi/net/calendar-scheduling/currency-symbol-positions/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Ký Hiệu Tiền Tệ Sau Số Tiền trong Aspose.Tasks
 
 ## Giới thiệu
@@ -168,10 +164,3 @@ Kiểm soát **ký hiệu tiền tệ sau số tiền** là một phần quan tr
 - [Quản lý bộ sưu tập lịch trong Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-collection/)
 - [Bộ sưu tập ngoại lệ lịch trong Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-exception-collection/)
 - [Xử lý mức phí MS Project với Aspose.Tasks cho .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

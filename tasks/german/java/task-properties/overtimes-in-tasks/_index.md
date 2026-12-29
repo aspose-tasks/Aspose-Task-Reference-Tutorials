@@ -10,10 +10,6 @@ url: /de/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Überstunden in Aufgaben mit Aspose.Tasks verwaltet
 
 ## Einleitung
@@ -111,10 +107,3 @@ Aspose.Tasks für Java vereinfacht **wie man Überstunden** in Projektaufgaben v
 **Zuletzt aktualisiert:** 2026-02-23  
 **Getestet mit:** Aspose.Tasks for Java (latest version)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

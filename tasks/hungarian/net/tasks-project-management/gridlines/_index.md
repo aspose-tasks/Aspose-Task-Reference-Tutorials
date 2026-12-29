@@ -7,10 +7,6 @@ weight: 23
 url: /hu/net/tasks-project-management/gridlines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Testreszabhatja a rácsvonalakat az MS Projectben az Aspose.Tasks számára
 
 ## Bevezetés
@@ -119,9 +115,3 @@ V: Igen, az Aspose.Tasks for .NET kiterjedt dokumentációt és támogatást kí
 ### 5. kérdés: Elérhető-e próbaverzió az Aspose.Tasks .NET-hez?
 
  V: Igen, letöltheti a program ingyenes próbaverzióját[Aspose.Tasks for .NET from](https://forum.aspose.com/c/tasks/15). hogy vásárlás előtt ismerkedjen meg funkcióival.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

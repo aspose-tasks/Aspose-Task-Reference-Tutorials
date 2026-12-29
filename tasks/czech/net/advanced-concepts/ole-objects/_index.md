@@ -9,10 +9,6 @@ url: /cs/net/advanced-concepts/ole-objects/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odstranit OLE objekty v Aspose.Tasks pro .NET
 
 ## Úvod
@@ -180,13 +176,6 @@ A: Podívejte se do oficiální dokumentace Aspose.Tasks a referenčního API pr
 ## Závěr
 
 Probrali jsme vše, co potřebujete k **odstranění OLE objektů** a správě OLE obsahu v Aspose.Tasks pro .NET. Dodržením krok‑za‑krokem příkladů můžete prohlížet, mazat a upravovat vizuální umístění OLE objektů, čímž udržíte své soubory projektů úsporné a přehledné.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

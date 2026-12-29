@@ -7,10 +7,6 @@ weight: 17
 url: /id/net/saving-options/general-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Opsi Penyimpanan Proyek MS untuk Aspose.Tasks
 
 ## Perkenalan
@@ -74,9 +70,3 @@ J: Ya, Aspose.Tasks mendukung berbagai versi file MS Project, memastikan kompati
  J: Lisensi sementara tersedia untuk tujuan evaluasi[Di Sini](https://purchase.aspose.com/temporary-license/).
 ### T: Di mana saya dapat mencari dukungan untuk pertanyaan terkait Aspose.Tasks?
  A: Anda dapat bergabung dengan forum komunitas Aspose.Tasks[Di Sini](https://forum.aspose.com/c/tasks/15)untuk mendapatkan bantuan dari para ahli dan sesama pengembang.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

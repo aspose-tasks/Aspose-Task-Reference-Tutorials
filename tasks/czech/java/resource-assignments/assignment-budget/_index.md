@@ -42,10 +42,6 @@ url: /cs/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa rozpočtu přiřazení v Javě s Aspose.Tasks
 
 ## Úvod
@@ -189,11 +185,3 @@ A: Rozpočtové hodnoty jsou uloženy jako číselné částky; můžete v kódu
 - [Jak vypočítat odchylku nákladů a spravovat náklady přiřazení pomocí Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Monitorování nákladů projektu s Aspose.Tasks – přesčasy a práce](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Správa nákladů na zdroje v MS Project pomocí Aspose.Tasks pro Javu](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

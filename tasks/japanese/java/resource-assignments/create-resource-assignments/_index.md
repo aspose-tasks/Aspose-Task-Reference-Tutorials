@@ -58,10 +58,6 @@ url: /ja/java/resource-assignments/create-resource-assignments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プロジェクトにリソースを追加 – Aspose.Tasksでリソース割り当てを作成
 
 ## 概要
@@ -155,14 +151,8 @@ A: 技術支援やコミュニティディスカッションについては、[A
 ResourceAssignment assn = project.getResourceAssignments().add(task, rsc);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [リソースの作成方法 – Aspose.Tasks for Java を使用したリソース管理](/tasks/java/resource-management/)
 - [Aspose.Tasks でリソース割り当てにノートを追加する方法](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Aspose.Tasks でプロジェクトにリソースを追加し、レベリング遅延プロパティを処理する方法](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

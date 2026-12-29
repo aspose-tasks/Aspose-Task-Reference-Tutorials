@@ -7,12 +7,7 @@ weight: 36
 url: /zh-hant/net/license-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 許可證管理
-
 
 ## 介紹
 
@@ -41,9 +36,3 @@ url: /zh-hant/net/license-management/
 了解如何使用基於檔案或基於流的方法無縫管理 .NET 應用程式中的 Aspose.Tasks 許可證。
 ### [計量 Aspose.Tasks 中的使用情況](./metering-usage/)
 了解如何使用 Aspose.Tasks for .NET 有效監控和最佳化 MS Project 使用情況。高效專案管理的逐步指南。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

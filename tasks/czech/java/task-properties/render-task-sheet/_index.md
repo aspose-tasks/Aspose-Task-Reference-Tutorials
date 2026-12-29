@@ -9,10 +9,6 @@ url: /cs/java/task-properties/render-task-sheet/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení projektu jako PDF – Vykreslení listu úkolů v Aspose.Tasks
 
 ## Úvod
@@ -112,10 +108,3 @@ Postupným sledováním těchto kroků jste se naučili, jak **uložit projekt j
 **Poslední aktualizace:** 2026-02-26  
 **Testováno s:** Aspose.Tasks pro Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

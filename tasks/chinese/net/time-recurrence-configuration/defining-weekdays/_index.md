@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/time-recurrence-configuration/defining-weekdays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks for .NET 中掌握工作日
 
 ## 介绍
@@ -122,9 +118,3 @@ calendar.WeekDays.Add(sunday);
 是的，对工作日的任何修改都会在保存时反映在项目文件中。
 ### 我可以将 Aspose.Tasks 与其他编程语言一起使用吗？
 Aspose.Tasks 支持各种编程语言，但此处的示例专门针对 .NET。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

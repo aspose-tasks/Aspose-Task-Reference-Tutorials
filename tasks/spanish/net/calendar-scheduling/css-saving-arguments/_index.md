@@ -32,10 +32,6 @@ url: /es/net/calendar-scheduling/css-saving-arguments/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo personalizar CSS al guardar proyectos con Aspose.Tasks
 
 En esta guía descubrirás **cómo personalizar CSS** durante la exportación HTML de un archivo Microsoft Project usando Aspose.Tasks para .NET. Al ajustar los argumentos de guardado de CSS obtienes control total sobre el estilo visual de las páginas HTML generadas, haciendo que la salida coincida con tu marca o estándares de informes.
@@ -202,12 +198,3 @@ R: Sí, establece `HtmlSaveOptions.EmbeddedCss = true` para incrustar la hoja de
 - [Guardar MS Project como HTML con Aspose.Tasks](/tasks/net/saving-options/html-save-options/)
 - [Implementar callback de guardado de página en Aspose.Tasks](/tasks/net/advanced-concepts/page-saving-callback/)
 - [Manejo del guardado de imágenes en Aspose.Tasks](/tasks/net/advanced-concepts/image-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

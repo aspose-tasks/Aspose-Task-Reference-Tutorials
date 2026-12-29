@@ -9,10 +9,6 @@ url: /ja/net/advanced-concepts/ole-object-collection/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE オブジェクトから埋め込みファイルを抽出する (Aspose.Tasks)
 
 ## はじめに
@@ -129,10 +125,3 @@ A: Aspose.Tasks フォーラム [here](https://forum.aspose.com/c/tasks/15) で�
 **最終更新日:** 2026-03-14  
 **テスト環境:** Aspose.Tasks 24.11 for .NET  
 **作成者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

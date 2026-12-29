@@ -69,10 +69,6 @@ url: /es/java/resource-management/create-resources/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar recurso ms project con Aspose.Tasks para Java
 
 ## Introducción
@@ -157,11 +153,3 @@ R: El ejemplo funciona con todas las versiones recientes; lo probamos con Aspose
 - [Cómo crear recursos – Gestión de recursos con Aspose.Tasks para Java](/tasks/java/resource-management/)
 - [Gestionar costos de recursos de MS Project con Aspose.Tasks para Java](/tasks/java/resource-management/resource-cost/)
 - [Cómo agregar recurso al proyecto y manejar propiedades de retraso de nivelación en Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

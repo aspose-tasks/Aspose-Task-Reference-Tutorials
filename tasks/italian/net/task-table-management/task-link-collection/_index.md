@@ -7,10 +7,6 @@ weight: 19
 url: /it/net/task-table-management/task-link-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione dei collegamenti alle attività in Aspose.Tasks
 
 ## introduzione
@@ -91,9 +87,3 @@ Attualmente, Aspose.Tasks supporta i tipi di collegamento attività standard e i
 Aspose.Tasks può gestire file di progetto di grandi dimensioni in modo efficiente con un impatto minimo sulle prestazioni.
 ### Esiste un forum della community per il supporto di Aspose.Tasks?
  Sì, puoi trovare supporto e interagire con la community su[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

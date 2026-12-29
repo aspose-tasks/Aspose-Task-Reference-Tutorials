@@ -63,10 +63,6 @@ url: /ar/java/currency/currency-digits/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على عملة مشروع مايكروسوفت باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -158,11 +154,3 @@ System.out.println(project.get(Prj.CURRENCY_DIGITS));
 - [خصائص مشروع Java – استخراج رمز العملة من MPP باستخدام Aspose.Tasks للغة Java](/tasks/java/currency/currency-symbols/)
 - [كيفية استرجاع العملة من MS Project باستخدام Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [خصائص المشروع Java – قراءة البيانات الوصفية باستخدام Aspose.Tasks](/tasks/java/project-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

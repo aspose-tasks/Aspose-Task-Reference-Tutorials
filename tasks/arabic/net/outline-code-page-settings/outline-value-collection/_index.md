@@ -7,10 +7,6 @@ weight: 17
 url: /ar/net/outline-code-page-settings/outline-value-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة القيم التفصيلية لمشروع MS باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -114,9 +110,3 @@ foreach (var outlineValue in outlineValues)
 ج: نعم، يوفر Aspose.Tasks واجهات برمجة تطبيقات واسعة النطاق لتخصيص مظهر وسلوك قيم المخطط التفصيلي وفقًا لمتطلباتك.
 ### س: أين يمكنني العثور على موارد إضافية ودعم لـ Aspose.Tasks؟
  ج: يمكنك زيارة[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15) لدعم المجتمع واستكشاف[توثيق](https://reference.aspose.com/tasks/net/) للحصول على معلومات مفصلة حول واجهات برمجة التطبيقات والميزات.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/license-management/managing-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer van MS Project-licentie in Aspose.Tasks .NET
 
 ## Invoering
@@ -104,9 +100,3 @@ A: Zonder een geldige licentie werkt Aspose.Tasks in de evaluatiemodus, die bepa
 ### Vraag: Kan ik hetzelfde licentiebestand voor meerdere toepassingen gebruiken?
 
 A: Ja, u kunt hetzelfde licentiebestand gebruiken voor meerdere applicaties die door dezelfde licentiehouder zijn ontwikkeld. Zorg er echter voor dat uw licentie voldoet aan de gebruiksvoorwaarden die door Aspose zijn gespecificeerd.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

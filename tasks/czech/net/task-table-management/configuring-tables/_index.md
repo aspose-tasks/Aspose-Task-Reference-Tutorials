@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/task-table-management/configuring-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace hlavní tabulky v Aspose.Tasks pro .NET
 
 ## Úvod
@@ -74,9 +70,3 @@ Gratulujeme! Úspěšně jste nakonfigurovali tabulky v Aspose.Tasks pro .NET. T
  Odpověď: Ano, můžete prozkoumat bezplatnou zkušební verzi[tady](https://releases.aspose.com/).
 ### Otázka: Kde mohu zakoupit Aspose.Tasks?
  Odpověď: Můžete si zakoupit plnou licenci[tady](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 24
 url: /zh-hant/net/tasks-project-management/gridlines-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for .NET 自訂專案網格線
 
 ## 介紹
@@ -75,9 +71,3 @@ project.Save(dataDir + "WorkWithGridlines_out.mpp", SaveFileFormat.Mpp);
 答：當然可以。使用Aspose.Tasks，您可以合併邏輯，根據專案資料或使用者定義的條件動態調整網格線設定。
 ### Q：在哪裡可以找到更多有關 Aspose.Tasks for .NET 的資源和支援？
 答：您可以探索[文件](https://reference.aspose.com/tasks/net/)如需全面指南，請訪問[支援論壇](https://forum.aspose.com/c/tasks/15)尋求協助，或考慮獲得[臨時執照](https://purchase.aspose.com/temporary-license/)用於擴展評估。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

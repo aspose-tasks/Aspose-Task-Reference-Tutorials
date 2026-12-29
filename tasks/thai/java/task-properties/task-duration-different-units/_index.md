@@ -9,10 +9,6 @@ url: /th/java/task-properties/task-duration-different-units/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการดึงระยะเวลาในหน่วยต่าง ๆ ด้วย Aspose.Tasks
 
 ## Introduction
@@ -142,10 +138,3 @@ A: ได้, คุณสามารถสำรวจ [free trial](https://re
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

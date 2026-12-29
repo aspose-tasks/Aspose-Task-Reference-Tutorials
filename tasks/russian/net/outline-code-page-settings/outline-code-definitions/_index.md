@@ -7,10 +7,6 @@ weight: 12
 url: /ru/net/outline-code-page-settings/outline-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определения обработки кода структуры MS Project в Aspose.Tasks
 
 ## Введение
@@ -97,9 +93,3 @@ outline.Values.Add(value);
 О: Конечно, Aspose.Tasks для .NET поддерживает чтение и запись настраиваемых полей, включая структурные коды, из файлов MS Project.
 ### Вопрос 5. Существует ли форум сообщества Aspose.Tasks для .NET?
  О: Да, вы можете присоединиться к форуму сообщества Aspose.Tasks для .NET.[здесь](https://forum.aspose.com/c/tasks/15) задавать вопросы, делиться знаниями и сотрудничать с другими разработчиками.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

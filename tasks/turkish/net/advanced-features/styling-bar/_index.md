@@ -13,10 +13,6 @@ url: /tr/net/advanced-features/styling-bar/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te Çubuk Stilini Değiştirme
 
 ## Giriş
@@ -177,10 +173,3 @@ C: Hayır, stiller kaydetme işlemi sırasında uygulanır; yeniden hesaplama ya
 **Son Güncelleme:** 2026-04-06  
 **Test Edilen Versiyon:** Aspose.Tasks 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

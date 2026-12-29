@@ -13,10 +13,6 @@ url: /pl/net/advanced-features/styling-bar/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zmienić styl pasków w Aspose.Tasks
 
 ## Wprowadzenie
@@ -177,10 +173,3 @@ O: Nie, style są stosowane podczas operacji zapisu; przeliczenie jest wymagane 
 **Ostatnia aktualizacja:** 2026-04-06  
 **Testowano z:** Aspose.Tasks 24.11 dla .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/rate-recurring-tasks/recurring-intervals/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Moeiteloos MS-project Terugkerende intervallen in Aspose.Tasks
 
 ## Invoering
@@ -109,9 +105,3 @@ Ja, Aspose.Tasks voor .NET kan worden gebruikt met elke door .NET ondersteunde t
  Ja, u kunt een tijdelijke licentie aanschaffen bij[hier](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik de volledige documentatie voor Aspose.Tasks voor .NET vinden?
  De volledige documentatie is te vinden[hier](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

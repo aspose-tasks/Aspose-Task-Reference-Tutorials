@@ -12,10 +12,6 @@ url: /zh-hant/net/advanced-features/working-with-baseline-collection/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除所有基線（使用 Aspose.Tasks 基線集合）
 
 ## 簡介
@@ -141,10 +137,3 @@ A: 前往 [Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15) 與其他�
 **最後更新：** 2026-04-06  
 **測試於：** Aspose.Tasks 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

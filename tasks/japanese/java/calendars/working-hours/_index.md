@@ -64,10 +64,6 @@ url: /ja/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 祝日カレンダーの追加と作業日数の決定方法
 
 プロジェクトカレンダーの管理は、成功するプロジェクト計画の核心です。このチュートリアルでは、Aspose.Tasks for Java を使用して MS Project カレンダーから **祝日カレンダーを追加**、**作業日数を決定**、および **作業時間を抽出** します。ガイドの最後までに、**タスク期間を計算**し、作業時間をカスタマイズし、Microsoft Project をインストールせずに **MPP ファイルをロード**して必要なデータを取得できるようになります。
@@ -217,10 +213,3 @@ A: はい、[Aspose releases page](https://releases.aspose.com/) から Aspose.T
 - [Aspose.Tasks for Java でプロジェクトにカレンダーを追加](/tasks/java/calendars/create/)
 - [カレンダーに祝日を追加して MPP として保存](/tasks/java/calendars/update-to-mpp/)
 - [Aspose.Tasks for Java でカスタムカレンダー例外を作成](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

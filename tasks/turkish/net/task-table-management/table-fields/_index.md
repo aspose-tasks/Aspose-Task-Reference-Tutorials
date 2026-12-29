@@ -7,10 +7,6 @@ weight: 12
 url: /tr/net/task-table-management/table-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Tablo Alanlarını İşleme
 
 ## giriiş
@@ -78,9 +74,3 @@ En son sürümden itibaren tablo alanlarının sayısında katı bir sınırlama
 Uyumluluğu sağlamak ve yeni özellikler sunmak için Aspose.Tasks güncellemeleri düzenli olarak yayınlanmaktadır.
 ### Aspose.Tasks desteği için bir topluluk forumu var mı?
  Evet, şu konuda yardım ve tartışmalar bulabilirsiniz:[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

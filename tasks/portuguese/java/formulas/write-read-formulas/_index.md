@@ -70,10 +70,6 @@ url: /pt/java/formulas/write-read-formulas/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar campo personalizado aspose e salvar arquivo de projeto
 
 ## Introdução
@@ -186,11 +182,3 @@ Neste **exemplo de fórmula de campo personalizado** abordamos como **salvar o a
 - [Como criar arquivo MPP – Criar e salvar projeto vazio no formato MPP com Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Como criar projeto aspose.tasks – Definir novos atributos de tarefa](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Ler atributos de tarefa estendidos com Aspose.Tasks for Java](/tasks/java/task-properties/extended-task-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

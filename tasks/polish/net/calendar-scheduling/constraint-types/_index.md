@@ -47,10 +47,6 @@ url: /pl/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw typ ograniczenia C# w Aspose.Tasks
 
 Kiedy potrzebujesz **set constraint type C#** w harmonogramie projektu, Aspose.Tasks dla .NET zapewnia czysty, programowy sposób kontrolowania dat zadań. W tym samouczku przeprowadzimy Cię przez dokładne kroki — wczytanie projektu, zastosowanie ograniczenia i zapisanie wyniku — abyś mógł zarządzać zarówno prostymi, jak i złożonymi harmonogramami z pewnością.
@@ -151,8 +147,6 @@ A: Wsparcie można uzyskać, odwiedzając ich [forum](https://forum.aspose.com/c
 **Testowano z:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -165,8 +159,3 @@ using Aspose.Tasks.Visualization;
 - [Kalendarz i harmonogramowanie Aspose.Tasks](/tasks/net/calendar-scheduling/)
 - [Konfigurowanie typów dat rozpoczęcia zadań w Aspose.Tasks](/tasks/net/task-table-management/task-start-date-types/)
 - [Pobieranie informacji o pliku MS Project w Aspose.Tasks](/tasks/net/project-management-integration/project-file-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

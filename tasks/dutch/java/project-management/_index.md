@@ -16,10 +16,6 @@ url: /nl/java/project-management/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projectbeheer
 
 ## Introductie
@@ -116,10 +112,3 @@ A: De nieuwste stabiele release (bijv. Aspose.Tasks 24.12) wordt aanbevolen om
 **Laatst bijgewerkt:** 2026-04-01  
 **Getest met:** Aspose.Tasks for Java 24.12  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /pl/net/vba-module-reference/vba-module-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie atrybutów modułu VBA w Aspose.Tasks
 
 ## Wstęp
@@ -69,9 +65,3 @@ Podsumowując, Aspose.Tasks dla .NET umożliwia programistom efektywną obsług�
  Odp.: Tak, możesz uzyskać dostęp do bezpłatnego okresu próbnego[Tutaj](https://releases.aspose.com/).
 ### P: Gdzie mogę szukać wsparcia dla Aspose.Tasks dla .NET?
  O: Odwiedź[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) dla wsparcia.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /zh/java/resource-management/extended-resource-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Tasks 创建扩展属性
 
 ## 介绍
@@ -207,8 +203,3 @@ A: 调用 `resource.getExtendedAttributes()` 并遍历集合；使用 `getNumeri
 - [如何创建资源 – 使用 Aspose.Tasks for Java 的资源管理](/tasks/java/resource-management/)
 - [创建自定义字段 Aspose - 处理扩展属性](/tasks/java/project-management/extended-attributes/)
 - [如何创建项目 – 使用 Aspose.Tasks 设置新任务属性](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

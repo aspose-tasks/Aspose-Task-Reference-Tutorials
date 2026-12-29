@@ -15,10 +15,6 @@ url: /sv/java/project-management/print-task-exceptions/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera projekt till PDF och hantera task writing‑undantag i Aspose.Tasks
 
 ## Introduktion
@@ -131,10 +127,3 @@ A: API‑et är trådsäkert för endast‑läsliga operationer; för sparande b
 **Senast uppdaterad:** 2026-04-24  
 **Testad med:** Aspose.Tasks Java 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

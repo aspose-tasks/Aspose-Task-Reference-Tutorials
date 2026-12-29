@@ -9,10 +9,6 @@ url: /vi/java/project-file-operations/update-project-reschedule-work/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt lại lịch công việc chưa hoàn thành và Cập nhật tệp MS Project với Aspose.Tasks
 
 ## Giới thiệu
@@ -124,10 +120,3 @@ A: Chắc chắn. Sử dụng `SaveFileFormat.MPP` để lưu ở định dạng
 **Last Updated:** 2026-03-29  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

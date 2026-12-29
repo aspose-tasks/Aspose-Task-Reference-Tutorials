@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/tasks-project-management/working-with-extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 操作 MS Project 擴充屬性
 
 ## 介紹
@@ -78,9 +74,3 @@ foreach (var task in project.RootTask.Children)
 是的，Aspose.Tasks for .NET 提供了廣泛的功能來自訂擴充屬性以滿足您專案的特定需求。
 ### 如果在使用 Aspose.Tasks for .NET 時遇到任何問題，我可以在哪裡獲得支援？
 您可以從 Aspose.Tasks 社群論壇獲得支持[這裡](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

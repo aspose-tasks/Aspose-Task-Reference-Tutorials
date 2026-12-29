@@ -9,10 +9,6 @@ url: /tr/net/advanced-features/calculation-mode/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET'te Hesaplama Modu Nasıl Ayarlanır
 
 ## Introduction
@@ -174,10 +170,3 @@ A5: Yes, you can visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks
 **Last Updated:** 2026-03-24  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

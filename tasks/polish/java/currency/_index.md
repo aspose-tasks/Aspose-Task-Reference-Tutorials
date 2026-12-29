@@ -50,10 +50,6 @@ url: /pl/java/currency/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zmienić symbol waluty w Javie przy użyciu Aspose.Tasks
 
 ## Wprowadzenie  
@@ -168,11 +164,3 @@ A: W przypadku bardzo dużych plików .mpp rozważ grupowanie aktualizacji i wyw
 - [Zarządzanie kodami walut Java z Aspose.Tasks](/tasks/java/currency/)
 - [Jak pobrać walutę z MS Project przy użyciu Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Jak uzyskać walutę z MS Project używając Aspose.Tasks](/tasks/java/currency/currency-digits/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

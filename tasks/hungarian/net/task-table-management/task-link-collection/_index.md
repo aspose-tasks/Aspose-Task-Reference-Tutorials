@@ -7,10 +7,6 @@ weight: 19
 url: /hu/net/task-table-management/task-link-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feladathivatkozások kezelése az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -91,9 +87,3 @@ Jelenleg az Aspose.Tasks támogatja a szabványos feladathivatkozás-típusokat,
 Az Aspose.Tasks hatékonyan tudja kezelni a nagy projektfájlokat, minimális teljesítményhatás mellett.
 ### Létezik közösségi fórum az Aspose.Tasks támogatására?
  Igen, támogatást találhat, és kapcsolatba léphet a közösséggel a webhelyen[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /ja/java/task-properties/task-notes/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Project Task Java – Aspose.Tasks を使用したタスクノート
 
 ## Introduction
@@ -102,10 +98,3 @@ Aspose.Tasks for Java でタスクノートを管理する手順は、**how to c
 **Last Updated:** 2026-03-03  
 **Tested With:** Aspose.Tasks for Java 24.11 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

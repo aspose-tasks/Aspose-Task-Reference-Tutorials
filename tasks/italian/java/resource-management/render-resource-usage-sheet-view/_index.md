@@ -65,10 +65,6 @@ url: /it/java/resource-management/render-resource-usage-sheet-view/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti MPP in PDF e visualizza la vista Utilizzo risorse – Aspose.Tasks
 
 ## Risposte rapide
@@ -180,9 +176,3 @@ R: Il supporto è disponibile tramite il [forum Aspose.Tasks](https://forum.aspo
 - [Render Resource Usage and Sheet View in Aspose.Tasks](/tasks/java/resource-management/render-resource-usage-sheet-view/)
 - [How to Export PDF in Aspose.Tasks – Save As PDF](/tasks/java/project-file-operations/save-as-pdf/)
 - [How to Create MPP Files with Aspose.Tasks for Java](/tasks/java/project-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

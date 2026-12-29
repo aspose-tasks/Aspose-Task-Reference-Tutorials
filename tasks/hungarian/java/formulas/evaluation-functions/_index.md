@@ -52,10 +52,6 @@ url: /hu/java/formulas/evaluation-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá kiterjesztett attribútumot az Aspose.Tasks képletekben
 
 ## Bevezetés
@@ -165,11 +161,3 @@ A lépések követésével megtanulta, hogyan **create project object**, **add e
 - [Egyedi oszlopok és kiterjesztett attribútumok Java projektmenedzsmentben](/tasks/java/project-management/extended-attributes/)
 - [Kiterjesztett feladat attribútumok olvasása Aspose.Tasks for Java-val](/tasks/java/task-properties/extended-task-attributes/)
 - [Hogyan használjuk az Aspose.Tasks for Java-t – Kiterjesztett attribútumok hozzáadása erőforrás hozzárendelésekhez](/tasks/java/resource-assignments/add-extended-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

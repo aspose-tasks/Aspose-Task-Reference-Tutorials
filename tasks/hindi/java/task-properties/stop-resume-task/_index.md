@@ -10,10 +10,6 @@ url: /hi/java/task-properties/stop-resume-task/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में टास्क को पुनः शुरू करने और रोकने का तरीका
 
 ## परिचय
@@ -133,10 +129,3 @@ A: तिथियों को बदलने के बाद, शेड्�
 **Last Updated:** 2026-02-26  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

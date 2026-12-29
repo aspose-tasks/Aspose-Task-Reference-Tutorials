@@ -16,10 +16,6 @@ url: /fr/net/advanced-features/baseline-types/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Différents types de lignes de base dans Aspose.Tasks
 
 ## Introduction
@@ -109,10 +105,3 @@ R : Oui, vous pouvez explorer Aspose.Tasks via un essai gratuit disponible sur
 **Dernière mise à jour :** 2026-04-30  
 **Testé avec :** Aspose.Tasks for .NET (latest stable release)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

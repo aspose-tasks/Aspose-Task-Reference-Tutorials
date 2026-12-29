@@ -50,10 +50,6 @@ url: /th/java/formulas/evaluation-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มแอตทริบิวต์ขยายในสูตร Aspose.Tasks
 
 ## บทนำ
@@ -163,11 +159,3 @@ task.getExtendedAttributes().add(a);
 - [Custom columns and extended attributes in Java project management](/tasks/java/project-management/extended-attributes/)
 - [Read Extended Task Attributes with Aspose.Tasks for Java](/tasks/java/task-properties/extended-task-attributes/)
 - [How to Use Aspose.Tasks for Java – Add Extended Attributes to Resource Assignments](/tasks/java/resource-assignments/add-extended-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

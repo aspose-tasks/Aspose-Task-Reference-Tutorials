@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-features/built-in-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中的內建專案屬性集合
 
 ## 介紹
@@ -132,10 +128,3 @@ A7：呼叫 `project.Save("UpdatedProject.mpp")` 並指定欲儲存的格式，�
 **最後更新：** 2026-03-21  
 **測試環境：** Aspose.Tasks 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /zh/java/resource-management/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 MS Project 中使用 Aspose.Tasks for Java 创建资源
 
 ## 介绍
@@ -219,14 +215,8 @@ A: 当然可以。您可以为每个资源定义自定义日历并分配，以�
 **测试环境：** Aspose.Tasks for Java（2026 年最新发布）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Tasks for Java 管理 MS Project 资源成本](/tasks/java/resource-management/resource-cost/)
 - [如何计算成本差异并使用 Aspose.Tasks 管理分配成本](/tasks/java/resource-assignments/assignment-cost/)
 - [如何在 Aspose.Tasks 中向项目添加资源并处理平衡延迟属性](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

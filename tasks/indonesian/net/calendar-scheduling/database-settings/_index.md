@@ -7,10 +7,6 @@ weight: 29
 url: /id/net/calendar-scheduling/database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengaturan Basis Data di Aspose.Tasks
 
 ## Perkenalan
@@ -106,9 +102,3 @@ A1: Ya, Anda dapat mengimpor proyek dari berbagai penyedia database dengan menye
 ### Q5: Apakah saya memerlukan lisensi sementara untuk menggunakan Aspose.Tasks untuk .NET?
 
  A5: Jika Anda ingin mengevaluasi fungsionalitas penuh perpustakaan, Anda bisa mendapatkan lisensi sementara dari[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /vi/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn xuất dự án sang PDF với Aspose.Tasks
 
 Xuất một dự án sang PDF là một trong những cách phổ biến nhất để chia sẻ chế độ chỉ‑đọc của lịch Microsoft Project của bạn với các bên liên quan. Trong hướng dẫn này, bạn sẽ khám phá cách **export project to PDF with Aspose.Tasks** bằng một lời gọi API duy nhất, lý do tính năng này quan trọng đối với báo cáo doanh nghiệp, và nơi bạn có thể tìm các hướng dẫn chi tiết theo ngôn ngữ cho .NET, Java, C++ và hơn nữa. Chúng tôi cũng sẽ đề cập đến các tác vụ liên quan như **add VBA module**, **set task recurrence**, và **manage project licenses** để bạn có được cái nhìn toàn diện về khả năng của sản phẩm.
@@ -84,9 +80,8 @@ Aspose.Tasks cho phép bạn tạo các lịch trình chỉ‑đọc mà không 
 Dưới đây bạn sẽ tìm thấy các bộ sưu tập hướng dẫn được tuyển chọn, dẫn bạn qua mọi thứ từ tạo tệp cơ bản đến các kịch bản xuất PDF nâng cao.
 
 ### Hướng dẫn Aspose.Tasks cho .NET
-{{% alert color="primary" %}}
-Khởi đầu một hành trình chinh phục quản lý dự án với Aspose.Tasks cho .NET. Trong loạt hướng dẫn toàn diện này, chúng tôi khám phá các chi tiết tinh vi của công cụ mạnh mẽ này, bao gồm một loạt chủ đề từ các tùy chọn lưu cơ bản đến các tính năng nâng cao, lịch và nhiệm vụ lập kế hoạch, kỹ thuật quản lý dự án, và hơn thế nữa. Dù bạn là một chuyên gia dày dặn kinh nghiệm hay mới bắt đầu, những hướng dẫn từng bước này sẽ giúp bạn điều hướng các phức tạp của Aspose.Tasks cho .NET, nâng cao kỹ năng và hiệu quả trong quản lý dự án. Hãy cùng khai phá tiềm năng đầy đủ của Aspose.Tasks!
-{{% /alert %}}
+> [!NOTE]
+> Khởi đầu một hành trình chinh phục quản lý dự án với Aspose.Tasks cho .NET. Trong loạt hướng dẫn toàn diện này, chúng tôi khám phá các chi tiết tinh vi của công cụ mạnh mẽ này, bao gồm một loạt chủ đề từ các tùy chọn lưu cơ bản đến các tính năng nâng cao, lịch và nhiệm vụ lập kế hoạch, kỹ thuật quản lý dự án, và hơn thế nữa. Dù bạn là một chuyên gia dày dặn kinh nghiệm hay mới bắt đầu, những hướng dẫn từng bước này sẽ giúp bạn điều hướng các phức tạp của Aspose.Tasks cho .NET, nâng cao kỹ năng và hiệu quả trong quản lý dự án. Hãy cùng khai phá tiềm năng đầy đủ của Aspose.Tasks!
 
 Đây là một số liên kết tài nguyên hữu ích:
 
@@ -108,9 +103,8 @@ Khởi đầu một hành trình chinh phục quản lý dự án với Aspose.T
 - [Quản lý giấy phép Aspose.Tasks](./net/license-management/)
 
 ### Hướng dẫn Aspose.Tasks cho Java
-{{% alert color="primary" %}}
-Chào mừng đến với cánh cửa nâng cao quản lý dự án Java! Bắt đầu hành trình với Aspose.Tasks cho Java, nơi các hướng dẫn và ví dụ toàn diện của chúng tôi định nghĩa lại cách bạn xử lý quy trình dự án. Từ việc làm chủ các ngoại lệ lịch cho đến tích hợp VBA liền mạch, chúng tôi đã tổng hợp một kho tài nguyên phong phú để hỗ trợ các nhà phát triển ở mọi cấp độ. Hãy cùng chúng tôi khám phá các chi tiết của quản lý dự án, cung cấp hướng dẫn từng bước và khai phá tiềm năng đầy đủ của Aspose.Tasks cho Java. Hãy sẵn sàng tối ưu hóa dự án, tinh giản quy trình làm việc và nâng cao kỹ năng phát triển Java của bạn!
-{{% /alert %}}
+> [!NOTE]
+> Chào mừng đến với cánh cửa nâng cao quản lý dự án Java! Bắt đầu hành trình với Aspose.Tasks cho Java, nơi các hướng dẫn và ví dụ toàn diện của chúng tôi định nghĩa lại cách bạn xử lý quy trình dự án. Từ việc làm chủ các ngoại lệ lịch cho đến tích hợp VBA liền mạch, chúng tôi đã tổng hợp một kho tài nguyên phong phú để hỗ trợ các nhà phát triển ở mọi cấp độ. Hãy cùng chúng tôi khám phá các chi tiết của quản lý dự án, cung cấp hướng dẫn từng bước và khai phá tiềm năng đầy đủ của Aspose.Tasks cho Java. Hãy sẵn sàng tối ưu hóa dự án, tinh giản quy trình làm việc và nâng cao kỹ năng phát triển Java của bạn!
 
 Đây là một số liên kết tài nguyên hữu ích:
 
@@ -193,10 +187,3 @@ Aspose.Tasks có thể xử lý **hơn 10.000 nhiệm vụ** trong khi sử dụ
 **Cập nhật lần cuối:** 2026-11-06  
 **Kiểm tra với:** Aspose.Tasks 24.11 (tất cả nền tảng được hỗ trợ)  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

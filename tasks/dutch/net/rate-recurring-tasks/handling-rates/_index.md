@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/rate-recurring-tasks/handling-rates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS-projecttarieven verwerken met Aspose.Tasks voor .NET
 
 ## Invoering
@@ -83,9 +79,3 @@ EEN: Absoluut! Met Aspose.Tasks kunt u bestaande tarieven wijzigen, nieuwe tarie
 A: Ja, u kunt aangepaste tariefberekeningen implementeren met Aspose.Tasks om aan specifieke projectvereisten te voldoen.
 ### Vraag: Is er een communityforum of ondersteuning beschikbaar voor Aspose.Tasks-gebruikers?
  A: Ja, u kunt de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15)om hulp te zoeken en met andere gebruikers te communiceren.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

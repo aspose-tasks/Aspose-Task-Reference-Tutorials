@@ -14,10 +14,6 @@ url: /id/net/advanced-features/working-with-availability-periods/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Sumber Daya ke Proyek dan Atur Ketersediaan di Aspose.Tasks
 
 ## Pendahuluan
@@ -134,10 +130,3 @@ A5: Ya, lisensi sementara tersedia [here](https://purchase.aspose.com/temporary-
 **Last Updated:** 2026-04-06  
 **Diuji Dengan:** Aspose.Tasks untuk .NET (rilisan stabil terbaru)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

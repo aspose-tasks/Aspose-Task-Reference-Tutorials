@@ -10,10 +10,6 @@ url: /cs/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení projektové základní linie – Správa základních linií přiřazení v Aspose.Tasks
 
 ## Úvod
@@ -136,13 +132,6 @@ A: Ano, vývojáři mají přístup k podrobné dokumentaci, tutoriálům a fór
 
 **Q: Existuje zkušební verze Aspose.Tasks pro .NET?**  
 A: Ano, vývojáři si mohou stáhnout bezplatnou zkušební verzi Aspose.Tasks pro .NET [zde](https://releases.aspose.com/), aby mohli vyzkoušet její funkce a možnosti před rozhodnutím o koupi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -12,9 +12,7 @@ weight: 29
 
 Also preserve code block placeholders as they are.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Comment diviser les tâches dans Aspose.Tasks
 
@@ -143,10 +141,3 @@ Vous pouvez obtenir une licence temporaire via [ce lien](https://purchase.aspose
 **Last Updated:** 2026-02-26  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

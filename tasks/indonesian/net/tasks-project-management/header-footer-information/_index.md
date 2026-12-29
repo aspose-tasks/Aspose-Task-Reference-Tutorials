@@ -7,10 +7,6 @@ weight: 29
 url: /id/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Informasi Header dan Footer dengan Aspose.Tasks
 
 ## Perkenalan
@@ -76,9 +72,3 @@ Ya, Aspose.Tasks mendukung berbagai format file proyek, termasuk MPP, XML, dan M
  Anda dapat menemukan dokumentasi untuk Aspose.Tasks[Di Sini](https://reference.aspose.com/tasks/net/).
 ### Bagaimana saya bisa mendapatkan dukungan untuk Aspose.Tasks?
  Anda bisa mendapatkan dukungan untuk Aspose.Tasks dengan mengunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

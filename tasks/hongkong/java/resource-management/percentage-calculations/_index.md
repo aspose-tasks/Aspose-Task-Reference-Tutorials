@@ -34,10 +34,6 @@ url: /zh-hant/java/resource-management/percentage-calculations/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 計算資源百分比 Java 使用 Aspose.Tasks
 
 ## 簡介
@@ -153,11 +149,3 @@ Aspose.Tasks 支援 **30 多種檔案格式**（MPP、MPT、XML、CSV 等），�
 - [使用 Aspose.Tasks for Java 新增資源至專案](/tasks/java/resource-management/create-resources/)
 - [使用 Aspose.Tasks for Java 管理 MS Project 資源成本](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks 任務百分比完成計算](/tasks/java/task-properties/percentage-complete-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -12,10 +12,6 @@ keywords:
 - load project calendar
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Standard Calendar and Handle Exceptions in Aspose.Tasks
 
 ## Introduction
@@ -170,10 +166,3 @@ By **setting a standard calendar** first and then layering custom exceptions, yo
 **Last Updated:** 2026-04-09  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

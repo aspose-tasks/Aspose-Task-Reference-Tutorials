@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/view-wbs-code-configuration/configuring-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ các chế độ xem dự án của Microsoft với Aspose.Tasks
 
 ## Giới thiệu
@@ -84,9 +80,3 @@ Aspose.Tasks được thiết kế chủ yếu cho Microsoft Project, đảm b�
  Chắc chắn rồi, hãy đi sâu vào tài liệu Aspose.Tasks[đây](https://reference.aspose.com/tasks/net/) để có các tùy chọn tùy chỉnh nâng cao.
 ### Tôi có thể mua Aspose.Tasks cho .NET ở đâu?
  Bạn có thể mua thư viện[đây](https://purchase.aspose.com/buy) để có trải nghiệm quản lý dự án liền mạch.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

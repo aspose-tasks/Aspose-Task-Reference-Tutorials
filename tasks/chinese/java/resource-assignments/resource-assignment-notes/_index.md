@@ -69,10 +69,6 @@ url: /zh/java/resource-assignments/resource-assignment-notes/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 中向资源分配添加备注
 
 ## 介绍
@@ -193,10 +189,3 @@ System.out.println("Process completed Successfully");
 - [使用 Aspose.Tasks for Java 将资源添加到项目](/tasks/java/resource-management/create-resources/)
 - [如何在 Aspose.Tasks 中向项目添加资源并处理层级延迟属性](/tasks/java/resource-assignments/leveling-delay-properties/)
 - [如何在 Aspose.Tasks 中停止分配并恢复资源分配](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

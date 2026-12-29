@@ -41,10 +41,6 @@ url: /ko/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 리소스 할당에 대한 비율 스케일 읽기 및 쓰기 방법
 
 이 튜토리얼에서는 Aspose.Tasks for Java를 사용하여 리소스 할당에 대한 **비율을 읽는 방법** 스케일 설정을 조정하는 방법을 알아봅니다. 스케줄러, 보고 도구를 구축하거나 프로젝트 업데이트를 자동화하려는 경우, 비율 스케일 조작을 마스터하면 물자 및 작업 리소스에 대한 세밀한 제어가 가능합니다.
@@ -192,10 +188,3 @@ A: 예, Aspose.Tasks 포럼에서 지원을 받고 다른 사용자와 상호 �
 - [Aspose.Tasks에서 리소스 할당 만들기](/tasks/java/resource-assignments/create-resource-assignments/)
 - [할당 수정 방법 – Aspose와 공유 리소스 읽기](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Aspose.Tasks에서 리소스 할당에 메모 추가하는 방법](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

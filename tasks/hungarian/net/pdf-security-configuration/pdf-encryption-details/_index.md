@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurálja az MS Project PDF titkosítási részleteit az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -74,9 +70,3 @@ V: Nem, a PDF titkosítása és mentése után a titkosítás részletei nem mó
 V: Bár az Aspose.Tasks nem ír elő konkrét korlátozásokat, a fokozott biztonság érdekében erős jelszavak használata javasolt.
 ### K: A titkosított PDF-ek visszafejthetők programozottan?
 V: Az Aspose.Tasks API-kat biztosít a titkosított PDF-ekkel való együttműködéshez, lehetővé téve a megfelelő hitelesítő adatok használatával történő visszafejtést.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

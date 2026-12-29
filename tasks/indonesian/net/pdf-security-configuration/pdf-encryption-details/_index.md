@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasikan Detail Enkripsi PDF Proyek MS di Aspose.Tasks
 
 ## Perkenalan
@@ -74,9 +70,3 @@ J: Tidak, setelah PDF dienkripsi dan disimpan, detail enkripsi tidak dapat diuba
 J: Meskipun tidak ada batasan khusus yang diberlakukan oleh Aspose.Tasks, disarankan untuk menggunakan kata sandi yang kuat untuk meningkatkan keamanan.
 ### T: Bisakah PDF terenkripsi didekripsi secara terprogram?
 J: Aspose.Tasks menyediakan API untuk bekerja dengan PDF terenkripsi, memungkinkan dekripsi menggunakan kredensial yang sesuai.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

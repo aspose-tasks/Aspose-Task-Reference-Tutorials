@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/task-table-management/task-baselines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feladatalapvonalak elsajátítása az Aspose.Tasks for .NET-ben
 
 ## Bevezetés
@@ -78,9 +74,3 @@ V: Az Aspose.Tasks kompatibilis több .NET-keretrendszerrel, rugalmasságot bizt
  V: Fedezze fel a[dokumentáció](https://reference.aspose.com/tasks/net/) az Aspose.Tasks funkcióival kapcsolatos oktatóanyagok széles skálájához.
 ### K: Hol vásárolhatom meg az Aspose.Tasks-t .NET-hez?
  V: Kényelmesen megvásárolhatja az Aspose.Tasks-t[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

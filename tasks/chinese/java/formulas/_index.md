@@ -77,10 +77,6 @@ url: /zh/java/formulas/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for Java 的 MS Project 公式语法
 
 在本综合指南中，您将使用 Aspose.Tasks for Java **创建 MS Project 公式**，从而能够以编程方式 **操作 MS Project 文件** 并 **计算任务值**。无论您是自动化成本计算的项目经理，还是扩展 MS Project 功能的开发者，都可以通过真实场景的演示，立即将所学应用于实际工作。
@@ -188,10 +184,3 @@ A: 将任务分批处理，复用单个 `FormulaEvaluator` 实例，避免在循
 - [使用 Aspose.Tasks Java API 计算日期间天数](/tasks/java/formulas/work-with-formulas/)
 - [如何在 Aspose.Tasks (MS Project) 中创建空项目文件](/tasks/java/project-configuration/create-empty-project-file/)
 - [使用 Aspose.Tasks 创建 MPP 项目 Java – 更改任务进度](/tasks/java/task-properties/change-progress/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

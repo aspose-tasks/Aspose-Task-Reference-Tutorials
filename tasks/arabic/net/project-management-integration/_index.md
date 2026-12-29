@@ -7,12 +7,7 @@ weight: 27
 url: /ar/net/project-management-integration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks إدارة المشاريع والتكامل
-
 
 ## مقدمة
 
@@ -68,9 +63,3 @@ url: /ar/net/project-management-integration/
 أطلق العنان لإدارة MS Project Server السلسة باستخدام Aspose.Tasks لـ .NET. أتمتة مهام المشروع دون عناء.
 ### [تخصيص طرق عرض مشروع MS في Aspose.Tasks](./project-views/)
 تعرف على كيفية تخصيص طرق عرض MS Project باستخدام Aspose.Tasks لـ .NET. اتبع دليلنا خطوة بخطوة للحصول على تصور فعال لإدارة المشاريع.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

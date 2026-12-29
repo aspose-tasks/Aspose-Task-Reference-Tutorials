@@ -7,10 +7,6 @@ weight: 25
 url: /zh/net/outline-code-page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 大纲代码和页面设置
 
 ## 介绍
@@ -77,9 +73,3 @@ url: /zh/net/outline-code-page-settings/
 了解如何使用 Aspose.Tasks for .NET 配置 MS Project 页面设置。通过简单的步骤自定义方向、尺寸等。
 ### [在 Aspose.Tasks 中自定义 MS Project 页面视图设置](./page-view-settings/)
 了解如何在 Aspose.Tasks for .NET 中配置页面视图设置以定制 Microsoft Project 文档的打印格式。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

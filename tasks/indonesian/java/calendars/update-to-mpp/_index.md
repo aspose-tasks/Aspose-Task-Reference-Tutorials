@@ -81,10 +81,6 @@ url: /id/java/calendars/update-to-mpp/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan hari libur ke kalender dan simpan sebagai MPP dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -229,15 +225,8 @@ A: Lisensi sementara dapat diminta melalui situs Aspose [Aspose temporary licens
 **Diuji Dengan:** Aspose.Tasks for Java 24.12  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Tambahkan kalender ke proyek dengan Aspose.Tasks untuk Java](/tasks/java/calendars/create/)
 - [Cara Mendefinisikan Hari Kerja dalam Kalender MS Project – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Buat Pengecualian Kalender Kustom dengan Aspose.Tasks untuk Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

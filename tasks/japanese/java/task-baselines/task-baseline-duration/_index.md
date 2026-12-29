@@ -63,10 +63,6 @@ url: /ja/java/task-baselines/task-baseline-duration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ベースライン期間を設定してプロジェクトの進捗を追跡する方法
 
 ## はじめに
@@ -200,11 +196,3 @@ A: Aspose.Tasks は単一プロジェクトの .mpp ファイルに対応して�
 - [Java でタスクリスト作成 – Aspose.Tasks を使用した MS Project ベースライン](/tasks/java/task-baselines/create-task-baseline/)
 - [Java で MPP プロジェクト作成 – Aspose.Tasks でタスクの進捗を変更](/tasks/java/task-properties/change-progress/)
 - [プロジェクト管理ベースライン – Aspose.Tasks を使用したタスクスケジューリング](/tasks/java/task-baselines/baseline-task-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

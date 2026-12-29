@@ -47,10 +47,6 @@ url: /id/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Tipe Kendala C# dengan Aspose.Tasks
 
 ## Jawaban Cepat
@@ -149,8 +145,6 @@ A: Anda dapat mendapatkan dukungan dengan mengunjungi [forum](https://forum.aspo
 **Diuji Dengan:** Aspose.Tasks 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -163,8 +157,3 @@ using Aspose.Tasks.Visualization;
 - [Kalender dan Penjadwalan Aspose.Tasks](/tasks/net/calendar-scheduling/)
 - [Mengonfigurasi Tipe Tanggal Mulai Tugas di Aspose.Tasks](/tasks/net/task-table-management/task-start-date-types/)
 - [Mengambil Informasi File MS Project di Aspose.Tasks](/tasks/net/project-management-integration/project-file-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

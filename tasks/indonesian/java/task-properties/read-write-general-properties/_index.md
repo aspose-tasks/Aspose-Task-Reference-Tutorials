@@ -10,10 +10,6 @@ url: /id/java/task-properties/read-write-general-properties/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Tugas Aspose Java – Menguasai Properti Tugas
 
 ## Pendahuluan
@@ -147,10 +143,3 @@ Dalam tutorial ini, kami telah mengeksplorasi langkah‑langkah dasar untuk **me
 **Terakhir Diperbarui:** 2026-02-26  
 **Diuji Dengan:** Aspose.Tasks untuk Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

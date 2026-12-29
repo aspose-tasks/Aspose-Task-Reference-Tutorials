@@ -64,10 +64,6 @@ url: /tr/java/resource-management/set-resource-properties/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te kaynak MS Project ekleme ve oran ayarlama
 
 ## Giriş
@@ -169,11 +165,3 @@ Artık **kaynak ms projesi ekleme**, bir `Project` nesnesi oluşturma ve Aspose.
 - [Kaynakları Oluşturma – Aspose.Tasks for Java ile Kaynak Yönetimi](/tasks/java/resource-management/)
 - [Aspose.Tasks for Java ile projeye kaynak ekleme](/tasks/java/resource-management/create-resources/)
 - [Projeye Kaynak Ekleme ve Aspose.Tasks'te Dengeleme Gecikme Özelliklerini Yönetme](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

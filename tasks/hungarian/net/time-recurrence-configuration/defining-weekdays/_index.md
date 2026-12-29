@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/time-recurrence-configuration/defining-weekdays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A hétköznapok elsajátítása az Aspose.Tasks-ban .NET-hez
 
 ## Bevezetés
@@ -122,9 +118,3 @@ Használja az Aspose.Tasks könyvtár által biztosított megfelelő módszereke
 Igen, a hétköznapokon végrehajtott módosítások mentéskor megjelennek a projektfájlban.
 ### Használhatom az Aspose.Tasks-t más programozási nyelvekkel?
 Az Aspose.Tasks különféle programozási nyelveket támogat, de az itt található példák kifejezetten a .NET-re vonatkoznak.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

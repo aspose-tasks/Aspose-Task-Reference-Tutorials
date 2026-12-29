@@ -52,10 +52,6 @@ url: /sv/java/calendar-exceptions/add-remove/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man tar bort undantag i en projektkalender med Aspose.Tasks för Java
 
 ## Introduktion
@@ -182,10 +178,3 @@ Att hantera kalenderundantag är avgörande för realistiska projekttidslinjer o
 - [Skapa projektkalender Aspose – Definiera veckodagar för kalenderundantag](/tasks/java/calendar-exceptions/define-weekdays/)
 - [Hämta kalenderundantag med Aspose.Tasks – asp tasks java handledning](/tasks/java/calendar-exceptions/retrieve/)
 - [Lägg till kalender i projekt med Aspose.Tasks for Java](/tasks/java/calendars/create/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

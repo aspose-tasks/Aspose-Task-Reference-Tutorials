@@ -9,10 +9,6 @@ url: /hi/net/advanced-concepts/invalid-password-exception/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में अमान्य पासवर्ड अपवाद को कैसे संभालें
 
 इस गाइड में, आप Aspose.Tasks for .NET के साथ काम करते समय **अमान्य पासवर्ड अपवाद को कैसे संभालें** सीखेंगे। अपवाद विकास का सामान्य हिस्सा हैं, लेकिन उन्हें सही तरीके से संभालने से आपका एप्लिकेशन स्थिर रहता है और उपयोगकर्ता खुश रहते हैं। जब किसी प्रोजेक्ट फ़ाइल को पासवर्ड से सुरक्षित किया जाता है, तो Aspose.Tasks `InvalidPasswordException` फेंकता है। हम उन सटीक चरणों को देखेंगे जो आपको इस स्थिति को सुगमता से पकड़ने और प्रबंधित करने के लिए चाहिए।
@@ -129,10 +125,3 @@ A5: हाँ, आप [यहाँ](https://releases.aspose.com/) से मु
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

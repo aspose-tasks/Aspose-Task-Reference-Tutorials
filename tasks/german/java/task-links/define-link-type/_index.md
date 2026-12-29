@@ -46,10 +46,6 @@ url: /de/java/task-links/define-link-type/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Linktypen in Aspose.Tasks für Java festlegt
 
 ## Einführung
@@ -156,11 +152,3 @@ A: Ja. Verwenden Sie `new Project("file.mpp")`, um MPP‑Dateien zu laden und de
 - [Cross‑Projekt‑Aufgabenlink in Aspose.Tasks erstellen](/tasks/java/task-links/create-cross-project-task-link/)
 - [Projektstartdatum festlegen und Eltern‑ und Kindaufgaben in Aspose.Tasks verwalten](/tasks/java/task-properties/parent-child-tasks/)
 - [MPP‑Datei in Java laden – Projekteigenschaften mit Aspose.Tasks verwalten](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /ar/net/resource-risk-analysis/risk-analysis-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين تحليل مخاطر مشروع MS في Aspose.Tasks
 
 ## مقدمة
@@ -118,9 +114,3 @@ analysisResult.SaveReport(DataDir + "AnalysisReport_out.pdf");
 ج: نعم، يقدم Aspose.Tasks وثائق شاملة وبرامج تعليمية ومنتدى دعم مخصص لمساعدة المستخدمين في الاستخدام الفعال لميزاته وحل أي مشكلات يواجهونها.
 ### س: هل هناك نسخة تجريبية متاحة لـ Aspose.Tasks؟
 ج: نعم، يمكن للمستخدمين الاستفادة من الإصدار التجريبي المجاني من Aspose.Tasks لاستكشاف إمكانياته وتحديد مدى ملاءمته لمتطلبات مشروعهم قبل إجراء عملية الشراء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ url: /pt/java/resource-assignments/timephased-data-generation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Alterar o Contorno no Aspose.Tasks para Dados Timephased
 
 ## Introdução
@@ -222,15 +218,8 @@ R: Sim, você pode visitar o [fórum Aspose.Tasks](https://forum.aspose.com/c/ta
 **Testado Com:** Aspose.Tasks para Java (última versão)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Criar Atribuições de Recurso no Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Ler Dados Timephased para Recursos no Aspose.Tasks](/tasks/java/resource-management/read-timephased-data/)
 - [Como Parar Atribuição e Retomar Atribuições de Recurso no Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

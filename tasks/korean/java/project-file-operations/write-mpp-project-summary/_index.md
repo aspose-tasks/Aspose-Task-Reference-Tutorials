@@ -9,10 +9,6 @@ url: /ko/java/project-file-operations/write-mpp-project-summary/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용한 MPP 프로젝트 요약에 키워드 설정 방법
 
 ## 소개
@@ -135,10 +131,3 @@ A: Aspose.Tasks 커뮤니티 포럼에서 지원을 받을 수 있습니다 [her
 **마지막 업데이트:** 2026-03-29  
 **테스트 환경:** Aspose.Tasks for Java 24.11 (작성 시 최신 버전)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

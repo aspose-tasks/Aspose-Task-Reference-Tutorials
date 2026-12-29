@@ -7,10 +7,6 @@ weight: 13
 url: /zh/net/rate-recurring-tasks/recurring-task-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中提取重复任务信息
 
 ## 介绍
@@ -68,9 +64,3 @@ foreach (var task in project.RootTask.SelectAllChildTasks())
 答：你可以找到文档[这里](https://reference.aspose.com/tasks/net/).
 ### 问：如何获得 Aspose.Tasks for .NET 的技术支持？
  A：您可以从Aspose.Tasks论坛获得技术支持[这里](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

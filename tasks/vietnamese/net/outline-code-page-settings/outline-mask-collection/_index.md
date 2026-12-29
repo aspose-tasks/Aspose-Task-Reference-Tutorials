@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/outline-code-page-settings/outline-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ mặt nạ phác thảo dự án MS với Aspose.Tasks
 
 ## Giới thiệu
@@ -115,9 +111,3 @@ Trả lời: Có, Aspose.Tasks for .NET tương thích với .NET Core, cho phé
 Đáp: Có, Aspose.Tasks for .NET cung cấp tài liệu toàn diện và hỗ trợ tận tình thông qua trang web và[diễn đàn](https://forum.aspose.com/c/tasks/15).
 ### Câu hỏi 5: Có bản dùng thử miễn phí dành cho Aspose.Tasks dành cho .NET không?
  Đáp: Có, bạn có thể truy cập bản dùng thử miễn phí Aspose.Tasks dành cho .NET từ trang web của họ.[trang mạng](https://releases.aspose.com/tasks/net/). để khám phá các tính năng và chức năng của nó trước khi mua hàng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

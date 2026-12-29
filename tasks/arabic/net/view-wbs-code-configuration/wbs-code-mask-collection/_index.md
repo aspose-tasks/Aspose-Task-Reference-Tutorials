@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/view-wbs-code-configuration/wbs-code-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان أقنعة كود WBS باستخدام Aspose.Tasks لـ .NET
 
 ## مقدمة
@@ -145,9 +141,3 @@ foreach (var childTask in otherChildTasks)
 ج: تساعد رموز WBS على تنظيم مهام المشروع وهيكلتها بشكل هرمي، مما يوفر أسلوبًا منظمًا لتخطيط المشروع.
 ### س: هل يمكنني تخصيص تنسيق رموز WBS في Aspose.Tasks لـ .NET؟
 ج: بالتأكيد، لديك التحكم الكامل في تنسيق وبنية رموز WBS باستخدام Aspose.Tasks لـ .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

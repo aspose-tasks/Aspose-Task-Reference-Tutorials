@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/text-view-configuration/text-item-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegelem-típus testreszabási útmutató az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -80,9 +76,3 @@ Gratulálunk! Most megkarcolta a szövegelemtípusok kezelésének felületét a
 V: Fedezzen fel további oktatóanyagokat az Aspose.Tasks dokumentációban.
 ### K: Hol vásárolhatom meg az Aspose.Tasks-t .NET-hez?
  V: Vásárolja meg a könyvtárat[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

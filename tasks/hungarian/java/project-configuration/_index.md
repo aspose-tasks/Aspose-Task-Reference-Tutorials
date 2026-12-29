@@ -62,10 +62,6 @@ url: /hu/java/project-configuration/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MPP fájlok generálása az Aspose.Tasks projektmenedzsment API-val
 
 ## Bevezetés
@@ -107,25 +103,25 @@ Az API egyetlen hívással **exportálhatja ugyanazt a projektet PDF, HTML, XML 
 
 **GanttChartView** az az osztály, amely a Gantt-diagram megjelenését szabályozza egy Aspose.Tasks projektben. Tanulja meg, hogyan konfigurálhatja a Gantt-diagram nézeteket az Aspose.Tasks használatával Java-ban. Ebben az útmutatóban végigvezetjük a projekt vizuális megjelenítésének testreszabásán, beleértve a sávszínek, betűtípusok és időskála beállításait, hogy a Gantt-diagramok pontosan a szükséges információkat közvetítsék.
 
-Készen áll az első lépésre? [Gantt-diagram nézet konfigurálása útmutató]({{< relref "configure-gantt-chart" >}})
+Készen áll az első lépésre? [Gantt-diagram nézet konfigurálása útmutató](configure-gantt-chart/)
 
 ## Hogyan hozzunk létre üres MS Project fájlt az Aspose.Tasks-ben
 
 `Project` az a központi osztály, amely a Microsoft Project fájlt képviseli az Aspose.Tasks-ben. Kezdje el útját a Microsoft Project fájlok hatékony kezeléséhez Java-ban. Ez az útmutató egyszerű lépéseket nyújt üres MS Project fájlok (MPP) létrehozásához az Aspose.Tasks használatával, megalapozva bármely projektmenedzsment megoldást.
 
-Készen áll üres projektfájl létrehozására? [Üres MS Project fájl létrehozása útmutató]({{< relref "create-empty-project-file" >}})
+Készen áll üres projektfájl létrehozására? [Üres MS Project fájl létrehozása útmutató](create-empty-project-file/)
 
 ## Hogyan hozzunk létre és mentsünk üres projektet MPP formátumban az Aspose.Tasks segítségével
 
 Egyszerűsítse projektmenedzsment feladatait az Aspose.Tasks for Java-val. Tanulja meg, hogyan **hozzon létre és mentse el egy üres MS Project fájlt MPP formátumban** könnyedén. Útmutatónk végigvezeti a lépéseken, biztosítva a zökkenőmentes élményt az Aspose.Tasks képességeinek felfedezése során.
 
-Készen áll a projektmenedzsment egyszerűsítésére? [Üres projekt létrehozása és mentése útmutató]({{< relref "create-save-mpp" >}})
+Készen áll a projektmenedzsment egyszerűsítésére? [Üres projekt létrehozása és mentése útmutató](create-save-mpp/)
 
 ## Hogyan hozzunk létre és mentsünk üres projektet stream-be az Aspose.Tasks-ben
 
 `MemoryStream` (vagy a Java-ban a `ByteArrayOutputStream`) egy memóriában lévő stream, amely bináris adatokat tárol anélkül, hogy lemezre írna. Könnyedén egyszerűsítse projektmenedzsment feladatait azzal, hogy megtanulja, hogyan menthet egy projektet stream-be Java-val az Aspose.Tasks segítségével. Ez az útmutató világos lépéseket nyújt, biztosítva, hogy könnyedén végigmenjen a folyamaton, és később exportálja a projektet más rendszerekbe.
 
-Készen áll feladatai egyszerűsítésére? [Létrehozás és mentés stream-be útmutató]({{< relref "create-save-stream" >}})
+Készen áll feladatai egyszerűsítésére? [Létrehozás és mentés stream-be útmutató](create-save-stream/)
 
 ## Projekt exportálása PDF, HTML és XML formátumba
 
@@ -146,16 +142,16 @@ Amikor **projektet ment stream-be**, rugalmasságot kap:
 Ne felejtse el megfelelően lezárni a stream-et a memória szivárgások elkerülése érdekében, különösen nagy áteresztőképességű szolgáltatások esetén.
 
 ## Projekt konfigurációs útmutatók
-### [Gantt-diagram nézet konfigurálása Aspose.Tasks projektekben]({{< relref "configure-gantt-chart" >}})
+### [Gantt-diagram nézet konfigurálása Aspose.Tasks projektekben](configure-gantt-chart/)
 Tanulja meg, hogyan konfigurálja a Gantt MS Project diagram nézetet az Aspose.Tasks használatával Java-ban. Testreszabja a projektet és jelenítse meg a Gantt-diagramon lépésről lépésre.
 
-### [Üres MS Project fájl létrehozása Aspose.Tasks-ben]({{< relref "create-empty-project-file" >}})
+### [Üres MS Project fájl létrehozása Aspose.Tasks-ben](create-empty-project-file/)
 Tanulja meg, hogyan hozzon létre üres Microsoft Project fájlokat Java-ban az Aspose.Tasks használatával. Egyszerű lépések a zökkenőmentes integrációhoz.
 
-### [Üres projekt létrehozása és mentése MPP formátumban az Aspose.Tasks segítségével]({{< relref "create-save-mpp" >}})
+### [Üres projekt létrehozása és mentése MPP formátumban az Aspose.Tasks segítségével](create-save-mpp/)
 Tanulja meg, hogyan hozzon létre és mentse el egy üres MS Project fájlt (MPP) az Aspose.Tasks for Java használatával. Egyszerűsítse a projektmenedzsment feladatokat könnyedén.
 
-### [Üres projekt létrehozása és mentése stream-be az Aspose.Tasks-ben]({{< relref "create-save-stream" >}})
+### [Üres projekt létrehozása és mentése stream-be az Aspose.Tasks-ben](create-save-stream/)
 Tanulja meg, hogyan hozzon létre és mentse el üres MS Project fájlokat stream-be Java-ban az Aspose.Tasks segítségével, egyszerűsítve a projektmenedzsment feladatokat könnyedén.
 
 ## Minta kód: MPP fájl létrehozása és mentése
@@ -185,12 +181,6 @@ A: Egy standard Aspose.Tasks licenc lefedi az összes export funkciót, beleért
 **Tesztelve:** Aspose.Tasks for Java legújabb kiadás  
 **Szerző:** Aspose  
 
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 
@@ -213,11 +203,3 @@ public class CreateMpp {
 - [Hogyan hozzunk létre üres projektfájlt az Aspose.Tasks-ben (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Új tevékenység létrehozása és adatkönyvtár beállítása az Aspose.Tasks for Java használatával](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Projekt kezdő dátum beállítása MS Project-ben az Aspose.Tasks for Java használatával](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

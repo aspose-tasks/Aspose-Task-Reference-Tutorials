@@ -36,10 +36,6 @@ url: /hu/java/project-management/filter-data/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szűrhetünk MPP fájlokat az Aspose.Tasks for Java használatával
 
 ## Bevezetés
@@ -118,12 +114,6 @@ A szűrés teljes egészében memóriában fut, és általában egy 1 000 fela
 - [MPP fájl betöltése Java - Projekt tulajdonságok kezelése az Aspose.Tasks segítségével](/tasks/java/project-management/default-properties/)
 - [Aspose.Tasks Java - Kényelmes MS Project Online adatolvasás](/tasks/java/project-data-reading/read-project-online/)
 - [Projekt kezdő dátum beállítása MS Projectben az Aspose.Tasks for Java használatával](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.tasks.Filter;

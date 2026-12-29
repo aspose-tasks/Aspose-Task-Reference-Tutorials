@@ -13,10 +13,6 @@ url: /id/net/calendar-scheduling/calendar-exception-collection/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setel Kalender Standar dan Tangani Pengecualian di Aspose.Tasks
 
 ## Pendahuluan
@@ -171,10 +167,3 @@ Dengan **set standard calendar** terlebih dahulu dan kemudian menambahkan pengec
 **Terakhir Diperbarui:** 2026-04-09  
 **Diuji Dengan:** Aspose.Tasks 24.12 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

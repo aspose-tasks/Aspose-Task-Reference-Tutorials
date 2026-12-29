@@ -7,10 +7,6 @@ weight: 24
 url: /id/net/task-table-management/task-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Tampilan Penggunaan Tugas di Aspose.Tasks untuk .NET
 
 ## Perkenalan
@@ -81,9 +77,3 @@ Ya, Aspose.Tasks mendukung format file proyek populer seperti MPP, XML, dan CSV.
 Tentu saja, Anda dapat menyesuaikan pengaturan skala waktu untuk masing-masing tugas dalam proyek Anda.
 ### Bagaimana saya bisa mendapatkan dukungan atau mencari bantuan untuk Aspose.Tasks?
  Mengunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) untuk dukungan dan bimbingan masyarakat.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

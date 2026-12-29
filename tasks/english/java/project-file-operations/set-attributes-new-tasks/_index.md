@@ -8,10 +8,6 @@ url: /java/project-file-operations/set-attributes-new-tasks/
 date: 2026-03-29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Project aspose.tasks – Set New Task Attributes
 
 ## Introduction
@@ -121,10 +117,3 @@ You've now learned **how to create project aspose.tasks**, set default start dat
 **Last Updated:** 2026-03-29  
 **Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

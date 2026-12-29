@@ -9,10 +9,6 @@ url: /id/net/advanced-features/advanced-and-operation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operasi AND Lanjutan di Aspose.Tasks
 
 ## Pendahuluan
@@ -153,10 +149,3 @@ Dengan mengikuti langkah-langkah di atas, Anda sekarang tahu **cara menggabungka
 **Terakhir Diperbarui:** 2026-03-16  
 **Diuji Dengan:** Aspose.Tasks for .NET (latest)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /zh-hant/java/task-links/create-cross-project-task-link/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for Java 跨專案連結任務
 
 ## 介紹
@@ -241,11 +237,3 @@ System.out.println("Process completed Successfully");
 - [在 Aspose.Tasks 中建立任務連結](/tasks/java/task-links/create-task-link/)
 - [在 Aspose Java 中建立任務 – 任務屬性](/tasks/java/task-properties/)
 - [在 Aspose.Tasks 中建立空白 MS Project 檔案](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

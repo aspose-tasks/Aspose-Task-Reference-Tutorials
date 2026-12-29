@@ -9,10 +9,6 @@ url: /vi/java/task-properties/extended-task-attributes/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc Thuộc Tính Nhiệm Vụ Mở Rộng với Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -124,10 +120,3 @@ Bạn có thể mua phiên bản đầy đủ [tại đây](https://purchase.asp
 **Cập nhật lần cuối:** 2026-01-28  
 **Đã kiểm tra với:** Aspose.Tasks Java API (phiên bản ổn định mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /nl/net/saving-options/primavera-xml-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sla MS Project op in Primavera XML voor Aspose.Tasks
 
 ## Invoering
@@ -62,9 +58,3 @@ A: Ja, Aspose.Tasks voor .NET ondersteunt integratie met verschillende projectma
  A: Er zijn verschillende licentieopties beschikbaar, waaronder tijdelijke licenties, voor Aspose.Tasks voor .NET. Bekijk licentiegegevens[hier](https://purchase.aspose.com/buy).
 ### Vraag: Kan ik de opslagopties voor het Primavera XML-formaat aanpassen?
 A: Ja, Aspose.Tasks voor .NET biedt flexibiliteit bij het configureren van opslagopties, waardoor maatwerk mogelijk is volgens specifieke projectvereisten.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

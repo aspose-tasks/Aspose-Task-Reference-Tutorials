@@ -7,10 +7,6 @@ weight: 16
 url: /es/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opciones de guardado de MS Project en el servidor para Aspose.Tasks
 
 ## Introducción
@@ -77,9 +73,3 @@ R: Sí, Aspose.Tasks está diseñado para ser seguro para subprocesos, lo que pe
 R: Sí, puede personalizar las opciones de guardado, como el nombre del proyecto, el tiempo de espera y el intervalo de sondeo, para adaptarlas a sus necesidades.
 ### P: ¿Dónde puedo encontrar soporte para Aspose.Tasks?
  R: Puede encontrar soporte y asistencia en el[Foro Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

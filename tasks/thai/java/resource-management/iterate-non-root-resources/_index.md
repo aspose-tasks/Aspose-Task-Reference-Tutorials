@@ -47,10 +47,6 @@ url: /th/java/resource-management/iterate-non-root-resources/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการวนซ้ำทรัพยากรด้วย Aspose.Tasks for Java
 
 ## บทนำ
@@ -155,11 +151,3 @@ A: ผลิตภัณฑ์มีเอกสาร API ครบถ้วน
 - [วิธีสร้างทรัพยากร – การจัดการทรัพยากรด้วย Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [เพิ่มทรัพยากรลงในโครงการด้วย Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [จัดการค่าใช้จ่ายทรัพยากรของ MS Project ด้วย Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

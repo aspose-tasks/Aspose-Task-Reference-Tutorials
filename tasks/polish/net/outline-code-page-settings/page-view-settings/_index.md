@@ -7,10 +7,6 @@ weight: 21
 url: /pl/net/outline-code-page-settings/page-view-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosuj ustawienia widoku strony MS Project w Aspose.Tasks
 
 ## Wstęp
@@ -82,9 +78,3 @@ O: Tak, możesz dostosować ustawienia widoku strony niezależnie dla każdego p
 Odp.: Aspose.Tasks zapewnia kompatybilność z Microsoft Project 2003 i nowszymi wersjami.
 ### P: Gdzie mogę znaleźć dalszą pomoc lub wsparcie dla Aspose.Tasks?
  O: Możesz odwiedzić[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) w przypadku jakichkolwiek pytań lub problemów napotkanych podczas użytkowania.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

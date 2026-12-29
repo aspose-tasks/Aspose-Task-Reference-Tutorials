@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/outline-code-page-settings/outline-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中掌握 Microsoft Project Outline Masks
 
 ## 介紹
@@ -82,9 +78,3 @@ outline.Values.Add(value);
 答：當然！您可以免費試用 Aspose.Tasks[這裡](https://releases.aspose.com/).
 ### Q：我可以在哪裡獲得 Aspose.Tasks 的臨時許可證？
 答：如果您需要臨時許可證用於評估或測試目的，您可以獲得一個[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

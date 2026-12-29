@@ -10,10 +10,6 @@ url: /vi/java/task-properties/task-budget-work-cost/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Quản Lý Ngân Sách, Công Việc và Chi Phí trong Aspose.Tasks Java
 
 Quản lý tài chính của dự án là một trách nhiệm cốt lõi của bất kỳ quản lý dự án nào. Trong hướng dẫn này, bạn sẽ khám phá **cách quản lý ngân sách** cho các công việc, work và tài nguyên bằng cách sử dụng Aspose.Tasks Java API, và cũng sẽ thấy cách **tính chi phí công việc** khi bạn cần báo cáo tài chính chính xác. Khi kết thúc hướng dẫn, bạn sẽ có thể đọc, hiển thị và thao tác các trường liên quan đến ngân sách trực tiếp từ các tệp Microsoft Project của mình.
@@ -116,10 +112,3 @@ A: Tham khảo tài liệu **[tại đây](https://reference.aspose.com/tasks/ja
 **Cập nhật lần cuối:** 2026-02-28  
 **Được kiểm tra với:** Aspose.Tasks for Java 24.10  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 30
 url: /cs/net/calendar-scheduling/duration-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování doby trvání v Aspose.Tasks
 
 ## Úvod
@@ -162,9 +158,3 @@ Odpověď 4: Ano, Aspose.Tasks podporuje čtení a zápis souborů aplikace Micr
 ### Q5: Je k dispozici zkušební verze pro Aspose.Tasks pro .NET?
 
 A5: Ano, můžete získat bezplatnou zkušební verzi Aspose.Tasks pro .NET od[tady](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

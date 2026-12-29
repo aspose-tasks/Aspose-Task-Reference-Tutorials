@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/view-wbs-code-configuration/wbs-sequences/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững các chuỗi WBS với Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -80,9 +76,3 @@ Tuyệt đối! Aspose.Tasks cung cấp tính linh hoạt trong việc xác đ�
  Tham quan[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) để kết nối với cộng đồng và tìm kiếm sự giúp đỡ.
 ### Giấy phép tạm thời có sẵn không?
  Có, bạn có thể nhận được một[giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) cho mục đích thử nghiệm.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

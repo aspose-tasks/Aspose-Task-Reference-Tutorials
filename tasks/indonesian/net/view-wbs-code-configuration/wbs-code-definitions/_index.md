@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/view-wbs-code-configuration/wbs-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendefinisikan Definisi Kode WBS di Aspose.Tasks
 
 ## Perkenalan
@@ -85,9 +81,3 @@ Aspose.Tasks menawarkan skalabilitas, dan Anda dapat menentukan sejumlah besar k
  Forum Aspose.Tasks (tautan ke[mendukung](https://forum.aspose.com/c/tasks/15)) adalah sumber daya yang berharga untuk mencari bantuan dan memecahkan pertanyaan.
 ### Apakah ada versi uji coba yang tersedia sebelum membeli Aspose.Tasks?
  Ya, Anda dapat menjelajahi fitur dan kemampuan Aspose.Tasks dengan mengakses[uji coba gratis](https://releases.aspose.com/) Versi: kapan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

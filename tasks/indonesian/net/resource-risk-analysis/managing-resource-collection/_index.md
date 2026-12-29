@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/resource-risk-analysis/managing-resource-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Pengumpulan Sumber Daya Proyek di Aspose.Tasks
 
 ## Perkenalan
@@ -105,9 +101,3 @@ J: Ya, Aspose.Tasks mendukung multi-threading, memungkinkan operasi bersamaan pa
 ### T: Apakah dukungan teknis tersedia untuk pengguna Aspose.Tasks?
 
  J: Ya, pengguna Aspose.Tasks dapat mengakses dukungan teknis melalui forum[Di Sini](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /ko/net/tasks-project-management/gantt-chart-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 간트 차트 보기 마스터하기
 
 ## 소개
@@ -115,9 +111,3 @@ A: 물론 Aspose.Tasks는 Gantt 차트 보기를 PNG, JPEG 및 XPS를 포함한 
 A: 예, Aspose.Tasks는 복잡한 프로젝트 일정을 효과적으로 처리할 수 있는 고급 일정 알고리즘을 제공합니다.
 ### Q: 도움을 구하거나 Aspose.Tasks에 대한 내 경험을 공유할 수 있는 커뮤니티 포럼이 있습니까?
  A: 네, 방문하실 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15) 다른 사용자와 소통하고, 질문하고, 쿼리에 대한 해결책을 찾으세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

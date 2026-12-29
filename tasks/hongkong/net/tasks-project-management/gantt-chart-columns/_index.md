@@ -7,10 +7,6 @@ weight: 21
 url: /zh-hant/net/tasks-project-management/gantt-chart-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 自訂甘特圖列
 
 ## 介紹
@@ -105,9 +101,3 @@ project.Save(DataDir + "WorkWithGanttChartColumn_out.csv", options);
 答：Aspose.Tasks for .NET 提供了廣泛的自訂選項，可讓您無限制地在甘特圖上新增大量欄位。
 ### Q：在哪裡可以找到 Aspose.Tasks for .NET 的其他支援和資源？
 答：您可以瀏覽 Aspose.Tasks for .NET 提供的文件、社群論壇和支援管道，以獲得全面的資源和協助。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

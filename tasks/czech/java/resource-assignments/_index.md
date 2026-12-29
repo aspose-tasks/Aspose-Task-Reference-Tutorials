@@ -38,10 +38,6 @@ url: /cs/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přiřazení zdrojů
 
 ## Úvod
@@ -158,8 +154,6 @@ A: Ne – jedna licence Aspose.Tasks pokrývá všechny podporované verze Javy 
 **Testováno s:** Aspose.Tasks pro Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriály přiřazení zdrojů
 ### [Ovládání manipulace s MS Project pomocí Aspose.Tasks pro Java](./add-extended-attributes/)
 Learn how to efficiently write MS Project information using Aspose.Tasks for Java. Step-by-step guide for Java developers.  
@@ -195,8 +189,3 @@ Learn how to generate timephased data for resource assignments using Aspose.Task
 - [Jak vypočítat odchylku nákladů a spravovat náklady přiřazení s Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Správa rozpočtu přiřazení v Javě pomocí Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [výpočet procenta zdroje v Javě pomocí Aspose.Tasks](/tasks/java/resource-management/percentage-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

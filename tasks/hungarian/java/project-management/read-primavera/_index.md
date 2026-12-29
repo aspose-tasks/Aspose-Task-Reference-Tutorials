@@ -15,10 +15,6 @@ url: /hu/java/project-management/read-primavera/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Olvassa be az MS Projectet a Primavera-ból az Aspose.Tasks for Java segítségével
 
 ## Bevezetés
@@ -142,10 +138,3 @@ Most már megtanulta, **hogyan kell beolvasni a primavera xml** fájlokat, és r
 **Legutóbb frissítve:** 2026-04-24  
 **Tesztelve ezzel:** Aspose.Tasks for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

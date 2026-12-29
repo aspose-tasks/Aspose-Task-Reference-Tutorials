@@ -75,10 +75,6 @@ url: /id/java/calendar-exceptions/define-weekdays/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jadwalkan Hari Tidak Kerja – Buat Kalender Proyek Aspose
 
 ### Pendahuluan
@@ -206,11 +202,3 @@ Dengan mengikuti langkah‑langkah ini Anda kini tahu cara **menjadwalkan hari t
 - [Tambahkan kalender ke proyek dengan Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Buat Pengecualian Kalender Aspose untuk Java](/tasks/java/calendar-exceptions/add-remove/)
 - [Cara Mengatur Kalender dan Mendefinisikan Hari Kerja di MS Project dengan Aspose.Tasks](/tasks/java/calendars/define-weekdays/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

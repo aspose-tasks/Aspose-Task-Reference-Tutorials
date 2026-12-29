@@ -32,10 +32,6 @@ url: /zh/net/calendar-scheduling/css-saving-arguments/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在使用 Aspose.Tasks 保存项目时自定义 CSS
 
 在本指南中，您将了解在使用 Aspose.Tasks for .NET 将 Microsoft Project 文件导出为 HTML 时**如何自定义 CSS**。通过调整 CSS 保存参数，您可以完全控制生成的 HTML 页面视觉样式，使输出符合您的品牌或报告标准。
@@ -201,11 +197,3 @@ A5: 是的，您可以通过[论坛](https://forum.aspose.com/c/tasks/15)从 Asp
 - [使用 Aspose.Tasks 将 MS Project 保存为 HTML](/tasks/net/saving-options/html-save-options/)
 - [在 Aspose.Tasks 中实现页面保存回调](/tasks/net/advanced-concepts/page-saving-callback/)
 - [在 Aspose.Tasks 中处理图像保存](/tasks/net/advanced-concepts/image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

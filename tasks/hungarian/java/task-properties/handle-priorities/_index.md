@@ -7,10 +7,6 @@ weight: 17
 url: /hu/java/task-properties/handle-priorities/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kezelje a feladatprioritásokat az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -62,9 +58,3 @@ Igen, az Aspose.Tasks for Java egyaránt alkalmas asztali és webes alkalmazáso
  Igen, kaphat ideiglenes engedélyeket[itt](https://purchase.aspose.com/temporary-license/).
 ### K: Hol találok részletes dokumentációt?
  Lásd a dokumentációt[itt](https://reference.aspose.com/tasks/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

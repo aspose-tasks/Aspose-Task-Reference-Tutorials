@@ -68,10 +68,6 @@ url: /ja/java/project-data-reading/read-specific-gantt-chart-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでガントチャートをPDFにエクスポート – 特定データの抽出
 
 ## はじめに
@@ -204,8 +200,6 @@ A: 変更後に `project.save("output.mpp");` を呼び出すことで、プロ�
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-
-
 ```java
 import com.aspose.tasks.DateLabel;
 import com.aspose.tasks.DayType;
@@ -277,11 +271,3 @@ System.out.println("BottomTimescaleTier.Count: " + view.getBottomTimescaleTier()
 - [Aspose.TasksでプロジェクトをPDFとして保存する方法 – エクスポートガイド](/tasks/java/project-file-operations/save-as-pdf/)
 - [プロジェクトPDFの作成 – ガントチャートのタイムスケールをカスタマイズ](/tasks/java/project-file-operations/set-time-scale-count/)
 - [Aspose.TasksでプロジェクトをPDFにエクスポートし、タスク一覧とフッター間のギャップを縮小する](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

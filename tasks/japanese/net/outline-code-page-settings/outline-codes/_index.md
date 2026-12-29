@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/outline-code-page-settings/outline-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET でプロジェクト アウトライン コードを管理する
 
 ## 導入
@@ -77,9 +73,3 @@ A: はい、Aspose.Tasks の商用利用には有効なライセンスが必要�
 A: はい、Aspose.Tasks の無料試用版を Web サイトからダウンロードして、その機能を評価できます。
 ### Q: Aspose.Tasks のサポートはどこで入手できますか?
  A: 次のフォーラムにアクセスすると、Aspose.Tasks のサポートを受けることができます。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15).## 完全なソース コード
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

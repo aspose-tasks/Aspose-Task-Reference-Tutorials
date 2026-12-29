@@ -10,10 +10,6 @@ url: /pl/java/task-properties/task-notes/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz Projekt Zadanie Java – Notatki Zadania z Aspose.Tasks
 
 ## Introduction
@@ -104,10 +100,3 @@ Zarządzanie notatkami zadań w Aspose.Tasks for Java jest prostym procesem, gdy
 **Ostatnia aktualizacja:** 2026-03-03  
 **Testowano z:** Aspose.Tasks for Java 24.11 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,9 +10,7 @@ url: /es/net/advanced-concepts/nullable-booleans/
 weight: 21
 ---
 
- produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+ produce final content.
 
 # Cómo usar booleanos anulables en Aspose.Tasks
 
@@ -174,10 +172,3 @@ R: Puede encontrar documentación detallada [aquí](https://reference.aspose.com
 **Última actualización:** 2026-03-14  
 **Probado con:** Aspose.Tasks for .NET (última versión)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

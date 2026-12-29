@@ -7,10 +7,6 @@ weight: 22
 url: /zh-hant/java/project-management/print-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中列印頁面以分隔影像
 
 ## 介紹
@@ -83,9 +79,3 @@ project.save(dataDir + "CustomerFeedback_.png", saveOptions);
 答：是的，Aspose.Tasks for Java 支援將專案資料匯出為 PDF、HTML、XLSX 等各種格式，為資料視覺化和報表提供彈性。
 ### Q：Aspose.Tasks for Java 是否有任何社群支援？
 答：是的，您可以在 上找到社群支援、提出問題並與其他使用者互動[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

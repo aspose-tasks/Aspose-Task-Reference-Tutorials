@@ -40,10 +40,6 @@ url: /ar/java/resource-assignments/timephased-data-generation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تغيير الـ Contour في Aspose.Tasks للبيانات الزمنية
 
 ## مقدمة
@@ -221,15 +217,8 @@ for (TimephasedData td : task.getTimephasedData(project.get(Prj.START_DATE), pro
 **تم الاختبار مع:** Aspose.Tasks for Java (أحدث إصدار)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء تعيينات موارد في Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [قراءة البيانات الزمنية للموارد في Aspose.Tasks](/tasks/java/resource-management/read-timephased-data/)
 - [كيفية إيقاف التعيين واستئناف تعيينات الموارد في Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

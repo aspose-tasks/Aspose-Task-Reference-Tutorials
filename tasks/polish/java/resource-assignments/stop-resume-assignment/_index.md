@@ -51,10 +51,6 @@ url: /pl/java/resource-assignments/stop-resume-assignment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zatrzymać przydział zasobów w Javie – wznowienie przy użyciu Aspose.Tasks
 
 ## Wprowadzenie
@@ -168,8 +164,3 @@ Postępując zgodnie z tymi krokami, teraz wiesz **jak zatrzymać przydział zas
 - [Tworzenie przydziałów zasobów w Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Jak obliczyć odchylenie kosztów i zarządzać kosztami przydziałów w Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Jak dodać notatki do przydziałów zasobów w Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

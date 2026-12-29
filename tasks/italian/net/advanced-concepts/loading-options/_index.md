@@ -10,10 +10,6 @@ url: /it/net/advanced-concepts/loading-options/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importazione di file di progetto – Opzioni di caricamento in Aspose.Tasks
 
 ## Introduzione
@@ -185,10 +181,3 @@ R: Aspose.Tasks riceve aggiornamenti regolari che aggiungono funzionalità, migl
 **Ultimo aggiornamento:** 2026-03-08  
 **Testato con:** Aspose.Tasks 24.11 for .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

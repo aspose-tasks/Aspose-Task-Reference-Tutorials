@@ -13,10 +13,6 @@ url: /ja/net/advanced-features/working-with-availability-periods/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プロジェクトにリソースを追加し、Aspose.Tasksで可用性を設定する
 
 ## はじめに
@@ -133,10 +129,3 @@ A5: はい、一時ライセンスは[here](https://purchase.aspose.com/temporar
 **最終更新日:** 2026-04-06  
 **テスト環境:** Aspose.Tasks for .NET (latest stable release)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

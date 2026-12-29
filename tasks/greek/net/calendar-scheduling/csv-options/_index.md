@@ -52,10 +52,6 @@ url: /el/net/calendar-scheduling/csv-options/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Πόρων σε CSV με Aspose.Tasks
 
 ## Εισαγωγή
@@ -185,8 +181,6 @@ public IActionResult ExportResources()
 **Δοκιμάστηκε με:** Aspose.Tasks 24.10 για .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 ```
@@ -196,8 +190,3 @@ project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 - [Διαχειριστείτε εύκολα τους πόρους του MS Project με Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
 - [Κατακτώντας τα δεδομένα έργου με Aspose.Tasks](/tasks/net/project-management-integration/project-data/)
 - [Επιλογές μορφής αρχείου Aspose.Tasks](/tasks/net/file-format-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

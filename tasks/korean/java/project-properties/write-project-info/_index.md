@@ -47,10 +47,6 @@ url: /ko/java/project-properties/write-project-info/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project에서 Aspose.Tasks for Java를 사용하여 프로젝트 시작 날짜 설정
 
 ## 소개
@@ -155,9 +151,3 @@ A: Yes, temporary licenses are available for short‑term usage. You can obtain 
 - [Aspose.Tasks for Java를 사용하여 프로젝트 캘린더 설정 방법](/tasks/java/calendars/properties/)
 - [Aspose.Tasks for Java를 사용하여 Microsoft Project에서 프로젝트 정보 읽는 방법](/tasks/java/project-properties/read-project-info/)
 - [Java에서 MPP 파일 로드 - Aspose.Tasks로 프로젝트 속성 관리](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

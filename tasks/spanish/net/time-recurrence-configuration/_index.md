@@ -7,10 +7,6 @@ weight: 33
 url: /es/net/time-recurrence-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Configuración de tiempo y patrones de recurrencia
 
 ## Introducción
@@ -64,9 +60,3 @@ Aprenda a configurar semanas laborales sin esfuerzo en Aspose.Tasks para .NET. M
 Aprenda a personalizar las semanas laborales en Aspose.Tasks para .NET. Guía paso a paso para crear calendarios de proyectos personalizados. ¡Descargar ahora!
 ### [Configuración de patrones de recurrencia anual en Aspose.Tasks](./yearly-recurrence-patterns/)
 Aprenda a configurar patrones de recurrencia anual en Aspose.Tasks para .NET. Mejore sus habilidades de gestión de proyectos con esta guía paso a paso.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

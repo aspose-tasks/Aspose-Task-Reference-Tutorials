@@ -36,10 +36,6 @@ url: /ja/java/project-management/default-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MPP ファイル Java のロード – Aspose.Tasks でプロジェクト プロパティを管理する
 
 ## はじめに
@@ -159,15 +155,8 @@ A: テストや評価目的で、[purchase page](https://purchase.aspose.com/tem
 **Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Tasks for Java を使用した MS Project のプロジェクト開始日設定](/tasks/java/project-properties/write-project-info/)
 - [Aspose.Tasks for Java でプロジェクト カレンダーを設定する方法](/tasks/java/calendars/properties/)
 - [MPP ファイルの作成方法 – Aspose.Tasks で空のプロジェクトを MPP 形式で作成・保存する](/tasks/java/project-configuration/create-save-mpp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

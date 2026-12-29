@@ -13,10 +13,6 @@ url: /it/java/project-management/fiscal-year-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare XML e gestire l'anno fiscale in Aspose.Tasks
 
 ## Introduzione
@@ -130,10 +126,3 @@ Gestire le proprietà dell'anno fiscale in Aspose.Tasks per Java è semplice. Se
 **Ultimo aggiornamento:** 2026-04-01  
 **Testato con:** Aspose.Tasks per Java 24.12 (latest at time of writing)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

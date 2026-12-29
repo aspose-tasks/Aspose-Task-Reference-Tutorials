@@ -53,10 +53,6 @@ url: /vi/java/project-management/determine-version/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy phiên bản dự án – Hướng dẫn Aspose Tasks Java
 
 Trong **hướng dẫn Aspose Tasks Java** này, bạn sẽ học **cách lấy phiên bản dự án** của một tệp Microsoft Project và cách **lấy ngày lưu cuối cùng** bằng cách sử dụng thư viện Aspose.Tasks cho Java. Biết được phiên bản tệp và thời gian lưu giúp bạn tránh các vấn đề tương thích, thực thi các chính sách di chuyển, và duy trì nhật ký kiểm toán chính xác. Chúng tôi sẽ hướng dẫn từng bước — từ thiết lập môi trường đến in ra phiên bản và ngày — để bạn có thể tích hợp kiểm tra này vào bất kỳ ứng dụng Java nào một cách tự tin.
@@ -169,15 +165,8 @@ Bạn đã nắm vững **cách lấy phiên bản dự án** và **lấy ngày 
 **Kiểm thử với:** Aspose.Tasks for Java 24.11  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Đặt ngày bắt đầu dự án trong MS Project bằng Aspose.Tasks cho Java](/tasks/java/project-properties/write-project-info/)
 - [Đọc cơ sở dữ liệu Microsoft Project bằng Aspose.Tasks cho Java](/tasks/java/project-data-reading/read-project-database/)
 - [Lưu dự án dưới dạng mẫu, CSV và văn bản bằng Aspose.Tasks cho Java](/tasks/java/project-file-operations/save-csv-text-template/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

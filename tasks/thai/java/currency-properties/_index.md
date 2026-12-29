@@ -50,10 +50,6 @@ url: /th/java/currency-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านคุณสมบัติสกุลเงิน Java ด้วย Aspose.Tasks
 
 ## บทนำ
@@ -160,9 +156,3 @@ A: ได้แน่นอน. API เดียวกันทำงานไ�
 - [คุณสมบัติโครงการ Java – ดึงสัญลักษณ์สกุลเงินจาก MPP ด้วย Aspose.Tasks for Java](/tasks/java/currency/currency-symbols/)
 - [วิธีดึงสกุลเงินจาก MS Project ด้วย Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [คุณสมบัติโครงการ Java – อ่าน Metadata ด้วย Aspose.Tasks](/tasks/java/project-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /el/java/resource-management/create-resources/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη πόρου ms project με Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -159,11 +155,3 @@ A: Το παράδειγμα λειτουργεί με όλες τις πρόσ�
 - [How to Create Resources – Resource Management with Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [Manage MS Project Resource Costs with Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [How to Add Resource to Project and Handle Leveling Delay Properties in Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

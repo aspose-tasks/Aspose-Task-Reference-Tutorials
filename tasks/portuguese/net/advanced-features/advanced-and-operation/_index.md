@@ -19,9 +19,7 @@ Also there is a backtop button shortcode after main container. Keep.
 
 Now produce final content with all translations, preserving placeholders.
 
-Let's construct final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's construct final output.
 
 # Operação AND Avançada no Aspose.Tasks
 
@@ -159,10 +157,3 @@ Seguindo os passos acima, você agora sabe **como combinar múltiplas condiçõe
 **Última atualização:** 2026-03-16  
 **Testado com:** Aspose.Tasks para .NET (última versão)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

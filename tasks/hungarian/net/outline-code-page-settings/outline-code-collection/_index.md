@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/outline-code-page-settings/outline-code-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gyűjtemény MS Project of Outline Codes Aspose.Tasks
 
 ## Bevezetés
@@ -101,9 +97,3 @@ V: Igen, az Aspose.Tasks for .NET támogatja a Microsoft Project különféle ve
 V: Természetesen az Aspose.Tasks for .NET kiterjedt lehetőségeket kínál a kimeneti formátum testreszabásához az Ön igényei szerint.
 ### K: Hol találok további támogatást vagy forrásokat az Aspose.Tasks for .NET-hez?
  V: Meglátogathatja a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) az Aspose.Tasks for .NET-hez kapcsolódó segítségért vagy kérdésért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

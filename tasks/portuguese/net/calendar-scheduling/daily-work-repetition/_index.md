@@ -7,10 +7,6 @@ weight: 26
 url: /pt/net/calendar-scheduling/daily-work-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Repetição diária de trabalho em Aspose.Tasks
 
 ## Introdução
@@ -104,9 +100,3 @@ A4: Com certeza, Aspose.Tasks oferece suporte para exportação de projetos para
 ### P5: O Aspose.Tasks oferece suporte técnico?
 
 R5: Sim, Aspose.Tasks fornece suporte técnico abrangente por meio de seu fórum, onde você pode buscar assistência, compartilhar experiências e interagir com outros usuários.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

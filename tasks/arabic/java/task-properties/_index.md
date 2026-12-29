@@ -70,10 +70,6 @@ url: /ar/java/task-properties/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خصائص المهمة
 
 ## مقدمة
@@ -298,10 +294,3 @@ weight: 34
 - [كيفية إنشاء مشروع aspose.tasks – تعيين سمات مهمة جديدة](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [إنشاء تبعيات مهام إدارة المشروع في Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [قراءة وتعيين أولويات المهام باستخدام Aspose.Tasks للـ Java](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

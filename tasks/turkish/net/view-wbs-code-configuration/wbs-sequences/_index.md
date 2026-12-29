@@ -7,10 +7,6 @@ weight: 16
 url: /tr/net/view-wbs-code-configuration/wbs-sequences/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET ile WBS Dizilerinde Uzmanlaşmak
 
 ## giriiş
@@ -80,9 +76,3 @@ Kesinlikle! Aspose.Tasks, proje gereksinimlerinize göre WBS kodlarını tanıml
  Ziyaret edin[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) toplulukla bağlantı kurmak ve yardım istemek.
 ### Geçici lisanslar mevcut mu?
  Evet, alabilirsiniz[geçici lisans](https://purchase.aspose.com/temporary-license/) test amaçlı.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

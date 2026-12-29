@@ -7,10 +7,6 @@ weight: 20
 url: /hu/net/project-management-integration/project-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az MS projekt információinak kibontása az Aspose.Tasks-ból
 
 ## Bevezetés
@@ -79,9 +75,3 @@ V: Abszolút! Az Aspose.Tasks for .NET robusztus funkcionalitást biztosít nemc
  V: Igen, technikai támogatást kaphat az Aspose.Tasks for .NET-hez a következőn keresztül[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15), ahol kérdéseket tehet fel, és szakértőktől kérhet segítséget.
 ### 5. kérdés: Kipróbálhatom az Aspose.Tasks-t .NET-hez a vásárlás előtt?
  V: Természetesen! Használhatja az Aspose.Tasks ingyenes próbaverzióját a .NET-hez a webhelyről[kiadások oldala](https://releases.aspose.com/), amely lehetővé teszi, hogy a vásárlási döntés meghozatala előtt felfedezze tulajdonságait.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

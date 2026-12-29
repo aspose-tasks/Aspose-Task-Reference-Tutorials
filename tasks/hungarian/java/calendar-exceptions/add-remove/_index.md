@@ -56,10 +56,6 @@ url: /hu/java/calendar-exceptions/add-remove/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan távolítsuk el a kivételt egy projekt naptárból az Aspose.Tasks for Java használatával
 
 ## Bevezetés
@@ -187,10 +183,3 @@ A naptárkivétel kezelése elengedhetetlen a reális projekt ütemtervek és er
 - [Projekt naptár létrehozása Aspose – Hétköznapok definiálása naptárkivételhez](/tasks/java/calendar-exceptions/define-weekdays/)
 - [Naptárkivétel lekérése Aspose.Tasks használatával – asp tasks java oktatóanyag](/tasks/java/calendar-exceptions/retrieve/)
 - [Naptár hozzáadása projekthez Aspose.Tasks for Java használatával](/tasks/java/calendars/create/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /tr/java/project-file-operations/update-project-reschedule-work/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tamamlanmamış İşleri Yeniden Planlama ve Aspose.Tasks ile MS Project Dosyalarını Güncelleme
 
 ## Giriş
@@ -129,10 +125,3 @@ C: Kesinlikle. Yerel Microsoft Project formatında kaydetmek için `SaveFileForm
 **Son Güncelleme:** 2026-03-29  
 **Test Edilen:** Aspose.Tasks for Java 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

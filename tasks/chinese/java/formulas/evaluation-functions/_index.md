@@ -48,10 +48,6 @@ url: /zh/java/formulas/evaluation-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 公式中添加扩展属性
 
 ## 简介
@@ -161,10 +157,3 @@ A: 是的，您可以从 Aspose 网站的 [Aspose temporary license page](https:
 - [Java 项目管理中的自定义列和扩展属性](/tasks/java/project-management/extended-attributes/)
 - [使用 Aspose.Tasks for Java 读取扩展任务属性](/tasks/java/task-properties/extended-task-attributes/)
 - [如何使用 Aspose.Tasks for Java – 为资源分配添加扩展属性](/tasks/java/resource-assignments/add-extended-attributes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

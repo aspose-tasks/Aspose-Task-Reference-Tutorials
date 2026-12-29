@@ -9,10 +9,6 @@ url: /sv/net/advanced-concepts/monthly-recurrence-patterns/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa månatlig återkommande uppgift med Aspose.Tasks
 
 ## Introduktion
@@ -164,10 +160,3 @@ A: Biblioteket lagrar datum i UTC; du kan konvertera till lokal tid med standard
 **Senast uppdaterad:** 2026-03-08  
 **Testad med:** Aspose.Tasks 24.11 för .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

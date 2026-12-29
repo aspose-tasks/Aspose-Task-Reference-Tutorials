@@ -39,10 +39,6 @@ url: /cs/java/task-links/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak propojit úkoly pomocí Aspose.Tasks pro Java
 
 ## Úvod
@@ -122,15 +118,8 @@ A: Ano, můžete exportovat projekt do PDF nebo HTML, kde jsou propojení vykres
 **Testováno s:** Aspose.Tasks for Java 24.10  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořit propojení úkolu v Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Jak nastavit typy propojení v Aspose.Tasks pro Java](/tasks/java/task-links/define-link-type/)
 - [Vytvořit napříč‑projektové propojení úkolu v Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

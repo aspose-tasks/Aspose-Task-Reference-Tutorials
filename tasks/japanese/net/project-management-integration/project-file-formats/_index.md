@@ -7,10 +7,6 @@ weight: 18
 url: /ja/net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用した MS プロジェクトのファイル処理をマスターする
 
 ## 導入
@@ -58,9 +54,3 @@ A: もちろん、Aspose.Tasks は、タスク、リソースの追加、プロ�
 A: はい、Aspose.Tasks を使用してカスタム プロジェクト フィールドを操作し、カスタム フィールドの追加、更新、削除などの操作を実行できます。
 ### Q: Aspose.Tasks を使用してプロジェクト レポートを生成できますか?
 A: はい、Aspose.Tasks を使用すると、さまざまなタイプのプロジェクト レポートをプログラムで生成できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

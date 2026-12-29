@@ -54,10 +54,6 @@ url: /hi/java/project-data-reading/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Project Online से कनेक्ट करें और Java में MS Project फ़ाइलें पढ़ें
 
 ## परिचय
@@ -177,10 +173,3 @@ A: `Table` ऑब्जेक्ट प्राप्त करें, फि�
 - [Aspose.Tasks में टेबल फ़ील्ड्स प्राप्त करना और टेबल डेटा पढ़ना](/tasks/java/project-data-reading/read-table-data/)
 - [Aspose.Tasks में समूह परिभाषा डेटा पढ़ना](/tasks/java/project-data-reading/read-group-definition/)
 - [Java में MPP फ़ाइलें पढ़ना – Aspose Tasks ट्यूटोरियल](/tasks/java/project-data-reading/read-password-protected/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

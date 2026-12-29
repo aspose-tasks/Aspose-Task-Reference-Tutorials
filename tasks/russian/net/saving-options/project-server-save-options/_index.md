@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Параметры сохранения проекта MS на сервере для Aspose.Tasks
 
 ## Введение
@@ -77,9 +73,3 @@ manager.CreateNewProject(project, options);
 О: Да, вы можете настроить параметры сохранения, такие как имя проекта, время ожидания и интервал опроса, в соответствии с вашими требованиями.
 ### Вопрос: Где я могу найти поддержку Aspose.Tasks?
  О: Вы можете найти поддержку и помощь на[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

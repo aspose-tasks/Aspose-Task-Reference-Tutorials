@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/saving-options/mpp-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks の MS Project オプションを簡単に保存
 
 ## 導入
@@ -73,9 +69,3 @@ Aspose.Tasks for .NET を使用して MS Project オプションを保存する�
 一時ライセンスを使用すると、制限なしで Aspose.Tasks for .NET を評価できます。一時ライセンスは以下から取得できます。[ここ](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Tasks for .NET のライセンス版はどこで購入できますか?
  Aspose.Tasks for .NET のライセンス版は、以下から購入できます。[ここ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

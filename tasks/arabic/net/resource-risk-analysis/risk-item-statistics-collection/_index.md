@@ -7,10 +7,6 @@ weight: 22
 url: /ar/net/resource-risk-analysis/risk-item-statistics-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قم بتجميع إحصائيات عناصر مخاطر مشروع MS في Aspose.Tasks
 
 ## مقدمة
@@ -94,9 +90,3 @@ foreach (var statistic in statistics)
 ج: نعم، يوفر Aspose.Tasks المرونة في تكوين إعدادات تحليل المخاطر لتناسب متطلبات وسيناريوهات مشروعك المحددة.
 ### س: هل يتوفر الدعم الفني لمستخدمي Aspose.Tasks؟
  ج: نعم، يمكن لمستخدمي Aspose.Tasks الوصول إلى الدعم الفني من خلال Aspose[المنتديات](https://forum.aspose.com/c/tasks/15)حيث يمكنهم طرح الأسئلة والإبلاغ عن المشكلات والتفاعل مع المجتمع.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

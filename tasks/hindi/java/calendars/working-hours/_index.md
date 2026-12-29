@@ -66,10 +66,6 @@ url: /hi/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छुट्टियों का कैलेंडर जोड़ना और कार्य दिवस निर्धारित करना
 
 प्रोजेक्ट कैलेंडर का प्रबंधन सफल प्रोजेक्ट योजना का एक मुख्य भाग है। इस ट्यूटोरियल में आप **छुट्टियों का कैलेंडर जोड़ेंगे**, किसी भी टास्क के लिए **कार्य दिवस निर्धारित करेंगे**, और Aspose.Tasks for Java का उपयोग करके MS Project कैलेंडर से **कार्य घंटे निकालेंगे**। गाइड के अंत तक आप **टास्क की अवधि की गणना** कर सकेंगे, कार्य घंटों को कस्टमाइज़ कर सकेंगे, और बिना Microsoft Project स्थापित किए **एक MPP फ़ाइल लोड** करके आवश्यक डेटा प्राप्त कर सकेंगे।
@@ -219,10 +215,3 @@ System.out.println();
 - [Aspose.Tasks for Java के साथ प्रोजेक्ट में कैलेंडर जोड़ें](/tasks/java/calendars/create/)
 - [Aspose.Tasks के साथ कैलेंडर में छुट्टियाँ जोड़ें और MPP के रूप में सहेजें](/tasks/java/calendars/update-to-mpp/)
 - [Aspose.Tasks for Java के साथ कस्टम कैलेंडर अपवाद बनाएं](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

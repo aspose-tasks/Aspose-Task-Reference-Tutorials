@@ -7,10 +7,6 @@ weight: 21
 url: /hi/net/saving-options/xps-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ एमएसपी को एक्सपीएस विकल्पों में बदलें
 
 ## परिचय
@@ -66,9 +62,3 @@ project.Save(DataDir + "UseSvgOptions_out.xps", options);
 उत्तर: बिल्कुल, .NET के लिए Aspose.Tasks आपकी आवश्यकताओं के अनुसार रेंडरिंग मापदंडों को अनुकूलित करने के लिए व्यापक विकल्प प्रदान करता है।
 ### प्रश्न: मुझे .NET के लिए Aspose.Tasks के लिए अतिरिक्त समर्थन या सहायता कहां मिल सकती है?
  उत्तर: आप यहां जा सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15) .NET के लिए Aspose.Tasks के संबंध में किसी भी प्रश्न या सहायता के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

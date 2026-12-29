@@ -52,10 +52,6 @@ url: /ar/java/calendar-exceptions/add-remove/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إزالة الاستثناء في تقويم المشروع باستخدام Aspose.Tasks for Java
 
 ## مقدمة
@@ -182,10 +178,3 @@ for (CalendarException calExc1 : cal.getExceptions()) {
 - [إنشاء تقويم مشروع Aspose – تعريف أيام الأسبوع لاستثناءات التقويم](/tasks/java/calendar-exceptions/define-weekdays/)
 - [استرجاع استثناءات التقويم باستخدام Aspose.Tasks – درس Aspose Tasks Java](/tasks/java/calendar-exceptions/retrieve/)
 - [إضافة تقويم إلى المشروع باستخدام Aspose.Tasks for Java](/tasks/java/calendars/create/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

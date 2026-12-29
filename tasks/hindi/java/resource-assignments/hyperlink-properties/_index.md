@@ -41,10 +41,6 @@ url: /hi/java/resource-assignments/hyperlink-properties/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में असाइनमेंट के लिए हाइपरलिंक प्रॉपर्टीज़ सेट करने का तरीका
 
 ## परिचय
@@ -141,14 +137,6 @@ A: प्रोजेक्ट फ़ाइल के भीतर URLs को �
 - [Aspose.Tasks में रिसोर्स असाइनमेंट बनाएं](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks में रिसोर्स असाइनमेंट में नोट्स कैसे जोड़ें](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Aspose.Tasks का उपयोग करके Java में असाइनमेंट बजट प्रबंधित करें](/tasks/java/resource-assignments/assignment-budget/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.tasks.Asn;

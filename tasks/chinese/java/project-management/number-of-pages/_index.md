@@ -13,10 +13,6 @@ url: /zh/java/project-management/number-of-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Tasks 统计页面
 
 ## 介绍
@@ -124,10 +120,3 @@ A: 当然，您可以通过从 [website](https://releases.aspose.com/) 获取免
 **最后更新：** 2026-04-24  
 **测试环境：** Aspose.Tasks 24.12 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

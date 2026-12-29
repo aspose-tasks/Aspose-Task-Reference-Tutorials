@@ -10,10 +10,6 @@ url: /de/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt-Baseline festlegen – Verwaltung von Zuordnungs-Baselines in Aspose.Tasks
 
 ## Einleitung
@@ -136,13 +132,6 @@ A: Ja, Entwickler können auf umfassende Dokumentation, Tutorials und Foren auf 
 
 **Q: Gibt es eine Testversion von Aspose.Tasks für .NET?**  
 A: Ja, Entwickler können eine kostenlose Testversion von Aspose.Tasks für .NET von [hier](https://releases.aspose.com/) erhalten, um die Funktionen und Fähigkeiten vor einer Kaufentscheidung zu evaluieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

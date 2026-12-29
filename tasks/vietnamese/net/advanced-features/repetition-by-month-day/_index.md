@@ -7,10 +7,6 @@ weight: 25
 url: /vi/net/advanced-features/repetition-by-month-day/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lặp lại theo ngày trong tháng trong Aspose.Tasks
 
 ## Giới thiệu
@@ -111,9 +107,3 @@ Câu trả lời 3: Hoàn toàn có thể, Aspose.Tasks cung cấp nhiều tính
 ### Câu hỏi 5: Tôi có thể tìm kiếm sự trợ giúp ở đâu nếu gặp vấn đề hoặc có thắc mắc?
 
  A5: Bạn có thể ghé thăm[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) để tìm kiếm sự hỗ trợ từ cộng đồng hoặc nhóm Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

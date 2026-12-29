@@ -16,10 +16,6 @@ url: /tr/net/calendar-scheduling/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Özel Alan Türleri – Takvim ve Zamanlama
 
 ## Giriş
@@ -183,10 +179,3 @@ Aspose.Tasks for .NET kullanarak bir Primavera veritabanından projeleri içe ak
 **Son Güncelleme:** 2026-04-06  
 **Test Edilen Versiyon:** Aspose.Tasks 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

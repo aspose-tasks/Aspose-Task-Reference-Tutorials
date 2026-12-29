@@ -10,10 +10,6 @@ url: /sv/net/advanced-features/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in beräkningsläge – Aspose.Tasks avancerade funktioner
 
 ## Introduktion
@@ -136,13 +132,6 @@ Utforska kraften i Aspose.Tasks för .NET för att hantera återkommande uppgift
 Lär dig hur du hanterar beräkningslägen effektivt i Aspose.Tasks för .NET för att förenkla projektschemaläggning och uppgiftsberoenden.
 ### [Beräkningstyp i Aspose.Tasks](./calculation-type/)
 Lär dig hur du anpassar värdeberäkningar i .NET‑projekt med Beräkningstyp i Aspose.Tasks‑biblioteket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Vanliga frågor
 

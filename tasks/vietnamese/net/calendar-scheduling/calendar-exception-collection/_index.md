@@ -13,10 +13,6 @@ url: /vi/net/calendar-scheduling/calendar-exception-collection/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Lịch Chuẩn và Xử Lý Ngoại Lệ trong Aspose.Tasks
 
 ## Giới thiệu
@@ -171,10 +167,3 @@ Bằng cách **set standard calendar** trước và sau đó thêm các ngoại 
 **Last Updated:** 2026-04-09  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,10 +11,6 @@ url: /ru/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить дату начала проекта и управлять родительскими и дочерними задачами в Aspose.Tasks
 
 ## Введение
@@ -160,10 +156,3 @@ proj.save(dataDir + "ProjectJava.mpp", SaveFileFormat.Mpp);
 **Последнее обновление:** 2026-02-23  
 **Тестировано с:** Aspose.Tasks for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

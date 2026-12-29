@@ -9,10 +9,6 @@ url: /pl/java/project-file-operations/retrieve-outline-codes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobieranie kodów konspektu MS Project w Aspose.Tasks
 
 ## Wprowadzenie
@@ -143,10 +139,3 @@ W tym samouczku nauczyliśmy się, jak pobrać **kody konspektu ms project** prz
 **Last Updated:** 2026-03-27  
 **Tested With:** Aspose.Tasks for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

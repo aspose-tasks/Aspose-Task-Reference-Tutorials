@@ -53,10 +53,6 @@ url: /de/java/calendar-exceptions/add-remove/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Ausnahmen in einem Projektkalender mit Aspose.Tasks für Java entfernt
 
 ## Einleitung
@@ -184,10 +180,3 @@ Die Verwaltung von Kalenderausnahmen ist entscheidend für realistische Projektz
 - [Projektkalender erstellen – Wochentage für Kalenderausnahmen definieren](/tasks/java/calendar-exceptions/define-weekdays/)
 - [Kalenderausnahmen mit Aspose.Tasks abrufen – asp tasks java tutorial](/tasks/java/calendar-exceptions/retrieve/)
 - [Kalender zum Projekt hinzufügen mit Aspose.Tasks für Java](/tasks/java/calendars/create/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

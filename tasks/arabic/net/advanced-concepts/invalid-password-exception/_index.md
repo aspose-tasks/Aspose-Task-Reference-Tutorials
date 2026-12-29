@@ -9,10 +9,6 @@ url: /ar/net/advanced-concepts/invalid-password-exception/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعامل مع استثناء كلمة المرور غير الصالحة في Aspose.Tasks
 
 في هذا الدليل، ستتعلم **كيفية التعامل مع استثناء كلمة المرور غير الصالحة** عند العمل مع Aspose.Tasks لـ .NET. الاستثناءات جزء طبيعي من التطوير، ولكن التعامل معها بشكل صحيح يحافظ على استقرار التطبيق وسعادة المستخدمين. عندما يكون ملف المشروع محميًا بكلمة مرور، تقوم Aspose.Tasks بإلقاء استثناء `InvalidPasswordException`. سنستعرض الخطوات الدقيقة التي تحتاج إلى تنفيذها لالتقاط هذا الاستثناء وإدارته بشكل سلس.
@@ -134,10 +130,3 @@ catch (InvalidPasswordException e)
 **آخر تحديث:** 2026-03-08  
 **تم الاختبار مع:** Aspose.Tasks 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /pt/net/tasks-project-management/gantt-chart-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando as visualizações do gráfico de Gantt em Aspose.Tasks
 
 ## Introdução
@@ -115,9 +111,3 @@ R: Com certeza, Aspose.Tasks suporta a exportação de visualizações de gráfi
 R: Sim, Aspose.Tasks fornece algoritmos de agendamento avançados para lidar com cronogramas de projetos complexos de maneira eficaz.
 ### P: Existe um fórum da comunidade onde posso procurar ajuda ou compartilhar minhas experiências com o Aspose.Tasks?
  R: Sim, você pode visitar o[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) para interagir com outros usuários, fazer perguntas e encontrar soluções para suas dúvidas.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

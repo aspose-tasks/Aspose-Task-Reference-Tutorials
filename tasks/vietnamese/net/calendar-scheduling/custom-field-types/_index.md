@@ -64,10 +64,6 @@ url: /vi/net/calendar-scheduling/custom-field-types/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Các Loại Trường Tùy Chỉnh trong Aspose.Tasks
 
 ## Giới thiệu
@@ -165,14 +161,8 @@ A: Có, bạn có thể truy cập [Aspose.Tasks forum](https://forum.aspose.com
 **Kiểm tra với:** Aspose.Tasks 24.12 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tổng quan Định nghĩa Thuộc tính Mở rộng trong MS Project bằng Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-definition-collection/)
 - [Thao tác Thuộc tính Mở rộng MS Project với Aspose.Tasks](/tasks/net/tasks-project-management/working-with-extended-attributes/)
 - [Trợ lý Trường tích hợp MS Project trong Aspose.Tasks](/tasks/net/tasks-project-management/field-helper/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

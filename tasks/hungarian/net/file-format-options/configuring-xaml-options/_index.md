@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/file-format-options/configuring-xaml-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurálja az MS Project XAML-beállításait az Aspose.Tasks segítségével .NET-hez
 
 ## Bevezetés
@@ -74,9 +70,3 @@ V: Igen, az Aspose.Tasks for .NET támogatja a különféle projektmenedzsment e
 ### K: Hol vásárolhatom meg az Aspose.Tasks-t .NET-hez?
 
  V: Megvásárolhatja az Aspose.Tasks for .NET-et innen[ez a link](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

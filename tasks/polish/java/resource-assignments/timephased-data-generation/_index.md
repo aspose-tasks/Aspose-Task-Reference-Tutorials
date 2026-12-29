@@ -41,10 +41,6 @@ url: /pl/java/resource-assignments/timephased-data-generation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zmienić kontur w Aspose.Tasks dla danych czasowych
 
 ## Wprowadzenie
@@ -224,15 +220,8 @@ O: Tak, możesz odwiedzić [forum Aspose.Tasks](https://forum.aspose.com/c/tasks
 **Testowano z:** Aspose.Tasks for Java (latest release)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Utwórz przydziały zasobów w Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Odczytaj dane czasowe dla zasobów w Aspose.Tasks](/tasks/java/resource-management/read-timephased-data/)
 - [Jak zatrzymać przydział i wznowić przydziały zasobów w Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

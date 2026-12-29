@@ -8,10 +8,6 @@ url: /th/java/task-properties/stop-resume-task/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำต่องานและหยุดงานใน Aspose.Tasks
 
 ## บทนำ
@@ -132,10 +128,3 @@ for (Task tsk : collector.getTasks()) {
 **อัปเดตล่าสุด:** 2026-02-26  
 **ทดสอบด้วย:** Aspose.Tasks for Java 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

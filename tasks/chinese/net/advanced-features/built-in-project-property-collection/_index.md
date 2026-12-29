@@ -8,10 +8,6 @@ url: /zh/net/advanced-features/built-in-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中的内置项目属性集合
 
 ## 介绍
@@ -132,10 +128,3 @@ A7：调用 `project.Save("UpdatedProject.mpp")` 并指定所需格式；库会�
 **最后更新：** 2026-03-21  
 **测试版本：** Aspose.Tasks 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

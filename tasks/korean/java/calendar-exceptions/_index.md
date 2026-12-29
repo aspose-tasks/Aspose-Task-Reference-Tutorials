@@ -69,10 +69,6 @@ url: /ko/java/calendar-exceptions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java를 사용하여 캘린더 예외 만들기
 
 ## 소개
@@ -170,10 +166,3 @@ A: 현재 안정 버전인 Aspose.Tasks for Java (2025.x)에서 모든 기능을
 **Last Updated:** 2026-11-06  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

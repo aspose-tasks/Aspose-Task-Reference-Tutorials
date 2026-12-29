@@ -13,10 +13,6 @@ keywords:
 - project file integrity check
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Check Circuit in Aspose.Tasks
 
 ## Introduction
@@ -115,10 +111,3 @@ By following this guide, you've learned **how to check circuit** in an Aspose.Ta
 **Last Updated:** 2026-04-09  
 **Tested With:** Aspose.Tasks for .NET (latest version)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

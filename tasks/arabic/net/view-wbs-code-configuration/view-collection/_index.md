@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/view-wbs-code-configuration/view-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة طرق عرض مشروع MS بسهولة باستخدام Aspose.Tasks .NET
 
 ## مقدمة
@@ -101,9 +97,3 @@ foreach (var v in array)
  شارك مع مجتمع Aspose.Tasks على[المنتدى](https://forum.aspose.com/c/tasks/15) لأية استفسارات أو مساعدة.
 ### هل التراخيص المؤقتة متاحة لـ Aspose.Tasks؟
  نعم، اكتشف التراخيص المؤقتة[هنا](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

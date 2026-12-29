@@ -7,10 +7,6 @@ weight: 16
 url: /nl/net/text-view-configuration/timescale-tiers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tijdschaallagen van Gantt-diagrammen configureren in Aspose.Tasks
 
 ## Invoering
@@ -92,9 +88,3 @@ Absoluut, Aspose.Tasks biedt uitgebreide aanpassingsmogelijkheden voor de Gantt-
 Natuurlijk kunt u verschillende formaten en stijlen voor weergave op tijdschaal verkennen, zodat deze het beste passen bij de context van uw project.
 ### Is er een communityforum voor Aspose.Tasks-ondersteuning?
  Ja, bezoek de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) voor gemeenschapsondersteuning en discussies.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

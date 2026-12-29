@@ -7,10 +7,6 @@ weight: 13
 url: /de/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beherrschen von Tabellenfeldsammlungen in Aspose.Tasks für .NET
 
 ## Einführung
@@ -117,9 +113,3 @@ Absolut! Wie im Tutorial gezeigt, können Sie Tabellenfelder nach Bedarf dynamis
  Besuche den[Aspose.Tasks-Forum](https://forum.aspose.com/c/tasks/15)um Unterstützung zu erhalten, Fragen zu stellen und mit der Community zusammenzuarbeiten.
 ### Gibt es eine kostenlose Testversion für Aspose.Tasks für .NET?
  Ja, Sie können die Funktionen von Aspose.Tasks für .NET mit einer kostenlosen Testversion erkunden. Lade es herunter[Hier](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

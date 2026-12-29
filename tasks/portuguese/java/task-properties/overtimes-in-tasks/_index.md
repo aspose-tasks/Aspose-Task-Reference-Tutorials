@@ -12,10 +12,6 @@ weight: 23
 
  content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Gerenciar Horas Extras em Tarefas com Aspose.Tasks
 
 ## Introdução
@@ -113,10 +109,3 @@ O Aspose.Tasks for Java simplifica **como gerenciar horas extras** em tarefas de
 **Última atualização:** 2026-02-23  
 **Testado com:** Aspose.Tasks for Java (versão mais recente)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

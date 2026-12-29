@@ -39,10 +39,6 @@ url: /ru/java/project-data-reading/read-table-data/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить поля таблицы и прочитать данные таблицы в Aspose.Tasks
 
 ## Введение
@@ -159,9 +155,3 @@ A: Проверьте метод `getVisible()` каждого `TableField` (д�
 - [Как прочитать информацию о проекте из Microsoft Project с помощью Aspose.Tasks для Java](/tasks/java/project-properties/read-project-info/)
 - [Чтение базы данных Microsoft Project с Aspose.Tasks для Java](/tasks/java/project-data-reading/read-project-database/)
 - [java read access database: Чтение данных проекта с Aspose.Tasks](/tasks/java/project-data-reading/read-access-database/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

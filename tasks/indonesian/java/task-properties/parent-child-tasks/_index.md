@@ -10,10 +10,6 @@ url: /id/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Tanggal Mulai Proyek dan Kelola Tugas Induk serta Anak di Aspose.Tasks
 
 ## Pendahuluan
@@ -159,10 +155,3 @@ A: Semua versi terbaru (2022‑2026) mendukung penyimpanan sebagai MPP; periksa 
 **Terakhir Diperbarui:** 2026-02-23  
 **Diuji Dengan:** Aspose.Tasks untuk Java 24.11  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /nl/java/project-properties/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projecteigenschappen
 
 ## Introductie
@@ -159,11 +155,3 @@ A: Open het bestand met het juiste wachtwoord via `new Project(filePath, new Loa
 - [Hoe projectinformatie lezen uit Microsoft Project met Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [MPP‑bestand laden Java - Projecteigenschappen beheren met Aspose.Tasks](/tasks/java/project-management/default-properties/)
 - [Project‑startdatum instellen in MS Project met Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

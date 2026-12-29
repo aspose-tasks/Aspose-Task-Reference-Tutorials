@@ -7,10 +7,6 @@ weight: 15
 url: /net/vba-module-reference/vba-references/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering VBA Reference Handling - A Step-by-Step Guide
 
 ## Introduction
@@ -85,10 +81,3 @@ A: Yes, you can find support on the [Aspose.Tasks forum](https://forum.aspose.co
 A: The documentation is available [here](https://reference.aspose.com/tasks/net/).
 ### Q: Can I purchase Aspose.Tasks?
 A: Yes, you can purchase it [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

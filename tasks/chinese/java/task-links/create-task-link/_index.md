@@ -61,10 +61,6 @@ url: /zh/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中创建项目管理任务依赖关系
 
 ## 介绍
@@ -176,8 +172,3 @@ System.out.println("Task Link Creation Process Completed Successfully");
 - [创建任务 Aspose Java – 任务属性](/tasks/java/task-properties/)
 - [项目管理基线 – 使用 Aspose.Tasks 的任务调度](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [如何创建资源 – 使用 Aspose.Tasks for Java 的资源管理](/tasks/java/resource-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

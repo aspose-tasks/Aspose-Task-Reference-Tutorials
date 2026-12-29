@@ -9,10 +9,6 @@ url: /cs/java/task-properties/tasks-and-calendars/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat úkol do projektu a spravovat kalendáře pomocí Aspose.Tasks pro Java
 
 ## Introduction
@@ -112,10 +108,3 @@ Gratulujeme! Úspěšně jste se naučili, jak **přidat úkol do projektu**, vy
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /net/tasks-project-management/field-helper/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Field Helper MS Project Integration in Aspose.Tasks
 
 ## Introduction
@@ -80,10 +76,3 @@ A: Yes, temporary licenses are available for testing and evaluation purposes. Yo
 ### Q5: Where can I purchase a license for Aspose.Tasks for .NET?
 
 A: You can purchase a license for Aspose.Tasks for .NET from the Aspose website [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

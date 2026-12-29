@@ -50,10 +50,6 @@ url: /sv/java/resource-assignments/stop-resume-assignment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man stoppar resursuppdrag Java – Återuppta med Aspose.Tasks
 
 ## Introduktion
@@ -167,9 +163,3 @@ Genom att följa dessa steg vet du nu **how to stop resource assignment java**, 
 - [Skapa resursuppdrag i Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Hur man beräknar kostnadsavvikelse och hanterar uppdragskostnader med Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Hur man lägger till anteckningar till resursuppdrag i Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

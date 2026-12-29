@@ -7,10 +7,6 @@ weight: 23
 url: /hi/net/project-management-integration/project-server-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ MS प्रोजेक्ट सर्वर का प्रबंधन
 
 ## परिचय
@@ -77,9 +73,3 @@ manager.CreateNewProject(project, options);
 उत्तर: हां, Aspose.Tasks आपको प्रोजेक्ट डेटा के आधार पर कस्टम रिपोर्ट की पीढ़ी को स्वचालित करने में सक्षम बनाता है, जिससे कुशल प्रोजेक्ट निगरानी और विश्लेषण की सुविधा मिलती है।
 ### प्रश्न: क्या मैं इसे खरीदने से पहले Aspose.Tasks आज़मा सकता हूँ?
  उत्तर: हां, आप नि:शुल्क परीक्षण तक पहुंच कर Aspose.Tasks की क्षमताओं का पता लगा सकते हैं[वेबसाइट](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

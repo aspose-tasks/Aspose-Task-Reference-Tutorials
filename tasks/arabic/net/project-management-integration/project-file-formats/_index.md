@@ -7,10 +7,6 @@ weight: 18
 url: /ar/net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان التعامل مع ملفات مشروع MS باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -58,9 +54,3 @@ Console.WriteLine("ProjectFileFormat: " + info.ProjectFileFormat);
 ج: نعم، يمكنك العمل مع حقول المشروع المخصصة باستخدام Aspose.Tasks وتنفيذ عمليات مثل إضافة الحقول المخصصة أو تحديثها أو إزالتها.
 ### س: هل يمكنني إنشاء تقارير المشروع باستخدام Aspose.Tasks؟
 ج: نعم، يمكّنك Aspose.Tasks من إنشاء أنواع مختلفة من تقارير المشروع برمجيًا.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

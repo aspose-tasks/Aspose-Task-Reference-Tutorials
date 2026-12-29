@@ -7,10 +7,6 @@ weight: 14
 url: /sv/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master Extended Attribute Definitions MS Project i Aspose.Tasks
 
 ## Introduktion
@@ -98,9 +94,3 @@ S: Absolut, utökade attribut kan användas för att beräkna anpassade fält ba
 S: Aspose.Tasks är kompatibelt med olika .NET-ramverk, vilket säkerställer flexibilitet och enkel integration.
 ### F: Var kan jag hitta fler resurser och support för Aspose.Tasks?
  A: Du kan besöka[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) för stöd och utforska dokumentationen[här](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /el/net/time-recurrence-configuration/configuring-workweeks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Workweek Configuration στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -96,9 +92,3 @@ foreach (var workWeek in calendar.WorkWeeks)
 Από την τρέχουσα έκδοση, δεν υπάρχει προκαθορισμένο όριο στον αριθμό των εβδομάδων εργασίας που μπορείτε να διαμορφώσετε σε ένα έργο.
 ### Υπάρχουν ενσωματωμένα πρότυπα για συνήθεις εβδομάδες εργασίας;
 Ναι, το Aspose.Tasks περιλαμβάνει ένα τυπικό πρότυπο ημερολογίου που μπορείτε να χρησιμοποιήσετε ως σημείο εκκίνησης για το έργο σας.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

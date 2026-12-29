@@ -79,10 +79,6 @@ url: /de/java/formulas/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwendung der MS Project-Formelsyntax mit Aspose.Tasks für Java
 
 In diesem umfassenden Leitfaden werden Sie **MS Project-Formeln** mit Aspose.Tasks für Java **erstellen**, wodurch Sie **MS Project-Dateien** programmatisch **manipulieren** und **Aufgabenwerte berechnen** können. Egal, ob Sie Projektmanager sind, der Kostenberechnungen automatisiert, oder Entwickler, der die Möglichkeiten von MS Project erweitert, Sie werden praxisnahe Szenarien durchgehen, die Sie noch heute anwenden können.
@@ -192,11 +188,3 @@ A: Verarbeiten Sie Aufgaben in Batches, verwenden Sie eine einzelne `FormulaEval
 - [Berechnen von Tagen zwischen Daten mit der Aspose.Tasks Java API](/tasks/java/formulas/work-with-formulas/)
 - [Wie man eine leere Projektdatei in Aspose.Tasks (MS Project) erstellt](/tasks/java/project-configuration/create-empty-project-file/)
 - [MPP-Projekt in Java erstellen – Aufgabenfortschritt mit Aspose.Tasks ändern](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

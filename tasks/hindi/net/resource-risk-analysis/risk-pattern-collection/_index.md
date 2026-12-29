@@ -7,10 +7,6 @@ weight: 24
 url: /hi/net/resource-risk-analysis/risk-pattern-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ MS प्रोजेक्ट में जोखिम पैटर्न प्रबंधित करें
 
 ## परिचय
@@ -112,9 +108,3 @@ settings.Patterns.Clear();
  उत्तर: हां, आप Aspose.Tasks के निःशुल्क परीक्षण तक पहुंच सकते हैं[यहाँ](https://releases.aspose.com/)जिससे आप खरीदारी करने से पहले इसकी विशेषताओं का पता लगा सकते हैं।
 ### प्रश्न: मुझे Aspose.Tasks के लिए समर्थन कहां मिल सकता है?
  उत्तर: आप Aspose.Tasks फोरम पर व्यापक समर्थन और सहायता पा सकते हैं[यहाँ](https://forum.aspose.com/c/tasks/15), जहां आप प्रश्नों और मुद्दों को हल करने के लिए विशेषज्ञों और साथी उपयोगकर्ताओं के साथ बातचीत कर सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

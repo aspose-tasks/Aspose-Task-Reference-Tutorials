@@ -9,10 +9,6 @@ url: /pl/net/advanced-concepts/tree-algorithm/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj zasób do projektu przy użyciu algorytmu drzewa w Aspose.Tasks
 
 ## Wprowadzenie
@@ -163,10 +159,3 @@ A: Dodaj każdy zasób za pomocą `project.ResourceAssignments.Add(task, resourc
 **Ostatnia aktualizacja:** 2026-03-19  
 **Testowano z:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

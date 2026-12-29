@@ -7,10 +7,6 @@ weight: 12
 url: /ko/net/task-table-management/table-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 테이블 필드 처리
 
 ## 소개
@@ -78,9 +74,3 @@ Aspose.Tasks는 MPP, XML 및 MPX를 포함한 다양한 Microsoft Project 파일
 Aspose.Tasks의 업데이트는 호환성을 보장하고 새로운 기능을 도입하기 위해 정기적으로 릴리스됩니다.
 ### Aspose.Tasks 지원을 위한 커뮤니티 포럼이 있나요?
  예, 다음에서 도움말과 토론을 찾을 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

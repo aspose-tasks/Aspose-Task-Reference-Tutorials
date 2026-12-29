@@ -69,10 +69,6 @@ url: /hi/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में लागत संचित प्रकारों के साथ परियोजना बजट ट्रैक करें
 
 ## परिचय
@@ -175,15 +171,8 @@ A: नहीं, लाइब्रेरी वर्तमान में क
 **परीक्षित संस्करण:** Aspose.Tasks 24.8 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Tasks कैलेंडर और शेड्यूलिंग](/tasks/net/calendar-scheduling/)
 - [Aspose.Tasks for .NET के साथ MS Project रेट्स को संभालना](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [Aspose.Tasks के साथ MS Project संसाधनों का सहज प्रबंधन](/tasks/net/resource-risk-analysis/managing-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

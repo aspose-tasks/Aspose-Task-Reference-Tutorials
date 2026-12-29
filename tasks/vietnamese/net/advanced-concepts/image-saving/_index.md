@@ -9,10 +9,6 @@ url: /vi/net/advanced-concepts/image-saving/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Hình Ảnh với Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -169,10 +165,3 @@ A5: Có, bạn có thể tải phiên bản dùng thử miễn phí của Aspose
 **Cập nhật lần cuối:** 2026-03-05  
 **Đã kiểm tra với:** Aspose.Tasks 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

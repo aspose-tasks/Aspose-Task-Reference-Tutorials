@@ -7,10 +7,6 @@ weight: 28
 url: /el/net/tasks-project-management/group-criterion-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση κριτηρίων ομάδας έργου MS με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -132,9 +128,3 @@ foreach (var criterion in criteria)
 ### Ε5: Πώς μπορώ να λάβω υποστήριξη εάν αντιμετωπίσω προβλήματα;
 
  Α: Εάν έχετε οποιεσδήποτε ερωτήσεις ή αντιμετωπίζετε προβλήματα, μπορείτε να ζητήσετε υποστήριξη από το φόρουμ Aspose.Tasks[εδώ](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

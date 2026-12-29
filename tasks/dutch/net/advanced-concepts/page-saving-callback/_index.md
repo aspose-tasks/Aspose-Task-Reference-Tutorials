@@ -14,9 +14,7 @@ weight: 12
 
 Make sure to keep code block placeholders unchanged.
 
-Now craft final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now craft final output.
 
 # Implementeer page saving callback in Aspose.Tasks
 
@@ -147,10 +145,3 @@ A: Je kunt het [Aspose.Tasks‑forum](https://forum.aspose.com/c/tasks/15) bezoe
 **Laatst bijgewerkt:** 2026-03-16  
 **Getest met:** Aspose.Tasks 24.12 voor .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

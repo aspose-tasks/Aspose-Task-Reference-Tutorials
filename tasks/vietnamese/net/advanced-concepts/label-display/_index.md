@@ -9,10 +9,6 @@ url: /vi/net/advanced-concepts/label-display/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Hiển Thị Nhãn trong Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -172,10 +168,3 @@ A5: Có, Aspose.Tasks cung cấp khả năng tích hợp liền mạch, tạo đ
 **Cập nhật lần cuối:** 2026-03-08  
 **Kiểm tra với:** Aspose.Tasks 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

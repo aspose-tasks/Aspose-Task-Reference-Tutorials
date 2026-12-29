@@ -7,10 +7,6 @@ weight: 26
 url: /cs/net/resource-risk-analysis/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Řízení zdrojů a analýza rizik
 
 ## Úvod
@@ -96,9 +92,3 @@ Naučte se shromažďovat statistiky rizikových položek ze souborů MS Project
 Naučte se, jak efektivně spravovat rizikové vzory v souborech Microsoft Project pomocí Aspose.Tasks for .NET. Zlepšete výsledky projektu pomocí výkonných nástrojů analýzy rizik.
 ### [Správa rizikových vzorů v MS Project pomocí Aspose.Tasks](./risk-pattern-collection/)
 Naučte se, jak efektivně analyzovat a manipulovat s rizikovými vzory v souborech Microsoft Project pomocí Aspose.Tasks for .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

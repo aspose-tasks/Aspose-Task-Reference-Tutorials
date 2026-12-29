@@ -15,10 +15,6 @@ url: /sv/java/project-properties/read-project-info/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser projektinformation från Microsoft Project med Aspose.Tasks för Java
 
 ## Introduktion
@@ -126,10 +122,3 @@ Genom att följa den här guiden vet du nu **how to read project** information s
 **Senast uppdaterad:** 2026-04-24  
 **Testat med:** Aspose.Tasks for Java 24.10  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/project-management-integration/primavera-xml-reader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az MS Project Primavera XML Reader használata az Aspose.Tasks programban
 
 ## Bevezetés
@@ -64,9 +60,3 @@ V: Igen, az Aspose.Tasks robusztus szolgáltatásokat nyújt a különböző pro
  V: Igen, ideiglenes licencek megvásárolhatók[itt](https://purchase.aspose.com/temporary-license/).
 ### K: Hol találom az Aspose.Tasks átfogó dokumentációját?
  V: Tekintse meg a részletes dokumentációt[itt](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

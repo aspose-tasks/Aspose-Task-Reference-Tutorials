@@ -13,10 +13,6 @@ url: /vi/java/project-properties/read-meta-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc Thuộc Tính Dự Án Java với Aspose.Tasks
 
 ## Giới thiệu
@@ -128,10 +124,3 @@ for (BuiltInProjectProperty property : project.getBuiltInProps()) {
 **Cập nhật lần cuối:** 2026-04-24  
 **Kiểm tra với:** Aspose.Tasks for Java (bản phát hành mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

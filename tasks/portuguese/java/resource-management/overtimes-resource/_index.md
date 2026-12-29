@@ -65,10 +65,6 @@ url: /pt/java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calcular trabalho extra para recursos com Aspose.Tasks
 
 ## Introdução
@@ -175,10 +171,3 @@ A: Todas as versões recentes (2022‑2025) suportam os campos de horas extras u
 - [Adicionar recurso ao projeto com Aspose.Tasks para Java](/tasks/java/resource-management/create-resources/)
 - [Monitoramento de custos do projeto com Aspose.Tasks - Horas extras e trabalho](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Gerenciar custos de recursos do MS Project com Aspose.Tasks para Java](/tasks/java/resource-management/resource-cost/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

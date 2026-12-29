@@ -11,10 +11,6 @@ url: /el/java/task-properties/split-task-finish-date/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχωρισμός Ημερομηνίας Λήξης Εργασίας στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -117,10 +113,3 @@ System.out.println("Start Date: " + splitTask.get(Tsk.START) + "\n+ Duration 8 h
 **Τελευταία ενημέρωση:** 2026-02-26  
 **Δοκιμάστηκε με:** Aspose.Tasks for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

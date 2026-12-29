@@ -11,10 +11,6 @@ url: /id/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ketersediaan Sumber Daya Proyek: Kumpulan Periode Ketersediaan di Aspose.Tasks
 
 Mengelola **ketersediaan sumber daya proyek** merupakan bagian inti dari perencanaan proyek yang berhasil. Pada tutorial ini Anda akan mempelajari **cara mengelola ketersediaan** untuk sumber daya menggunakan API Aspose.Tasks untuk .NET, langkah demi langkah, mulai dari memuat proyek hingga menyalin periode antar sumber daya.
@@ -171,10 +167,3 @@ Dalam panduan ini kami membahas semua yang perlu Anda ketahui untuk mengelola **
 **Terakhir Diperbarui:** 2026-03-21  
 **Diuji Dengan:** Aspose.Tasks untuk .NET (rilis terbaru)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 23
 url: /net/resource-risk-analysis/managing-risk-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Managing MS Project Risk Patterns in Aspose.Tasks
 
 ## Introduction
@@ -126,10 +122,3 @@ A: Yes, developers can access comprehensive support through the [Aspose.Tasks fo
 ### Q5: Is there a trial version available for Aspose.Tasks?
 
 A: Yes, you can access a free trial of Aspose.Tasks from the [website](https://releases.aspose.com/) to explore its features before making a purchase.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

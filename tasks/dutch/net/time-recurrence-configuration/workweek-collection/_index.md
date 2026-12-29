@@ -7,10 +7,6 @@ weight: 17
 url: /nl/net/time-recurrence-configuration/workweek-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pas werkweken aan in Aspose.Tasks
 
 ## Invoering
@@ -88,9 +84,3 @@ Ja, Aspose.Tasks ondersteunt .NET Core.
 Absoluut, met Aspose.Tasks kunt u uw project in verschillende formaten opslaan, waaronder Microsoft Project.
 ### Waar kan ik ondersteuning zoeken voor Aspose.Tasks-gerelateerde vragen?
  Bezoek de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) voor elke steun of hulp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

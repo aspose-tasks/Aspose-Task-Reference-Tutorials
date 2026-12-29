@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/vba-module-reference/vba-module-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững các thuộc tính mô-đun VBA trong Aspose.Tasks
 
 ## Giới thiệu
@@ -69,9 +65,3 @@ Tóm lại, Aspose.Tasks for .NET trao quyền cho các nhà phát triển xử 
  Đ: Có, bạn có thể truy cập bản dùng thử miễn phí[đây](https://releases.aspose.com/).
 ### Câu hỏi: Tôi có thể tìm kiếm sự hỗ trợ cho Aspose.Tasks cho .NET ở đâu?
  Đáp: Hãy ghé thăm[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) để hỗ trợ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

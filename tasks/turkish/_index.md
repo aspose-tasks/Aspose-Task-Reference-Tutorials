@@ -54,10 +54,6 @@ url: /tr/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Projeyi PDF'ye Dışa Aktarma Öğreticisi
 
 Bir projeyi PDF'ye dışa aktarmak, Microsoft Project takviminizin yalnızca okunabilir bir görünümünü paydaşlarla paylaşmanın en yaygın yollarından biridir. Bu rehberde, tek bir API çağrısı kullanarak **export project to PDF with Aspose.Tasks** nasıl yapılacağını, özelliğin kurumsal raporlama için neden önemli olduğunu ve .NET, Java, C++ ve daha fazlası için daha derin, dile özgü öğreticilerin nerede bulunabileceğini keşfedeceksiniz. Ayrıca **add VBA module**, **set task recurrence** ve **manage project licenses** gibi ilgili görevlerden de bahsedeceğiz, böylece ürünün yetenekleri hakkında tam bir resim elde edersiniz.
@@ -84,9 +80,8 @@ Aspose.Tasks, Microsoft Project'i kurmadan yalnızca okunabilir takvimler oluşt
 Aşağıda, temel dosya oluşturma işleminden gelişmiş PDF dışa aktarma senaryolarına kadar her şeyi adım adım anlatan özenle hazırlanmış öğreticiler koleksiyonunu bulacaksınız.
 
 ### Aspose.Tasks for .NET öğreticileri
-{{% alert color="primary" %}}
-Aspose.Tasks for .NET ile proje yönetiminde ustalığa doğru bir yolculuğa çıkın. Bu kapsamlı öğretici serisinde, bu güçlü aracın inceliklerine derinlemesine dalıyor, temel kaydetme seçeneklerinden gelişmiş özelliklere, takvim ve zamanlama görevlerine, proje yönetimi tekniklerine ve daha fazlasına kadar geniş bir konu yelpazesini kapsıyoruz. İster deneyimli bir profesyonel olun, ister yeni başlıyor olun, bu adım‑adım rehberler Aspose.Tasks for .NET'in karmaşıklıklarını yönetmenizi sağlayarak proje yönetimindeki beceri ve verimliliğinizi artıracak. Aspose.Tasks'in tam potansiyelini birlikte ortaya çıkaralım!
-{{% /alert %}}
+> [!NOTE]
+> Aspose.Tasks for .NET ile proje yönetiminde ustalığa doğru bir yolculuğa çıkın. Bu kapsamlı öğretici serisinde, bu güçlü aracın inceliklerine derinlemesine dalıyor, temel kaydetme seçeneklerinden gelişmiş özelliklere, takvim ve zamanlama görevlerine, proje yönetimi tekniklerine ve daha fazlasına kadar geniş bir konu yelpazesini kapsıyoruz. İster deneyimli bir profesyonel olun, ister yeni başlıyor olun, bu adım‑adım rehberler Aspose.Tasks for .NET'in karmaşıklıklarını yönetmenizi sağlayarak proje yönetimindeki beceri ve verimliliğinizi artıracak. Aspose.Tasks'in tam potansiyelini birlikte ortaya çıkaralım!
 
 - [Aspose.Tasks Gelişmiş Özellikler](./net/advanced-features/)
 - [Aspose.Tasks Takvim ve Zamanlama](./net/calendar-scheduling/)
@@ -106,9 +101,8 @@ Aspose.Tasks for .NET ile proje yönetiminde ustalığa doğru bir yolculuğa ç
 - [Aspose.Tasks Lisans Yönetimi](./net/license-management/)
 
 ### Aspose.Tasks for Java öğreticileri
-{{% alert color="primary" %}}
-Gelişmiş Java proje yönetiminin kapılarına hoş geldiniz! Aspose.Tasks for Java ile yolculuğa çıkın; kapsamlı öğreticilerimiz ve örneklerimiz, proje iş akışlarınızı yeniden tanımlayacak. Takvim istisnalarından sorunsuz VBA entegrasyonuna kadar, her seviyeden geliştiriciyi güçlendirecek bir kaynak derledik. Proje yönetiminin inceliklerine dalarak adım‑adım rehberlik sunuyor ve Aspose.Tasks for Java'un tam potansiyelini ortaya çıkarıyoruz. Projelerinizi optimize etmeye, iş akışlarını basitleştirmeye ve Java geliştirme becerilerinizi yükseltmeye hazır olun!
-{{% /alert %}}
+> [!NOTE]
+> Gelişmiş Java proje yönetiminin kapılarına hoş geldiniz! Aspose.Tasks for Java ile yolculuğa çıkın; kapsamlı öğreticilerimiz ve örneklerimiz, proje iş akışlarınızı yeniden tanımlayacak. Takvim istisnalarından sorunsuz VBA entegrasyonuna kadar, her seviyeden geliştiriciyi güçlendirecek bir kaynak derledik. Proje yönetiminin inceliklerine dalarak adım‑adım rehberlik sunuyor ve Aspose.Tasks for Java'un tam potansiyelini ortaya çıkarıyoruz. Projelerinizi optimize etmeye, iş akışlarını basitleştirmeye ve Java geliştirme becerilerinizi yükseltmeye hazır olun!
 
 - [Takvim İstisnaları](./java/calendar-exceptions/)
 - [Takvimler](./java/calendars/)
@@ -189,10 +183,3 @@ C: PDF seçeneklerinde “Risk Analysis” görünümünü etkinleştirin; API, 
 **Last updated:** 2026-11-06  
 **Tested with:** Aspose.Tasks 24.11 (all supported platforms)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /ja/net/advanced-features/repetition-by-year-day/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks における年次日繰り返しによるプロジェクト管理タスクスケジューリング
 
 ## はじめに
@@ -135,10 +131,3 @@ A: はい、Aspose.Tasks は個々のタスクから大規模エンタープラ�
 **最終更新日:** 2026-04-03  
 **テスト環境:** Aspose.Tasks 24.12 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

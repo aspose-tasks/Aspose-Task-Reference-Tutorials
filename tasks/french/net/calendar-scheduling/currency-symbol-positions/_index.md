@@ -62,10 +62,6 @@ url: /fr/net/calendar-scheduling/currency-symbol-positions/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment placer le symbole monétaire après le montant dans Aspose.Tasks
 
 ## Introduction
@@ -169,11 +165,3 @@ Contrôler le **symbole monétaire après le montant** est une partie essentiell
 - [Gestion de la collection de calendriers dans Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-collection/)
 - [Collection d’exceptions de calendrier dans Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-exception-collection/)
 - [Gestion des tarifs MS Project avec Aspose.Tasks pour .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

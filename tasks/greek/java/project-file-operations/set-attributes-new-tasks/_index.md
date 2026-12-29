@@ -10,10 +10,6 @@ url: /el/java/project-file-operations/set-attributes-new-tasks/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε έργο aspose.tasks – Ορισμός νέων ιδιοτήτων εργασίας
 
 ## Εισαγωγή
@@ -123,10 +119,3 @@ A: Απόλυτα – ιδιότητες όπως `NEW_TASK_DURATION`, `NEW_TASK
 **Τελευταία ενημέρωση:** 2026-03-29  
 **Δοκιμάστηκε με:** Aspose.Tasks for Java 24.12 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /ko/java/resource-assignments/resource-assignment-notes/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 리소스 할당에 메모 추가하는 방법
 
 ## 소개
@@ -193,11 +189,3 @@ A: 예, `prj.getResourceAssignments()`를 순회하면서 필요에 따라 각 �
 - [Aspose.Tasks for Java를 사용하여 프로젝트에 리소스 추가](/tasks/java/resource-management/create-resources/)
 - [Aspose.Tasks에서 프로젝트에 리소스를 추가하고 레벨링 지연 속성을 처리하는 방법](/tasks/java/resource-assignments/leveling-delay-properties/)
 - [Aspose.Tasks에서 할당 중지 및 리소스 할당 재개 방법](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

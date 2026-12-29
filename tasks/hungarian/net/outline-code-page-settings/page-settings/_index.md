@@ -7,10 +7,6 @@ weight: 20
 url: /hu/net/outline-code-page-settings/page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurálja az MS Project oldalbeállításait az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -83,9 +79,3 @@ V: Az Aspose.Tasks a papírméretek széles skáláját támogatja, beleértve a
 V: Természetesen ezt a funkciót integrálhatja alkalmazása munkafolyamatába az oldalbeállítások konfigurálásának automatizálása érdekében.
 ### K: Az Aspose.Tasks támogatja az .mpp-n kívül más fájlformátumokat is?
 V: Igen, az Aspose.Tasks különféle fájlformátumokat támogat, többek között az XML-t, az MPT-t és a HTML-t.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

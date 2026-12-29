@@ -7,10 +7,6 @@ weight: 17
 url: /ja/net/tasks-project-management/filter-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用して MS プロジェクト フィルターを効率的に管理する
 
 ## 導入
@@ -108,9 +104,3 @@ A: もちろんです！ Aspose.Tasks を使用すると、開発者はプロジ
 A: はい、Aspose.Tasks は、プロジェクト実装のあらゆる段階で開発者を支援する広範なドキュメント、チュートリアル、専用のサポート フォーラムを提供します。
 ### Q: Aspose.Tasks の試用版はありますか?
 A: はい、開発者は購入を決定する前に、Aspose.Tasks の無料試用版にアクセスしてその機能を調べることができます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

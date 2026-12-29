@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/rate-recurring-tasks/recurring-intervals/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khoảng thời gian định kỳ dự án MS dễ dàng trong Aspose.Tasks
 
 ## Giới thiệu
@@ -109,9 +105,3 @@ Có, Aspose.Tasks for .NET có thể được sử dụng với bất kỳ ngôn
  Có, bạn có thể mua giấy phép tạm thời từ[đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể tìm tài liệu đầy đủ về Aspose.Tasks cho .NET ở đâu?
  Các tài liệu đầy đủ có thể được tìm thấy[đây](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

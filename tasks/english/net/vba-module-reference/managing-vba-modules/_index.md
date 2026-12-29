@@ -7,10 +7,6 @@ weight: 10
 url: /net/vba-module-reference/managing-vba-modules/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Managing VBA Modules in Aspose.Tasks
 
 ## Introduction
@@ -80,9 +76,3 @@ Visit the [documentation](https://reference.aspose.com/tasks/net/) for comprehen
 Yes, you can access a free trial [here](https://releases.aspose.com/).
 ### How can I get support or seek assistance for any issues related to Aspose.Tasks?
 Feel free to visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) for community support.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

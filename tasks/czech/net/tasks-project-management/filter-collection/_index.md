@@ -7,10 +7,6 @@ weight: 17
 url: /cs/net/tasks-project-management/filter-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efektivně spravujte filtry MS Project pomocí Aspose.Tasks
 
 ## Úvod
@@ -108,9 +104,3 @@ A: Rozhodně! Aspose.Tasks umožňuje vývojářům vytvářet vlastní filtry p
 Odpověď: Ano, Aspose.Tasks nabízí rozsáhlou dokumentaci, výukové programy a vyhrazené fórum podpory, které pomáhá vývojářům v každém kroku implementace jejich projektu.
 ### Otázka: Je k dispozici zkušební verze pro Aspose.Tasks?
 Odpověď: Ano, vývojáři mají přístup k bezplatné zkušební verzi Aspose.Tasks, aby prozkoumali její funkce před rozhodnutím o koupi.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

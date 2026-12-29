@@ -73,10 +73,6 @@ url: /ko/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET에서 사용자 정의 속성 추가 방법
 
 ## 소개
@@ -233,10 +229,3 @@ A: 문의나 도움이 필요하면 Aspose.Tasks 포럼 [Aspose.Tasks forum](htt
 - [Aspose.Tasks for .NET을 사용하여 내장 프로젝트 속성 읽는 방법](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [Aspose.Tasks에서 MS Project 속성 컬렉션 관리](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [Aspose.Tasks 사용자 정의 필드 유형 – 캘린더 및 일정 관리](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

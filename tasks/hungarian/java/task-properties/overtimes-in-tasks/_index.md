@@ -10,10 +10,6 @@ url: /hu/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kezeljük a túlórát a feladatokban az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -111,10 +107,3 @@ Az Aspose.Tasks for Java egyszerűsíti a projektfeladatok **túlóra kezelésé
 **Last Updated:** 2026-02-23  
 **Tested With:** Aspose.Tasks for Java (latest version)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

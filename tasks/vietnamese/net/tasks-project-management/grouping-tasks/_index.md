@@ -7,10 +7,6 @@ weight: 25
 url: /vi/net/tasks-project-management/grouping-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhóm nhiệm vụ dự án MS hiệu quả với Aspose.Tasks
 
 ## Giới thiệu
@@ -90,9 +86,3 @@ Có, Aspose.Tasks hỗ trợ nhiều phiên bản khác nhau của tệp MS Proj
 Hoàn toàn có thể, Aspose.Tasks cung cấp các tùy chọn để tùy chỉnh giao diện của các tác vụ được nhóm, bao gồm màu ô, phông chữ và kiểu.
 ### Tôi có thể tìm hỗ trợ cho Aspose.Tasks cho .NET ở đâu?
  Bạn có thể tìm thấy sự hỗ trợ và trợ giúp cho Aspose.Tasks for .NET trong[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

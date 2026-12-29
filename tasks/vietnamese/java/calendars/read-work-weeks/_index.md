@@ -68,10 +68,6 @@ url: /vi/java/calendars/read-work-weeks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc tuần làm việc từ lịch MS bằng Aspose.Tasks
 
 ## Giới thiệu
@@ -182,15 +178,8 @@ A: Diễn đàn cộng đồng Aspose là nơi tốt nhất: [Aspose.Tasks forum
 **Kiểm tra với:** Aspose.Tasks cho Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Thêm lịch vào dự án với Aspose.Tasks cho Java](/tasks/java/calendars/create/)
 - [Lấy ngoại lệ lịch với Aspose.Tasks – hướng dẫn java](/tasks/java/calendar-exceptions/retrieve/)
 - [Cách đặt lịch và xác định ngày trong tuần trong MS Project với Aspose.Tasks](/tasks/java/calendars/define-weekdays/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

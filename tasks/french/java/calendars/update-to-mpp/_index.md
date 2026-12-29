@@ -82,10 +82,6 @@ url: /fr/java/calendars/update-to-mpp/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des jours fériés au calendrier et enregistrer au format MPP avec Aspose.Tasks
 
 ## Introduction
@@ -232,15 +228,8 @@ R : Les licences temporaires peuvent être demandées via le site Aspose [Aspo
 **Testé avec :** Aspose.Tasks for Java 24.12  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Ajouter un calendrier au projet avec Aspose.Tasks pour Java](/tasks/java/calendars/create/)
 - [Comment définir les jours de la semaine dans les calendriers MS Project – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Créer des exceptions de calendrier personnalisées avec Aspose.Tasks pour Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

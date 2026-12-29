@@ -39,10 +39,6 @@ url: /zh-hant/java/resource-management/read-timephased-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 讀取 Aspose.Tasks 中資源的時間相位資料
 
 ## 介紹
@@ -166,11 +162,3 @@ A: 您可前往 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 向社
 - [Add resource to project with Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [Manage MS Project Resource Costs with Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [Read Work Weeks Java from MS Project Calendar Aspose.Tasks](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ url: /zh/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 读取 Aspose.Tasks 中的共享资源分配
 
 ## 简介
@@ -131,14 +127,8 @@ A: 是的，您可以在 Aspose.Tasks 论坛 [here](https://forum.aspose.com/c/t
 **测试环境:** Aspose.Tasks for Java 24.12  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何修改分配 – 使用 Aspose 读取共享资源](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [在 Aspose.Tasks 中创建资源分配](/tasks/java/resource-assignments/create-resource-assignments/)
 - [如何向 Aspose.Tasks 中的资源分配添加备注](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

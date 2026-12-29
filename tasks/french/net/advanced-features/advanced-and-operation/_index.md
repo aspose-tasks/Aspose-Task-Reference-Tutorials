@@ -31,9 +31,7 @@ Also note "step-by-step" not needed.
 
 Make sure to keep code block placeholders unchanged.
 
-Let's produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's produce final content.
 
 # Opération AND avancée dans Aspose.Tasks
 
@@ -175,10 +173,3 @@ En suivant les étapes ci‑dessus, vous savez maintenant **comment combiner plu
 **Dernière mise à jour :** 2026-03-16  
 **Testé avec :** Aspose.Tasks pour .NET (dernière version)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

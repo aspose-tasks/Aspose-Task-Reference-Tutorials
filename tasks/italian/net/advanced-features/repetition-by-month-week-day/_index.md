@@ -14,10 +14,6 @@ url: /it/net/advanced-features/repetition-by-month-week-day/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare la ricorrenza in Aspose.Tasks (Mese, Settimana, Giorno)
 
 ## Introduzione
@@ -153,10 +149,3 @@ Puoi consultare la dettagliata [documentazione](https://reference.aspose.com/tas
 **Ultimo aggiornamento:** 2026-04-01  
 **Testato con:** Aspose.Tasks 24.11 per .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

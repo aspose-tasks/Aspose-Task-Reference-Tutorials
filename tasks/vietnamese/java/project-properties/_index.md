@@ -60,10 +60,6 @@ url: /vi/java/project-properties/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thuộc tính Dự án
 
 ## Giới thiệu
@@ -158,10 +154,3 @@ A: Mở tệp bằng mật khẩu phù hợp sử dụng `new Project(filePath, 
 - [Cách Đọc Thông tin Dự án từ Microsoft Project với Aspose.Tasks cho Java](/tasks/java/project-properties/read-project-info/)
 - [Tải File MPP Java - Quản lý Thuộc tính Dự án với Aspose.Tasks](/tasks/java/project-management/default-properties/)
 - [Đặt Ngày Bắt đầu Dự án trong MS Project bằng Aspose.Tasks cho Java](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

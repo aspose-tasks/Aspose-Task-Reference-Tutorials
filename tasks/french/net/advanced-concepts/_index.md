@@ -10,10 +10,6 @@ url: /fr/net/advanced-concepts/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implémenter le rappel d'enregistrement de page dans Aspose.Tasks
 
 ## Introduction
@@ -102,12 +98,6 @@ Apprenez comment gérer efficacement les booléens nullables dans Aspose.Tasks p
 Apprenez comment travailler efficacement avec les objets OLE dans les applications .NET en utilisant Aspose.Tasks, améliorant les capacités de gestion de projet.  
 ### [Collection d’objets OLE dans Aspose.Tasks](./ole-object-collection/)
 Apprenez comment gérer les objets OLE dans Aspose.Tasks pour .NET grâce à ce tutoriel complet. Maîtrisez la manipulation des fichiers intégrés aux documents de projet sans effort.  
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Questions fréquemment posées
 

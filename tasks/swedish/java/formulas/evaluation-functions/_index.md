@@ -50,10 +50,6 @@ url: /sv/java/formulas/evaluation-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till utökad attribut i Aspose.Tasks-formler
 
 ## Introduktion
@@ -163,11 +159,3 @@ Genom att följa dessa steg har du lärt dig hur man **create project object**, 
 - [Anpassade kolumner och utökade attribut i Java projektledning](/tasks/java/project-management/extended-attributes/)
 - [Läs utökade uppgiftsattribut med Aspose.Tasks for Java](/tasks/java/task-properties/extended-task-attributes/)
 - [Hur man använder Aspose.Tasks for Java – Lägg till utökade attribut till resursuppdrag](/tasks/java/resource-assignments/add-extended-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

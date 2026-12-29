@@ -55,10 +55,6 @@ url: /ko/java/calendars/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 캘린더
 
 ## 소개
@@ -204,10 +200,3 @@ A: 최신 버전(20.10 이상) 모두 전체 주중 API를 지원합니다. 최�
 - [Aspose.Tasks for Java로 프로젝트에 캘린더 추가](/tasks/java/calendars/create/)
 - [Aspose.Tasks로 작업일 및 작업 시간 결정](/tasks/java/calendars/working-hours/)
 - [Aspose.Tasks for Java로 사용자 정의 캘린더 예외 만들기](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

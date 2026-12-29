@@ -7,10 +7,6 @@ weight: 23
 url: /ru/net/project-management-integration/project-server-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление MS Project Server с помощью Aspose.Tasks
 
 ## Введение
@@ -77,9 +73,3 @@ manager.CreateNewProject(project, options);
 О: Да, Aspose.Tasks позволяет автоматизировать создание пользовательских отчетов на основе данных проекта, способствуя эффективному мониторингу и анализу проекта.
 ### Вопрос: Могу ли я попробовать Aspose.Tasks перед покупкой?
  О: Да, вы можете изучить возможности Aspose.Tasks, воспользовавшись бесплатной пробной версией на сайте[Веб-сайт](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

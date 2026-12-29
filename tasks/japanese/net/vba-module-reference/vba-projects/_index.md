@@ -7,10 +7,6 @@ weight: 14
 url: /ja/net/vba-module-reference/vba-projects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks で VBA プロジェクトのマスタリングが簡単に
 
 ## 導入
@@ -85,9 +81,3 @@ A: はい、Aspose.Tasks はあらゆる .NET プロジェクトとシームレ�
  A: 仮免許を取得できます。[ここ](https://purchase.aspose.com/temporary-license/).
 ### Q: Aspose.Tasks はどこで購入できますか?
  A: Aspose.Tasks を購入する[ここ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

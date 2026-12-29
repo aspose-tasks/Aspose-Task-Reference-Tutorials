@@ -7,10 +7,6 @@ weight: 22
 url: /vi/net/project-management-integration/project-server-credentials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý thông tin xác thực máy chủ MS Project trong Aspose.Tasks
 
 ## Giới thiệu
@@ -89,9 +85,3 @@ Trả lời: Hoàn toàn có thể, Aspose.Tasks for .NET cung cấp hỗ trợ 
 Trả lời: Có, Aspose.Tasks cho .NET cung cấp các tùy chọn cấp phép linh hoạt, bao gồm giấy phép tạm thời cho mục đích dùng thử và giấy phép đầy đủ cho mục đích sử dụng thương mại.
 ### Câu hỏi: Tôi có thể tìm kiếm sự trợ giúp hoặc hỗ trợ cho Aspose.Tasks cho .NET ở đâu?
  Trả lời: Nếu có bất kỳ thắc mắc hoặc trợ giúp nào về Aspose.Tasks cho .NET, bạn có thể truy cập diễn đàn hỗ trợ tại[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15).## Mã nguồn hoàn chỉnh
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

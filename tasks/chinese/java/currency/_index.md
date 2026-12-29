@@ -46,10 +46,6 @@ url: /zh/java/currency/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Tasks 更改货币符号
 
 ## 介绍  
@@ -162,10 +158,3 @@ A: 对于非常大的 .mpp 文件，建议批量处理更新，并在所有更�
 - [使用 Aspose.Tasks 管理 Java 货币代码](/tasks/java/currency/)
 - [如何使用 Aspose.Tasks 从 MS Project 检索货币](/tasks/java/currency/currency-codes/)
 - [如何使用 Aspose.Tasks 从 MS Project 获取货币](/tasks/java/currency/currency-digits/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

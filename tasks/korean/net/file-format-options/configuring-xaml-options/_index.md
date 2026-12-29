@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/file-format-options/configuring-xaml-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Tasks를 사용하여 MS 프로젝트 XAML 옵션 구성
 
 ## 소개
@@ -74,9 +70,3 @@ A: 예, Aspose.Tasks for .NET은 원활한 데이터 교환을 위해 다양한 
 ### Q: .NET용 Aspose.Tasks는 어디서 구매할 수 있나요?
 
  A: .NET용 Aspose.Tasks를 구입할 수 있습니다.[이 링크](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

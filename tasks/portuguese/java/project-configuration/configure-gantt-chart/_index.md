@@ -82,10 +82,6 @@ url: /pt/java/project-configuration/configure-gantt-chart/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar atividade e definir diretório de dados usando Aspose.Tasks para Java
 
 ## Introdução
@@ -231,10 +227,3 @@ Agora você sabe **como criar atividade**, definir o diretório de dados, defini
 - [Como criar arquivo de projeto vazio no Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Como criar arquivo MPP – Criar e salvar projeto vazio no formato MPP com Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Como criar projeto aspose.tasks – Definir novos atributos de tarefa](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /de/net/resource-risk-analysis/resource-view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Passen Sie die Spalten der MS Project-Ressourcenansicht in Aspose.Tasks an
 
 ## Einführung
@@ -100,9 +96,3 @@ Aspose.Tasks bietet auf jeden Fall umfangreiche Formatierungsoptionen, um das Er
 Ja, Sie können die benutzerdefinierte Ansicht aktualisieren und neu generieren, wenn sich die zugrunde liegenden Projektdaten ändern.
 ### Unterstützt Aspose.Tasks die plattformübergreifende Entwicklung?
 Aspose.Tasks für .NET zielt hauptsächlich auf .NET-Plattformen ab, es sind jedoch auch Versionen für Java und andere Plattformen verfügbar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

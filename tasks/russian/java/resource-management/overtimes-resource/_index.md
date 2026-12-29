@@ -65,10 +65,6 @@ url: /ru/java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рассчитать сверхурочную работу для ресурсов с Aspose.Tasks
 
 ## Введение
@@ -177,10 +173,3 @@ A: Все последние версии (2022‑2025) поддерживают
 - [Добавить ресурс в проект с помощью Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [Мониторинг стоимости проекта с Aspose.Tasks — Сверхурочные и работа](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Управление стоимостью ресурсов MS Project с Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

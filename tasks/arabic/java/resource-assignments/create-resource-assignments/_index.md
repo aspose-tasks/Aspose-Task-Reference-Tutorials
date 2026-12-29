@@ -59,10 +59,6 @@ url: /ar/java/resource-assignments/create-resource-assignments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مورد إلى المشروع – إنشاء تعيينات الموارد في Aspose.Tasks
 
 ## مقدمة
@@ -157,15 +153,8 @@ Resource rsc = project.getResources().add("Rsc");
 ResourceAssignment assn = project.getResourceAssignments().add(task, rsc);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إنشاء موارد – إدارة الموارد مع Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [كيفية إضافة ملاحظات إلى تعيينات الموارد في Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [كيفية إضافة مورد إلى المشروع ومعالجة خصائص تأخير التسوية في Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/view-wbs-code-configuration/wbs-code-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasi Kode WBS Langkah demi Langkah di Aspose.Tasks .NET
 
 ## Perkenalan
@@ -97,9 +93,3 @@ Dalam tutorial ini, kita telah menjelajahi proses langkah demi langkah mengonfig
  Ya, dokumentasi lengkap tersedia[Di Sini](https://reference.aspose.com/tasks/net/).
 ### Di mana saya dapat membeli Aspose.Tasks?
  Beli Aspose.Tugas[Di Sini](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

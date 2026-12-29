@@ -10,10 +10,6 @@ url: /fr/java/project-file-operations/retrieve-outline-codes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Récupérer les codes d'outline MS Project avec Aspose.Tasks
 
 ## Introduction
@@ -144,10 +140,3 @@ Dans ce tutoriel, nous avons appris comment récupérer les **codes d'outline MS
 **Dernière mise à jour :** 2026-03-27  
 **Testé avec :** Aspose.Tasks pour Java (dernière version)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

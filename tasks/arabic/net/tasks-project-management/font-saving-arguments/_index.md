@@ -7,10 +7,6 @@ weight: 19
 url: /ar/net/tasks-project-management/font-saving-arguments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الخطوط في مشروع MS لـ Aspose.Tasks
 
 ## مقدمة
@@ -78,9 +74,3 @@ args.KeepStreamOpen = false;
 نعم، يمكن استخدام Aspose.Tasks for .NET في كل من تطبيقات سطح المكتب وتطبيقات الويب التي تم تطويرها باستخدام .NET Framework.
 ### أين يمكنني العثور على دعم وموارد إضافية لـ Aspose.Tasks لـ .NET؟
  يمكنك زيارة[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15) للحصول على الدعم، قم بالوصول إلى الوثائق الموجودة على[صفحة التوثيق](https://reference.aspose.com/tasks/net/)واستكشف البرامج التعليمية والأمثلة على موقع Aspose.Tasks.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

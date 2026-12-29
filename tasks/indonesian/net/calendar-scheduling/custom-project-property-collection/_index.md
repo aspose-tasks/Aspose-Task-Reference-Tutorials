@@ -74,10 +74,6 @@ url: /id/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan properti khusus di Aspose.Tasks untuk .NET
 
 ## Pendahuluan
@@ -234,10 +230,3 @@ A: Anda dapat mengunjungi forum Aspose.Tasks [Aspose.Tasks forum](https://forum.
 - [Cara membaca properti proyek bawaan menggunakan Aspose.Tasks untuk .NET](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [Kelola Koleksi Atribut MS Project di Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [Tipe Bidang Kustom Aspose.Tasks – Kalender dan Penjadwalan](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

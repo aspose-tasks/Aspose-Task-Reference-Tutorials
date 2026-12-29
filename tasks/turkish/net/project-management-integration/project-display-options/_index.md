@@ -7,10 +7,6 @@ weight: 17
 url: /tr/net/project-management-integration/project-display-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Project Görüntüleme Seçeneklerini Yapılandırma
 
 ## giriiş
@@ -91,9 +87,3 @@ C: Hayır, bazı seçenekler MS Project'in belirli sürümlerine özel olabilir.
 C: Evet, Aspose.Tasks API'yi kullanarak görüntüleme seçeneklerini varsayılan değerlerine sıfırlayabilirsiniz.
 ### S: Görüntüleme seçeneklerini programlı olarak özelleştirmede herhangi bir sınırlama var mı?
 C: Aspose.Tasks kapsamlı özelleştirme yetenekleri sunsa da, MS Project dosya formatındaki sınırlamalar nedeniyle belirli görüntüleme seçeneklerine program aracılığıyla erişilemeyebilir.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 24
 url: /hi/net/task-table-management/task-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Tasks में कार्य उपयोग दृश्यों में महारत हासिल करना
 
 ## परिचय
@@ -81,9 +77,3 @@ Aspose.Tasks विभिन्न प्रस्तुति प्रार�
 बिल्कुल, आप अपने प्रोजेक्ट के भीतर अलग-अलग कार्यों के लिए टाइमस्केल सेटिंग्स को कस्टमाइज़ कर सकते हैं।
 ### मैं Aspose.Tasks के लिए समर्थन कैसे प्राप्त कर सकता हूँ या सहायता कैसे प्राप्त कर सकता हूँ?
  दौरा करना[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15) सामुदायिक समर्थन और मार्गदर्शन के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

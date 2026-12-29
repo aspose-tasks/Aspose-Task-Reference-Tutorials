@@ -50,10 +50,6 @@ url: /tr/java/task-baselines/create-task-baseline/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da projeye görev ekleme ve bir temel çizgi ayarlama
 
 ## Giriş
@@ -159,11 +155,3 @@ Bu adımları izleyerek Java'da **add task to project** nasıl yapılacağını,
 - [Projeyi Oluşturma aspose.tasks – Yeni Görev Özelliklerini Ayarlama](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Aspose.Tasks for Java'da Temel Çizgi Süresini Ayarlama](/tasks/java/task-baselines/task-baseline-duration/)
 - [Görevler Oluşturma Aspose Java – Görev Özellikleri](/tasks/java/task-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

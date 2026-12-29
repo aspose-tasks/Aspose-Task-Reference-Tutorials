@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/vba-module-reference/vba-references/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững cách xử lý tham chiếu VBA - Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -85,9 +81,3 @@ Trả lời: Aspose.Tasks chủ yếu hỗ trợ các ngôn ngữ .NET, nhưng c
  A: Tài liệu có sẵn[đây](https://reference.aspose.com/tasks/net/).
 ### Câu hỏi: Tôi có thể mua Aspose.Tasks không?
  A: Có, bạn có thể mua nó[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

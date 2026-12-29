@@ -10,10 +10,6 @@ url: /ru/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка базовой линии проекта – Управление базовыми линиями назначений в Aspose.Tasks
 
 ## Введение
@@ -136,13 +132,6 @@ Console.WriteLine("Assignment baseline 2 hashcode: " + assignmentBaseline2.GetHa
 
 **В: Есть ли пробная версия Aspose.Tasks для .NET?**  
 О: Да, разработчики могут скачать бесплатную пробную версию Aspose.Tasks для .NET [здесь](https://releases.aspose.com/), чтобы оценить её возможности перед принятием решения о покупке.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

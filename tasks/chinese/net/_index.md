@@ -7,10 +7,6 @@ url: /zh/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将项目保存为 PDF 使用 Aspose.Tasks for .NET – 综合教程
 
 ## 介绍
@@ -80,13 +76,6 @@ weight: 10
 了解如何使用 Aspose.Tasks for .NET 加强 Microsoft Project PDF 的安全性。学习数字签名和加密技术。
 ### [Aspose.Tasks 许可证管理](./license-management/)
 通过我们的完整教程解锁 Aspose.Tasks for .NET 的强大功能。管理许可证并优化 MS Project 使用，实现高效项目管理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

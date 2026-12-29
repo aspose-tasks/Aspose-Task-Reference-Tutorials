@@ -7,10 +7,6 @@ weight: 22
 url: /de/net/resource-risk-analysis/risk-item-statistics-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sammeln Sie MS Project-Risikoelementstatistiken in Aspose.Tasks
 
 ## Einführung
@@ -94,9 +90,3 @@ A: Absolut, Aspose.Tasks ist darauf ausgelegt, die Anforderungen von Projektmana
 A: Ja, Aspose.Tasks bietet Flexibilität bei der Konfiguration von Risikoanalyseeinstellungen, um sie an Ihre spezifischen Projektanforderungen und -szenarien anzupassen.
 ### F: Ist technischer Support für Aspose.Tasks-Benutzer verfügbar?
  A: Ja, Aspose.Tasks-Benutzer können über Aspose auf technischen Support zugreifen[Foren](https://forum.aspose.com/c/tasks/15), wo sie Fragen stellen, Probleme melden und mit der Community interagieren können.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

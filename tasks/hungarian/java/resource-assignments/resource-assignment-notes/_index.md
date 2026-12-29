@@ -71,10 +71,6 @@ url: /hu/java/resource-assignments/resource-assignment-notes/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk megjegyzéseket erőforrás‑hozzárendelésekhez az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -195,11 +191,3 @@ Ezeknek a lépéseknek a követésével most már tudja, **hogyan adjunk megjegy
 - [Erőforrás hozzáadása projekthez az Aspose.Tasks for Java-val](/tasks/java/resource-management/create-resources/)
 - [Hogyan adjunk erőforrást projekthez és kezeljük a szintbeállítási késleltetési tulajdonságokat az Aspose.Tasks-ben](/tasks/java/resource-assignments/leveling-delay-properties/)
 - [Hogyan állítsuk le a hozzárendelést és folytassuk az erőforrás‑hozzárendeléseket az Aspose.Tasks-ben](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

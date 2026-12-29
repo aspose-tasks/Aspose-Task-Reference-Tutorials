@@ -35,10 +35,6 @@ url: /th/java/project-management/filter-data/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกรองไฟล์ MPP ด้วย Aspose.Tasks สำหรับ Java
 
 ## บทนำ
@@ -117,12 +113,6 @@ import java.util.List;
 - [โหลดไฟล์ MPP ด้วย Java - จัดการคุณสมบัติโครงการด้วย Aspose.Tasks](/tasks/java/project-management/default-properties/)
 - [Aspose.Tasks Java - การอ่านข้อมูล MS Project Online อย่างง่ายดาย](/tasks/java/project-data-reading/read-project-online/)
 - [ตั้งค่าวันที่เริ่มต้นของโครงการใน MS Project ด้วย Aspose.Tasks สำหรับ Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.tasks.Filter;

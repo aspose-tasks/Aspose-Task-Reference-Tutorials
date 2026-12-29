@@ -14,10 +14,6 @@ url: /hu/net/advanced-features/repetition-by-year-week-day/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Éves ismétlés hét nap szerint az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -150,10 +146,3 @@ Az **how to use Aspose.Tasks** a **Repetition by Year Week Day** szcenárióhoz 
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

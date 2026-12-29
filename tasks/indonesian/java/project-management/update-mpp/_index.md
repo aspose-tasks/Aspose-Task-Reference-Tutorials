@@ -53,10 +53,6 @@ url: /id/java/project-management/update-mpp/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Tugas dan Memperbarui File MPP di Aspose.Tasks
 
 ## Pendahuluan
@@ -172,11 +168,3 @@ A: Ya—gunakan `project.save("output.pdf", SaveFileFormat.Pdf);` atau `SaveFile
 - [Cara Membuat File MPP – Buat & Simpan Proyek Kosong dalam Format MPP dengan Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Cara Membuat Proyek – Atur Atribut Tugas Baru dengan Aspose.Tasks](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Buat Daftar Tugas Java – Baseline MS Project menggunakan Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

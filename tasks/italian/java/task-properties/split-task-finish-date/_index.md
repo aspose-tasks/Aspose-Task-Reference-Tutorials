@@ -10,10 +10,6 @@ url: /it/java/task-properties/split-task-finish-date/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Data di fine attività divisa in Aspose.Tasks
 
 ## Introduzione
@@ -116,10 +112,3 @@ A: Usa `java.time.format.DateTimeFormatter` sull'oggetto `Date` restituito per v
 **Ultimo aggiornamento:** 2026-02-26  
 **Testato con:** Aspose.Tasks per Java 24.12  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

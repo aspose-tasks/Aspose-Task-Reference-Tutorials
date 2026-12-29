@@ -15,10 +15,6 @@ url: /el/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ωρών εργασίας στη συλλογή ημερολογίων Aspose.Tasks
 
 Σε αυτό το σεμινάριο, θα μάθετε πώς να **ορίσετε ώρες εργασίας** και να διαχειριστείτε τις συλλογές ημερολογίων χρησιμοποιώντας το Aspose.Tasks για .NET. Τα ημερολόγια ορίζουν τις εργάσιμες ημέρες, τις αργίες και τις εξαιρέσεις, έτσι η εξοικείωση με αυτά σας επιτρέπει να ελέγχετε με ακρίβεια τα χρονοδιαγράμματα των έργων. Θα σας δείξουμε επίσης πώς να εισάγετε ημερολόγια από το Microsoft Project, να αφαιρέσετε ένα ημερολόγιο από ένα έργο και να λάβετε ένα ημερολόγιο με βάση το όνομα.
@@ -226,10 +222,3 @@ project.Save(OutDir + "MakeAStandardCalendar_out.xml", SaveFileFormat.Xml);
 **Τελευταία ενημέρωση:** 2026-04-13  
 **Δοκιμή με:** Aspose.Tasks 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

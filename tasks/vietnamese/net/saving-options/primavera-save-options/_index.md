@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/saving-options/primavera-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu MS Project Options Primavera với Aspose.Tasks
 
 ## Giới thiệu
@@ -65,9 +61,3 @@ Trả lời: Hoàn toàn có thể, Aspose.Tasks được thiết kế để đ�
  Trả lời: Có, bạn có thể tải xuống bản dùng thử miễn phí Aspose.Tasks từ[đây](https://releases.aspose.com/) để khám phá các tính năng và khả năng của nó.
 ### Câu hỏi: Tôi có thể nhận hỗ trợ ở đâu nếu gặp sự cố hoặc có thắc mắc khi sử dụng Aspose.Tasks?
  Trả lời: Bạn có thể tìm kiếm sự trợ giúp từ cộng đồng Aspose.Tasks và nhóm hỗ trợ trên[diễn đàn](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

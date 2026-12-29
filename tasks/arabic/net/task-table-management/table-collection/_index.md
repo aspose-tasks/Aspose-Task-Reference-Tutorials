@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/task-table-management/table-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل إتقان مجموعات الجدول في Aspose.Tasks
 
 ## مقدمة
@@ -101,9 +97,3 @@ foreach (var table in list)
 ج: نعم، يمكنك استخدام project.Undo() للتراجع عن التغييرات التي تم إجراؤها أثناء الجلسة.
 ### س: هل هناك أي اعتبارات للأداء عند العمل مع المشاريع الكبيرة؟
 ج: للحصول على الأداء الأمثل، فكر في عمليات التجميع وتجنب التكرارات غير الضرورية.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

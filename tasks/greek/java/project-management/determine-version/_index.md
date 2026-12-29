@@ -53,10 +53,6 @@ url: /el/java/project-management/determine-version/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Λάβετε την Έκδοση του Έργου – Aspose Tasks Java Tutorial
 
 Σε αυτό το **Aspose Tasks Java tutorial** θα μάθετε **πώς να λάβετε την έκδοση του έργου** ενός αρχείου Microsoft Project και επίσης πώς να **ανακτήσετε την ημερομηνία τελευταίας αποθήκευσης** χρησιμοποιώντας τη βιβλιοθήκη Aspose.Tasks για Java. Η γνώση της έκδοσης του αρχείου και του χρονικού σημείου αποθήκευσης σας βοηθά να αποφύγετε προβλήματα συμβατότητας, να επιβάλετε πολιτικές μετανάστευσης και να διατηρείτε ακριβή αρχεία ελέγχου. Θα περάσουμε από κάθε βήμα—από τη ρύθμιση του περιβάλλοντος μέχρι την εκτύπωση της έκδοσης και της ημερομηνίας—ώστε να ενσωματώσετε αυτόν τον έλεγχο σε οποιαδήποτε εφαρμογή Java με σιγουριά.
@@ -167,14 +163,8 @@ A: Φορτώστε το παλαιότερο αρχείο, στη συνέχε�
 **Δοκιμάστηκε Με:** Aspose.Tasks for Java 24.11  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Εγχειρίδια
 
 - [Ορισμός Ημερομηνίας Έναρξης Έργου στο MS Project χρησιμοποιώντας Aspose.Tasks για Java](/tasks/java/project-properties/write-project-info/)
 - [Ανάγνωση βάσης δεδομένων Microsoft Project με Aspose.Tasks για Java](/tasks/java/project-data-reading/read-project-database/)
 - [Αποθήκευση Έργου ως Πρότυπο, CSV και Κείμενο με Aspose.Tasks για Java](/tasks/java/project-file-operations/save-csv-text-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

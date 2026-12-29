@@ -7,10 +7,6 @@ weight: 35
 url: /th/net/pdf-security-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks การกำหนดค่าความปลอดภัย PDF
 
 ## การแนะนำ
@@ -42,9 +38,3 @@ Aspose.Tasks ช่วยให้คุณควบคุมการเข้�
 เรียนรู้วิธีกำหนดค่ารายละเอียดลายเซ็นดิจิทัล Microsoft Project PDF โดยใช้ Aspose.Tasks สำหรับ .NET รับประกันความปลอดภัยและความถูกต้องของไฟล์โครงการของคุณ
 ### [กำหนดค่ารายละเอียดการเข้ารหัส MS Project PDF ใน Aspose.Tasks](./pdf-encryption-details/)
 เรียนรู้วิธีกำหนดค่ารายละเอียดการเข้ารหัส MS Project PDF ใน Aspose.Tasks สำหรับ .NET รักษาความปลอดภัยไฟล์โครงการของคุณด้วยรหัสผ่านผู้ใช้และเจ้าของ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 27
 url: /zh-hant/net/tasks-project-management/group-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中操作 MS 專案組標準
 
 ## 介紹
@@ -84,9 +80,3 @@ Aspose.Tasks 經過最佳化，可有效處理大型專案文件，確保高效�
 是的，Aspose.Tasks 支援多種 .NET 平台，包括 .NET Framework、.NET Core 和 .NET Standard。
 ### 是否有 Aspose.Tasks 社群論壇可供我尋求協助？
 是的，您可以訪問[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15)提出問題、分享知識、與其他使用者協作。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ schemas:
     answer: Yes, a temporary license can be obtained from [temporary license purchase page](https://purchase.aspose.com/temporary-license/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export MPP to Excel with Aspose.Tasks for Java
 
 ## Introduction
@@ -161,9 +157,3 @@ In this guide we demonstrated **how to export MPP to Excel** using Aspose.Tasks 
 - [How to Create MPP File – Create & Save Empty Project in MPP Format with Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Save Project as Template, CSV, and Text with Aspose.Tasks for Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Set Project Start Date in MS Project using Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

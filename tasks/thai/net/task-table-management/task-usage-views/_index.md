@@ -7,10 +7,6 @@ weight: 24
 url: /th/net/task-table-management/task-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้มุมมองการใช้งานใน Aspose.Tasks สำหรับ .NET
 
 ## การแนะนำ
@@ -81,9 +77,3 @@ Aspose.Tasks รองรับรูปแบบการนำเสนอท�
 แน่นอน คุณสามารถปรับแต่งการตั้งค่ามาตราส่วนเวลาสำหรับงานแต่ละงานภายในโปรเจ็กต์ของคุณได้
 ### ฉันจะรับการสนับสนุนหรือขอความช่วยเหลือสำหรับ Aspose.Tasks ได้อย่างไร
  เยี่ยมชม[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15) สำหรับการสนับสนุนและคำแนะนำจากชุมชน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

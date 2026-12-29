@@ -55,10 +55,6 @@ url: /sv/java/resource-management/resource-cost/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så hanterar du kostnader i MS Project med Aspose.Tasks för Java
 
 ## Introduktion
@@ -168,9 +164,3 @@ A: Du kan ladda ner en 30‑dagars utvärderingslicens från Aspose-webbplatsen 
 - [Hur man beräknar kostnadsavvikelse och hanterar tilldelningskostnader med Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Budget-, arbets- och kostnadshantering för uppgifter i Aspose.Tasks](/tasks/java/task-properties/task-budget-work-cost/)
 - [Lägg till resurs i projekt med Aspose.Tasks för Java](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

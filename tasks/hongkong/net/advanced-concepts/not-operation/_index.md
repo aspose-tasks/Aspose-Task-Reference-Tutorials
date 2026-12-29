@@ -12,10 +12,6 @@ weight: 20
 
 Proceed.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # filter tasks not operation in Aspose.Tasks
 
 ## Introduction
@@ -155,10 +151,3 @@ A: You can access the complete documentation on the [Aspose.Tasks documentation 
 **Last Updated:** 2026-03-14  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /el/net/license-management/metering-usage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μέτρηση χρήσης έργου MS με Aspose.Tasks για .NET
 
 ## Εισαγωγή
@@ -83,9 +79,3 @@ metered.ResetMeteredKey();
 Α: Ναι, μπορείτε να παρακολουθείτε τη χρήση σε πραγματικό χρόνο ελέγχοντας περιοδικά τις πιστώσεις που ξοδεύτηκαν και τα byte που καταναλώθηκαν.
 ### Ε: Είναι διαθέσιμη η χρήση μέτρησης MS Project στη δοκιμαστική έκδοση;
 Α: Ναι, η μέτρηση της χρήσης του MS Project είναι διαθέσιμη τόσο σε δοκιμαστική όσο και με άδεια έκδοσης του Aspose.Tasks για .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

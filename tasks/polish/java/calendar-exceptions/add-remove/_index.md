@@ -52,10 +52,6 @@ url: /pl/java/calendar-exceptions/add-remove/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak usunąć wyjątek w kalendarzu projektu przy użyciu Aspose.Tasks dla Javy
 
 ## Wprowadzenie
@@ -182,10 +178,3 @@ Zarządzanie wyjątkami kalendarza jest niezbędne dla realistycznych harmonogra
 - [Utwórz kalendarz projektu Aspose – Zdefiniuj dni tygodnia dla wyjątków kalendarza](/tasks/java/calendar-exceptions/define-weekdays/)
 - [Pobierz wyjątki kalendarza przy użyciu Aspose.Tasks – samouczek asp tasks java](/tasks/java/calendar-exceptions/retrieve/)
 - [Dodaj kalendarz do projektu przy użyciu Aspose.Tasks for Java](/tasks/java/calendars/create/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

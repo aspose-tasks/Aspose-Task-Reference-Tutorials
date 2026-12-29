@@ -7,10 +7,6 @@ weight: 12
 url: /tr/net/text-view-configuration/tiff-compression/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Tiff Sıkıştırma Kılavuzu
 
 ## giriiş
@@ -62,9 +58,3 @@ Aspose.Tasks öncelikle .NET entegrasyonuna odaklanır. Ancak API işlevlerini k
  Sorularınız veya tartışmalarınız için şu adresi ziyaret edin:[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15).
 ### Aspose.Tasks için nasıl geçici lisans alabilirim?
  Geçici lisans almak için şu adresi ziyaret edin:[geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

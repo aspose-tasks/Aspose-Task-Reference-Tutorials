@@ -7,10 +7,6 @@ weight: 10
 url: /it/net/project-management-integration/presentation-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatta la presentazione del progetto MS in Aspose.Tasks
 
 ## introduzione
@@ -96,9 +92,3 @@ R: Assolutamente, Aspose.Tasks rimane aggiornato per garantire la compatibilità
 
 ### Q5: Ho bisogno di una licenza temporanea a scopo di test?
  R: Se hai bisogno di una licenza temporanea per scopi di test o valutazione, puoi ottenerne una da[pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) sul sito di Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

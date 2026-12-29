@@ -8,10 +8,6 @@ url: /ja/net/advanced-concepts/tree-algorithm/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のツリーアルゴリズムを使用してプロジェクトにリソースを追加する
 
 ## はじめに
@@ -162,10 +158,3 @@ A: `project.ResourceAssignments.Add(task, resource)` をリソースごとに呼
 **最終更新日:** 2026-03-19  
 **テスト環境:** Aspose.Tasks 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

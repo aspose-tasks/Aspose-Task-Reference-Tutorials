@@ -37,10 +37,6 @@ url: /el/java/project-file-operations/save-as-jpeg/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία στιγμιότυπου έργου JPEG – Ρύθμιση ποιότητας με Aspose.Tasks
 
 ## Εισαγωγή
@@ -138,15 +134,8 @@ project.save(dataDir + "image_out.jpeg", options);
 **Δοκιμή με:** Aspose.Tasks for Java 24.11  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Πώς να δημιουργήσετε αρχείο MPP – Δημιουργία & αποθήκευση κεντρικού έργου σε μορφή MPP με Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Αποθήκευση έργου ως πρότυπο, CSV και κείμενο με Aspose.Tasks για Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Δημιουργία κεντρικού αρχείου MS Project στο Aspose.Tasks](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-concepts/ole-object-collection/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Aspose.Tasks 中的 OLE 物件提取嵌入檔案
 
 ## 介紹
@@ -128,10 +124,3 @@ foreach (var oleObject in project.OleObjects)
 **最後更新：** 2026-03-14  
 **測試環境：** Aspose.Tasks 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

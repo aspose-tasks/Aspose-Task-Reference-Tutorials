@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/project-management-integration/presentation-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق العرض التقديمي لمشروع MS في Aspose.Tasks
 
 ## مقدمة
@@ -96,9 +92,3 @@ project.Save(DataDir + "ResourceSheetView_out.pdf", options);
 
 ### س5: هل أحتاج إلى ترخيص مؤقت لأغراض الاختبار؟
  ج: إذا كنت بحاجة إلى ترخيص مؤقت لأغراض الاختبار أو التقييم، فيمكنك الحصول عليه من[صفحة الترخيص المؤقتة](https://purchase.aspose.com/temporary-license/) على موقع Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

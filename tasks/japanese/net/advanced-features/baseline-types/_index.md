@@ -14,10 +14,6 @@ url: /ja/net/advanced-features/baseline-types/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のさまざまなベースラインの種類
 
 ## はじめに
@@ -107,10 +103,3 @@ A: はい、ウェブサイトで提供されている無料トライアルで A
 **最終更新日:** 2026-04-30  
 **テスト環境:** Aspose.Tasks for .NET (latest stable release)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

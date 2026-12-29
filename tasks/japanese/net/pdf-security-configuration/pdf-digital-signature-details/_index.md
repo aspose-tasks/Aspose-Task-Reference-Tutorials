@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/pdf-security-configuration/pdf-digital-signature-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用して MS Project PDF デジタル署名を構成する
 
 ## 導入
@@ -90,9 +86,3 @@ A: はい、要件に応じて、テキスト、フォント、色、位置な�
 A: いいえ、PDF にデジタル署名を適用すると、削除したり更新したりすることはできません。ただし、必要に応じて追加の署名を追加できます。
 ### Q: Microsoft Project ファイルのサイズや複雑さに制限はありますか?
 A: Aspose.Tasks は、さまざまなサイズと複雑さの Microsoft Project ファイルを制限なく処理できます。ただし、パフォーマンスは利用可能なハードウェアとリソースによって異なる場合があります。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

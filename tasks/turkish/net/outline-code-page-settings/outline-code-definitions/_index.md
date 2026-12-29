@@ -7,10 +7,6 @@ weight: 12
 url: /tr/net/outline-code-page-settings/outline-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Project Anahat Kodu İşleme Tanımları
 
 ## giriiş
@@ -97,9 +93,3 @@ C: Evet, Aspose.Tasks for .NET, kaynak atamalarını yönetmek için atama eklem
 C: Aspose.Tasks for .NET kesinlikle MS Project dosyalarından anahat kodları da dahil olmak üzere özel alanların okunmasını ve yazılmasını destekler.
 ### S5: Aspose.Tasks for .NET için bir topluluk forumu var mı?
  C: Evet, Aspose.Tasks for .NET topluluk forumuna katılabilirsiniz.[Burada](https://forum.aspose.com/c/tasks/15) Soru sormak, bilgi paylaşmak ve diğer geliştiricilerle işbirliği yapmak.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

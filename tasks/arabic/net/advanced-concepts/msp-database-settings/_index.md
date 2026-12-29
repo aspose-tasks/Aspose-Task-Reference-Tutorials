@@ -9,9 +9,7 @@ url: /ar/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
- content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+ content.
 
 # إعدادات قاعدة بيانات Microsoft Project في Aspose.Tasks
 
@@ -129,10 +127,3 @@ A: قم بزيادة قيمة `ConnectTimeout` في سلسلة الاتصال و
 **آخر تحديث:** 2026-03-14  
 **تم الاختبار مع:** Aspose.Tasks 24.12 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

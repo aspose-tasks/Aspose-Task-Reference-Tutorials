@@ -79,10 +79,6 @@ url: /el/java/formulas/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση σύνταξης τύπων MS Project με Aspose.Tasks για Java
 
 Σε αυτόν τον ολοκληρωμένο οδηγό θα **δημιουργήσετε τύπους MS Project** χρησιμοποιώντας το Aspose.Tasks για Java, επιτρέποντάς σας να **χειριστείτε αρχεία MS Project** και να **υπολογίσετε τιμές εργασιών** προγραμματιστικά. Είτε είστε διαχειριστής έργου που αυτοματοποιεί τους υπολογισμούς κόστους είτε προγραμματιστής που επεκτείνει τις δυνατότητες του MS Project, θα περάσετε από πραγματικά σενάρια που μπορείτε να εφαρμόσετε σήμερα.
@@ -192,10 +188,3 @@ A: Επεξεργαστείτε τις εργασίες σε παρτίδες, �
 - [Υπολογισμός Ημερών μεταξύ Ημερομηνιών χρησιμοποιώντας το Aspose.Tasks Java API](/tasks/java/formulas/work-with-formulas/)
 - [Πώς να δημιουργήσετε κενό αρχείο έργου στο Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Δημιουργία έργου MPP Java – Αλλαγή προόδου εργασίας με Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

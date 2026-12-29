@@ -69,10 +69,6 @@ url: /ja/java/project-data-reading/read-access-database/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # アクセスの読み取り方法: Java Access DB から XML への変換（Aspose.Tasks 使用）
 
 ## はじめに
@@ -179,11 +175,3 @@ A: [Aspose.Tasks purchase page](https://purchase.aspose.com/buy) から購入で
 - [Aspose.Tasks for Java でプロジェクトを PDF として保存し、Project DB を読み取る](/tasks/java/project-data-reading/read-project-database/)
 - [Aspose.Tasks でテーブルフィールドを取得し、テーブルデータを読み取る方法](/tasks/java/project-data-reading/read-table-data/)
 - [Aspose.Tasks for Java で Microsoft Project からプロジェクト情報を読み取る方法](/tasks/java/project-properties/read-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

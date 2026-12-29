@@ -7,10 +7,6 @@ weight: 22
 url: /ja/net/tasks-project-management/gantt-chart-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のガント チャート ビューをマスターする
 
 ## 導入
@@ -115,9 +111,3 @@ A: もちろん、Aspose.Tasks は、ガント チャート ビューの PNG、J
 A: はい、Aspose.Tasks は、複雑なプロジェクト スケジュールを効率的に処理するための高度なスケジューリング アルゴリズムを提供します。
 ### Q: Aspose.Tasks について助けを求めたり、経験を共有したりできるコミュニティ フォーラムはありますか?
  A: はい、次のサイトにアクセスできます。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)他のユーザーと交流し、質問し、質問に対する解決策を見つけることができます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ url: /fr/java/resource-assignments/leveling-delay-properties/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une affectation de ressources avec Aspose.Tasks pour Java
 
 Dans ce guide complet, vous apprendrez **comment créer une affectation de ressources aspotasks** en utilisant la bibliothèque Aspose.Tasks pour Java. Que vous construisiez un moteur de planification personnalisé, automatisiez des mises à jour massives de projets, ou ayez simplement besoin de manipuler des fichiers Microsoft Project sans l'application de bureau, maîtriser ces étapes vous permet de garder vos données de projet précises et entièrement contrôlables.
@@ -172,11 +168,3 @@ R : Demandez une licence temporaire depuis la [page de licence temporaire](htt
 - [Créer des affectations de ressources dans Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Gérer le budget d’affectation Java avec Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Comment arrêter une affectation et reprendre les affectations de ressources dans Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

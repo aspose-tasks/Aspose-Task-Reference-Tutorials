@@ -69,10 +69,6 @@ url: /el/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παρακολούθηση Προϋπολογισμού Έργου με Τύπους Συσσώρευσης Κόστους στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -173,15 +169,8 @@ A: Όχι, η βιβλιοθήκη υποστηρίζει μόνο τους τέ
 **Δοκιμή με:** Aspose.Tasks 24.8 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Aspose.Tasks Ημερολόγιο και Προγραμματισμός](/tasks/net/calendar-scheduling/)
 - [Διαχείριση Τιμών MS Project με Aspose.Tasks για .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [Απρόσκοπτη Διαχείριση Πόρων MS Project με Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

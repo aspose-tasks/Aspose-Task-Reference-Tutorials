@@ -10,9 +10,7 @@ weight: 29
 
 .
 
-Now produce final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final output.
 
 # 如何在 Aspose.Tasks 中拆分任务
 
@@ -141,10 +139,3 @@ Aspose.Tasks for Java 提供免费试用，让您在购买前探索其功能。
 **Last Updated:** 2026-02-26  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /id/net/advanced-concepts/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementasikan Callback Penyimpanan Halaman di Aspose.Tasks
 
 ## Pendahuluan
@@ -76,13 +72,6 @@ Bekerja dengan OLE objects secara efisien dalam aplikasi .NET menggunakan Aspose
 
 ## Koleksi OLE Objects di Aspose.Tasks
 Kelola OLE objects di Aspose.Tasks untuk .NET dengan tutorial komprehensif ini. Dapatkan keahlian dalam menangani file tersemat dalam dokumen proyek, memastikan integrasi OLE objects yang mulus ke dalam proyek Anda. [Read more](./ole-object-collection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Pertanyaan yang Sering Diajukan
 

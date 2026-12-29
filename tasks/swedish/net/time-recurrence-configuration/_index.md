@@ -7,10 +7,6 @@ weight: 33
 url: /sv/net/time-recurrence-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Tidskonfiguration och återkommande mönster
 
 ## Introduktion
@@ -64,9 +60,3 @@ Lär dig hur du enkelt konfigurerar arbetsveckor i Aspose.Tasks för .NET. Förb
 Lär dig hur du anpassar arbetsveckor i Aspose.Tasks för .NET. Steg-för-steg-guide för att skapa personliga projektkalendrar. Ladda ner nu!
 ### [Konfigurera årliga återkommande mönster i Aspose.Tasks](./yearly-recurrence-patterns/)
 Lär dig att konfigurera årliga återkommande mönster i Aspose.Tasks för .NET. Förbättra dina färdigheter i projektledning med denna steg-för-steg-guide.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

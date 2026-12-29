@@ -7,10 +7,6 @@ weight: 18
 url: /id/net/resource-risk-analysis/risk-analysis-results/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analisis Risiko yang Efisien dengan Aspose.Tasks
 
 ## Perkenalan
@@ -95,9 +91,3 @@ J: Ya, Aspose.Tasks mendukung berbagai distribusi probabilitas seperti distribus
 J: Tentu saja, Aspose.Tasks memungkinkan penyesuaian ekstensif pengaturan analisis risiko agar sesuai dengan beragam skenario proyek.
 ### T: Apakah dukungan teknis tersedia untuk pengguna Aspose.Tasks?
  J: Ya, pengguna dapat mengakses dukungan teknis yang komprehensif melalui[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hu/java/project-file-operations/set-attributes-new-tasks/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre projektet aspose.tasks – Új feladat attribútumok beállítása
 
 ## Bevezetés
@@ -123,10 +119,3 @@ Most már megtanulta, hogyan **hozzon létre projektet aspose.tasks**, állítsa
 **Utoljára frissítve:** 2026-03-29  
 **Tesztelve a következővel:** Aspose.Tasks for Java 24.12 (a legújabb a írás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

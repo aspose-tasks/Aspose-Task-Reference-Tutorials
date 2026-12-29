@@ -12,10 +12,6 @@ url: /zh/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除日历异常（使用 Aspose.Tasks）
 
 ## 介绍
@@ -192,10 +188,3 @@ public void DefineCalendarExceptions()
 **最后更新：** 2026-04-13  
 **测试环境：** Aspose.Tasks for .NET（最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

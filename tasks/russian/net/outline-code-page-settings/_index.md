@@ -7,10 +7,6 @@ weight: 25
 url: /ru/net/outline-code-page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Код структуры Aspose.Tasks и настройки страницы
 
 ## Введение
@@ -77,9 +73,3 @@ url: /ru/net/outline-code-page-settings/
 Узнайте, как настроить параметры страницы MS Project с помощью Aspose.Tasks для .NET. Настройте ориентацию, размер и другие параметры с помощью простых шагов.
 ### [Настройте параметры просмотра страницы MS Project в Aspose.Tasks](./page-view-settings/)
 Узнайте, как настроить параметры просмотра страниц в Aspose.Tasks для .NET, чтобы адаптировать формат печати документов Microsoft Project.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

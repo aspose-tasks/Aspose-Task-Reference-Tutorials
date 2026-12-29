@@ -7,10 +7,6 @@ weight: 23
 url: /de/net/tasks-project-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Projektmanagement und Anpassung
 
 ## Einführung
@@ -136,9 +132,3 @@ Erfahren Sie, wie Sie MS Project-Dateien mithilfe von Aspose.Tasks programmgeste
 Erfahren Sie, wie Sie die Group Criterion MS Project-Sammlung mit Aspose.Tasks für .NET verwalten. Schritt-für-Schritt-Anleitung für Entwickler.
 ### [Extrahieren Sie Kopf- und Fußzeileninformationen mit Aspose.Tasks](./header-footer-information/)
 Erfahren Sie, wie Sie mit Aspose.Tasks für .NET Kopf- und Fußzeileninformationen aus MS Project-Dateien extrahieren. Einfache, effiziente und entwicklerfreundliche Lösung.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

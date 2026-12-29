@@ -7,10 +7,6 @@ weight: 21
 url: /zh/net/resource-risk-analysis/risk-item-statistics/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中风险项的统计
 
 ## 介绍
@@ -96,9 +92,3 @@ Console.WriteLine("Maximum: {0}", statistics.Maximum);
 当然！我们的专业支持团队随时可以在[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15)帮助您解决在实施过程中可能遇到的任何疑问或挑战。
 ### 你们为短期项目提供临时许可证吗？
 是的，如果您需要 Aspose.Tasks 进行短期项目，您可以利用我们的便利[临时执照](https://purchase.aspose.com/temporary-license/)无需任何长期承诺即可满足您的许可需求的选项。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

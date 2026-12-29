@@ -10,10 +10,6 @@ url: /pt/java/task-properties/wbs-associated-with-task/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Renumerar WBS no Aspose.Tasks para Java
 
 ## Introdução
@@ -151,10 +147,3 @@ A: Não. O método apenas atualiza a string WBS; os vínculos e restrições das
 **Última Atualização:** 2026-03-03  
 **Testado com:** Aspose.Tasks for Java 24.12 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

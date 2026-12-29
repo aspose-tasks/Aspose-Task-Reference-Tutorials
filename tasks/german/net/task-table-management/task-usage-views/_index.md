@@ -7,10 +7,6 @@ weight: 24
 url: /de/net/task-table-management/task-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beherrschen der Aufgabennutzungsansichten in Aspose.Tasks für .NET
 
 ## Einführung
@@ -81,9 +77,3 @@ Ja, Aspose.Tasks unterstützt gängige Projektdateiformate wie MPP, XML und CSV.
 Selbstverständlich können Sie die Zeitskaleneinstellungen für einzelne Aufgaben innerhalb Ihres Projekts anpassen.
 ### Wie kann ich Unterstützung oder Hilfe für Aspose.Tasks erhalten?
  Besuche den[Aspose.Tasks-Forum](https://forum.aspose.com/c/tasks/15) für gemeinschaftliche Unterstützung und Anleitung.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

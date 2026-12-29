@@ -37,10 +37,6 @@ url: /zh-hant/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 資源指派
 
 ## 介紹
@@ -157,8 +153,6 @@ A: 不需要 – 單一 Aspose.Tasks 授權即可涵蓋所有支援的 Java 版�
 **測試環境：** Aspose.Tasks for Java 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 資源指派教學
 ### [精通 Aspose.Tasks for Java 的 MS Project 操作](./add-extended-attributes/)
 學習如何使用 Aspose.Tasks for Java 高效寫入 MS Project 資訊。針對 Java 開發人員的逐步指南。  
@@ -194,8 +188,3 @@ A: 不需要 – 單一 Aspose.Tasks 授權即可涵蓋所有支援的 Java 版�
 - [如何計算成本差異與管理指派成本（使用 Aspose.Tasks）](/tasks/java/resource-assignments/assignment-cost/)
 - [使用 Aspose.Tasks 管理指派預算（Java）](/tasks/java/resource-assignments/assignment-budget/)
 - [使用 Aspose.Tasks 計算資源百分比（Java）](/tasks/java/resource-management/percentage-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

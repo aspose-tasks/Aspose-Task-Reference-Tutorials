@@ -7,10 +7,6 @@ weight: 13
 url: /vi/java/project-management/extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý các thuộc tính mở rộng trong dự án Aspose.Tasks
 
 ## Giới thiệu
@@ -92,9 +88,3 @@ Trả lời: Hoàn toàn có thể, Aspose.Tasks cho phép bạn xác định c�
  Trả lời: Bạn có thể tìm thấy tài liệu toàn diện trên trang web Aspose.Tasks[tài liệu](https://reference.aspose.com/tasks/java/).
 ### Câu hỏi: Người dùng Aspose.Tasks có được hỗ trợ kỹ thuật không?
  Trả lời: Có, bạn có thể truy cập hỗ trợ kỹ thuật thông qua diễn đàn Aspose.Tasks[trang mạng](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

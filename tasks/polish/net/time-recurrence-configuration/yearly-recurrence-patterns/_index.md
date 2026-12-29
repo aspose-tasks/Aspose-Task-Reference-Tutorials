@@ -7,10 +7,6 @@ weight: 18
 url: /pl/net/time-recurrence-configuration/yearly-recurrence-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanuj roczne wzorce powtarzania w Aspose.Tasks dla .NET
 
 ## Wstęp
@@ -75,9 +71,3 @@ tym samouczku omówiliśmy proces konfigurowania rocznych wzorców powtarzania w
  Odwiedzić[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) za wsparcie i pomoc społeczną.
 ### Czy mogę wypróbować Aspose.Tasks za darmo przed zakupem?
  Tak, możesz skorzystać z bezpłatnego okresu próbnego[Tutaj](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

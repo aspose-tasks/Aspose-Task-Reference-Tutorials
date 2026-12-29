@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/outline-code-page-settings/outline-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa kódů osnovy projektu v Aspose.Tasks pro .NET
 
 ## Úvod
@@ -77,9 +73,3 @@ Odpověď: Ano, pro komerční použití Aspose.Tasks je vyžadována platná li
 Odpověď: Ano, z webu si můžete stáhnout bezplatnou zkušební verzi Aspose.Tasks, abyste mohli vyhodnotit její funkce a schopnosti.
 ### Otázka: Kde mohu získat podporu pro Aspose.Tasks?
  Odpověď: Podporu pro Aspose.Tasks můžete získat návštěvou fóra na adrese[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).## Kompletní zdrojový kód
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

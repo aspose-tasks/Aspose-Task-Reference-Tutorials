@@ -40,10 +40,6 @@ url: /ru/java/resource-assignments/hyperlink-properties/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить свойства гиперссылки для назначений в Aspose.Tasks
 
 ## Введение
@@ -140,14 +136,6 @@ A: Централизация URL внутри файла проекта соз�
 - [Create Resource Assignments in Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [How to Add Notes to Resource Assignments in Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Manage Assignment Budget Java using Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.tasks.Asn;

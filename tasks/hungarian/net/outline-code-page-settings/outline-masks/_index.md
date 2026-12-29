@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/outline-code-page-settings/outline-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A Microsoft Project Outline Maszkok elsajátítása az Aspose.Tasks programban
 
 ## Bevezetés
@@ -82,9 +78,3 @@ V: Valóban, meglátogathatja a[Aspose.Tasks fórum](https://forum.aspose.com/c/
  V: Természetesen! Hozzáférhet az Aspose.Tasks ingyenes próbaverziójához[itt](https://releases.aspose.com/).
 ### K: Hol szerezhetek ideiglenes licencet az Aspose.Tasks számára?
  V: Ha ideiglenes licencre van szüksége értékelési vagy tesztelési célokra, szerezhet egyet[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

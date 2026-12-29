@@ -42,10 +42,6 @@ url: /it/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come leggere la scala delle tariffe e scrivere la scala delle tariffe per le assegnazioni di risorse in Aspose.Tasks
 
 In questo tutorial scoprirai **come leggere le impostazioni della scala delle tariffe** e come regolarle per le assegnazioni di risorse usando Aspose.Tasks per Java. Che tu stia costruendo un pianificatore, uno strumento di reporting, o semplicemente abbia bisogno di automatizzare gli aggiornamenti di progetto, padroneggiare la manipolazione della scala delle tariffe ti dà un controllo dettagliato su risorse materiali e di lavoro.
@@ -193,11 +189,3 @@ R: Sì, puoi trovare supporto e interagire con altri utenti sul forum di Aspose.
 - [Create Resource Assignments in Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [How to Modify Assignments – Read Shared Resources with Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [How to Add Notes to Resource Assignments in Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

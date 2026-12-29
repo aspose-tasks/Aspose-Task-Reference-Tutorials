@@ -7,10 +7,6 @@ weight: 17
 url: /cs/net/saving-options/general-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí MS Project Uložit možnosti pro Aspose.Tasks
 
 ## Úvod
@@ -74,9 +70,3 @@ Odpověď: Ano, Aspose.Tasks podporuje různé verze souborů MS Project, což z
  Odpověď: Pro účely hodnocení jsou k dispozici dočasné licence[tady](https://purchase.aspose.com/temporary-license/).
 ### Otázka: Kde mohu hledat podporu pro dotazy související s Aspose.Tasks?
  Odpověď: Můžete se připojit do fóra komunity Aspose.Tasks[tady](https://forum.aspose.com/c/tasks/15)získat pomoc od odborníků a kolegů vývojářů.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

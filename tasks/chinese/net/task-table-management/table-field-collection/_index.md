@@ -7,10 +7,6 @@ weight: 13
 url: /zh/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Tasks for .NET 中的表字段集合
 
 ## 介绍
@@ -117,9 +113,3 @@ else
 参观[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15)获得支持、提出问题以及与社区合作。
 ### Aspose.Tasks for .NET 是否有免费试用版？
 是的，您可以通过免费试用来探索 Aspose.Tasks for .NET 的功能。下载它[这里](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

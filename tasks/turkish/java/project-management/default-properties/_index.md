@@ -38,10 +38,6 @@ url: /tr/java/project-management/default-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MPP Dosyasını Java’da Yükle – Aspose.Tasks ile Proje Özelliklerini Yönet
 
 ## Giriş
@@ -160,15 +156,8 @@ Bu öğreticide **Java’da MPP dosyası yükleme** projelerini nasıl yapacağ�
 **Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Set Project Start Date in MS Project using Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
 - [How to Set Project Calendar with Aspose.Tasks for Java](/tasks/java/calendars/properties/)
 - [How to Create MPP File – Create & Save Empty Project in MPP Format with Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

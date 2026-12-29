@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/rate-recurring-tasks/rate-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master MS Project Rates with Aspose.Tasks
 
 ## Εισαγωγή
@@ -116,9 +112,3 @@ foreach (var rt in list)
 Α: Ναι, μπορείτε να επωφεληθείτε από μια δωρεάν δοκιμή του Aspose.Tasks για το .NET για να αξιολογήσετε τις δυνατότητες και τη συμβατότητά του με τις απαιτήσεις σας.
 ### Ε: Πώς μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.Tasks για .NET;
  Α: Μπορείτε να αγοράσετε μια άδεια χρήσης για το Aspose.Tasks για .NET από το[δικτυακός τόπος](https://purchase.aspose.com/temporary-license/)το οποίο παρέχει ευέλικτες επιλογές αδειοδότησης που ταιριάζουν στις ανάγκες σας.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

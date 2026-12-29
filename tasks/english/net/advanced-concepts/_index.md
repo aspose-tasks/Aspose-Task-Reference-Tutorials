@@ -8,10 +8,6 @@ url: /net/advanced-concepts/
 date: 2026-03-05
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implement Page Saving Callback in Aspose.Tasks
 
 ## Introduction
@@ -157,10 +153,3 @@ A: The export process aborts and the exception propagates to the calling code, a
 **Last Updated:** 2026-03-05  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

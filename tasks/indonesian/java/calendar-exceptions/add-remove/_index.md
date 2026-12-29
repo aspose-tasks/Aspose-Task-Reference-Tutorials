@@ -56,10 +56,6 @@ url: /id/java/calendar-exceptions/add-remove/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghapus pengecualian dalam kalender proyek menggunakan Aspose.Tasks untuk Java
 
 ## Pendahuluan
@@ -186,10 +182,3 @@ Mengelola pengecualian kalender sangat penting untuk jadwal proyek yang realisti
 - [Buat Kalender Proyek Aspose – Tentukan Hari Kerja untuk Pengecualian Kalender](/tasks/java/calendar-exceptions/define-weekdays/)
 - [Ambil Pengecualian Kalender dengan Aspose.Tasks – tutorial asp tasks java](/tasks/java/calendar-exceptions/retrieve/)
 - [Tambahkan kalender ke proyek dengan Aspose.Tasks untuk Java](/tasks/java/calendars/create/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

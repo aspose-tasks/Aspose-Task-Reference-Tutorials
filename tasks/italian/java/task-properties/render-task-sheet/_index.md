@@ -9,10 +9,6 @@ url: /it/java/task-properties/render-task-sheet/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Progetto come PDF – Genera Foglio Attività in Aspose.Tasks
 
 ## Introduzione
@@ -112,10 +108,3 @@ Seguendo questi passaggi hai imparato come **salvare il progetto come PDF**, in 
 **Ultimo Aggiornamento:** 2026-02-26  
 **Testato Con:** Aspose.Tasks for Java 24.11  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

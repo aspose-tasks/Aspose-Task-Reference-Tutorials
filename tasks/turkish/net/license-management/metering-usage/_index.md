@@ -7,10 +7,6 @@ weight: 17
 url: /tr/net/license-management/metering-usage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET ile MS Project Kullanımını Ölçme
 
 ## giriiş
@@ -83,9 +79,3 @@ C: Evet, ölçüm kullanımı amacıyla Aspose sunucularıyla iletişim kurmak i
 C: Evet, harcanan kredileri ve tüketilen baytları düzenli aralıklarla kontrol ederek kullanımı gerçek zamanlı olarak takip edebilirsiniz.
 ### S: MS Project kullanımını ölçmek deneme sürümünde mevcut mu?
 C: Evet, MS Project kullanımını ölçmek Aspose.Tasks for .NET'in hem deneme hem de lisanslı sürümlerinde mevcuttur.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

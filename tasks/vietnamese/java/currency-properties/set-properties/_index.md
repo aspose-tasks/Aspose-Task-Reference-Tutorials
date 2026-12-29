@@ -80,10 +80,6 @@ url: /vi/java/currency-properties/set-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi ký hiệu tiền tệ trong Aspose.Tasks – Hướng dẫn Java
 
 ## Giới thiệu
@@ -176,13 +172,6 @@ Bây giờ bạn đã biết **cách thay đổi ký hiệu tiền tệ** trong 
 **Kiểm tra với:** Aspose.Tasks for Java 24.11  
 **Tác giả:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.CurrencySymbolPositionType;
 import com.aspose.tasks.Prj;
@@ -218,11 +207,3 @@ System.out.println("Process completed Successfully");
 - [thuộc tính dự án java – Trích xuất ký hiệu tiền tệ từ MPP bằng Aspose.Tasks cho Java](/tasks/java/currency/currency-symbols/)
 - [Đọc thuộc tính tiền tệ Java với dự án Aspose.Tasks](/tasks/java/currency-properties/read-properties/)
 - [Quản lý mã tiền tệ Java với Aspose.Tasks](/tasks/java/currency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

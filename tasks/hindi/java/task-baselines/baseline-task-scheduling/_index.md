@@ -49,10 +49,6 @@ url: /hi/java/task-baselines/baseline-task-scheduling/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ बेसलाइन पढ़ने और कार्यों को शेड्यूल करने का तरीका
 
 इस गाइड में आप **बेसलाइन पढ़ने का तरीका** जानकारी और Aspose.Tasks for Java का उपयोग करके प्रोग्रामेटिक रूप से कार्यों को शेड्यूल करने का तरीका जानेंगे। ट्यूटोरियल के अंत तक, आप मूल प्रोजेक्ट प्लान को कैप्चर कर पाएँगे, इसे वास्तविक प्रगति से तुलना कर पाएँगे, और वैरिएंस रिपोर्ट जेनरेट कर पाएँगे—बिना Microsoft Project इंस्टॉल किए।
@@ -162,13 +158,6 @@ A: बिल्कुल। प्रत्येक बेसलाइन क�
 **परीक्षण किया गया:** Aspose.Tasks for Java 24.12  
 **लेखक:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 System.out.println("Baseline Finish: " + baseline.getFinish());
 ```
@@ -178,11 +167,3 @@ System.out.println("Baseline Finish: " + baseline.getFinish());
 - [Create Task List Java – Aspose.Tasks के साथ MS Project बेसलाइन](/tasks/java/task-baselines/create-task-baseline/)
 - [Aspose.Tasks for Java में बेसलाइन ड्यूरेशन कैसे सेट करें](/tasks/java/task-baselines/task-baseline-duration/)
 - [Create MPP Project Java – Aspose.Tasks के साथ टास्क प्रोग्रेस बदलें](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

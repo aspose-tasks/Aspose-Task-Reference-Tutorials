@@ -7,10 +7,6 @@ weight: 19
 url: /ko/net/saving-options/spreadsheet-2003-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks용 스프레드시트 2003 옵션이 포함된 MS 프로젝트
 
 ## 소개
@@ -71,9 +67,3 @@ A: Aspose.Tasks for .NET은 최소한의 제한으로 뷰 열에 대한 광범�
  답: 물론이죠! Aspose.Tasks 포럼에서 포괄적인 지원과 리소스를 찾을 수 있습니다.[https://forum.aspose.com/c/tasks/15](https://forum.aspose.com/c/tasks/15)에서는 전문가와 커뮤니티 구성원이 귀하가 직면할 수 있는 질문이나 문제를 해결하는 데 도움을 드릴 수 있습니다.
 ### Q: .NET용 Aspose.Tasks의 임시 라이선스를 어떻게 얻을 수 있나요?
  A: Aspose.Tasks for .NET에 대한 임시 라이선스를 다음에서 얻을 수 있습니다.[구매 페이지](https://purchase.aspose.com/temporary-license/), 라이브러리의 전체 기능을 평가할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

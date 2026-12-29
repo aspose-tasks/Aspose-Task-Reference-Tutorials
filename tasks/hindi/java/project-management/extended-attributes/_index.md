@@ -7,10 +7,6 @@ weight: 13
 url: /hi/java/project-management/extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks परियोजनाओं में विस्तारित विशेषताओं को संभालें
 
 ## परिचय
@@ -92,9 +88,3 @@ prj.save(dataDir + "project5.xml", SaveFileFormat.Xml);
  उत्तर: आप Aspose.Tasks वेबसाइट पर व्यापक दस्तावेज़ पा सकते हैं[प्रलेखन](https://reference.aspose.com/tasks/java/).
 ### प्रश्न: क्या Aspose.Tasks उपयोगकर्ताओं के लिए तकनीकी सहायता उपलब्ध है?
  उत्तर: हां, आप Aspose.Tasks फोरम के माध्यम से तकनीकी सहायता प्राप्त कर सकते हैं[वेबसाइट](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

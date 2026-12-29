@@ -7,10 +7,6 @@ weight: 14
 url: /ko/net/task-table-management/table-text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks의 테이블 텍스트 스타일 가이드 사용자 정의
 
 ## 소개
@@ -83,9 +79,3 @@ Aspose.Tasks for .NET에서 테이블 텍스트 스타일을 사용자 정의하
 예, Aspose.Tasks는 다양한 프로젝트 관리 요구 사항을 충족하기 위해 다양한 시각화 기능을 제공합니다.
 ### 특정 작업 유형에 맞게 스타일을 사용자 정의할 수 있나요?
 물론, 그에 따라 필드 및 글꼴 설정을 조정하여 사용자 정의를 다양한 작업 유형으로 확장할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

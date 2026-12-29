@@ -7,12 +7,7 @@ weight: 31
 url: /zh-hant/net/vba-module-reference/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks VBA 模組和引用處理
-
 
 ## 在 Aspose.Tasks 中管理 VBA 模組
 
@@ -46,9 +41,3 @@ url: /zh-hant/net/vba-module-reference/
 探索 Aspose.Tasks for .NET 在輕鬆管理 VBA 專案方面的強大功能。透過本逐步指南增強您的專案管理能力。
 ### [在 Aspose.Tasks 中處理 VBA 引用](./vba-references/)
 透過我們的綜合教學探索在 Aspose.Tasks .NET 中處理 VBA 參考的強大功能。學習無縫閱讀、比較和使用 VBA 參考資料。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

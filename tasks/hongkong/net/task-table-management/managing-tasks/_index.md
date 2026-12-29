@@ -7,10 +7,6 @@ weight: 15
 url: /zh-hant/net/task-table-management/managing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中管理任務
 
 ## 介紹
@@ -150,9 +146,3 @@ Console.WriteLine("Number of tasks: " + project.RootTask.Children.Count);
 答：當然！ Aspose.Tasks 為任務屬性提供了廣泛的自訂選項。查看文件以取得更多詳細資訊。
 ### Q：如何獲得 Aspose.Tasks 的支援？
 答：訪問[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15)以獲得社區支持和討論。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

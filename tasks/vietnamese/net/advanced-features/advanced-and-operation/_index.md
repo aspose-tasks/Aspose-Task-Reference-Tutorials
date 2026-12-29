@@ -9,10 +9,6 @@ url: /vi/net/advanced-features/advanced-and-operation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoạt Động AND Nâng Cao trong Aspose.Tasks
 
 ## Giới thiệu
@@ -153,10 +149,3 @@ Bằng cách thực hiện các bước trên, bạn đã biết **cách kết h
 **Cập nhật lần cuối:** 2026-03-16  
 **Đã kiểm tra với:** Aspose.Tasks cho .NET (phiên bản mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

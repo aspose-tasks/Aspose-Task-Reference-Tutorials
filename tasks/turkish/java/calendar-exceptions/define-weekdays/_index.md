@@ -75,10 +75,6 @@ url: /tr/java/calendar-exceptions/define-weekdays/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Dışı Günleri Planla – Aspose Proje Takvimi Oluştur
 
 ### Giriş
@@ -208,11 +204,3 @@ Bu adımları izleyerek **çalışma dışı günleri planlamak** için bir proj
 - [Aspose.Tasks for Java ile projeye takvim ekleme](/tasks/java/calendars/create/)
 - [Aspose for Java ile Takvim İstisnası Oluşturma](/tasks/java/calendar-exceptions/add-remove/)
 - [MS Project'te Takvim Ayarlama ve Hafta Günlerini Tanımlama Aspose.Tasks ile](/tasks/java/calendars/define-weekdays/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

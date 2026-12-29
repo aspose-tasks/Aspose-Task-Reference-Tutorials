@@ -9,10 +9,6 @@ url: /nl/net/advanced-concepts/tree-algorithm/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resource toevoegen aan project met boomalgoritme in Aspose.Tasks
 
 ## Introductie
@@ -161,10 +157,3 @@ A: Voeg elke resource toe met `project.ResourceAssignments.Add(task, resource)`;
 **Laatst bijgewerkt:** 2026-03-19  
 **Getest met:** Aspose.Tasks 24.11 voor .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

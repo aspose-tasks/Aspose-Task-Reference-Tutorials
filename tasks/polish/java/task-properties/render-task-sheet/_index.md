@@ -11,10 +11,6 @@ url: /pl/java/task-properties/render-task-sheet/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz projekt jako PDF – Renderowanie arkusza zadań w Aspose.Tasks
 
 ## Wprowadzenie
@@ -114,10 +110,3 @@ Postępując zgodnie z tymi krokami, nauczyłeś się, jak **zapisz projekt jako
 **Ostatnia aktualizacja:** 2026-02-26  
 **Testowano z:** Aspose.Tasks for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

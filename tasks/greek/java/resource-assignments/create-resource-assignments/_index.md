@@ -60,10 +60,6 @@ url: /el/java/resource-assignments/create-resource-assignments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Πόρου στο Έργο – Δημιουργία Αναθέσεων Πόρων στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -155,15 +151,8 @@ Resource rsc = project.getResources().add("Rsc");
 ResourceAssignment assn = project.getResourceAssignments().add(task, rsc);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Δημιουργήσετε Πόρους – Διαχείριση Πόρων με Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [Πώς να Προσθέσετε Σημειώσεις σε Αναθέσεις Πόρων στο Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Πώς να Προσθέσετε Πόρο στο Έργο και να Διαχειριστείτε Ιδιότητες Καθυστέρησης Εξισορρόπησης στο Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

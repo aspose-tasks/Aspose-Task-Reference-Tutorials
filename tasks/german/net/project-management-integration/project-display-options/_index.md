@@ -7,10 +7,6 @@ weight: 17
 url: /de/net/project-management-integration/project-display-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurieren der MS Project-Anzeigeoptionen in Aspose.Tasks
 
 ## Einführung
@@ -91,9 +87,3 @@ A: Nein, einige Optionen sind möglicherweise spezifisch für bestimmte Versione
 A: Ja, Sie können die Anzeigeoptionen mithilfe der Aspose.Tasks-API auf ihre Standardwerte zurücksetzen.
 ### F: Gibt es Einschränkungen beim programmgesteuerten Anpassen der Anzeigeoptionen?
 A: Obwohl Aspose.Tasks umfangreiche Anpassungsmöglichkeiten bietet, sind bestimmte Anzeigeoptionen aufgrund von Einschränkungen im MS Project-Dateiformat möglicherweise nicht programmgesteuert verfügbar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

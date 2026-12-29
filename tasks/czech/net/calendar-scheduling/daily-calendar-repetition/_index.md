@@ -7,10 +7,6 @@ weight: 25
 url: /cs/net/calendar-scheduling/daily-calendar-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Denní opakování kalendáře v Aspose.Tasks
 
 ## Úvod
@@ -123,9 +119,3 @@ A4: Jistě, Aspose.Tasks nabízí možnosti vizualizace, které vám pomohou efe
 ### Q5: Je k dispozici zkušební verze pro Aspose.Tasks?
 
  A5: Ano, můžete využít bezplatnou zkušební verzi Aspose.Tasks od[tady](https://releases.aspose.com/) k prozkoumání jeho funkcí před nákupem.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

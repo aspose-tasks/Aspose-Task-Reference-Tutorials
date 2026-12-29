@@ -7,10 +7,6 @@ weight: 21
 url: /zh/net/project-management-integration/project-online-exceptions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 管理 Aspose.Tasks 中的 MS Project Online 异常
 
 ## 介绍
@@ -80,9 +76,3 @@ manager.CreateNewProject(project);
 答：您可以从 Aspose.Tasks 社区论坛获得支持[这里](https://forum.aspose.com/c/tasks/15).
 ### 问：如何购买 Aspose.Tasks 的许可证？
 答：您可以从以下位置购买 Aspose.Tasks 的许可证：[购买页面](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

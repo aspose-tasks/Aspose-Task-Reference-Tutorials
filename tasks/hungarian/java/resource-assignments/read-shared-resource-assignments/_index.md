@@ -35,10 +35,6 @@ url: /hu/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Megosztott erőforrás-hozzárendelések olvasása az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -134,15 +130,8 @@ Most már tudja, **hogyan olvassuk a hozzárendeléseket** a megosztott erőforr
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan módosítsuk a hozzárendeléseket – Megosztott erőforrások olvasása az Aspose-szal](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Erőforrás-hozzárendelések létrehozása az Aspose.Tasks-ben](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Hogyan adjunk megjegyzéseket az erőforrás-hozzárendelésekhez az Aspose.Tasks-ben](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

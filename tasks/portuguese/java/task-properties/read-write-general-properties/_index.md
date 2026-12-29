@@ -17,9 +17,7 @@ All other shortcodes remain.
 
 Now produce final content with same shortcodes and placeholders.
 
-Let's assemble.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's assemble.
 
 # Criar Tarefa Aspose Java – Dominando Propriedades de Tarefas
 
@@ -154,10 +152,3 @@ Neste tutorial, exploramos as etapas fundamentais para **criar projetos task Asp
 **Última atualização:** 2026-02-26  
 **Testado com:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

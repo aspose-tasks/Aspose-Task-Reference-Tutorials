@@ -74,10 +74,6 @@ url: /hi/java/project-data-reading/read-project-database/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोजेक्ट को PDF के रूप में सहेजें और Aspose.Tasks for Java के साथ Microsoft Project डेटाबेस पढ़ें
 
 ## परिचय
@@ -207,11 +203,3 @@ project.save(dataDir + "project1.pdf", SaveFileFormat.Pdf);
 - [How to Save Project as PDF with Aspose.Tasks – Export Guide](/tasks/java/project-file-operations/save-as-pdf/)
 - [Save Project as PDF – Render Task Sheet with Aspose.Tasks for Java](/tasks/java/task-properties/render-task-sheet/)
 - [Export Project to PDF and Reduce Gap Between Tasks List and Footer in Aspose.Tasks](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

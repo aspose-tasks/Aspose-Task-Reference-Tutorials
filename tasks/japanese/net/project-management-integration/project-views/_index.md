@@ -7,10 +7,6 @@ weight: 24
 url: /ja/net/project-management-integration/project-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での MS Project ビューのカスタマイズ
 
 ## 導入
@@ -66,9 +62,3 @@ Aspose.Tasks for .NET を .NET アプリケーションに組み込み、その 
 はい。Aspose.Tasks for .NET は、包括的なドキュメントとサポートを提供します。[フォーラム](https://forum.aspose.com/c/tasks/15)そして[ドキュメントポータル](https://reference.aspose.com/tasks/net/).
 ### 5. 購入する前に Aspose.Tasks for .NET を試すことはできますか?
 はい、ご利用いただけます[無料トライアル](https://releases.aspose.com/)Aspose.Tasks for .NET を利用して、購入を決定する前にその機能を評価してください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

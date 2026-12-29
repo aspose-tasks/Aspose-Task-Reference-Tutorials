@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/rate-recurring-tasks/handling-rates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s cenami MS Project pomocí Aspose.Tasks pro .NET
 
 ## Úvod
@@ -83,9 +79,3 @@ A: Rozhodně! Aspose.Tasks vám umožňuje upravovat stávající sazby, přidá
 Odpověď: Ano, můžete implementovat vlastní výpočty sazeb pomocí Aspose.Tasks, abyste splnili specifické požadavky projektu.
 ### Otázka: Je pro uživatele Aspose.Tasks k dispozici komunitní fórum nebo podpora?
  Odpověď: Ano, můžete navštívit[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15)vyhledat pomoc a komunikovat s ostatními uživateli.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

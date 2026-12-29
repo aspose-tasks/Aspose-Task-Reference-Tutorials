@@ -7,10 +7,6 @@ weight: 18
 url: /ja/net/saving-options/save-template-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用して MS プロジェクト ファイルをテンプレートとして保存する
 
 ## 導入
@@ -82,9 +78,3 @@ A: はい、テンプレート ファイルをロードし、必要に応じて�
 A: Aspose.Tasks for .NET は主に、Windows プラットフォーム上で実行される .NET Framework アプリケーション用に設計されています。
 ### Q: Aspose.Tasks for .NET のテクニカル サポートは利用できますか?
  A: はい、Aspose.Tasks コミュニティから技術的なサポートとガイダンスを求めることができます。[フォーラム](https://forum.aspose.com/c/tasks/15)または、サポート チームに直接お問い合わせください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

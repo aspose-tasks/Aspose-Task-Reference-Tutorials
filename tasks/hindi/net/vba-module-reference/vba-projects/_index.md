@@ -7,10 +7,6 @@ weight: 14
 url: /hi/net/vba-module-reference/vba-projects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ VBA प्रोजेक्ट्स में महारत हासिल करना आसान हो गया
 
 ## परिचय
@@ -85,9 +81,3 @@ Aspose.Tasks में VBA प्रोजेक्ट्स में महा
  उत्तर: आप अस्थायी लाइसेंस प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
 ### प्रश्न: मैं Aspose.Tasks कहां से खरीद सकता हूं?
  ए: Aspose.Tasks खरीदें[यहाँ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

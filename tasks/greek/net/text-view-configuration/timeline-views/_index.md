@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/text-view-configuration/timeline-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Project Timelines Views στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -82,9 +78,3 @@ project.Save("Your Document Directory/SetTimeScaleCount_out.pdf", SaveFileFormat
  Ναι, μπορείτε να εξερευνήσετε μια δωρεάν δοκιμή[εδώ](https://releases.aspose.com/).
 ### Πώς μπορώ να αποκτήσω μια προσωρινή άδεια για το Aspose.Tasks;
  Λάβετε προσωρινή άδεια[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

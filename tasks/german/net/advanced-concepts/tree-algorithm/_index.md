@@ -10,10 +10,6 @@ url: /de/net/advanced-concepts/tree-algorithm/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ressource zum Projekt hinzufügen mit dem Baum-Algorithmus in Aspose.Tasks
 
 ## Einführung
@@ -160,10 +156,3 @@ A: Fügen Sie jede Ressource mit `project.ResourceAssignments.Add(task, resource
 **Zuletzt aktualisiert:** 2026-03-19  
 **Getestet mit:** Aspose.Tasks 24.11 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

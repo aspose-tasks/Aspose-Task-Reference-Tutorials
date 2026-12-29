@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خادم حفظ خيارات مشروع MS لـ Aspose.Tasks
 
 ## مقدمة
@@ -77,9 +73,3 @@ manager.CreateNewProject(project, options);
 ج: نعم، يمكنك تخصيص خيارات الحفظ مثل اسم المشروع، والمهلة، والفاصل الزمني للاستقصاء لتناسب متطلباتك.
 ### س: أين يمكنني العثور على الدعم لـ Aspose.Tasks؟
  ج: يمكنك العثور على الدعم والمساعدة على[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

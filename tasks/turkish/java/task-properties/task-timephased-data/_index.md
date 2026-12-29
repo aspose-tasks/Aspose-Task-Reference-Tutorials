@@ -9,10 +9,6 @@ url: /tr/java/task-properties/task-timephased-data/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'i Görev Zaman Aşamalı Verileri İçin Nasıl Kullanılır
 
 ## Giriş
@@ -155,10 +151,3 @@ C: Aspose.Tasks for Java'ı [buradan](https://purchase.aspose.com/buy) satın al
 **Son Güncelleme:** 2026-02-28  
 **Test Edilen Versiyon:** Aspose.Tasks for Java 24.12 (yazım sırasında en son)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

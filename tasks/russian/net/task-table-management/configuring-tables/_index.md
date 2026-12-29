@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/task-table-management/configuring-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конфигурация главной таблицы в Aspose.Tasks для .NET
 
 ## Введение
@@ -74,9 +70,3 @@ project.Save(DataDir + "WorkWithTable_out.mpp", SaveFileFormat.Mpp);
  О: Да, вы можете изучить бесплатную пробную версию.[здесь](https://releases.aspose.com/).
 ### Вопрос: Где я могу приобрести Aspose.Tasks?
  О: Вы можете купить полную лицензию.[здесь](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

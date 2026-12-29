@@ -71,10 +71,6 @@ url: /cs/java/resource-assignments/resource-assignment-notes/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat poznámky k přiřazením zdrojů v Aspose.Tasks
 
 ## Úvod
@@ -193,11 +189,3 @@ Po provedení těchto kroků nyní víte **jak přidat poznámky k přiřazením
 - [Přidat zdroj do projektu pomocí Aspose.Tasks pro Java](/tasks/java/resource-management/create-resources/)
 - [Jak přidat zdroj do projektu a spravovat vlastnosti zpoždění vyrovnání v Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
 - [Jak zastavit přiřazení a obnovit přiřazení zdrojů v Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

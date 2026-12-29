@@ -7,10 +7,6 @@ weight: 17
 url: /fr/net/project-management-integration/project-display-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuration des options d'affichage de MS Project dans Aspose.Tasks
 
 ## Introduction
@@ -91,9 +87,3 @@ R : Non, certaines options peuvent être spécifiques à certaines versions de 
 R : Oui, vous pouvez réinitialiser les options d'affichage à leurs valeurs par défaut à l'aide de l'API Aspose.Tasks.
 ### Q : Existe-t-il des limites à la personnalisation des options d'affichage par programmation ?
 R : Bien qu'Aspose.Tasks offre des capacités de personnalisation étendues, certaines options d'affichage peuvent ne pas être accessibles par programme en raison des limitations du format de fichier MS Project.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

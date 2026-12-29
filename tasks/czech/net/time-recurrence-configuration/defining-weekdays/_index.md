@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/time-recurrence-configuration/defining-weekdays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí pracovních dnů v Aspose.Tasks pro .NET
 
 ## Úvod
@@ -122,9 +118,3 @@ Použijte vhodné metody poskytované knihovnou Aspose.Tasks k odstranění prac
 Ano, jakékoli změny pracovních dnů se při uložení projeví v souboru projektu.
 ### Mohu používat Aspose.Tasks s jinými programovacími jazyky?
 Aspose.Tasks podporuje různé programovací jazyky, ale příklady zde jsou specificky pro .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

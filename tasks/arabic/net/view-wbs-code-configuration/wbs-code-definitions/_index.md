@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/view-wbs-code-configuration/wbs-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعريف تعريفات كود WBS في Aspose.Tasks
 
 ## مقدمة
@@ -85,9 +81,3 @@ project.Save(DataDir + @"AddWBSCodes_out.xml", SaveFileFormat.Xml);
  منتدى Aspose.Tasks (رابط إلى[يدعم](https://forum.aspose.com/c/tasks/15)) يعد موردًا قيمًا لطلب المساعدة واستكشاف الأخطاء وإصلاحها في الاستعلامات.
 ### هل هناك نسخة تجريبية متاحة قبل شراء Aspose.Tasks؟
  نعم، يمكنك استكشاف ميزات وإمكانيات Aspose.Tasks عن طريق الوصول إلى[تجربة مجانية](https://releases.aspose.com/) إصدار.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /pl/net/task-table-management/managing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie zadaniami w Aspose.Tasks
 
 ## Wstęp
@@ -150,9 +146,3 @@ O: Tak, Aspose.Tasks obsługuje różne platformy .NET, zapewniając kompatybiln
 Odp.: Absolutnie! Aspose.Tasks zapewnia rozbudowane opcje dostosowywania właściwości zadań. Sprawdź dokumentację, aby uzyskać więcej szczegółów.
 ### P: Jak uzyskać wsparcie dla Aspose.Tasks?
  O: Odwiedź[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) za wsparcie społeczności i dyskusje.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

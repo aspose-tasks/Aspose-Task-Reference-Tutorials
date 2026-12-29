@@ -41,10 +41,6 @@ url: /pt/java/project-file-operations/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atualizar Cronograma do MS Project – Operações de Arquivo de Projeto
 
 ## Introdução
@@ -194,14 +190,8 @@ A: Chame `project.reschedule()` após atualizar as atribuições; o mecanismo re
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Como Exportar MPP para Excel com Aspose.Tasks para Java](/tasks/java/project-file-operations/save-data-to-excel/)
 - [Como Exportar PDF no Aspose.Tasks – Salvar como PDF](/tasks/java/project-file-operations/save-as-pdf/)
 - [Definir Data de Início do Projeto no MS Project usando Aspose.Tasks para Java](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

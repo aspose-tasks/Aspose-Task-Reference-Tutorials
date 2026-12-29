@@ -7,10 +7,6 @@ weight: 29
 url: /th/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกข้อมูลส่วนหัวและส่วนท้ายด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -76,9 +72,3 @@ Console.WriteLine("Footer right image size: {0} ", info.Footer.RightImageSize);
  คุณสามารถค้นหาเอกสารประกอบสำหรับ Aspose.Tasks[ที่นี่](https://reference.aspose.com/tasks/net/).
 ### ฉันจะรับการสนับสนุนสำหรับ Aspose.Tasks ได้อย่างไร
  คุณสามารถรับการสนับสนุนสำหรับ Aspose.Tasks ได้โดยไปที่[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

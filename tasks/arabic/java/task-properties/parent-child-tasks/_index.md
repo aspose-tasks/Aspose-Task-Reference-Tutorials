@@ -17,10 +17,6 @@ Make sure not to translate URLs.
 
 Now produce final content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين تاريخ بدء المشروع وإدارة المهام الأصلية والفرعية في Aspose.Tasks
 
 ## المقدمة
@@ -166,10 +162,3 @@ proj.save(dataDir + "ProjectJava.mpp", SaveFileFormat.Mpp);
 **آخر تحديث:** 2026-02-23  
 **تم الاختبار مع:** Aspose.Tasks for Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

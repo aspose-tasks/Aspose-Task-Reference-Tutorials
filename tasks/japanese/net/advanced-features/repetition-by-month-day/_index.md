@@ -7,10 +7,6 @@ weight: 25
 url: /ja/net/advanced-features/repetition-by-month-day/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での月日ごとの繰り返し
 
 ## 導入
@@ -111,9 +107,3 @@ A3: もちろん、Aspose.Tasks は、タスクの追跡、リソースの割り
 ### Q5: 問題が発生したり質問がある場合は、どこにサポートを求めればよいですか?
 
  A5: をご覧いただけます。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)コミュニティまたは Aspose チームからのサポートを求めます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

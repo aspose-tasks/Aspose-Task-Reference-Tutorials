@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/time-recurrence-configuration/working-times/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка рабочего времени в Aspose.Tasks
 
 ## Введение
@@ -90,9 +86,3 @@ foreach (var day in weekDays)
 Aspose.Tasks поддерживает несколько форматов файлов, обеспечивая плавные операции импорта/экспорта данных проекта.
 ### Как часто выходят обновления Aspose.Tasks?
 Обновления выпускаются регулярно для обеспечения совместимости с новейшими технологиями и учета отзывов пользователей.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

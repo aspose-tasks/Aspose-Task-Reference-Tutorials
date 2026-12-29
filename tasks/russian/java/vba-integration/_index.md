@@ -10,10 +10,6 @@ url: /ru/java/vba-integration/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание VBA макросов Java – интеграция VBA
 
 ## Введение
@@ -84,12 +80,6 @@ weight: 35
 ## Руководства по интеграции VBA
 ### [Работа с интеграцией VBA в Aspose.Tasks](./work-with-vba/)
 Улучшите управление проектами с Aspose.Tasks for Java — раскрывайте интеграцию VBA для оптимизированных рабочих процессов. Исследуйте сейчас для эффективного отслеживания задач!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

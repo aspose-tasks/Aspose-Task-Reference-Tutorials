@@ -75,10 +75,6 @@ url: /nl/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een aangepaste eigenschap toe te voegen in Aspose.Tasks voor .NET
 
 ## Introductie
@@ -235,10 +231,3 @@ A: U kunt het Aspose.Tasks‑forum bezoeken [Aspose.Tasks forum](https://forum.a
 - [Hoe ingebouwde projecteigenschappen lezen met Aspose.Tasks voor .NET](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [Beheer MS Project‑attribuutencollectie in Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [Aspose.Tasks aangepaste veldtypen – Kalender en planning](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

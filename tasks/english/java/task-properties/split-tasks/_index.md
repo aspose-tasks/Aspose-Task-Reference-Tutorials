@@ -8,10 +8,6 @@ url: /java/task-properties/split-tasks/
 date: 2026-02-26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Split Tasks in Aspose.Tasks
 
 ## Introduction
@@ -139,10 +135,3 @@ You can obtain a temporary license from [this link](https://purchase.aspose.com/
 **Last Updated:** 2026-02-26  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

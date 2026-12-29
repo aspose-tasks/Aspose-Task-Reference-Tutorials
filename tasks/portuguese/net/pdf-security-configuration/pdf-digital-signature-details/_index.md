@@ -7,10 +7,6 @@ weight: 10
 url: /pt/net/pdf-security-configuration/pdf-digital-signature-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configure a assinatura digital do MS Project PDF com Aspose.Tasks
 
 ## Introdução
@@ -90,9 +86,3 @@ R: Sim, você pode personalizar a aparência da assinatura digital, incluindo te
 R: Não, uma vez aplicada uma assinatura digital a um PDF, ela não poderá ser removida ou atualizada. No entanto, você pode adicionar assinaturas adicionais, se necessário.
 ### P: Há alguma limitação quanto ao tamanho ou complexidade do arquivo do Microsoft Project?
 R: Aspose.Tasks pode lidar com arquivos do Microsoft Project de vários tamanhos e complexidades sem limitações. No entanto, o desempenho pode variar dependendo do hardware e dos recursos disponíveis.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

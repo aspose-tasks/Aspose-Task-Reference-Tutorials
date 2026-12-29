@@ -47,10 +47,6 @@ url: /fr/java/project-configuration/create-empty-project-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un fichier MS Project vide avec Aspose.Tasks
 
 ## Introduction
@@ -156,11 +152,3 @@ System.out.println("Project file generated Successfully");
 - [Comment créer un fichier MPP – Créer et enregistrer un projet vide au format MPP avec Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Comment utiliser Aspose.Tasks : créer et enregistrer un projet vide dans un flux](/tasks/java/project-configuration/create-save-stream/)
 - [Définir la date de début du projet dans MS Project à l’aide d’Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

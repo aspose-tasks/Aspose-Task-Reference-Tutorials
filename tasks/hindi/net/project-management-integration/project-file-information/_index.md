@@ -7,10 +7,6 @@ weight: 19
 url: /hi/net/project-management-integration/project-file-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में MS प्रोजेक्ट फ़ाइल जानकारी पुनर्प्राप्त करें
 
 ## परिचय
@@ -64,9 +60,3 @@ Console.WriteLine("ProjectFileFormat: " + info.ProjectFileFormat);
  हां, आप Aspose.Tasks के निःशुल्क परीक्षण तक पहुंच सकते हैं[यहाँ](https://releases.aspose.com/).
 ### मुझे Aspose.Tasks के लिए सहायता कहाँ से मिल सकती है?
  आप Aspose.Tasks के लिए समर्थन प्राप्त कर सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15).## संपूर्ण स्रोत कोड
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

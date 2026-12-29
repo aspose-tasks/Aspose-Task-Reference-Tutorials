@@ -52,10 +52,6 @@ url: /cs/java/project-management/determine-version/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat verzi projektu – Aspose Tasks Java tutoriál
 
 V tomto **Aspose Tasks Java tutorial** se naučíte **jak získat verzi projektu** Microsoft Project souboru a také **jak získat datum posledního uložení** pomocí knihovny Aspose.Tasks pro Javu. Znalost verze souboru a časového razítka uložení vám pomůže vyhnout se problémům s kompatibilitou, vynutit migrační politiky a udržet přesné auditní záznamy. Provedeme vás každým krokem – od nastavení prostředí až po vytištění verze a data – abyste mohli tuto kontrolu vložit do jakékoli Java aplikace s jistotou.
@@ -170,15 +166,8 @@ You’ve now mastered **how to get project version** and **retrieve last saved d
 **Testováno s:** Aspose.Tasks for Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Nastavit datum zahájení projektu v MS Project pomocí Aspose.Tasks pro Java](/tasks/java/project-properties/write-project-info/)
 - [Číst databázi Microsoft Project pomocí Aspose.Tasks pro Java](/tasks/java/project-data-reading/read-project-database/)
 - [Uložit projekt jako šablonu, CSV a text pomocí Aspose.Tasks pro Java](/tasks/java/project-file-operations/save-csv-text-template/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

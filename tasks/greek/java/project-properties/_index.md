@@ -61,10 +61,6 @@ url: /el/java/project-properties/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ιδιότητες Έργου
 
 ## Εισαγωγή
@@ -157,11 +153,3 @@ A: Ανοίξτε το αρχείο με τον κατάλληλο κωδικό 
 - [Πώς να διαβάσετε πληροφορίες έργου από το Microsoft Project με το Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [Φόρτωση αρχείου MPP Java - Διαχείριση Ιδιοτήτων Έργου με το Aspose.Tasks](/tasks/java/project-management/default-properties/)
 - [Ορισμός Ημερομηνίας Έναρξης Έργου στο MS Project χρησιμοποιώντας το Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

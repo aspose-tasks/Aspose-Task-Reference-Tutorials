@@ -7,10 +7,6 @@ weight: 20
 url: /hi/net/saving-options/svg-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के लिए सरल एसवीजी जनरेशन
 
 ## परिचय
@@ -72,9 +68,3 @@ project.Save(DataDir + "UseSvgOptions_out.svg", options);
 
 ### प्रश्न: क्या Aspose.Tasks उपयोगकर्ताओं के लिए तकनीकी सहायता उपलब्ध है?
 उत्तर: हां, उपयोगकर्ता किसी भी प्रश्न या समस्या में सहायता के लिए Aspose.Tasks फोरम के माध्यम से या सीधे सहायता टीम से संपर्क करके तकनीकी सहायता प्राप्त कर सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

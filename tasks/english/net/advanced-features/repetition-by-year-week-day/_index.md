@@ -12,10 +12,6 @@ keywords:
   - save project as mpp
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Repetition by Year Week Day in Aspose.Tasks
 
 ## Introduction
@@ -148,10 +144,3 @@ By mastering **how to use Aspose.Tasks** for the **Repetition by Year Week Day**
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

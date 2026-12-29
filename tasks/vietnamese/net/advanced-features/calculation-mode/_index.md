@@ -10,10 +10,6 @@ url: /vi/net/advanced-features/calculation-mode/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Chế Độ Tính Toán trong Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -174,10 +170,3 @@ A5: Có, bạn có thể truy cập [Aspose.Tasks forum](https://forum.aspose.co
 **Cập nhật lần cuối:** 2026-03-24  
 **Kiểm thử với:** Aspose.Tasks 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 29
 url: /it/net/calendar-scheduling/database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazioni del database in Aspose.Tasks
 
 ## introduzione
@@ -106,9 +102,3 @@ R1: Sì, è possibile importare progetti da vari provider di database modificand
 ### Q5: ho bisogno di una licenza temporanea per utilizzare Aspose.Tasks per .NET?
 
  R5: Se desideri valutare la piena funzionalità della libreria, puoi ottenere una licenza temporanea da[Qui](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /ko/net/text-view-configuration/usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 사용량 보기 구성
 
 ## 소개
@@ -78,9 +74,3 @@ project.Save(DataDir + "task_usage2_out.pdf", SaveFileFormat.Pdf);
  예, 무료 평가판을 살펴보세요[여기](https://releases.aspose.com/).
 ### Q: 지원이 필요하거나 질문이 있나요?
  지원 포럼 방문[여기](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

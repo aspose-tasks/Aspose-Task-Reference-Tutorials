@@ -7,10 +7,6 @@ weight: 11
 url: /pt/net/rate-recurring-tasks/rate-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Domine as taxas do MS Project com Aspose.Tasks
 
 ## Introdução
@@ -116,9 +112,3 @@ R: Com certeza, Aspose.Tasks for .NET suporta trabalhar com arquivos MS Project 
 R: Sim, você pode aproveitar uma avaliação gratuita do Aspose.Tasks for .NET para avaliar seus recursos e compatibilidade com seus requisitos.
 ### P: Como posso adquirir uma licença do Aspose.Tasks for .NET?
  R: Você pode adquirir uma licença para Aspose.Tasks for .NET no site[local na rede Internet](https://purchase.aspose.com/temporary-license/)que oferece opções de licenciamento flexíveis para atender às suas necessidades.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

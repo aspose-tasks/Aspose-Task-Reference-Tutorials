@@ -10,10 +10,6 @@ url: /ru/net/advanced-features/layout-builder-out-of-memory/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка недостатка памяти с помощью Aspose.Tasks Layout Builder
 
 ## Введение
@@ -152,10 +148,3 @@ A: Да, `ImageSaveOptions` поддерживает JPEG, BMP и TIFF в доп
 **Последнее обновление:** 2026-03-24  
 **Тестировано с:** Aspose.Tasks 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

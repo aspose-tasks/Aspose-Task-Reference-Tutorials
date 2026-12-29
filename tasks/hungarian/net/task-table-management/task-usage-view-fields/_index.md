@@ -7,10 +7,6 @@ weight: 25
 url: /hu/net/task-table-management/task-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feladathasználati nézetmezők bemutatása az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -70,9 +66,3 @@ Az Aspose.Tasks elsősorban a .NET-alkalmazásokra összpontosít. Azonban expor
  Igen, beszerezhet ideiglenes engedélyeket[itt](https://purchase.aspose.com/temporary-license/) rövid távú használatra.
 ### Milyen fájlformátumok támogatottak a projektdokumentumokhoz?
 Az Aspose.Tasks for .NET különféle formátumokat támogat, beleértve az MPP-t, az XML-t és a CSV-t.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

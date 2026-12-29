@@ -9,10 +9,6 @@ url: /ar/java/task-properties/task-notes/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مهمة مشروع Java – ملاحظات المهمة باستخدام Aspose.Tasks
 
 ## المقدمة
@@ -103,10 +99,3 @@ System.out.println("Notes RTF: " + task.get(Tsk.NOTES_RTF));
 **آخر تحديث:** 2026-03-03  
 **تم الاختبار مع:** Aspose.Tasks for Java 24.11 (latest)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

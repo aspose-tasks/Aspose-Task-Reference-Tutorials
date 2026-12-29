@@ -40,10 +40,6 @@ url: /th/java/resource-assignments/timephased-data-generation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปลี่ยนคอนทัวร์ใน Aspose.Tasks สำหรับข้อมูล Timephased
 
 ## บทนำ
@@ -223,15 +219,8 @@ A: มี, คุณสามารถเข้าไปที่ [Aspose.Tasks 
 **ทดสอบกับ:** Aspose.Tasks for Java (รุ่นล่าสุด)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [สร้างการมอบหมายทรัพยากรใน Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [อ่านข้อมูล Timephased สำหรับทรัพยากรใน Aspose.Tasks](/tasks/java/resource-management/read-timephased-data/)
 - [วิธีหยุดการมอบหมายและทำการมอบหมายทรัพยากรต่อใน Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

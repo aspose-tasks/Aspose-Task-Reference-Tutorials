@@ -9,10 +9,6 @@ url: /ko/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로젝트 기준선 설정 – Aspose.Tasks에서 할당 기준선 관리
 
 ## Introduction
@@ -135,13 +131,6 @@ A: 예, 개발자는 Aspose.Tasks 웹사이트에서 포괄적인 문서, 튜토
 
 **Q: Aspose.Tasks for .NET의 체험판 버전이 있나요?**  
 A: 예, 개발자는 [here](https://releases.aspose.com/)에서 Aspose.Tasks for .NET 무료 체험판을 받아 기능과 성능을 평가한 후 구매 결정을 내릴 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

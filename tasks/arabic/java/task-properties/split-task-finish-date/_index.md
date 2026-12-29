@@ -9,10 +9,6 @@ url: /ar/java/task-properties/split-task-finish-date/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم تاريخ الانتهاء للمهمة في Aspose.Tasks
 
 ## المقدمة
@@ -115,10 +111,3 @@ A5: نعم، يمكنك شرائه [هنا](https://purchase.aspose.com/buy).
 **آخر تحديث:** 2026-02-26  
 **تم الاختبار مع:** Aspose.Tasks for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

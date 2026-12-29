@@ -57,10 +57,6 @@ url: /zh-hant/net/calendar-scheduling/copy-options/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 複製專案資料與複製選項
 
 ## 介紹
@@ -209,15 +205,8 @@ copyToOptions.CopyViewData = false;
 project.CopyTo(mppProject, copyToOptions);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [精通 Aspose.Tasks 專案資料](/tasks/net/project-management-integration/project-data/)
 - [精通 Aspose.Tasks 的 MS Project 儲存選項](/tasks/net/saving-options/general-save-options/)
 - [Aspose.Tasks 行事曆與排程](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

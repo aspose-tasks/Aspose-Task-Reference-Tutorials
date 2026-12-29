@@ -8,10 +8,6 @@ url: /zh/java/task-properties/update-task-data/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中将任务数据更新为 MPP 格式
 
 ## 介绍
@@ -148,13 +144,6 @@ A: 请访问支持论坛[此处](https://forum.aspose.com/c/tasks/15)。
 
 ### Q: 是否提供用于测试的临时许可证？
 A: 是的，您可以在[此处](https://purchase.aspose.com/temporary-license/)获取临时许可证。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

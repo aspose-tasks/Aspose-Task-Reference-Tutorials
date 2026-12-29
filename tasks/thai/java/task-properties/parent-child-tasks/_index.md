@@ -9,10 +9,6 @@ url: /th/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าวันเริ่มต้นของโครงการและจัดการงานพาเรนต์และชิลด์ใน Aspose.Tasks
 
 ## Introduction
@@ -159,10 +155,3 @@ A: ทุกเวอร์ชันล่าสุด (2022‑2026) รอง�
 **Last Updated:** 2026-02-23  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

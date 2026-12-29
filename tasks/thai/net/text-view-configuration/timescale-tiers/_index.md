@@ -7,10 +7,6 @@ weight: 16
 url: /th/net/text-view-configuration/timescale-tiers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดค่าระดับไทม์สเกลแผนภูมิแกนต์ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -92,9 +88,3 @@ project.Save(DataDir+ "CustomizeTimescaleTierLabels_out.pdf", pdfSaveOptions);
 แน่นอน คุณสามารถสำรวจรูปแบบและสไตล์ที่หลากหลายสำหรับการแสดงมาตราส่วนเวลาเพื่อให้เหมาะกับบริบทของโปรเจ็กต์ของคุณมากที่สุด
 ### มีฟอรัมชุมชนสำหรับการสนับสนุน Aspose.Tasks หรือไม่
  ใช่แล้ว แวะมาที่.[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15) สำหรับการสนับสนุนและการอภิปรายของชุมชน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

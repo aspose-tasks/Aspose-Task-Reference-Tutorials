@@ -9,10 +9,6 @@ url: /ar/net/advanced-features/assignment-baseline-collection/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خطوط أساس إدارة المشاريع باستخدام Aspose.Tasks
 
 ## المقدمة
@@ -152,10 +148,3 @@ foreach (var assignment in project.ResourceAssignments)
 **آخر تحديث:** 2026-03-19  
 **تم الاختبار مع:** Aspose.Tasks for .NET (latest)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

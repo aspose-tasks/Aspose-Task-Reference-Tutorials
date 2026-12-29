@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/view-wbs-code-configuration/configuring-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks로 Microsoft 프로젝트 뷰 마스터하기
 
 ## 소개
@@ -84,9 +80,3 @@ Aspose.Tasks는 주로 Microsoft Project용으로 설계되어 원활한 통합�
  물론 Aspose.Tasks 문서를 자세히 살펴보세요.[여기](https://reference.aspose.com/tasks/net/) 고급 사용자 정의 옵션.
 ### .NET용 Aspose.Tasks는 어디서 구매할 수 있나요?
  도서관을 구매하시면 됩니다[여기](https://purchase.aspose.com/buy) 원활한 프로젝트 관리 경험을 위해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

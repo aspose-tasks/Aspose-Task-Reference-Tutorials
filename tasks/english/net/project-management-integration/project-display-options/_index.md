@@ -7,10 +7,6 @@ weight: 17
 url: /net/project-management-integration/project-display-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuring MS Project Display Options in Aspose.Tasks
 
 ## Introduction
@@ -91,10 +87,3 @@ A: No, some options may be specific to certain versions of MS Project. Refer to 
 A: Yes, you can reset the display options to their default values using Aspose.Tasks API.
 ### Q: Are there any limitations to customizing display options programmatically?
 A: While Aspose.Tasks provides extensive customization capabilities, certain display options may not be accessible programmatically due to limitations in the MS Project file format.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

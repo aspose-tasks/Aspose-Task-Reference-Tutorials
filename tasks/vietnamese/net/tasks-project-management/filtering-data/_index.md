@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/tasks-project-management/filtering-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lọc dữ liệu hiệu quả với Aspose.Tasks
 
 ## Giới thiệu
@@ -84,9 +80,3 @@ Trả lời: Hoàn toàn có thể, bạn có thể kết hợp nhiều bộ l�
  A: Có, bạn có thể tham khảo toàn diện[tài liệu](https://reference.aspose.com/tasks/net/) được cung cấp bởi Aspose.Tasks để được hướng dẫn chi tiết.
 ### Câu hỏi: Người dùng Aspose.Tasks có được hỗ trợ kỹ thuật không?
  Đáp: Có, bạn có thể tiếp cận hỗ trợ kỹ thuật thông qua[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) cho bất kỳ truy vấn hoặc vấn đề nào bạn gặp phải.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

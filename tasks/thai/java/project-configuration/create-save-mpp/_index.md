@@ -71,10 +71,6 @@ url: /th/java/project-configuration/create-save-mpp/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก mpp, สร้างโครงการเปล่าด้วย Aspose.Tasks
 
 ## บทนำ
@@ -218,11 +214,3 @@ A: Aspose มีลิขสิทธิ์สำหรับนักพัฒ�
 - [วิธีใช้ Aspose.Tasks: สร้างและบันทึกโครงการเปล่าเป็นสตรีม](/tasks/java/project-configuration/create-save-stream/)
 - [วิธีบันทึกโครงการเป็น PDF ด้วย Aspose.Tasks – คู่มือการส่งออก](/tasks/java/project-file-operations/save-as-pdf/)
 - [ตั้งค่าวันเริ่มต้นของโครงการใน MS Project ด้วย Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

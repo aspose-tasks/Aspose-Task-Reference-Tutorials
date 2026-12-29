@@ -47,10 +47,6 @@ url: /ja/java/task-baselines/baseline-task-scheduling/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用したベースラインの読み取りとタスクのスケジュール方法
 
 このガイドでは、**ベースラインの読み取り方法**情報と Aspose.Tasks for Java を使用してタスクをプログラムでスケジュールする方法を紹介します。チュートリアルの最後までに、元のプロジェクト計画を取得し、実際の進捗と比較し、差異レポートを生成できるようになります—Microsoft Project をインストールする必要はありません。
@@ -158,13 +154,6 @@ A: もちろん可能です。`task.getBaselines().get(index)` で各ベース�
 **テスト環境:** Aspose.Tasks for Java 24.12  
 **作者:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 System.out.println("Baseline Finish: " + baseline.getFinish());
 ```
@@ -174,11 +163,3 @@ System.out.println("Baseline Finish: " + baseline.getFinish());
 - [Java タスクリスト作成 – Aspose.Tasks を使用した MS Project ベースライン](/tasks/java/task-baselines/create-task-baseline/)
 - [Aspose.Tasks for Java でベースライン期間を設定する方法](/tasks/java/task-baselines/task-baseline-duration/)
 - [Java で MPP プロジェクト作成 – Aspose.Tasks でタスクの進捗を変更](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

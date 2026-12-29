@@ -7,10 +7,6 @@ weight: 13
 url: /sv/net/view-wbs-code-configuration/wbs-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definiera WBS-koddefinitioner i Aspose.Tasks
 
 ## Introduktion
@@ -85,9 +81,3 @@ Aspose.Tasks erbjuder skalbarhet och du kan definiera ett stort antal WBS-koder 
  Aspose.Tasks-forumet (länk till[Stöd](https://forum.aspose.com/c/tasks/15)) är en värdefull resurs för att söka hjälp och felsökningsfrågor.
 ### Finns det en testversion innan du köper Aspose.Tasks?
  Ja, du kan utforska funktionerna och funktionerna i Aspose.Tasks genom att gå till[gratis provperiod](https://releases.aspose.com/) version.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /sv/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektresurs Tillgänglighet: Samling av Tillgänglighetsperioder i Aspose.Tasks
 
 Att hantera **projektresurs tillgänglighet** är en kärnkomponent i framgångsrik projektplanering. I den här handledningen kommer du att lära dig **hur man hanterar tillgänglighet** för resurser med Aspose.Tasks för .NET API, steg för steg, från att ladda ett projekt till att kopiera perioder mellan resurser.
@@ -170,10 +166,3 @@ I den här guiden har vi gått igenom allt du behöver veta för att hantera **p
 **Senast uppdaterad:** 2026-03-21  
 **Testad med:** Aspose.Tasks for .NET (senaste versionen)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

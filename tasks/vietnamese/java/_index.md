@@ -69,10 +69,6 @@ url: /vi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ gantt java với Aspose.Tasks cho Java – hướng dẫn
 
 Trong hướng dẫn toàn diện này, bạn sẽ học cách **tạo biểu đồ gantt java** và cách quản lý lịch dự án bằng Aspose.Tasks cho Java. Cho dù bạn đang xây dựng một giải pháp quản lý dự án hoàn toàn mới hay mở rộng một ứng dụng hiện có, API cho phép bạn định nghĩa ngày làm việc, ngày nghỉ, ngoại lệ và các cài đặt biểu đồ Gantt trực quan một cách lập trình. Bạn sẽ hoàn thành tutorial với một biểu đồ Gantt hoạt động đầy đủ có thể được hiển thị hoặc xuất ra trong vài giây.
@@ -241,10 +237,3 @@ A: Tài liệu chính thức được lưu trữ trên trang web của Aspose tr
 - [Cách sử dụng Aspose.Tasks để lấy thông tin lịch MS Project](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Thay thế lịch trong Aspose.Tasks – Thêm lịch MS Project](/tasks/java/project-file-operations/replace-calendar/)
 - [Tạo hoạt động mới và đặt thư mục dữ liệu bằng Aspose.Tasks cho Java](/tasks/java/project-configuration/configure-gantt-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

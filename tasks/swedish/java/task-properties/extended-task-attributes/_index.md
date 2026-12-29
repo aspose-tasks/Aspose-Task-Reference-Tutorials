@@ -9,10 +9,6 @@ url: /sv/java/task-properties/extended-task-attributes/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs utökade uppgiftsattribut med Aspose.Tasks för Java
 
 ## Introduktion
@@ -124,10 +120,3 @@ Du kan köpa fullversionen [här](https://purchase.aspose.com/buy).
 **Senast uppdaterad:** 2026-01-28  
 **Testat med:** Aspose.Tasks Java API (senaste stabila versionen)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

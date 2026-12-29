@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/text-view-configuration/timescale-tiers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين طبقات النطاق الزمني لمخطط جانت في Aspose.Tasks
 
 ## مقدمة
@@ -92,9 +88,3 @@ project.Save(DataDir+ "CustomizeTimescaleTierLabels_out.pdf", pdfSaveOptions);
 بالتأكيد، يمكنك استكشاف التنسيقات والأنماط المختلفة لتمثيل الجدول الزمني بما يتناسب بشكل أفضل مع سياق مشروعك.
 ### هل يوجد منتدى مجتمعي لدعم Aspose.Tasks؟
  نعم قم بزيارة[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15) لدعم المجتمع والمناقشات.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ url: /el/java/resource-assignments/timephased-data-generation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αλλάξετε το περίγραμμα στο Aspose.Tasks για δεδομένα χρονικής φάσης
 
 ## Εισαγωγή
@@ -224,15 +220,8 @@ for (TimephasedData td : task.getTimephasedData(project.get(Prj.START_DATE), pro
 **Δοκιμάστηκε με:** Aspose.Tasks for Java (latest release)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Δημιουργία Αναθέσεων Πόρων στο Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Ανάγνωση Δεδομένων Χρονικής Φάσης για Πόρους στο Aspose.Tasks](/tasks/java/resource-management/read-timephased-data/)
 - [Πώς να Σταματήσετε την Ανάθεση και να Επαναλάβετε τις Αναθέσεις Πόρων στο Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

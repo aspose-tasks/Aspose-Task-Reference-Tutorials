@@ -7,10 +7,6 @@ weight: 27
 url: /ko/net/calendar-scheduling/date-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks의 날짜 형식
 
 ## 소개
@@ -106,9 +102,3 @@ A4: 예, Aspose.Tasks for .NET은 개발자가 해당 기능을 효과적으로 
 ### Q5: 구매하기 전에 .NET용 Aspose.Tasks를 사용해 볼 수 있나요?
 
 A5: 물론 구매 결정을 내리기 전에 Aspose.Tasks for .NET의 무료 평가판을 사용하여 기능을 살펴보고 프로젝트 요구 사항에 대한 적합성을 평가할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

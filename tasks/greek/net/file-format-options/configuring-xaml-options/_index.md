@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/file-format-options/configuring-xaml-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμορφώστε τις επιλογές XAML του MS Project με το Aspose.Tasks για .NET
 
 ## Εισαγωγή
@@ -74,9 +70,3 @@ project.Save(DataDir + "RenderXAMLWithOptions_out.xaml", options);
 ### Ε: Πού μπορώ να αγοράσω το Aspose.Tasks για .NET;
 
  Α: Μπορείτε να αγοράσετε το Aspose.Tasks για .NET από[αυτός ο σύνδεσμος](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

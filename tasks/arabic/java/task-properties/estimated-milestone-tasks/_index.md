@@ -69,10 +69,6 @@ url: /ar/java/task-properties/estimated-milestone-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد المهام الحرجة في Java باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -182,11 +178,3 @@ for (Task tsk : collector.getTasks()) {
 - [مسار حرج في MS Project – درس Aspose.Tasks Java](/tasks/java/project-management/critical-path/)
 - [إدارة المشاريع Java: نسبة إكمال المهمة باستخدام Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
 - [كيفية التعامل مع تباينات المشروع باستخدام Aspose.Tasks for Java](/tasks/java/resource-assignments/deal-with-variances/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

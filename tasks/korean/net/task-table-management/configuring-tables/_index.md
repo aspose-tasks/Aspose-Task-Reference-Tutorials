@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/task-table-management/configuring-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Tasks의 마스터 테이블 구성
 
 ## 소개
@@ -74,9 +70,3 @@ project.Save(DataDir + "WorkWithTable_out.mpp", SaveFileFormat.Mpp);
  A: 예, 무료 평가판을 사용해 볼 수 있습니다.[여기](https://releases.aspose.com/).
 ### Q: Aspose.Tasks는 어디서 구매할 수 있나요?
  A: 정식 라이센스를 구입할 수 있습니다.[여기](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

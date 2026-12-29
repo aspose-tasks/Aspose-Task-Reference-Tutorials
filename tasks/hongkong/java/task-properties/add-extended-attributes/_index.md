@@ -49,10 +49,6 @@ url: /zh-hant/java/task-properties/add-extended-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks Java 建立工作項目延伸屬性
 
 ## 介紹
@@ -193,11 +189,3 @@ project.save(dataDir + "PlainTextExtendedAttribute_out.mpp", SaveFileFormat.Mpp)
 - [Java 專案管理中的自訂欄位與延伸屬性](/tasks/java/project-management/extended-attributes/)
 - [使用 Aspose.Tasks for Java 讀取延伸工作項目屬性](/tasks/java/task-properties/extended-task-attributes/)
 - [如何建立 Project aspose.tasks – 設定新工作項目屬性](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

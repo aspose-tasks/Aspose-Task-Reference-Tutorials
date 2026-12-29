@@ -48,10 +48,6 @@ url: /tr/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile C#'ta Kısıtlama Türünü Ayarlama
 
 Bir proje takviminde **set constraint type C#**'ı ayarlamanız gerektiğinde, Aspose.Tasks for .NET, görev tarihlerini kontrol etmeniz için temiz ve programatik bir yol sunar. Bu öğreticide, bir projeyi yükleme, bir kısıtlama uygulama ve sonucu kaydetme adımlarını adım adım göstereceğiz; böylece hem basit hem de karmaşık takvimleri güvenle yönetebilirsiniz.
@@ -152,8 +148,6 @@ project.Save("PathToSavePDF", options);
 **Test Edilen Versiyon:** Aspose.Tasks 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -166,8 +160,3 @@ using Aspose.Tasks.Visualization;
 - [Aspose.Tasks Takvim ve Zamanlama](/tasks/net/calendar-scheduling/)
 - [Aspose.Tasks'te Görev Başlangıç Tarihi Türlerini Yapılandırma](/tasks/net/task-table-management/task-start-date-types/)
 - [Aspose.Tasks'te MS Project Dosya Bilgilerini Al](/tasks/net/project-management-integration/project-file-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

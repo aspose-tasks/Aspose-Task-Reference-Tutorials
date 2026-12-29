@@ -7,10 +7,6 @@ weight: 20
 url: /ja/net/outline-code-page-settings/page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用して MS プロジェクト ページ設定を構成する
 
 ## 導入
@@ -83,9 +79,3 @@ A: Aspose.Tasks は、標準サイズやカスタム サイズを含む幅広い
 A: 確かに、この機能をアプリケーションのワークフローに統合して、ページ設定の構成を自動化することができます。
 ### Q: Aspose.Tasks は .mpp 以外のさまざまなファイル形式をサポートしていますか?
 A: はい、Aspose.Tasks は、XML、MPT、HTML などのさまざまなファイル形式をサポートしています。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

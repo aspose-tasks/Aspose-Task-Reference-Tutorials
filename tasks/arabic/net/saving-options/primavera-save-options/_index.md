@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/saving-options/primavera-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احفظ خيارات MS Project Primavera باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -65,9 +61,3 @@ project.Save(DataDir + "WorkWithPrimaveraSaveOptions_out.xer", options);
  ج: نعم، يمكنك تنزيل نسخة تجريبية مجانية من Aspose.Tasks من[هنا](https://releases.aspose.com/) للتعرف على مميزاته وإمكانياته.
 ### س: أين يمكنني الحصول على الدعم إذا واجهت مشكلات أو كانت لدي أسئلة أثناء استخدام Aspose.Tasks؟
  ج: يمكنك طلب المساعدة من مجتمع Aspose.Tasks وفريق الدعم على الموقع[المنتدى](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /sv/java/resource-management/set-resource-properties/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till resurs ms project och ange taxa i Aspose.Tasks
 
 ## Introduktion
@@ -169,11 +165,3 @@ A: Köp en full licens från [köpsidan](https://purchase.aspose.com/buy).
 - [Hur man skapar resurser – Resurshantering med Aspose.Tasks för Java](/tasks/java/resource-management/)
 - [Lägg till resurs i projekt med Aspose.Tasks för Java](/tasks/java/resource-management/create-resources/)
 - [Hur man lägger till resurs i projekt och hanterar nivåfördröjningsegenskaper i Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 23
 url: /ru/net/tasks-project-management/gridlines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка линий сетки в MS Project для Aspose.Tasks
 
 ## Введение
@@ -119,9 +115,3 @@ project.Save(DataDir + "PrintProjectPagesToSeparateFiles_out.png", options);
 ### Вопрос 5: Доступна ли пробная версия Aspose.Tasks для .NET?
 
  О: Да, вы можете скачать бесплатную пробную версию[Aspose.Tasks для .NET от](https://forum.aspose.com/c/tasks/15). чтобы изучить его возможности перед покупкой.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

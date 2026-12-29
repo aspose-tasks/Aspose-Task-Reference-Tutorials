@@ -7,10 +7,6 @@ weight: 33
 url: /nl/net/time-recurrence-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Tijdconfiguratie en herhalingspatronen
 
 ## Invoering
@@ -64,9 +60,3 @@ Leer hoe u moeiteloos werkweken kunt configureren in Aspose.Tasks voor .NET. Ver
 Leer hoe u werkweken kunt aanpassen in Aspose.Tasks voor .NET. Stapsgewijze handleiding voor het maken van gepersonaliseerde projectkalenders. Download nu!
 ### [Jaarlijkse herhalingspatronen configureren in Aspose.Tasks](./yearly-recurrence-patterns/)
 Leer hoe u jaarlijkse herhalingspatronen configureert in Aspose.Tasks voor .NET. Verbeter uw projectmanagementvaardigheden met deze stapsgewijze handleiding.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

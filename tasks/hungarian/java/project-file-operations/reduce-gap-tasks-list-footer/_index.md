@@ -44,10 +44,6 @@ url: /hu/java/project-file-operations/reduce-gap-tasks-list-footer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt exportálása PDF-be és a feladatlista és lábléc közötti rés szűkítése az Aspose.Tasks-ben
 
 ## Bevezetés  
@@ -193,9 +189,3 @@ A: Az Aspose.Tasks adatfolyamot használ, és képes több száz oldalas MPP fá
 - [Projekt mentése képként – 24bppRgb formátum az Aspose.Tasks segítségével](/tasks/java/project-file-operations/render-data-format-24bppRgb/)
 - [Projekt mentése sablonként, CSV‑ként és szövegként az Aspose.Tasks for Java segítségével](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Hogyan hozzunk létre MPP fájlt – Üres projekt létrehozása és mentése MPP formátumban az Aspose.Tasks segítségével](/tasks/java/project-configuration/create-save-mpp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /hi/net/resource-risk-analysis/risk-analysis-results/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ कुशल जोखिम विश्लेषण
 
 ## परिचय
@@ -95,9 +91,3 @@ using (var stream = new FileStream(OutDir + "AnalysisResult_out1.pdf", FileMode.
 उत्तर: निश्चित रूप से, Aspose.Tasks विभिन्न परियोजना परिदृश्यों के अनुरूप जोखिम विश्लेषण सेटिंग्स के व्यापक अनुकूलन की अनुमति देता है।
 ### प्रश्न: क्या Aspose.Tasks उपयोगकर्ताओं के लिए तकनीकी सहायता उपलब्ध है?
  उत्तर: हां, उपयोगकर्ता इसके माध्यम से व्यापक तकनीकी सहायता प्राप्त कर सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

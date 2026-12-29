@@ -7,10 +7,6 @@ weight: 29
 url: /cs/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahujte informace o záhlaví a zápatí pomocí Aspose.Tasks
 
 ## Úvod
@@ -76,9 +72,3 @@ Ano, Aspose.Tasks podporuje různé formáty souborů projektu, včetně MPP, XM
  Můžete najít dokumentaci k Aspose.Tasks[tady](https://reference.aspose.com/tasks/net/).
 ### Jak mohu získat podporu pro Aspose.Tasks?
  Podporu pro Aspose.Tasks můžete získat na adrese[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

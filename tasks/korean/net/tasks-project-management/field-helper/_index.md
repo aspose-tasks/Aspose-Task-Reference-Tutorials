@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/tasks-project-management/field-helper/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks의 현장 도우미 MS 프로젝트 통합
 
 ## 소개
@@ -80,9 +76,3 @@ A: 예, Aspose.Tasks for .NET은 다양한 버전의 Microsoft Project와 작동
 ### Q5: .NET용 Aspose.Tasks 라이선스는 어디서 구매할 수 있나요?
 
  A: Aspose 웹사이트에서 .NET용 Aspose.Tasks 라이선스를 구매할 수 있습니다.[여기](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

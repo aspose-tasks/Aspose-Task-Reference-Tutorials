@@ -7,10 +7,6 @@ weight: 10
 url: /it/net/pdf-security-configuration/pdf-digital-signature-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configura la firma digitale PDF di MS Project con Aspose.Tasks
 
 ## introduzione
@@ -90,9 +86,3 @@ R: Sì, puoi personalizzare l'aspetto della firma digitale, inclusi testo, carat
 R: No, una volta applicata una firma digitale a un PDF, non può essere rimossa o aggiornata. Tuttavia, se necessario, puoi aggiungere ulteriori firme.
 ### D: Esistono limitazioni sulla dimensione o sulla complessità del file Microsoft Project?
 R: Aspose.Tasks può gestire file Microsoft Project di varie dimensioni e complessità senza limitazioni. Tuttavia, le prestazioni possono variare a seconda dell'hardware e delle risorse disponibili.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

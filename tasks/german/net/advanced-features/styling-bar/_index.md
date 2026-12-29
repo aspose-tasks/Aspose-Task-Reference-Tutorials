@@ -13,10 +13,6 @@ url: /de/net/advanced-features/styling-bar/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Balkenformatierung in Aspose.Tasks ändert
 
 ## Einführung
@@ -175,10 +171,3 @@ A: Nein, die Stile werden während des Speicher‑Vorgangs angewendet; eine Neub
 **Zuletzt aktualisiert:** 2026-04-06  
 **Getestet mit:** Aspose.Tasks 24.11 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

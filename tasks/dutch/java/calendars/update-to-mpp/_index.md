@@ -81,10 +81,6 @@ url: /nl/java/calendars/update-to-mpp/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feestdagen toevoegen aan agenda en opslaan als MPP met Aspose.Tasks
 
 ## Introductie
@@ -231,15 +227,8 @@ A: Tijdelijke licenties kunnen worden aangevraagd via de Aspose‑website [Aspos
 **Getest met:** Aspose.Tasks for Java 24.12  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Agenda toevoegen aan project met Aspose.Tasks voor Java](/tasks/java/calendars/create/)
 - [Hoe weekdagen definiëren in MS Project‑agenda's – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Aangepaste agenda‑uitzonderingen maken met Aspose.Tasks voor Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /it/net/time-recurrence-configuration/defining-weekdays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare i giorni feriali in Aspose.Tasks per .NET
 
 ## introduzione
@@ -122,9 +118,3 @@ Utilizzare i metodi appropriati forniti dalla libreria Aspose.Tasks per rimuover
 Sì, qualsiasi modifica ai giorni feriali si riflette nel file di progetto una volta salvata.
 ### Posso utilizzare Aspose.Tasks con altri linguaggi di programmazione?
 Aspose.Tasks supporta vari linguaggi di programmazione, ma gli esempi qui sono specifici per .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

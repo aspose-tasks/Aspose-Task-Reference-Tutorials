@@ -7,10 +7,6 @@ weight: 17
 url: /th/net/saving-options/general-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้ตัวเลือกการบันทึกโครงการ MS สำหรับ Aspose.Tasks
 
 ## การแนะนำ
@@ -74,9 +70,3 @@ project.Save("Your Document Directory/UsingSpreadsheet2003SaveOptions_out.xml", 
  ตอบ: ใบอนุญาตชั่วคราวมีไว้เพื่อวัตถุประสงค์ในการประเมิน[ที่นี่](https://purchase.aspose.com/temporary-license/).
 ### ถาม: ฉันจะขอรับการสนับสนุนสำหรับคำถามที่เกี่ยวข้องกับ Aspose.Tasks ได้ที่ไหน
  ตอบ: คุณสามารถเข้าร่วมฟอรัมชุมชน Aspose.Tasks ได้[ที่นี่](https://forum.aspose.com/c/tasks/15)เพื่อรับความช่วยเหลือจากผู้เชี่ยวชาญและเพื่อนนักพัฒนา
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

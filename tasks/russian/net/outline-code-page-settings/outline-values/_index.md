@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/outline-code-page-settings/outline-values/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение значений структуры проекта MS с помощью Aspose.Tasks
 
 ## Введение
@@ -82,9 +78,3 @@ outline2.Values.Add(value2);
 О: Да, вы можете приобрести временную лицензию для Aspose.Tasks на сайте[здесь](https://purchase.aspose.com/temporary-license/).
 ### Вопрос: Где я могу найти подробную документацию по Aspose.Tasks?
  О: Вы можете обратиться к доступной подробной документации.[здесь](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

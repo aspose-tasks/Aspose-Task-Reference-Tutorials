@@ -7,10 +7,6 @@ weight: 22
 url: /th/net/tasks-project-management/gantt-chart-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้มุมมองแผนภูมิ Gantt ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -115,9 +111,3 @@ project.Save(DataDir + "WorkWithGanttChartViews_out.pdf", SaveFileFormat.Pdf);
 ตอบ: ใช่ Aspose.Tasks มีอัลกอริธึมการจัดกำหนดการขั้นสูงเพื่อจัดการกำหนดการของโครงการที่ซับซ้อนได้อย่างมีประสิทธิภาพ
 ### ถาม: มีฟอรัมชุมชนที่ฉันสามารถขอความช่วยเหลือหรือแบ่งปันประสบการณ์กับ Aspose.Tasks ได้หรือไม่
  ตอบ: ได้ คุณสามารถเยี่ยมชมได้[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15) เพื่อมีส่วนร่วมกับผู้ใช้รายอื่น ถามคำถาม และค้นหาวิธีแก้ปัญหาสำหรับคำถามของคุณ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

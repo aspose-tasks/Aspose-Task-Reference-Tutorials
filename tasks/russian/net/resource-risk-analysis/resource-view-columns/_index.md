@@ -7,10 +7,6 @@ weight: 17
 url: /ru/net/resource-risk-analysis/resource-view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройте столбцы представления ресурсов MS Project в Aspose.Tasks
 
 ## Введение
@@ -100,9 +96,3 @@ project.Save("Output_PDF_File_Path.pdf", options);
 Да, вы можете обновлять и повторно создавать пользовательское представление при каждом изменении базовых данных проекта.
 ### Поддерживает ли Aspose.Tasks кроссплатформенную разработку?
 Aspose.Tasks для .NET в первую очередь ориентирован на платформы .NET, но существуют также версии для Java и других платформ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

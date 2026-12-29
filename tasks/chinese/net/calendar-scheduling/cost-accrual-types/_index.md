@@ -67,10 +67,6 @@ url: /zh/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 中的成本累计类型跟踪项目预算
 
 ## 介绍
@@ -171,15 +167,8 @@ resource.Set(Rsc.AccrueAt, CostAccrualType.End);
 **测试环境：** Aspose.Tasks 24.8 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [Aspose.Tasks 日历与调度](/tasks/net/calendar-scheduling/)
 - [使用 Aspose.Tasks for .NET 处理 MS Project 费率](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [轻松管理 MS Project 资源](/tasks/net/resource-risk-analysis/managing-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -12,10 +12,6 @@ keywords:
 - automate recurring tasks
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set Recurrence in Aspose.Tasks (Month, Week, Day)
 
 ## Introduction
@@ -151,10 +147,3 @@ A5: You can refer to the detailed [documentation](https://reference.aspose.com/t
 **Last Updated:** 2026-04-01  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

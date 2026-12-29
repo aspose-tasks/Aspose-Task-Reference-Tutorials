@@ -7,10 +7,6 @@ weight: 14
 url: /de/net/task-table-management/table-text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leitfaden zum Anpassen von Tabellentextstilen in Aspose.Tasks
 
 ## Einführung
@@ -83,9 +79,3 @@ Das Anpassen von Tabellentextstilen in Aspose.Tasks für .NET bietet eine flexib
 Ja, Aspose.Tasks bietet verschiedene Visualisierungsfunktionen, um unterschiedliche Projektmanagementanforderungen zu erfüllen.
 ### Kann ich Stile für bestimmte Aufgabentypen anpassen?
 Sie können die Anpassung auf jeden Fall auf verschiedene Aufgabentypen erweitern, indem Sie die Feld- und Schriftarteinstellungen entsprechend anpassen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

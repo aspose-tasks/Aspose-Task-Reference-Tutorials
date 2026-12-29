@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/file-format-options/configuring-xaml-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định cấu hình tùy chọn MS Project XAML với Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -74,9 +70,3 @@ Trả lời: Có, Aspose.Tasks for .NET hỗ trợ tích hợp với nhiều cô
 ### Câu hỏi: Tôi có thể mua Aspose.Tasks cho .NET ở đâu?
 
  Trả lời: Bạn có thể mua Aspose.Tasks cho .NET từ[liên kết này](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

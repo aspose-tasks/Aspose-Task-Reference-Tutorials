@@ -68,10 +68,6 @@ url: /pl/java/task-links/predecessor-successor-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie zależnościami zadań projektu za pomocą Aspose.Tasks dla Javy
 
 ## Wprowadzenie
@@ -171,11 +167,3 @@ A: Tak, pobierz darmową wersję próbną ze [strony darmowej wersji próbnej As
 - [Utwórz zależności zadań zarządzania projektem w Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Ustaw datę rozpoczęcia projektu i zarządzaj zadaniami nadrzędnymi i podrzędnymi w Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Odczytaj i ustaw priorytety zadań za pomocą Aspose.Tasks dla Javy](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

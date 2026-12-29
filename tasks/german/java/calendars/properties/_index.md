@@ -56,10 +56,6 @@ url: /de/java/calendars/properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den MS Project‑Kalender in Java mit Aspose.Tasks bearbeitet
 
 ## Einleitung
@@ -192,10 +188,3 @@ Aspose.Tasks unterstützt **30+ Eingabe‑ und Ausgabeformate** und kann **Proje
 - [Projektkalender in Java erstellen – Aspose.Tasks für Java‑Leitfaden](/tasks/java/)
 - [Projektdateien in Java laden und Projekteigenschaften verwalten](/tasks/java/project-management/default-properties/)
 - [Projektstartdatum in MS Project mit Aspose.Tasks für Java festlegen](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

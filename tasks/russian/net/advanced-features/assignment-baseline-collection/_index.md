@@ -9,10 +9,6 @@ url: /ru/net/advanced-features/assignment-baseline-collection/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Базовые линии управления проектами с использованием Aspose.Tasks
 
 ## Введение
@@ -152,10 +148,3 @@ A5: Да, Aspose.Tasks предлагает бесплатную пробную 
 **Последнее обновление:** 2026-03-19  
 **Тестировано с:** Aspose.Tasks для .NET (latest)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

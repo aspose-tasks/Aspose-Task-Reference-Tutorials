@@ -7,10 +7,6 @@ weight: 25
 url: /sv/net/task-table-management/task-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avslöjar Task Usage View Fields i Aspose.Tasks
 
 ## Introduktion
@@ -70,9 +66,3 @@ Aspose.Tasks fokuserar främst på .NET-applikationer. Du kan dock exportera dat
  Ja, du kan skaffa tillfälliga licenser[här](https://purchase.aspose.com/temporary-license/) för kortvarig användning.
 ### Vilka filformat stöds för projektdokument?
 Aspose.Tasks för .NET stöder olika format, inklusive MPP, XML och CSV.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

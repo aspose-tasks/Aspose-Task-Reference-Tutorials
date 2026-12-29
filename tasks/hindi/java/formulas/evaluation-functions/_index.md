@@ -52,10 +52,6 @@ url: /hi/java/formulas/evaluation-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks सूत्रों में विस्तारित विशेषता कैसे जोड़ें
 
 ## परिचय
@@ -165,10 +161,3 @@ A: हाँ, आप परीक्षण उद्देश्यों के
 - [जावा प्रोजेक्ट मैनेजमेंट में कस्टम कॉलम और विस्तारित विशेषताएँ](/tasks/java/project-management/extended-attributes/)
 - [Aspose.Tasks for Java के साथ विस्तारित टास्क एट्रिब्यूट पढ़ें](/tasks/java/task-properties/extended-task-attributes/)
 - [Aspose.Tasks for Java का उपयोग कैसे करें – रिसोर्स असाइनमेंट्स में विस्तारित एट्रिब्यूट जोड़ें](/tasks/java/resource-assignments/add-extended-attributes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

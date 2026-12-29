@@ -7,10 +7,6 @@ weight: 20
 url: /el/net/project-management-integration/project-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή πληροφοριών έργου MS στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -79,9 +75,3 @@ foreach (var info in list)
  Α: Ναι, μπορείτε να λάβετε τεχνική υποστήριξη για το Aspose.Tasks για .NET μέσω του[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15), όπου μπορείτε να κάνετε ερωτήσεις και να ζητήσετε βοήθεια από ειδικούς.
 ### Ε5: Μπορώ να δοκιμάσω το Aspose.Tasks για .NET πριν το αγοράσω;
  Α: Σίγουρα! Μπορείτε να επωφεληθείτε από μια δωρεάν δοκιμή του Aspose.Tasks για .NET από το[σελίδα εκδόσεων](https://releases.aspose.com/), επιτρέποντάς σας να εξερευνήσετε τις δυνατότητές του πριν πάρετε μια απόφαση αγοράς.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

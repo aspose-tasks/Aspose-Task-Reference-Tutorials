@@ -61,10 +61,6 @@ url: /el/java/resource-assignments/add-extended-attributes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποκτώντας Δεξιότητες στη Διαχείριση του MS Project με το Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -169,14 +165,8 @@ A: Ναι, προσωρινές άδειες είναι διαθέσιμες γ�
 **Δοκιμή με:** Aspose.Tasks for Java 24.12 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Προσθέσετε Σημειώσεις σε Αναθέσεις Πόρων στο Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Πώς να Διαβάσετε και να Γράψετε Rate Scale για Αναθέσεις Πόρων στο Aspose.Tasks](/tasks/java/resource-assignments/read-write-rate-scale/)
 - [Πώς να Προσθέσετε Πόρο σε Έργο και να Διαχειριστείτε Ιδιότητες Leveling Delay στο Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

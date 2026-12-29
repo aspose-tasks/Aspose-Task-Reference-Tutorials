@@ -7,10 +7,6 @@ weight: 22
 url: /el/net/project-management-integration/project-server-credentials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση διαπιστευτηρίων διακομιστή MS Project στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -89,9 +85,3 @@ foreach (var info in list)
 Α: Ναι, το Aspose.Tasks για .NET προσφέρει ευέλικτες επιλογές αδειοδότησης, συμπεριλαμβανομένων προσωρινών αδειών χρήσης για δοκιμαστικούς σκοπούς και πλήρεις άδειες χρήσης για εμπορική χρήση.
 ### Ε: Πού μπορώ να αναζητήσω βοήθεια ή υποστήριξη για το Aspose.Tasks για .NET;
  Α: Για οποιαδήποτε απορία ή βοήθεια σχετικά με το Aspose.Tasks για .NET, μπορείτε να επισκεφτείτε το φόρουμ υποστήριξης στη διεύθυνση[Aspose.Tasks Forum](https://forum.aspose.com/c/tasks/15).## Ολοκληρώστε τον πηγαίο κώδικα
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

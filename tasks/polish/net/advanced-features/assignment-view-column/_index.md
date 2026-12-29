@@ -10,10 +10,6 @@ url: /pl/net/advanced-features/assignment-view-column/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj wiele niestandardowych kolumn do widoku przydziałów w Aspose.Tasks
 
 ## Wprowadzenie
@@ -144,10 +140,3 @@ Drugi parametr konstruktora `AssignmentViewColumn` kontroluje szerokość kolumn
 **Ostatnia aktualizacja:** 2026-03-19  
 **Testowano z:** Aspose.Tasks 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

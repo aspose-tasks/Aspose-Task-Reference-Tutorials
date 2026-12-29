@@ -14,10 +14,6 @@ url: /hi/net/advanced-features/repetition-by-year-week-day/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में वर्ष, सप्ताह, दिन द्वारा दोहराव
 
 ## परिचय
@@ -149,10 +145,3 @@ A: `new Project("Existing.mpp")` से मौजूदा प्रोजेक
 **अंतिम अद्यतन:** 2026-04-03  
 **परीक्षित संस्करण:** Aspose.Tasks 24.12 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

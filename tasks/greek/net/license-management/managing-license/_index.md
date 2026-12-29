@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/license-management/managing-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση άδειας χρήσης έργου MS στο Aspose.Tasks .NET
 
 ## Εισαγωγή
@@ -104,9 +100,3 @@ public void ApplyLicenseUsingStream()
 ### Ε: Μπορώ να χρησιμοποιήσω το ίδιο αρχείο άδειας χρήσης για πολλές εφαρμογές;
 
 Α: Ναι, μπορείτε να χρησιμοποιήσετε το ίδιο αρχείο άδειας χρήσης σε πολλές εφαρμογές που έχουν αναπτυχθεί από τον ίδιο δικαιοδόχο. Ωστόσο, βεβαιωθείτε ότι η άδειά σας συμμορφώνεται με τους όρους χρήσης που καθορίζονται από την Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

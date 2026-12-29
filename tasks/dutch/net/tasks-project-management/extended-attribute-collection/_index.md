@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/tasks-project-management/extended-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer de verzameling MS-projectkenmerken in Aspose.Tasks
 
 ## Invoering
@@ -111,9 +107,3 @@ EEN: Absoluut! Met Aspose.Tasks voor .NET kunt u aangepaste uitgebreide attribuu
 A: Ja, Aspose.Tasks voor .NET ondersteunt MS Project-bestandsformaten in verschillende versies.
 ### Vraag: Is er een proefversie beschikbaar voor Aspose.Tasks voor .NET?
  A: Ja, u kunt een gratis proefversie downloaden van[hier](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

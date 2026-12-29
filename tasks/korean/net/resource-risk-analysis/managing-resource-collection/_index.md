@@ -7,10 +7,6 @@ weight: 13
 url: /ko/net/resource-risk-analysis/managing-resource-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 프로젝트 자원 수집 관리
 
 ## 소개
@@ -105,9 +101,3 @@ A: 예, Aspose.Tasks는 멀티 스레딩을 지원하므로 프로젝트 데이�
 ### Q: Aspose.Tasks 사용자에게 기술 지원이 제공됩니까?
 
  A: 예, Aspose.Tasks 사용자는 포럼을 통해 기술 지원에 액세스할 수 있습니다.[여기](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

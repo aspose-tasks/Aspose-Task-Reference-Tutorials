@@ -47,10 +47,6 @@ url: /ko/java/resource-management/iterate-non-root-resources/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java로 리소스 반복하기
 
 ## 소개
@@ -155,11 +151,3 @@ A: 제품에는 포괄적인 API 문서, 코드 샘플, 그리고 빠른 지원�
 - [리소스 생성 방법 – Aspose.Tasks for Java를 사용한 리소스 관리](/tasks/java/resource-management/)
 - [Aspose.Tasks for Java로 프로젝트에 리소스 추가](/tasks/java/resource-management/create-resources/)
 - [Aspose.Tasks for Java로 MS Project 리소스 비용 관리](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

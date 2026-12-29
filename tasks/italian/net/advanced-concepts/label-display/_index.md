@@ -12,9 +12,7 @@ weight: 14
 
 .
 
-Let's craft final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final output.
 
 # Come impostare la visualizzazione delle etichette in Aspose.Tasks per .NET
 
@@ -177,10 +175,3 @@ A5: Sì, Aspose.Tasks offre capacità di integrazione senza soluzione di continu
 **Ultimo aggiornamento:** 2026-03-08  
 **Testato con:** Aspose.Tasks 24.11 for .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

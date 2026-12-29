@@ -7,10 +7,6 @@ weight: 17
 url: /hi/net/outline-code-page-settings/outline-value-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ MS प्रोजेक्ट रूपरेखा मान प्रबंधित करें
 
 ## परिचय
@@ -114,9 +110,3 @@ foreach (var outlineValue in outlineValues)
 उत्तर: हां, Aspose.Tasks आपकी आवश्यकताओं के अनुसार रूपरेखा मूल्यों की उपस्थिति और व्यवहार को अनुकूलित करने के लिए व्यापक एपीआई प्रदान करता है।
 ### प्रश्न: Aspose.Tasks के लिए मुझे अतिरिक्त संसाधन और समर्थन कहां मिल सकता है?
  उत्तर: आप यहां जा सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15) सामुदायिक समर्थन के लिए और अन्वेषण करें[प्रलेखन](https://reference.aspose.com/tasks/net/) एपीआई और सुविधाओं पर विस्तृत जानकारी के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

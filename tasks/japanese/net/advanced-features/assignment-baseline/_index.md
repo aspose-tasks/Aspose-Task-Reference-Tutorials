@@ -8,10 +8,6 @@ url: /ja/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プロジェクトベースラインの設定 – Aspose.Tasks における割り当てベースラインの管理
 
 ## はじめに
@@ -134,13 +130,6 @@ A: はい、開発者は Aspose.Tasks のウェブサイトで包括的なドキ
 
 **Q: Aspose.Tasks for .NET のトライアル版はありますか？**  
 A: はい、開発者は [here](https://releases.aspose.com/) から Aspose.Tasks for .NET の無料トライアル版を入手でき、購入前に機能と性能を評価できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

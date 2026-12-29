@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/resource-risk-analysis/resource-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Типы ресурсов в Aspose.Tasks
 
 ## Введение
@@ -66,9 +62,3 @@ cost.Set(Rsc.Cost, 59.99m);
  О: Да, вы можете приобрести временную лицензию.[здесь](https://purchase.aspose.com/temporary-license/).
 ### Вопрос: Предоставляет ли Aspose.Tasks для .NET справочную документацию?
  О: Да, вы можете найти документацию.[здесь](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

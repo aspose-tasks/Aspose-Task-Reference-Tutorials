@@ -7,10 +7,6 @@ weight: 26
 url: /ru/net/resource-risk-analysis/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Управление ресурсами и анализ рисков
 
 ## Введение
@@ -96,9 +92,3 @@ url: /ru/net/resource-risk-analysis/
 Узнайте, как эффективно управлять шаблонами рисков в файлах Microsoft Project с помощью Aspose.Tasks для .NET. Улучшайте результаты проектов с помощью мощных инструментов анализа рисков.
 ### [Управляйте шаблонами рисков в MS Project с помощью Aspose.Tasks](./risk-pattern-collection/)
 Узнайте, как эффективно анализировать и манипулировать шаблонами рисков в файлах Microsoft Project с помощью Aspose.Tasks для .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

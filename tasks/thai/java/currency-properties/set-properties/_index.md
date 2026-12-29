@@ -78,10 +78,6 @@ url: /th/java/currency-properties/set-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปลี่ยนสัญลักษณ์สกุลเงินใน Aspose.Tasks – คู่มือ Java
 
 ## บทนำ
@@ -173,13 +169,6 @@ Aspose.Tasks ให้ **การครอบคลุม API อย่าง�
 **ทดสอบด้วย:** Aspose.Tasks for Java 24.11  
 **ผู้เขียน:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.CurrencySymbolPositionType;
 import com.aspose.tasks.Prj;
@@ -215,11 +204,3 @@ System.out.println("Process completed Successfully");
 - [คุณสมบัติโครงการ Java – ดึงสัญลักษณ์สกุลเงินจาก MPP ด้วย Aspose.Tasks for Java](/tasks/java/currency/currency-symbols/)
 - [อ่านคุณสมบัติสกุลเงิน Java ด้วยโครงการ Aspose.Tasks](/tasks/java/currency-properties/read-properties/)
 - [จัดการรหัสสกุลเงิน Java ด้วย Aspose.Tasks](/tasks/java/currency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

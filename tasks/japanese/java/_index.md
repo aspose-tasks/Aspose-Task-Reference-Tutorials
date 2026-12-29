@@ -68,10 +68,6 @@ url: /ja/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java を使用した Java ガントチャート作成ガイド
 
 この包括的なガイドでは、**Java でガントチャートを作成**する方法と、Aspose.Tasks for Java を使用してプロジェクト カレンダーを管理する方法を学びます。新規のプロジェクト管理ソリューションを構築する場合でも、既存のアプリケーションを拡張する場合でも、API を使用して作業日、祝日、例外、視覚的なガントチャート設定をプログラムで定義できます。チュートリアルの最後には、数秒でレンダリングまたはエクスポートできる完全に機能するガントチャートが完成します。
@@ -222,8 +218,3 @@ A: 公式ドキュメントは Aspose のウェブサイトの Aspose.Tasks for 
 - [Aspose.Tasks を使用して MS Project カレンダー情報を取得する方法](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Aspose.Tasks でカレンダーを置換 – MS Project にカレンダーを追加](/tasks/java/project-file-operations/replace-calendar/)
 - [新規アクティビティを作成し、データ ディレクトリを設定する方法 (Aspose.Tasks for Java)](/tasks/java/project-configuration/configure-gantt-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

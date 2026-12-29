@@ -79,10 +79,6 @@ url: /ru/java/formulas/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование синтаксиса формул MS Project с Aspose.Tasks для Java
 
 В этом полном руководстве вы **создадите формулы MS Project** с помощью Aspose.Tasks для Java, что позволит вам **управлять файлами MS Project** и **вычислять значения задач** программно. Независимо от того, являетесь ли вы менеджером проекта, автоматизирующим расчёт затрат, или разработчиком, расширяющим возможности MS Project, вы пройдёте через реальные сценарии, которые можно применить уже сегодня.
@@ -189,10 +185,3 @@ A: Обрабатывайте задачи пакетами, переиспол�
 - [Вычисление количества дней между датами с использованием Aspose.Tasks Java API](/tasks/java/formulas/work-with-formulas/)
 - [Как создать пустой файл проекта в Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Создание MPP проекта Java — изменение прогресса задачи с Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

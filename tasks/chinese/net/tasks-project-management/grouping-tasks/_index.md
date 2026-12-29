@@ -7,10 +7,6 @@ weight: 25
 url: /zh/net/tasks-project-management/grouping-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 进行高效的 MS 项目任务分组
 
 ## 介绍
@@ -90,9 +86,3 @@ foreach (var criterion in group.GroupCriteria)
 当然，Aspose.Tasks 提供了自定义分组任务外观的选项，包括单元格颜色、字体和样式。
 ### 在哪里可以找到对 Aspose.Tasks for .NET 的支持？
 您可以在 Aspose.Tasks for .NET 中找到支持和帮助[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

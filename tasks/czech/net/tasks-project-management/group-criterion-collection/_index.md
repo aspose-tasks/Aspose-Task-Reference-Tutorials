@@ -7,10 +7,6 @@ weight: 28
 url: /cs/net/tasks-project-management/group-criterion-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spravujte kritéria skupiny MS Project pomocí Aspose.Tasks
 
 ## Úvod
@@ -132,9 +128,3 @@ Odpověď: Rozhodně můžete do skupiny přidat více kritérií tím, že je b
 ### Q5: Jak mohu získat podporu, pokud narazím na nějaké problémy?
 
  Odpověď: Pokud máte nějaké otázky nebo se potýkáte s nějakými problémy, můžete vyhledat podporu na fóru Aspose.Tasks[tady](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

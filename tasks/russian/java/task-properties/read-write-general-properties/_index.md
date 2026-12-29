@@ -10,10 +10,6 @@ url: /ru/java/task-properties/read-write-general-properties/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание задачи Aspose Java – Мастерство свойств задач
 
 ## Введение
@@ -147,10 +143,3 @@ for (Task tsk : collector.getTasks()) {
 **Последнее обновление:** 2026-02-26  
 **Тестировано с:** Aspose.Tasks for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

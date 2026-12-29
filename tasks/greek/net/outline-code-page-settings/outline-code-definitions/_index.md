@@ -7,10 +7,6 @@ weight: 12
 url: /el/net/outline-code-page-settings/outline-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμοί χειρισμού κώδικα περίληψης έργου MS στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -97,9 +93,3 @@ outline.Values.Add(value);
 Α: Απολύτως, το Aspose.Tasks για .NET υποστηρίζει την ανάγνωση και εγγραφή προσαρμοσμένων πεδίων, συμπεριλαμβανομένων των κωδικών περίγραμμα, από αρχεία MS Project.
 ### Ε5: Υπάρχει ένα φόρουμ κοινότητας για το Aspose.Tasks για .NET;
  Α: Ναι, μπορείτε να εγγραφείτε στο φόρουμ κοινότητας για το Aspose.Tasks για .NET[εδώ](https://forum.aspose.com/c/tasks/15) για να κάνετε ερωτήσεις, να μοιραστείτε γνώσεις και να συνεργαστείτε με άλλους προγραμματιστές.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

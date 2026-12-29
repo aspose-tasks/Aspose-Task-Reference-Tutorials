@@ -10,10 +10,6 @@ url: /el/java/task-properties/read-write-general-properties/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εργασίας Aspose Java – Κατάκτηση Ιδιοτήτων Εργασίας
 
 ## Εισαγωγή
@@ -147,10 +143,3 @@ for (Task tsk : collector.getTasks()) {
 **Τελευταία Ενημέρωση:** 2026-02-26  
 **Δοκιμή με:** Aspose.Tasks for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -85,10 +85,6 @@ url: /hu/java/project-configuration/configure-gantt-chart/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre tevékenységet és állíthatjuk be az adatkönyvtárat az Aspose.Tasks for Java használatával
 
 ## Bevezetés
@@ -232,11 +228,3 @@ Most már tudja, **hogyan hozhat létre tevékenységet**, hogyan állíthatja b
 - [Hogyan hozzunk létre üres projektfájlt az Aspose.Tasks-ben (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Hogyan hozzunk létre MPP fájlt – Üres projekt létrehozása és mentése MPP formátumban az Aspose.Tasks használatával](/tasks/java/project-configuration/create-save-mpp/)
 - [Hogyan hozzunk létre projektet aspose.tasks – Új feladat attribútumainak beállítása](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

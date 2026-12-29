@@ -7,10 +7,6 @@ weight: 17
 url: /tr/net/time-recurrence-configuration/workweek-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Çalışma Haftalarını Özelleştirin
 
 ## giriiş
@@ -88,9 +84,3 @@ Evet, Aspose.Tasks .NET Core'u destekler.
 Kesinlikle Aspose.Tasks, projenizi Microsoft Project dahil olmak üzere çeşitli formatlarda kaydetmenize olanak tanır.
 ### Aspose.Tasks ile ilgili sorgular için nereden destek alabilirim?
  Ziyaret edin[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) herhangi bir destek veya yardım için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

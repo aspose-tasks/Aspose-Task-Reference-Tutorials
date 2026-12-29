@@ -54,10 +54,6 @@ url: /fr/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter un projet au format PDF avec le tutoriel Aspose.Tasks
 
 Exporter un projet au format PDF est l'une des méthodes les plus courantes pour partager une vue en lecture seule de votre planning Microsoft Project avec les parties prenantes. Dans ce guide, vous découvrirez comment **export project to PDF with Aspose.Tasks** en utilisant un appel API unique, pourquoi cette fonctionnalité est importante pour les rapports d'entreprise, et où vous pouvez trouver des tutoriels plus approfondis, spécifiques à chaque langage, pour .NET, Java, C++ et plus encore. Nous aborderons également des tâches connexes telles que **add VBA module**, **set task recurrence**, et **manage project licenses** afin que vous ayez une vision complète des capacités du produit.
@@ -84,9 +80,8 @@ Aspose.Tasks vous permet de générer des plannings en lecture seule sans instal
 Vous trouverez ci‑dessous des collections de tutoriels sélectionnés qui vous guident depuis la création de fichiers de base jusqu'aux scénarios avancés d'export PDF.
 
 ### Tutoriels Aspose.Tasks pour .NET
-{{% alert color="primary" %}}
-Entamez un voyage vers la maîtrise de la gestion de projet avec Aspose.Tasks pour .NET. Dans cette série complète de tutoriels, nous explorons les subtilités de cet outil puissant, couvrant un large éventail de sujets, des options d’enregistrement de base aux fonctionnalités avancées, en passant par le calendrier et la planification des tâches, les techniques de gestion de projet, et bien plus encore. Que vous soyez un professionnel chevronné ou que vous débutiez, ces guides pas à pas vous permettront de naviguer dans les complexités d’Aspose.Tasks pour .NET, améliorant vos compétences et votre efficacité en gestion de projet. Débloquons ensemble le plein potentiel d’Aspose.Tasks !
-{{% /alert %}}
+> [!NOTE]
+> Entamez un voyage vers la maîtrise de la gestion de projet avec Aspose.Tasks pour .NET. Dans cette série complète de tutoriels, nous explorons les subtilités de cet outil puissant, couvrant un large éventail de sujets, des options d’enregistrement de base aux fonctionnalités avancées, en passant par le calendrier et la planification des tâches, les techniques de gestion de projet, et bien plus encore. Que vous soyez un professionnel chevronné ou que vous débutiez, ces guides pas à pas vous permettront de naviguer dans les complexités d’Aspose.Tasks pour .NET, améliorant vos compétences et votre efficacité en gestion de projet. Débloquons ensemble le plein potentiel d’Aspose.Tasks !
 
 - [Fonctionnalités avancées Aspose.Tasks](./net/advanced-features/)
 - [Calendrier et planification Aspose.Tasks](./net/calendar-scheduling/)
@@ -106,9 +101,8 @@ Entamez un voyage vers la maîtrise de la gestion de projet avec Aspose.Tasks po
 - [Gestion des licences Aspose.Tasks](./net/license-management/)
 
 ### Tutoriels Aspose.Tasks pour Java
-{{% alert color="primary" %}}
-Bienvenue à la porte d’entrée d’une gestion de projet Java améliorée ! Entamez un voyage avec Aspose.Tasks pour Java, où nos tutoriels complets et exemples redéfinissent votre façon de gérer les flux de travail de projet. De la maîtrise des exceptions de calendrier à l’intégration transparente de VBA, nous avons rassemblé une multitude de ressources pour autonomiser les développeurs de tous niveaux. Rejoignez‑nous pour explorer les subtilités de la gestion de projet, offrir des guides pas à pas et libérer le plein potentiel d’Aspose.Tasks pour Java. Préparez‑vous à optimiser vos projets, rationaliser les flux de travail et élever vos compétences de développement Java !
-{{% /alert %}}
+> [!NOTE]
+> Bienvenue à la porte d’entrée d’une gestion de projet Java améliorée ! Entamez un voyage avec Aspose.Tasks pour Java, où nos tutoriels complets et exemples redéfinissent votre façon de gérer les flux de travail de projet. De la maîtrise des exceptions de calendrier à l’intégration transparente de VBA, nous avons rassemblé une multitude de ressources pour autonomiser les développeurs de tous niveaux. Rejoignez‑nous pour explorer les subtilités de la gestion de projet, offrir des guides pas à pas et libérer le plein potentiel d’Aspose.Tasks pour Java. Préparez‑vous à optimiser vos projets, rationaliser les flux de travail et élever vos compétences de développement Java !
 
 - [Exceptions de calendrier](./java/calendar-exceptions/)
 - [Calendriers](./java/calendars/)
@@ -191,10 +185,3 @@ R : Activez la vue « Risk Analysis » dans les options PDF ; l’API re
 **Dernière mise à jour :** 2026-11-06  
 **Testé avec :** Aspose.Tasks 24.11 (all supported platforms)  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

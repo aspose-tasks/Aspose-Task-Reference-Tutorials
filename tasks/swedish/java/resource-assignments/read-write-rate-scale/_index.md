@@ -41,10 +41,6 @@ url: /sv/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser och skriver hastighetsskala för resursuppdrag i Aspose.Tasks
 
 I den här handledningen kommer du att upptäcka **hur man läser hastighet**-skala inställningar och justera dem för resursuppdrag med Aspose.Tasks för Java. Oavsett om du bygger ett schemaläggningsverktyg, ett rapporteringsverktyg eller helt enkelt behöver automatisera projektuppdateringar, ger behärskning av hastighetsskala-manipulation fin‑grained kontroll över material- och arbetsresurser.
@@ -192,11 +188,3 @@ A: Ja, du kan hitta support och interagera med andra användare på Aspose.Tasks
 - [Skapa resursuppdrag i Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Hur man modifierar uppdrag – Läs delade resurser med Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Hur man lägger till anteckningar till resursuppdrag i Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

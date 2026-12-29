@@ -7,10 +7,6 @@ weight: 23
 url: /zh/net/tasks-project-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 项目管理和定制
 
 ## 介绍
@@ -136,9 +132,3 @@ url: /zh/net/tasks-project-management/
 了解如何使用 Aspose.Tasks for .NET 管理 Group Criterion MS Project 集合。开发人员的分步指南。
 ### [使用 Aspose.Tasks 提取页眉和页脚信息](./header-footer-information/)
 学习使用 Aspose.Tasks for .NET 从 MS Project 文件中提取页眉和页脚信息。简单、高效且对开发人员友好的解决方案。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

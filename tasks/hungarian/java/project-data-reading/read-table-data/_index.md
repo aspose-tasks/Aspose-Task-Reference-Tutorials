@@ -39,10 +39,6 @@ url: /hu/java/project-data-reading/read-table-data/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kérdezhetők le a táblamezők és olvashatók a táblázat adatai az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -159,9 +155,3 @@ Ezeknek a lépéseknek a követésével most már tudja, hogyan **get table fiel
 - [Hogyan olvassuk a projektinformációkat a Microsoft Project‑ből az Aspose.Tasks for Java‑val](/tasks/java/project-properties/read-project-info/)
 - [Microsoft Project adatbázis olvasása az Aspose.Tasks for Java‑val](/tasks/java/project-data-reading/read-project-database/)
 - [java read access database: Read Project Data with Aspose.Tasks](/tasks/java/project-data-reading/read-access-database/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

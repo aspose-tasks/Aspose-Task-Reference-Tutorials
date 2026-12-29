@@ -72,10 +72,6 @@ url: /ar/java/task-properties/create-tasks/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء جدول مشروع باستخدام Aspose.Tasks للـ Java
 
 ## مقدمة
@@ -197,10 +193,3 @@ Task subtask = task.getChildren().add("Subtask1");
 - [تحديد تاريخ بدء المشروع في MS Project باستخدام Aspose.Tasks للـ Java](/tasks/java/project-properties/write-project-info/)
 - [إنشاء تبعيات مهام إدارة المشروع في Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [كيفية إضافة مورد إلى المشروع وإنشاء تعيينات الموارد في Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/task-table-management/table-text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Panduan Menyesuaikan Gaya Teks Tabel di Aspose.Tasks
 
 ## Perkenalan
@@ -83,9 +79,3 @@ Menyesuaikan gaya teks tabel di Aspose.Tasks untuk .NET memberikan cara yang fle
 Ya, Aspose.Tasks menawarkan berbagai fitur visualisasi untuk memenuhi kebutuhan manajemen proyek yang berbeda.
 ### Bisakah saya menyesuaikan gaya untuk jenis tugas tertentu?
 Tentu saja, Anda dapat memperluas penyesuaian ke jenis tugas yang berbeda dengan menyesuaikan pengaturan bidang dan font.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

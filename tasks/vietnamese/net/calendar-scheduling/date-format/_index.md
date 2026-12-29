@@ -7,10 +7,6 @@ weight: 27
 url: /vi/net/calendar-scheduling/date-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng ngày trong Aspose.Tasks
 
 ## Giới thiệu
@@ -106,9 +102,3 @@ Câu trả lời 4: Có, Aspose.Tasks dành cho .NET cung cấp tài liệu, hư
 ### Câu hỏi 5: Tôi có thể dùng thử Aspose.Tasks cho .NET trước khi mua không?
 
 Câu trả lời 5: Chắc chắn, bạn có thể tận dụng bản dùng thử miễn phí Aspose.Tasks dành cho .NET để khám phá các tính năng của nó và đánh giá tính phù hợp của nó với yêu cầu dự án của bạn trước khi đưa ra quyết định mua.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

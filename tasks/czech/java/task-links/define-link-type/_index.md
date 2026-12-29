@@ -46,10 +46,6 @@ url: /cs/java/task-links/define-link-type/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit typy odkazů v Aspose.Tasks pro Java
 
 ## Úvod
@@ -156,11 +152,3 @@ A: Ano. Použijte `new Project("file.mpp")` k načtení MPP souborů a práci s 
 - [Vytvořit křížový odkaz úkolu v Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
 - [Nastavit datum zahájení projektu a spravovat nadřazené a podřazené úkoly v Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Načíst soubor MPP v Javě – spravovat vlastnosti projektu s Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

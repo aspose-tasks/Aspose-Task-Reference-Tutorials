@@ -56,10 +56,6 @@ url: /vi/java/calendars/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lịch
 
 ## Giới thiệu
@@ -205,10 +201,3 @@ A: Tất cả các phiên bản gần đây (20.10 trở lên) đều hỗ trợ
 - [Thêm lịch vào dự án với Aspose.Tasks cho Java](/tasks/java/calendars/create/)
 - [Xác định ngày làm việc & giờ làm việc với Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [Tạo ngoại lệ lịch tùy chỉnh với Aspose.Tasks cho Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

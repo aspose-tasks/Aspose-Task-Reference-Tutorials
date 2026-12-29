@@ -44,10 +44,6 @@ url: /tr/java/task-links/identify-cross-project-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te çapraz proje görevlerini tanımlama
 
 ## Giriş
@@ -146,11 +142,3 @@ C: Aspose.Tasks destek forumunu **[buradan](https://forum.aspose.com/c/tasks/15)
 - [Aspose.Tasks'te Proje Yönetimi Görev Bağımlılıkları Oluşturma](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks'te Proje Başlangıç Tarihini Ayarlama ve Üst-Alt Görevleri Yönetme](/tasks/java/task-properties/parent-child-tasks/)
 - [MPP Projesi Java Oluşturma – Aspose.Tasks ile Görev İlerlemesini Değiştirme](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

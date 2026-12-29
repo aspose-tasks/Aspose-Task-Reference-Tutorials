@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/outline-code-page-settings/outline-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định nghĩa xử lý mã phác thảo dự án MS trong Aspose.Tasks
 
 ## Giới thiệu
@@ -97,9 +93,3 @@ Trả lời: Có, Aspose.Tasks cho .NET cung cấp các tính năng mở rộng 
 Trả lời: Hoàn toàn có thể, Aspose.Tasks dành cho .NET hỗ trợ đọc và ghi các trường tùy chỉnh, bao gồm mã phác thảo, từ các tệp MS Project.
 ### Câu hỏi 5: Có diễn đàn cộng đồng nào dành cho Aspose.Tasks dành cho .NET không?
  Trả lời: Có, bạn có thể tham gia diễn đàn cộng đồng Aspose.Tasks for .NET[đây](https://forum.aspose.com/c/tasks/15) để đặt câu hỏi, chia sẻ kiến thức và cộng tác với các nhà phát triển khác.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

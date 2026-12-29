@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/view-wbs-code-configuration/wbs-code-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stapsgewijze WBS-codeconfiguratie in Aspose.Tasks .NET
 
 ## Invoering
@@ -97,9 +93,3 @@ In deze zelfstudie hebben we het stapsgewijze proces van het configureren van WB
  Ja, de uitgebreide documentatie is beschikbaar[hier](https://reference.aspose.com/tasks/net/).
 ### Waar kan ik Aspose.Tasks kopen?
  Koop Aspose.Tasks[hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

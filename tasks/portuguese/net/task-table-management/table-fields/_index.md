@@ -7,10 +7,6 @@ weight: 12
 url: /pt/net/task-table-management/table-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tratamento de campos de tabela em Aspose.Tasks
 
 ## Introdução
@@ -78,9 +74,3 @@ partir da versão mais recente, não há limitações estritas quanto ao número
 Atualizações para Aspose.Tasks são lançadas regularmente para garantir compatibilidade e introduzir novos recursos.
 ### Existe um fórum da comunidade para suporte do Aspose.Tasks?
  Sim, você pode encontrar ajuda e discussões no[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /ko/java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 리소스의 초과 근무 계산
 
 ## 소개
@@ -175,10 +171,3 @@ A: 최신 릴리스(2022‑2025) 모두 이 튜토리얼에서 사용된 초과 
 - [Aspose.Tasks for Java를 사용하여 프로젝트에 리소스 추가](/tasks/java/resource-management/create-resources/)
 - [Aspose.Tasks로 프로젝트 비용 모니터링 - 초과 근무 및 작업](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Aspose.Tasks for Java로 MS Project 리소스 비용 관리](/tasks/java/resource-management/resource-cost/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

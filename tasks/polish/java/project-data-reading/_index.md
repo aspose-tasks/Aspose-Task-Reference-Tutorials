@@ -54,10 +54,6 @@ url: /pl/java/project-data-reading/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Połącz się z Project Online i odczytaj pliki MS Project w Javie
 
 ## Wprowadzenie
@@ -177,10 +173,3 @@ A: Pobierz obiekt `Table`, a następnie iteruj po jego kolekcji `Rows`. W przypa
 - [Jak uzyskać pola tabeli i odczytać dane tabeli w Aspose.Tasks](/tasks/java/project-data-reading/read-table-data/)
 - [Jak odczytać dane definicji grup w Aspose.Tasks](/tasks/java/project-data-reading/read-group-definition/)
 - [Jak odczytać pliki MPP w Javie – Samouczek Aspose Tasks](/tasks/java/project-data-reading/read-password-protected/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

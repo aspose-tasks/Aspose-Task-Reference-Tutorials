@@ -7,10 +7,6 @@ weight: 17
 url: /vi/net/resource-risk-analysis/resource-view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh các cột xem tài nguyên dự án MS trong Aspose.Tasks
 
 ## Giới thiệu
@@ -100,9 +96,3 @@ Hoàn toàn có thể, Aspose.Tasks cung cấp các tùy chọn định dạng m
 Có, bạn có thể cập nhật và tạo lại chế độ xem tùy chỉnh bất cứ khi nào dữ liệu dự án cơ bản thay đổi.
 ### Aspose.Tasks có hỗ trợ phát triển đa nền tảng không?
 Aspose.Tasks for .NET chủ yếu nhắm đến các nền tảng .NET, nhưng cũng có các phiên bản dành cho Java và các nền tảng khác.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

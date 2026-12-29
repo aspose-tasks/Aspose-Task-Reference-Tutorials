@@ -7,10 +7,6 @@ weight: 10
 url: /es/net/time-recurrence-configuration/defining-weekdays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominar los días laborables en Aspose.Tasks para .NET
 
 ## Introducción
@@ -122,9 +118,3 @@ Utilice los métodos adecuados proporcionados por la biblioteca Aspose.Tasks par
 Sí, cualquier modificación a los días de la semana se refleja en el archivo del proyecto cuando se guarda.
 ### ¿Puedo utilizar Aspose.Tasks con otros lenguajes de programación?
 Aspose.Tasks admite varios lenguajes de programación, pero los ejemplos aquí son específicamente para .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/rate-recurring-tasks/removing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa nhiệm vụ dự án MS bằng Aspose.Tasks
 
 ## Giới thiệu
@@ -81,9 +77,3 @@ Trả lời: Aspose.Tasks cung cấp chức năng mạnh mẽ cho các hoạt đ
 Trả lời: Hoàn toàn có thể, Aspose.Tasks cung cấp hỗ trợ toàn diện cho các cấu trúc dự án phức tạp, cho phép bạn thao tác các nhiệm vụ, tài nguyên và các thành phần khác của dự án một cách dễ dàng.
 ### Câu hỏi: Có phiên bản dùng thử cho Aspose.Tasks không?
  Đáp: Có, bạn có thể tải xuống phiên bản dùng thử miễn phí của Aspose.Tasks từ[đây](https://releases.aspose.com/tasks/net/) để khám phá các tính năng của nó trước khi mua hàng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

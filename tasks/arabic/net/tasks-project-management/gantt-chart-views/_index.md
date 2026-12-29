@@ -7,10 +7,6 @@ weight: 22
 url: /ar/net/tasks-project-management/gantt-chart-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان طرق عرض مخطط جانت في Aspose.Tasks
 
 ## مقدمة
@@ -115,9 +111,3 @@ project.Save(DataDir + "WorkWithGanttChartViews_out.pdf", SaveFileFormat.Pdf);
 ج: نعم، يوفر Aspose.Tasks خوارزميات جدولة متقدمة للتعامل مع جداول المشاريع المعقدة بشكل فعال.
 ### س: هل يوجد منتدى مجتمعي حيث يمكنني طلب المساعدة أو مشاركة تجاربي مع Aspose.Tasks؟
  ج: نعم، يمكنك زيارة[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15) للتواصل مع المستخدمين الآخرين وطرح الأسئلة وإيجاد حلول لاستفساراتك.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/view-wbs-code-configuration/view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان أعمدة عرض مشروع MS باستخدام Aspose.Tasks لـ .NET
 
 ## مقدمة
@@ -86,9 +82,3 @@ project.Save(OutDir + "WorkWithViewColumn_out.pdf", options);
  ج: ال`MyTextStyleCallback` يوضح الفصل كيفية تخصيص أنماط النص لتحسين التمثيل المرئي في طرق عرض محددة.
 ### س: أين يمكنني العثور على موارد ووثائق إضافية لـ Aspose.Tasks؟
  ج: راجع[Aspose.Tasks الوثائق](https://reference.aspose.com/tasks/net/) للحصول على إرشادات وموارد متعمقة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

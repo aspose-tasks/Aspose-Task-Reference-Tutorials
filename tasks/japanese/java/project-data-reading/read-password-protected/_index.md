@@ -9,10 +9,6 @@ url: /ja/java/project-data-reading/read-password-protected/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.Tasksを使用してMPPファイルを読む方法
 
 ## Introduction
@@ -105,10 +101,3 @@ A: You may require a temporary license for certain functionalities or during the
 **Last Updated:** 2026-02-18  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

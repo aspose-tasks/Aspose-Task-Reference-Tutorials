@@ -7,10 +7,6 @@ weight: 13
 url: /pt/net/advanced-features/working-with-assignment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabalhando com Atribuição em Aspose.Tasks
 
 ## Introdução
@@ -115,9 +111,3 @@ A4: Sim, conforme demonstrado neste tutorial, você pode definir vários contorn
 ### P5: Onde posso encontrar suporte para consultas relacionadas ao Aspose.Tasks?
 
 A5: Você pode encontrar suporte no[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) onde especialistas e membros da comunidade se envolvem ativamente em discussões.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

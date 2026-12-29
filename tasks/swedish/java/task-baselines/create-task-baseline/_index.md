@@ -50,10 +50,6 @@ url: /sv/java/task-baselines/create-task-baseline/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till en uppgift i projekt i Java och sätter en baslinje
 
 ## Introduktion
@@ -163,10 +159,3 @@ Genom att följa dessa steg har du lärt dig hur man **lägger till en uppgift i
 - [Hur man skapar ett projekt med Aspose.Tasks – Ange nya uppgiftsegenskaper](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Hur man anger baslinjeduration i Aspose.Tasks för Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Skapa uppgifter Aspose Java – Uppgiftsegenskaper](/tasks/java/task-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

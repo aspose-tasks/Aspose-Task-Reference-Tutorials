@@ -61,10 +61,6 @@ url: /ja/java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用したリソースの残業作業の計算
 
 ## はじめに
@@ -170,10 +166,3 @@ A: 2022‑2025 年のすべての最新リリースが、このチュートリ�
 - [Aspose.Tasks for Java を使用したプロジェクトへのリソース追加](/tasks/java/resource-management/create-resources/)
 - [Aspose.Tasks を使用したプロジェクトコスト監視 - 残業と作業](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Aspose.Tasks for Java を使用した MS Project リソースコスト管理](/tasks/java/resource-management/resource-cost/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

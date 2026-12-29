@@ -53,10 +53,6 @@ url: /zh/java/resource-assignments/assignment-cost/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何计算方差并使用 Aspose.Tasks 管理任务分配成本
 
 ## 简介
@@ -176,15 +172,8 @@ A: 库仅存储原始数值；在呈现之前，您必须自行应用所需的�
 **测试环境：** Aspose.Tasks for Java 24.11  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Tasks 管理 Java 任务分配预算](/tasks/java/resource-assignments/assignment-budget/)
 - [使用 Aspose.Tasks for Java 管理 MS Project 资源成本](/tasks/java/resource-management/resource-cost/)
 - [在 Aspose.Tasks 中创建资源分配](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

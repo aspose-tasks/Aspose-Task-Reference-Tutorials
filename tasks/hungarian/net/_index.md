@@ -9,10 +9,6 @@ url: /hu/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt mentése PDF‑ként az Aspose.Tasks for .NET segítségével – Átfogó útmutatók
 
 ## Bevezetés
@@ -94,13 +90,6 @@ Ismerd meg, hogyan növelheted a Microsoft Project PDF‑ek biztonságát az Asp
 
 ### [Aspose.Tasks Licenckezelés](./license-management/)
 Szabadítsd fel az Aspose.Tasks for .NET erejét átfogó útmutatóinkkal. Kezeld a licenceket, és optimalizáld a MS Project használatát a hatékony projektmenedzsment érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

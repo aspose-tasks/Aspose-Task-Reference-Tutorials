@@ -11,10 +11,6 @@ url: /hu/java/project-file-operations/save-as-pdf/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a projektet PDF-ként az Aspose.Tasks segítségével – Export útmutató
 
 ## Bevezetés
@@ -124,10 +120,3 @@ Ezzel az útmutatóval most már tudja, hogyan **mentse el a projektet PDF‑ké
 **Utolsó frissítés:** 2026-03-27  
 **Tesztelve a következővel:** Aspose.Tasks for Java 24.12 (a legújabb a írás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

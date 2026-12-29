@@ -32,10 +32,6 @@ url: /nl/net/calendar-scheduling/css-saving-arguments/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe CSS aan te passen bij het opslaan van projecten met Aspose.Tasks
 
 In deze gids ontdek je **hoe je CSS kunt aanpassen** tijdens de HTML-export van een Microsoft Project‑bestand met Aspose.Tasks voor .NET. Door de CSS‑opslaargumenten aan te passen krijg je volledige controle over de visuele stijl van de gegenereerde HTML‑pagina's, waardoor de output overeenkomt met je huisstijl of rapportage‑normen.
@@ -196,12 +192,3 @@ A: Ja, stel `HtmlSaveOptions.EmbeddedCss = true` in om het stylesheet inline te 
 - [MS Project opslaan als HTML met Aspose.Tasks](/tasks/net/saving-options/html-save-options/)
 - [Implementeren van pagina‑opsla‑callback in Aspose.Tasks](/tasks/net/advanced-concepts/page-saving-callback/)
 - [Afbeeldings‑opslaan verwerken in Aspose.Tasks](/tasks/net/advanced-concepts/image-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

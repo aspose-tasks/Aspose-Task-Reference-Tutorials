@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中配置 MS Project PDF 加密詳細信息
 
 ## 介紹
@@ -74,9 +70,3 @@ project.Save(DataDir + "EncryptedProject.pdf", options);
 答：雖然 Aspose.Tasks 沒有施加任何特定限制，但建議使用強密碼以增強安全性。
 ### Q：加密的 PDF 可以透過程式解密嗎？
 答：Aspose.Tasks 提供了處理加密 PDF 的 API，允許使用適當的憑證進行解密。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

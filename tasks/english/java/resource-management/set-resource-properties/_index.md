@@ -65,10 +65,6 @@ url: /java/resource-management/set-resource-properties/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add resource ms project and set rate in Aspose.Tasks
 
 ## Introduction
@@ -170,11 +166,3 @@ A: Purchase a full license from the [purchase page](https://purchase.aspose.com/
 - [How to Create Resources – Resource Management with Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [Add resource to project with Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [How to Add Resource to Project and Handle Leveling Delay Properties in Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

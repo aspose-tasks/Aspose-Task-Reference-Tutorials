@@ -24,9 +24,7 @@ Check for any missed items: "step-by-step in order - do not skip sections". We k
 
 Make sure to preserve markdown formatting: headings, lists, tables, blockquote, bold.
 
-Now craft final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now craft final answer.
 
 # Crear Task Aspose Java – Dominando las Propiedades de la Tarea
 
@@ -161,10 +159,3 @@ En este tutorial, hemos explorado los pasos fundamentales para **crear task Aspo
 **Última actualización:** 2026-02-26  
 **Probado con:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

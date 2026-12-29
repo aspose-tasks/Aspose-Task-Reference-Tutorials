@@ -7,10 +7,6 @@ weight: 15
 url: /ru/net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение обработки рабочих единиц в Aspose.Tasks
 
 ## Введение
@@ -63,9 +59,3 @@ Console.WriteLine("Working hours: " + workUnit.WorkingHours);
  Приобретите временную лицензию для Aspose.Tasks, посетив сайт[страница временной лицензии](https://purchase.aspose.com/temporary-license/).
 ### Какие преимущества предлагает Aspose.Tasks для обработки рабочих единиц?
 Aspose.Tasks предоставляет надежный набор функций для работы с рабочими подразделениями, позволяющий точно контролировать сроки проекта, распределение ресурсов и общее управление проектом.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

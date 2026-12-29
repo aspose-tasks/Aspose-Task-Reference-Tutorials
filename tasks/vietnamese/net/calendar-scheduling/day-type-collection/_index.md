@@ -7,10 +7,6 @@ weight: 28
 url: /vi/net/calendar-scheduling/day-type-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý bộ sưu tập loại ngày trong Aspose.Tasks
 
 ## Giới thiệu
@@ -147,9 +143,3 @@ Câu trả lời 2: Có, Aspose.Tasks for .NET hỗ trợ cả .NET Core và .NE
 ### Câu hỏi 5: Tôi có thể mua giấy phép tạm thời cho Aspose.Tasks cho .NET không?
 
  Câu trả lời 5: Có, giấy phép tạm thời có sẵn để mua từ[trang web giả định](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

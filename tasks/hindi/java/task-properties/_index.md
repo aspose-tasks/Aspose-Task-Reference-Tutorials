@@ -72,10 +72,6 @@ url: /hi/java/task-properties/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्य गुणधर्म
 
 ## परिचय
@@ -324,10 +320,3 @@ A: 2022 के बाद जारी किया गया कोई भी As
 - [प्रोजेक्ट कैसे बनाएं aspose.tasks – नई कार्य विशेषताएँ सेट करें](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Aspose.Tasks में प्रोजेक्ट मैनेजमेंट कार्य निर्भरताएँ बनाएं](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks for Java के साथ कार्य प्राथमिकताएँ पढ़ें और सेट करें](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

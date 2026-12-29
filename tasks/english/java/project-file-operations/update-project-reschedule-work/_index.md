@@ -8,10 +8,6 @@ url: /java/project-file-operations/update-project-reschedule-work/
 date: 2026-03-29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reschedule Uncompleted Work and Update MS Project Files with Aspose.Tasks
 
 ## Introduction
@@ -123,10 +119,3 @@ A: Absolutely. Use `SaveFileFormat.MPP` to save in the native Microsoft Project 
 **Last Updated:** 2026-03-29  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

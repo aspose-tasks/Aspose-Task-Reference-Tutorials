@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/project-management-integration/progress-lines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 MS 프로젝트 진행 라인 처리
 
 ## 소개
@@ -102,9 +98,3 @@ A: 물론 Aspose.Tasks는 다른 .NET 라이브러리와 원활하게 통합되�
  A: 예, Aspose.Tasks 포럼에서 유용한 리소스를 찾고 도움을 구할 수 있습니다.[여기](https://forum.aspose.com/c/tasks/15).
 ### Q: Aspose.Tasks는 평가 목적으로 임시 라이선스를 제공합니까?
  A: 예, 다음에서 평가용 임시 라이센스를 얻을 수 있습니다.[여기](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

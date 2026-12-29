@@ -62,10 +62,6 @@ url: /id/java/resource-management/extended-resource-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat atribut diperluas di Java dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -206,9 +202,3 @@ A: Panggil `resource.getExtendedAttributes()` dan iterasi koleksi; ambil nilai y
 - [Cara Membuat Sumber Daya – Manajemen Sumber Daya dengan Aspose.Tasks untuk Java](/tasks/java/resource-management/)
 - [Buat bidang kustom Aspose - Tangani atribut diperluas](/tasks/java/project-management/extended-attributes/)
 - [Cara Membuat Proyek – Atur Atribut Tugas Baru dengan Aspose.Tasks](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

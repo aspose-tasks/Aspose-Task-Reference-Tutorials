@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/tasks-project-management/field-helper/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Saha Yardımcısı MS Proje Entegrasyonu
 
 ## giriiş
@@ -80,9 +76,3 @@ C: Evet, Aspose.Tasks for .NET, Microsoft Project'in çeşitli sürümleriyle ç
 ### S5: Aspose.Tasks for .NET lisansını nereden satın alabilirim?
 
  C: Aspose web sitesinden Aspose.Tasks for .NET lisansını satın alabilirsiniz.[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

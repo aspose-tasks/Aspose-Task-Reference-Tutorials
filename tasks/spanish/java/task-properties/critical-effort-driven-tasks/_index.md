@@ -51,10 +51,6 @@ url: /es/java/task-properties/critical-effort-driven-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administrar tareas críticas y basadas en esfuerzo en Java con Aspose.Tasks
 
 ## Respuestas rápidas
@@ -179,11 +175,3 @@ for (Task tsk : collector.getTasks()) {
 - [Ruta crítica MS Project – Tutorial de Aspose.Tasks Java](/tasks/java/project-management/critical-path/)
 - [Crear dependencias de tareas de gestión de proyectos en Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Gestión de proyectos Java: % de tarea completada usando Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

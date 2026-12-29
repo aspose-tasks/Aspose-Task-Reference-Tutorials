@@ -7,10 +7,6 @@ weight: 19
 url: /ja/net/task-table-management/task-link-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks でのタスク リンクの処理
 
 ## 導入
@@ -91,9 +87,3 @@ Aspose.Tasks が提供するその他の機能を自由に探索して、プロ�
 Aspose.Tasks は、パフォーマンスへの影響を最小限に抑えながら、大規模なプロジェクト ファイルを効率的に処理できます。
 ### Aspose.Tasks サポートのためのコミュニティ フォーラムはありますか?
 はい、サポートを見つけたり、コミュニティに参加したりできます。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /el/net/advanced-features/layout-builder-out-of-memory/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση Έλλειψης Μνήμης με το Aspose.Tasks Layout Builder
 
 ## Εισαγωγή
@@ -152,10 +148,3 @@ A5: Μπορείτε να βρείτε περισσότερη βοήθεια κ�
 **Last Updated:** 2026-03-24  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

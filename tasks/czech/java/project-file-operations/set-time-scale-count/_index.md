@@ -10,10 +10,6 @@ url: /cs/java/project-file-operations/set-time-scale-count/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit PDF projektu – Přizpůsobit časovou stupnici Ganttova diagramu
 
 ## Úvod
@@ -151,10 +147,3 @@ Po provedení těchto kroků jste se naučili, jak **vytvořit PDF projektu** so
 **Poslední aktualizace:** 2026-03-29  
 **Testováno s:** Aspose.Tasks for Java (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

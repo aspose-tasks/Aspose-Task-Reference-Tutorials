@@ -8,10 +8,6 @@ url: /java/vba-integration/
 date: 2026-03-03
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create VBA Macros in Java Using Aspose.Tasks – VBA Integration
 
 ## Introduction
@@ -87,24 +83,16 @@ A: No. VBA runs inside the desktop version of Microsoft Project; the server only
 
 In conclusion, VBA integration in Aspose.Tasks for Java is a game‑changer for project managers and developers alike. Streamline your workflows, improve task tracking, and boost overall efficiency. With these tutorials, you're not just learning the tools; you're mastering them to take your projects to new heights.
 
-Ready to unlock the full potential of Aspose.Tasks for Java with VBA integration? Dive into our {{< relref "work-with-vba/_index.md" >}} now and revolutionize your project management experience!
+Ready to unlock the full potential of Aspose.Tasks for Java with VBA integration? Dive into our work-with-vba/ now and revolutionize your project management experience!
 
 ## VBA integration tutorials
-### {{< relref "work-with-vba/_index.md" >}}
+### work-with-vba/
 Enhance project management with Aspose.Tasks for Java - Unleash VBA integration for streamlined workflows. Explore now for efficient task tracking!
 
 ---
-
 
 **Last Updated:** 2026-03-03  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

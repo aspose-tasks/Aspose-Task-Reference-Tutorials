@@ -7,12 +7,7 @@ weight: 28
 url: /zh-hant/net/rate-recurring-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 速率管理與重複任務
-
 
 ## 介紹
 
@@ -73,9 +68,3 @@ url: /zh-hant/net/rate-recurring-tasks/
 了解如何使用 Aspose.Tasks for .NET 有效地處理 MS Project 分割部分。增強您的專案管理工作流程。
 ### [在Aspose.Tasks中收集分割部分的MS項目](./split-part-collection/)
 了解如何使用 Aspose.Tasks for .NET 在 MS Project 中收集分割部分。這個綜合教程將逐步引導您完成整個過程。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

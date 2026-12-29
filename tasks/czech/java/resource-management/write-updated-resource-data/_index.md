@@ -50,10 +50,6 @@ url: /cs/java/resource-management/write-updated-resource-data/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizace více zdrojů v Aspose.Tasks pro Java
 
 ## Úvod
@@ -179,14 +175,8 @@ A: Nastavte vlastnost `Resource.Group` u každého objektu `Resource` před ulo�
 **Testováno s:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Přidat zdroj do projektu pomocí Aspose.Tasks pro Java](/tasks/java/resource-management/create-resources/)
 - [Spravovat náklady zdrojů MS Project pomocí Aspose.Tasks pro Java](/tasks/java/resource-management/resource-cost/)
 - [Jak exportovat MPP do Excelu pomocí Aspose.Tasks pro Java](/tasks/java/project-file-operations/save-data-to-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

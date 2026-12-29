@@ -15,10 +15,6 @@ url: /ru/java/project-management/number-of-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как подсчитать страницы в Java с Aspose.Tasks
 
 ## Введение
@@ -127,10 +123,3 @@ A: Конечно, вы можете изучить функции и возмо
 **Последнее обновление:** 2026-04-24  
 **Тестировано с:** Aspose.Tasks 24.12 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /hi/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ C# में Constraint Type सेट करें
 
 ## त्वरित उत्तर
@@ -143,8 +139,6 @@ project.Save("PathToSavePDF", options);
 **परीक्षण किया गया:** Aspose.Tasks 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -156,7 +150,3 @@ using Aspose.Tasks.Visualization;
 - [Aspose.Tasks कैलेंडर और शेड्यूलिंग](/tasks/net/calendar-scheduling/)
 - [Aspose.Tasks में टास्क स्टार्ट डेट टाइप्स को कॉन्फ़िगर करना](/tasks/net/task-table-management/task-start-date-types/)
 - [Aspose.Tasks में MS Project फ़ाइल जानकारी प्राप्त करें](/tasks/net/project-management-integration/project-file-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

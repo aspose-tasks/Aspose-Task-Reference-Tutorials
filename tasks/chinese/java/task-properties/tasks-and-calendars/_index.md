@@ -8,10 +8,6 @@ url: /zh/java/task-properties/tasks-and-calendars/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将任务添加到项目并使用 Aspose.Tasks for Java 管理日历
 
 ## 介绍
@@ -111,10 +107,3 @@ A: 是的。您可以根据需要创建任意数量的 `Calendar` 对象，并�
 **最后更新：** 2026-02-28  
 **测试环境：** Aspose.Tasks for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

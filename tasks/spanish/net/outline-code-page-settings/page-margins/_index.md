@@ -7,10 +7,6 @@ weight: 19
 url: /es/net/outline-code-page-settings/page-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establezca sin esfuerzo los márgenes de la página de MS Project con Aspose.Tasks
 
 ## Introducción
@@ -79,9 +75,3 @@ R: Aspose.Tasks brinda flexibilidad para establecer valores de margen, lo que le
 R: Sí, Aspose.Tasks ofrece un conjunto completo de funciones para la gestión de proyectos, incluida la programación de tareas, la asignación de recursos y la generación de informes.
 ### P: ¿Puedo integrar Aspose.Tasks en aplicaciones web?
 R: ¡Absolutamente! Aspose.Tasks para .NET se puede integrar perfectamente en aplicaciones web para mejorar las capacidades de gestión de proyectos.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

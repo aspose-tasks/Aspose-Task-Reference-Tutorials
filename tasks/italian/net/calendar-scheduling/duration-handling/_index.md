@@ -7,10 +7,6 @@ weight: 30
 url: /it/net/calendar-scheduling/duration-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione della durata in Aspose.Tasks
 
 ## introduzione
@@ -162,9 +158,3 @@ R4: Sì, Aspose.Tasks supporta la lettura e la scrittura di file Microsoft Proje
 ### Q5: È disponibile una versione di prova per Aspose.Tasks per .NET?
 
 A5: Sì, puoi ottenere una prova gratuita di Aspose.Tasks per .NET da[Qui](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

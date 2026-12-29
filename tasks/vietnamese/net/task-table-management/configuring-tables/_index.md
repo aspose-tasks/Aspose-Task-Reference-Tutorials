@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/task-table-management/configuring-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình bảng chính trong Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -74,9 +70,3 @@ Chúc mừng! Bạn đã định cấu hình thành công các bảng trong Aspo
  A: Có, bạn có thể khám phá phiên bản dùng thử miễn phí[đây](https://releases.aspose.com/).
 ### Câu hỏi: Tôi có thể mua Aspose.Tasks ở đâu?
  A: Bạn có thể mua giấy phép đầy đủ[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

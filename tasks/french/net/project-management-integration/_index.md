@@ -7,12 +7,7 @@ weight: 27
 url: /fr/net/project-management-integration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Gestion de projet et intégration
-
 
 ## Introduction
 
@@ -68,9 +63,3 @@ Découvrez comment gérer les informations d'identification MS Project Server de
 Débloquez une gestion transparente de MS Project Server avec Aspose.Tasks pour .NET. Automatisez les tâches du projet sans effort.
 ### [Personnalisation des vues MS Project dans Aspose.Tasks](./project-views/)
 Découvrez comment personnaliser les vues MS Project à l'aide d'Aspose.Tasks pour .NET. Suivez notre guide étape par étape pour une visualisation efficace de la gestion de projet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

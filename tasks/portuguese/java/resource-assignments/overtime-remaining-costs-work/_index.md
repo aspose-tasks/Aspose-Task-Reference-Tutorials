@@ -66,10 +66,6 @@ url: /pt/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Monitorar Horas Extras e Custos de Trabalho com Aspose.Tasks
 
 ## Respostas Rápidas
@@ -195,15 +191,8 @@ Monitorar horas extras, custos restantes e trabalho é um alicerce do **monitora
 **Testado com:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Gerenciar Custos de Recursos do MS Project com Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [Como Calcular Variação de Custos e Gerenciar Custos de Atribuições com Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Adicionar recurso ao projeto com Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

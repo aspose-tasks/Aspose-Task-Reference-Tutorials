@@ -49,10 +49,6 @@ url: /ko/java/resource-assignments/stop-resume-assignment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 리소스 할당 중지 – Aspose.Tasks로 재개
 
 ## 소개
@@ -166,8 +162,3 @@ A: 물론입니다. `Asn` 열거형은 `Asn.START`, `Asn.FINISH` 등 모든 할�
 - [Aspose.Tasks에서 리소스 할당 만들기](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks로 비용 차이 계산 및 할당 비용 관리](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks에서 리소스 할당에 메모 추가](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

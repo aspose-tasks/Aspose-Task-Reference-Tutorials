@@ -76,10 +76,6 @@ url: /el/java/currency/currency-codes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση κωδικού νομίσματος java από το MS Project με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -184,11 +180,3 @@ A: Προσωρινές άδειες διατίθενται από την [ισ�
 - [Ιδιότητες Έργου Java – Ανάγνωση Μεταδεδομένων με Aspose.Tasks](/tasks/java/project-properties/)
 - [Πώς να Διαβάσετε Πληροφορίες Έργου από το Microsoft Project με το Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [Ανάκτηση Κωδικών Περιγράμματος MS Project στο Aspose.Tasks](/tasks/java/project-file-operations/retrieve-outline-codes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

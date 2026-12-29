@@ -7,10 +7,6 @@ weight: 17
 url: /hu/net/task-table-management/task-baseline-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feladatbázisok gyűjteménye az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -74,9 +70,3 @@ V: Az Aspose.Tasks for .NET nem szab szigorú korlátozásokat a feladatok szám
 V: Abszolút! Teljes ellenőrzése alatt áll a formázás felett, amikor kinyomtatja az alapvonalbeli részleteket, így a formázást saját igényeihez igazíthatja.
 ### K: Hol kérhetek segítséget, ha problémákba ütközöm, vagy további kérdéseim vannak?
  V: Látogassa meg a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) elkötelezett támogatásért és közösségi segítségért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

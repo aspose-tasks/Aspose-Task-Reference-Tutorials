@@ -15,10 +15,6 @@ url: /tr/net/advanced-features/baseline-types/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te Farklı Baseline Türleri
 
 ## Giriş
@@ -108,10 +104,3 @@ Baseline ayarlandıktan sonra, proje ilerlemesini doğru bir şekilde analiz etm
 **Son Güncelleme:** 2026-04-30  
 **Test Edilen:** Aspose.Tasks for .NET (latest stable release)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

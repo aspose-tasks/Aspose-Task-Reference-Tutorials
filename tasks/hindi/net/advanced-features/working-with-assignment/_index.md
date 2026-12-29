@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/advanced-features/working-with-assignment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में असाइनमेंट के साथ कार्य करना
 
 ## परिचय
@@ -115,9 +111,3 @@ A3: Aspose.Tasks आपके प्रोजेक्ट में आपके
 ### Q5: Aspose.Tasks-संबंधित प्रश्नों के लिए मुझे समर्थन कहां मिल सकता है?
 
 A5: आप पर समर्थन पा सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15) जहां विशेषज्ञ और समुदाय के सदस्य सक्रिय रूप से चर्चा में शामिल होते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

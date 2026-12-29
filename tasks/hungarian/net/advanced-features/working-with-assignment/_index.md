@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/advanced-features/working-with-assignment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munka a hozzárendeléssel az Aspose.Tasks programban
 
 ## Bevezetés
@@ -115,9 +111,3 @@ Ebben az oktatóanyagban megtanultuk, hogyan dolgozhatunk feladatokkal az Aspose
 ### 5. kérdés: Hol találok támogatást az Aspose.Tasks-hoz kapcsolódó lekérdezésekhez?
 
 V5: Támogatást találhat a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) ahol a szakértők és a közösség tagjai aktívan részt vesznek a vitákban.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

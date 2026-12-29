@@ -13,9 +13,7 @@ weight: 22
 
 Also ensure we keep the blockquote formatting.
 
-Now produce final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final answer.
 
 # كيفية إزالة كائنات OLE في Aspose.Tasks لـ .NET
 
@@ -184,13 +182,6 @@ else
 ## الخاتمة
 
 لقد غطينا كل ما تحتاجه **لإزالة كائنات OLE** وإدارة محتوى OLE في Aspose.Tasks لـ .NET. باتباع الأمثلة خطوة بخطوة، يمكنك فحص، مسح، وتعديل موضع كائنات OLE البصري، مما يجعل ملفات المشروع أكثر خفة وتركيزًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

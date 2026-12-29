@@ -7,10 +7,6 @@ weight: 13
 url: /fr/net/time-recurrence-configuration/working-times/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuration des temps de travail dans Aspose.Tasks
 
 ## Introduction
@@ -90,9 +86,3 @@ Oui, Aspose.Tasks facilite l'intégration avec divers outils de gestion de proje
 Aspose.Tasks prend en charge plusieurs formats de fichiers, permettant des opérations d'importation/exportation transparentes pour les données du projet.
 ### À quelle fréquence les mises à jour d’Aspose.Tasks sont-elles publiées ?
 Des mises à jour sont régulièrement publiées pour garantir la compatibilité avec les dernières technologies et répondre aux commentaires des utilisateurs.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

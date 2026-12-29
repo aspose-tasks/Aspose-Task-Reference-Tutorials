@@ -7,10 +7,6 @@ weight: 18
 url: /hu/net/tasks-project-management/filter-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az MS Project Filter Criteria elsajátítása az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -95,9 +91,3 @@ V: Az Aspose.Tasks támogatja a .NET Framework-et, a .NET Core-t és a .NET Stan
 V: Természetesen programozottan módosíthatja a szűrési feltételeket a dinamikus paraméterek alapján, lehetővé téve az adaptív projektadatok elemzését.
 ### K: Hol kérhetek segítséget, ha problémákat tapasztalok az Aspose.Tasks szolgáltatással?
  V: Meglátogathatja a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) hogy kérjen támogatást a közösségtől, vagy közvetlenül forduljon az Aspose-hoz.Tasks személyre szabott segítségnyújtás.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

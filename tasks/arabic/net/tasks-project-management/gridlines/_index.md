@@ -7,10 +7,6 @@ weight: 23
 url: /ar/net/tasks-project-management/gridlines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص خطوط الشبكة في مشروع MS لـ Aspose.Tasks
 
 ## مقدمة
@@ -119,9 +115,3 @@ project.Save(DataDir + "PrintProjectPagesToSeparateFiles_out.png", options);
 ### س5: هل هناك إصدار تجريبي متاح لـ Aspose.Tasks لـ .NET؟
 
  ج: نعم، يمكنك تنزيل نسخة تجريبية مجانية من[Aspose.Tasks لـ .NET من](https://forum.aspose.com/c/tasks/15). لاستكشاف ميزاته قبل إجراء عملية الشراء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /hu/java/project-management/critical-path/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kritikus út MS Project – Aspose.Tasks Java útmutató
 
 ## Bevezetés
@@ -129,10 +125,3 @@ A: Teljesen lehetséges. Állítsa be a `Tsk.IS_CRITICAL` jelzőt, vagy módosí
 **Utoljára frissítve:** 2026-04-01  
 **Tesztelve a következővel:** Aspose.Tasks for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /id/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penugasan Sumber Daya
 
 ## Pendahuluan
@@ -141,8 +137,6 @@ A: Tidak – satu lisensi Aspose.Tasks mencakup semua versi Java yang didukung (
 **Diuji Dengan:** Aspose.Tasks for Java 24.12  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Penugasan Sumber Daya
 ### [Menguasai Manipulasi MS Project dengan Aspose.Tasks untuk Java](./add-extended-attributes/)
 Pelajari cara menulis informasi MS Project secara efisien menggunakan Aspose.Tasks untuk Java. Panduan langkah demi langkah untuk pengembang Java.  
@@ -178,8 +172,3 @@ Pelajari cara menghasilkan data timephased untuk penugasan sumber daya menggunak
 - [Cara Menghitung Cost Variance dan Mengelola Biaya Penugasan dengan Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Kelola Anggaran Penugasan Java menggunakan Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [hitung persentase sumber daya java menggunakan Aspose.Tasks](/tasks/java/resource-management/percentage-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 28
 url: /pt/net/tasks-project-management/group-criterion-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciar critérios de grupo do MS Project com Aspose.Tasks
 
 ## Introdução
@@ -132,9 +128,3 @@ R: Com certeza, você pode adicionar vários critérios a um grupo iterando cada
 ### P5: Como posso obter suporte se encontrar algum problema?
 
  R: Se você tiver alguma dúvida ou enfrentar algum problema, pode buscar suporte no fórum Aspose.Tasks[aqui](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

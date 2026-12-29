@@ -7,10 +7,6 @@ weight: 17
 url: /tr/net/text-view-configuration/usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Kullanım Görünümlerini Yapılandırma
 
 ## giriiş
@@ -78,9 +74,3 @@ Tebrikler! Aspose.Tasks'ta kullanım görünümlerini başarıyla yapılandırd�
  Evet, ücretsiz denemeyi keşfedin[Burada](https://releases.aspose.com/).
 ### S: Desteğe mi ihtiyacınız var veya sorularınız mı var?
  Destek forumunu ziyaret edin[Burada](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

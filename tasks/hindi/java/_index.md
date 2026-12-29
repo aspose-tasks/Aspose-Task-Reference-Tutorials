@@ -69,10 +69,6 @@ url: /hi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java के साथ गैंट चार्ट जावा बनाएं गाइड
 
 इस व्यापक गाइड में आप सीखेंगे कि **create gantt chart java** कैसे बनाएं और Aspose.Tasks for Java का उपयोग करके प्रोजेक्ट कैलेंडर कैसे प्रबंधित करें। चाहे आप एक नई प्रोजेक्ट‑मैनेजमेंट समाधान बना रहे हों या मौजूदा एप्लिकेशन का विस्तार कर रहे हों, API आपको कार्य दिवस, छुट्टियां, अपवाद, और विज़ुअल गैंट‑चार्ट सेटिंग्स को प्रोग्रामेटिकली परिभाषित करने की अनुमति देता है। आप ट्यूटोरियल को एक पूरी तरह कार्यात्मक गैंट चार्ट के साथ समाप्त करेंगे जिसे सेकंडों में रेंडर या एक्सपोर्ट किया जा सकता है।
@@ -227,10 +223,3 @@ A: आधिकारिक दस्तावेज़ Aspose की वेब�
 - [MS Project कैलेंडर जानकारी प्राप्त करने के लिए Aspose.Tasks का उपयोग कैसे करें](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Aspose.Tasks में कैलेंडर बदलें – MS Project में कैलेंडर जोड़ें](/tasks/java/project-file-operations/replace-calendar/)
 - [Aspose.Tasks for Java का उपयोग करके नई एक्टिविटी बनाएं और डेटा डायरेक्टरी सेट करें](/tasks/java/project-configuration/configure-gantt-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

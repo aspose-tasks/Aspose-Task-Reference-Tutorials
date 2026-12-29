@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/rate-recurring-tasks/recurring-task-parameters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين معلمات المهام المتكررة في Aspose.Tasks
 
 ## مقدمة
@@ -85,9 +81,3 @@ project.RootTask.Children.Add(parameters);
 نعم، يمكنك زيارة منتدى Aspose.Tasks للحصول على المساعدة من المجتمع أو الاتصال بالدعم للحصول على مساعدة مباشرة.
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Tasks؟
  يمكنك الحصول على ترخيص مؤقت من[موقع إلكتروني](https://purchase.aspose.com/temporary-license/) لأغراض تجريبية.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

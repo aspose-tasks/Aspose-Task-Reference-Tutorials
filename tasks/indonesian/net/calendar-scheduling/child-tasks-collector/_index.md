@@ -15,10 +15,6 @@ url: /id/net/calendar-scheduling/child-tasks-collector/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Pengumpul Tugas Anak di Aspose.Tasks
 
 ## Pendahuluan
@@ -131,10 +127,3 @@ J: Tentu! Versi percobaan gratis tersedia dari [halaman rilis](https://releases.
 **Terakhir Diperbarui:** 2026-04-13  
 **Diuji Dengan:** Aspose.Tasks 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

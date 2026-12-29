@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/resource-risk-analysis/managing-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer moeiteloos MS-projectbronnen met Aspose.Tasks
 
 ## Invoering
@@ -68,9 +64,3 @@ A: Absoluut, Aspose.Tasks voor .NET biedt uitgebreide functionaliteit om resourc
 A: Ja, Aspose.Tasks voor .NET ondersteunt het exporteren van projectgegevens naar verschillende formaten, waaronder onder andere MPP, PDF, XLSX en HTML.
 ### Vraag: Waar kan ik verdere hulp of ondersteuning vinden voor Aspose.Tasks voor .NET?
  A: Voor verdere hulp of ondersteuning kunt u terecht op de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) of raadpleeg de[documentatie](https://reference.aspose.com/tasks/net/) aangeboden door Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

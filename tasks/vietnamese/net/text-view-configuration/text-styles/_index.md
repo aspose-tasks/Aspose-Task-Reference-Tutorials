@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/text-view-configuration/text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững tùy chỉnh kiểu văn bản trong Aspose.Tasks
 
 ## Giới thiệu
@@ -71,9 +67,3 @@ Chắc chắn, bạn có thể bỏ qua mã tùy chỉnh hoặc đặt kiểu r�
 Có, Aspose.Tasks hỗ trợ nhiều định dạng đầu ra khác nhau, chẳng hạn như XLSX, PNG và HTML. Điều chỉnh các tùy chọn lưu cho phù hợp.
 ### Có cộng đồng nào để tôi có thể tìm kiếm trợ giúp hoặc chia sẻ kinh nghiệm liên quan đến Aspose.Tasks không?
  Chắc chắn rồi, hãy ghé thăm[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) để được cộng đồng hỗ trợ và thảo luận.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

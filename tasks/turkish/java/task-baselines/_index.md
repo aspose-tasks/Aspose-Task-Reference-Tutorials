@@ -64,10 +64,6 @@ url: /tr/java/task-baselines/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görev temel çizgileri
 
 ## Giriş
@@ -187,11 +183,3 @@ Aspose.Tasks for Java kullanarak MS Project'te görev temel çizgilerini verimli
 - [Proje Yönetimi Temel Çizgisi – Aspose.Tasks ile Görev Zamanlaması](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Aspose.Tasks for Java'da Temel Çizgi Süresini Nasıl Ayarlarsınız](/tasks/java/task-baselines/task-baseline-duration/)
 - [MPP Projesi Java Oluştur – Aspose.Tasks ile Görev İlerlemesini Değiştir](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

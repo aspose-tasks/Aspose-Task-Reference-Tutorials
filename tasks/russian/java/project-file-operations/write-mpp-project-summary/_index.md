@@ -9,10 +9,6 @@ url: /ru/java/project-file-operations/write-mpp-project-summary/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить ключевые слова в сводке проекта MPP с помощью Aspose.Tasks
 
 ## Введение
@@ -135,10 +131,3 @@ A: Вы можете получить поддержку на форуме со�
 **Последнее обновление:** 2026-03-29  
 **Тестировано с:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /net/tasks-project-management/gantt-chart-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Gantt Chart Views in Aspose.Tasks
 
 ## Introduction
@@ -115,10 +111,3 @@ A: Absolutely, Aspose.Tasks supports exporting Gantt chart views to multiple for
 A: Yes, Aspose.Tasks provides advanced scheduling algorithms to handle complex project schedules effectively.
 ### Q: Is there a community forum where I can seek help or share my experiences with Aspose.Tasks?
 A: Yes, you can visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) to engage with other users, ask questions, and find solutions to your queries.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

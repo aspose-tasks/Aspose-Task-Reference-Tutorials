@@ -44,10 +44,6 @@ url: /tr/java/project-file-operations/reduce-gap-tasks-list-footer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projeyi PDF Olarak Dışa Aktarma ve Aspose.Tasks'te Görev Listesi ile Altbilgi Arasındaki Boşluğu Azaltma
 
 ## Giriş  
@@ -195,9 +191,3 @@ A: Aspose.Tasks verileri akış olarak işler ve çok sayfalı MPP dosyalarını
 - [Projeyi Görüntü Olarak Kaydet – 24bppRgb Formatı Aspose.Tasks ile](/tasks/java/project-file-operations/render-data-format-24bppRgb/)
 - [Projeyi Şablon, CSV ve Metin Olarak Kaydet Aspose.Tasks for Java ile](/tasks/java/project-file-operations/save-csv-text-template/)
 - [MPP Dosyası Nasıl Oluşturulur – Boş Projeyi MPP Formatında Oluştur ve Kaydet Aspose.Tasks ile](/tasks/java/project-configuration/create-save-mpp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

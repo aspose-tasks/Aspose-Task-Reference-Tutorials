@@ -71,10 +71,6 @@ url: /th/java/task-properties/change-progress/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งความคืบหน้าในโครงการ MPP ด้วย Java และ Aspose.Tasks
 
 ## บทนำ
@@ -197,10 +193,3 @@ A: ใช้ `project.setPassword("yourPassword");` ก่อนเรียก 
 - [การจัดการโครงการ Java: งาน % เสร็จสมบูรณ์โดยใช้ Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
 - [วิธีอัปเดตข้อมูลงานเป็นรูปแบบ MPP ด้วย Aspose.Tasks for Java](/tasks/java/task-properties/update-task-data/)
 - [อ่านและตั้งค่าความสำคัญของงานด้วย Aspose.Tasks for Java](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

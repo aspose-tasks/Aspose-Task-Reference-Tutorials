@@ -49,10 +49,6 @@ url: /th/java/task-baselines/baseline-task-scheduling/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่าน baseline และกำหนดตารางงานด้วย Aspose.Tasks
 
 ในคู่มือนี้คุณจะค้นพบ **วิธีอ่านข้อมูล baseline** และกำหนดตารางงานโดยโปรแกรมโดยใช้ Aspose.Tasks สำหรับ Java. เมื่อจบบทเรียนคุณจะสามารถจับแผนโครงการต้นฉบับ, เปรียบเทียบกับความคืบหน้าจริง, และสร้างรายงานความแตกต่าง—ทั้งหมดโดยไม่ต้องติดตั้ง Microsoft Project.
@@ -159,13 +155,6 @@ A: Absolutely. Retrieve each baseline via `task.getBaselines().get(index)` and c
 **ทดสอบด้วย:** Aspose.Tasks for Java 24.12  
 **ผู้เขียน:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 System.out.println("Baseline Finish: " + baseline.getFinish());
 ```
@@ -175,11 +164,3 @@ System.out.println("Baseline Finish: " + baseline.getFinish());
 - [สร้างรายการงาน Java – Baseline MS Project ด้วย Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
 - [วิธีตั้งระยะเวลา Baseline ใน Aspose.Tasks สำหรับ Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [สร้างโครงการ MPP Java – เปลี่ยนความคืบหน้าของงานด้วย Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

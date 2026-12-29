@@ -9,10 +9,6 @@ url: /nl/java/project-file-operations/update-project-reschedule-work/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herplan onvoltooide werkzaamheden en werk MS Project-bestanden bij met Aspose.Tasks
 
 ## Inleiding
@@ -124,10 +120,3 @@ A: Zeker. Gebruik `SaveFileFormat.MPP` om op te slaan in het native Microsoft Pr
 **Laatst bijgewerkt:** 2026-03-29  
 **Getest met:** Aspose.Tasks for Java 24.11  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

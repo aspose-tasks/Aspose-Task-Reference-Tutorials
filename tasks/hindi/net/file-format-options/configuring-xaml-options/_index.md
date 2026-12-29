@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/file-format-options/configuring-xaml-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Tasks के साथ MS प्रोजेक्ट XAML विकल्प कॉन्फ़िगर करें
 
 ## परिचय
@@ -74,9 +70,3 @@ project.Save(DataDir + "RenderXAMLWithOptions_out.xaml", options);
 ### प्रश्न: मैं .NET के लिए Aspose.Tasks कहां से खरीद सकता हूं?
 
  उ: आप .NET के लिए Aspose.Tasks खरीद सकते हैं[इस लिंक](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

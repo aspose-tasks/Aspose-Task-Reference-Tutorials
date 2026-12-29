@@ -35,10 +35,6 @@ url: /vi/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc Phân công Tài nguyên Chung trong Aspose.Tasks
 
 ## Giới thiệu
@@ -133,15 +129,8 @@ Bây giờ bạn đã biết **cách đọc các phân công** từ tài nguyên
 **Kiểm tra với:** Aspose.Tasks for Java 24.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Cách chỉnh sửa phân công – Đọc tài nguyên chung với Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Tạo phân công tài nguyên trong Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Cách thêm ghi chú vào phân công tài nguyên trong Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

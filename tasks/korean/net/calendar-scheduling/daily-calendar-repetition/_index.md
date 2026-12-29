@@ -7,10 +7,6 @@ weight: 25
 url: /ko/net/calendar-scheduling/daily-calendar-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks의 일일 달력 반복
 
 ## 소개
@@ -123,9 +119,3 @@ A4: 물론 Aspose.Tasks는 반복 작업을 효과적으로 분석하고 추적�
 ### Q5: Aspose.Tasks에 사용할 수 있는 평가판이 있나요?
 
  A5: 예, Aspose의 무료 평가판을 이용할 수 있습니다.[여기](https://releases.aspose.com/) 구매하기 전에 기능을 살펴보세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

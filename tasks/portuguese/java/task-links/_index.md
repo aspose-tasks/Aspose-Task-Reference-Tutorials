@@ -39,10 +39,6 @@ url: /pt/java/task-links/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Vincular Tarefas com Aspose.Tasks para Java
 
 ## Introdução
@@ -122,15 +118,8 @@ A: Sim, você pode exportar o projeto para PDF ou HTML onde os links são render
 **Testado com:** Aspose.Tasks for Java 24.10  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Criar Link de Tarefa no Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Como Definir Tipos de Link no Aspose.Tasks para Java](/tasks/java/task-links/define-link-type/)
 - [Criar Link de Tarefa entre Projetos no Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /hi/java/task-properties/split-task-finish-date/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में टास्क समाप्ति तिथि को विभाजित करना
 
 ## परिचय
@@ -116,10 +112,3 @@ A: लौटाए गए `Date` ऑब्जेक्ट पर `java.time.form
 **अंतिम अपडेट:** 2026-02-26  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

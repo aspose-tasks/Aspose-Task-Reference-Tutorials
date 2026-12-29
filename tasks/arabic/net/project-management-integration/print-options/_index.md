@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/project-management-integration/print-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين خيارات طباعة MS Project في Aspose.Tasks
 
 ## مقدمة
@@ -67,9 +63,3 @@ if (project.GetPageCount(Timescale.ThirdsOfMonths) <= 280)
  ج: نعم، يمكن للمستخدمين الوصول إلى الدعم الفني الشامل من خلال[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15)حيث يمكنهم طلب المساعدة والتوجيه من الخبراء.
 ### س: هل يمكنني تقييم Aspose.Tasks لـ .NET قبل إجراء عملية الشراء؟
  ج: بالتأكيد! يمكنك الاستفادة من النسخة التجريبية المجانية من Aspose.Tasks لـ .NET من[هنا](https://releases.aspose.com/) لاستكشاف ميزاته ووظائفه قبل الالتزام.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

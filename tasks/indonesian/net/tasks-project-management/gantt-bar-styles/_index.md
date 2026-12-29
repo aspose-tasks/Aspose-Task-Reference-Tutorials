@@ -7,10 +7,6 @@ weight: 20
 url: /id/net/tasks-project-management/gantt-bar-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyesuaikan Gaya Gantt Bar dengan Aspose.Tasks
 
 ## Perkenalan
@@ -74,9 +70,3 @@ J: Aspose.Tasks menawarkan kompatibilitas dengan berbagai versi Microsoft Projec
 J: Ya, Anda dapat membuat gaya bilah kustom baru dan menyesuaikan propertinya sesuai dengan kebutuhan proyek Anda menggunakan API Aspose.Tasks.
 ### T: Apakah Aspose.Tasks mendukung fungsi manajemen proyek lain selain bagan Gantt?
 J: Ya, Aspose.Tasks menyediakan serangkaian fitur komprehensif untuk bekerja dengan data manajemen proyek, termasuk penjadwalan tugas, manajemen sumber daya, dan analisis proyek.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

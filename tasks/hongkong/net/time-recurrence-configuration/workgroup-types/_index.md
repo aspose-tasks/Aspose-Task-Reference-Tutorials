@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/time-recurrence-configuration/workgroup-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for .NET 輕鬆處理工作群組
 
 ## 介紹
@@ -52,9 +48,3 @@ resource.Set(Rsc.Workgroup, WorkGroupType.Web);
 是的，您可以從以下位置取得免費試用版[這裡](https://releases.aspose.com/).
 ### 我如何獲得 Aspose.Tasks 的臨時許可證？
 您可以獲得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

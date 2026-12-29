@@ -7,10 +7,6 @@ weight: 29
 url: /pl/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij informacje z nagłówka i stopki za pomocą Aspose.Tasks
 
 ## Wstęp
@@ -76,9 +72,3 @@ Tak, Aspose.Tasks obsługuje różne formaty plików projektów, w tym MPP, XML 
  Możesz znaleźć dokumentację Aspose.Tasks[Tutaj](https://reference.aspose.com/tasks/net/).
 ### Jak mogę uzyskać wsparcie dla Aspose.Tasks?
  Możesz uzyskać pomoc dotyczącą Aspose.Tasks odwiedzając stronę[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

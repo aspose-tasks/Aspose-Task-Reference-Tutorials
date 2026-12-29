@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/view-wbs-code-configuration/configuring-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατακτήστε το Microsoft Project Views με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -84,9 +80,3 @@ Console.WriteLine("Parent Project of the view: " + view.ParentProject.Get(Prj.Na
  Οπωσδήποτε, εμβαθύνετε στην τεκμηρίωση του Aspose.Tasks[εδώ](https://reference.aspose.com/tasks/net/) για προηγμένες επιλογές προσαρμογής.
 ### Πού μπορώ να αγοράσω το Aspose.Tasks για .NET;
  Μπορείτε να αγοράσετε τη βιβλιοθήκη[εδώ](https://purchase.aspose.com/buy) για μια απρόσκοπτη εμπειρία διαχείρισης έργου.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /fr/java/task-properties/task-duration-different-units/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment obtenir la durée dans différentes unités avec Aspose.Tasks
 
 ## Introduction
@@ -142,10 +138,3 @@ A: Oui, vous pouvez explorer un [essai gratuit](https://releases.aspose.com/) po
 **Dernière mise à jour :** 2026-02-28  
 **Testé avec :** Aspose.Tasks for Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

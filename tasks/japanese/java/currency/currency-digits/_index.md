@@ -62,10 +62,6 @@ url: /ja/java/currency/currency-digits/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用して MS Project の通貨情報を取得する方法
 
 ## はじめに
@@ -152,10 +148,3 @@ A: サポートは [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) で
 - [java プロジェクト プロパティ – Aspose.Tasks for Java を使用して MPP から通貨記号を抽出](/tasks/java/currency/currency-symbols/)
 - [Aspose.Tasks を使用して MS Project から通貨を取得する方法](/tasks/java/currency/currency-codes/)
 - [Project Properties Java – Aspose.Tasks でメタデータを読み取る](/tasks/java/project-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

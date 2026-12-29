@@ -47,10 +47,6 @@ url: /sv/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange begränsningstyp C# med Aspose.Tasks
 
 När du behöver **set constraint type C#** i ett projektschema, ger Aspose.Tasks för .NET dig ett rent, programatiskt sätt att kontrollera uppgiftsdatum. I den här handledningen går vi igenom de exakta stegen — att ladda ett projekt, tillämpa en begränsning och spara resultatet — så att du kan hantera både enkla och komplexa scheman med förtroende.
@@ -151,8 +147,6 @@ A: Du kan få support genom att besöka deras [forum](https://forum.aspose.com/c
 **Testad med:** Aspose.Tasks 24.11 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -165,7 +159,3 @@ using Aspose.Tasks.Visualization;
 - [Aspose.Tasks kalender och schemaläggning](/tasks/net/calendar-scheduling/)
 - [Konfigurera startdatatyper för uppgifter i Aspose.Tasks](/tasks/net/task-table-management/task-start-date-types/)
 - [Hämta MS Project‑filinformation i Aspose.Tasks](/tasks/net/project-management-integration/project-file-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

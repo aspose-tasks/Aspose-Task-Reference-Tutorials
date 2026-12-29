@@ -20,9 +20,7 @@ Now produce final content.
 
 Make sure to keep code block placeholders exactly as they are.
 
-Let's craft final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final answer.
 
 # Cómo dividir tareas en Aspose.Tasks
 
@@ -151,10 +149,3 @@ Puedes obtener una licencia temporal desde [este enlace](https://purchase.aspose
 **Última actualización:** 2026-02-26  
 **Probado con:** Aspose.Tasks for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

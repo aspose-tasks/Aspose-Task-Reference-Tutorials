@@ -58,10 +58,6 @@ url: /vi/java/project-configuration/create-save-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng aspose: tạo và lưu dự án trống vào stream
 
 ## Giới thiệu
@@ -187,11 +183,3 @@ Có, giấy phép tạm thời có thể mua trên trang giấy phép tạm th�
 - [Đặt ngày bắt đầu dự án trong MS Project bằng Aspose.Tasks cho Java](/tasks/java/project-properties/write-project-info/)
 - [Cách lưu dự án dưới dạng PDF với Aspose.Tasks – Hướng dẫn xuất](/tasks/java/project-file-operations/save-as-pdf/)
 - [Cách tạo dự án aspose.tasks – Đặt thuộc tính nhiệm vụ mới](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

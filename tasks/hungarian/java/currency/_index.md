@@ -50,10 +50,6 @@ url: /hu/java/currency/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan változtassuk meg a pénznem szimbólumát Java-ban az Aspose.Tasks segítségével
 
 ## Bevezetés  
@@ -168,11 +164,3 @@ A: Nagyon nagy .mpp fájlok esetén fontold meg a frissítések csoportosítás�
 - [Pénznemkódok kezelése Java-ban az Aspose.Tasks segítségével](/tasks/java/currency/)
 - [Hogyan nyerjünk ki pénznemet MS Projectből az Aspose.Tasks segítségével](/tasks/java/currency/currency-codes/)
 - [Hogyan szerezhetünk pénznemet MS Projectből az Aspose.Tasks használatával](/tasks/java/currency/currency-digits/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

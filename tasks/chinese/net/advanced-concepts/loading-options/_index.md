@@ -13,9 +13,7 @@ weight: 16
 
 Now ensure we keep markdown formatting and shortcodes.
 
-Let's produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's produce final content.
 
 # 导入项目文件 – Aspose.Tasks 中的加载选项
 
@@ -188,10 +186,3 @@ A: Aspose.Tasks 定期发布更新，新增功能、提升性能，并保持与�
 **最后更新：** 2026-03-08  
 **测试环境：** Aspose.Tasks 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

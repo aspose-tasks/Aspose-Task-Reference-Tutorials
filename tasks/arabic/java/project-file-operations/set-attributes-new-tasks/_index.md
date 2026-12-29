@@ -9,10 +9,6 @@ url: /ar/java/project-file-operations/set-attributes-new-tasks/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مشروع aspose.tasks – تعيين سمات المهمة الجديدة
 
 ## مقدمة
@@ -120,10 +116,3 @@ System.out.println("Project file generated Successfully");
 **آخر تحديث:** 2026-03-29  
 **تم الاختبار مع:** Aspose.Tasks للغة Java 24.12 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-features/calculation-mode/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks for .NET 中設定計算模式
 
 ## 簡介
@@ -174,10 +170,3 @@ A5: 有，您可前往 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15)
 **最後更新：** 2026-03-24  
 **測試環境：** Aspose.Tasks 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /pl/java/task-properties/task-budget-work-cost/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zarządzać budżetem, pracą i kosztami w Aspose.Tasks Java
 
 ## Szybkie odpowiedzi
@@ -114,10 +110,3 @@ O: Odwołaj się do dokumentacji **[tutaj](https://reference.aspose.com/tasks/ja
 **Ostatnia aktualizacja:** 2026-02-28  
 **Testowano z:** Aspose.Tasks for Java 24.10  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

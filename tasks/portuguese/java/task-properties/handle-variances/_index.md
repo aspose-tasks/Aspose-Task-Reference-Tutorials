@@ -20,9 +20,7 @@ Check for any missed items: step headings, bullet lists, etc.
 
 Make sure to keep code block placeholders unchanged.
 
-Now produce final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final answer.
 
 # Definir data de início do projeto e lidar com variações de tarefas Aspose.Tasks
 
@@ -126,13 +124,6 @@ Para suporte e discussões, visite o fórum do Aspose.Tasks **[here](https://for
 
 ### Posso baixar o Aspose.Tasks para Java?
 Sim, baixe a versão mais recente do Aspose.Tasks para Java **[here](https://releases.aspose.com/tasks/java/)**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -79,10 +79,6 @@ url: /tr/java/calendars/update-to-mpp/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Takvime tatil ekleyin ve Aspose.Tasks ile MPP olarak kaydedin
 
 ## Giriş
@@ -229,15 +225,8 @@ A: Geçici lisanslar Aspose web sitesi üzerinden talep edilebilir [Aspose geçi
 **Test Edilen Versiyon:** Aspose.Tasks for Java 24.12  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Tasks for Java ile projeye takvim ekleme](/tasks/java/calendars/create/)
 - [MS Project Takvimlerinde Hafta Günlerini Tanımlama – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Aspose.Tasks for Java ile Özel Takvim İstisnaları Oluşturma](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /fr/net/resource-risk-analysis/managing-resource-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion de la collecte de ressources de projet dans Aspose.Tasks
 
 ## Introduction
@@ -105,9 +101,3 @@ R : Absolument, Aspose.Tasks offre des fonctionnalités étendues pour personnal
 ### Q : Le support technique est-il disponible pour les utilisateurs d'Aspose.Tasks ?
 
  R : Oui, les utilisateurs d'Aspose.Tasks peuvent accéder au support technique via le forum.[ici](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

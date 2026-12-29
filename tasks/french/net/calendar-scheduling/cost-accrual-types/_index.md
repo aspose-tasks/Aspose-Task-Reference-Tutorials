@@ -69,10 +69,6 @@ url: /fr/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suivre le budget du projet avec les types d'accumulation des coûts dans Aspose.Tasks
 
 ## Introduction
@@ -173,15 +169,8 @@ R : Non, la bibliothèque ne prend actuellement en charge que les quatre types
 **Testé avec :** Aspose.Tasks 24.8 pour .NET  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Calendrier et planification Aspose.Tasks](/tasks/net/calendar-scheduling/)
 - [Gestion des tarifs MS Project avec Aspose.Tasks pour .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [Gérer facilement les ressources MS Project avec Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

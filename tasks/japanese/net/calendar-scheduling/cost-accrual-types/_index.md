@@ -68,10 +68,6 @@ url: /ja/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のコスト発生タイプでプロジェクト予算を追跡する
 
 ## はじめに
@@ -170,15 +166,8 @@ A: いいえ、現在のライブラリは4つの組み込みタイプのみを�
 **テスト環境:** Aspose.Tasks 24.8 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Tasks カレンダーとスケジューリング](/tasks/net/calendar-scheduling/)
 - [Aspose.Tasks for .NET での MS Project レートの処理](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [Aspose.Tasks で MS Project リソースを簡単に管理](/tasks/net/resource-risk-analysis/managing-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

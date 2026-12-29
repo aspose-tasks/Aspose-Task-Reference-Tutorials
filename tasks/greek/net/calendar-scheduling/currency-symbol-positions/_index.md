@@ -61,10 +61,6 @@ url: /el/net/calendar-scheduling/currency-symbol-positions/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να τοποθετήσετε το σύμβολο νομίσματος μετά το ποσό στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -168,11 +164,3 @@ project.Set(Prj.CurrencySymbolPosition, CurrencySymbolPositionType.Before);
 - [Διαχείριση Συλλογής Ημερολογίων στο Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-collection/)
 - [Συλλογή Εξαιρέσεων Ημερολογίου στο Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-exception-collection/)
 - [Διαχείριση Τιμών MS Project με Aspose.Tasks για .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

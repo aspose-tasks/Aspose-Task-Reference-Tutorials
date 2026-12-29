@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/view-wbs-code-configuration/wbs-code-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks .NET'te Adım Adım WBS Kodu Yapılandırması
 
 ## giriiş
@@ -97,9 +93,3 @@ Bu eğitimde, Aspose.Tasks for .NET'i kullanarak WBS Kod Maskelerini yapılandı
  Evet, kapsamlı belgeler mevcut[Burada](https://reference.aspose.com/tasks/net/).
 ### Aspose.Tasks'ı nereden satın alabilirim?
  Aspose.Tasks'ı satın alın[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

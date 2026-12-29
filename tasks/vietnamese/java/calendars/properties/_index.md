@@ -56,10 +56,6 @@ url: /vi/java/calendars/properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chỉnh sửa lịch MS Project trong Java với Aspose.Tasks
 
 ## Giới thiệu
@@ -190,11 +186,3 @@ A: Có, Aspose cung cấp diễn đàn chuyên dụng, hỗ trợ qua email và 
 - [Tạo Lịch Dự Án Java – Hướng dẫn Aspose.Tasks cho Java](/tasks/java/)
 - [Tải Tệp Dự Án trong Java và Quản lý Thuộc tính Dự Án](/tasks/java/project-management/default-properties/)
 - [Đặt Ngày Bắt đầu Dự Án trong MS Project bằng Aspose.Tasks cho Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

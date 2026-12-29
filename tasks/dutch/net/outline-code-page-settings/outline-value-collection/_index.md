@@ -7,10 +7,6 @@ weight: 17
 url: /nl/net/outline-code-page-settings/outline-value-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer MS Project Outline-waarden met Aspose.Tasks
 
 ## Invoering
@@ -114,9 +110,3 @@ A: U kunt mechanismen voor foutafhandeling implementeren, zoals try-catch-blokke
 A: Ja, Aspose.Tasks biedt uitgebreide API's om het uiterlijk en het gedrag van overzichtswaarden aan te passen aan uw vereisten.
 ### Vraag: Waar kan ik aanvullende bronnen en ondersteuning vinden voor Aspose.Tasks?
  A: U kunt een bezoek brengen aan de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) voor gemeenschapsondersteuning en verken de[documentatie](https://reference.aspose.com/tasks/net/) voor gedetailleerde informatie over API's en functies.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

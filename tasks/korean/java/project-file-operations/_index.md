@@ -40,10 +40,6 @@ url: /ko/java/project-file-operations/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project 일정 업데이트 – 프로젝트 파일 작업
 
 ## 소개
@@ -191,13 +187,7 @@ A: 할당을 업데이트한 후 `project.reschedule()`를 호출하면 엔진�
 **테스트 대상:** Aspose.Tasks for Java 24.11  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 - [Aspose.Tasks for Java로 MPP를 Excel로 내보내는 방법](/tasks/java/project-file-operations/save-data-to-excel/)
 - [Aspose.Tasks에서 PDF 내보내기 – PDF로 저장](/tasks/java/project-file-operations/save-as-pdf/)
 - [Aspose.Tasks for Java를 사용하여 MS Project에서 프로젝트 시작 날짜 설정](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/time-recurrence-configuration/working-times/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での作業時間の構成
 
 ## 導入
@@ -90,9 +86,3 @@ Aspose.Tasks for .NET で作業時間を効果的に構成すると、正確な�
 Aspose.Tasks は複数のファイル形式をサポートしており、プロジェクト データのシームレスなインポート/エクスポート操作を可能にします。
 ### Aspose.Tasks アップデートはどのくらいの頻度でリリースされますか?
 最新のテクノロジーとの互換性を確保し、ユーザーのフィードバックに対応するために、アップデートが定期的にリリースされます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

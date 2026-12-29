@@ -69,10 +69,6 @@ url: /ar/java/calendar-exceptions/handle-occurrences/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء استثناء تقويم Java
 
 ## مقدمة
@@ -178,10 +174,3 @@ except.setType(CalendarExceptionType.YearlyByDay);
 - [إنشاء استثناء تقويم Aspose لـ Java](/tasks/java/calendar-exceptions/add-remove/)
 - [استرجاع استثناءات التقويم باستخدام Aspose.Tasks – دليل asp tasks java](/tasks/java/calendar-exceptions/retrieve/)
 - [إنشاء استثناءات تقويم مخصصة باستخدام Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

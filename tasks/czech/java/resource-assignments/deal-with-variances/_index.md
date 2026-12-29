@@ -56,10 +56,6 @@ url: /cs/java/resource-assignments/deal-with-variances/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zacházet s odchylkami projektu pomocí Aspose.Tasks pro Java
 
 ## Úvod
@@ -166,14 +162,8 @@ A: Ano, můžete získat bezplatnou zkušební verzi Aspose.Tasks [zde](https://
 **Testováno s:** Aspose.Tasks 24.12 pro Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Monitorování nákladů projektu s Aspose.Tasks – Přesčasy a práce](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Správa nákladů zdrojů v MS Project pomocí Aspose.Tasks pro Java](/tasks/java/resource-management/resource-cost/)
 - [Nastavení data zahájení projektu v MS Project pomocí Aspose.Tasks pro Java](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

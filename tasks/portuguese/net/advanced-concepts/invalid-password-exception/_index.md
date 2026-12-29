@@ -10,10 +10,6 @@ url: /pt/net/advanced-concepts/invalid-password-exception/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como lidar com a exceção de senha inválida no Aspose.Tasks
 
 Neste guia, você aprenderá **como lidar com a exceção de senha inválida** ao trabalhar com Aspose.Tasks para .NET. Exceções são uma parte normal do desenvolvimento, mas tratá‑las corretamente mantém sua aplicação estável e seus usuários satisfeitos. Quando um arquivo de projeto está protegido por senha, o Aspose.Tasks lança uma `InvalidPasswordException`. Vamos percorrer os passos exatos que você precisa para capturar e gerenciar essa situação de forma elegante.
@@ -135,10 +131,3 @@ R5: Sim, você pode explorar o Aspose.Tasks baixando uma avaliação gratuita [a
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

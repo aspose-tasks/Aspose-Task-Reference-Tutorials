@@ -52,10 +52,6 @@ url: /tr/java/formulas/evaluation-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks formüllerinde genişletilmiş öznitelik ekleme
 
 ## Giriş
@@ -163,10 +159,3 @@ Bu adımları izleyerek **create project object**, **add extended attribute** ve
 - [Java proje yönetiminde özel sütunlar ve genişletilmiş öznitelikler](/tasks/java/project-management/extended-attributes/)
 - [Aspose.Tasks for Java ile Genişletilmiş Görev Özniteliklerini Okuma](/tasks/java/task-properties/extended-task-attributes/)
 - [Aspose.Tasks for Java Kullanımı – Kaynak Atamalarına Genişletilmiş Öznitelik Ekleme](/tasks/java/resource-assignments/add-extended-attributes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

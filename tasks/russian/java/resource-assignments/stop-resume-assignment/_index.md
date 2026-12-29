@@ -51,10 +51,6 @@ url: /ru/java/resource-assignments/stop-resume-assignment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как остановить назначение ресурса Java – возобновление с Aspose.Tasks
 
 ## Введение
@@ -168,8 +164,3 @@ A: Конечно. Перечисление `Asn` предоставляет к�
 - [Создать назначения ресурсов в Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Как рассчитать отклонение стоимости и управлять затратами назначений с Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Как добавить заметки к назначениям ресурсов в Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

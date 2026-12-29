@@ -7,10 +7,6 @@ weight: 22
 url: /nl/net/tasks-project-management/gantt-chart-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gantt-diagramweergaven beheersen in Aspose.Tasks
 
 ## Invoering
@@ -115,9 +111,3 @@ A: Absoluut, Aspose.Tasks ondersteunt het exporteren van Gantt-diagramweergaven 
 A: Ja, Aspose.Tasks biedt geavanceerde planningsalgoritmen om complexe projectplanningen effectief af te handelen.
 ### Vraag: Is er een communityforum waar ik hulp kan zoeken of mijn ervaringen met Aspose.Tasks kan delen?
  A: Ja, u kunt de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) om met andere gebruikers in contact te komen, vragen te stellen en oplossingen voor uw vragen te vinden.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

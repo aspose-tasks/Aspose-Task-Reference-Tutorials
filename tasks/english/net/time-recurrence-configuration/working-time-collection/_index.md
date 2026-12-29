@@ -7,10 +7,6 @@ weight: 14
 url: /net/time-recurrence-configuration/working-time-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Working Times in Aspose.Tasks
 
 ## Introduction
@@ -120,10 +116,3 @@ Aspose.Tasks is regularly updated to incorporate new features, enhancements, and
 Yes, you can explore Aspose.Tasks with a free trial by visiting [this link](https://releases.aspose.com/).
 ### Where can I seek support for Aspose.Tasks?
 For any queries or assistance, visit the [Aspose.Tasks support forum](https://forum.aspose.com/c/tasks/15).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /de/java/project-file-operations/retrieve-calendar-info/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Aspose.Tasks verwendet, um MS Project Kalenderinformationen abzurufen
 
 ## Einführung
@@ -158,10 +154,3 @@ Durch Befolgen dieser Schritte **wissen Sie jetzt, wie Sie Aspose.Tasks verwende
 **Zuletzt aktualisiert:** 2026-03-27  
 **Getestet mit:** Aspose.Tasks für Java 24.12 (zum Zeitpunkt der Erstellung)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/text-view-configuration/tiff-compression/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中的 Tiff 壓縮指南
 
 ## 介紹
@@ -62,9 +58,3 @@ Aspose.Tasks 主要專注於.NET 整合。但是，您可以探索 API 功能，
 如有任何疑問或討論，請訪問[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15).
 ### 我如何獲得 Aspose.Tasks 的臨時許可證？
 要獲得臨時許可證，請訪問[臨時許可證頁面](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

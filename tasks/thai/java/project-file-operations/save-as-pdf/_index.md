@@ -9,10 +9,6 @@ url: /th/java/project-file-operations/save-as-pdf/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกโครงการเป็น PDF ด้วย Aspise.Tasks – คู่มือการส่งออก
 
 ## Introduction
@@ -124,10 +120,3 @@ A: สำหรับการสนับสนุนและความช�
 **อัปเดตล่าสุด:** 2026-03-27  
 **ทดสอบด้วย:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

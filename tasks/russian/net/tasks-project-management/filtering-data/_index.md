@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/tasks-project-management/filtering-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Эффективная фильтрация данных с помощью Aspose.Tasks
 
 ## Введение
@@ -84,9 +80,3 @@ Console.WriteLine("Resource filter ShowRelatedSummaryRows: " + resourceFilters[0
  О: Да, вы можете обратиться к всеобъемлющему[документация](https://reference.aspose.com/tasks/net/) предоставлено Aspose.Tasks для подробного руководства.
 ### Вопрос: Доступна ли техническая поддержка для пользователей Aspose.Tasks?
  О: Да, вы можете получить доступ к технической поддержке через[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15) по любым вопросам или проблемам, с которыми вы можете столкнуться.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

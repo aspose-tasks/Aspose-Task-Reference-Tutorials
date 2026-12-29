@@ -10,10 +10,6 @@ url: /pl/java/task-properties/manage-task-cost/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oblicz odchylenie kosztów projektu przy użyciu Aspose.Tasks
 
 ## Wprowadzenie
@@ -134,10 +130,3 @@ Jeśli Twój projekt ma wiele faz, powtórz Kroki 2‑4 dla każdego zadania. 
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

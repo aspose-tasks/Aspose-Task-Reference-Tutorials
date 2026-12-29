@@ -68,10 +68,6 @@ url: /ja/java/formulas/write-read-formulas/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタムフィールド aspose の作成とプロジェクトファイルの保存方法
 
 ## はじめに
@@ -184,11 +180,3 @@ A: コミュニティの支援は [Aspose.Tasks community forum](https://forum.a
 - [MPP ファイルの作成方法 – Aspose.Tasks を使用した空のプロジェクトの作成と保存](/tasks/java/project-configuration/create-save-mpp/)
 - [プロジェクトの作成方法 – aspose.tasks で新しいタスク属性を設定](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Aspose.Tasks for Java で拡張タスク属性を読む](/tasks/java/task-properties/extended-task-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

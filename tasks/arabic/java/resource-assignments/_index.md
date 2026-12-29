@@ -38,10 +38,6 @@ url: /ar/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيينات الموارد
 
 ## مقدمة
@@ -158,8 +154,6 @@ A: لا – ترخيص واحد لـ Aspose.Tasks يغطي جميع إصدارا
 **تم الاختبار مع:** Aspose.Tasks for Java 24.12  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس تعيينات الموارد
 ### [إتقان معالجة MS Project باستخدام Aspose.Tasks for Java](./add-extended-attributes/)
 تعلم كيفية كتابة معلومات MS Project بكفاءة باستخدام Aspose.Tasks for Java. دليل خطوة بخطوة لمطوري Java.  
@@ -195,8 +189,3 @@ A: لا – ترخيص واحد لـ Aspose.Tasks يغطي جميع إصدارا
 - [كيفية حساب تباين التكلفة وإدارة تكاليف التعيين باستخدام Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [إدارة ميزانية التعيين Java باستخدام Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [حساب نسبة الموارد Java باستخدام Aspose.Tasks](/tasks/java/resource-management/percentage-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

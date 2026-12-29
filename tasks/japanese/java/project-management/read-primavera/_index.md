@@ -13,10 +13,6 @@ url: /ja/java/project-management/read-primavera/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Primavera から MS Project を Aspose.Tasks for Java で読み取る
 
 ## はじめに
@@ -140,10 +136,3 @@ A: 詳細なドキュメントとフォーラムは [Aspose.Tasks for Java docum
 **最終更新日:** 2026-04-24  
 **テスト環境:** Aspose.Tasks for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

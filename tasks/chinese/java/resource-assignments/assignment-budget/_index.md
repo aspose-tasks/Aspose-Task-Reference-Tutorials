@@ -38,10 +38,6 @@ url: /zh/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 管理 Java 中的任务分配预算
 
 ## 介绍
@@ -187,11 +183,3 @@ System.out.println(ra.get(Asn.BUDGET_WORK).toString());
 - [如何使用 Aspose.Tasks 计算成本差异并管理任务分配成本](/tasks/java/resource-assignments/assignment-cost/)
 - [使用 Aspose.Tasks 进行项目成本监控 - 加班与工作](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [使用 Aspose.Tasks for Java 管理 MS Project 资源成本](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

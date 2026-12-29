@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/project-management-integration/presentation-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отформатируйте презентацию проекта MS в Aspose.Tasks
 
 ## Введение
@@ -96,9 +92,3 @@ project.Save(DataDir + "ResourceSheetView_out.pdf", options);
 
 ### Вопрос 5: Нужна ли мне временная лицензия для целей тестирования?
  О: Если вам требуется временная лицензия для целей тестирования или оценки, вы можете получить ее у[страница временной лицензии](https://purchase.aspose.com/temporary-license/) на сайте Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

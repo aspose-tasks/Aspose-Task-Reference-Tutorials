@@ -7,10 +7,6 @@ weight: 16
 url: /nl/net/tasks-project-management/filtering-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efficiënte gegevensfiltering met Aspose.Tasks
 
 ## Invoering
@@ -84,9 +80,3 @@ A: Absoluut, u kunt meerdere filters combineren om de gegevensextractie en -anal
  A: Ja, u kunt naar de uitgebreide verwijzen[documentatie](https://reference.aspose.com/tasks/net/) verstrekt door Aspose.Tasks voor gedetailleerde begeleiding.
 ### Vraag: Is er technische ondersteuning beschikbaar voor Aspose.Tasks-gebruikers?
  A: Ja, u kunt toegang krijgen tot technische ondersteuning via de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) voor eventuele vragen of problemen die u tegenkomt.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

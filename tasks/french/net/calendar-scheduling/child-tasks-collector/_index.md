@@ -15,10 +15,6 @@ url: /fr/net/calendar-scheduling/child-tasks-collector/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un collecteur de tâches enfants dans Aspose.Tasks
 
 ## Introduction
@@ -127,10 +123,3 @@ Enfin, nous parcourons les tâches rassemblées et affichons le nom de chaque t�
 **Dernière mise à jour :** 2026-04-13  
 **Testé avec :** Aspose.Tasks 24.11 for .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

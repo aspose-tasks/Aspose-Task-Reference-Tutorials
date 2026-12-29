@@ -72,10 +72,6 @@ url: /fr/java/task-properties/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propriétés des tâches
 
 ## Introduction
@@ -300,11 +296,3 @@ R : Toute version d'Aspose.Tasks publiée après 2022 prend pleinement en char
 - [How to Create Project aspose.tasks – Set New Task Attributes](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Create Project Management Task Dependencies in Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Read and Set Task Priorities with Aspose.Tasks for Java](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

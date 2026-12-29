@@ -7,10 +7,6 @@ weight: 16
 url: /it/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Server Salva opzioni MS Project per Aspose.Tasks
 
 ## introduzione
@@ -77,9 +73,3 @@ R: Sì, Aspose.Tasks è progettato per essere thread-safe, consentendo l'accesso
 R: Sì, puoi personalizzare le opzioni di salvataggio come nome del progetto, timeout e intervallo di polling in base alle tue esigenze.
 ### D: Dove posso trovare supporto per Aspose.Tasks?
  R: Puoi trovare supporto e assistenza su[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

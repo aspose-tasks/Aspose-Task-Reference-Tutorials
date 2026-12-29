@@ -10,10 +10,6 @@ url: /id/java/task-properties/task-notes/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Project Task Java – Catatan Tugas dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -104,10 +100,3 @@ Mengelola catatan tugas dalam Aspose.Tasks untuk Java adalah proses yang sederha
 **Terakhir Diperbarui:** 2026-03-03  
 **Diuji Dengan:** Aspose.Tasks untuk Java 24.11 (terbaru)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

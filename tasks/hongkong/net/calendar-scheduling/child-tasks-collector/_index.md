@@ -14,10 +14,6 @@ url: /zh-hant/net/calendar-scheduling/child-tasks-collector/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中建立子任務收集器
 
 ## 介紹
@@ -130,10 +126,3 @@ A: 當然！可從 [release page](https://releases.aspose.com/) 取得免費試�
 **最後更新：** 2026-04-13  
 **測試環境：** Aspose.Tasks 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

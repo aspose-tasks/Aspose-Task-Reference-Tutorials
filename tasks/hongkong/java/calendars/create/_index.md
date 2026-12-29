@@ -77,10 +77,6 @@ url: /zh-hant/java/calendars/create/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 MS Project 中使用 Aspose.Tasks for Java 添加日曆
 
 ## 介紹
@@ -195,10 +191,3 @@ A：Aspose.Tasks 社群論壇是極佳的資源：[Aspose.Tasks forum](https://f
 - [如何在 MS Project 日曆中定義工作日 – Aspose.Tasks Java](/tasks/java/calendars/)
 - [如何使用 Aspose.Tasks 設定 Java 專案日曆](/tasks/java/calendars/properties/)
 - [使用 Aspose.Tasks for Java 建立自訂日曆例外](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

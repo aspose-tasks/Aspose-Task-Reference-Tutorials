@@ -7,10 +7,6 @@ weight: 18
 url: /zh-hant/net/saving-options/save-template-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 將 MS 專案檔案另存為模板
 
 ## 介紹
@@ -82,9 +78,3 @@ Console.WriteLine("Project File Format: " + templateFileInfo.ProjectFileFormat);
 答：Aspose.Tasks for .NET 主要是為 Windows 平台上執行的 .NET 框架應用程式設計的。
 ### Q：Aspose.Tasks for .NET 是否提供技術支援？
 答：是的，您可以向 Aspose.Tasks 社群尋求技術協助和指導[論壇](https://forum.aspose.com/c/tasks/15)或直接聯絡他們的支援團隊。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

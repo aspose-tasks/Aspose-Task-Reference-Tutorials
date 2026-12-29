@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/pdf-security-configuration/pdf-digital-signature-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 配置 MS Project PDF 数字签名
 
 ## 介绍
@@ -90,9 +86,3 @@ project.Save(DataDir + "WorkWithPdfEncryptionDetails_out.pdf", options);
 答：不可以，数字签名一旦应用于 PDF，就无法删除或更新。但是，如果需要，您可以添加其他签名。
 ### 问：Microsoft Project 文件的大小或复杂性是否有任何限制？
 答：Aspose.Tasks 可以无限制地处理各种大小和复杂程度的 Microsoft Project 文件。但是，性能可能会因可用的硬件和资源而异。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

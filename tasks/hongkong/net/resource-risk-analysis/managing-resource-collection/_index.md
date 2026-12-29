@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/resource-risk-analysis/managing-resource-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中管理專案資源集合
 
 ## 介紹
@@ -105,9 +101,3 @@ foreach (var rsc in list)
 ### Q：Aspose.Tasks 用戶可以獲得技術支援嗎？
 
 答：是的，Aspose.Tasks 用戶可以透過論壇獲得技術支持[這裡](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

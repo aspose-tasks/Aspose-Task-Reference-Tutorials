@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/time-recurrence-configuration/workgroup-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý nhóm làm việc dễ dàng với Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -52,9 +48,3 @@ Có, bạn có thể đặt các loại nhóm làm việc khác nhau cho một t
  Có, bạn có thể truy cập bản dùng thử miễn phí từ[đây](https://releases.aspose.com/).
 ### Làm cách nào tôi có thể nhận được giấy phép tạm thời cho Aspose.Tasks?
  Bạn có thể nhận được giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

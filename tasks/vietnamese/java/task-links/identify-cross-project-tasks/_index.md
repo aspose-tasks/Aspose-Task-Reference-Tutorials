@@ -44,10 +44,6 @@ url: /vi/java/task-links/identify-cross-project-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định các nhiệm vụ xuyên dự án trong Aspose.Tasks
 
 ## Giới thiệu
@@ -146,11 +142,3 @@ A: Truy cập diễn đàn hỗ trợ Aspose.Tasks **[đây](https://forum.aspos
 - [Tạo các phụ thuộc nhiệm vụ quản lý dự án trong Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Đặt ngày bắt đầu dự án và quản lý nhiệm vụ cha và con trong Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Tạo dự án MPP Java – Thay đổi tiến độ nhiệm vụ với Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ja/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks における Microsoft Project データベースの設定
 
 ## はじめに
@@ -129,10 +125,3 @@ A: 接続文字列の `ConnectTimeout` 値を増やし、必要に応じてバ�
 **最終更新日:** 2026-03-14  
 **テスト環境:** Aspose.Tasks 24.12 for .NET  
 **作成者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

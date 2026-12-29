@@ -13,10 +13,6 @@ weight: 14
 
 Let's craft.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.Tasks ile MPP Dosyalarını Okuma
 
 ## Introduction
@@ -109,10 +105,3 @@ A: Belirli işlevler veya değerlendirme süresi boyunca geçici bir lisans gere
 **Last Updated:** 2026-02-18  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

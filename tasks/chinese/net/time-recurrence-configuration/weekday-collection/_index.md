@@ -7,10 +7,6 @@ weight: 11
 url: /zh/net/time-recurrence-configuration/weekday-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Tasks 中的工作日
 
 ## 介绍
@@ -101,9 +97,3 @@ foreach (var weekDay in weekDaysArray)
 答：请参阅[.NET 文档的 Aspose.Tasks](https://reference.aspose.com/tasks/net/)获取详细信息。
 ### 问：如何获得 Aspose.Tasks for .NET 的临时许可证？
 答：您可以从以下机构获得临时许可证：[临时许可证页面](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

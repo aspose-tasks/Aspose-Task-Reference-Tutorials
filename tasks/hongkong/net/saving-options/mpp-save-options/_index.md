@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/saving-options/mpp-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 輕鬆保存 Aspose.Tasks 的 MS 項目選項
 
 ## 介紹
@@ -73,9 +69,3 @@ project.Save(stream, options);
 臨時許可證允許您不受任何限制地評估 Aspose.Tasks for .NET。您可以從以下位置取得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
 ### 在哪裡可以購買 Aspose.Tasks for .NET 的授權版本？
 您可以從以下位置購買 Aspose.Tasks for .NET 的授權版本：[這裡](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

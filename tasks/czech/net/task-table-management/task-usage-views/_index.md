@@ -7,10 +7,6 @@ weight: 24
 url: /cs/net/task-table-management/task-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Task Usage Views v Aspose.Tasks for .NET
 
 ## Úvod
@@ -81,9 +77,3 @@ Ano, Aspose.Tasks podporuje oblíbené formáty projektových souborů, jako jso
 Absolutně si můžete přizpůsobit nastavení časové osy pro jednotlivé úkoly v rámci vašeho projektu.
 ### Jak mohu získat podporu nebo vyhledat pomoc pro Aspose.Tasks?
  Navštivte[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) za podporu a vedení komunity.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

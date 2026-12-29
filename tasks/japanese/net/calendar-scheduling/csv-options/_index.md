@@ -49,10 +49,6 @@ url: /ja/net/calendar-scheduling/csv-options/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用したリソースの CSV エクスポート
 
 ## はじめに
@@ -182,8 +178,6 @@ A: Aspose.Tasks に関する支援や問い合わせは、[Aspose.Tasks フォ�
 **テスト環境:** Aspose.Tasks 24.10 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 ```
@@ -193,8 +187,3 @@ project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 - [Aspose.Tasks で MS Project のリソースを簡単に管理する](/tasks/net/resource-risk-analysis/managing-resources/)
 - [Aspose.Tasks でプロジェクト データをマスターする](/tasks/net/project-management-integration/project-data/)
 - [Aspose.Tasks ファイル形式オプション](/tasks/net/file-format-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -54,10 +54,6 @@ url: /ja/java/calendars/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カレンダー
 
 ## はじめに
@@ -201,10 +197,3 @@ A: 20.10 以降のすべての最新バージョンが完全な平日 API をサ
 - [Aspose.Tasks for Java でプロジェクトにカレンダーを追加](/tasks/java/calendars/create/)
 - [Aspose.Tasks で作業日と作業時間を決定](/tasks/java/calendars/working-hours/)
 - [Aspose.Tasks for Java でカスタム カレンダー例外を作成](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

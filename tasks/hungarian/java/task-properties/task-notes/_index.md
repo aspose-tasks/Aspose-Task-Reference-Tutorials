@@ -10,10 +10,6 @@ url: /hu/java/task-properties/task-notes/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektfeladat Java létrehozása – Feljegyzések a Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -104,10 +100,3 @@ A feladatfegyjegyzések kezelése az Aspose.Tasks for Java-ban egyszerű folyama
 **Last Updated:** 2026-03-03  
 **Tested With:** Aspose.Tasks for Java 24.11 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

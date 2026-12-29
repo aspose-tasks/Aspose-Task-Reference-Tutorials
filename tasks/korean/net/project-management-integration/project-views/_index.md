@@ -7,10 +7,6 @@ weight: 24
 url: /ko/net/project-management-integration/project-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 MS 프로젝트 보기 사용자 정의
 
 ## 소개
@@ -66,9 +62,3 @@ Aspose.Tasks for .NET을 .NET 애플리케이션에 통합하고 API를 활용�
  예, .NET용 Aspose.Tasks는 다음을 통해 포괄적인 문서와 지원을 제공합니다.[법정](https://forum.aspose.com/c/tasks/15) 그리고[문서 포털](https://reference.aspose.com/tasks/net/).
 ### 5. 구매하기 전에 Aspose.Tasks for .NET을 사용해 볼 수 있나요?
  예, 다음을 이용하실 수 있습니다.[무료 시험판](https://releases.aspose.com/) 구매 결정을 내리기 전에 .NET용 Aspose.Tasks의 기능을 평가해 보세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

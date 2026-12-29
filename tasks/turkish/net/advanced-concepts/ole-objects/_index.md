@@ -14,10 +14,6 @@ weight: 22
 
 Let's produce final content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET'te OLE Nesnelerini Nasıl Kaldırılır
 
 ## Giriş
@@ -185,13 +181,6 @@ C: Resmi Aspose.Tasks belgelerine ve `OleObject` ile `VisualObjectsPlacements` s
 ## Sonuç
 
 Aspose.Tasks for .NET'te **OLE nesnelerini kaldırma** ve OLE içeriğini yönetme konusunda ihtiyacınız olan her şeyi ele aldık. Adım adım örnekleri izleyerek OLE nesnelerini inceleyebilir, temizleyebilir ve görsel yerleşimlerini ayarlayabilirsiniz; böylece proje dosyalarınız daha hafif ve odaklı olur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -54,10 +54,6 @@ url: /ru/java/resource-assignments/assignment-cost/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вычислить отклонение и управлять стоимостью назначений с Aspose.Tasks
 
 ## Введение
@@ -176,15 +172,8 @@ A: Библиотека сохраняет сырые числовые знач�
 **Тестировано с:** Aspose.Tasks for Java 24.11  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Управление бюджетом назначения Java с помощью Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Управление затратами ресурсов MS Project с Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [Создание назначений ресурсов в Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

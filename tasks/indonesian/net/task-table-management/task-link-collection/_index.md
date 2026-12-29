@@ -7,10 +7,6 @@ weight: 19
 url: /id/net/task-table-management/task-link-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menangani Tautan Tugas di Aspose.Tasks
 
 ## Perkenalan
@@ -91,9 +87,3 @@ Saat ini, Aspose.Tasks mendukung tipe tautan tugas standar, dan tipe tautan kust
 Aspose.Tasks dapat menangani file proyek besar secara efisien dengan dampak kinerja minimal.
 ### Apakah ada forum komunitas untuk dukungan Aspose.Tasks?
  Ya, Anda dapat menemukan dukungan dan terlibat dengan komunitas di[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

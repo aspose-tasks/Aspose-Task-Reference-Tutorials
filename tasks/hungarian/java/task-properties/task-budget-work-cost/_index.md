@@ -10,10 +10,6 @@ url: /hu/java/task-properties/task-budget-work-cost/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kezelje a költségvetést, munkát és költséget az Aspose.Tasks Java-ban
 
 A projekt pénzügyeinek kezelése minden projektmenedzser alapvető feladata. Ebben az útmutatóban megtudja, **hogyan kezelje a költségvetést** feladatok, munka és erőforrások esetén az Aspose.Tasks Java API segítségével, valamint azt is, hogyan **számítsa ki a feladat költségét**, ha pontos pénzügyi jelentésre van szükség. A útmutató végére képes lesz olvasni, megjeleníteni és manipulálni a költségvetéshez kapcsolódó mezőket közvetlenül a Microsoft Project fájljaiból.
@@ -116,10 +112,3 @@ A: Tekintse meg a dokumentációt **[itt](https://reference.aspose.com/tasks/jav
 **Utoljára frissítve:** 2026-02-28  
 **Tesztelve ezzel:** Aspose.Tasks for Java 24.10  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

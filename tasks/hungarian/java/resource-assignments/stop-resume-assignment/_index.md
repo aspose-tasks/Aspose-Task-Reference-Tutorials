@@ -52,10 +52,6 @@ url: /hu/java/resource-assignments/stop-resume-assignment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk le a erőforrás hozzárendelést Java-ban – Újraindítás az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -171,9 +167,3 @@ Ezekkel a lépésekkel most már tudja, **hogyan állítsuk le a erőforrás hoz
 - [Erőforrás‑hozzárendelések létrehozása az Aspose.Tasks-ben](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Hogyan számítsuk ki a költségeltérést és kezeljük a hozzárendelési költségeket az Aspose.Tasks segítségével](/tasks/java/resource-assignments/assignment-cost/)
 - [Hogyan adjunk megjegyzéseket az erőforrás‑hozzárendelésekhez az Aspose.Tasks-ben](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

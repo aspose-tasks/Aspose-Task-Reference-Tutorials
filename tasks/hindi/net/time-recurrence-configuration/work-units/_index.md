@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में कार्य इकाई संचालन में महारत हासिल करना
 
 ## परिचय
@@ -63,9 +59,3 @@ Console.WriteLine("Working hours: " + workUnit.WorkingHours);
  पर जाकर Aspose.Tasks के लिए एक अस्थायी लाइसेंस प्राप्त करें[अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 ### कार्य इकाइयों को संभालने के लिए Aspose.Tasks क्या लाभ प्रदान करता है?
 Aspose.Tasks कार्य इकाइयों के साथ काम करने के लिए कार्यात्मकताओं का एक मजबूत सेट प्रदान करता है, जो परियोजना की समयसीमा, संसाधन आवंटन और समग्र परियोजना प्रबंधन पर सटीक नियंत्रण सक्षम करता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

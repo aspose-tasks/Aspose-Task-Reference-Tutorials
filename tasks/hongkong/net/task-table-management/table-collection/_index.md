@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/task-table-management/table-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中的掌握表集合指南
 
 ## 介紹
@@ -101,9 +97,3 @@ foreach (var table in list)
 答：是的，您可以使用project.Undo() 恢復會話期間所做的變更。
 ### Q：處理大型專案時是否有任何性能考量？
 答：為了獲得最佳效能，請考慮批次操作並避免不必要的迭代。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

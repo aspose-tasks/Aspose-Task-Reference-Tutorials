@@ -55,10 +55,6 @@ url: /hi/java/resource-management/resource-cost/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project में लागत प्रबंधन कैसे करें Aspose.Tasks for Java के साथ
 
 ## परिचय
@@ -168,9 +164,3 @@ Aspose.Tasks **30+ फ़ाइल फ़ॉर्मेट** (जैसे `.mp
 - [लागत विचलन की गणना कैसे करें और असाइनमेंट लागत प्रबंधित करें Aspose.Tasks के साथ](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks में टास्क के लिए बजट, कार्य, और लागत प्रबंधन](/tasks/java/task-properties/task-budget-work-cost/)
 - [Aspose.Tasks for Java के साथ प्रोजेक्ट में संसाधन जोड़ें](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

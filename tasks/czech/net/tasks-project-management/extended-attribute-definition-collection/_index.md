@@ -7,10 +7,6 @@ weight: 14
 url: /cs/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master Extended Attribute Definice MS Project v Aspose.Tasks
 
 ## Úvod
@@ -98,9 +94,3 @@ Odpověď: Rozšířené atributy lze samozřejmě použít k výpočtu vlastní
 A: Aspose.Tasks je kompatibilní s různými .NET frameworky, což zajišťuje flexibilitu a snadnou integraci.
 ### Otázka: Kde najdu další zdroje a podporu pro Aspose.Tasks?
  A: Můžete navštívit[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) pro podporu a prozkoumání dokumentace[tady](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

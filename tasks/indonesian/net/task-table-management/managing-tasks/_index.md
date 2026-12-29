@@ -7,10 +7,6 @@ weight: 15
 url: /id/net/task-table-management/managing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Tugas di Aspose.Tasks
 
 ## Perkenalan
@@ -150,9 +146,3 @@ J: Ya, Aspose.Tasks mendukung berbagai kerangka .NET, memastikan kompatibilitas 
 J: Tentu saja! Aspose.Tasks menyediakan opsi penyesuaian yang luas untuk properti tugas. Periksa dokumentasi untuk lebih jelasnya.
 ### T: Bagaimana cara mendapatkan dukungan untuk Aspose.Tasks?
  J: Kunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) untuk dukungan dan diskusi komunitas.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

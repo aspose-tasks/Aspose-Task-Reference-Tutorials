@@ -67,10 +67,6 @@ url: /hu/java/currency/currency-symbols/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MPP pénznem szimbólum kinyerése Aspose.Tasks for Java segítségével
 
 ## Bevezetés
@@ -167,11 +163,3 @@ A: Ideiglenes licenceket a [Aspose ideiglenes licenc oldalán](https://purchase.
 - [Java projekt tulajdonságok – Metaadatok olvasása Aspose.Tasks segítségével](/tasks/java/project-properties/)
 - [Hogyan nyerjünk ki pénznemet MS Projectből Aspose.Tasks segítségével](/tasks/java/currency/currency-codes/)
 - [Projekt kezdő dátum beállítása MS Projectben Aspose.Tasks for Java használatával](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

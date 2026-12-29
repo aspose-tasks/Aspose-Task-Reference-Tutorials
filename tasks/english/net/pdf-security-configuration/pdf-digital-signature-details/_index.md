@@ -7,10 +7,6 @@ weight: 10
 url: /net/pdf-security-configuration/pdf-digital-signature-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configure MS Project PDF Digital Signature with Aspose.Tasks
 
 ## Introduction
@@ -90,10 +86,3 @@ A: Yes, you can customize the appearance of the digital signature, including tex
 A: No, once a digital signature is applied to a PDF, it cannot be removed or updated. However, you can add additional signatures if needed.
 ### Q: Are there any limitations on the size or complexity of the Microsoft Project file?
 A: Aspose.Tasks can handle Microsoft Project files of various sizes and complexities without limitations. However, performance may vary depending on the hardware and resources available.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

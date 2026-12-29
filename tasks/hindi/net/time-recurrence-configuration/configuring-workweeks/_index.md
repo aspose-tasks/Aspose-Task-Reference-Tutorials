@@ -7,10 +7,6 @@ weight: 16
 url: /hi/net/time-recurrence-configuration/configuring-workweeks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में वर्कवीक कॉन्फ़िगरेशन में महारत हासिल करना
 
 ## परिचय
@@ -96,9 +92,3 @@ foreach (var workWeek in calendar.WorkWeeks)
 वर्तमान संस्करण के अनुसार, किसी प्रोजेक्ट में आपके द्वारा कॉन्फ़िगर किए जा सकने वाले कार्य सप्ताहों की संख्या पर कोई पूर्वनिर्धारित सीमा नहीं है।
 ### क्या सामान्य कार्य सप्ताहों के लिए कोई अंतर्निहित टेम्पलेट हैं?
 हां, Aspose.Tasks में एक मानक कैलेंडर टेम्पलेट शामिल है जिसे आप अपने प्रोजेक्ट के लिए शुरुआती बिंदु के रूप में उपयोग कर सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

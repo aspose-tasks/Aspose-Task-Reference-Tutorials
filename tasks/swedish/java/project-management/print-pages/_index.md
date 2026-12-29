@@ -7,10 +7,6 @@ weight: 22
 url: /sv/java/project-management/print-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skriv ut sidor för att separera bild i Aspose.Tasks
 
 ## Introduktion
@@ -83,9 +79,3 @@ S: Ja, du kan enkelt integrera Aspose.Tasks för Java i ditt Maven- eller Gradle
 S: Ja, Aspose.Tasks för Java stöder export av projektdata till olika format som PDF, HTML, XLSX, etc., vilket ger flexibilitet i datavisualisering och rapportering.
 ### F: Finns det något community-stöd tillgängligt för Aspose.Tasks för Java?
  S: Ja, du kan hitta communitysupport, ställa frågor och engagera dig med andra användare på[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

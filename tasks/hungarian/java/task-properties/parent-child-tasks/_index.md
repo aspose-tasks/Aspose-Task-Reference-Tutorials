@@ -11,10 +11,6 @@ url: /hu/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Állítsa be a projekt kezdő dátumát és kezelje a szülő‑ és gyermekfeladatokat az Aspose.Tasks‑ben
 
 ## Bevezetés
@@ -157,10 +153,3 @@ A: Minden legújabb verzió (2022‑2026) támogatja a mentést MPP‑ként; ell
 **Utoljára frissítve:** 2026-02-23  
 **Tesztelve:** Aspose.Tasks for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

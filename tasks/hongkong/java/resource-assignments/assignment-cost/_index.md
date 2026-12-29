@@ -52,10 +52,6 @@ url: /zh-hant/java/resource-assignments/assignment-cost/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何計算差異並管理 Aspose.Tasks 的指派成本
 
 ## 簡介
@@ -177,15 +173,8 @@ A: 函式庫僅儲存原始數值；您必須自行在呈現前套用任何必�
 **測試環境：** Aspose.Tasks for Java 24.11  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.Tasks 管理指派預算（Java）](/tasks/java/resource-assignments/assignment-budget/)
 - [使用 Aspose.Tasks for Java 管理 MS Project 資源成本](/tasks/java/resource-management/resource-cost/)
 - [在 Aspose.Tasks 中建立資源指派](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 24
 url: /nl/net/tasks-project-management/gridlines-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pas projectrasterlijnen aan met Aspose.Tasks voor .NET
 
 ## Invoering
@@ -75,9 +71,3 @@ EEN: Absoluut. Aspose.Tasks biedt uitgebreide opties om rasterlijnen aan te pass
 EEN: Zeker. Met Aspose.Tasks kunt u logica integreren om rasterlijninstellingen dynamisch aan te passen op basis van projectgegevens of door de gebruiker gedefinieerde criteria.
 ### Vraag: Waar kan ik meer bronnen en ondersteuning vinden voor Aspose.Tasks voor .NET?
  A: U kunt de[documentatie](https://reference.aspose.com/tasks/net/) voor uitgebreide gidsen, bezoek de[Helpforum](https://forum.aspose.com/c/tasks/15) voor hulp, of overweeg om een[tijdelijke licentie](https://purchase.aspose.com/temporary-license/) voor uitgebreide evaluatie.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

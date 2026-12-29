@@ -7,10 +7,6 @@ weight: 16
 url: /el/net/rate-recurring-tasks/report-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master MS Project Reporting με Aspose.Tasks
 
 ## Εισαγωγή
@@ -61,9 +57,3 @@ using (var stream = new FileStream(OutDir + "Burndown_out.pdf", FileMode.Create)
  Α: Μπορείτε να λάβετε υποστήριξη από την κοινότητα[εδώ](https://forum.aspose.com/c/tasks/15).
 ### Ε5: Πώς μπορώ να κατεβάσω το Aspose.Tasks για .NET;
  Α: Μπορείτε να κάνετε λήψη του Aspose.Tasks για .NET από[εδώ](https://releases.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

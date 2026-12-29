@@ -8,10 +8,6 @@ url: /cs/java/vba-integration/work-with-vba/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst VBA pomocí Aspose.Tasks pro Java
 
 ## Úvod
@@ -153,10 +149,3 @@ Ano, dočasnou licenci můžete získat [zde](https://purchase.aspose.com/tempor
 **Last Updated:** 2026-03-14  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

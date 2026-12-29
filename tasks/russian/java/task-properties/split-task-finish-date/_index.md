@@ -12,9 +12,7 @@ weight: 28
 
  exactly.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Разделение даты завершения задачи в Aspose.Tasks
 
@@ -118,10 +116,3 @@ A5: Да, вы можете приобрести её [здесь](https://purch
 **Последнее обновление:** 2026-02-26  
 **Тестировано с:** Aspose.Tasks for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

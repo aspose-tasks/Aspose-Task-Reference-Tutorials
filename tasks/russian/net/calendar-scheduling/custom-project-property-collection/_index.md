@@ -74,10 +74,6 @@ url: /ru/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить пользовательское свойство в Aspose.Tasks для .NET
 
 ## Введение
@@ -234,10 +230,3 @@ project.CustomProps.Clear();
 - [Как читать встроенные свойства проекта с помощью Aspose.Tasks для .NET](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [Управление коллекцией атрибутов MS Project в Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [Типы пользовательских полей Aspose.Tasks – Календарь и планирование](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

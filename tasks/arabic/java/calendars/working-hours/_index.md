@@ -64,10 +64,6 @@ url: /ar/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة تقويم العطلات وتحديد أيام العمل
 
 إدارة تقاويم المشاريع هي جزء أساسي من تخطيط المشروع الناجح. في هذا البرنامج التعليمي ستقوم **بإضافة تقويم العطلات**، **تحديد أيام العمل** لأي مهمة، و**استخراج ساعات العمل** من تقويم MS Project باستخدام Aspose.Tasks for Java. في نهاية الدليل ستكون قادرًا على **حساب مدة المهمة**، تخصيص ساعات العمل، وتحميل **ملف MPP** بشكل موثوق لاسترجاع البيانات التي تحتاجها — كل ذلك دون تثبيت Microsoft Project.
@@ -215,10 +211,3 @@ System.out.println();
 - [إضافة تقويم إلى المشروع باستخدام Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [إضافة عطلات إلى التقويم وحفظه كملف MPP باستخدام Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
 - [إنشاء استثناءات تقويم مخصصة باستخدام Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

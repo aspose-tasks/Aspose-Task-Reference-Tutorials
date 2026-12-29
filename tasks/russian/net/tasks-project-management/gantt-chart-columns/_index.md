@@ -7,10 +7,6 @@ weight: 21
 url: /ru/net/tasks-project-management/gantt-chart-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройте столбцы диаграммы Ганта с помощью Aspose.Tasks
 
 ## Введение
@@ -105,9 +101,3 @@ project.Save(DataDir + "WorkWithGanttChartColumn_out.csv", options);
 О: Aspose.Tasks for .NET предлагает широкие возможности настройки, позволяющие добавлять значительное количество столбцов в диаграммы Ганта без ограничений.
 ### Вопрос: Где я могу найти дополнительную поддержку и ресурсы для Aspose.Tasks для .NET?
 О: Вы можете изучить документацию, форумы сообщества и каналы поддержки, предоставляемые Aspose.Tasks для .NET, чтобы получить доступ к обширным ресурсам и помощи.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

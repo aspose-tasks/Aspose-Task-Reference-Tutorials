@@ -7,10 +7,6 @@ weight: 23
 url: /ru/net/task-table-management/task-start-date-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка типов даты начала задач в Aspose.Tasks
 
 В динамичном мире управления проектами установка правильной даты начала задач имеет решающее значение. Aspose.Tasks для .NET предоставляет мощное решение для простой настройки типов дат начала задач. В этом руководстве мы проведем вас через весь процесс, разбив его на простые шаги, чтобы обеспечить плавную интеграцию.
@@ -58,9 +54,3 @@ project.Save(DataDir + "SetAttributesForNewTasks_out.xml", SaveFileFormat.Xml);
  Обратитесь к документации[здесь](https://reference.aspose.com/tasks/net/) за более глубокое понимание Aspose.Tasks для .NET.
 ### В5: Могу ли я получить временную лицензию на Aspose.Tasks?
  Да, вы можете получить временную лицензию[здесь](https://purchase.aspose.com/temporary-license/) для целей тестирования и оценки.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

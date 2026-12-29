@@ -9,10 +9,6 @@ url: /ko/java/project-file-operations/render-data-format-24bppRgb/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 품질 향상 – Aspose.Tasks로 프로젝트 이미지 저장 (24bppRgb)
 
 ## 소개
@@ -115,10 +111,3 @@ A: [Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15)에서 지원을 �
 **마지막 업데이트:** 2026-03-21  
 **테스트 환경:** Aspose.Tasks for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,10 +12,6 @@ url: /ja/net/calendar-scheduling/calendar-exception-collection/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasksで標準カレンダーを設定し例外を処理する
 
 ## はじめに
@@ -170,10 +166,3 @@ A: はい、例外内の個々の日に対してカスタム作業時間を指�
 **最終更新日:** 2026-04-09  
 **テスト環境:** Aspose.Tasks 24.12 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

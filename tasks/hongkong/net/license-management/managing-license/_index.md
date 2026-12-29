@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/license-management/managing-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks .NET 中管理 MS 專案許可證
 
 ## 介紹
@@ -104,9 +100,3 @@ public void ApplyLicenseUsingStream()
 ### Q：我可以為多個應用程式使用同一個許可證文件嗎？
 
 答：是的，您可以在同一被授權人開發的多個應用程式中使用相同的許可證文件。但是，請確保您的授權符合 Aspose 指定的使用條款。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

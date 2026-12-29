@@ -22,9 +22,7 @@ Now produce final content with all translations.
 
 Make sure to keep shortcodes unchanged.
 
-Let's assemble.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's assemble.
 
 # Pengaturan Database Microsoft Project di Aspose.Tasks
 
@@ -142,10 +140,3 @@ A5: Anda dapat menjelajahi dokumentasi komprehensif [here](https://reference.asp
 **Terakhir Diperbarui:** 2026-03-14  
 **Diuji Dengan:** Aspose.Tasks 24.12 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

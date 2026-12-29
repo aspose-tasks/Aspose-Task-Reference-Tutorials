@@ -7,10 +7,6 @@ weight: 12
 url: /ko/net/tasks-project-management/extended-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 MS 프로젝트 속성 컬렉션 관리
 
 ## 소개
@@ -111,9 +107,3 @@ A: .NET용 Aspose.Tasks는 작업당 확장 속성 수에 본질적인 제한을
 A: 예, .NET용 Aspose.Tasks는 다양한 버전에서 MS Project 파일 형식을 지원합니다.
 ### Q: Aspose.Tasks for .NET에 사용할 수 있는 평가판이 있습니까?
  A: 예, 다음에서 무료 평가판을 다운로드할 수 있습니다.[여기](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

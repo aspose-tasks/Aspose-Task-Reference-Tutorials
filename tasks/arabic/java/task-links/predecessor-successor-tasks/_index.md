@@ -68,10 +68,6 @@ url: /ar/java/task-links/predecessor-successor-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة تبعيات مهام المشروع عبر Aspose.Tasks for Java
 
 ## مقدمة
@@ -171,10 +167,3 @@ for (TaskLink tsklnk : allinks) {
 - [إنشاء تبعيات مهام إدارة المشروع في Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [تحديد تاريخ بدء المشروع وإدارة المهام الأصلية والفرعية في Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [قراءة وتعيين أولويات المهام باستخدام Aspose.Tasks for Java](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

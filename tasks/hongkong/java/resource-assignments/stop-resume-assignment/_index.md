@@ -48,10 +48,6 @@ url: /zh-hant/java/resource-assignments/stop-resume-assignment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何停止資源指派（Java） – 使用 Aspose.Tasks 重新啟動
 
 ## 簡介
@@ -167,8 +163,3 @@ A: 當然。`Asn` 列舉提供所有指派欄位的常數，例如 `Asn.START`�
 - [在 Aspose.Tasks 中建立資源指派](/tasks/java/resource-assignments/create-resource-assignments/)
 - [如何計算成本差異並管理指派成本（Aspose.Tasks）](/tasks/java/resource-assignments/assignment-cost/)
 - [如何在 Aspose.Tasks 中為資源指派新增備註](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

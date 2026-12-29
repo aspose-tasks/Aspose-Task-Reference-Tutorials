@@ -7,10 +7,6 @@ weight: 21
 url: /vi/net/tasks-project-management/gantt-chart-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh các cột biểu đồ Gantt bằng Aspose.Tasks
 
 ## Giới thiệu
@@ -105,9 +101,3 @@ Trả lời: Aspose.Tasks cho .NET cung cấp các API và tính năng toàn di�
 Đáp: Aspose.Tasks dành cho .NET cung cấp các tùy chọn tùy chỉnh mở rộng, cho phép bạn thêm một số lượng cột đáng kể vào biểu đồ Gantt mà không bị giới hạn.
 ### Câu hỏi: Tôi có thể tìm nguồn hỗ trợ và tài nguyên bổ sung cho Aspose.Tasks cho .NET ở đâu?
 Trả lời: Bạn có thể khám phá tài liệu, diễn đàn cộng đồng và các kênh hỗ trợ do Aspose.Tasks cung cấp cho .NET để truy cập các tài nguyên và hỗ trợ toàn diện.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

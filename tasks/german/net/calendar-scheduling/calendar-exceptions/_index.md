@@ -13,10 +13,6 @@ url: /de/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kalenderausnahme löschen mit Aspose.Tasks
 
 ## Einführung
@@ -193,10 +189,3 @@ Wir haben den gesamten Lebenszyklus von **Kalenderausnahmen löschen**‑Operati
 **Zuletzt aktualisiert:** 2026-04-13  
 **Getestet mit:** Aspose.Tasks für .NET (neueste Version)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

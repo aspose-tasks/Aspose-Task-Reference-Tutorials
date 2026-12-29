@@ -7,10 +7,6 @@ weight: 30
 url: /zh-hant/net/calendar-scheduling/duration-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中的持續時間處理
 
 ## 介紹
@@ -162,9 +158,3 @@ A4：是的，Aspose.Tasks 支援讀取和寫入各種格式的 Microsoft Projec
 ### Q5：Aspose.Tasks for .NET 有試用版嗎？
 
 A5：是的，您可以從以下位置獲得 Aspose.Tasks for .NET 的免費試用版：[這裡](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

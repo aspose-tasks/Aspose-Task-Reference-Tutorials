@@ -58,10 +58,6 @@ url: /tr/java/project-configuration/create-save-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose'ı nasıl kullanılır: boş proje oluşturma ve akışa kaydetme
 
 ## Giriş
@@ -187,11 +183,3 @@ C: Kütüphane, `Xml` formatında kaydederken çıktıyı resmi şemaya karşı 
 - [Aspose.Tasks for Java kullanarak MS Project'te Proje Başlangıç Tarihini Ayarla](/tasks/java/project-properties/write-project-info/)
 - [Aspose.Tasks ile Projeyi PDF olarak Kaydetme – Dışa Aktarma Kılavuzu](/tasks/java/project-file-operations/save-as-pdf/)
 - [Aspose.Tasks ile Proje Oluşturma – Yeni Görev Özelliklerini Ayarlama](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

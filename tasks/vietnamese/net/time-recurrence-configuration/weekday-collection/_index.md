@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/time-recurrence-configuration/weekday-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững các ngày trong tuần trong Aspose.Tasks
 
 ## Giới thiệu
@@ -101,9 +97,3 @@ Trả lời: Aspose.Tasks chủ yếu hỗ trợ các ngôn ngữ .NET, nhưng n
  Đáp: Hãy tham khảo[Aspose.Tasks cho tài liệu .NET](https://reference.aspose.com/tasks/net/) để biết thông tin chi tiết.
 ### Câu hỏi: Làm cách nào để có được giấy phép tạm thời cho Aspose.Tasks cho .NET?
  Đáp: Bạn có thể xin giấy phép tạm thời từ[trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

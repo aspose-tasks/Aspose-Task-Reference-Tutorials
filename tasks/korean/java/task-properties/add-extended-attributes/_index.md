@@ -49,10 +49,6 @@ url: /ko/java/task-properties/add-extended-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Java를 사용하여 작업 확장 속성 만들기
 
 ## 소개
@@ -193,11 +189,3 @@ project.save(dataDir + "PlainTextExtendedAttribute_out.mpp", SaveFileFormat.Mpp)
 - [Java 프로젝트 관리에서 사용자 정의 열 및 확장 속성](/tasks/java/project-management/extended-attributes/)
 - [Aspose.Tasks for Java로 확장 작업 속성 읽기](/tasks/java/task-properties/extended-task-attributes/)
 - [프로젝트 aspose.tasks 만들기 – 새 작업 속성 설정](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

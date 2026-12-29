@@ -7,10 +7,6 @@ weight: 21
 url: /tr/net/project-management-integration/project-online-exceptions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Project Çevrimiçi İstisnalarını Yönetme
 
 ## giriiş
@@ -80,9 +76,3 @@ C: Evet, Aspose.Tasks, Microsoft Project, Primavera ve daha fazlası dahil olmak
 C: Aspose.Tasks topluluk forumundan destek alabilirsiniz[Burada](https://forum.aspose.com/c/tasks/15).
 ### S: Aspose.Tasks lisansını nasıl satın alabilirim?
  C: Aspose.Tasks için lisansı şu adresten satın alabilirsiniz:[satın alma sayfası](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

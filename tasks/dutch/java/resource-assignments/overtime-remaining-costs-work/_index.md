@@ -66,10 +66,6 @@ url: /nl/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Overtime en Werk Kosten te Monitoren met Aspose.Tasks
 
 In deze tutorial leer je **hoe je overtime kunt monitoren** en werk kosten met Aspose.Tasks voor Java. We lopen door het laden van een MPP‑bestand, het itereren over resource‑toewijzingen, en het extraheren van overtime, resterend werk en kostengegevens zodat je projecten op schema en binnen budget kunt houden.
@@ -197,14 +193,8 @@ Het monitoren van overtime, resterende kosten en werk is een hoeksteen van effec
 **Getest Met:** Aspose.Tasks for Java 24.12  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde Tutorials
 
 - [Beheer MS Project Resource Kosten met Aspose.Tasks voor Java](/tasks/java/resource-management/resource-cost/)
 - [Hoe Kostenvariatie te Berekenen en Toewijzingskosten te Beheren met Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Resource toevoegen aan project met Aspose.Tasks voor Java](/tasks/java/resource-management/create-resources/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

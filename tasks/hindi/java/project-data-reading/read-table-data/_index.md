@@ -39,10 +39,6 @@ url: /hi/java/project-data-reading/read-table-data/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में टेबल फ़ील्ड प्राप्त करने और टेबल डेटा पढ़ने का तरीका
 
 ## परिचय
@@ -159,8 +155,3 @@ A: प्रत्येक `TableField` की `getVisible()` मेथड (न
 - [How to Read Project Information from Microsoft Project with Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [Read microsoft project database with Aspose.Tasks for Java](/tasks/java/project-data-reading/read-project-database/)
 - [java read access database: Read Project Data with Aspose.Tasks](/tasks/java/project-data-reading/read-access-database/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

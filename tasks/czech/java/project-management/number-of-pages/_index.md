@@ -14,10 +14,6 @@ url: /cs/java/project-management/number-of-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spočítat stránky v Javě s Aspose.Tasks
 
 ## Úvod
@@ -126,10 +122,3 @@ Zvládnutím pracovního postupu **how to count pages** můžete programově ur�
 **Poslední aktualizace:** 2026-04-24  
 **Testováno s:** Aspose.Tasks 24.12 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

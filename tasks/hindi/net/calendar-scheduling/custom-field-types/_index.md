@@ -64,10 +64,6 @@ url: /hi/net/calendar-scheduling/custom-field-types/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में कस्टम फ़ील्ड प्रकार कैसे जोड़ें
 
 ## परिचय
@@ -165,15 +161,8 @@ project.ExtendedAttributes.Add(definition);
 **परीक्षण किया गया:** Aspose.Tasks 24.12 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Tasks में MS Project के विस्तारित एट्रिब्यूट परिभाषाओं में महारत हासिल करें](/tasks/net/tasks-project-management/extended-attribute-definition-collection/)
 - [Aspose.Tasks के साथ MS Project विस्तारित एट्रिब्यूट्स को मैनीपुलेट करें](/tasks/net/tasks-project-management/working-with-extended-attributes/)
 - [Aspose.Tasks में फ़ील्ड हेल्पर MS Project इंटीग्रेशन](/tasks/net/tasks-project-management/field-helper/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /sv/java/task-properties/read-write-general-properties/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa uppgift Aspose Java – Mästra uppgiftsegenskaper
 
 ## Introduktion
@@ -147,10 +143,3 @@ I den här handledningen har vi gått igenom de grundläggande stegen för att *
 **Senast uppdaterad:** 2026-02-26  
 **Testad med:** Aspose.Tasks for Java 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,9 +14,7 @@ weight: 13
 
 Also keep URLs unchanged.
 
-Now produce final.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final.
 
 # aspose tasks java: Leitura sem esforço de dados do MS Project Online
 
@@ -127,10 +125,3 @@ for (ProjectInfo p : reader.getProjectList()) {
 **Última atualização:** 2026-02-18  
 **Testado com:** Aspose.Tasks for Java 24.11 (mais recente no momento da escrita)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

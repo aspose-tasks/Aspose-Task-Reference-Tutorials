@@ -10,10 +10,6 @@ url: /ru/java/task-properties/manage-durations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить задачу в проект и управлять длительностью с Aspose.Tasks
 
 ## Введение
@@ -138,10 +134,3 @@ Aspose.Tasks совместима с Java 6 и более новыми верс�
 **Последнее обновление:** 2026-02-20  
 **Тестировано с:** Aspose.Tasks for Java (latest)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

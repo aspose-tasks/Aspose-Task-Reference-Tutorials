@@ -72,10 +72,6 @@ url: /ru/java/task-properties/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Свойства задачи
 
 ## Введение
@@ -300,9 +296,3 @@ A: Любая версия Aspose.Tasks, выпущенная после 2022 г
 - [Как создать проект aspose.tasks – Установить новые атрибуты задачи](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Создание зависимостей задач управления проектом в Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Чтение и установка приоритетов задач с Aspose.Tasks для Java](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

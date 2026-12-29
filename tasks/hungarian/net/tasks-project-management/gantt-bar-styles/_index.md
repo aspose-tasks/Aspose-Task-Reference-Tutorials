@@ -7,10 +7,6 @@ weight: 20
 url: /hu/net/tasks-project-management/gantt-bar-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gantt bárstílusok testreszabása az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -74,9 +70,3 @@ V: Az Aspose.Tasks kompatibilis a Microsoft Project különféle verzióival, bi
 V: Igen, az Aspose.Tasks API-k segítségével új egyéni sávstílusokat hozhat létre, és testreszabhatja azok tulajdonságait a projekt igényei szerint.
 ### K: Az Aspose.Tasks támogat más projektmenedzsment funkciókat a Gantt-diagramokon kívül?
 V: Igen, az Aspose.Tasks szolgáltatások átfogó készletét kínálja a projektmenedzsment adatokkal való munkavégzéshez, beleértve a feladatütemezést, az erőforrás-kezelést és a projektelemzést.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

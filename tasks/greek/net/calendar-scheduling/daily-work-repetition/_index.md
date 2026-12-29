@@ -7,10 +7,6 @@ weight: 26
 url: /el/net/calendar-scheduling/daily-work-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθημερινή επανάληψη εργασίας στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -104,9 +100,3 @@ A4: Απολύτως, το Aspose.Tasks προσφέρει υποστήριξη 
 ### Ε5: Το Aspose.Tasks προσφέρει τεχνική υποστήριξη;
 
 A5: Ναι, το Aspose.Tasks παρέχει ολοκληρωμένη τεχνική υποστήριξη μέσω του φόρουμ του, όπου μπορείτε να αναζητήσετε βοήθεια, να μοιραστείτε εμπειρίες και να αλληλεπιδράσετε με άλλους χρήστες.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

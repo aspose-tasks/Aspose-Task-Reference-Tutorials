@@ -10,10 +10,6 @@ url: /hu/java/project-file-operations/retrieve-calendar-info/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose.Tasks-et a MS Project naptárinformációk lekéréséhez
 
 ## Bevezetés
@@ -157,10 +153,3 @@ Az alábbi lépések követésével **most már tudod, hogyan használjuk az Asp
 **Utoljára frissítve:** 2026-03-27  
 **Tesztelve:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

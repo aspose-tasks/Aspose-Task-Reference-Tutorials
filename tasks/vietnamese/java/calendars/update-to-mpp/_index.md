@@ -79,10 +79,6 @@ url: /vi/java/calendars/update-to-mpp/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm ngày nghỉ vào lịch và lưu dưới dạng MPP với Aspose.Tasks
 
 ## Giới thiệu
@@ -229,15 +225,8 @@ System.out.println("Process completed Successfully");
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Thêm lịch vào dự án với Aspose.Tasks cho Java](/tasks/java/calendars/create/)
 - [Cách xác định ngày trong tuần trong Lịch MS Project – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Tạo ngoại lệ lịch tùy chỉnh với Aspose.Tasks cho Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

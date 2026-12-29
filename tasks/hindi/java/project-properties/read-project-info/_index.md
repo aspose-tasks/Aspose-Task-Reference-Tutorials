@@ -14,10 +14,6 @@ url: /hi/java/project-properties/read-project-info/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Microsoft Project से Aspose.Tasks for Java के साथ प्रोजेक्ट जानकारी कैसे पढ़ें
 
 ## परिचय
@@ -123,10 +119,3 @@ System.out.println("Calendar: " + project.get(Prj.CALENDAR).getName());
 **अंतिम अपडेट:** 2026-04-24  
 **परीक्षण किया गया:** Aspose.Tasks for Java 24.10  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

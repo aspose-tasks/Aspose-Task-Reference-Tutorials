@@ -48,10 +48,6 @@ url: /zh-hant/java/formulas/evaluation-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 公式中新增延伸屬性
 
 ## 介紹
@@ -161,11 +157,3 @@ A: 能，您可從 Aspose 官方網站的 [Aspose temporary license page](https:
 - [Custom columns and extended attributes in Java project management](/tasks/java/project-management/extended-attributes/)
 - [Read Extended Task Attributes with Aspose.Tasks for Java](/tasks/java/task-properties/extended-task-attributes/)
 - [How to Use Aspose.Tasks for Java – Add Extended Attributes to Resource Assignments](/tasks/java/resource-assignments/add-extended-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

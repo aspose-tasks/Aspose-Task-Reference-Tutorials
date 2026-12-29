@@ -75,10 +75,6 @@ url: /vi/java/calendar-exceptions/define-weekdays/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lịch Ngày Không Làm Việc – Tạo Lịch Dự Án Aspose
 
 ### Giới thiệu
@@ -206,10 +202,3 @@ Bằng cách thực hiện các bước này, bạn đã biết cách **schedule
 - [Thêm lịch vào dự án với Aspose.Tasks cho Java](/tasks/java/calendars/create/)
 - [Tạo Ngoại lệ Lịch cho Aspose cho Java](/tasks/java/calendar-exceptions/add-remove/)
 - [Cách Đặt Lịch và Định nghĩa Ngày trong Tuần trong MS Project với Aspose.Tasks](/tasks/java/calendars/define-weekdays/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

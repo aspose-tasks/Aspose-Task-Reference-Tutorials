@@ -7,10 +7,6 @@ weight: 13
 url: /it/net/saving-options/pdf-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversione semplice da MS Project a PDF in Aspose.Tasks
 
 ## introduzione
@@ -77,9 +73,3 @@ A: Assolutamente, puoi automatizzare il processo di conversione di più file di 
 R: Sì, oltre al PDF, puoi convertire i file Microsoft Project in vari formati tra cui XLSX, HTML e immagini.
 ### D: È disponibile il supporto tecnico per Aspose.Tasks per .NET?
  R: Sì, puoi ottenere supporto tecnico dal forum Aspose.Tasks[Qui](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

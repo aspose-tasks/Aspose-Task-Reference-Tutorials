@@ -47,10 +47,6 @@ url: /it/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il tipo di vincolo C# con Aspose.Tasks
 
 Quando hai bisogno di **impostare il tipo di vincolo C#** in un programma di progetto, Aspose.Tasks per .NET ti offre un modo pulito e programmatico per controllare le date delle attività. In questo tutorial ti guideremo passo passo — caricando un progetto, applicando un vincolo e salvando il risultato — così potrai gestire sia programmi semplici che complessi con fiducia.
@@ -149,8 +145,6 @@ R: Puoi ottenere supporto visitando il loro [forum](https://forum.aspose.com/c/t
 **Testato con:** Aspose.Tasks 24.11 for .NET  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -163,8 +157,3 @@ using Aspose.Tasks.Visualization;
 - [Calendario e pianificazione Aspose.Tasks](/tasks/net/calendar-scheduling/)
 - [Configurazione dei tipi di data di inizio attività in Aspose.Tasks](/tasks/net/task-table-management/task-start-date-types/)
 - [Recupero delle informazioni sul file MS Project in Aspose.Tasks](/tasks/net/project-management-integration/project-file-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

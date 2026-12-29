@@ -7,10 +7,6 @@ weight: 13
 url: /th/net/outline-code-page-settings/outline-code-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรวบรวมคำจำกัดความของโค้ดโครงร่างใน Aspose.Tasks .NET
 
 ## การแนะนำ
@@ -89,9 +85,3 @@ project.Save(DataDir + "ModifiedOutlineCodes.mpp", SaveFileFormat.MPP);
 ตอบ: Aspose.Tasks for .NET ไม่ได้กำหนดข้อจำกัดเฉพาะใดๆ เกี่ยวกับจำนวนคำจำกัดความของโค้ดเค้าร่างที่คุณสามารถเพิ่มลงในโปรเจ็กต์ได้ อย่างไรก็ตาม ให้พิจารณาผลกระทบของประสิทธิภาพการทำงานเมื่อทำงานกับคำจำกัดความจำนวนมาก
 ### ถาม: ฉันสามารถใช้คำจำกัดความโค้ดเค้าร่างเพื่อจัดกลุ่มงานตามเกณฑ์ที่กำหนดเองได้หรือไม่
 ตอบ: ได้ คำจำกัดความของโค้ดโครงร่างช่วยให้คุณสามารถจัดหมวดหมู่งานตามเกณฑ์ที่กำหนดเองได้ ซึ่งให้ความยืดหยุ่นในการจัดระเบียบข้อมูลโครงการ ## ซอร์สโค้ดที่สมบูรณ์
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ url: /id/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca Skala Tarif dan Menulis Skala Tarif untuk Penugasan Sumber Daya di Aspose.Tasks
 
 Dalam tutorial ini Anda akan menemukan **cara membaca tarif** pengaturan skala dan menyesuaikannya untuk penugasan sumber daya menggunakan Aspose.Tasks untuk Java. Baik Anda sedang membangun penjadwal, alat pelaporan, atau sekadar perlu mengotomatisasi pembaruan proyek, menguasai manipulasi skala tarif memberi Anda kontrol terperinci atas sumber daya material dan kerja.
@@ -190,11 +186,3 @@ A: Ya, Anda dapat menemukan dukungan dan berinteraksi dengan pengguna lain di fo
 - [Buat Penugasan Sumber Daya di Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Cara Memodifikasi Penugasan – Baca Sumber Daya Bersama dengan Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Cara Menambahkan Catatan ke Penugasan Sumber Daya di Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

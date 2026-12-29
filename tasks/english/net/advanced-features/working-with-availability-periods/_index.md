@@ -12,10 +12,6 @@ keywords:
 - configure work schedule
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Resource to Project and Set Availability in Aspose.Tasks
 
 ## Introduction
@@ -132,10 +128,3 @@ A5: Yes, temporary licenses are available [here](https://purchase.aspose.com/tem
 **Last Updated:** 2026-04-06  
 **Tested With:** Aspose.Tasks for .NET (latest stable release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

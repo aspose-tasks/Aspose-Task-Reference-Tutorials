@@ -12,10 +12,6 @@ url: /ja/java/project-management/fiscal-year-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMLの保存方法とAspose.Tasksでの会計年度の管理
 
 ## はじめに
@@ -129,10 +125,3 @@ Aspose.Tasks for Java における会計年度プロパティの管理は簡単�
 **最終更新日:** 2026-04-01  
 **テスト環境:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

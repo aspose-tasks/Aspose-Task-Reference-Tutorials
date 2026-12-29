@@ -40,10 +40,6 @@ url: /sv/java/resource-assignments/timephased-data-generation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ändrar kontur i Aspose.Tasks för tidsfasdata
 
 ## Introduktion
@@ -221,15 +217,8 @@ A: Ja, du kan besöka [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 
 **Testad med:** Aspose.Tasks för Java (senaste versionen)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Skapa resursallokeringar i Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Läs tidsfasdata för resurser i Aspose.Tasks](/tasks/java/resource-management/read-timephased-data/)
 - [Hur man stoppar allokering och återupptar resursallokeringar i Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /es/net/project-management-integration/project-file-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar información del archivo de MS Project en Aspose.Tasks
 
 ## Introducción
@@ -64,9 +60,3 @@ Por supuesto, Aspose.Tasks proporciona amplias capacidades para leer, escribir y
  Sí, puedes acceder a una prueba gratuita de Aspose.Tasks[aquí](https://releases.aspose.com/).
 ### ¿Dónde puedo obtener soporte para Aspose.Tasks?
  Puede obtener soporte para Aspose.Tasks a través de[Foro Aspose.Tasks](https://forum.aspose.com/c/tasks/15).## Código fuente completo
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

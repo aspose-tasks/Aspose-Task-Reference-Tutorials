@@ -7,10 +7,6 @@ weight: 18
 url: /el/net/task-table-management/task-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση συλλογών εργασιών στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -101,9 +97,3 @@ foreach (var task in tasks)
  Ναι, μπορείτε να βρείτε υποστήριξη και να αλληλεπιδράσετε με την κοινότητα στο[Aspose.Tasks Forum](https://forum.aspose.com/c/tasks/15).
 ### Μπορώ να αποκτήσω μια προσωρινή άδεια για το Aspose.Tasks;
  Ναι, μπορείτε να πάρετε μια προσωρινή άδεια[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

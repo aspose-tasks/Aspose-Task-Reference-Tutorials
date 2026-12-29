@@ -10,9 +10,7 @@ url: /de/java/task-properties/percentage-complete-calculations/
 weight: 25
 ---
 
- final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+ final content.
 
 # Projektmanagement Java: Berechnung des Aufgabenerfüllungsprozentsatzes mit Aspose.Tasks
 
@@ -131,10 +129,3 @@ A: Ja, Sie können Dateien, die aus Project Online exportiert wurden, laden, sol
 **Zuletzt aktualisiert:** 2026-02-23  
 **Getestet mit:** Aspose.Tasks for Java 24.11 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

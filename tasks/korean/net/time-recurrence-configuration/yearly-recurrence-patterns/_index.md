@@ -7,10 +7,6 @@ weight: 18
 url: /ko/net/time-recurrence-configuration/yearly-recurrence-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Tasks의 연간 반복 패턴 마스터
 
 ## 소개
@@ -75,9 +71,3 @@ project.Save("Your Document Directory" + "WorkWithYearlyRecurrencePattern_out.mp
  방문하다[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15) 지역 사회 지원 및 지원을 위해.
 ### 구매하기 전에 Aspose.Tasks를 무료로 사용해 볼 수 있나요?
  예, 무료 평가판을 사용해 볼 수 있습니다[여기](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

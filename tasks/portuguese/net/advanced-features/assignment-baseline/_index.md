@@ -11,10 +11,6 @@ url: /pt/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir Linha de Base do Projeto – Gerenciando Linha de Base de Atribuição no Aspose.Tasks
 
 ## Introdução
@@ -137,13 +133,6 @@ Console.WriteLine("Assignment baseline 2 hashcode: " + assignmentBaseline2.GetHa
 
 **P:** Existe uma versão de avaliação disponível para o Aspose.Tasks for .NET?  
 **R:** Sim, os desenvolvedores podem obter uma versão de avaliação gratuita do Aspose.Tasks for .NET [aqui](https://releases.aspose.com/), permitindo avaliar seus recursos e capacidades antes de tomar uma decisão de compra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

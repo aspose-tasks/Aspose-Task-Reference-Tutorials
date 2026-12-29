@@ -70,10 +70,6 @@ url: /sv/java/resource-assignments/resource-assignment-notes/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till anteckningar till resursuppdrag i Aspose.Tasks
 
 ## Introduktion
@@ -194,11 +190,3 @@ Genom att följa dessa steg vet du nu **hur man lägger till anteckningar till r
 - [Lägg till resurs i projekt med Aspose.Tasks för Java](/tasks/java/resource-management/create-resources/)
 - [Hur man lägger till resurs i projekt och hanterar nivåfördröjnings‑egenskaper i Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
 - [Hur man stoppar uppdrag och återupptar resursuppdrag i Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

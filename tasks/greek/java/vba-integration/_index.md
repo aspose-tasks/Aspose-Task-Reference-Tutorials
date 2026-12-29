@@ -10,10 +10,6 @@ url: /el/java/vba-integration/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία VBA Macros Java – VBA Ενσωμάτωση
 
 ## Εισαγωγή
@@ -84,12 +80,6 @@ weight: 35
 ## VBA Integration Tutorials
 ### [Work with VBA Integration in Aspose.Tasks](./work-with-vba/)
 Βελτιώστε τη διαχείριση έργων με το Aspose.Tasks for Java – Απελευθερώστε την ενσωμάτωση VBA για απλοποιημένες ροές εργασίας. Ανακαλύψτε τώρα για αποδοτική παρακολούθηση εργασιών!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,10 +7,6 @@ weight: 21
 url: /hi/net/resource-risk-analysis/risk-item-statistics/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में जोखिम वाली वस्तुओं के आँकड़े
 
 ## परिचय
@@ -96,9 +92,3 @@ Console.WriteLine("Maximum: {0}", statistics.Maximum);
 निश्चित रूप से! हमारी समर्पित सहायता टीम आसानी से उपलब्ध है[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15) आपकी कार्यान्वयन यात्रा के दौरान आपके सामने आने वाले किसी भी प्रश्न या चुनौती में आपकी सहायता करने के लिए।
 ### क्या आप अल्पकालिक परियोजनाओं के लिए अस्थायी लाइसेंस प्रदान करते हैं?
  हाँ, यदि आपको किसी अल्पकालिक परियोजना के लिए Aspose.Tasks की आवश्यकता है, तो आप हमारी सुविधा का लाभ उठा सकते हैं[अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) बिना किसी दीर्घकालिक प्रतिबद्धता के आपकी लाइसेंसिंग आवश्यकताओं को पूरा करने का विकल्प।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /ko/net/vba-module-reference/vba-module-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 VBA 모듈 속성 마스터하기
 
 ## 소개
@@ -69,9 +65,3 @@ foreach (var attribute in module.Attributes)
  A: 예, 무료 평가판에 액세스할 수 있습니다.[여기](https://releases.aspose.com/).
 ### Q: .NET용 Aspose.Tasks에 대한 지원은 어디서 찾을 수 있나요?
  답: 다음을 방문하세요.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15) 지원을 위해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

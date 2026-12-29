@@ -7,10 +7,6 @@ weight: 18
 url: /hi/net/outline-code-page-settings/page-legend/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में MS प्रोजेक्ट लेजेंड्स को कॉन्फ़िगर करना
 
 ## परिचय
@@ -91,9 +87,3 @@ project.Save(DataDir + "WorkWithPageLegend_out.mpp", SaveFileFormat.Mpp);
 उत्तर: बिल्कुल, .NET के लिए Aspose.Tasks व्यापक अनुकूलन विकल्प प्रदान करता है, जिससे आप अपनी विशिष्ट परियोजना आवश्यकताओं के अनुसार पेज लेजेंड्स को तैयार कर सकते हैं।
 ### प्रश्न: मुझे .NET के लिए Aspose.Tasks के लिए समर्थन या सामुदायिक मंच कहां मिल सकता है?
  उत्तर: आप यहां समर्थन मांग सकते हैं और समुदाय से जुड़ सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15), जहां आप प्रश्नों के उत्तर पा सकते हैं और साथी डेवलपर्स के साथ बातचीत कर सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /sv/java/currency/currency-codes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta valutakod java från MS Project med Aspose.Tasks
 
 ## Introduktion
@@ -183,11 +179,3 @@ A: Tillfälliga licenser finns tillgängliga på [webbplatsen](https://purchase.
 - [Projektegenskaper Java – Läs metadata med Aspose.Tasks](/tasks/java/project-properties/)
 - [Hur man läser projektinformation från Microsoft Project med Aspose.Tasks för Java](/tasks/java/project-properties/read-project-info/)
 - [Hämta MS Project‑konturkoder i Aspose.Tasks](/tasks/java/project-file-operations/retrieve-outline-codes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

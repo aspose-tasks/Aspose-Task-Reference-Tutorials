@@ -65,10 +65,6 @@ url: /de/java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Berechnen von Überstundenarbeit für Ressourcen mit Aspose.Tasks
 
 ## Einleitung
@@ -177,11 +173,3 @@ A: Alle aktuellen Releases (2022‑2025) unterstützen die in diesem Tutorial ve
 - [Ressource zum Projekt hinzufügen mit Aspose.Tasks für Java](/tasks/java/resource-management/create-resources/)
 - [Projektkosten‑Überwachung mit Aspose.Tasks – Überstunden & Arbeit](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [MS Project‑Ressourcenkosten verwalten mit Aspose.Tasks für Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

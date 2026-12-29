@@ -7,10 +7,6 @@ weight: 14
 url: /th/net/text-view-configuration/timephased-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการข้อมูลตามระยะเวลาหลักด้วย Aspose.Tasks สำหรับ .NET
 
 ## การแนะนำ
@@ -96,9 +92,3 @@ Aspose.Tasks ได้รับการออกแบบมาเพื่อ�
  เรียนรู้เกี่ยวกับใบอนุญาตชั่วคราว[ที่นี่](https://purchase.aspose.com/temporary-license/).
 ### ฉันจะหาเอกสารสำหรับ Aspose.Tasks for .NET ได้ที่ไหน
  อ้างถึงที่ครอบคลุม[เอกสารประกอบ](https://reference.aspose.com/tasks/net/) สำหรับข้อมูลโดยละเอียด
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,9 +10,7 @@ weight: 26
 
  extra spaces.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # タスク作成 Aspose Java – タスクプロパティのマスター
 
@@ -147,10 +145,3 @@ A: ドキュメントのサンプルセクションは [こちら](https://refer
 **Last Updated:** 2026-02-26  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

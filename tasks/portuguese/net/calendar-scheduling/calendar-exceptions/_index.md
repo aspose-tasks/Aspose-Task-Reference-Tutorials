@@ -13,10 +13,6 @@ url: /pt/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir Exceção de Calendário com Aspose.Tasks
 
 ## Introdução
@@ -193,10 +189,3 @@ Percorremos todo o ciclo de vida das operações de **excluir exceção de calen
 **Última atualização:** 2026-04-13  
 **Testado com:** Aspose.Tasks for .NET (latest release)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

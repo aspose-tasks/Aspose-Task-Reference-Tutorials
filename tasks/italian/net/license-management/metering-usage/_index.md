@@ -7,10 +7,6 @@ weight: 17
 url: /it/net/license-management/metering-usage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Misurazione dell'utilizzo di MS Project con Aspose.Tasks per .NET
 
 ## introduzione
@@ -83,9 +79,3 @@ R: Sì, è necessaria una connessione Internet per comunicare con i server Aspos
 R: Sì, puoi monitorare l'utilizzo in tempo reale controllando periodicamente i crediti spesi e i byte consumati.
 ### D: La misurazione dell'utilizzo di MS Project è disponibile nella versione di prova?
 R: Sì, la misurazione dell'utilizzo di MS Project è disponibile sia nella versione di prova che in quella con licenza di Aspose.Tasks per .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

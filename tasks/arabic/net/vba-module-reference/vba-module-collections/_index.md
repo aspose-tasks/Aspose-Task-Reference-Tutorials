@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/vba-module-reference/vba-module-collections/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان مجموعات وحدات VBA في Aspose.Tasks
 
 ## مقدمة
@@ -78,9 +74,3 @@ foreach (var unused in modules)
  نعم يمكنك الحصول على ترخيص مؤقت[هنا](https://purchase.aspose.com/temporary-license/).
 ### أين يمكنني العثور على وثائق مفصلة عن Aspose.Tasks؟
  استكشف الوثائق[هنا](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

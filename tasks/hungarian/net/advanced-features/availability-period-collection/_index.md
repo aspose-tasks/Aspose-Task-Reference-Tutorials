@@ -11,10 +11,6 @@ url: /hu/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt erőforrás elérhetőség: Elérhetőségi időszakok gyűjteménye az Aspose.Tasks-ben
 
 A **projekt erőforrás elérhetőség** kezelése a sikeres projekttervezés alapvető része. Ebben az oktatóanyagról megtanulja, **hogyan kezelje az elérhetőséget** az erőforrások számára az Aspose.Tasks for .NET API segítségével, lépésről‑lépésre, a projekt betöltésétől az időszakok másolásáig erőforrások között.
@@ -171,10 +167,3 @@ Ebben az útmutatóban mindent áttekintettünk, ami a **projekt erőforrás el�
 **Utolsó frissítés:** 2026-03-21  
 **Tesztelt verzió:** Aspose.Tasks for .NET (legújabb kiadás)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

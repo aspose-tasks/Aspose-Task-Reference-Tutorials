@@ -7,10 +7,6 @@ weight: 11
 url: /es/net/view-wbs-code-configuration/view-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestión de vistas de MS Project sin esfuerzo con Aspose.Tasks .NET
 
 ## Introducción
@@ -101,9 +97,3 @@ Sí, puedes acceder a una prueba gratuita[aquí](https://releases.aspose.com/).
  Interactúe con la comunidad Aspose.Tasks en el[foro](https://forum.aspose.com/c/tasks/15) para cualquier consulta o ayuda.
 ### ¿Hay licencias temporales disponibles para Aspose.Tasks?
  Sí, explore las licencias temporales[aquí](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

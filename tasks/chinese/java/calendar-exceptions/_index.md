@@ -67,10 +67,6 @@ url: /zh/java/calendar-exceptions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks for Java 创建日历例外
 
 ## 介绍
@@ -175,10 +171,3 @@ A: 所有功能均在当前稳定版 Aspose.Tasks for Java（2025.x）中可用�
 **最后更新：** 2026-11-06  
 **测试环境：** Aspose.Tasks for Java 24.11  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

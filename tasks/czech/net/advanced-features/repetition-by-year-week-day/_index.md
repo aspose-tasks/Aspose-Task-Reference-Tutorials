@@ -14,10 +14,6 @@ url: /cs/net/advanced-features/repetition-by-year-week-day/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opakování podle roku, týdne a dne v Aspose.Tasks
 
 ## Úvod
@@ -150,10 +146,3 @@ Když ovládnete **jak používat Aspose.Tasks** pro scénář **Opakování pod
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

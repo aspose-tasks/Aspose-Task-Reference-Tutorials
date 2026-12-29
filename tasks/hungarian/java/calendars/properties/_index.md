@@ -56,10 +56,6 @@ url: /hu/java/calendars/properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerkesszük a MS Project naptárat Java-ban az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -194,11 +190,3 @@ A: Igen, az Aspose dedikált fórumokat, e‑mail támogatást és kiterjedt dok
 - [Projekt naptár létrehozása Java-ban – Aspose.Tasks for Java útmutató](/tasks/java/)
 - [Projektfájlok betöltése Java-ban és projekt tulajdonságok kezelése](/tasks/java/project-management/default-properties/)
 - [Projekt kezdő dátum beállítása MS Project-ban az Aspose.Tasks for Java használatával](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

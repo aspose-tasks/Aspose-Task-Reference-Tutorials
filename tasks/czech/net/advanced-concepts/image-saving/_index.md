@@ -10,10 +10,6 @@ url: /cs/net/advanced-concepts/image-saving/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ukládat obrázky pomocí Aspose.Tasks pro .NET
 
 ## Úvod
@@ -172,10 +168,3 @@ A5: Ano, můžete získat bezplatnou zkušební verzi Aspose.Tasks z [zde](https
 **Poslední aktualizace:** 2026-03-05  
 **Testováno s:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

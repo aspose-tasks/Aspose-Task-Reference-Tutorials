@@ -74,10 +74,6 @@ url: /cs/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat vlastní vlastnost v Aspose.Tasks pro .NET
 
 ## Úvod
@@ -234,10 +230,3 @@ A: Můžete navštívit fórum Aspose.Tasks [Aspose.Tasks forum](https://forum.a
 - [Jak číst vestavěné projektové vlastnosti pomocí Aspose.Tasks pro .NET](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [Spravovat kolekci atributů MS Project v Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [Vlastní typy polí Aspose.Tasks – Kalendář a plánování](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

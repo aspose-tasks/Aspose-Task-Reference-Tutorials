@@ -81,10 +81,6 @@ url: /sv/java/project-configuration/configure-gantt-chart/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar aktivitet och anger datakatalog med Aspose.Tasks för Java
 
 ## Introduktion
@@ -228,11 +224,3 @@ Du vet nu **hur man skapar aktivitet**, anger datakatalogen, definierar och bifo
 - [Hur man skapar en tom projektfil i Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Hur man skapar MPP‑fil – Skapa och spara tomt projekt i MPP‑format med Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Hur man skapar projekt aspose.tasks – Ange nya uppgiftsattribut](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

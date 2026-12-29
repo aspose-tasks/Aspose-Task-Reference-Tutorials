@@ -68,10 +68,6 @@ url: /vi/java/task-links/predecessor-successor-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý các phụ thuộc nhiệm vụ dự án qua Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -171,11 +167,3 @@ A: Yes, download a free trial from the [Aspose free trial page](https://releases
 - [Tạo phụ thuộc nhiệm vụ quản lý dự án trong Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Đặt ngày bắt đầu dự án và quản lý nhiệm vụ cha và con trong Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Đọc và đặt mức ưu tiên nhiệm vụ với Aspose.Tasks cho Java](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

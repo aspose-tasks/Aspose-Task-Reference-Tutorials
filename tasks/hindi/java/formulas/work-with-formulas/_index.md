@@ -74,10 +74,6 @@ url: /hi/java/formulas/work-with-formulas/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेस्ट प्रोजेक्ट बनाएं और तिथियों के बीच दिनों की गणना करें
 
 इस ट्यूटोरियल में आप **टेस्ट प्रोजेक्ट बनाएँगे** और **तिथियों के बीच दिनों की गणना करेंगे** एक कस्टम फ़ील्ड जोड़कर, एक विस्तारित एट्रिब्यूट परिभाषित करके, और Aspose.Tasks लाइब्रेरी फॉर जावा के माध्यम से एक Microsoft Project फ़ॉर्मूला लागू करके। चाहे आपको शेड्यूल बनाना हो, डेडलाइन की गणना करनी हो, या रिपोर्टिंग को स्वचालित करना हो, Aspose.Tasks आपको डेस्कटॉप इंस्टॉलेशन के बिना प्रोग्रामेटिकली प्रोजेक्ट डेटा को मैनीपुलेट करने देता है, 50+ इनपुट और आउटपुट फॉर्मैट्स को सपोर्ट करता है और मेमोरी‑इफ़िशिएंट मोड में कई‑सौ‑पेज फ़ाइलों को संभालता है।
@@ -205,10 +201,3 @@ project.save("SaveFile.mpp", SaveFileFormat.Mpp);
 - [MPP फ़ाइल कैसे बनाएं – Aspose.Tasks के साथ MPP फ़ॉर्मेट में खाली प्रोजेक्ट बनाएं और सहेजें](/tasks/java/project-configuration/create-save-mpp/)
 - [Aspose.Tasks for Java का उपयोग करके MS Project में प्रोजेक्ट शुरू तिथि सेट करें](/tasks/java/project-properties/write-project-info/)
 - [Aspose.Tasks के साथ Java में विस्तारित एट्रिब्यूट कैसे बनाएं](/tasks/java/resource-management/extended-resource-attributes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/view-wbs-code-configuration/configuring-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Microsoft Project Views elsajátítása az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -84,9 +80,3 @@ Az Aspose.Tasks elsősorban a Microsoft Project számára készült, biztosítva
  Feltétlenül mélyedjen el az Aspose.Tasks dokumentációjában[itt](https://reference.aspose.com/tasks/net/) a speciális testreszabási lehetőségekért.
 ### Hol vásárolhatom meg az Aspose.Tasks-t .NET-hez?
  Meg lehet vásárolni a könyvtárat[itt](https://purchase.aspose.com/buy) a zökkenőmentes projektmenedzsment tapasztalatért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

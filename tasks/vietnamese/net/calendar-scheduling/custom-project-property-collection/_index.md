@@ -75,10 +75,6 @@ url: /vi/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm thuộc tính tùy chỉnh trong Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -235,10 +231,3 @@ A: Bạn có thể truy cập diễn đàn Aspose.Tasks [Aspose.Tasks forum](htt
 - [Cách đọc các thuộc tính dự án tích hợp sẵn bằng Aspose.Tasks cho .NET](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [Quản lý Bộ sưu tập Thuộc tính MS Project trong Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [Các Kiểu Trường Tùy chỉnh Aspose.Tasks – Lịch và Lập lịch](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

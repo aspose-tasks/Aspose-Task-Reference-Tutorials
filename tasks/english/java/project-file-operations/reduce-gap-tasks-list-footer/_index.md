@@ -40,10 +40,6 @@ schemas:
       space when exporting high‑resolution images.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Project to PDF and Reduce Gap Between Tasks List and Footer in Aspose.Tasks
 
 ## Introduction  
@@ -191,9 +187,3 @@ A: Aspose.Tasks streams data and can process multi‑hundred‑page MPP files wi
 - [Save Project as Image – 24bppRgb Format with Aspose.Tasks](/tasks/java/project-file-operations/render-data-format-24bppRgb/)
 - [Save Project as Template, CSV, and Text with Aspose.Tasks for Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [How to Create MPP File – Create & Save Empty Project in MPP Format with Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

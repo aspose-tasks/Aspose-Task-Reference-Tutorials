@@ -67,10 +67,6 @@ url: /ja/java/resource-assignments/resource-assignment-notes/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks でリソース割り当てにメモを追加する方法
 
 ## 概要
@@ -189,10 +185,3 @@ A: はい、`prj.getResourceAssignments()` を反復処理し、必要に応じ�
 - [Aspose.Tasks for Java を使用してプロジェクトにリソースを追加する](/tasks/java/resource-management/create-resources/)
 - [Aspose.Tasks でプロジェクトにリソースを追加し、レベリング遅延プロパティを処理する方法](/tasks/java/resource-assignments/leveling-delay-properties/)
 - [Aspose.Tasks で割り当てを停止し、リソース割り当てを再開する方法](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

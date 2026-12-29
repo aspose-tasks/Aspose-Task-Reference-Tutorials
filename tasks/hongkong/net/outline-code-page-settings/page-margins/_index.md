@@ -7,10 +7,6 @@ weight: 19
 url: /zh-hant/net/outline-code-page-settings/page-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 輕鬆設定 MS 專案頁邊距
 
 ## 介紹
@@ -79,9 +75,3 @@ project.Save(DataDir + "WorkWithPageMargins_out.mpp", SaveFileFormat.Mpp);
 答：是的，Aspose.Tasks 提供了一套全面的專案管理功能，包括任務排程、資源分配和報告。
 ### Q：我可以將 Aspose.Tasks 整合到 Web 應用程式中嗎？
 答：當然！ Aspose.Tasks for .NET 可以無縫整合到 Web 應用程式中，以增強專案管理功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

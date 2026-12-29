@@ -59,10 +59,6 @@ url: /hi/java/resource-management/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project में Aspose.Tasks for Java के साथ संसाधन कैसे बनाएं
 
 ## परिचय
@@ -220,15 +216,8 @@ Aspose.Tasks for Java का उपयोग करके MS Project फ़ा�
 **परीक्षित संस्करण:** Aspose.Tasks for Java (latest 2026 release)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.Tasks for Java के साथ MS Project संसाधन लागत प्रबंधन](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks के साथ लागत विचलन की गणना और असाइनमेंट लागत प्रबंधन कैसे करें](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks में प्रोजेक्ट में संसाधन जोड़ना और लेवलिंग डिले प्रॉपर्टीज़ को संभालना कैसे करें](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

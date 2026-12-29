@@ -9,10 +9,6 @@ url: /hi/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET के साथ प्रोजेक्ट को PDF में सहेजें – व्यापक ट्यूटोरियल्स
 
 ## परिचय
@@ -78,13 +74,6 @@ Aspose.Tasks फ़ाइल फ़ॉर्मेट विकल्पों �
 Aspose.Tasks for .NET का उपयोग करके अपने Microsoft Project PDFs की सुरक्षा को बढ़ाने का तरीका जानें। डिजिटल सिग्नेचर और एन्क्रिप्शन तकनीकों को सीखें।  
 ### [Aspose.Tasks लाइसेंस मैनेजमेंट](./license-management/)
 हमारे व्यापक ट्यूटोरियल्स के साथ Aspose.Tasks for .NET की शक्ति को अनलॉक करें। लाइसेंस प्रबंधित करें और कुशल प्रोजेक्ट मैनेजमेंट के लिए MS Project उपयोग को अनुकूलित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

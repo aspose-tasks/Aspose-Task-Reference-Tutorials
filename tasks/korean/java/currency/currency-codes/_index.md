@@ -74,10 +74,6 @@ url: /ko/java/currency/currency-codes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project에서 Aspose.Tasks를 사용하여 Java로 통화 코드 가져오기
 
 ## 소개
@@ -177,10 +173,3 @@ A: 임시 라이선스는 [website](https://purchase.aspose.com/temporary-licens
 - [Project Properties Java – Aspose.Tasks로 메타데이터 읽기](/tasks/java/project-properties/)
 - [Aspose.Tasks for Java로 Microsoft Project에서 프로젝트 정보 읽는 방법](/tasks/java/project-properties/read-project-info/)
 - [Aspose.Tasks에서 MS Project 개요 코드 가져오기](/tasks/java/project-file-operations/retrieve-outline-codes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

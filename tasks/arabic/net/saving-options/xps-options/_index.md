@@ -7,10 +7,6 @@ weight: 21
 url: /ar/net/saving-options/xps-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قم بتحويل خيارات MSP إلى XPS باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -66,9 +62,3 @@ project.Save(DataDir + "UseSvgOptions_out.xps", options);
 ج: بالتأكيد، يوفر Aspose.Tasks for .NET خيارات شاملة لتخصيص معلمات العرض وفقًا لمتطلباتك.
 ### س: أين يمكنني العثور على دعم أو مساعدة إضافية لـ Aspose.Tasks لـ .NET؟
  ج: يمكنك زيارة[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15) لأية استفسارات أو مساعدة بخصوص Aspose.Tasks لـ .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

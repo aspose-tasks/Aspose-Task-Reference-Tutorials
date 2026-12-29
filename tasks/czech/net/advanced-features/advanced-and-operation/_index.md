@@ -9,9 +9,7 @@ url: /cs/net/advanced-features/advanced-and-operation/
 weight: 10
 ---
 
-.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+.
 
 # Pokročilá operace AND v Aspose.Tasks
 
@@ -153,10 +151,3 @@ Po provedení výše uvedených kroků nyní víte **jak kombinovat více podmí
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Tasks for .NET (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

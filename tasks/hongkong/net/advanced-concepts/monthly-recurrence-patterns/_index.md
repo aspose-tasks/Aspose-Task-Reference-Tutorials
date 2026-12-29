@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-concepts/monthly-recurrence-patterns/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 建立每月重複任務
 
 ## 介紹
@@ -163,10 +159,3 @@ A：此函式庫以 UTC 儲存日期；如有需要，可使用標準 .NET `Date
 **最後更新：** 2026-03-08  
 **測試版本：** Aspose.Tasks 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

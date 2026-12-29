@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/task-table-management/table-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gids voor Mastering Table Collections in Aspose.Tasks
 
 ## Invoering
@@ -101,9 +97,3 @@ A: Vanaf de nieuwste versie zijn er geen vooraf gedefinieerde beperkingen op het
 A: Ja, u kunt project.Undo() gebruiken om wijzigingen die tijdens de sessie zijn aangebracht ongedaan te maken.
 ### Vraag: Zijn er prestatieoverwegingen bij het werken met grote projecten?
 A: Voor optimale prestaties kunt u batchbewerkingen overwegen en onnodige iteraties vermijden.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

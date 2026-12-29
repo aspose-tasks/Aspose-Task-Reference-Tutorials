@@ -79,10 +79,6 @@ url: /hi/java/formulas/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java के साथ MS Project फ़ॉर्मूला सिंटैक्स का उपयोग
 
 इस व्यापक गाइड में आप **Aspose.Tasks for Java** का उपयोग करके **MS Project फ़ॉर्मूले** बनाएँगे, जिससे आप **MS Project फ़ाइलों** को प्रोग्रामेटिक रूप से **हेरफेर** और **टास्क मानों** की गणना कर सकेंगे। चाहे आप लागत गणना को स्वचालित करने वाले प्रोजेक्ट मैनेजर हों या MS Project की क्षमताओं को विस्तारित करने वाले डेवलपर, आप वास्तविक‑दुनिया के परिदृश्यों के माध्यम से आज ही लागू करने योग्य समाधान सीखेंगे।
@@ -190,11 +186,3 @@ A: टास्क को बैच में प्रोसेस करें
 - [Aspose.Tasks Java API का उपयोग करके तिथियों के बीच दिनों की गणना करें](/tasks/java/formulas/work-with-formulas/)
 - [Aspose.Tasks (MS Project) में खाली प्रोजेक्ट फ़ाइल कैसे बनाएं](/tasks/java/project-configuration/create-empty-project-file/)
 - [Aspose.Tasks के साथ टास्क प्रोग्रेस बदलें – MPP प्रोजेक्ट जावा](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

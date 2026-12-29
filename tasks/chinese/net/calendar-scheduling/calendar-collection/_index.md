@@ -13,10 +13,6 @@ url: /zh/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 日历集合中设置工作时间
 
 在本教程中，您将学习如何 **设置工作时间** 并使用 Aspose.Tasks for .NET 管理日历集合。日历定义工作日、假期和例外情况，掌握它们即可精确控制项目进度。我们还将演示如何从 Microsoft Project 导入日历、从项目中删除日历以及按名称获取日历。
@@ -209,10 +205,3 @@ A：是的——在保存项目后，关联到该日历的任务会反映更新�
 **最后更新：** 2026-04-13  
 **测试环境：** Aspose.Tasks 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

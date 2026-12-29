@@ -7,10 +7,6 @@ weight: 24
 url: /ko/net/task-table-management/task-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Tasks에서 작업 사용량 보기 마스터하기
 
 ## 소개
@@ -81,9 +77,3 @@ Aspose.Tasks는 GanttChart, ResourceUsage 등을 포함한 다양한 프레젠�
 물론, 프로젝트 내의 개별 작업에 대한 기간 설정을 사용자 정의할 수 있습니다.
 ### Aspose.Tasks에 대한 지원을 받거나 도움을 구하려면 어떻게 해야 합니까?
  방문하다[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15) 지역 사회의 지원과 지도를 위해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

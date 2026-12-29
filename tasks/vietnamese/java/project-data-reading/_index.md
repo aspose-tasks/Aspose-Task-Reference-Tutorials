@@ -54,10 +54,6 @@ url: /vi/java/project-data-reading/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết nối tới Project Online và đọc tệp MS Project trong Java
 
 ## Giới thiệu
@@ -179,11 +175,3 @@ A: Lấy đối tượng `Table`, sau đó lặp qua bộ sưu tập `Rows`. Đ�
 - [Cách lấy trường bảng và đọc dữ liệu bảng trong Aspose.Tasks](/tasks/java/project-data-reading/read-table-data/)
 - [Cách Đọc Dữ liệu Định nghĩa Nhóm trong Aspose.Tasks](/tasks/java/project-data-reading/read-group-definition/)
 - [Cách Đọc Tệp MPP trong Java – Hướng dẫn Aspose Tasks](/tasks/java/project-data-reading/read-password-protected/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,10 +11,6 @@ url: /es/net/advanced-concepts/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar Page Saving Callback en Aspose.Tasks
 
 ## Introducción
@@ -115,12 +111,6 @@ Aprende cómo manejar booleanos anulables de forma eficaz en Aspose.Tasks para .
 Aprende cómo trabajar eficientemente con objetos OLE en aplicaciones .NET usando Aspose.Tasks, mejorando las capacidades de gestión de proyectos.
 ### [Colección de objetos OLE en Aspose.Tasks](./ole-object-collection/)
 Aprende cómo gestionar objetos OLE en Aspose.Tasks para .NET con este tutorial completo. Domina el manejo de archivos incrustados dentro de documentos de proyecto sin esfuerzo.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Preguntas frecuentes
 

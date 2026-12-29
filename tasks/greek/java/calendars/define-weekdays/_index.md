@@ -79,10 +79,6 @@ url: /el/java/calendars/define-weekdays/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε το ημερολόγιο στο MS Project και να ορίσετε τις εργάσιμες ημέρες
 
 Σε αυτό το μάθημα θα μάθετε **πώς να ορίσετε το ημερολόγιο** σε ένα αρχείο MS Project προγραμματιστικά, να ορίσετε τις εργάσιμες ημέρες και να διαμορφώσετε προσαρμοσμένες εργάσιμες ημέρες χρησιμοποιώντας τη βιβλιοθήκη Aspose.Tasks για Java. Είτε δημιουργείτε μια μηχανή χρονοπρογραμματισμού, ενσωματώνετε με συστήματα ERP, είτε χρειάζεστε να δημιουργήσετε ένα σχέδιο έργου χωρίς να ανοίξετε το Microsoft Project, τα παρακάτω βήματα δείχνουν πώς να δημιουργήσετε ένα ημερολόγιο, να ορίσετε τις καθημερινές ώρες εργασίας και να προσθέσετε εργάσιμες ημέρες το Σαββατοκύριακο με λίγες μόνο γραμμές κώδικα.
@@ -213,10 +209,3 @@ A: Ναι, μπορείτε να δημιουργήσετε και να επεξ
 - [Προσθήκη ημερολογίου στο έργο με Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Καθορισμός εργάσιμων ημερών & ωρών με Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [Προσθήκη αργιών στο ημερολόγιο και αποθήκευση ως MPP με Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

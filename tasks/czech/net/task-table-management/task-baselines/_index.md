@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/task-table-management/task-baselines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Task Baselines v Aspose.Tasks pro .NET
 
 ## Úvod
@@ -78,9 +74,3 @@ Odpověď: Aspose.Tasks je kompatibilní s více frameworky .NET a poskytuje fle
  A: Prozkoumejte[dokumentace](https://reference.aspose.com/tasks/net/) pro širokou škálu výukových programů o funkcích Aspose.Tasks.
 ### Otázka: Kde mohu zakoupit Aspose.Tasks pro .NET?
  A: Můžete si pohodlně zakoupit Aspose.Tasks[tady](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

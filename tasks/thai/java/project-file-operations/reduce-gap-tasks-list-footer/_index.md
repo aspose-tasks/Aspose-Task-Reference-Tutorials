@@ -41,10 +41,6 @@ url: /th/java/project-file-operations/reduce-gap-tasks-list-footer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกโครงการเป็น PDF และลดช่องว่างระหว่างรายการงานกับส่วนท้ายใน Aspose.Tasks
 
 ## บทนำ  
@@ -190,9 +186,3 @@ project.save(dataDir + "ReducingGapBetweenTasksListAndFooter_out.html", htmlSave
 - [บันทึกโครงการเป็นภาพ – รูปแบบ 24bppRgb ด้วย Aspose.Tasks](/tasks/java/project-file-operations/render-data-format-24bppRgb/)
 - [บันทึกโครงการเป็นเทมเพลต, CSV, และข้อความด้วย Aspose.Tasks สำหรับ Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [วิธีสร้างไฟล์ MPP – สร้างและบันทึกโครงการเปล่าในรูปแบบ MPP ด้วย Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

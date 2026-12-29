@@ -7,10 +7,6 @@ weight: 19
 url: /ko/net/tasks-project-management/font-saving-arguments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에 대한 MS 프로젝트의 글꼴 조작
 
 ## 소개
@@ -78,9 +74,3 @@ args.KeepStreamOpen = false;
 예, .NET용 Aspose.Tasks는 .NET 프레임워크를 사용하여 개발된 데스크톱 및 웹 애플리케이션 모두에서 사용할 수 있습니다.
 ### .NET용 Aspose.Tasks에 대한 추가 지원과 리소스는 어디서 찾을 수 있나요?
  당신은 방문 할 수 있습니다[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15) 지원을 받으려면[문서 페이지](https://reference.aspose.com/tasks/net/), Aspose.Tasks 웹사이트에서 튜토리얼과 예제를 살펴보세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

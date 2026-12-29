@@ -7,10 +7,6 @@ weight: 24
 url: /vi/net/project-management-integration/project-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh chế độ xem dự án MS trong Aspose.Tasks
 
 ## Giới thiệu
@@ -66,9 +62,3 @@ Bạn có thể tích hợp các chế độ xem dự án tùy chỉnh bằng c�
  Có, Aspose.Tasks for .NET cung cấp tài liệu và hỗ trợ toàn diện thông qua[diễn đàn](https://forum.aspose.com/c/tasks/15) Và[cổng thông tin tài liệu](https://reference.aspose.com/tasks/net/).
 ### 5. Tôi có thể dùng thử Aspose.Tasks cho .NET trước khi mua không?
  Có, bạn có thể tận dụng một[dùng thử miễn phí](https://releases.aspose.com/) của Aspose.Tasks dành cho .NET để đánh giá các tính năng và khả năng của nó trước khi đưa ra quyết định mua hàng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

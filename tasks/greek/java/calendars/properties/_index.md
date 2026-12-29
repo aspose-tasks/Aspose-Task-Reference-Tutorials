@@ -57,10 +57,6 @@ url: /el/java/calendars/properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επεξεργαστείτε το ημερολόγιο MS Project σε Java με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -197,10 +193,3 @@ A: Ναι, η Aspose παρέχει ειδικά φόρουμ, υποστήρι�
 - [Δημιουργία ημερολογίου έργου Java – Οδηγός Aspose.Tasks για Java](/tasks/java/)
 - [Φόρτωση αρχείων έργου σε Java και διαχείριση ιδιοτήτων έργου](/tasks/java/project-management/default-properties/)
 - [Ορισμός ημερομηνίας έναρξης έργου στο MS Project χρησιμοποιώντας Aspose.Tasks για Java](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

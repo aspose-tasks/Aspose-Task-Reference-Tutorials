@@ -7,10 +7,6 @@ weight: 30
 url: /zh/net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 文本和视图配置
 
 ## 介绍
@@ -59,9 +55,3 @@ url: /zh/net/text-view-configuration/
 探索 Aspose.Tasks for .NET 在甘特图视图中配置时间刻度层，以实现精确的项目时间线可视化。
 ### [在 Aspose.Tasks 中配置使用情况视图](./usage-views/)
 了解在 Aspose.Tasks for .NET 中配置任务使用情况视图。通过详细步骤增强项目可视化。立即下载库！
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

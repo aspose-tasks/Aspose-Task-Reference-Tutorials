@@ -7,10 +7,6 @@ weight: 21
 url: /th/net/resource-risk-analysis/risk-item-statistics/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สถิติสำหรับรายการความเสี่ยงใน Aspose.Tasks
 
 ## การแนะนำ
@@ -96,9 +92,3 @@ Console.WriteLine("Maximum: {0}", statistics.Maximum);
 แน่นอน! ทีมสนับสนุนเฉพาะของเราพร้อมให้บริการบน[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15) เพื่อช่วยเหลือคุณในการสอบถามหรือความท้าทายใดๆ ที่คุณอาจพบในระหว่างเส้นทางการดำเนินงานของคุณ
 ### คุณมีใบอนุญาตชั่วคราวสำหรับโครงการระยะสั้นหรือไม่?
  ได้ หากคุณต้องการ Aspose.Tasks สำหรับโครงการระยะสั้น คุณสามารถใช้ประโยชน์จากเราได้อย่างสะดวก[ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) ตัวเลือกเพื่อตอบสนองความต้องการด้านใบอนุญาตของคุณโดยไม่มีข้อผูกมัดระยะยาว
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

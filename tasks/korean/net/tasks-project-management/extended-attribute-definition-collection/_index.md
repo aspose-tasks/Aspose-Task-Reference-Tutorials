@@ -7,10 +7,6 @@ weight: 14
 url: /ko/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks의 마스터 확장 속성 정의 MS 프로젝트
 
 ## 소개
@@ -98,9 +94,3 @@ A: 물론, 확장된 속성을 사용하여 정의한 특정 기준에 따라 �
 A: Aspose.Tasks는 다양한 .NET 프레임워크와 호환되므로 유연성과 통합 용이성을 보장합니다.
 ### Q: Aspose.Tasks에 대한 추가 리소스와 지원은 어디서 찾을 수 있나요?
  A: 다음을 방문하실 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15) 지원을 받고 문서를 살펴보세요[여기](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

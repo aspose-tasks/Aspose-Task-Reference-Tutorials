@@ -10,10 +10,6 @@ url: /el/net/advanced-concepts/not-operation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φιλτράρισμα εργασιών με NOT λειτουργία στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -153,10 +149,3 @@ foreach (var task in collection)
 **Τελευταία ενημέρωση:** 2026-03-14  
 **Δοκιμή με:** Aspose.Tasks 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

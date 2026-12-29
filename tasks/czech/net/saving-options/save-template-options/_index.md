@@ -7,10 +7,6 @@ weight: 18
 url: /cs/net/saving-options/save-template-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit soubory MS Project jako šablony pomocí Aspose.Tasks
 
 ## Úvod
@@ -82,9 +78,3 @@ Odpověď: Ano, šablony můžete aplikovat na existující projekty načtením 
 A: Aspose.Tasks for .NET je primárně navržen pro aplikace .NET framework běžící na platformách Windows.
 ### Otázka: Je k dispozici technická podpora pro Aspose.Tasks pro .NET?
  Odpověď: Ano, technickou pomoc a pokyny můžete vyhledat od komunity Aspose.Tasks[fórech](https://forum.aspose.com/c/tasks/15)nebo kontaktujte přímo jejich tým podpory.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

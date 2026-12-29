@@ -73,10 +73,6 @@ url: /hu/java/task-properties/change-progress/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a haladást egy MPP projektben Java és Aspose.Tasks használatával
 
 ## Bevezetés
@@ -195,11 +191,3 @@ A **how to set progress** elsajátítása egy MPP projektben Java-val felhatalma
 - [Projektmenedzsment Java: Feladat % Befejezés az Aspose.Tasks használatával](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Hogyan frissítsük a feladat adatokat MPP formátumba az Aspose.Tasks for Java segítségével](/tasks/java/task-properties/update-task-data/)
 - [Feladat prioritások olvasása és beállítása az Aspose.Tasks for Java segítségével](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

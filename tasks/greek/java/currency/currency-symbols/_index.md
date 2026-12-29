@@ -67,10 +67,6 @@ url: /el/java/currency/currency-symbols/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόσπαση συμβόλου νομίσματος mpp χρησιμοποιώντας το Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -167,11 +163,3 @@ A: Προσωρινές άδειες παρέχονται στη [Aspose tempora
 - [Ιδιότητες Έργου Java – Ανάγνωση Μεταδεδομένων με Aspose.Tasks](/tasks/java/project-properties/)
 - [Πώς να Ανακτήσετε το Νόμισμα από το MS Project με Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Ορισμός Ημερομηνίας Έναρξης Έργου στο MS Project χρησιμοποιώντας Aspose.Tasks για Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

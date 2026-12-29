@@ -73,10 +73,6 @@ url: /th/java/project-data-reading/read-project-database/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกโครงการเป็น PDF และอ่านฐานข้อมูล Microsoft Project ด้วย Aspose.Tasks for Java
 
 ## บทนำ
@@ -204,11 +200,3 @@ A: For additional help, visit the Aspose.Tasks forum or explore the documentatio
 - [วิธีบันทึกโครงการเป็น PDF ด้วย Aspose.Tasks – คู่มือการส่งออก](/tasks/java/project-file-operations/save-as-pdf/)
 - [บันทึกโครงการเป็น PDF – แสดงแผ่นงานงานด้วย Aspose.Tasks for Java](/tasks/java/task-properties/render-task-sheet/)
 - [ส่งออกโครงการเป็น PDF และลดช่องว่างระหว่างรายการงานกับส่วนท้ายใน Aspose.Tasks](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

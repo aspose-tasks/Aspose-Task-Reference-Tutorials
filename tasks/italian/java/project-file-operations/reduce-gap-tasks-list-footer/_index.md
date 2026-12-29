@@ -44,10 +44,6 @@ url: /it/java/project-file-operations/reduce-gap-tasks-list-footer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta progetto in PDF e riduci lo spazio tra l'elenco delle attività e il piè di pagina in Aspose.Tasks
 
 ## Introduzione  
@@ -195,9 +191,3 @@ A: Aspose.Tasks trasmette i dati in streaming e può elaborare file MPP di centi
 - [Salva progetto come immagine – formato 24bppRgb con Aspose.Tasks](/tasks/java/project-file-operations/render-data-format-24bppRgb/)
 - [Salva progetto come modello, CSV e testo con Aspose.Tasks per Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Come creare file MPP – Crea e salva progetto vuoto in formato MPP con Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -21,10 +21,6 @@ We need to ensure we didn't miss any code blocks. There are none besides inline 
 
 Now produce final content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Λειτουργίας Υπολογισμού – Προηγμένες Λειτουργίες Aspose.Tasks
 
 ## Εισαγωγή
@@ -144,13 +140,6 @@ Now produce final content.
 Μάθετε πώς να διαχειρίζεστε αποτελεσματικά τις λειτουργίες υπολογισμού στο Aspose.Tasks για .NET ώστε να βελτιώσετε τον προγραμματισμό του έργου και τις εξαρτήσεις εργασιών.
 ### [Τύπος Υπολογισμού στο Aspose.Tasks](./calculation-type/)
 Μάθετε πώς να προσαρμόζετε τους υπολογισμούς τιμών σε .NET projects με τον Τύπο Υπολογισμού στη βιβλιοθήκη Aspose.Tasks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Συχνές Ερωτήσεις
 

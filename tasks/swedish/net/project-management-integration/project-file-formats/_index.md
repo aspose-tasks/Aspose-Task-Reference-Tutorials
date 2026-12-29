@@ -7,10 +7,6 @@ weight: 18
 url: /sv/net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra MS Project Filhantering med Aspose.Tasks
 
 ## Introduktion
@@ -58,9 +54,3 @@ S: Absolut, Aspose.Tasks tillhandahåller omfattande funktionalitet för att man
 S: Ja, du kan arbeta med anpassade projektfält med Aspose.Tasks och utföra operationer som att lägga till, uppdatera eller ta bort anpassade fält.
 ### F: Kan jag generera projektrapporter med Aspose.Tasks?
 S: Ja, Aspose.Tasks låter dig generera olika typer av projektrapporter programmatiskt.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /de/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektmanagement‑Aufgabenabhängigkeiten in Aspose.Tasks erstellen
 
 ## Einführung
@@ -175,9 +171,3 @@ A: Sichern Sie sich Ihre Kopie, indem Sie die [Kaufseite](https://purchase.aspos
 - [Aufgaben erstellen Aspose Java – Aufgabeneigenschaften](/tasks/java/task-properties/)
 - [Projektmanagement‑Baseline – Aufgabenplanung mit Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Wie man Ressourcen erstellt – Ressourcenmanagement mit Aspose.Tasks für Java](/tasks/java/resource-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

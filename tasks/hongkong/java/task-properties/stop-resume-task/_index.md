@@ -8,10 +8,6 @@ url: /zh-hant/java/task-properties/stop-resume-task/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 中恢復任務與停止任務
 
 ## 介紹
@@ -133,10 +129,3 @@ A: 更改日期後，呼叫 `project.calculateCriticalPath();` 以重新整理�
 **最後更新：** 2026-02-26  
 **測試環境：** Aspose.Tasks for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

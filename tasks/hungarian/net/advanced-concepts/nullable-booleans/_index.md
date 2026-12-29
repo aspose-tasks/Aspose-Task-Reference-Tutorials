@@ -10,10 +10,6 @@ url: /hu/net/advanced-concepts/nullable-booleans/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk nullable logikai értékeket az Aspose.Tasks-ben
 
 Ebben az oktatóanyagban bemutatjuk, **hogyan használjunk nullable** logikai értékeket az Aspose.Tasks .NET API-val dolgozva. A nullable logikai értékek három lehetséges állapotot biztosítanak — `true`, `false` vagy *undefined* — ami különösen hasznos a projekt‑szintű beállításoknál, amelyek nem feltétlenül vannak explicit módon megadva. Megmutatjuk, hogyan hozhatsz létre, konvertálhatsz, és **állíthatsz be nullable logikai** értékeket, valamint miért segíthet a nullable logikai értékek helyes kezelése a váratlan viselkedés megelőzésében az ütemező alkalmazásokban.
@@ -176,10 +172,3 @@ A: Részletes dokumentációt találsz [here](https://reference.aspose.com/tasks
 **Utolsó frissítés:** 2026-03-14  
 **Tesztelve:** Aspose.Tasks for .NET (latest release)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

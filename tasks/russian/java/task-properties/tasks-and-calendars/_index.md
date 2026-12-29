@@ -10,10 +10,6 @@ url: /ru/java/task-properties/tasks-and-calendars/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить задачу в проект и управлять календарями с помощью Aspose.Tasks для Java
 
 ## Введение
@@ -113,10 +109,3 @@ tsk.set(Tsk.CALENDAR, cal);
 **Последнее обновление:** 2026-02-28  
 **Тестировано с:** Aspose.Tasks for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

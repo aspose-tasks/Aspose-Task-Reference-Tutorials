@@ -7,10 +7,6 @@ weight: 17
 url: /sv/net/resource-risk-analysis/resource-view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa MS Project Resource View-kolumner i Aspose.Tasks
 
 ## Introduktion
@@ -100,9 +96,3 @@ Absolut, Aspose.Tasks erbjuder omfattande formateringsalternativ för att förb�
 Ja, du kan uppdatera och återskapa den anpassade vyn när den underliggande projektdatan ändras.
 ### Stöder Aspose.Tasks utveckling över plattformar?
 Aspose.Tasks för .NET riktar sig främst till .NET-plattformar, men det finns även versioner tillgängliga för Java och andra plattformar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

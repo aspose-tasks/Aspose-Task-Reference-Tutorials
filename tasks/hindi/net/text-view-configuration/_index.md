@@ -7,10 +7,6 @@ weight: 30
 url: /hi/net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks टेक्स्ट और व्यू कॉन्फ़िगरेशन
 
 ## परिचय
@@ -59,9 +55,3 @@ url: /hi/net/text-view-configuration/
 सटीक प्रोजेक्ट टाइमलाइन विज़ुअलाइज़ेशन के लिए अपने गैंट चार्ट दृश्य में टाइमस्केल स्तरों को कॉन्फ़िगर करने के लिए .NET के लिए Aspose.Tasks का अन्वेषण करें।
 ### [Aspose.Tasks में उपयोग दृश्य कॉन्फ़िगर करना](./usage-views/)
 .NET के लिए Aspose.Tasks में कार्य उपयोग दृश्यों को कॉन्फ़िगर करना सीखें। विस्तृत चरणों के साथ प्रोजेक्ट विज़ुअलाइज़ेशन बढ़ाएँ। अभी लाइब्रेरी डाउनलोड करें!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /ru/net/saving-options/mpp-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Легко сохраняйте параметры проекта MS для Aspose.Tasks
 
 ## Введение
@@ -73,9 +69,3 @@ project.Save(stream, options);
  Временная лицензия позволяет вам оценить Aspose.Tasks для .NET без каких-либо ограничений. Вы можете приобрести временную лицензию у[здесь](https://purchase.aspose.com/temporary-license/).
 ### Где я могу приобрести лицензионную версию Aspose.Tasks для .NET?
  Вы можете приобрести лицензионную версию Aspose.Tasks для .NET на сайте[здесь](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

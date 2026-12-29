@@ -10,10 +10,6 @@ url: /pt/java/task-properties/task-budget-work-cost/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Gerenciar Orçamento, Trabalho e Custo no Aspose.Tasks Java
 
 Gerenciar as finanças de um projeto é uma responsabilidade central para qualquer gerente de projeto. Neste tutorial você descobrirá **como gerenciar o orçamento** para tarefas, trabalho e recursos usando a API Aspose.Tasks Java, e também verá como **calcular o custo da tarefa** quando precisar de relatórios financeiros precisos. Ao final do guia, você será capaz de ler, exibir e manipular campos relacionados ao orçamento diretamente dos seus arquivos Microsoft Project.
@@ -116,10 +112,3 @@ A: Consulte a documentação **[aqui](https://reference.aspose.com/tasks/java/)*
 **Última atualização:** 2026-02-28  
 **Testado com:** Aspose.Tasks for Java 24.10  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

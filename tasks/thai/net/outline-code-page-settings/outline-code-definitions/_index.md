@@ -7,10 +7,6 @@ weight: 12
 url: /th/net/outline-code-page-settings/outline-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คำจำกัดความการจัดการโค้ดโครงร่างโครงการ MS ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -97,9 +93,3 @@ outline.Values.Add(value);
 ตอบ: แน่นอนว่า Aspose.Tasks สำหรับ .NET รองรับการอ่านและเขียนฟิลด์แบบกำหนดเอง รวมถึงโค้ดโครงร่าง จากไฟล์ MS Project
 ### คำถามที่ 5: มีฟอรัมชุมชนสำหรับ Aspose.Tasks สำหรับ .NET หรือไม่
  ตอบ: ได้ คุณสามารถเข้าร่วมฟอรัมชุมชนสำหรับ Aspose.Tasks สำหรับ .NET ได้[ที่นี่](https://forum.aspose.com/c/tasks/15) เพื่อถามคำถาม แบ่งปันความรู้ และทำงานร่วมกับนักพัฒนารายอื่น
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

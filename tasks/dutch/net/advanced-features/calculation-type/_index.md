@@ -10,10 +10,6 @@ url: /nl/net/advanced-features/calculation-type/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe berekeningstype in te stellen in Aspose.Tasks
 
 ## Inleiding
@@ -133,10 +129,3 @@ A5: Je kunt de documentatie en community‑ondersteuningsforums raadplegen die b
 **Laatst bijgewerkt:** 2026-03-24  
 **Getest met:** Aspose.Tasks voor .NET (nieuwste release)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

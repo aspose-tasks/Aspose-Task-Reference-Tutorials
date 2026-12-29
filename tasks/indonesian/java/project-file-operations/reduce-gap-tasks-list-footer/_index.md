@@ -43,10 +43,6 @@ url: /id/java/project-file-operations/reduce-gap-tasks-list-footer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Proyek ke PDF dan Kurangi Jarak Antara Daftar Tugas dan Footer di Aspose.Tasks
 
 ## Pendahuluan  
@@ -194,9 +190,3 @@ Simpan proyek sebagai file HTML dengan opsi yang telah dikonfigurasi.
 - [Simpan Proyek sebagai Gambar – Format 24bppRgb dengan Aspose.Tasks](/tasks/java/project-file-operations/render-data-format-24bppRgb/)
 - [Simpan Proyek sebagai Template, CSV, dan Teks dengan Aspose.Tasks untuk Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Cara Membuat File MPP – Buat & Simpan Proyek Kosong dalam Format MPP dengan Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

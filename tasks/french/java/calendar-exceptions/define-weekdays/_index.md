@@ -75,10 +75,6 @@ url: /fr/java/calendar-exceptions/define-weekdays/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planifier les jours non ouvrés – Créer un calendrier de projet Aspose
 
 ### Introduction
@@ -208,11 +204,3 @@ En suivant ces étapes, vous savez maintenant comment **planifier les jours non 
 - [Ajouter un calendrier au projet avec Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Créer une exception de calendrier Aspose pour Java](/tasks/java/calendar-exceptions/add-remove/)
 - [Comment définir le calendrier et les jours de la semaine dans MS Project avec Aspose.Tasks](/tasks/java/calendars/define-weekdays/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

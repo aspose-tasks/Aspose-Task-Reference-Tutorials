@@ -67,10 +67,6 @@ url: /ja/java/task-properties/estimated-milestone-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用した Java のクリティカルタスクの特定
 
 ## はじめに
@@ -180,10 +176,3 @@ Aspose.Tasks for Java における見積もりタスクとマイルストーン�
 - [クリティカルパス MS Project – Aspose.Tasks Java チュートリアル](/tasks/java/project-management/critical-path/)
 - [Project Management Java: Aspose.Tasks を使用したタスク完了率](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Aspose.Tasks for Java でプロジェクトのばらつきを処理する方法](/tasks/java/resource-assignments/deal-with-variances/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

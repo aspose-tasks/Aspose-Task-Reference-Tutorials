@@ -7,10 +7,6 @@ weight: 21
 url: /cs/net/resource-risk-analysis/risk-item-statistics/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Statistiky pro rizikové položky v Aspose.Tasks
 
 ## Úvod
@@ -96,9 +92,3 @@ Snažíme se neustále vylepšovat Aspose.Tasks pravidelným vydáváním aktual
 Rozhodně! Náš specializovaný tým podpory je snadno dostupný na[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) abychom vám pomohli s jakýmikoli dotazy nebo problémy, se kterými se můžete během své implementace setkat.
 ### Nabízíte dočasné licence pro krátkodobé projekty?
  Ano, pokud požadujete Aspose.Tasks pro krátkodobý projekt, můžete využít našich výhod[dočasná licence](https://purchase.aspose.com/temporary-license/) možnost splnit vaše licenční potřeby bez jakýchkoliv dlouhodobých závazků.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

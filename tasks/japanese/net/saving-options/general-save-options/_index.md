@@ -7,10 +7,6 @@ weight: 17
 url: /ja/net/saving-options/general-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project をマスターする Aspose.Tasks の保存オプション
 
 ## 導入
@@ -74,9 +70,3 @@ A: はい、無料トライアルを利用して Aspose.Tasks を探索できま
  A: 一時ライセンスは評価目的で使用できます。[ここ](https://purchase.aspose.com/temporary-license/).
 ### Q: Aspose.Tasks 関連のクエリのサポートはどこに問い合わせればよいですか?
  A: Aspose.Tasks コミュニティ フォーラムに参加できます。[ここ](https://forum.aspose.com/c/tasks/15)専門家や開発者仲間からの支援が得られます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

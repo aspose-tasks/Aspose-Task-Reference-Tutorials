@@ -7,10 +7,6 @@ weight: 21
 url: /th/net/project-management-integration/project-online-exceptions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการข้อยกเว้น MS Project Online ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -80,9 +76,3 @@ manager.CreateNewProject(project);
 ตอบ: คุณสามารถรับการสนับสนุนจากฟอรัมชุมชน Aspose.Tasks[ที่นี่](https://forum.aspose.com/c/tasks/15).
 ### ถาม: ฉันจะซื้อใบอนุญาตสำหรับ Aspose.Tasks ได้อย่างไร
  ตอบ: คุณสามารถซื้อใบอนุญาตสำหรับ Aspose.Tasks ได้จาก[หน้าซื้อ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

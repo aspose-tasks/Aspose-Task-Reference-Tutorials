@@ -7,10 +7,6 @@ weight: 17
 url: /hi/net/rate-recurring-tasks/save-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में MS प्रोजेक्ट फ़ाइलों को विभिन्न स्वरूपों में सहेजना
 
 ## परिचय
@@ -61,9 +57,3 @@ project.Save(DataDir + "SaveProjectAsXLSX_out.xlsx", SaveFileFormat.XLSX);
  उत्तर: हां, मूल्यांकन उद्देश्यों के लिए अस्थायी लाइसेंस उपलब्ध हैं। आप एक प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
 ### प्रश्न: Aspose.Tasks की कीमत क्या है?
  उ: मूल्य निर्धारण की जानकारी Aspose.Tasks खरीद पृष्ठ पर पाई जा सकती है[यहाँ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

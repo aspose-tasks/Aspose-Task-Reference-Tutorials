@@ -7,10 +7,6 @@ weight: 18
 url: /es/net/task-table-management/task-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administrar colecciones de tareas en Aspose.Tasks
 
 ## Introducción
@@ -101,9 +97,3 @@ Sí, Aspose.Tasks es compatible con .NET Core, lo que le permite usarlo en aplic
  Sí, puede encontrar apoyo e interactuar con la comunidad en[Foro Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 ### ¿Puedo obtener una licencia temporal para Aspose.Tasks?
  Sí, puedes obtener una licencia temporal.[aquí](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

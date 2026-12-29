@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/time-recurrence-configuration/defining-weekdays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Tasks에서 평일 마스터하기
 
 ## 소개
@@ -122,9 +118,3 @@ Aspose.Tasks 라이브러리에서 제공하는 적절한 방법을 활용하여
 예, 평일에 대한 모든 수정 사항은 저장 시 프로젝트 파일에 반영됩니다.
 ### Aspose.Tasks를 다른 프로그래밍 언어와 함께 사용할 수 있나요?
 Aspose.Tasks는 다양한 프로그래밍 언어를 지원하지만 여기에 있는 예제는 특히 .NET용입니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

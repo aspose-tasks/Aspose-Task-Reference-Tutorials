@@ -69,10 +69,6 @@ url: /es/java/task-properties/estimated-milestone-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identificar tareas críticas en Java con Aspose.Tasks
 
 ## Introducción
@@ -182,11 +178,3 @@ Dominar el manejo de tareas estimadas y de hitos en Aspose.Tasks para Java desbl
 - [Ruta crítica MS Project – Tutorial Java de Aspose.Tasks](/tasks/java/project-management/critical-path/)
 - [Gestión de proyectos Java: % de tarea completada usando Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Cómo manejar variaciones del proyecto con Aspose.Tasks para Java](/tasks/java/resource-assignments/deal-with-variances/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

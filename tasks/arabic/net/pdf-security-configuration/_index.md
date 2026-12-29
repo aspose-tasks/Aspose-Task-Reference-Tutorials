@@ -7,10 +7,6 @@ weight: 35
 url: /ar/net/pdf-security-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks تكوين أمان PDF
 
 ## مقدمة
@@ -42,9 +38,3 @@ url: /ar/net/pdf-security-configuration/
 تعرف على كيفية تكوين تفاصيل التوقيع الرقمي لـ Microsoft Project PDF باستخدام Aspose.Tasks لـ .NET. تأكد من أمان وصحة ملفات مشروعك.
 ### [قم بتكوين تفاصيل تشفير MS Project PDF في Aspose.Tasks](./pdf-encryption-details/)
 تعرف على كيفية تكوين تفاصيل تشفير MS Project PDF في Aspose.Tasks لـ .NET. تأمين ملفات المشروع الخاص بك مع كلمات مرور المستخدم والمالك.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

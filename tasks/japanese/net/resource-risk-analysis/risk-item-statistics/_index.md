@@ -7,10 +7,6 @@ weight: 21
 url: /ja/net/resource-risk-analysis/risk-item-statistics/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のリスク項目の統計
 
 ## 導入
@@ -96,9 +92,3 @@ MS Project ファイル内のリスク項目に関連するさまざまな統計
 確かに！当社の専任サポート チームは、[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)導入の過程で遭遇する可能性のある質問や課題へのサポートを提供します。
 ### 短期プロジェクト向けに一時ライセンスを提供していますか?
 はい、短期プロジェクトで Aspose.Tasks が必要な場合は、便利なツールをご利用いただけます。[仮免許](https://purchase.aspose.com/temporary-license/)長期契約なしでライセンスのニーズを満たすオプションです。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

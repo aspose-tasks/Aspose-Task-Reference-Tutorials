@@ -7,10 +7,6 @@ weight: 19
 url: /zh/net/project-management-integration/project-file-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中检索 MS 项目文件信息
 
 ## 介绍
@@ -64,9 +60,3 @@ Console.WriteLine("ProjectFileFormat: " + info.ProjectFileFormat);
 是的，您可以免费试用 Aspose.Tasks[这里](https://releases.aspose.com/).
 ### 我在哪里可以获得 Aspose.Tasks 的支持？
 您可以通过以下方式获得对 Aspose.Tasks 的支持[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15).## 完整源代码
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

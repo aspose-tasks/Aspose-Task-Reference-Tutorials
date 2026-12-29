@@ -70,10 +70,6 @@ url: /el/java/calendar-exceptions/retrieve/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ανακτήσετε εξαιρέσεις ημερολογίου java με Aspose.Tasks
 
 ## Εισαγωγή
@@ -209,11 +205,3 @@ for (Calendar cal : project.getCalendars()) {
 - [Δημιουργία προσαρμοσμένων εξαιρέσεων ημερολογίου με Aspose.Tasks για Java](/tasks/java/calendar-exceptions/)
 - [Πώς να χρησιμοποιήσετε το Aspose.Tasks για την ανάκτηση πληροφοριών ημερολογίου MS Project](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Πώς να διαβάσετε τις εβδομάδες εργασίας Java από το ημερολόγιο MS Project με Aspose.Tasks](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

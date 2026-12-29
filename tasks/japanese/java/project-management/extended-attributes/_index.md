@@ -7,10 +7,6 @@ weight: 13
 url: /ja/java/project-management/extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks プロジェクトの拡張属性を処理する
 
 ## 導入
@@ -92,9 +88,3 @@ A: もちろん、Aspose.Tasks を使用すると、プロジェクトのニー�
  A: Aspose.Tasks Web サイトで包括的なドキュメントを見つけることができます。[ドキュメンテーション](https://reference.aspose.com/tasks/java/).
 ### Q: Aspose.Tasks ユーザーはテクニカル サポートを利用できますか?
  A: はい、Aspose.Tasks フォーラムを通じてテクニカル サポートにアクセスできます。[Webサイト](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

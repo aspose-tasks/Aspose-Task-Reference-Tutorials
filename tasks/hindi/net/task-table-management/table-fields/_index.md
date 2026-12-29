@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/task-table-management/table-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में टेबल फ़ील्ड्स को संभालना
 
 ## परिचय
@@ -78,9 +74,3 @@ Aspose.Tasks MPP, XML और MPX सहित विभिन्न Microsoft �
 अनुकूलता सुनिश्चित करने और नई सुविधाएँ पेश करने के लिए Aspose.Tasks के लिए अपडेट नियमित रूप से जारी किए जाते हैं।
 ### क्या Aspose.Tasks समर्थन के लिए कोई सामुदायिक मंच है?
  हां, आप यहां सहायता और चर्चाएं पा सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

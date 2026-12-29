@@ -7,10 +7,6 @@ weight: 16
 url: /th/net/outline-code-page-settings/outline-values/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้ค่าโครงร่างโครงการ MS ด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -82,9 +78,3 @@ outline2.Values.Add(value2);
 ตอบ: ได้ คุณสามารถซื้อใบอนุญาตชั่วคราวสำหรับ Aspose.Tasks ได้[ที่นี่](https://purchase.aspose.com/temporary-license/).
 ### ถาม: ฉันจะหาเอกสารโดยละเอียดสำหรับ Aspose.Tasks ได้ที่ไหน
  ตอบ: คุณสามารถดูเอกสารประกอบที่มีอยู่ได้[ที่นี่](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

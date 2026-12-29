@@ -7,10 +7,6 @@ weight: 19
 url: /el/net/saving-options/spreadsheet-2003-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project with Spreadsheet 2003 Options for Aspose.Tasks
 
 ## Εισαγωγή
@@ -71,9 +67,3 @@ project.Save(DataDir + "UsingSpreadsheet2003SaveOptions_out.xml", options);
  Α: Απολύτως! Μπορείτε να βρείτε ολοκληρωμένη υποστήριξη και πόρους στο φόρουμ Aspose.Tasks στη διεύθυνση[https://forum.aspose.com/c/tasks/15](https://forum.aspose.com/c/tasks/15), όπου ειδικοί και μέλη της κοινότητας είναι διαθέσιμα για να βοηθήσουν στην επίλυση τυχόν ερωτημάτων ή προκλήσεων που μπορεί να αντιμετωπίσετε.
 ### Ε: Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.Tasks για .NET;
  Α: Μπορείτε να αποκτήσετε μια προσωρινή άδεια χρήσης για το Aspose.Tasks για .NET από το[σελίδα αγοράς](https://purchase.aspose.com/temporary-license/), δίνοντάς σας τη δυνατότητα να αξιολογήσετε τις πλήρεις δυνατότητες της βιβλιοθήκης.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

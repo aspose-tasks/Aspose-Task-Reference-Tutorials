@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Работа с календарем в Aspose.Tasks
 
 ## Введение
@@ -503,9 +499,3 @@ public void GetWorkingTimes()
 ### Вопрос 5. Могу ли я получить информацию об исключениях календаря из файлов проекта?
 
 О5: Да, вы можете легко получить информацию об исключениях календаря из файлов проекта, используя Aspose.Tasks для .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

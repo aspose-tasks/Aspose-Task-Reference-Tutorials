@@ -42,10 +42,6 @@ url: /hu/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk és írjuk a ráta skálát a erőforrás hozzárendeléseknél az Aspose.Tasks-ben
 
 Ebben az útmutatóban megtudja, **hogyan olvassa el a ráta** skála beállításait, és hogyan állíthatja be őket erőforrás hozzárendeléseknél az Aspose.Tasks for Java használatával. Akár ütemezőt, jelentéskészítő eszközt épít, akár csak projektfrissítéseket szeretne automatizálni, a ráta skála kezelésének elsajátítása finomhangolt ellenőrzést biztosít az anyag- és munkaforrások felett.
@@ -193,11 +189,3 @@ V: Igen, támogatást és felhasználókkal való interakciót talál az Aspose.
 - [Erőforrás hozzárendelések létrehozása az Aspose.Tasks-ben](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Hogyan módosítsuk a hozzárendeléseket – Megosztott erőforrások olvasása az Aspose-szal](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Hogyan adjunk megjegyzéseket az erőforrás hozzárendelésekhez az Aspose.Tasks-ben](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

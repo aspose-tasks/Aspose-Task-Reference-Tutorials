@@ -72,10 +72,6 @@ url: /cs/java/task-properties/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastnosti úkolů
 
 ## Úvod
@@ -301,10 +297,3 @@ A: Jakákoli verze Aspose.Tasks vydaná po roce 2022 plně podporuje Java 11 a
 - [Jak vytvořit projekt aspose.tasks – Nastavit nové atributy úkolu](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Vytvořit závislosti úkolů řízení projektu v Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Číst a nastavit priority úkolů s Aspose.Tasks pro Java](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

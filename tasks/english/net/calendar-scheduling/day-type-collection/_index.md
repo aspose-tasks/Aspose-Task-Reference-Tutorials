@@ -7,10 +7,6 @@ weight: 28
 url: /net/calendar-scheduling/day-type-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Managing Day Type Collection in Aspose.Tasks
 
 ## Introduction
@@ -147,10 +143,3 @@ A4: Yes, you can get a free trial of Aspose.Tasks for .NET from [here](https://r
 ### Q5: Can I purchase a temporary license for Aspose.Tasks for .NET?
 
 A5: Yes, temporary licenses are available for purchase from the [Aspose website](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

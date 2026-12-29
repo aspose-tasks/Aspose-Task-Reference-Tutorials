@@ -36,10 +36,6 @@ url: /tr/java/resource-management/percentage-calculations/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Java'da kaynak yüzde hesaplama
 
 ## Giriş
@@ -157,12 +153,3 @@ Bu rehberde Aspose.Tasks kullanarak **Java'da kaynak yüzde nasıl hesaplanır**
 - [Aspose.Tasks for Java ile projeye kaynak ekleme](/tasks/java/resource-management/create-resources/)
 - [Aspose.Tasks for Java ile MS Project kaynak maliyetlerini yönetme](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks'te görevler için yüzde tamamlama hesaplamaları](/tasks/java/task-properties/percentage-complete-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

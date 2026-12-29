@@ -7,10 +7,6 @@ weight: 27
 url: /el/net/tasks-project-management/group-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός κριτηρίων ομάδας έργου MS στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -84,9 +80,3 @@ Console.WriteLine("Ascending/Descending: " + criterion.Ascending);
 Ναι, το Aspose.Tasks υποστηρίζει πολλές πλατφόρμες .NET, συμπεριλαμβανομένων των .NET Framework, .NET Core και .NET Standard.
 ### Υπάρχει κάποιο φόρουμ κοινότητας για το Aspose.Tasks όπου μπορώ να ζητήσω βοήθεια;
  Ναι, μπορείτε να επισκεφθείτε το[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15) για να κάνετε ερωτήσεις, να μοιραστείτε γνώσεις και να συνεργαστείτε με άλλους χρήστες.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

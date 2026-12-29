@@ -73,10 +73,6 @@ url: /ja/java/calendars/make-standard/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでデフォルトカレンダー aspose.tasks を追加する方法
 
 ## はじめに
@@ -193,10 +189,3 @@ A: はい、[Aspose のウェブサイト](https://purchase.aspose.com/buy) で�
 - [Aspose.Tasks for Java でプロジェクトにカレンダーを追加する](/tasks/java/calendars/create/)
 - [Aspose.Tasks で Java のプロジェクト カレンダーを設定する方法](/tasks/java/calendars/properties/)
 - [Aspose.Tasks for Java でカスタム カレンダー例外を作成する](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

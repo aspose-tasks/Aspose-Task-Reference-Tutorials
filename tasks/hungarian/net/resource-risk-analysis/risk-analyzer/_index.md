@@ -7,10 +7,6 @@ weight: 20
 url: /hu/net/resource-risk-analysis/risk-analyzer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az MS Project kockázatainak elemzése az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -104,9 +100,3 @@ V: Igen, személyre szabhatja a kockázatelemzési beállításokat a projekt sp
 V: Az Aspose.Tasks elsősorban a .NET nyelveket célozza meg, de támogatja a Java-t is.
 ### K: Hol találok további támogatást az Aspose.Tasks számára?
  V: Megtekintheti az Aspose.Tasks dokumentációját, vagy felkeresheti a támogatást[fórum]( https://forum.aspose.com/c/tasks/15) segítségért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

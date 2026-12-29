@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/task-table-management/table-text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn tùy chỉnh kiểu văn bản bảng trong Aspose.Tasks
 
 ## Giới thiệu
@@ -83,9 +79,3 @@ Tùy chỉnh kiểu văn bản bảng trong Aspose.Tasks cho .NET cung cấp m�
 Có, Aspose.Tasks cung cấp nhiều tính năng trực quan hóa khác nhau để đáp ứng các nhu cầu quản lý dự án khác nhau.
 ### Tôi có thể tùy chỉnh kiểu cho các loại nhiệm vụ cụ thể không?
 Hoàn toàn có thể, bạn có thể mở rộng tùy chỉnh cho các loại tác vụ khác nhau bằng cách điều chỉnh cài đặt trường và phông chữ cho phù hợp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

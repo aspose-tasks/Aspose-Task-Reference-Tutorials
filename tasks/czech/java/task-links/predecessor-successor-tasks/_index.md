@@ -68,10 +68,6 @@ url: /cs/java/task-links/predecessor-successor-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spravujte závislosti úkolů projektu pomocí Aspose.Tasks pro Java
 
 ## Úvod
@@ -171,11 +167,3 @@ A: Ano, stáhněte si bezplatnou zkušební verzi na [Aspose free trial page](ht
 - [Vytvořit závislosti úkolů projektového řízení v Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Nastavit datum zahájení projektu a spravovat nadřazené a podřízené úkoly v Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Číst a nastavit priority úkolů pomocí Aspose.Tasks pro Java](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

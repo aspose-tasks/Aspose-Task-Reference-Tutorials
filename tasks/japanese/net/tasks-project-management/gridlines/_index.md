@@ -7,10 +7,6 @@ weight: 23
 url: /ja/net/tasks-project-management/gridlines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project の Aspose.Tasks のグリッドラインをカスタマイズする
 
 ## 導入
@@ -119,9 +115,3 @@ A: はい、Aspose.Tasks for .NET は、一般的なプロジェクト管理ツ�
 ### Q5: Aspose.Tasks for .NET の試用版はありますか?
 
  A: はい、無料試用版をダウンロードできます。[Aspose.Tasks for .NET から](https://forum.aspose.com/c/tasks/15)。購入する前にその機能を調べてください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 29
 url: /id/net/task-table-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Manajemen Tugas dan Pemformatan Tabel
 
 ## Perkenalan
@@ -97,9 +93,3 @@ Jelajahi Aspose.Tasks untuk .NET untuk mengonfigurasi jenis tanggal mulai tugas 
 Jelajahi Aspose.Tasks untuk .NET untuk mengelola dan memvisualisasikan data proyek dengan mudah. Selami Bidang Tampilan Penggunaan Tugas untuk meningkatkan wawasan proyek.
 ### [Kumpulan Bidang Tampilan Penggunaan Tugas di Aspose.Tasks](./task-usage-view-fields/)
 Jelajahi Aspose.Tasks untuk .NET dan pelajari cara mengonfigurasi tampilan penggunaan tugas. Sesuaikan pengaturan skala waktu dan tingkatkan visual manajemen proyek Anda.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

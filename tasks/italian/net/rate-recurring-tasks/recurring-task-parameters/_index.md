@@ -7,10 +7,6 @@ weight: 14
 url: /it/net/rate-recurring-tasks/recurring-task-parameters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione dei parametri delle attività ricorrenti in Aspose.Tasks
 
 ## introduzione
@@ -85,9 +81,3 @@ Sì, Aspose.Tasks supporta vari formati di file di progetto tra cui MPP, XML, XL
 Sì, puoi visitare il forum Aspose.Tasks per ricevere assistenza dalla community o contattare l'assistenza per un aiuto diretto.
 ### Come posso ottenere una licenza temporanea per Aspose.Tasks?
  È possibile ottenere una licenza temporanea da[sito web](https://purchase.aspose.com/temporary-license/) a scopo di test.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

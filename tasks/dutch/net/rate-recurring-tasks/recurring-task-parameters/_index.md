@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/rate-recurring-tasks/recurring-task-parameters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parameters voor terugkerende taken instellen in Aspose.Tasks
 
 ## Invoering
@@ -85,9 +81,3 @@ Ja, Aspose.Tasks ondersteunt verschillende projectbestandsindelingen, waaronder 
 Ja, u kunt het Aspose.Tasks-forum bezoeken voor hulp van de community of contact opnemen met de ondersteuning voor directe hulp.
 ### Hoe kan ik een tijdelijke licentie voor Aspose.Tasks verkrijgen?
  Een tijdelijke licentie kunt u verkrijgen bij de[website](https://purchase.aspose.com/temporary-license/) voor testdoeleinden.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ url: /fr/net/calendar-scheduling/css-saving-arguments/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment personnaliser le CSS lors de l'enregistrement de projets avec Aspose.Tasks
 
 Dans ce guide, vous découvrirez **comment personnaliser le CSS** lors de l'exportation HTML d'un fichier Microsoft Project à l'aide d'Aspose.Tasks pour .NET. En ajustant les arguments d'enregistrement du CSS, vous obtenez un contrôle total sur le style visuel des pages HTML générées, ce qui permet à la sortie de correspondre à votre identité visuelle ou à vos normes de reporting.
@@ -202,11 +198,3 @@ R : Oui, définissez `HtmlSaveOptions.EmbeddedCss = true` pour incorporer la f
 - [Enregistrer MS Project en HTML avec Aspose.Tasks](/tasks/net/saving-options/html-save-options/)
 - [Implémentation du callback d'enregistrement de page dans Aspose.Tasks](/tasks/net/advanced-concepts/page-saving-callback/)
 - [Gestion de l'enregistrement d'images dans Aspose.Tasks](/tasks/net/advanced-concepts/image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

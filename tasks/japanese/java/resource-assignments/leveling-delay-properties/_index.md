@@ -37,10 +37,6 @@ url: /ja/java/resource-assignments/leveling-delay-properties/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Javaでリソース割り当てを作成する
 
 この包括的なガイドでは、Aspose.Tasks ライブラリ for Java を使用して **リソース割り当て aspotasks の作成方法** を学びます。カスタムスケジューリングエンジンの構築、プロジェクトの一括更新の自動化、またはデスクトップアプリケーションなしで Microsoft Project ファイルを操作する必要がある場合でも、これらの手順を習得すれば、プロジェクト データを正確かつ完全に制御できるようになります。
@@ -172,11 +168,3 @@ A: [temporary license page](https://purchase.aspose.com/temporary-license/) か�
 - [Aspose.Tasks でリソース割り当てを作成する](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks を使用した Java の割り当て予算管理](/tasks/java/resource-assignments/assignment-budget/)
 - [Aspose.Tasks で割り当てを停止し、リソース割り当てを再開する方法](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

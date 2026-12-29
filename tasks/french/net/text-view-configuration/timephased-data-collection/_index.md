@@ -7,10 +7,6 @@ weight: 15
 url: /fr/net/text-view-configuration/timephased-data-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtriser la collecte de données chronologiques dans Aspose.Tasks
 
 ## Introduction
@@ -127,9 +123,3 @@ Aspose.Tasks gère des projets de différentes tailles et il n'y a pas de limite
  Oui, vous pouvez explorer les fonctionnalités d'Aspose.Tasks pour .NET en accédant au[essai gratuit](https://releases.aspose.com/).
 ### Où puis-je acheter une licence pour Aspose.Tasks pour .NET ?
 Vous pouvez acheter une licence pour Aspose.Tasks pour .NET[ici](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

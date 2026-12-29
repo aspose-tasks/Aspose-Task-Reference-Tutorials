@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/project-management-integration/primavera-xml-reader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中使用 MS Project Primavera XML Reader
 
 ## 介紹
@@ -64,9 +60,3 @@ foreach (var projectUid in projectUids)
 答：是的，可以購買臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
 ### Q：在哪裡可以找到 Aspose.Tasks 的綜合文件？
 答：可以參考詳細文檔[這裡](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

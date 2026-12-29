@@ -49,10 +49,6 @@ url: /th/java/resource-management/write-updated-resource-data/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัปเดตหลายทรัพยากรใน Aspise.Tasks สำหรับ Java
 
 ## บทนำ
@@ -179,15 +175,8 @@ A: ตั้งค่า property `Resource.Group` บนแต่ละอ็�
 **ทดสอบด้วย:** Aspose.Tasks for Java 24.12  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [เพิ่มทรัพยากรลงในโครงการด้วย Aspose.Tasks สำหรับ Java](/tasks/java/resource-management/create-resources/)
 - [จัดการต้นทุนทรัพยากร MS Project ด้วย Aspose.Tasks สำหรับ Java](/tasks/java/resource-management/resource-cost/)
 - [วิธีส่งออก MPP ไปยัง Excel ด้วย Aspose.Tasks สำหรับ Java](/tasks/java/project-file-operations/save-data-to-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

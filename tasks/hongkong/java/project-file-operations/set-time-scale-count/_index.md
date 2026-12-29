@@ -9,10 +9,6 @@ url: /zh-hant/java/project-file-operations/set-time-scale-count/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立專案 PDF – 自訂甘特圖時間尺度
 
 ## 簡介
@@ -150,10 +146,3 @@ A: 在匯入 `java.awt.Color` 後，使用 `view.getGanttChartProperties().setBa
 **最後更新：** 2026-03-29  
 **測試環境：** Aspose.Tasks for Java (latest)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

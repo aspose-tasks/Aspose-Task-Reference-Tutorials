@@ -7,10 +7,6 @@ weight: 23
 url: /th/net/tasks-project-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks การจัดการโครงการและการปรับแต่ง
 
 ## การแนะนำ
@@ -136,9 +132,3 @@ url: /th/net/tasks-project-management/
 เรียนรู้วิธีจัดการคอลเลกชัน Group Criterion MS Project โดยใช้ Aspose.Tasks สำหรับ .NET คำแนะนำทีละขั้นตอนสำหรับนักพัฒนา
 ### [แยกข้อมูลส่วนหัวและส่วนท้ายด้วย Aspose.Tasks](./header-footer-information/)
 เรียนรู้การแยกข้อมูลส่วนหัวและส่วนท้ายจากไฟล์ MS Project โดยใช้ Aspose.Tasks สำหรับ .NET โซลูชันที่ง่าย มีประสิทธิภาพ และเป็นมิตรกับนักพัฒนา
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

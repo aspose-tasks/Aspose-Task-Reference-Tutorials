@@ -47,10 +47,6 @@ url: /zh-hant/java/task-baselines/create-task-baseline/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中向專案新增任務並設定基線
 
 ## 簡介
@@ -156,11 +152,3 @@ A: 有，您可透過 [support forum](https://forum.aspose.com/c/tasks/15) 取�
 - [如何建立 Project aspose.tasks – 設定新任務屬性](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [如何在 Aspose.Tasks for Java 中設定基線工期](/tasks/java/task-baselines/task-baseline-duration/)
 - [建立任務 Aspose Java – 任務屬性](/tasks/java/task-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

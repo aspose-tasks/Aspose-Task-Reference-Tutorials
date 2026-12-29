@@ -71,10 +71,6 @@ url: /hi/java/task-links/predecessor-successor-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java के माध्यम से प्रोजेक्ट टास्क डिपेंडेंसीज़ प्रबंधित करें
 
 ## परिचय
@@ -174,10 +170,3 @@ for (TaskLink tsklnk : allinks) {
 - [Aspose.Tasks में प्रोजेक्ट मैनेजमेंट टास्क डिपेंडेंसीज़ बनाएं](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks में प्रोजेक्ट स्टार्ट डेट सेट करें और पैरेंट व चाइल्ड टास्क मैनेज करें](/tasks/java/task-properties/parent-child-tasks/)
 - [Aspose.Tasks for Java के साथ टास्क प्रायोरिटी पढ़ें और सेट करें](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

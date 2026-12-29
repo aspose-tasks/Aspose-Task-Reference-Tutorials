@@ -7,10 +7,6 @@ weight: 19
 url: /hi/net/tasks-project-management/font-saving-arguments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के लिए MS प्रोजेक्ट में फ़ॉन्ट हेरफेर
 
 ## परिचय
@@ -78,9 +74,3 @@ args.KeepStreamOpen = false;
 हाँ, .NET के लिए Aspose.Tasks का उपयोग .NET फ्रेमवर्क का उपयोग करके विकसित डेस्कटॉप और वेब अनुप्रयोगों दोनों में किया जा सकता है।
 ### मुझे .NET के लिए Aspose.Tasks के लिए अतिरिक्त समर्थन और संसाधन कहां मिल सकते हैं?
  आप विजिट कर सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15) समर्थन के लिए, दस्तावेज़ तक पहुंचें[दस्तावेज़ीकरण पृष्ठ](https://reference.aspose.com/tasks/net/), और Aspose.Tasks वेबसाइट पर ट्यूटोरियल और उदाहरण देखें।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

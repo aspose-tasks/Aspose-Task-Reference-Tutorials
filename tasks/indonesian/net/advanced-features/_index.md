@@ -10,10 +10,6 @@ url: /id/net/advanced-features/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Calculation Mode – Fitur Lanjutan Aspose.Tasks
 
 ## Pendahuluan
@@ -133,13 +129,6 @@ Jelajahi kekuatan Aspose.Tasks untuk .NET dalam mengelola tugas berulang secara 
 Pelajari cara mengelola mode perhitungan secara efektif di Aspose.Tasks untuk .NET untuk menyederhanakan penjadwalan proyek dan ketergantungan tugas.
 ### [Calculation Type in Aspose.Tasks](./calculation-type/)
 Pelajari cara menyesuaikan perhitungan nilai dalam proyek .NET dengan Calculation Type di perpustakaan Aspose.Tasks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Pertanyaan yang Sering Diajukan
 

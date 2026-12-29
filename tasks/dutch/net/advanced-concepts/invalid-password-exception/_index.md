@@ -10,10 +10,6 @@ url: /nl/net/advanced-concepts/invalid-password-exception/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een ongeldige wachtwoorduitzondering af te handelen in Aspose.Tasks
 
 In deze gids leer je **hoe je een ongeldige wachtwoorduitzondering** afhandelt bij het werken met Aspose.Tasks voor .NET. Uitzonderingen zijn een normaal onderdeel van ontwikkeling, maar ze correct afhandelen houdt je applicatie stabiel en je gebruikers tevreden. Wanneer een projectbestand met een wachtwoord is beveiligd, gooit Aspose.Tasks een `InvalidPasswordException`. We lopen stap voor stap door de exacte handelingen die je moet uitvoeren om deze situatie elegant te vangen en te beheren.
@@ -135,10 +131,3 @@ A: Yes, the same `try/catch` pattern works across all supported .NET runtimes.
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /ja/java/calendar-exceptions/define-weekdays/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 非稼働日をスケジュール – Aspose のプロジェクトカレンダー作成
 
 ### はじめに
@@ -203,10 +199,3 @@ project.save(dataDir + "project.xml", SaveFileFormat.Xml);
 - [Aspose.Tasks for Java を使用してプロジェクトにカレンダーを追加](/tasks/java/calendars/create/)
 - [Aspose for Java でカレンダー例外を作成](/tasks/java/calendar-exceptions/add-remove/)
 - [Aspose.Tasks を使用して MS Project でカレンダーを設定し平日を定義する方法](/tasks/java/calendars/define-weekdays/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

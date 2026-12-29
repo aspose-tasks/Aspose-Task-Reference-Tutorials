@@ -12,9 +12,7 @@ weight: 19
 
  maybe keep as is. In translation we kept it as bold English inside Turkish sentences. That's okay.
 
-Now produce final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final output.
 
 # Proje başlangıç tarihini ayarlama ve görev varyanslarını yönetme Aspose.Tasks
 
@@ -118,13 +116,6 @@ Destek ve tartışmalar için Aspose.Tasks forumunu **[buradan](https://forum.as
 
 ### Aspose.Tasks for Java'ı indirebilir miyim?
 Evet, Aspose.Tasks for Java'ın en son sürümünü **[buradan](https://releases.aspose.com/tasks/java/)** indirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

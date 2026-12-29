@@ -7,10 +7,6 @@ weight: 14
 url: /th/net/vba-module-reference/vba-projects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้โปรเจ็กต์ VBA ได้อย่างง่ายดายด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -85,9 +81,3 @@ foreach (var reference in project.VbaProject.References)
  ตอบ: คุณสามารถขอรับใบอนุญาตชั่วคราวได้[ที่นี่](https://purchase.aspose.com/temporary-license/).
 ### ถาม: ฉันจะซื้อ Aspose.Tasks ได้ที่ไหน
  ตอบ: ซื้อ Aspose.Tasks[ที่นี่](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

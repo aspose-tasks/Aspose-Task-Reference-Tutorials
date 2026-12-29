@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/advanced-features/working-with-assignment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での割り当ての操作
 
 ## 導入
@@ -115,9 +111,3 @@ A4: はい、このチュートリアルで説明したように、プロジェ�
 ### Q5: Aspose.Tasks 関連のクエリのサポートはどこで見つけられますか?
 
 A5: サポートは次のサイトで見つけることができます。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)専門家やコミュニティのメンバーが積極的に議論を交わす場です。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

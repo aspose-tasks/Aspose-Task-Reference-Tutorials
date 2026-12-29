@@ -69,10 +69,6 @@ url: /th/java/resource-assignments/resource-assignment-notes/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มบันทึกย่อให้กับการมอบหมายทรัพยากรใน Aspose.Tasks
 
 ## บทนำ
@@ -193,10 +189,3 @@ A: Yes, iterate over `prj.getResourceAssignments()` and set `Asn.NOTES_TEXT` for
 - [เพิ่มทรัพยากรลงในโครงการด้วย Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [วิธีเพิ่มทรัพยากรลงในโครงการและจัดการคุณสมบัติการหน่วงเวลาเลเวลใน Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
 - [วิธีหยุดการมอบหมายและทำการมอบหมายทรัพยากรต่อใน Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

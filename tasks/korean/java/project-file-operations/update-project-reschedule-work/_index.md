@@ -9,10 +9,6 @@ url: /ko/java/project-file-operations/update-project-reschedule-work/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 미완료 작업 재일정 및 MS Project 파일 업데이트
 
 ## 소개
@@ -124,10 +120,3 @@ A: 물론입니다. `SaveFileFormat.MPP`를 사용하면 기본 Microsoft Projec
 **Last Updated:** 2026-03-29  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

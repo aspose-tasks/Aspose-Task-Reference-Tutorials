@@ -7,10 +7,6 @@ weight: 15
 url: /ru/net/project-management-integration/progress-lines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка линий выполнения проекта MS с помощью Aspose.Tasks
 
 ## Введение
@@ -102,9 +98,3 @@ project.Save(DataDir + "WorkWithProgressLines_out.mpp", SaveFileFormat.Mpp);
  О: Да, вы можете найти полезные ресурсы и обратиться за помощью на форуме Aspose.Tasks.[здесь](https://forum.aspose.com/c/tasks/15).
 ### Вопрос: Предлагает ли Aspose.Tasks временные лицензии для ознакомительных целей?
  О: Да, вы можете получить временную лицензию для ознакомления на сайте[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

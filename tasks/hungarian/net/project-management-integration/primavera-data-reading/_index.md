@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/project-management-integration/primavera-data-reading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Primavera adatok olvasása az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -73,9 +69,3 @@ V: Abszolút! Az Aspose.Tasks lehetővé teszi az MS Project Primavera fájlok z
  V: Igen, igénybe veheti az Aspose.Tasks ingyenes próbaverzióját[itt](https://releases.aspose.com/)hogy vásárlás előtt feltárja a funkcióit és képességeit.
 ### K: Hol kaphatok támogatást az Aspose.Tasks-hoz?
  V: Az Aspose.Tasks-szal kapcsolatos kérdéseivel vagy segítségével látogassa meg a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) ahol segítséget kaphat a közösségtől vagy az Aspose támogató személyzetétől.## Töltse ki a forráskódot
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

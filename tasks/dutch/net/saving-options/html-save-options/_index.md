@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/saving-options/html-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sla MS Project op als HTML met Aspose.Tasks
 
 ## Invoering
@@ -63,9 +59,3 @@ A: Ja, Aspose.Tasks ondersteunt een breed scala aan Microsoft Project-bestandsve
 A: Absoluut, u kunt specifieke pagina's of secties van uw project extraheren en opnemen op basis van uw vereisten.
 ### Vraag: Is er een proefversie beschikbaar voor Aspose.Tasks?
 A: Ja, u krijgt toegang tot een gratis proefversie van Aspose.Tasks om de functies ervan te verkennen voordat u een aankoop doet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

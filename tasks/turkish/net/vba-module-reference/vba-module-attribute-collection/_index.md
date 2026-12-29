@@ -7,10 +7,6 @@ weight: 12
 url: /tr/net/vba-module-reference/vba-module-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta VBA Modülü Niteliklerinde Uzmanlaşma
 
 ## giriiş
@@ -69,9 +65,3 @@ Sonuç olarak Aspose.Tasks for .NET, geliştiricilerin projelerinde VBA Modülü
  C: Evet, ücretsiz deneme sürümüne erişebilirsiniz[Burada](https://releases.aspose.com/).
 ### S: Aspose.Tasks for .NET için nereden destek alabilirim?
  C: Ziyaret edin[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) destek için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

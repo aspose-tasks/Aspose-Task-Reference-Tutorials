@@ -7,10 +7,6 @@ weight: 14
 url: /zh/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中掌握 MS 项目的扩展属性定义
 
 ## 介绍
@@ -98,9 +94,3 @@ project.ExtendedAttributes.RemoveAt(0);
 答：Aspose.Tasks 与各种.NET 框架兼容，确保灵活性和易于集成。
 ### 问：在哪里可以找到有关 Aspose.Tasks 的更多资源和支持？
 答：您可以访问[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15)寻求支持并探索文档[这里](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

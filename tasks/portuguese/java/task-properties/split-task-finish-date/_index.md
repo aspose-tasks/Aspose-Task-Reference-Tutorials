@@ -17,9 +17,7 @@ Make sure to keep markdown formatting: headings, lists, bold, italics.
 
 Also note "For Portuguese, ensure proper RTL formatting if needed" - not needed.
 
-Now produce final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final answer.
 
 # Dividir Data de Conclusão da Tarefa no Aspose.Tasks
 
@@ -123,10 +121,3 @@ A: Use `java.time.format.DateTimeFormatter` no objeto `Date` retornado para exib
 **Última atualização:** 2026-02-26  
 **Testado com:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

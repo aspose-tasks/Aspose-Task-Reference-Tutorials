@@ -41,10 +41,6 @@ url: /vi/java/resource-management/read-timephased-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc Dữ liệu Thời gian cho Tài nguyên trong Aspose.Tasks
 
 ## Giới thiệu
@@ -168,11 +164,3 @@ Trong hướng dẫn này, chúng ta đã học cách **lấy tài nguyên theo 
 - [Thêm tài nguyên vào dự án với Aspose.Tasks cho Java](/tasks/java/resource-management/create-resources/)
 - [Quản lý chi phí tài nguyên MS Project với Aspose.Tasks cho Java](/tasks/java/resource-management/resource-cost/)
 - [Đọc tuần làm việc Java từ Lịch MS Project bằng Aspose.Tasks](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

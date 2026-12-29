@@ -67,10 +67,6 @@ url: /zh-hant/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 的成本累計類型追蹤專案預算
 
 ## 簡介
@@ -171,15 +167,8 @@ A: 不支援，函式庫目前僅提供四種內建類型；若需自訂邏輯�
 **測試環境：** Aspose.Tasks 24.8 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [Aspose.Tasks 行事曆與排程](/tasks/net/calendar-scheduling/)
 - [使用 Aspose.Tasks for .NET 處理 MS Project 费率](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [輕鬆管理 MS Project 資源的 Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

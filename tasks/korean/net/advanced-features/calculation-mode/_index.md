@@ -9,10 +9,6 @@ url: /ko/net/advanced-features/calculation-mode/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET에서 계산 모드 설정 방법
 
 ## Introduction
@@ -197,10 +193,3 @@ A5: 예, 커뮤니티 지원 및 토론을 위해 [Aspose.Tasks 포럼](https://
 **마지막 업데이트:** 2026-03-24  
 **테스트 환경:** Aspose.Tasks 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

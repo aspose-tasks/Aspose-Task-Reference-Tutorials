@@ -7,10 +7,6 @@ weight: 10
 url: /net/saving-options/html-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save MS Project as HTML with Aspose.Tasks
 
 ## Introduction
@@ -63,10 +59,3 @@ A: Yes, Aspose.Tasks supports a wide range of Microsoft Project file versions, e
 A: Absolutely, you can extract and include specific pages or sections of your project based on your requirements.
 ### Q: Is there a trial version available for Aspose.Tasks?
 A: Yes, you can access a free trial of Aspose.Tasks to explore its features before making a purchase.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

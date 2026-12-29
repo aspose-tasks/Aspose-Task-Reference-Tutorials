@@ -57,10 +57,6 @@ url: /zh-hant/java/project-file-operations/save-data-to-excel/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks for Java 將 MPP 匯出為 Excel
 
 ## 介紹
@@ -162,9 +158,3 @@ A: 可以，臨時授權可從 [here](https://purchase.aspose.com/temporary-lice
 - [如何建立 MPP 檔案 – 使用 Aspose.Tasks 建立與儲存空白專案 (MPP 格式)](/tasks/java/project-configuration/create-save-mpp/)
 - [將專案儲存為範本、CSV 與文字檔 (Aspose.Tasks for Java)](/tasks/java/project-file-operations/save-csv-text-template/)
 - [使用 Aspose.Tasks for Java 設定 MS Project 的專案開始日期](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

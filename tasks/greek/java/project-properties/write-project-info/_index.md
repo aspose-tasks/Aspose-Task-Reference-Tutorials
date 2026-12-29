@@ -48,10 +48,6 @@ url: /el/java/project-properties/write-project-info/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Ημερομηνίας Έναρξης Έργου στο MS Project χρησιμοποιώντας το Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -154,9 +150,3 @@ You’ve now learned how to **set project start date**, write essential project 
 - [Πώς να Ορίσετε το Ημερολόγιο Έργου με το Aspose.Tasks για Java](/tasks/java/calendars/properties/)
 - [Πώς να Διαβάσετε Πληροφορίες Έργου από το Microsoft Project με το Aspose.Tasks για Java](/tasks/java/project-properties/read-project-info/)
 - [Φόρτωση Αρχείου MPP Java - Διαχείριση Ιδιοτήτων Έργου με το Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

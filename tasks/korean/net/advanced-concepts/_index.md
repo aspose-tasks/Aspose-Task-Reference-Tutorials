@@ -9,10 +9,6 @@ url: /ko/net/advanced-concepts/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 페이지 저장 콜백 구현
 
 ## 소개
@@ -101,12 +97,6 @@ Aspose.Tasks for .NET에서 nullable bool을 효과적으로 처리하는 포괄
 Aspose.Tasks를 사용하여 .NET 애플리케이션에서 OLE 객체를 효율적으로 작업하는 방법을 배우고 프로젝트 관리 역량을 강화하세요.
 ### [Aspose.Tasks에서 OLE 객체 컬렉션](./ole-object-collection/)
 Aspose.Tasks for .NET에서 OLE 객체를 관리하는 포괄적인 튜토리얼을 통해 프로젝트 문서 내에 포함된 파일을 손쉽게 처리하고 통합하는 방법을 마스터하세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 자주 묻는 질문
 

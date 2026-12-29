@@ -7,10 +7,6 @@ weight: 20
 url: /id/net/outline-code-page-settings/page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasikan Pengaturan Halaman Proyek MS dengan Aspose.Tasks
 
 ## Perkenalan
@@ -83,9 +79,3 @@ J: Aspose.Tasks mendukung berbagai ukuran kertas, termasuk ukuran standar dan kh
 J: Tentu saja, Anda dapat mengintegrasikan fungsi ini ke dalam alur kerja aplikasi Anda untuk mengotomatisasi konfigurasi pengaturan halaman.
 ### T: Apakah Aspose.Tasks menawarkan dukungan untuk format file lain selain .mpp?
 J: Ya, Aspose.Tasks mendukung berbagai format file seperti XML, MPT, HTML, dan lain-lain.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

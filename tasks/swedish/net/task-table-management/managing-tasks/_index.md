@@ -7,10 +7,6 @@ weight: 15
 url: /sv/net/task-table-management/managing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera uppgifter i Aspose.Tasks
 
 ## Introduktion
@@ -150,9 +146,3 @@ S: Ja, Aspose.Tasks stöder olika .NET-ramverk, vilket säkerställer kompatibil
 A: Absolut! Aspose.Tasks tillhandahåller omfattande anpassningsalternativ för uppgiftsegenskaper. Se dokumentationen för mer information.
 ### F: Hur får jag support för Aspose.Tasks?
  A: Besök[Aspose.Tasks Forum](https://forum.aspose.com/c/tasks/15) för samhällsstöd och diskussioner.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

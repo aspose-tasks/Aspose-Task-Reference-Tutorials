@@ -9,10 +9,6 @@ url: /ar/net/advanced-features/advanced-and-operation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العملية المتقدمة AND في Aspose.Tasks
 
 ## المقدمة
@@ -153,10 +149,3 @@ foreach (var task in collection)
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Tasks for .NET (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

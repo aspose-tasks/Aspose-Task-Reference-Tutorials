@@ -68,10 +68,6 @@ url: /id/java/task-links/predecessor-successor-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelola ketergantungan tugas proyek melalui Aspose.Tasks untuk Java
 
 ## Pendahuluan
@@ -173,11 +169,3 @@ A: Ya, unduh percobaan gratis dari [halaman percobaan gratis Aspose](https://rel
 - [Buat Ketergantungan Tugas Manajemen Proyek di Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Atur Tanggal Mulai Proyek dan Kelola Tugas Induk serta Anak di Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Baca dan Atur Prioritas Tugas dengan Aspose.Tasks untuk Java](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

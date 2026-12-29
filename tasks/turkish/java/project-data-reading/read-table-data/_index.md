@@ -39,10 +39,6 @@ url: /tr/java/project-data-reading/read-table-data/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te tablo alanlarını alma ve tablo verilerini okuma
 
 ## Giriş
@@ -157,9 +153,3 @@ Bu adımları izleyerek artık Aspose.Tasks for Java kullanarak bir Microsoft Pr
 - [Aspose.Tasks for Java ile Microsoft Project'ten Proje Bilgilerini Okuma](/tasks/java/project-properties/read-project-info/)
 - [Aspose.Tasks for Java ile Microsoft Project veritabanını okuma](/tasks/java/project-data-reading/read-project-database/)
 - [java access veritabanı okuma: Aspose.Tasks ile Proje Verilerini Okuma](/tasks/java/project-data-reading/read-access-database/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

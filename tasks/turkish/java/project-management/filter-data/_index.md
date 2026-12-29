@@ -36,10 +36,6 @@ url: /tr/java/project-management/filter-data/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java Kullanarak MPP Dosyalarını Nasıl Filtreleyebilirsiniz
 
 ## Giriş
@@ -120,12 +116,6 @@ Filtreleme tamamen bellek içinde çalışır ve tipik olarak 1.000 görevlik bi
 - [MPP Dosyasını Java’da Yükle - Aspose.Tasks ile Proje Özelliklerini Yönet](/tasks/java/project-management/default-properties/)
 - [Aspose.Tasks Java - Sorunsuz MS Project Online Veri Okuma](/tasks/java/project-data-reading/read-project-online/)
 - [Aspose.Tasks for Java ile MS Project’te Proje Başlangıç Tarihini Ayarlama](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.tasks.Filter;

@@ -64,10 +64,6 @@ url: /ja/java/task-links/predecessor-successor-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java を使用したプロジェクト タスク依存関係の管理
 
 ## はじめに
@@ -169,11 +165,3 @@ A: はい、[Aspose 無料トライアルページ](https://releases.aspose.com/
 - [Aspose.Tasks でプロジェクト管理タスク依存関係を作成する](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks でプロジェクト開始日を設定し、親子タスクを管理する](/tasks/java/task-properties/parent-child-tasks/)
 - [Aspose.Tasks for Java でタスクの優先度を読み取り・設定する](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

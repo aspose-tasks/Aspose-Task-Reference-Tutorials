@@ -7,10 +7,6 @@ weight: 22
 url: /el/net/resource-risk-analysis/risk-item-statistics-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συλλέξτε στατιστικά στοιχεία κινδύνου MS Project στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -94,9 +90,3 @@ foreach (var statistic in statistics)
 Α: Ναι, το Aspose.Tasks προσφέρει ευελιξία στη διαμόρφωση των ρυθμίσεων ανάλυσης κινδύνου ώστε να ταιριάζουν στις συγκεκριμένες απαιτήσεις και σενάρια του έργου σας.
 ### Ε: Είναι διαθέσιμη τεχνική υποστήριξη για τους χρήστες του Aspose.Tasks;
  Α: Ναι, οι χρήστες του Aspose.Tasks μπορούν να έχουν πρόσβαση σε τεχνική υποστήριξη μέσω του Aspose[φόρουμ](https://forum.aspose.com/c/tasks/15), όπου μπορούν να κάνουν ερωτήσεις, να αναφέρουν προβλήματα και να αλληλεπιδρούν με την κοινότητα.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

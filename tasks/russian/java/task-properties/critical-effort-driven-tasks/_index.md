@@ -51,10 +51,6 @@ url: /ru/java/task-properties/critical-effort-driven-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление критическими и задачами, основанными на усилиях, в Java с Aspose.Tasks
 
 В современном управлении проектами **manage critical tasks java** является ежедневным вызовом для разработчиков, которым необходимо поддерживать графики в срок, одновременно работая с задачами, управляемыми усилием. Aspose.Tasks for Java предоставляет чистый программный способ идентифицировать, проверять и обновлять критические и задачи, управляемые усилием, без ручного обращения с электронными таблицами.
@@ -177,11 +173,3 @@ for (Task tsk : collector.getTasks()) {
 - [Критический путь MS Project – руководство Aspose.Tasks Java](/tasks/java/project-management/critical-path/)
 - [Создание зависимостей задач управления проектом в Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Управление проектами Java: процент завершения задачи с использованием Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

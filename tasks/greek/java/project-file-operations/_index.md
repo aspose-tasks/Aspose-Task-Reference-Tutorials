@@ -42,10 +42,6 @@ url: /el/java/project-file-operations/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση Προγράμματος MS Project – Λειτουργίες Αρχείων Έργου
 
 ## Εισαγωγή
@@ -210,14 +206,8 @@ A: Καλέστε `project.reschedule()` μετά την ενημέρωση τω
 **Δοκιμή με:** Aspose.Tasks for Java 24.11  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Εκπαιδευτικά
 
 - [Πώς να Εξάγετε MPP σε Excel με Aspose.Tasks για Java](/tasks/java/project-file-operations/save-data-to-excel/)
 - [Πώς να Εξάγετε PDF στο Aspose.Tasks – Save As PDF](/tasks/java/project-file-operations/save-as-pdf/)
 - [Ορισμός Ημερομηνίας Έναρξης Έργου στο MS Project χρησιμοποιώντας Aspose.Tasks για Java](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

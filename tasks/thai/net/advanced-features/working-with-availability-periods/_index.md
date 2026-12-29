@@ -13,10 +13,6 @@ url: /th/net/advanced-features/working-with-availability-periods/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มทรัพยากรไปยังโครงการและตั้งค่าความพร้อมใช้งานใน Aspose.Tasks
 
 ## บทนำ
@@ -133,10 +129,3 @@ A5: มี, ใบอนุญาตชั่วคราวพร้อมใ�
 **อัปเดตล่าสุด:** 2026-04-06  
 **ทดสอบด้วย:** Aspose.Tasks for .NET (latest stable release)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

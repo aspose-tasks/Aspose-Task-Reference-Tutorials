@@ -14,10 +14,6 @@ url: /hu/java/project-management/print-task-exceptions/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt exportálása PDF-be és a TasksWritingException kezelése az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -129,10 +125,3 @@ V: Az API szálbiztos csak olvasási műveletekhez; mentés esetén sorosítsd a
 **Utoljára frissítve:** 2026-04-24  
 **Tesztelve a következővel:** Aspose.Tasks Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

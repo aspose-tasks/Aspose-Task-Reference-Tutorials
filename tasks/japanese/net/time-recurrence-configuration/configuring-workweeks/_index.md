@@ -7,10 +7,6 @@ weight: 16
 url: /ja/net/time-recurrence-configuration/configuring-workweeks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での Workweek 構成をマスターする
 
 ## 導入
@@ -96,9 +92,3 @@ Aspose.Tasks は強力なインポート/エクスポート機能を提供しま
 現在のバージョンでは、プロジェクトで構成できる週労働時間の数に事前定義された制限はありません。
 ### 一般的な週の労働時間用の組み込みテンプレートはありますか?
 はい、Aspose.Tasks には、プロジェクトの開始点として使用できる標準のカレンダー テンプレートが含まれています。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 32
 url: /ru/net/view-wbs-code-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Представление Aspose.Tasks и настройка кода WBS
-
 
 ## Введение
 
@@ -62,9 +57,3 @@ Aspose.Tasks для .NET обеспечивает эффективное упр�
 Улучшите управление проектами с помощью Aspose.Tasks для .NET. В этом подробном руководстве вы научитесь легко создавать, управлять и передавать маски кода WBS.
 ### [Определение последовательностей WBS в Aspose.Tasks](./wbs-sequences/)
 Расширьте возможности управления проектами с помощью Aspose.Tasks для .NET — легко определяйте последовательности WBS и повышайте эффективность без особых усилий.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

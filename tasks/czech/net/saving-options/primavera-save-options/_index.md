@@ -7,10 +7,6 @@ weight: 14
 url: /cs/net/saving-options/primavera-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit možnosti MS Project Primavera pomocí Aspose.Tasks
 
 ## Úvod
@@ -65,9 +61,3 @@ Odpověď: Aspose.Tasks je rozhodně navržen tak, aby vyhovoval potřebám výv
  Odpověď: Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Tasks z[tady](https://releases.aspose.com/) prozkoumat jeho vlastnosti a možnosti.
 ### Otázka: Kde mohu získat podporu, pokud při používání Aspose.Tasks narazím na problémy nebo mám dotazy?
  Odpověď: Můžete požádat o pomoc komunitu Aspose.Tasks a tým podpory na stránce[Fórum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

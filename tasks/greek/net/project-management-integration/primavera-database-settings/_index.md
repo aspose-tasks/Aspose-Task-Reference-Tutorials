@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/project-management-integration/primavera-database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση βάσης δεδομένων MS Project Primavera στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -79,9 +75,3 @@ Console.WriteLine("Project UID to read: " + settings.ProjectId);
 Α: Απολύτως! Το Aspose.Tasks για .NET παρέχει ένα πλούσιο σύνολο API για ανάγνωση, γραφή και χειρισμό δεδομένων έργου σε διάφορες μορφές.
 ### Ε: Υπάρχει κάποιο φόρουμ κοινότητας ή κανάλι υποστήριξης διαθέσιμο για το Aspose.Tasks για χρήστες .NET;
  Α: Ναι, μπορείτε να επισκεφθείτε το[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15)για υποστήριξη και βοήθεια της κοινότητας για τυχόν ζητήματα ή απορίες που μπορεί να έχετε.## Πλήρης Πηγαίος Κώδικας
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

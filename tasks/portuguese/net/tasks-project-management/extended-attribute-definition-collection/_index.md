@@ -7,10 +7,6 @@ weight: 14
 url: /pt/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Domine as definições de atributos estendidos do MS Project em Aspose.Tasks
 
 ## Introdução
@@ -98,9 +94,3 @@ R: Com certeza, atributos estendidos podem ser usados para calcular campos perso
 R: Aspose.Tasks é compatível com vários frameworks .NET, garantindo flexibilidade e facilidade de integração.
 ### P: Onde posso encontrar mais recursos e suporte para Aspose.Tasks?
  R: Você pode visitar o[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) para obter suporte e explorar a documentação[aqui](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

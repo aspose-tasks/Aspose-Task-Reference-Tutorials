@@ -68,10 +68,6 @@ url: /th/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ติดตามงบประมาณโครงการด้วยประเภทการสะสมค่าใช้จ่ายใน Aspose.Tasks
 
 ## บทนำ
@@ -183,14 +179,8 @@ A: ไม่, ไลบรารีในขณะนี้รองรับเ
 **ทดสอบด้วย:** Aspose.Tasks 24.8 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [ปฏิทินและการกำหนดเวลา Aspose.Tasks](/tasks/net/calendar-scheduling/)
 - [จัดการอัตรา MS Project ด้วย Aspose.Tasks สำหรับ .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [จัดการทรัพยากร MS Project อย่างง่ายดายด้วย Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

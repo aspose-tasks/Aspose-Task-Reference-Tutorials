@@ -9,10 +9,6 @@ url: /nl/java/task-properties/tasks-and-calendars/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Taak toevoegen aan project en agenda's beheren met Aspose.Tasks voor Java
 
 ## Introductie
@@ -112,10 +108,3 @@ Gefeliciteerd! U heeft met succes geleerd hoe u **taak kunt toevoegen aan projec
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

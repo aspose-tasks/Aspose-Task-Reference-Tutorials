@@ -48,10 +48,6 @@ url: /ru/java/resource-management/iterate-non-root-resources/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как перебрать ресурсы с помощью Aspose.Tasks для Java
 
 ## Введение
@@ -156,10 +152,3 @@ A: Продукт включает полную документацию API, п
 - [Как создать ресурсы – Управление ресурсами с Aspose.Tasks для Java](/tasks/java/resource-management/)
 - [Добавить ресурс в проект с Aspose.Tasks для Java](/tasks/java/resource-management/create-resources/)
 - [Управление затратами ресурсов MS Project с Aspose.Tasks для Java](/tasks/java/resource-management/resource-cost/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

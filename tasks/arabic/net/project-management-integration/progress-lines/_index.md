@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/project-management-integration/progress-lines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعامل مع خطوط تقدم مشروع MS باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -102,9 +98,3 @@ project.Save(DataDir + "WorkWithProgressLines_out.mpp", SaveFileFormat.Mpp);
  ج: نعم، يمكنك العثور على موارد مفيدة وطلب المساعدة في منتدى Aspose.Tasks[هنا](https://forum.aspose.com/c/tasks/15).
 ### س: هل يقدم Aspose.Tasks تراخيص مؤقتة لأغراض التقييم؟
  ج: نعم، يمكنك الحصول على ترخيص مؤقت للتقييم من[هنا](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

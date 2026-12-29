@@ -9,10 +9,6 @@ url: /ko/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용한 작업의 초과 근무 관리 방법
 
 ## 소개
@@ -110,10 +106,3 @@ Aspose.Tasks for Java는 프로젝트 작업에서 **초과 근무를 관리하�
 **마지막 업데이트:** 2026-02-23  
 **테스트 환경:** Aspose.Tasks for Java (latest version)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

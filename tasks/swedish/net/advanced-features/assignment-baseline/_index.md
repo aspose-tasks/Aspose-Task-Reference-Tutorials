@@ -10,10 +10,6 @@ url: /sv/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in projektbaslinje – Hantera tilldelningsbaslinje i Aspose.Tasks
 
 ## Introduktion
@@ -136,13 +132,6 @@ A: Ja, utvecklare kan få tillgång till omfattande dokumentation, handledningar
 
 **Q: Finns en provversion tillgänglig för Aspose.Tasks för .NET?**  
 A: Ja, utvecklare kan få en gratis provversion av Aspose.Tasks för .NET från [här](https://releases.aspose.com/), vilket låter dem utvärdera dess funktioner och möjligheter innan de fattar ett köpbeslut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,10 +7,6 @@ weight: 19
 url: /vi/net/task-table-management/task-link-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý các liên kết tác vụ trong Aspose.Tasks
 
 ## Giới thiệu
@@ -91,9 +87,3 @@ Hiện tại, Aspose.Tasks hỗ trợ các loại liên kết nhiệm vụ tiêu
 Aspose.Tasks có thể xử lý các tệp dự án lớn một cách hiệu quả với tác động hiệu suất tối thiểu.
 ### Có diễn đàn cộng đồng nào hỗ trợ Aspose.Tasks không?
  Có, bạn có thể tìm thấy sự hỗ trợ và tương tác với cộng đồng trên[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

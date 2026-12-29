@@ -55,10 +55,6 @@ url: /ar/java/calendars/properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل تقويم MS Project في Java باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -195,11 +191,3 @@ Aspose.Tasks يدعم **أكثر من 30 صيغة إدخال وإخراج** وي
 - [إنشاء تقويم مشروع Java – دليل Aspose.Tasks for Java](/tasks/java/)
 - [تحميل ملفات المشروع في Java وإدارة خصائص المشروع](/tasks/java/project-management/default-properties/)
 - [تعيين تاريخ بدء المشروع في MS Project باستخدام Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

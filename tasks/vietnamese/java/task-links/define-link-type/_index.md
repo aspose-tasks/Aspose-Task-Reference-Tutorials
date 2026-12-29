@@ -46,10 +46,6 @@ url: /vi/java/task-links/define-link-type/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt loại liên kết trong Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -156,11 +152,3 @@ A: Có. Sử dụng `new Project("file.mpp")` để tải các tệp MPP và là
 - [Tạo liên kết nhiệm vụ chéo dự án trong Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
 - [Đặt ngày bắt đầu dự án và quản lý nhiệm vụ cha và con trong Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Tải tệp MPP Java - Quản lý thuộc tính dự án với Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/outline-code-page-settings/outline-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definisi Penanganan Kode Garis Besar Proyek MS di Aspose.Tasks
 
 ## Perkenalan
@@ -97,9 +93,3 @@ J: Ya, Aspose.Tasks untuk .NET menyediakan fitur ekstensif untuk memanipulasi pe
 J: Tentu saja, Aspose.Tasks untuk .NET mendukung pembacaan dan penulisan bidang khusus, termasuk kode kerangka, dari file MS Project.
 ### Q5: Apakah ada forum komunitas untuk Aspose.Tasks untuk .NET?
  A: Ya, Anda dapat bergabung dengan forum komunitas Aspose.Tasks untuk .NET[Di Sini](https://forum.aspose.com/c/tasks/15) untuk bertanya, berbagi pengetahuan, dan berkolaborasi dengan pengembang lain.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

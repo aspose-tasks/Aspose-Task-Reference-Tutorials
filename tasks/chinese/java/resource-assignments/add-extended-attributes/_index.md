@@ -58,10 +58,6 @@ url: /zh/java/resource-assignments/add-extended-attributes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握使用 Aspose.Tasks for Java 操作 MS Project
 
 ## 介绍
@@ -170,15 +166,8 @@ A: 可以，临时许可证适用于短期使用。您可以从 [here](https://p
 **Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何在 Aspose.Tasks 中向资源分配添加备注](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [如何读取和写入资源分配的费率比例](/tasks/java/resource-assignments/read-write-rate-scale/)
 - [如何在 Aspose.Tasks 中向项目添加资源并处理平衡延迟属性](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

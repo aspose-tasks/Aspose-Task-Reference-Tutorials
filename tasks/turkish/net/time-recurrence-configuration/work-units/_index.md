@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta İş Birimi Kullanımında Uzmanlaşmak
 
 ## giriiş
@@ -63,9 +59,3 @@ Sonuç olarak Aspose.Tasks for .NET, geliştiricilere proje yönetimi kapsamınd
  adresini ziyaret ederek Aspose.Tasks için geçici bir lisans edinin.[geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Tasks iş birimlerinin yönetimi için ne gibi avantajlar sunuyor?
 Aspose.Tasks, iş birimleriyle çalışmak için sağlam bir dizi işlevsellik sunarak proje zaman çizelgeleri, kaynak tahsisi ve genel proje yönetimi üzerinde hassas kontrol sağlar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

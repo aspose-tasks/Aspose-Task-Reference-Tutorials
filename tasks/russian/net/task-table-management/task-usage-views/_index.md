@@ -7,10 +7,6 @@ weight: 24
 url: /ru/net/task-table-management/task-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение представлений использования задач в Aspose.Tasks для .NET
 
 ## Введение
@@ -81,9 +77,3 @@ Aspose.Tasks поддерживает различные форматы през
 Конечно, вы можете настроить параметры шкалы времени для отдельных задач в рамках вашего проекта.
 ### Как я могу получить поддержку или обратиться за помощью по Aspose.Tasks?
  Посетить[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15) за поддержку и руководство сообщества.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

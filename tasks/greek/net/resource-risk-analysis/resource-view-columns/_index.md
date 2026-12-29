@@ -7,10 +7,6 @@ weight: 17
 url: /el/net/resource-risk-analysis/resource-view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμόστε τις στήλες προβολής πόρων MS Project στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -100,9 +96,3 @@ project.Save("Output_PDF_File_Path.pdf", options);
 Ναι, μπορείτε να ενημερώσετε και να αναδημιουργήσετε την προσαρμοσμένη προβολή κάθε φορά που αλλάζουν τα υποκείμενα δεδομένα του έργου.
 ### Το Aspose.Tasks υποστηρίζει την ανάπτυξη πολλαπλών πλατφορμών;
 Το Aspose.Tasks για .NET στοχεύει κυρίως πλατφόρμες .NET, αλλά υπάρχουν επίσης διαθέσιμες εκδόσεις για Java και άλλες πλατφόρμες.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

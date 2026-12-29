@@ -9,10 +9,6 @@ url: /sv/net/advanced-concepts/page-saving-callback/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementera page saving callback i Aspose.Tasks
 
 ## Introduktion
@@ -144,10 +140,3 @@ A: Du kan besöka [Aspose.Tasks‑forumet](https://forum.aspose.com/c/tasks/15) 
 **Senast uppdaterad:** 2026-03-16  
 **Testad med:** Aspose.Tasks 24.12 for .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

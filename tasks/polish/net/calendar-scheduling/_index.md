@@ -16,10 +16,6 @@ url: /pl/net/calendar-scheduling/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Typy pól niestandardowych – Kalendarz i harmonogramowanie
 
 ## Wprowadzenie
@@ -184,10 +180,3 @@ Dowiedz się, jak skutecznie obsługiwać czasy trwania w Aspose.Tasks dla .NET 
 **Ostatnia aktualizacja:** 2026-04-06  
 **Testowane z:** Aspose.Tasks 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh/java/task-properties/task-timephased-data/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks 进行任务分阶段数据处理
 
 ## 介绍
@@ -154,10 +150,3 @@ A: 您可以在[此处](https://purchase.aspose.com/buy)购买 Aspose.Tasks for 
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.Tasks for Java 24.12（撰写时的最新版本）  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

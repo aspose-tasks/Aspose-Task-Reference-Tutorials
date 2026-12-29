@@ -7,10 +7,6 @@ weight: 18
 url: /pl/net/task-table-management/task-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie zbiorami zadań w Aspose.Tasks
 
 ## Wstęp
@@ -101,9 +97,3 @@ Absolutnie! Aspose.Tasks zapewnia wszechstronne opcje eksportu, w tym PDF, XLSX 
  Tak, możesz znaleźć wsparcie i nawiązać kontakt ze społecznością pod adresem[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 ### Czy mogę uzyskać tymczasową licencję na Aspose.Tasks?
  Tak, możesz uzyskać licencję tymczasową[Tutaj](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

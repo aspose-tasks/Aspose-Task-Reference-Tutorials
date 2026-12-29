@@ -7,10 +7,6 @@ weight: 22
 url: /ar/java/project-management/print-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طباعة الصفحات لفصل الصورة في Aspose.Tasks
 
 ## مقدمة
@@ -83,9 +79,3 @@ project.save(dataDir + "CustomerFeedback_.png", saveOptions);
 ج: نعم، يدعم Aspose.Tasks for Java تصدير بيانات المشروع إلى تنسيقات مختلفة مثل PDF وHTML وXLSX وما إلى ذلك، مما يوفر المرونة في تصور البيانات وإعداد التقارير.
 ### س: هل يتوفر أي دعم مجتمعي لـ Aspose.Tasks لـ Java؟
  ج: نعم، يمكنك العثور على دعم المجتمع وطرح الأسئلة والتفاعل مع المستخدمين الآخرين على الموقع[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

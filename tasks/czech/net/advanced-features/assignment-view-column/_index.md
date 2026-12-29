@@ -9,10 +9,6 @@ url: /cs/net/advanced-features/assignment-view-column/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání více vlastních sloupců do zobrazení přiřazení v Aspose.Tasks
 
 ## Úvod
@@ -143,10 +139,3 @@ Druhý parametr konstruktoru `AssignmentViewColumn` řídí šířku sloupce (m�
 **Poslední aktualizace:** 2026-03-19  
 **Testováno s:** Aspose.Tasks 24.12 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

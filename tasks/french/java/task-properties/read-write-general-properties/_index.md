@@ -16,9 +16,7 @@ Make sure to keep shortcodes at top and bottom unchanged.
 
 Also keep code block placeholders unchanged.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Créer une tâche Aspose Java – Maîtriser les propriétés des tâches
 
@@ -153,10 +151,3 @@ Dans ce tutoriel, nous avons exploré les étapes fondamentales pour **créer de
 **Dernière mise à jour :** 2026-02-26  
 **Testé avec :** Aspose.Tasks for Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /pl/net/advanced-features/assignment-baseline-collection/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podstawy zarządzania projektami przy użyciu Aspose.Tasks
 
 ## Wprowadzenie
@@ -152,10 +148,3 @@ O: Tak, możesz programowo porównywać daty podstaw z rzeczywistymi datami i ge
 **Ostatnia aktualizacja:** 2026-03-19  
 **Testowano z:** Aspose.Tasks for .NET (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /el/net/saving-options/mpp-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθηκεύστε χωρίς κόπο τις Επιλογές Έργου MS για το Aspose.Tasks
 
 ## Εισαγωγή
@@ -73,9 +69,3 @@ project.Save(stream, options);
  Μια προσωρινή άδεια σάς επιτρέπει να αξιολογήσετε το Aspose.Tasks για .NET χωρίς περιορισμούς. Μπορείτε να αποκτήσετε μια προσωρινή άδεια από[εδώ](https://purchase.aspose.com/temporary-license/).
 ### Πού μπορώ να αγοράσω μια έκδοση με άδεια χρήσης του Aspose.Tasks για .NET;
  Μπορείτε να αγοράσετε μια έκδοση με άδεια χρήσης του Aspose.Tasks για .NET από[εδώ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

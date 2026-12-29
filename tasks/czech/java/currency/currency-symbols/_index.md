@@ -66,10 +66,6 @@ url: /cs/java/currency/currency-symbols/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování symbolu měny mpp pomocí Aspose.Tasks pro Java
 
 ## Úvod
@@ -168,11 +164,3 @@ A: Dočasné licence jsou k dispozici na [Aspose temporary‑license page](https
 - [Vlastnosti projektu Java – Čtení metadat pomocí Aspose.Tasks](/tasks/java/project-properties/)
 - [Jak získat měnu z MS Project pomocí Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Nastavení data zahájení projektu v MS Project pomocí Aspose.Tasks pro Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /el/net/tasks-project-management/extended-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση της συλλογής χαρακτηριστικών του έργου MS στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -111,9 +107,3 @@ foreach (var attribute in attributes)
 Α: Ναι, το Aspose.Tasks για .NET υποστηρίζει μορφές αρχείων MS Project σε διαφορετικές εκδόσεις.
 ### Ε: Υπάρχει διαθέσιμη δοκιμαστική έκδοση για το Aspose.Tasks για .NET;
  Α: Ναι, μπορείτε να κάνετε λήψη μιας δωρεάν δοκιμής από[εδώ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

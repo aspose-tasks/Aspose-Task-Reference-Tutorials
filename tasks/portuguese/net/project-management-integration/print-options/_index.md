@@ -7,10 +7,6 @@ weight: 14
 url: /pt/net/project-management-integration/print-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurando opções de impressão do MS Project em Aspose.Tasks
 
 ## Introdução
@@ -67,9 +63,3 @@ R: Sim, o Aspose.Tasks for .NET foi projetado para oferecer suporte a multithrea
  R: Sim, os usuários podem acessar suporte técnico abrangente através do[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15), onde podem procurar assistência e orientação de especialistas.
 ### P: Posso avaliar o Aspose.Tasks for .NET antes de fazer uma compra?
  R: Absolutamente! Você pode aproveitar uma avaliação gratuita do Aspose.Tasks for .NET em[aqui](https://releases.aspose.com/) explorar seus recursos e funcionalidades antes de assumir um compromisso.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

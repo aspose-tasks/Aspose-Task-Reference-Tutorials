@@ -7,10 +7,6 @@ weight: 24
 url: /vi/net/tasks-project-management/gridlines-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh đường lưới dự án với Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -75,9 +71,3 @@ Trả lời: Có, Aspose.Tasks hỗ trợ nhiều định dạng tệp khác nha
 Đ: Chắc chắn rồi. Với Aspose.Tasks, bạn có thể kết hợp logic để tự động điều chỉnh cài đặt đường lưới dựa trên dữ liệu dự án hoặc tiêu chí do người dùng xác định.
 ### Câu hỏi: Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Tasks cho .NET ở đâu?
  A: Bạn có thể khám phá[tài liệu](https://reference.aspose.com/tasks/net/) để có hướng dẫn toàn diện, hãy truy cập[diễn đàn hỗ trợ](https://forum.aspose.com/c/tasks/15) để được hỗ trợ hoặc xem xét việc có được một[giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để đánh giá mở rộng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

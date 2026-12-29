@@ -14,10 +14,6 @@ url: /tr/net/calendar-scheduling/check-circuit/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te Devre Kontrolü Nasıl Yapılır
 
 ## Giriş
@@ -116,10 +112,3 @@ Bu rehberi izleyerek Aspose.Tasks projesinde **devre kontrolü** nasıl yapılı
 **Son Güncelleme:** 2026-04-09  
 **Test Edilen:** Aspose.Tasks for .NET (latest version)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

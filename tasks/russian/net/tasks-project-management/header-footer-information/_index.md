@@ -7,10 +7,6 @@ weight: 29
 url: /ru/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлеките информацию верхнего и нижнего колонтитула с помощью Aspose.Tasks
 
 ## Введение
@@ -76,9 +72,3 @@ Console.WriteLine("Footer right image size: {0} ", info.Footer.RightImageSize);
  Вы можете найти документацию для Aspose.Tasks.[здесь](https://reference.aspose.com/tasks/net/).
 ### Как я могу получить поддержку для Aspose.Tasks?
  Вы можете получить поддержку Aspose.Tasks, посетив[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

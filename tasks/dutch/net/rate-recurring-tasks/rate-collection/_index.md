@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/rate-recurring-tasks/rate-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer MS-projecttarieven met Aspose.Tasks
 
 ## Invoering
@@ -116,9 +112,3 @@ A: Absoluut, Aspose.Tasks voor .NET ondersteunt het werken met MS Project-bestan
 A: Ja, u kunt gebruikmaken van een gratis proefversie van Aspose.Tasks voor .NET om de functies en compatibiliteit ervan met uw vereisten te evalueren.
 ### Vraag: Hoe kan ik een licentie kopen voor Aspose.Tasks voor .NET?
  A: U kunt een licentie voor Aspose.Tasks voor .NET kopen bij de[website](https://purchase.aspose.com/temporary-license/)dat flexibele licentieopties biedt die aan uw behoeften voldoen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

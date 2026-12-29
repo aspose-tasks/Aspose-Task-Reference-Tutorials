@@ -9,10 +9,6 @@ url: /de/java/project-data-reading/read-password-protected/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man MPP-Dateien in Java mit Aspose.Tasks liest
 
 ## Einführung
@@ -103,10 +99,3 @@ A: Für bestimmte Funktionen oder während der Evaluierungsphase kann eine tempo
 **Zuletzt aktualisiert:** 2026-02-18  
 **Getestet mit:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 26
 url: /hu/net/calendar-scheduling/daily-work-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Napi munkaismétlés az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -104,9 +100,3 @@ A4: Természetesen az Aspose.Tasks támogatja a projektek exportálását külö
 ### 5. kérdés: Az Aspose.Tasks kínál technikai támogatást?
 
 5. válasz: Igen, az Aspose.Tasks átfogó technikai támogatást nyújt fórumán keresztül, ahol segítséget kérhet, megoszthatja tapasztalatait, és kapcsolatba léphet más felhasználókkal.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

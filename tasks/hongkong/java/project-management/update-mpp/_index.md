@@ -52,10 +52,6 @@ url: /zh-hant/java/project-management/update-mpp/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 中新增工作並更新 MPP 檔案
 
 ## 簡介
@@ -173,11 +169,3 @@ A: 可以 — 使用 `project.save("output.pdf", SaveFileFormat.Pdf);` 或 `Save
 - [如何建立 MPP 檔案 – 使用 Aspose.Tasks 建立與儲存空白 MPP 專案](/tasks/java/project-configuration/create-save-mpp/)
 - [如何建立專案 – 使用 Aspose.Tasks 設定新工作屬性](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [建立工作清單 Java – 使用 Aspose.Tasks 設定 MS Project 基線](/tasks/java/task-baselines/create-task-baseline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

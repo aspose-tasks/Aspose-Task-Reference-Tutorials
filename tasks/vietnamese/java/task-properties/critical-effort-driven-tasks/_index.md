@@ -51,10 +51,6 @@ url: /vi/java/task-properties/critical-effort-driven-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý các nhiệm vụ quan trọng và dựa trên nỗ lực trong Java với Aspose.Tasks
 
 Trong quản lý dự án hiện đại, **manage critical tasks java** là một thách thức hằng ngày đối với các nhà phát triển cần duy trì lịch trình trong khi xử lý các công việc dựa trên nỗ lực. Aspose.Tasks for Java cung cấp cho bạn một cách tiếp cận sạch sẽ, lập trình để xác định, kiểm tra và cập nhật các nhiệm vụ quan trọng và dựa trên nỗ lực mà không cần thao tác thủ công trên bảng tính.
@@ -179,10 +175,3 @@ for (Task tsk : collector.getTasks()) {
 - [Đường dẫn quan trọng MS Project – Hướng dẫn Aspose.Tasks Java](/tasks/java/project-management/critical-path/)
 - [Tạo các phụ thuộc nhiệm vụ quản lý dự án trong Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Quản lý dự án Java: % Hoàn thành nhiệm vụ bằng Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

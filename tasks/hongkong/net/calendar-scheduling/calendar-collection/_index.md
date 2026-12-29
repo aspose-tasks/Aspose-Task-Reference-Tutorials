@@ -13,10 +13,6 @@ url: /zh-hant/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定 Aspose.Tasks 行事曆集合的工作時間
 
 在本教學中，您將學習如何 **設定工作時間** 以及使用 Aspose.Tasks for .NET 管理行事曆集合。行事曆定義工作日、假期與例外情況，精通它們即可精確控制專案排程。我們亦會示範如何從 Microsoft Project 匯入行事曆、從專案中移除行事曆，以及依名稱取得行事曆。
@@ -209,10 +205,3 @@ A：會的—在儲存專案後，連結至該行事曆的工作項目會反映�
 **最後更新：** 2026-04-13  
 **測試環境：** Aspose.Tasks 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

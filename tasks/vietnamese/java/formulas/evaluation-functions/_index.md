@@ -50,10 +50,6 @@ url: /vi/java/formulas/evaluation-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm thuộc tính mở rộng trong công thức Aspose.Tasks
 
 ## Giới thiệu
@@ -163,11 +159,3 @@ Bằng cách thực hiện các bước trên, bạn đã học được cách *
 - [Cột tùy chỉnh và thuộc tính mở rộng trong quản lý dự án Java](/tasks/java/project-management/extended-attributes/)
 - [Đọc thuộc tính tác vụ mở rộng với Aspose.Tasks for Java](/tasks/java/task-properties/extended-task-attributes/)
 - [Cách sử dụng Aspose.Tasks for Java – Thêm thuộc tính mở rộng vào phân công nguồn lực](/tasks/java/resource-assignments/add-extended-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

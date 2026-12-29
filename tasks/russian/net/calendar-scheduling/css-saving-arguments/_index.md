@@ -32,10 +32,6 @@ url: /ru/net/calendar-scheduling/css-saving-arguments/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как настроить CSS при сохранении проектов с Aspose.Tasks
 
 В этом руководстве вы узнаете, **как настроить CSS** во время экспорта HTML-файла Microsoft Project с помощью Aspose.Tasks для .NET. Настраивая параметры сохранения CSS, вы получаете полный контроль над визуальным стилем генерируемых HTML‑страниц, делая вывод соответствующим вашему бренду или стандартам отчетности.
@@ -201,11 +197,3 @@ A5: Да, вы можете получить поддержку от сообщ�
 - [Сохранить MS Project как HTML с Aspose.Tasks](/tasks/net/saving-options/html-save-options/)
 - [Реализация обратного вызова сохранения страниц в Aspose.Tasks](/tasks/net/advanced-concepts/page-saving-callback/)
 - [Обработка сохранения изображений в Aspose.Tasks](/tasks/net/advanced-concepts/image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

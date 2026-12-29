@@ -50,10 +50,6 @@ url: /id/java/task-baselines/create-task-baseline/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan tugas ke proyek di Java dan menetapkan baseline
 
 ## Pendahuluan
@@ -163,11 +159,3 @@ Dengan mengikuti langkah‑langkah ini Anda telah belajar cara **menambahkan tug
 - [Cara Membuat Proyek aspose.tasks – Menetapkan Atribut Tugas Baru](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Cara Menetapkan Durasi Baseline di Aspose.Tasks untuk Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Buat Tugas Aspose Java – Properti Tugas](/tasks/java/task-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

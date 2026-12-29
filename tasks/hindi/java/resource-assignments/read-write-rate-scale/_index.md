@@ -43,10 +43,6 @@ url: /hi/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में रिसोर्स असाइनमेंट्स के लिए रेट स्केल को पढ़ने और लिखने का तरीका
 
 इस ट्यूटोरियल में आप **how to read rate** स्केल सेटिंग्स को कैसे पढ़ें और Aspose.Tasks for Java का उपयोग करके रिसोर्स असाइनमेंट्स के लिए उन्हें कैसे समायोजित करें, यह जानेंगे। चाहे आप शेड्यूलर, रिपोर्टिंग टूल बना रहे हों, या प्रोजेक्ट अपडेट्स को ऑटोमेट करना चाहते हों, रेट स्केल मैनिपुलेशन में महारत हासिल करने से आपको मैटेरियल और वर्क रिसोर्सेज़ पर सूक्ष्म नियंत्रण मिलता है।
@@ -194,11 +190,3 @@ ResourceAssignment resavedNonMaterialResourceAssignment = resavedProject.getReso
 - [Create Resource Assignments in Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [How to Modify Assignments – Read Shared Resources with Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [How to Add Notes to Resource Assignments in Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

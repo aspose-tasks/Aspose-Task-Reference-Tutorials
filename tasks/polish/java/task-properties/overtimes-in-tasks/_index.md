@@ -10,10 +10,6 @@ url: /pl/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zarządzać nadgodzinami w zadaniach przy użyciu Aspose.Tasks
 
 ## Introduction
@@ -111,10 +107,3 @@ Aspose.Tasks for Java upraszcza **zarządzanie nadgodzinami** w zadaniach projek
 **Ostatnia aktualizacja:** 2026-02-23  
 **Testowano z:** Aspose.Tasks for Java (latest version)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/resource-risk-analysis/resource-assignments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS-projectresourcetoewijzingen afhandelen in Aspose.Tasks
 
 ## Invoering
@@ -79,9 +75,3 @@ Absoluut, Aspose.Tasks biedt uitgebreide aanpassingsmogelijkheden voor resourcet
 Ja, met Aspose.Tasks kunt u projectgegevens exporteren naar verschillende formaten, zoals onder andere XML, PDF en HTML.
 ### Is er technische ondersteuning beschikbaar voor Aspose.Tasks-gebruikers?
 Ja, Aspose biedt speciale technische ondersteuning via het forum en andere kanalen om gebruikers te helpen met eventuele vragen of problemen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

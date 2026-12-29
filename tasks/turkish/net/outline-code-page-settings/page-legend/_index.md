@@ -7,10 +7,6 @@ weight: 18
 url: /tr/net/outline-code-page-settings/page-legend/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Project Efsanelerini Yapılandırma
 
 ## giriiş
@@ -91,9 +87,3 @@ C: Geçici lisanslar Aspose.Tasks for .NET işlevlerine tam erişim sağlar anca
 C: Kesinlikle, Aspose.Tasks for .NET, sayfa göstergelerini özel proje gereksinimlerinize göre uyarlamanıza olanak tanıyan kapsamlı kişiselleştirme seçenekleri sunar.
 ### S: Aspose.Tasks for .NET için desteği veya topluluk forumlarını nerede bulabilirim?
  C: Destek arayabilir ve toplulukla etkileşime geçebilirsiniz.[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15)Sorularınıza yanıt bulabileceğiniz ve diğer geliştiricilerle etkileşimde bulunabileceğiniz yer.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

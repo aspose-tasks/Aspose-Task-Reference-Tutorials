@@ -36,10 +36,6 @@ url: /nl/java/project-file-operations/save-as-jpeg/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projectmomentopname JPEG maken – Kwaliteit aanpassen met Aspose.Tasks
 
 ## Inleiding
@@ -137,15 +133,8 @@ We hebben stap voor stap laten zien hoe je **project snapshot JPEG**‑bestanden
 **Getest met:** Aspose.Tasks for Java 24.11  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe een MPP‑bestand maken – Leeg project maken en opslaan in MPP‑formaat met Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Project opslaan als sjabloon, CSV en tekst met Aspose.Tasks for Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Leeg MS Project‑bestand maken in Aspose.Tasks](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

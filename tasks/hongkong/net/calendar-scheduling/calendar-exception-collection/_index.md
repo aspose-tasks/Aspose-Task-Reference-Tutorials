@@ -12,10 +12,6 @@ url: /zh-hant/net/calendar-scheduling/calendar-exception-collection/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定標準行事曆並處理 Aspose.Tasks 中的例外
 
 ## 介紹
@@ -170,10 +166,3 @@ A: 可以，您可以在例外內為個別日期指定自訂工作時間，以�
 **Last Updated:** 2026-04-09  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

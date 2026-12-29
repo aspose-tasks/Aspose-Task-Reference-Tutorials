@@ -9,10 +9,6 @@ url: /it/net/advanced-features/assignment-baseline-collection/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baseline di Gestione Progetti con Aspose.Tasks
 
 ## Introduzione
@@ -152,10 +148,3 @@ A: Sì, puoi confrontare programmaticamente le date delle baseline con le date e
 **Ultimo aggiornamento:** 2026-03-19  
 **Testato con:** Aspose.Tasks per .NET (latest)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

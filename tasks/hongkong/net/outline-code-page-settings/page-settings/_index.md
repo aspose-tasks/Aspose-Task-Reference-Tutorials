@@ -7,10 +7,6 @@ weight: 20
 url: /zh-hant/net/outline-code-page-settings/page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 配置 MS Project 頁面設置
 
 ## 介紹
@@ -83,9 +79,3 @@ project.Save(dataDir + "TestCanWritePageSettings.mpp", options);
 答：當然，您可以將此功能整合到應用程式的工作流程中以自動執行頁面設定配置。
 ### Q：Aspose.Tasks 是否支援 .mpp 以外的其他檔案格式？
 答：是的，Aspose.Tasks 支援各種檔案格式，例如 XML、MPT 和 HTML 等。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

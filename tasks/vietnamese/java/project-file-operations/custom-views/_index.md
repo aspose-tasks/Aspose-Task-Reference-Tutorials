@@ -40,10 +40,6 @@ url: /vi/java/project-file-operations/custom-views/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm View vào Dự Án với Aspose.Tasks
 
 ## Giới thiệu
@@ -196,11 +192,3 @@ A: Có, bạn có thể nhận trợ giúp từ các nhà phát triển khác v�
 - [Cách Tạo Tệp MPP – Tạo & Lưu Dự án Trống ở Định dạng MPP với Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Đặt Thư mục Dữ liệu cho View Biểu đồ Gantt trong Aspose.Tasks](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Tải Tệp MPP Java - Quản lý Thuộc tính Dự án với Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

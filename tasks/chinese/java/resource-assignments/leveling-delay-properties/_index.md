@@ -38,10 +38,6 @@ url: /zh/java/resource-assignments/leveling-delay-properties/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for Java 创建资源分配
 
 在本综合指南中，您将学习 **如何创建资源分配 aspotasks**，使用 Aspose.Tasks 库 for Java。无论您是构建自定义调度引擎、自动化批量项目更新，还是仅需在没有桌面应用程序的情况下操作 Microsoft Project 文件，掌握这些步骤都能让您保持项目数据的准确性并完全可控。
@@ -173,11 +169,3 @@ System.out.println("Process completed Successfully");
 - [在 Aspose.Tasks 中创建资源分配](/tasks/java/resource-assignments/create-resource-assignments/)
 - [使用 Aspose.Tasks 管理分配预算（Java）](/tasks/java/resource-assignments/assignment-budget/)
 - [如何在 Aspose.Tasks 中停止分配并恢复资源分配](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

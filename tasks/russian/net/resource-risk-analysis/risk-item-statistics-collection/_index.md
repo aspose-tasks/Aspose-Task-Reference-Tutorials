@@ -7,10 +7,6 @@ weight: 22
 url: /ru/net/resource-risk-analysis/risk-item-statistics-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Соберите статистику по элементам риска MS Project в Aspose.Tasks
 
 ## Введение
@@ -94,9 +90,3 @@ foreach (var statistic in statistics)
 О: Да, Aspose.Tasks предлагает гибкость в настройке параметров анализа рисков в соответствии с конкретными требованиями и сценариями вашего проекта.
 ### Вопрос: Доступна ли техническая поддержка для пользователей Aspose.Tasks?
  О: Да, пользователи Aspose.Tasks могут получить доступ к технической поддержке через Aspose.[форумы](https://forum.aspose.com/c/tasks/15), где они могут задавать вопросы, сообщать о проблемах и взаимодействовать с сообществом.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

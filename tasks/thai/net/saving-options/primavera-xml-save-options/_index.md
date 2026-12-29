@@ -7,10 +7,6 @@ weight: 15
 url: /th/net/saving-options/primavera-xml-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกโครงการ MS ใน Primavera XML สำหรับ Aspose.Tasks
 
 ## การแนะนำ
@@ -62,9 +58,3 @@ project.Save(DataDir + "UsingPrimaveraXMLSaveOptions_out.xml", options);
  ตอบ: ตัวเลือกสิทธิ์การใช้งานต่างๆ รวมถึงสิทธิ์การใช้งานชั่วคราวมีให้ใช้งานสำหรับ Aspose.Tasks สำหรับ .NET สำรวจรายละเอียดใบอนุญาต[ที่นี่](https://purchase.aspose.com/buy).
 ### ถาม: ฉันสามารถปรับแต่งตัวเลือกการบันทึกสำหรับรูปแบบ Primavera XML ได้หรือไม่
 ตอบ: ใช่ Aspose.Tasks สำหรับ .NET ให้ความยืดหยุ่นในการกำหนดค่าตัวเลือกการบันทึก ช่วยให้ปรับแต่งได้ตามความต้องการเฉพาะของโปรเจ็กต์
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

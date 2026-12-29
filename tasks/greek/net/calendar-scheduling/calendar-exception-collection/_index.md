@@ -13,10 +13,6 @@ url: /el/net/calendar-scheduling/calendar-exception-collection/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Τυπικού Ημερολογίου και Διαχείριση Εξαιρέσεων στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -171,10 +167,3 @@ foreach (var calendarException in exceptions)
 **Τελευταία Ενημέρωση:** 2026-04-09  
 **Δοκιμή Με:** Aspose.Tasks 24.12 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

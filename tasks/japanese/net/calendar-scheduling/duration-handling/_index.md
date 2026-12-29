@@ -7,10 +7,6 @@ weight: 30
 url: /ja/net/calendar-scheduling/duration-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での期間の処理
 
 ## 導入
@@ -162,9 +158,3 @@ A4: はい、Aspose.Tasks は、MPP、XML、MPX などのさまざまな形式�
 ### Q5: Aspose.Tasks for .NET の試用版はありますか?
 
 A5: はい、Aspose.Tasks for .NET の無料トライアルを次のサイトから入手できます。[ここ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

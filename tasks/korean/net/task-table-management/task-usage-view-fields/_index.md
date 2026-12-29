@@ -7,10 +7,6 @@ weight: 25
 url: /ko/net/task-table-management/task-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 작업 사용량 보기 필드 공개
 
 ## 소개
@@ -70,9 +66,3 @@ Aspose.Tasks는 주로 .NET 애플리케이션에 중점을 둡니다. 그러나
  예, 임시 라이센스를 취득할 수 있습니다[여기](https://purchase.aspose.com/temporary-license/) 단기 사용을 위해.
 ### 프로젝트 문서에는 어떤 파일 형식이 지원되나요?
 Aspose.Tasks for .NET은 MPP, XML, CSV를 포함한 다양한 형식을 지원합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

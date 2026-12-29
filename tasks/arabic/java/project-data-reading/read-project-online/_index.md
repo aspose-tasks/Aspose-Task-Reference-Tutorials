@@ -22,9 +22,7 @@ Now produce final content with all translations.
 
 Be careful to keep markdown syntax.
 
-Let's craft final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final answer.
 
 # aspose tasks java: قراءة بيانات MS Project Online بسهولة
 
@@ -133,10 +131,3 @@ for (ProjectInfo p : reader.getProjectList()) {
 **آخر تحديث:** 2026-02-18  
 **تم الاختبار مع:** Aspose.Tasks for Java 24.11 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

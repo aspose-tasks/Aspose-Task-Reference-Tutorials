@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/time-recurrence-configuration/workgroup-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Moeiteloze werkgroepafhandeling met Aspose.Tasks voor .NET
 
 ## Invoering
@@ -52,9 +48,3 @@ Ja, u kunt in verschillende fasen van uw project verschillende werkgroeptypen in
  Ja, u kunt toegang krijgen tot een gratis proefperiode van[hier](https://releases.aspose.com/).
 ### Hoe kan ik een tijdelijke licentie voor Aspose.Tasks verkrijgen?
  U kunt een tijdelijke licentie krijgen[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

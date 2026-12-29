@@ -9,10 +9,6 @@ url: /vi/net/advanced-concepts/monthly-recurrence-patterns/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Nhiệm vụ Định kỳ Hàng tháng bằng Aspose.Tasks
 
 ## Giới thiệu
@@ -166,10 +162,3 @@ A: Thư viện lưu ngày giờ ở dạng UTC; bạn có thể chuyển sang gi
 **Cập nhật lần cuối:** 2026-03-08  
 **Đã kiểm tra với:** Aspose.Tasks 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

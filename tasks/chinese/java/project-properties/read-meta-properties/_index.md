@@ -12,10 +12,6 @@ url: /zh/java/project-properties/read-meta-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 读取项目属性 Java 与 Aspose.Tasks
 
 ## 介绍
@@ -127,10 +123,3 @@ for (BuiltInProjectProperty property : project.getBuiltInProps()) {
 **最后更新：** 2026-04-24  
 **测试环境：** Aspose.Tasks for Java（最新发行版）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

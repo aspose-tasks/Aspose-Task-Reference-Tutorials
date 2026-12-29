@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/view-wbs-code-configuration/wbs-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definování definic kódu WBS v Aspose.Tasks
 
 ## Úvod
@@ -85,9 +81,3 @@ Aspose.Tasks nabízí škálovatelnost a můžete definovat značné množství 
  Fórum Aspose.Tasks (odkaz na[Podpěra, podpora](https://forum.aspose.com/c/tasks/15)) je cenným zdrojem pro hledání pomoci a řešení problémů.
 ### Je před zakoupením Aspose.Tasks k dispozici zkušební verze?
  Ano, funkce a možnosti Aspose.Tasks můžete prozkoumat přístupem na[zkušební verze zdarma](https://releases.aspose.com/) verze.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

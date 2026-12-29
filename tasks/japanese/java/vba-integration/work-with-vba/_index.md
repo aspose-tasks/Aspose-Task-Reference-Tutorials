@@ -7,10 +7,6 @@ url: /ja/java/vba-integration/work-with-vba/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for JavaでVBAを読み取る方法
 
 ## Introduction
@@ -152,10 +148,3 @@ System.out.println("Module1: " + vbaModule.getAttributes().toList().get(0).getVa
 **最終更新日:** 2026-03-14  
 **テスト環境:** Aspose.Tasks for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /id/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memantau Lembur dan Biaya Kerja dengan Aspose.Tasks
 
 Dalam tutorial ini Anda akan belajar **cara memantau lembur** dan biaya kerja menggunakan Aspose.Tasks untuk Java. Kami akan menjelaskan cara memuat file MPP, mengiterasi penugasan sumber daya, dan mengekstrak data lembur, pekerjaan yang tersisa, serta biaya sehingga Anda dapat menjaga proyek tetap sesuai jadwal dan dalam anggaran.
@@ -193,14 +189,8 @@ Memantau lembur, biaya yang tersisa, dan pekerjaan merupakan fondasi dari **pema
 **Diuji Dengan:** Aspose.Tasks for Java 24.12  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Kelola Biaya Sumber Daya MS Project dengan Aspose.Tasks untuk Java](/tasks/java/resource-management/resource-cost/)
 - [Cara Menghitung Varians Biaya dan Mengelola Biaya Penugasan dengan Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Tambahkan sumber daya ke proyek dengan Aspose.Tasks untuk Java](/tasks/java/resource-management/create-resources/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

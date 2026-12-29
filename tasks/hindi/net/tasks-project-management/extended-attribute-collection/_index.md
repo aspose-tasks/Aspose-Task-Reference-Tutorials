@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/tasks-project-management/extended-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में MS प्रोजेक्ट विशेषताएँ संग्रह प्रबंधित करें
 
 ## परिचय
@@ -111,9 +107,3 @@ foreach (var attribute in attributes)
 उत्तर: हाँ, .NET के लिए Aspose.Tasks विभिन्न संस्करणों में MS प्रोजेक्ट फ़ाइल स्वरूपों का समर्थन करता है।
 ### प्रश्न: क्या .NET के लिए Aspose.Tasks का कोई परीक्षण संस्करण उपलब्ध है?
  उत्तर: हाँ, आप नि:शुल्क परीक्षण डाउनलोड कर सकते हैं[यहाँ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

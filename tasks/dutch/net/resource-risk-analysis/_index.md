@@ -7,10 +7,6 @@ weight: 26
 url: /nl/net/resource-risk-analysis/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Taken Resourcemanagement en risicoanalyse
 
 ## Invoering
@@ -96,9 +92,3 @@ Leer hoe u statistieken over risico-items verzamelt uit MS Project-bestanden met
 Leer hoe u risicopatronen in Microsoft Project-bestanden effectief kunt beheren met Aspose.Tasks voor .NET. Verbeter de projectresultaten met krachtige risicoanalysetools.
 ### [Beheer risicopatronen in MS Project met Aspose.Tasks](./risk-pattern-collection/)
 Leer hoe u risicopatronen in Microsoft Project-bestanden effectief kunt analyseren en manipuleren met Aspose.Tasks voor .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

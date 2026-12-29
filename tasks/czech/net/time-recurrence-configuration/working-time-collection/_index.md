@@ -7,10 +7,6 @@ weight: 14
 url: /cs/net/time-recurrence-configuration/working-time-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí pracovní doby v Aspose.Tasks
 
 ## Úvod
@@ -120,9 +116,3 @@ Rozhodně! Aspose.Tasks se hladce integruje s ostatními knihovnami .NET, čím�
  Ano, můžete navštívit Aspose.Tasks s bezplatnou zkušební verzí[tento odkaz](https://releases.aspose.com/).
 ### Kde mohu hledat podporu pro Aspose.Tasks?
  V případě jakýchkoli dotazů nebo pomoci navštivte stránku[Fórum podpory Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

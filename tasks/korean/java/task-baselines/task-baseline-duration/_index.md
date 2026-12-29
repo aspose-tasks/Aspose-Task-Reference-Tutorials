@@ -65,10 +65,6 @@ url: /ko/java/task-baselines/task-baseline-duration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로젝트 진행 상황을 추적하기 위한 기준 기간 설정 방법
 
 ## 소개
@@ -202,10 +198,3 @@ A: Aspose.Tasks는 단일 프로젝트 .mpp 파일을 지원합니다. 다중 �
 - [Java 작업 목록 만들기 – Aspose.Tasks를 사용한 MS Project 기준선](/tasks/java/task-baselines/create-task-baseline/)
 - [Java MPP 프로젝트 만들기 – Aspose.Tasks로 작업 진행 상황 변경](/tasks/java/task-properties/change-progress/)
 - [프로젝트 관리 기준선 – Aspose.Tasks를 사용한 작업 일정 관리](/tasks/java/task-baselines/baseline-task-scheduling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

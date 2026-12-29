@@ -72,10 +72,6 @@ url: /tr/java/task-properties/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görev özellikleri
 
 ## Giriş
@@ -300,10 +296,3 @@ Aspose.Tasks for Java ile WBS konusunda uzmanlaşın – görev WBS kodlarını 
 - [Proje Oluşturma ve Yeni Görev Öznitelikleri Ayarlama (aspose.tasks)](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Aspose.Tasks ile Proje Yönetimi Görev Bağlantılarını Oluşturma](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks for Java ile Görev Önceliklerini Okuma ve Ayarlama](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 35
 url: /hi/net/pdf-security-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks पीडीएफ सुरक्षा कॉन्फ़िगरेशन
 
 ## परिचय
@@ -42,9 +38,3 @@ Aspose.Tasks आपको मजबूत एन्क्रिप्शन क�
 .NET के लिए Aspose.Tasks का उपयोग करके Microsoft Project PDF डिजिटल हस्ताक्षर विवरण को कॉन्फ़िगर करना सीखें। अपनी परियोजना फ़ाइलों की सुरक्षा और प्रामाणिकता सुनिश्चित करें।
 ### [Aspose.Tasks में एमएस प्रोजेक्ट पीडीएफ एन्क्रिप्शन विवरण कॉन्फ़िगर करें](./pdf-encryption-details/)
 जानें कि .NET के लिए Aspose.Tasks में MS प्रोजेक्ट PDF एन्क्रिप्शन विवरण कैसे कॉन्फ़िगर करें। अपनी प्रोजेक्ट फ़ाइलों को उपयोगकर्ता और स्वामी पासवर्ड से सुरक्षित करें।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

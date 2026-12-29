@@ -41,10 +41,6 @@ url: /tr/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Java Atama Bütçesini Yönetme
 
 ## Giriş
@@ -184,11 +180,3 @@ A: Bütçe değerleri sayısal tutar olarak saklanır; bunları görüntülemede
 - [Aspose.Tasks ile Maliyet Sapmasını Hesaplama ve Atama Maliyetlerini Yönetme](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks ile Proje Maliyet İzleme - Fazla Mesai & İş](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Aspose.Tasks for Java ile MS Project Kaynak Maliyetlerini Yönetme](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

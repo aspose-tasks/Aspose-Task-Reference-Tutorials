@@ -10,10 +10,6 @@ url: /cs/java/task-properties/manage-task-cost/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vypočítejte odchylku nákladů projektu pomocí Aspose.Tasks
 
 ## Introduction
@@ -134,10 +130,3 @@ A: Navštivte fórum podpory **[here](https://forum.aspose.com/c/tasks/15)**.
 **Poslední aktualizace:** 2026-02-20  
 **Testováno s:** Aspose.Tasks for Java 24.12 (nejnovější v době psaní)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

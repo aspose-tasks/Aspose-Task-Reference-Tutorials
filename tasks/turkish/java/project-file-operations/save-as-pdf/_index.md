@@ -10,10 +10,6 @@ url: /tr/java/project-file-operations/save-as-pdf/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspise.Tasks ile Projeyi PDF Olarak Kaydetme – Dışa Aktarma Kılavuzu
 
 ## Giriş
@@ -125,10 +121,3 @@ Bu kılavuzu izleyerek, Aspose.Tasks kullanarak herhangi bir Java projesinden **
 **Son Güncelleme:** 2026-03-27  
 **Test Edilen:** Aspose.Tasks for Java 24.12 (yazım zamanı itibarıyla en son)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

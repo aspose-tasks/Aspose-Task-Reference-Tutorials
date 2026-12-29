@@ -7,10 +7,6 @@ weight: 18
 url: /id/net/outline-code-page-settings/page-legend/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonfigurasi MS Project Legends di Aspose.Tasks
 
 ## Perkenalan
@@ -91,9 +87,3 @@ J: Lisensi sementara menawarkan akses penuh ke Aspose.Tasks untuk fungsionalitas
 J: Tentu saja, Aspose.Tasks untuk .NET menawarkan opsi penyesuaian yang luas, memungkinkan Anda menyesuaikan legenda halaman sesuai dengan kebutuhan spesifik proyek Anda.
 ### T: Di mana saya dapat menemukan dukungan atau forum komunitas untuk Aspose.Tasks untuk .NET?
  J: Anda dapat mencari dukungan dan terlibat dengan komunitas di[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15), tempat Anda dapat menemukan jawaban atas pertanyaan dan berinteraksi dengan sesama pengembang.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

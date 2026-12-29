@@ -12,9 +12,7 @@ weight: 19
 
 Make sure to keep code block placeholders unchanged.
 
-Now produce final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final answer.
 
 # Project startdatum instellen & taakvariaties behandelen Aspose.Tasks
 
@@ -118,13 +116,6 @@ Voor ondersteuning en discussies, bezoek het Aspose.Tasks‑forum **[hier](https
 
 ### Kan ik Aspose.Tasks voor Java downloaden?
 Ja, download de nieuwste versie van Aspose.Tasks for Java **[hier](https://releases.aspose.com/tasks/java/)**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

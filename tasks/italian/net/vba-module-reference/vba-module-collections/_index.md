@@ -7,10 +7,6 @@ weight: 13
 url: /it/net/vba-module-reference/vba-module-collections/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare le raccolte di moduli VBA in Aspose.Tasks
 
 ## introduzione
@@ -78,9 +74,3 @@ Aspose.Tasks supporta principalmente linguaggi .NET come C#. Tuttavia, sono disp
  Sì, puoi ottenere una licenza temporanea[Qui](https://purchase.aspose.com/temporary-license/).
 ### Dove posso trovare la documentazione dettagliata per Aspose.Tasks?
  Esplora la documentazione[Qui](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

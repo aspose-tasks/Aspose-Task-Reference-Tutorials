@@ -10,10 +10,6 @@ url: /hu/net/advanced-features/calculation-mode/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a számítási módot az Aspose.Tasks for .NET-ben
 
 ## Bevezetés
@@ -172,10 +168,3 @@ A5: Igen, a [Aspose.Tasks fórumot](https://forum.aspose.com/c/tasks/15) felkere
 **Utoljára frissítve:** 2026-03-24  
 **Tesztelt verzió:** Aspose.Tasks 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

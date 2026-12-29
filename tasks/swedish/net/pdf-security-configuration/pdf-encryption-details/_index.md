@@ -7,10 +7,6 @@ weight: 11
 url: /sv/net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera MS Project PDF-krypteringsdetaljer i Aspose.Tasks
 
 ## Introduktion
@@ -74,9 +70,3 @@ S: Nej, när PDF-filen är krypterad och sparad kan krypteringsdetaljerna inte �
 S: Även om det inte finns några specifika begränsningar av Aspose.Tasks, rekommenderas det att använda starka lösenord för ökad säkerhet.
 ### F: Kan krypterade PDF-filer dekrypteras programmatiskt?
 S: Aspose.Tasks tillhandahåller API:er för att arbeta med krypterade PDF-filer, vilket möjliggör dekryptering med lämpliga referenser.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

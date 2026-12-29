@@ -66,10 +66,6 @@ url: /el/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να παρακολουθείτε τις υπερωρίες και τα κόστη εργασίας με Aspose.Tasks
 
 Σε αυτό το tutorial θα μάθετε **πώς να παρακολουθείτε τις υπερωρίες** και τα κόστη εργασίας χρησιμοποιώντας το Aspose.Tasks για Java. Θα περάσουμε από τη φόρτωση ενός αρχείου MPP, την επανάληψη στις εκχωρήσεις πόρων και την εξαγωγή δεδομένων υπερωριών, εναπομείναντος έργου και κόστους, ώστε να μπορείτε να διατηρείτε τα έργα εντός χρονοδιαγράμματος και προϋπολογισμού.
@@ -196,15 +192,8 @@ A: Μπορείτε να αγοράσετε άδεια από [here](https://pur
 **Δοκιμάστηκε Με:** Aspose.Tasks for Java 24.12  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικοί Οδηγοί
 
 - [Διαχείριση Κόστους Πόρων MS Project με Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [Πώς να Υπολογίσετε τη Διακύμανση Κόστους και να Διαχειριστείτε τα Κόστη Εκχωρήσεων με Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Προσθήκη πόρου στο έργο με Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

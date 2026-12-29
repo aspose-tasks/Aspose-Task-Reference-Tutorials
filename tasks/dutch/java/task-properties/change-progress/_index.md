@@ -73,10 +73,6 @@ url: /nl/java/task-properties/change-progress/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe voortgang instellen in een MPP-project met Java en Aspose.Tasks
 
 ## Introductie
@@ -195,10 +191,3 @@ Het beheersen van **hoe voortgang in te stellen** in een MPP‑project met Java 
 - [Project Management Java: Taak % Voltooid met Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Hoe taakgegevens bijwerken naar MPP-indeling met Aspose.Tasks voor Java](/tasks/java/task-properties/update-task-data/)
 - [Taakprioriteiten lezen en instellen met Aspose.Tasks voor Java](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

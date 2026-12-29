@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/project-management-integration/primavera-xml-reader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में MS प्रोजेक्ट प्रिमावेरा XML रीडर का उपयोग करना
 
 ## परिचय
@@ -64,9 +60,3 @@ foreach (var projectUid in projectUids)
  उत्तर: हां, अस्थायी लाइसेंस खरीद के लिए उपलब्ध हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
 ### प्रश्न: मुझे Aspose.Tasks के लिए व्यापक दस्तावेज़ कहाँ मिल सकते हैं?
  उ: आप विस्तृत दस्तावेज़ देख सकते हैं[यहाँ](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

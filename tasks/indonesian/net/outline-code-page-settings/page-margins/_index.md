@@ -7,10 +7,6 @@ weight: 19
 url: /id/net/outline-code-page-settings/page-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Margin Halaman Proyek MS dengan mudah dengan Aspose.Tasks
 
 ## Perkenalan
@@ -79,9 +75,3 @@ J: Aspose.Tasks memberikan fleksibilitas dalam menetapkan nilai margin, memungki
 J: Ya, Aspose.Tasks menawarkan serangkaian fitur komprehensif untuk manajemen proyek, termasuk penjadwalan tugas, alokasi sumber daya, dan pelaporan.
 ### T: Dapatkah saya mengintegrasikan Aspose.Tasks ke dalam aplikasi web?
 J: Tentu saja! Aspose.Tasks untuk .NET dapat diintegrasikan dengan mulus ke dalam aplikasi web untuk meningkatkan kemampuan manajemen proyek.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

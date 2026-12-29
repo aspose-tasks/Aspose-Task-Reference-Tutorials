@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/view-wbs-code-configuration/wbs-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WBS-kód definíciók meghatározása az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -85,9 +81,3 @@ Az Aspose.Tasks skálázhatóságot kínál, és jelentős számú WBS kódot ha
  Az Aspose.Tasks fórum (link a[támogatás](https://forum.aspose.com/c/tasks/15)) értékes forrás a segítség kéréséhez és a hibaelhárításhoz.
 ### Elérhető-e próbaverzió az Aspose.Tasks megvásárlása előtt?
  Igen, felfedezheti az Aspose.Tasks szolgáltatásait és képességeit, ha eléri a[ingyenes próbaverzió](https://releases.aspose.com/) változat.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

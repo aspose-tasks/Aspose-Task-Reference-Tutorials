@@ -7,10 +7,6 @@ weight: 24
 url: /net/task-table-management/task-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Task Usage Views in Aspose.Tasks for .NET
 
 ## Introduction
@@ -81,9 +77,3 @@ Yes, Aspose.Tasks supports popular project file formats such as MPP, XML, and CS
 Absolutely, you can customize timescale settings for individual tasks within your project.
 ### How can I get support or seek assistance for Aspose.Tasks?
 Visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) for community support and guidance.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

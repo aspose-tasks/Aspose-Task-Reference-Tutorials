@@ -9,10 +9,6 @@ url: /tr/net/advanced-features/and-operator-all-conditions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Tüm Koşullarda AND Operatörünü Kullanma
 
 ## Introduction
@@ -141,13 +137,6 @@ A: Evet, herhangi bir soru veya yardım için Aspose.Tasks topluluk forumuna [bu
 ## Sonuç
 
 Sonuç olarak, Aspose.Tasks for .NET ile tüm koşullarda **use and operator** kullanmak, proje görevlerini aynı anda birden fazla kritere göre verimli bir şekilde filtrelemenizi sağlar. Bu öğreticide verilen adım adım rehberi izleyerek, bu işlevselliği proje yönetimi iş akışınıza sorunsuz bir şekilde entegre edebilir, verimliliği ve organizasyonu artırabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

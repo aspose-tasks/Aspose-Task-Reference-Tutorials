@@ -42,10 +42,6 @@ url: /vi/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý Ngân sách Giao nhiệm vụ Java với Aspose.Tasks
 
 ## Giới thiệu
@@ -187,11 +183,3 @@ A: Giá trị ngân sách được lưu dưới dạng số; bạn có thể áp
 - [Cách tính chênh lệch chi phí và quản lý chi phí giao nhiệm vụ với Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Giám sát chi phí dự án với Aspose.Tasks - Thời gian làm thêm & Công việc](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Quản lý chi phí tài nguyên MS Project với Aspose.Tasks cho Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

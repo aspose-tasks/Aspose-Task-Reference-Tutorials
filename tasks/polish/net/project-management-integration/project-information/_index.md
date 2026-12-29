@@ -7,10 +7,6 @@ weight: 20
 url: /pl/net/project-management-integration/project-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij informacje o projekcie MS w Aspose.Tasks
 
 ## Wstęp
@@ -79,9 +75,3 @@ Odp.: Absolutnie! Aspose.Tasks dla .NET zapewnia solidną funkcjonalność umoż
  Odp.: Tak, możesz uzyskać pomoc techniczną dla Aspose.Tasks dla .NET poprzez[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15), gdzie możesz zadawać pytania i szukać pomocy ekspertów.
 ### P5: Czy mogę wypróbować Aspose.Tasks dla .NET przed zakupem?
  Odp.: Oczywiście! Możesz skorzystać z bezpłatnej wersji próbnej Aspose.Tasks dla .NET w witrynie[strona z wydaniami](https://releases.aspose.com/), dzięki czemu możesz zapoznać się z jego funkcjami przed podjęciem decyzji o zakupie.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

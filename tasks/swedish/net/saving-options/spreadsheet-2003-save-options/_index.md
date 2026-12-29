@@ -7,10 +7,6 @@ weight: 19
 url: /sv/net/saving-options/spreadsheet-2003-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project med Spreadsheet 2003-alternativ för Aspose.Tasks
 
 ## Introduktion
@@ -71,9 +67,3 @@ S: Aspose.Tasks för .NET erbjuder omfattande anpassningsalternativ för vykolum
  A: Absolut! Du kan hitta omfattande support och resurser på Aspose.Tasks-forumet på[https://forum.aspose.com/c/tasks/15](https://forum.aspose.com/c/tasks/15), där experter och communitymedlemmar är tillgängliga för att hjälpa dig att lösa alla frågor eller utmaningar du kan möta.
 ### F: Hur kan jag få en tillfällig licens för Aspose.Tasks för .NET?
  S: Du kan skaffa en tillfällig licens för Aspose.Tasks för .NET från[köpsidan](https://purchase.aspose.com/temporary-license/), så att du kan utvärdera bibliotekets fulla kapacitet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

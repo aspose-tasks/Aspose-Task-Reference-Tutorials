@@ -70,10 +70,6 @@ url: /cs/java/formulas/write-read-formulas/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit vlastní pole aspose a uložit soubor projektu
 
 ## Úvod
@@ -186,11 +182,3 @@ V tomto **příkladu vzorce vlastního pole** jsme si ukázali, jak **uložit so
 - [Jak vytvořit MPP soubor – Vytvořit a uložit prázdný projekt ve formátu MPP s Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Jak vytvořit projekt aspose.tasks – Nastavit nové atributy úkolu](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Čtení rozšířených atributů úkolu s Aspose.Tasks pro Java](/tasks/java/task-properties/extended-task-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 25
 url: /ar/net/outline-code-page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks رمز المخطط التفصيلي وإعدادات الصفحة
 
 ## مقدمة
@@ -77,9 +73,3 @@ url: /ar/net/outline-code-page-settings/
 تعرف على كيفية تكوين إعدادات صفحة MS Project باستخدام Aspose.Tasks لـ .NET. قم بتخصيص الاتجاه والحجم والمزيد بخطوات بسيطة.
 ### [قم بتخصيص إعدادات عرض صفحة مشروع MS في Aspose.Tasks](./page-view-settings/)
 تعرف على كيفية تكوين إعدادات عرض الصفحة في Aspose.Tasks لـ .NET لتخصيص تنسيق الطباعة لمستندات Microsoft Project الخاصة بك.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

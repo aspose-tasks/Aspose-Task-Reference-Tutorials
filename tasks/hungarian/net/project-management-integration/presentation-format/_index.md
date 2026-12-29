@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/project-management-integration/presentation-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formázza az MS Project Presentation-t az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -96,9 +92,3 @@ V: Természetesen az Aspose.Tasks folyamatosan frissül, hogy biztosítsa a komp
 
 ### 5. kérdés: Szükségem van ideiglenes licencre tesztelés céljából?
  V: Ha tesztelési vagy értékelési célból ideiglenes licencre van szüksége, szerezhet be egyet a webhelyen[ideiglenes licenc oldal](https://purchase.aspose.com/temporary-license/) az Aspose honlapján.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

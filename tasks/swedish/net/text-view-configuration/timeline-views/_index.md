@@ -7,10 +7,6 @@ weight: 13
 url: /sv/net/text-view-configuration/timeline-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra projekttidslinjer i Aspose.Tasks
 
 ## Introduktion
@@ -82,9 +78,3 @@ Absolut! Aspose.Tasks ger flexibilitet för att anpassa utseendet på varje uppg
  Ja, du kan utforska en gratis provperiod[här](https://releases.aspose.com/).
 ### Hur får jag en tillfällig licens för Aspose.Tasks?
  Skaffa en tillfällig licens[här](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

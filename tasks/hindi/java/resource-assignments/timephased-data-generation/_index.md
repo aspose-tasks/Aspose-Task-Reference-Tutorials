@@ -41,10 +41,6 @@ url: /hi/java/resource-assignments/timephased-data-generation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में टाइम‑फ़ेज़्ड डेटा के लिए कंटूर बदलने का तरीका
 
 ## परिचय
@@ -224,15 +220,8 @@ for (TimephasedData td : task.getTimephasedData(project.get(Prj.START_DATE), pro
 **टेस्टेड विद:** Aspose.Tasks for Java (नवीनतम रिलीज)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Tasks में रिसोर्स असाइनमेंट बनाएं](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks में रिसोर्स के लिए टाइम‑फ़ेज़्ड डेटा पढ़ें](/tasks/java/resource-management/read-timephased-data/)
 - [Aspose.Tasks में असाइनमेंट को रोकें और रिसोर्स असाइनमेंट को पुनः शुरू करें](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

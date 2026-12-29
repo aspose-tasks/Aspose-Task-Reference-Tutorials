@@ -7,10 +7,6 @@ weight: 13
 url: /ko/java/project-management/extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 프로젝트에서 확장 속성 처리
 
 ## 소개
@@ -92,9 +88,3 @@ A: 물론 Aspose.Tasks를 사용하면 프로젝트 요구 사항에 맞는 사�
  A: Aspose.Tasks 웹사이트에서 포괄적인 문서를 찾을 수 있습니다.[선적 서류 비치](https://reference.aspose.com/tasks/java/).
 ### Q: Aspose.Tasks 사용자에게 기술 지원이 제공됩니까?
  A: 예, Aspose.Tasks 포럼을 통해 기술 지원에 액세스할 수 있습니다.[웹사이트](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /th/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การมอบหมายทรัพยากร
 
 ## บทนำ
@@ -141,8 +137,6 @@ A: ไม่ – ใบอนุญาต Aspose.Tasks เพียงใบเ�
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนการมอบหมายทรัพยากร
 ### [การควบคุมการจัดการ MS Project ด้วย Aspose.Tasks สำหรับ Java](./add-extended-attributes/)
 เรียนรู้วิธีเขียนข้อมูล MS Project อย่างมีประสิทธิภาพด้วย Aspose.Tasks สำหรับ Java คู่มือแบบขั้นตอนต่อขั้นตอนสำหรับนักพัฒนา Java  
@@ -178,8 +172,3 @@ A: ไม่ – ใบอนุญาต Aspose.Tasks เพียงใบเ�
 - [วิธีคำนวณความแปรผันของค่าใช้จ่ายและจัดการค่าใช้จ่ายการมอบหมายด้วย Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [จัดการงบประมาณการมอบหมาย Java ด้วย Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [คำนวณเปอร์เซ็นต์ทรัพยากร Java ด้วย Aspose.Tasks](/tasks/java/resource-management/percentage-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

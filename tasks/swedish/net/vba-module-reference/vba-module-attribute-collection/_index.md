@@ -7,10 +7,6 @@ weight: 12
 url: /sv/net/vba-module-reference/vba-module-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra VBA-modulattribut i Aspose.Tasks
 
 ## Introduktion
@@ -69,9 +65,3 @@ Sammanfattningsvis ger Aspose.Tasks för .NET utvecklare möjlighet att effektiv
  S: Ja, du kan få tillgång till en gratis provperiod[här](https://releases.aspose.com/).
 ### F: Var kan jag söka support för Aspose.Tasks för .NET?
  A: Besök[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) för support.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

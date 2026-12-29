@@ -9,10 +9,6 @@ url: /ru/java/project-file-operations/retrieve-outline-codes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить коды структуры MS Project в Aspose.Tasks
 
 ## Введение
@@ -143,10 +139,3 @@ for (OutlineValue v1 : ocd.getValues()) {
 **Последнее обновление:** 2026-03-27  
 **Тестировано с:** Aspose.Tasks for Java (latest)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

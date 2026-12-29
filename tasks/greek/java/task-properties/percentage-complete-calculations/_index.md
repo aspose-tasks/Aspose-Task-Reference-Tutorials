@@ -10,10 +10,6 @@ url: /el/java/task-properties/percentage-complete-calculations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση Έργων Java: Υπολογισμός Ποσοστού Ολοκλήρωσης Εργασίας με το Aspose.Tasks
 
 ## Introduction
@@ -147,10 +143,3 @@ A: Yes, you can load files exported from Project Online as long as they are save
 **Τελευταία ενημέρωση:** 2026-02-23  
 **Δοκιμάστηκε με:** Aspose.Tasks for Java 24.11 (latest)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

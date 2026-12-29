@@ -7,10 +7,6 @@ weight: 16
 url: /pl/net/rate-recurring-tasks/report-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanuj raportowanie projektów MS za pomocą Aspose.Tasks
 
 ## Wstęp
@@ -61,9 +57,3 @@ O: Tak, możesz używać Aspose.Tasks dla .NET w projektach komercyjnych, ale b�
  Odpowiedź: Możesz uzyskać wsparcie od społeczności[Tutaj](https://forum.aspose.com/c/tasks/15).
 ### P5: Jak pobrać Aspose.Tasks dla .NET?
  O: Możesz pobrać Aspose.Tasks dla .NET z[Tutaj](https://releases.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

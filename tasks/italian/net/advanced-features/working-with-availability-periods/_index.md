@@ -14,10 +14,6 @@ url: /it/net/advanced-features/working-with-availability-periods/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi risorsa al progetto e imposta la disponibilità in Aspose.Tasks
 
 ## Introduzione
@@ -134,10 +130,3 @@ A5: Sì, le licenze temporanee sono disponibili [qui](https://purchase.aspose.co
 **Ultimo aggiornamento:** 2026-04-06  
 **Testato con:** Aspose.Tasks per .NET (ultima versione stabile)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

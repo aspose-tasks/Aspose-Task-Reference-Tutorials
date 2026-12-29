@@ -7,10 +7,6 @@ weight: 24
 url: /pl/net/project-management-integration/project-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosowywanie widoków MS Project w Aspose.Tasks
 
 ## Wstęp
@@ -66,9 +62,3 @@ Możesz zintegrować dostosowane widoki projektu, włączając Aspose.Tasks for 
  Tak, Aspose.Tasks dla .NET zapewnia kompleksową dokumentację i wsparcie za pośrednictwem swojego narzędzia[forum](https://forum.aspose.com/c/tasks/15) I[portalu dokumentacyjnego](https://reference.aspose.com/tasks/net/).
 ### 5. Czy przed zakupem mogę wypróbować Aspose.Tasks dla .NET?
  Tak, możesz skorzystać z[bezpłatna wersja próbna](https://releases.aspose.com/) Aspose.Tasks dla .NET, aby ocenić jego funkcje i możliwości przed podjęciem decyzji o zakupie.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

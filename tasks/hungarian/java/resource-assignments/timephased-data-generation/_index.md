@@ -41,10 +41,6 @@ url: /hu/java/resource-assignments/timephased-data-generation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan változtassuk meg a kontúrt az Aspose.Tasks időszakos adatokban
 
 ## Bevezetés
@@ -223,15 +219,8 @@ V: Igen, a [Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) felkeresé
 **Tesztelve:** Aspose.Tasks for Java (legújabb kiadás)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Erőforrás‑kijelölések létrehozása az Aspose.Tasks-ben](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Időszakos adatok olvasása erőforrásokhoz az Aspose.Tasks-ben](/tasks/java/resource-management/read-timephased-data/)
 - [Hogyan állítsuk le a kijelölést és folytassuk az erőforrás‑kijelöléseket az Aspose.Tasks-ben](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 29
 url: /it/net/task-table-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Gestione delle attività e formattazione delle tabelle
 
 ## introduzione
@@ -97,9 +93,3 @@ Esplora Aspose.Tasks per .NET per configurare facilmente i tipi di data di inizi
 Esplora Aspose.Tasks per .NET per gestire e visualizzare facilmente i dati del progetto. Immergiti nei campi di visualizzazione dell'utilizzo delle attività per ottenere informazioni dettagliate sul progetto.
 ### [Raccolta di campi di visualizzazione utilizzo attività in Aspose.Tasks](./task-usage-view-fields/)
 Esplora Aspose.Tasks per .NET e scopri come configurare le visualizzazioni di utilizzo delle attività. Personalizza le impostazioni della scala temporale e migliora gli elementi visivi della gestione del progetto.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

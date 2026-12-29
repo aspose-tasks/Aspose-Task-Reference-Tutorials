@@ -7,10 +7,6 @@ weight: 30
 url: /net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Text and View Configuration
 
 ## Introduction
@@ -59,9 +55,3 @@ Explore timephased data collection in Aspose.Tasks for .NET. Step-by-step guide,
 Explore Aspose.Tasks for .NET to configure timescale tiers in your Gantt Chart view for precise project timeline visualization.
 ### [Configuring Usage Views in Aspose.Tasks](./usage-views/)
 Learn to configure task usage views in Aspose.Tasks for .NET. Enhance project visualization with detailed steps. Download the library now!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

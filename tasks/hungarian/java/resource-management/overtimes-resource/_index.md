@@ -65,10 +65,6 @@ url: /hu/java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Számítsa ki a túlóra munkát az erőforrások számára az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -177,11 +173,3 @@ A: Minden legújabb kiadás (2022‑2025) támogatja a tutorialban használt tú
 - [Erőforrás hozzáadása projekthez az Aspose.Tasks for Java segítségével](/tasks/java/resource-management/create-resources/)
 - [Projekt költségfigyelés az Aspose.Tasks segítségével – Túlóra és munka](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [MS Project erőforrás költségek kezelése az Aspose.Tasks for Java segítségével](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

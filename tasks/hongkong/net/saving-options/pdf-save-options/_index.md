@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/saving-options/pdf-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中輕鬆將 MS 專案轉換為 PDF
 
 ## 介紹
@@ -77,9 +73,3 @@ project.Save("Output_PDF_File_Path.pdf", options);
 答：是的，除了 PDF 之外，您還可以將 Microsoft Project 檔案轉換為各種格式，包括 XLSX、HTML 和映像。
 ### Q：Aspose.Tasks for .NET 是否提供技術支援？
  A：是的，您可以從Aspose.Tasks論壇獲得技術支持[這裡](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

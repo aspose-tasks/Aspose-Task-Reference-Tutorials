@@ -7,10 +7,6 @@ weight: 12
 url: /tr/net/tasks-project-management/extended-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Project Nitelik Koleksiyonunu Yönetme
 
 ## giriiş
@@ -111,9 +107,3 @@ C: Kesinlikle! Aspose.Tasks for .NET, proje gereksinimlerinize göre uyarlanmı�
 C: Evet, Aspose.Tasks for .NET, farklı sürümlerdeki MS Project dosya formatlarını destekler.
 ### S: Aspose.Tasks for .NET'in deneme sürümü mevcut mu?
  C: Evet, ücretsiz deneme sürümünü şuradan indirebilirsiniz:[Burada](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

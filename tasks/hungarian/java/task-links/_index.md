@@ -39,10 +39,6 @@ url: /hu/java/task-links/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kapcsoljunk össze feladatokat az Aspose.Tasks for Java
 
 ## Bevezetés
@@ -122,15 +118,8 @@ V: Igen, exportálhatod a projektet PDF vagy HTML formátumba, ahol a kapcsolato
 **Tesztelt verzió:** Aspose.Tasks for Java 24.10  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Feladatkapcsolat létrehozása az Aspose.Tasks-ben](/tasks/java/task-links/create-task-link/)
 - [Hogyan állítsunk be kapcsolattípusokat az Aspose.Tasks for Java-ban](/tasks/java/task-links/define-link-type/)
 - [Keresztprojekt feladatkapcsolat létrehozása az Aspose.Tasks-ben](/tasks/java/task-links/create-cross-project-task-link/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /pt/net/resource-risk-analysis/risk-analysis-results/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Análise de risco eficiente com Aspose.Tasks
 
 ## Introdução
@@ -95,9 +91,3 @@ R: Sim, Aspose.Tasks oferece suporte a várias distribuições de probabilidade,
 R: Certamente, o Aspose.Tasks permite ampla personalização das configurações de análise de risco para atender a diversos cenários de projeto.
 ### P: O suporte técnico está disponível para usuários do Aspose.Tasks?
  R: Sim, os usuários podem acessar suporte técnico abrangente através do[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

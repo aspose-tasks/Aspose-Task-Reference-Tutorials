@@ -7,10 +7,6 @@ weight: 16
 url: /hi/net/text-view-configuration/timescale-tiers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में गैंट चार्ट टाइमस्केल टियर को कॉन्फ़िगर करना
 
 ## परिचय
@@ -92,9 +88,3 @@ project.Save(DataDir+ "CustomizeTimescaleTierLabels_out.pdf", pdfSaveOptions);
 निश्चित रूप से, आप अपने प्रोजेक्ट के संदर्भ में सर्वोत्तम रूप से फिट होने के लिए टाइमस्केल प्रतिनिधित्व के लिए विभिन्न प्रारूपों और शैलियों का पता लगा सकते हैं।
 ### क्या Aspose.Tasks समर्थन के लिए कोई सामुदायिक मंच है?
  हाँ, पर जाएँ[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15) सामुदायिक समर्थन और चर्चा के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

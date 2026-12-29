@@ -38,10 +38,6 @@ url: /el/java/resource-assignments/leveling-delay-properties/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Ανάθεσης Πόρων με Aspose.Tasks για Java
 
 Σε αυτόν τον ολοκληρωμένο οδηγό θα μάθετε **πώς να δημιουργήσετε ανάθεση πόρων aspotasks** χρησιμοποιώντας τη βιβλιοθήκη Aspose.Tasks για Java. Είτε δημιουργείτε μια προσαρμοσμένη μηχανή χρονοπρογραμματισμού, αυτοματοποιείτε μαζικές ενημερώσεις έργων, είτε απλώς χρειάζεστε να χειριστείτε αρχεία Microsoft Project χωρίς την εφαρμογή επιφάνειας εργασίας, η κατανόηση αυτών των βημάτων σας επιτρέπει να διατηρείτε τα δεδομένα του έργου σας ακριβή και πλήρως ελεγχόμενα.
@@ -174,11 +170,3 @@ A: Ζητήστε μια προσωρινή άδεια από τη [temporary li
 - [Δημιουργία Αναθέσεων Πόρων στο Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Διαχείριση Προϋπολογισμού Ανάθεσης Java χρησιμοποιώντας Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Πώς να Σταματήσετε την Ανάθεση και να Επαναλάβετε τις Αναθέσεις Πόρων στο Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

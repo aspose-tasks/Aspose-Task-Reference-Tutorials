@@ -7,10 +7,6 @@ weight: 21
 url: /th/net/tasks-project-management/gantt-chart-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับแต่งคอลัมน์แผนภูมิแกนต์ด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -105,9 +101,3 @@ project.Save(DataDir + "WorkWithGanttChartColumn_out.csv", options);
 ตอบ: Aspose.Tasks for .NET มีตัวเลือกการปรับแต่งที่หลากหลาย ซึ่งช่วยให้คุณสามารถเพิ่มคอลัมน์จำนวนมากลงในแผนภูมิ Gantt ได้โดยไม่มีข้อจำกัด
 ### ถาม: ฉันจะค้นหาการสนับสนุนและทรัพยากรเพิ่มเติมสำหรับ Aspose.Tasks สำหรับ .NET ได้ที่ไหน
 ตอบ: คุณสามารถสำรวจเอกสารประกอบ ฟอรัมชุมชน และช่องทางการสนับสนุนที่ Aspose.Tasks สำหรับ .NET มอบให้เพื่อเข้าถึงทรัพยากรและความช่วยเหลือที่ครอบคลุม
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

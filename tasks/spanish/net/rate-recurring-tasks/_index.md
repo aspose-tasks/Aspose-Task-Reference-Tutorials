@@ -7,12 +7,7 @@ weight: 28
 url: /es/net/rate-recurring-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Gestión de tarifas y tareas recurrentes
-
 
 ## Introducción
 
@@ -73,9 +68,3 @@ Aprenda a guardar archivos de MS Project en varios formatos usando Aspose.Tasks 
 Aprenda a manejar partes divididas de MS Project de manera eficiente con Aspose.Tasks para .NET. Mejore el flujo de trabajo de gestión de proyectos.
 ### [Recopile MS Project de piezas divididas en Aspose.Tasks](./split-part-collection/)
 Aprenda a recopilar partes divididas en MS Project usando Aspose.Tasks para .NET. Este completo tutorial le guiará paso a paso a través del proceso.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

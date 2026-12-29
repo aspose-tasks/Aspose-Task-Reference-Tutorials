@@ -7,10 +7,6 @@ weight: 16
 url: /id/net/text-view-configuration/timescale-tiers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonfigurasi Tingkat Skala Waktu Gantt Chart di Aspose.Tasks
 
 ## Perkenalan
@@ -92,9 +88,3 @@ Tentu saja, Aspose.Tasks menyediakan opsi penyesuaian yang luas untuk tampilan G
 Tentu saja, Anda dapat menjelajahi berbagai format dan gaya untuk representasi skala waktu agar paling sesuai dengan konteks proyek Anda.
 ### Apakah ada forum komunitas untuk dukungan Aspose.Tasks?
  Ya, kunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) untuk dukungan dan diskusi komunitas.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

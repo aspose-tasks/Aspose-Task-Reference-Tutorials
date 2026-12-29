@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/project-management-integration/presentation-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中格式化 MS 專案簡報
 
 ## 介紹
@@ -96,9 +92,3 @@ project.Save(DataDir + "ResourceSheetView_out.pdf", options);
 
 ### Q5：我需要臨時許可證才能進行測試嗎？
 答：如果您需要臨時許可證用於測試或評估目的，您可以從[臨時許可證頁面](https://purchase.aspose.com/temporary-license/)在 Aspose 網站上。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /ar/java/project-data-reading/read-access-database/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة الوصول: قاعدة بيانات Access في Java إلى XML باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -180,11 +176,3 @@ project.save(dataDir + "project1.xml", SaveFileFormat.Xml);
 - [حفظ المشروع كملف PDF وقراءة قاعدة بيانات Project باستخدام Aspose.Tasks for Java](/tasks/java/project-data-reading/read-project-database/)
 - [كيفية الحصول على حقول الجدول وقراءة بيانات الجدول في Aspose.Tasks](/tasks/java/project-data-reading/read-table-data/)
 - [كيفية قراءة معلومات المشروع من Microsoft Project باستخدام Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

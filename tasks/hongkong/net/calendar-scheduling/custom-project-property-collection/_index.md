@@ -71,10 +71,6 @@ url: /zh-hant/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks for .NET 中新增自訂屬性
 
 ## 介紹
@@ -231,10 +227,3 @@ A: 您可前往 Aspose.Tasks 論壇 [Aspose.Tasks forum](https://forum.aspose.co
 - [如何使用 Aspose.Tasks for .NET 讀取內建專案屬性](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [在 Aspose.Tasks 中管理 MS Project 屬性集合](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [Aspose.Tasks 自訂欄位類型 – 行事曆與排程](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /th/java/task-properties/split-task-finish-date/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกวันที่สิ้นสุดของงานใน Aspose.Tasks
 
 ## บทนำ
@@ -116,10 +112,3 @@ A: ใช้ `java.time.format.DateTimeFormatter` กับอ็อบเจก
 **Last Updated:** 2026-02-26  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

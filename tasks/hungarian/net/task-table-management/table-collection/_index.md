@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/task-table-management/table-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatgyűjtemények elsajátítása útmutató az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -101,9 +97,3 @@ V: A legújabb verziótól kezdve nincsenek előre meghatározott korlátozások
 V: Igen, a project.Undo() segítségével visszaállíthatja a munkamenet során végrehajtott változtatásokat.
 ### K: Vannak-e teljesítménymegfontolások, amikor nagy projektekkel dolgozik?
 V: Az optimális teljesítmény érdekében fontolja meg a kötegelési műveleteket, és kerülje a szükségtelen iterációkat.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

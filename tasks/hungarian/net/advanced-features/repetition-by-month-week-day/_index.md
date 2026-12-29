@@ -14,10 +14,6 @@ url: /hu/net/advanced-features/repetition-by-month-week-day/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az ismétlődést az Aspose.Tasks-ben (Hónap, Hét, Nap)
 
 ## Bevezetés
@@ -151,10 +147,3 @@ Részletes [dokumentációt](https://reference.aspose.com/tasks/net/) talál az 
 **Utolsó frissítés:** 2026-04-01  
 **Tesztelve:** Aspose.Tasks 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

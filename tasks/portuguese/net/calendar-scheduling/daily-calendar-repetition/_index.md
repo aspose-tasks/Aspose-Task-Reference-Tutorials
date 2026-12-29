@@ -7,10 +7,6 @@ weight: 25
 url: /pt/net/calendar-scheduling/daily-calendar-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Repetição diária do calendário em Aspose.Tasks
 
 ## Introdução
@@ -123,9 +119,3 @@ A4: Certamente, Aspose.Tasks oferece opções de visualização para ajudá-lo a
 ### Q5: Existe uma versão de teste disponível para Aspose.Tasks?
 
  A5: Sim, você pode aproveitar uma avaliação gratuita do Aspose.Tasks em[aqui](https://releases.aspose.com/) para explorar seus recursos antes de fazer uma compra.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

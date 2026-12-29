@@ -16,9 +16,7 @@ Check for italic: *undefined* remains.
 
 Check for code formatting: backticks remain.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Aspose.Tasks'te Nullable Booleans Nasıl Kullanılır
 
@@ -182,10 +180,3 @@ C: Ayrıntılı belgeleri [burada](https://reference.aspose.com/tasks/net/) bula
 **Son Güncelleme:** 2026-03-14  
 **Test Edilen Versiyon:** Aspose.Tasks for .NET (en son sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 24
 url: /nl/net/project-management-integration/project-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS-projectweergaven aanpassen in Aspose.Tasks
 
 ## Invoering
@@ -66,9 +62,3 @@ U kunt aangepaste projectweergaven integreren door Aspose.Tasks voor .NET in uw 
  Ja, Aspose.Tasks voor .NET biedt uitgebreide documentatie en ondersteuning via zijn[forum](https://forum.aspose.com/c/tasks/15) En[documentatieportaal](https://reference.aspose.com/tasks/net/).
 ### 5. Kan ik Aspose.Tasks voor .NET uitproberen voordat ik een aankoop doe?
  Ja, u kunt gebruik maken van een[gratis proefperiode](https://releases.aspose.com/) van Aspose.Tasks voor .NET om de functies en mogelijkheden ervan te evalueren voordat een aankoopbeslissing wordt genomen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 25
 url: /el/net/task-table-management/task-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποκάλυψη πεδίων προβολής χρήσης εργασιών στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -70,9 +66,3 @@ foreach (var field in fields)
  Ναι, μπορείτε να αποκτήσετε προσωρινές άδειες[εδώ](https://purchase.aspose.com/temporary-license/) για βραχυπρόθεσμη χρήση.
 ### Ποιες μορφές αρχείων υποστηρίζονται για έγγραφα έργου;
 Το Aspose.Tasks για .NET υποστηρίζει διάφορες μορφές, όπως MPP, XML και CSV.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

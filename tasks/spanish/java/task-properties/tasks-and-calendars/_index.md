@@ -10,10 +10,6 @@ url: /es/java/task-properties/tasks-and-calendars/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Añadir tarea al proyecto y gestionar calendarios con Aspose.Tasks para Java
 
 ## Introducción
@@ -113,10 +109,3 @@ R: Sí. Puedes crear tantos objetos `Calendar` como necesites y asignar cada uno
 **Última actualización:** 2026-02-28  
 **Probado con:** Aspose.Tasks para Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

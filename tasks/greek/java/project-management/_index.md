@@ -17,10 +17,6 @@ url: /el/java/project-management/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση Έργου
 
 ## Εισαγωγή
@@ -119,10 +115,3 @@ weight: 27
 **Τελευταία Ενημέρωση:** 2026-04-01  
 **Δοκιμή Με:** Aspose.Tasks for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /ar/java/resource-management/create-resources/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مورد ms project باستخدام Aspose.Tasks for Java
 
 ## مقدمة
@@ -155,11 +151,3 @@ A: العينة تعمل مع جميع الإصدارات الحديثة؛ اخ�
 - [كيفية إنشاء الموارد – إدارة الموارد باستخدام Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [إدارة تكاليف موارد MS Project باستخدام Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [كيفية إضافة مورد إلى المشروع ومعالجة خصائص تأخير التسوية في Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

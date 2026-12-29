@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munka a naptárral az Aspose.Tasks programban
 
 ## Bevezetés
@@ -503,9 +499,3 @@ naptárak használata az Aspose.Tasks for .NET-ben kulcsfontosságú a projekt �
 ### 5. kérdés: Lekérhetek-e információkat a naptári kivételekről a projektfájlokból?
 
 5. válasz: Igen, az Aspose.Tasks for .NET segítségével könnyedén lekérheti a naptárkivételekre vonatkozó információkat a projektfájlokból.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

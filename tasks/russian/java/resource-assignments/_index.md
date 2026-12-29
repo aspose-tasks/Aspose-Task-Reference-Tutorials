@@ -38,10 +38,6 @@ url: /ru/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Назначения ресурсов
 
 ## Введение
@@ -141,8 +137,6 @@ A: Нет — одна лицензия Aspose.Tasks покрывает все �
 **Тестировано с:** Aspose.Tasks for Java 24.12  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Учебники по назначениям ресурсов
 ### [Освоение манипуляций MS Project с Aspose.Tasks для Java](./add-extended-attributes/)
 Узнайте, как эффективно записывать информацию MS Project с помощью Aspose.Tasks для Java. Пошаговое руководство для разработчиков Java.  
@@ -178,8 +172,3 @@ A: Нет — одна лицензия Aspose.Tasks покрывает все �
 - [Как рассчитать отклонение стоимости и управлять затратами назначений с Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Управление бюджетом назначений Java с использованием Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [расчёт процента ресурса java с использованием Aspose.Tasks](/tasks/java/resource-management/percentage-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

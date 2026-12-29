@@ -10,9 +10,7 @@ weight: 10
 
  links: we changed link texts accordingly.
 
-Now produce final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final answer.
 
 # Hur man läser VBA med Aspose.Tasks för Java
 
@@ -155,10 +153,3 @@ Ja, du kan få en tillfällig licens [här](https://purchase.aspose.com/temporar
 **Senast uppdaterad:** 2026-03-14  
 **Testad med:** Aspose.Tasks for Java 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

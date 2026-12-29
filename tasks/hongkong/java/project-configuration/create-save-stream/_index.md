@@ -57,10 +57,6 @@ url: /zh-hant/java/project-configuration/create-save-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 aspose：建立並儲存空白專案至串流
 
 ## 介紹
@@ -186,11 +182,3 @@ System.out.println("Project file generated Successfully");
 - [在 MS Project 中設定專案開始日期（使用 Aspose.Tasks for Java）](/tasks/java/project-properties/write-project-info/)
 - [如何使用 Aspose.Tasks 將專案儲存為 PDF – 匯出指南](/tasks/java/project-file-operations/save-as-pdf/)
 - [如何建立 Aspose.Tasks 專案 – 設定新工作屬性](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

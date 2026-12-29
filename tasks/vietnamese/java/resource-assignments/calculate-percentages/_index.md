@@ -38,10 +38,6 @@ url: /vi/java/resource-assignments/calculate-percentages/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tính phần trăm công việc đã hoàn thành cho tài nguyên với Aspose.Tasks
 
 ## Giới thiệu
@@ -150,15 +146,8 @@ A: Có, bạn có thể khám phá Aspose.Tasks với bản dùng thử miễn p
 **Kiểm tra với:** Aspose.Tasks for Java 24.11 (latest release)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách tạo tài nguyên – Quản lý tài nguyên với Aspose.Tasks cho Java](/tasks/java/resource-management/)
 - [Thêm tài nguyên vào dự án với Aspose.Tasks cho Java](/tasks/java/resource-management/create-resources/)
 - [Quản lý chi phí tài nguyên MS Project với Aspose.Tasks cho Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

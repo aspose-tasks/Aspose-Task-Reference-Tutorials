@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/pdf-security-configuration/pdf-digital-signature-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configureer MS Project PDF digitale handtekening met Aspose.Tasks
 
 ## Invoering
@@ -90,9 +86,3 @@ A: Ja, u kunt het uiterlijk van de digitale handtekening, inclusief tekst, lette
 A: Nee, zodra een digitale handtekening op een PDF is toegepast, kan deze niet meer worden verwijderd of bijgewerkt. Indien nodig kunt u echter extra handtekeningen toevoegen.
 ### Vraag: Zijn er beperkingen op de grootte of complexiteit van het Microsoft Project-bestand?
 A: Aspose.Tasks kan zonder beperkingen Microsoft Project-bestanden van verschillende groottes en complexiteiten verwerken. De prestaties kunnen echter variëren, afhankelijk van de beschikbare hardware en bronnen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /ar/java/project-management/determine-version/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على إصدار المشروع – Aspose Tasks Java Tutorial
 
 في هذا **Aspose Tasks Java tutorial** ستتعلم **كيفية الحصول على إصدار المشروع** لملف Microsoft Project وأيضًا كيفية **استرجاع تاريخ الحفظ الأخير** باستخدام مكتبة Aspose.Tasks للغة Java. معرفة إصدار الملف ووقت الحفظ يساعدك على تجنب مشاكل التوافق، وتطبيق سياسات الترحيل، والحفاظ على سجلات تدقيق دقيقة. سنستعرض كل خطوة — من إعداد البيئة إلى طباعة الإصدار والتاريخ — حتى تتمكن من دمج هذا الفحص في أي تطبيق Java بثقة.
@@ -166,14 +162,8 @@ System.out.println("Process completed Successfully");
 **تم الاختبار باستخدام:** Aspose.Tasks for Java 24.11  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تعيين تاريخ بدء المشروع في MS Project باستخدام Aspose.Tasks للغة Java](/tasks/java/project-properties/write-project-info/)
 - [قراءة قاعدة بيانات مشروع Microsoft باستخدام Aspose.Tasks للغة Java](/tasks/java/project-data-reading/read-project-database/)
 - [حفظ المشروع كقالب، CSV، ونص باستخدام Aspose.Tasks للغة Java](/tasks/java/project-file-operations/save-csv-text-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

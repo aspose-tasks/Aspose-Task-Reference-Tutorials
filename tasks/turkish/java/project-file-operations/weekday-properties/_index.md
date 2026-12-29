@@ -10,10 +10,6 @@ url: /tr/java/project-file-operations/weekday-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Hafta Günü Özellikleriyle Ayda Gün Sayısını Değiştirme
 
 ## Giriş
@@ -130,10 +126,3 @@ A: Evet, satın almadan önce özelliklerini keşfetmek için Aspose.Tasks for J
 **Son Güncelleme:** 2026-03-29  
 **Test Edilen Versiyon:** Aspose.Tasks for Java 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

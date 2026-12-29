@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/view-wbs-code-configuration/view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Tasks के साथ MS प्रोजेक्ट व्यू कॉलम में महारत हासिल करना
 
 ## परिचय
@@ -86,9 +82,3 @@ project.Save(OutDir + "WorkWithViewColumn_out.pdf", options);
  ए: द`MyTextStyleCallback` कक्षा दर्शाती है कि विशिष्ट दृश्यों में बेहतर दृश्य प्रतिनिधित्व के लिए पाठ शैलियों को कैसे अनुकूलित किया जाए।
 ### प्रश्न: Aspose.Tasks के लिए मुझे अतिरिक्त संसाधन और दस्तावेज़ कहां मिल सकते हैं?
  ए: का संदर्भ लें[Aspose.कार्य दस्तावेज़ीकरण](https://reference.aspose.com/tasks/net/) गहन मार्गदर्शन और संसाधनों के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

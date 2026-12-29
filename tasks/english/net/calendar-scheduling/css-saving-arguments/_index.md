@@ -31,10 +31,6 @@ schemas:
       which simplifies distribution.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Customize CSS When Saving Projects with Aspose.Tasks
 
 In this guide you’ll discover **how to customize CSS** during the HTML export of a Microsoft Project file using Aspose.Tasks for .NET. By tweaking CSS saving arguments you gain full control over the visual style of the generated HTML pages, making the output match your branding or reporting standards.
@@ -201,12 +197,3 @@ A: Yes, set `HtmlSaveOptions.EmbeddedCss = true` to inline the stylesheet, which
 - [Save MS Project as HTML with Aspose.Tasks](/tasks/net/saving-options/html-save-options/)
 - [Implementing Page Saving Callback in Aspose.Tasks](/tasks/net/advanced-concepts/page-saving-callback/)
 - [Handling Image Saving in Aspose.Tasks](/tasks/net/advanced-concepts/image-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

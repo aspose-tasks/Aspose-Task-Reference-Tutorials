@@ -7,10 +7,6 @@ weight: 21
 url: /fr/net/outline-code-page-settings/page-view-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnaliser les paramètres d'affichage de la page MS Project dans Aspose.Tasks
 
 ## Introduction
@@ -82,9 +78,3 @@ R : Oui, vous pouvez ajuster les paramètres d'affichage des pages indépendamme
 R : Aspose.Tasks offre une compatibilité avec Microsoft Project 2003 et les versions ultérieures.
 ### Q : Où puis-je trouver une assistance ou un support supplémentaire pour Aspose.Tasks ?
  R : Vous pouvez visiter le[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) pour toute demande de renseignements ou problème que vous rencontrez lors de l’utilisation.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

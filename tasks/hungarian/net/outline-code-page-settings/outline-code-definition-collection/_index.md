@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/outline-code-page-settings/outline-code-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Outline Code Definíciók gyűjteménye az Aspose.Tasks .NET-ben
 
 ## Bevezetés
@@ -89,9 +85,3 @@ V: Ha egy vázlatkód-definíció csak olvasható, nem tudja közvetlenül módo
 V: Az Aspose.Tasks for .NET nem ír elő semmilyen konkrét korlátozást a projekthez hozzáadható vázlatkód-definíciók számára. Ha azonban sok definícióval dolgozik, vegye figyelembe a teljesítmény következményeit.
 ### K: Használhatok vázlatkód-definíciókat a feladatok egyéni kritériumok alapján történő csoportosítására?
 V: Igen, a vázlatkód-definíciók lehetővé teszik a feladatok egyéni kritériumok alapján történő kategorizálását, rugalmasságot biztosítva a projektadatok rendszerezésében.## Teljes forráskód
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

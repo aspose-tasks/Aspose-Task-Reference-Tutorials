@@ -8,10 +8,6 @@ url: /java/task-properties/tasks-and-calendars/
 date: 2026-02-28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Tasks and Manage Calendars in Java Projects
 
 ## Introduction
@@ -112,18 +108,4 @@ Congratulations! You’ve successfully learned how to **add task to project**, c
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

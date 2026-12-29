@@ -13,10 +13,6 @@ url: /cs/java/project-management/fiscal-year-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit XML a spravovat fiskální rok v Aspose.Tasks
 
 ## Úvod
@@ -130,10 +126,3 @@ Správa vlastností fiskálního roku v Aspose.Tasks pro Java je jednoduchá. Do
 **Poslední aktualizace:** 2026-04-01  
 **Testováno s:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /cs/net/advanced-features/calculation-mode/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit režim výpočtu v Aspose.Tasks pro .NET
 
 ## Úvod
@@ -172,10 +168,3 @@ A5: Ano, můžete navštívit [Aspose.Tasks forum](https://forum.aspose.com/c/ta
 **Poslední aktualizace:** 2026-03-24  
 **Testováno s:** Aspose.Tasks 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

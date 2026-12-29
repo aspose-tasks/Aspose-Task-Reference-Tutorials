@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/resource-risk-analysis/resource-assignments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός αναθέσεων πόρων έργου MS στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -79,9 +75,3 @@ project.Save(DataDir + "CreateSplitTasks_out.xml", SaveFileFormat.Xml);
 Ναι, το Aspose.Tasks επιτρέπει την εξαγωγή δεδομένων έργου σε διάφορες μορφές, όπως XML, PDF και HTML, μεταξύ άλλων.
 ### Είναι διαθέσιμη τεχνική υποστήριξη για τους χρήστες του Aspose.Tasks;
 Ναι, η Aspose παρέχει αποκλειστική τεχνική υποστήριξη μέσω του φόρουμ της και άλλων καναλιών για να βοηθήσει τους χρήστες με τυχόν απορίες ή προβλήματα.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

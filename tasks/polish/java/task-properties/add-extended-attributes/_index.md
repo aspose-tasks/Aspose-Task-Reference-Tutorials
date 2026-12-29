@@ -51,10 +51,6 @@ url: /pl/java/task-properties/add-extended-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć rozszerzony atrybut zadania przy użyciu Aspose.Tasks Java
 
 ## Wprowadzenie
@@ -197,11 +193,3 @@ project.save(dataDir + "PlainTextExtendedAttribute_out.mpp", SaveFileFormat.Mpp)
 - [Niestandardowe kolumny i rozszerzone atrybuty w zarządzaniu projektami Java](/tasks/java/project-management/extended-attributes/)
 - [Odczyt rozszerzonych atrybutów zadań przy użyciu Aspose.Tasks dla Javy](/tasks/java/task-properties/extended-task-attributes/)
 - [Jak utworzyć projekt aspose.tasks – Ustaw nowe atrybuty zadania](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

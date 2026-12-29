@@ -7,10 +7,6 @@ weight: 20
 url: /th/net/tasks-project-management/gantt-bar-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับแต่งสไตล์ Gantt Bar ด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -74,9 +70,3 @@ Console.WriteLine("Style1.RightField: {0}", style1.RightField);
 ตอบ: ได้ คุณสามารถสร้างสไตล์แท่งแบบกำหนดเองใหม่และปรับแต่งคุณสมบัติตามความต้องการของโปรเจ็กต์ของคุณได้โดยใช้ Aspose.Tasks API
 ### ถาม: Aspose.Tasks รองรับฟังก์ชันการจัดการโครงการอื่นๆ นอกเหนือจากแผนภูมิแกนต์หรือไม่
 ตอบ: ใช่ Aspose.Tasks มีชุดคุณสมบัติที่ครอบคลุมสำหรับการทำงานกับข้อมูลการจัดการโครงการ รวมถึงการกำหนดเวลางาน การจัดการทรัพยากร และการวิเคราะห์โครงการ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

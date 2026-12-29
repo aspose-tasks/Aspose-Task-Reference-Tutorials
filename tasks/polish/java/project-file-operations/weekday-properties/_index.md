@@ -10,10 +10,6 @@ url: /pl/java/project-file-operations/weekday-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmień liczbę dni w miesiącu przy użyciu właściwości dni tygodnia Aspose.Tasks
 
 ## Wprowadzenie
@@ -130,10 +126,3 @@ A: Tak, możesz pobrać darmową wersję próbną Aspose.Tasks for Java z ich [w
 **Ostatnia aktualizacja:** 2026-03-29  
 **Testowano z:** Aspose.Tasks for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /el/net/advanced-concepts/tree-algorithm/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Πόρου στο Έργο με τον Αλγόριθμο Δέντρου στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -164,10 +160,3 @@ summary.Set(Tsk.RemainingWork, project.GetWork(summaryWork));
 **Τελευταία ενημέρωση:** 2026-03-19  
 **Δοκιμάστηκε με:** Aspose.Tasks 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

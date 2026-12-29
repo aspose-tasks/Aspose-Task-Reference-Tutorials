@@ -13,10 +13,6 @@ url: /hi/net/calendar-scheduling/calendar-exception-collection/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में मानक कैलेंडर सेट करें और अपवादों को संभालें
 
 ## परिचय
@@ -171,10 +167,3 @@ A: हाँ, आप विशिष्ट शेड्यूलिंग आव
 **Last Updated:** 2026-04-09  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

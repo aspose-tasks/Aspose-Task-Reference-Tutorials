@@ -38,10 +38,6 @@ url: /vi/java/project-management/default-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải tệp MPP Java – Quản lý Thuộc tính Dự án với Aspose.Tasks
 
 ## Giới thiệu
@@ -161,14 +157,8 @@ Trong hướng dẫn này, chúng tôi đã trình bày cách **load MPP file Ja
 **Đã kiểm tra với:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Đặt ngày bắt đầu dự án trong MS Project bằng Aspose.Tasks cho Java](/tasks/java/project-properties/write-project-info/)
 - [Cách đặt lịch dự án với Aspose.Tasks cho Java](/tasks/java/calendars/properties/)
 - [Cách tạo tệp MPP – Tạo & Lưu dự án trống ở định dạng MPP với Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

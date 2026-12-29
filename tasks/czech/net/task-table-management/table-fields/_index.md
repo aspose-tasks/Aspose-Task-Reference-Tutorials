@@ -7,10 +7,6 @@ weight: 12
 url: /cs/net/task-table-management/table-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s poli tabulky v Aspose.Tasks
 
 ## Úvod
@@ -78,9 +74,3 @@ Od nejnovější verze neexistují žádná přísná omezení počtu polí tabu
 Aktualizace pro Aspose.Tasks jsou vydávány pravidelně, aby byla zajištěna kompatibilita a zavedeny nové funkce.
 ### Existuje komunitní fórum pro podporu Aspose.Tasks?
  Ano, nápovědu a diskuze najdete na[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

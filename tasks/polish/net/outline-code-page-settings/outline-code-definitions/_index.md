@@ -7,10 +7,6 @@ weight: 12
 url: /pl/net/outline-code-page-settings/outline-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definicje obsługi kodu MS Project Outline w Aspose.Tasks
 
 ## Wstęp
@@ -97,9 +93,3 @@ O: Tak, Aspose.Tasks dla .NET zapewnia rozbudowane funkcje do manipulowania przy
 O: Oczywiście, Aspose.Tasks dla .NET obsługuje odczytywanie i zapisywanie niestandardowych pól, w tym kodów konspektu, z plików MS Project.
 ### P5: Czy istnieje forum społecznościowe dla Aspose.Tasks dla .NET?
  O: Tak, możesz dołączyć do forum społeczności Aspose.Tasks dla .NET[Tutaj](https://forum.aspose.com/c/tasks/15) zadawać pytania, dzielić się wiedzą i współpracować z innymi programistami.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

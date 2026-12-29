@@ -7,10 +7,6 @@ weight: 20
 url: /ru/net/outline-code-page-settings/page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройте параметры страницы проекта MS с помощью Aspose.Tasks
 
 ## Введение
@@ -83,9 +79,3 @@ project.Save(dataDir + "TestCanWritePageSettings.mpp", options);
 О: Конечно, вы можете интегрировать эту функцию в рабочий процесс вашего приложения, чтобы автоматизировать настройку параметров страницы.
 ### Вопрос: Предлагает ли Aspose.Tasks поддержку других форматов файлов, кроме .mpp?
 О: Да, Aspose.Tasks поддерживает различные форматы файлов, такие как XML, MPT и HTML и другие.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

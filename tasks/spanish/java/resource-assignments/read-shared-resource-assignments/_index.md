@@ -35,10 +35,6 @@ url: /es/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer asignaciones de recursos compartidos en Aspose.Tasks
 
 ## Introducción
@@ -134,15 +130,8 @@ Ahora sabe **cómo leer asignaciones** de recursos compartidos usando Aspose.Tas
 **Probado con:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Cómo modificar asignaciones – Leer recursos compartidos con Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Crear asignaciones de recursos en Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Cómo agregar notas a asignaciones de recursos en Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

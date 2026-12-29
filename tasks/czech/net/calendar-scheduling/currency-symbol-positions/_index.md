@@ -61,10 +61,6 @@ url: /cs/net/calendar-scheduling/currency-symbol-positions/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak umístit symbol měny za částku v Aspose.Tasks
 
 ## Úvod
@@ -168,11 +164,3 @@ A: Licenci pro Aspose.Tasks pro .NET můžete zakoupit [zde](https://purchase.as
 - [Správa kolekce kalendářů v Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-collection/)
 - [Kolekce výjimek kalendáře v Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-exception-collection/)
 - [Zpracování sazeb MS Project s Aspose.Tasks pro .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

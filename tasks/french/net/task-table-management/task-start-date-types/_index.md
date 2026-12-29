@@ -7,10 +7,6 @@ weight: 23
 url: /fr/net/task-table-management/task-start-date-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuration des types de date de début de tâche dans Aspose.Tasks
 
 Dans le monde dynamique de la gestion de projet, fixer la bonne date de début des tâches est crucial. Aspose.Tasks for .NET fournit une solution puissante pour configurer sans effort les types de date de début de tâche. Dans ce didacticiel, nous vous guiderons tout au long du processus, en le décomposant en étapes simples pour garantir une intégration transparente.
@@ -58,9 +54,3 @@ Oui, vous pouvez personnaliser la date de début de chaque tâche individuelleme
  Se référer à la documentation[ici](https://reference.aspose.com/tasks/net/) pour des informations approfondies sur Aspose.Tasks pour .NET.
 ### Q5 : Puis-je obtenir une licence temporaire pour Aspose.Tasks ?
  Oui, vous pouvez obtenir une licence temporaire[ici](https://purchase.aspose.com/temporary-license/) à des fins de tests et d’évaluation.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

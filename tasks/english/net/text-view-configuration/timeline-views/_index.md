@@ -7,10 +7,6 @@ weight: 13
 url: /net/text-view-configuration/timeline-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Project Timelines Views in Aspose.Tasks
 
 ## Introduction
@@ -82,10 +78,3 @@ Visit the [Aspose.Tasks documentation](https://reference.aspose.com/tasks/net/) 
 Yes, you can explore a free trial [here](https://releases.aspose.com/).
 ### How do I obtain a temporary license for Aspose.Tasks?
 Obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

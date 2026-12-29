@@ -50,10 +50,6 @@ url: /ja/java/calendar-exceptions/add-remove/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java を使用したプロジェクト カレンダーから例外を削除する方法
 
 ## はじめに
@@ -181,10 +177,3 @@ for (CalendarException calExc1 : cal.getExceptions()) {
 - [Aspose でプロジェクト カレンダーを作成 – カレンダー例外の平日を定義](/tasks/java/calendar-exceptions/define-weekdays/)
 - [Aspose.Tasks でカレンダー例外を取得 – asp tasks java チュートリアル](/tasks/java/calendar-exceptions/retrieve/)
 - [Aspose.Tasks for Java でプロジェクトにカレンダーを追加](/tasks/java/calendars/create/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /vi/net/saving-options/save-template-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tệp dự án MS dưới dạng mẫu với Aspose.Tasks
 
 ## Giới thiệu
@@ -82,9 +78,3 @@ Trả lời: Có, bạn có thể áp dụng mẫu cho các dự án hiện có 
 Trả lời: Aspose.Tasks for .NET được thiết kế chủ yếu cho các ứng dụng .NET framework chạy trên nền tảng Windows.
 ### Câu hỏi: Aspose.Tasks dành cho .NET có hỗ trợ kỹ thuật không?
  Trả lời: Có, bạn có thể tìm kiếm sự hỗ trợ và hướng dẫn kỹ thuật từ cộng đồng Aspose.Tasks[diễn đàn](https://forum.aspose.com/c/tasks/15)hoặc liên hệ trực tiếp với nhóm hỗ trợ của họ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

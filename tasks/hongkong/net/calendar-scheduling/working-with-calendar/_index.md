@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中使用日曆
 
 ## 介紹
@@ -503,9 +499,3 @@ A4：是的，您可以使用 Aspose.Tasks for .NET API 建立自訂行事曆，
 ### Q5：我可以從專案文件中檢索有關日曆例外的資訊嗎？
 
 A5：是的，您可以使用 Aspose.Tasks for .NET 輕鬆地從專案文件中檢索日曆異常的資訊。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

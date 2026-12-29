@@ -62,10 +62,6 @@ url: /ko/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 프로젝트 관리 작업 종속성 만들기
 
 ## 소개
@@ -176,9 +172,3 @@ A: [purchase page](https://purchase.aspose.com/buy)를 방문하여 복사본을
 - [작업 생성 Aspose Java – 작업 속성](/tasks/java/task-properties/)
 - [프로젝트 관리 기준선 – Aspose.Tasks를 사용한 작업 일정](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [리소스 생성 방법 – Aspose.Tasks for Java를 사용한 리소스 관리](/tasks/java/resource-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

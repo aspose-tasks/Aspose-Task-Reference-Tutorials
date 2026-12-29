@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/vba-module-reference/managing-vba-modules/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý mô-đun VBA trong Aspose.Tasks
 
 ## Giới thiệu
@@ -80,9 +76,3 @@ Tuyệt đối! Aspose.Tasks cung cấp các phương thức không chỉ đọc
 Có, bạn có thể truy cập bản dùng thử miễn phí[đây](https://releases.aspose.com/).
 ### Làm cách nào tôi có thể nhận được hỗ trợ hoặc tìm kiếm trợ giúp cho bất kỳ vấn đề nào liên quan đến Aspose.Tasks?
 Hãy ghé thăm[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) để hỗ trợ cộng đồng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

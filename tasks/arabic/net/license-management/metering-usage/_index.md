@@ -7,10 +7,6 @@ weight: 17
 url: /ar/net/license-management/metering-usage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قياس استخدام MS Project باستخدام Aspose.Tasks لـ .NET
 
 ## مقدمة
@@ -83,9 +79,3 @@ metered.ResetMeteredKey();
 ج: نعم، يمكنك تتبع الاستخدام في الوقت الفعلي عن طريق التحقق بشكل دوري من الأرصدة التي تم إنفاقها والبايتات المستهلكة.
 ### س: هل قياس استخدام MS Project متاح في الإصدار التجريبي؟
 ج: نعم، يتوفر قياس استخدام MS Project في كل من الإصدارات التجريبية والمرخصة من Aspose.Tasks لـ .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

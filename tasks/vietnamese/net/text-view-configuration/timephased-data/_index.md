@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/text-view-configuration/timephased-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ việc xử lý dữ liệu theo pha thời gian với Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -96,9 +92,3 @@ Aspose.Tasks được thiết kế chủ yếu để phát triển .NET. Tuy nhi
  Tìm hiểu về giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể tìm tài liệu về Aspose.Tasks cho .NET ở đâu?
  Tham khảo toàn diện[tài liệu](https://reference.aspose.com/tasks/net/) để biết thông tin chi tiết.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

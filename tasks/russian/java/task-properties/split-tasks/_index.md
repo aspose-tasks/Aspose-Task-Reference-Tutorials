@@ -10,10 +10,6 @@ url: /ru/java/task-properties/split-tasks/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как разделить задачи в Aspose.Tasks
 
 ## Введение
@@ -141,10 +137,3 @@ Aspose.Tasks for Java предлагает бесплатную пробную �
 **Последнее обновление:** 2026-02-26  
 **Тестировано с:** Aspose.Tasks for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

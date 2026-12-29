@@ -11,9 +11,7 @@ url: /it/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Imposta la Data di Inizio del Progetto e Gestisci le Attività Padre e Figlio in Aspose.Tasks
 
@@ -158,10 +156,3 @@ A: Tutte le versioni recenti (2022‑2026) supportano il salvataggio come MPP; c
 **Ultimo aggiornamento:** 2026-02-23  
 **Testato con:** Aspose.Tasks per Java 24.11  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 24
 url: /ru/net/resource-risk-analysis/risk-pattern-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управляйте шаблонами рисков в MS Project с помощью Aspose.Tasks
 
 ## Введение
@@ -112,9 +108,3 @@ settings.Patterns.Clear();
  О: Да, вы можете получить доступ к бесплатной пробной версии Aspose.Tasks на сайте[здесь](https://releases.aspose.com/)что позволит вам изучить его возможности перед совершением покупки.
 ### Вопрос: Где я могу найти поддержку Aspose.Tasks?
  О: Всестороннюю поддержку и помощь вы можете найти на форуме Aspose.Tasks.[здесь](https://forum.aspose.com/c/tasks/15), где вы можете взаимодействовать с экспертами и другими пользователями для решения вопросов и проблем.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

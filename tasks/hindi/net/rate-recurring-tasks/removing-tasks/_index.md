@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/rate-recurring-tasks/removing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ MS प्रोजेक्ट कार्यों को हटाना
 
 ## परिचय
@@ -81,9 +77,3 @@ foreach (var task in project.RootTask.SelectAllChildTasks())
 उत्तर: बिल्कुल, Aspose.Tasks जटिल परियोजना संरचनाओं के लिए व्यापक समर्थन प्रदान करता है, जिससे आप कार्यों, संसाधनों और अन्य परियोजना तत्वों में आसानी से हेरफेर कर सकते हैं।
 ### प्रश्न: क्या Aspose.Tasks के लिए कोई परीक्षण संस्करण उपलब्ध है?
  उत्तर: हां, आप Aspose.Tasks का निःशुल्क परीक्षण संस्करण यहां से डाउनलोड कर सकते हैं[यहाँ](https://releases.aspose.com/tasks/net/) खरीदारी करने से पहले इसकी विशेषताओं का पता लगाएं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

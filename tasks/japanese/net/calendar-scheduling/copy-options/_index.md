@@ -58,10 +58,6 @@ url: /ja/net/calendar-scheduling/copy-options/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のコピーオプションを使用したプロジェクト データのコピー方法
 
 ## はじめに
@@ -213,15 +209,8 @@ copyToOptions.CopyViewData = false;
 project.CopyTo(mppProject, copyToOptions);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Tasks でプロジェクト データをマスターする](/tasks/net/project-management-integration/project-data/)
 - [Aspose.Tasks 用 MS Project 保存オプションのマスター](/tasks/net/saving-options/general-save-options/)
 - [Aspose.Tasks カレンダーとスケジューリング](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

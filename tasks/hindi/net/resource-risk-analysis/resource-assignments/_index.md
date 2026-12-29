@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/resource-risk-analysis/resource-assignments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में MS प्रोजेक्ट संसाधन असाइनमेंट को संभालना
 
 ## परिचय
@@ -79,9 +75,3 @@ project.Save(DataDir + "CreateSplitTasks_out.xml", SaveFileFormat.Xml);
 हां, Aspose.Tasks प्रोजेक्ट डेटा को XML, PDF और HTML जैसे विभिन्न प्रारूपों में निर्यात करने की अनुमति देता है।
 ### क्या Aspose.Tasks उपयोगकर्ताओं के लिए तकनीकी सहायता उपलब्ध है?
 हाँ, Aspose किसी भी प्रश्न या समस्या में उपयोगकर्ताओं की सहायता के लिए अपने फ़ोरम और अन्य चैनलों के माध्यम से समर्पित तकनीकी सहायता प्रदान करता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /cs/java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vypočítejte přesčasovou práci pro zdroje s Aspose.Tasks
 
 ## Úvod
@@ -175,11 +171,3 @@ A: Všechny nedávné verze (2022‑2025) podporují pole přesčasů použité 
 - [Přidat zdroj do projektu s Aspose.Tasks pro Java](/tasks/java/resource-management/create-resources/)
 - [Monitorování nákladů projektu s Aspose.Tasks – Přesčasy a práce](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Spravovat náklady zdrojů MS Project s Aspose.Tasks pro Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /tr/net/advanced-features/repetition-by-month-week-day/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te Tekrarlamayı Nasıl Ayarlarsınız (Ay, Hafta, Gün)
 
 ## Giriş
@@ -151,10 +147,3 @@ Kütüphaneyi derinlemesine kullanmak için Aspose web sitesinde bulunan ayrınt
 **Son Güncelleme:** 2026-04-01  
 **Test Edilen Versiyon:** Aspose.Tasks 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

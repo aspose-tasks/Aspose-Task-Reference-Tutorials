@@ -8,10 +8,6 @@ url: /java/project-file-operations/weekday-properties/
 date: 2026-03-29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Days Per Month with Aspose.Tasks Weekday Properties
 
 ## Introduction
@@ -123,10 +119,3 @@ A: Yes, you can download a free trial version of Aspose.Tasks for Java from thei
 **Last Updated:** 2026-03-29  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /pt/net/outline-code-page-settings/outline-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definições de tratamento de código de contorno do MS Project em Aspose.Tasks
 
 ## Introdução
@@ -97,9 +93,3 @@ R: Sim, o Aspose.Tasks for .NET fornece recursos abrangentes para manipular atri
 R: Com certeza, Aspose.Tasks for .NET oferece suporte à leitura e gravação de campos personalizados, incluindo códigos de estrutura de tópicos, de arquivos do MS Project.
 ### Q5: Existe um fórum da comunidade para Aspose.Tasks for .NET?
  R: Sim, você pode participar do fórum da comunidade Aspose.Tasks for .NET[aqui](https://forum.aspose.com/c/tasks/15) para fazer perguntas, compartilhar conhecimento e colaborar com outros desenvolvedores.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

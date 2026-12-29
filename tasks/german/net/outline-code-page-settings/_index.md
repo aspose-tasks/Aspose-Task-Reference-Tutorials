@@ -7,10 +7,6 @@ weight: 25
 url: /de/net/outline-code-page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks-Gliederungscode und Seiteneinstellungen
 
 ## Einführung
@@ -77,9 +73,3 @@ Erfahren Sie, wie Sie Seitenränder in Microsoft Project-Dateien mit Aspose.Task
 Erfahren Sie, wie Sie MS Project-Seiteneinstellungen mit Aspose.Tasks für .NET konfigurieren. Passen Sie Ausrichtung, Größe und mehr mit einfachen Schritten an.
 ### [Passen Sie die Einstellungen für die Seitenansicht von MS Project in Aspose.Tasks an](./page-view-settings/)
 Erfahren Sie, wie Sie die Seitenansichtseinstellungen in Aspose.Tasks für .NET konfigurieren, um das Druckformat Ihrer Microsoft Project-Dokumente anzupassen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

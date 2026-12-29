@@ -7,10 +7,6 @@ weight: 17
 url: /ru/net/time-recurrence-configuration/workweek-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройте рабочие недели в Aspose.Tasks
 
 ## Введение
@@ -88,9 +84,3 @@ foreach (var workWeek in calendar.WorkWeeks)
 Безусловно, Aspose.Tasks позволяет сохранять проект в различных форматах, включая Microsoft Project.
 ### Где я могу получить поддержку по запросам, связанным с Aspose.Tasks?
  Посетить[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15) за любую поддержку или помощь.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

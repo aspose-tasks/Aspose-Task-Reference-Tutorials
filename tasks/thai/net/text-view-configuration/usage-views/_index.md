@@ -7,10 +7,6 @@ weight: 17
 url: /th/net/text-view-configuration/usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดค่ามุมมองการใช้งานใน Aspose.Tasks
 
 ## การแนะนำ
@@ -78,9 +74,3 @@ project.Save(DataDir + "task_usage2_out.pdf", SaveFileFormat.Pdf);
  ใช่ สำรวจการทดลองใช้ฟรี[ที่นี่](https://releases.aspose.com/).
 ### ถาม: ต้องการความช่วยเหลือหรือมีคำถาม?
  เยี่ยมชมฟอรั่มการสนับสนุน[ที่นี่](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

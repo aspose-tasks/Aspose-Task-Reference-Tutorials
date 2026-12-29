@@ -36,10 +36,6 @@ url: /vi/java/project-file-operations/save-as-jpeg/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo ảnh chụp nhanh dự án JPEG – Điều chỉnh chất lượng với Aspose.Tasks
 
 ## Giới thiệu
@@ -137,15 +133,8 @@ Chúng tôi đã hướng dẫn cách **create project snapshot JPEG** và đi�
 **Kiểm tra với:** Aspose.Tasks for Java 24.11  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách tạo tệp MPP – Tạo & Lưu dự án trống ở định dạng MPP với Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Lưu dự án dưới dạng mẫu, CSV và văn bản với Aspose.Tasks cho Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Tạo tệp MS Project trống trong Aspose.Tasks](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

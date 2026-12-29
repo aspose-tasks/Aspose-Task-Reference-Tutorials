@@ -7,10 +7,6 @@ weight: 11
 url: /de/net/tasks-project-management/working-with-extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bearbeiten Sie erweiterte MS Project-Attribute mit Aspose.Tasks
 
 ## Einführung
@@ -78,9 +74,3 @@ Ja, Sie müssen eine Lizenz für die kommerzielle Nutzung von Aspose.Tasks für 
 Ja, Aspose.Tasks für .NET bietet umfassende Funktionen zum Anpassen erweiterter Attribute an die spezifischen Anforderungen Ihres Projekts.
 ### Wo kann ich Unterstützung erhalten, wenn bei der Verwendung von Aspose.Tasks für .NET Probleme auftreten?
  Unterstützung erhalten Sie im Aspose.Tasks-Community-Forum[Hier](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

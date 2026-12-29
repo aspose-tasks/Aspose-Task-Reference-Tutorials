@@ -9,10 +9,6 @@ url: /ar/net/advanced-features/and-operator-all-conditions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام عامل AND في جميع الشروط مع Aspose.Tasks
 
 ## المقدمة
@@ -139,13 +135,6 @@ foreach (var task in collection)
 ## الخاتمة
 
 في الختام، يتيح لك استخدام **use and operator** في جميع الشروط مع Aspose.Tasks لـ .NET تصفية مهام المشروع بفعالية بناءً على معايير متعددة في آن واحد. باتباع الدليل خطوة بخطوة المقدم في هذا الدرس، يمكنك دمج هذه الميزة بسلاسة في سير عمل إدارة المشاريع الخاص بك، مما يعزز الإنتاجية والتنظيم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

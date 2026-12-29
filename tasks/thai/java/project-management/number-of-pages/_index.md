@@ -14,10 +14,6 @@ url: /th/java/project-management/number-of-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีนับจำนวนหน้าใน Java ด้วย Aspose.Tasks
 
 ## บทนำ
@@ -130,10 +126,3 @@ overloads เหล่านี้ทำให้คุณ **retrieve number of 
 **อัปเดตล่าสุด:** 2026-04-24  
 **ทดสอบด้วย:** Aspose.Tasks 24.12 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

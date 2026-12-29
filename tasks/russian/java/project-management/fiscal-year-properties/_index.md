@@ -13,10 +13,6 @@ url: /ru/java/project-management/fiscal-year-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить XML и управлять финансовым годом в Aspose.Tasks
 
 ## Введение
@@ -130,10 +126,3 @@ A: Вы можете приобрести лицензию на Aspose.Tasks for
 **Последнее обновление:** 2026-04-01  
 **Тестировано с:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

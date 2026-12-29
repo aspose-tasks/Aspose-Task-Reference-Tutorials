@@ -37,10 +37,6 @@ url: /th/java/resource-assignments/calculate-percentages/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคำนวณเปอร์เซ็นต์ของงานที่เสร็จสมบูรณ์สำหรับทรัพยากรด้วย Aspose.Tasks
 
 ## บทนำ
@@ -149,14 +145,8 @@ A: มี, คุณสามารถสำรวจ Aspose.Tasks ด้วย�
 **ทดสอบด้วย:** Aspose.Tasks for Java 24.11 (latest release)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีสร้างทรัพยากร – การจัดการทรัพยากรด้วย Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [เพิ่มทรัพยากรลงในโครงการด้วย Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [จัดการต้นทุนทรัพยากรของ MS Project ด้วย Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /fr/net/outline-code-page-settings/outline-code-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Collection de définitions de code hiérarchique dans Aspose.Tasks .NET
 
 ## Introduction
@@ -89,9 +85,3 @@ R : Si une définition de code hiérarchique est en lecture seule, vous ne pour
 R : Aspose.Tasks pour .NET n'impose aucune limitation spécifique sur le nombre de définitions de code hiérarchique que vous pouvez ajouter à un projet. Cependant, tenez compte des implications en termes de performances lorsque vous travaillez avec un grand nombre de définitions.
 ### Q : Puis-je utiliser des définitions de code hiérarchique pour regrouper des tâches en fonction de critères personnalisés ?
 R : Oui, les définitions de code hiérarchique vous permettent de catégoriser les tâches en fonction de critères personnalisés, offrant ainsi une flexibilité dans l'organisation des données du projet.## Code source complet
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

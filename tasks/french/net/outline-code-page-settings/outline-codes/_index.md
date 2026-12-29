@@ -7,10 +7,6 @@ weight: 10
 url: /fr/net/outline-code-page-settings/outline-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gérer les codes hiérarchiques du projet dans Aspose.Tasks pour .NET
 
 ## Introduction
@@ -77,9 +73,3 @@ R : Oui, une licence valide est requise pour une utilisation commerciale d’As
 : Oui, vous pouvez télécharger une version d'essai gratuite d'Aspose.Tasks à partir du site Web pour évaluer ses fonctionnalités et capacités.
 ### Q : Où puis-je obtenir de l'aide pour Aspose.Tasks ?
  R : Vous pouvez obtenir de l'aide pour Aspose.Tasks en visitant le forum à l'adresse[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).## Code source complet
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

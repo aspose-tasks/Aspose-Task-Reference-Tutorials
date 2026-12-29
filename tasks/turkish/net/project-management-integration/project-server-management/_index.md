@@ -7,10 +7,6 @@ weight: 23
 url: /tr/net/project-management-integration/project-server-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Server'ı Aspose.Tasks ile Yönetmek
 
 ## giriiş
@@ -77,9 +73,3 @@ C: Aspose.Tasks kesinlikle proje planlama, kaynak tahsisi ve görev yönetimi i�
 C: Evet, Aspose.Tasks, proje verilerine dayalı özel raporların oluşturulmasını otomatikleştirmenize olanak tanıyarak verimli proje izleme ve analizini kolaylaştırır.
 ### S: Aspose.Tasks'ı satın almadan önce deneyebilir miyim?
  C: Evet, Aspose.Tasks'ın yeteneklerini ücretsiz deneme sürümüne erişerek keşfedebilirsiniz.[İnternet sitesi](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

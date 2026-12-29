@@ -48,10 +48,6 @@ url: /hu/java/project-properties/write-project-info/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt kezdő dátum beállítása MS Projectben az Aspose.Tasks for Java használatával
 
 ## Bevezetés
@@ -154,8 +150,3 @@ Most már megtanulta, hogyan **set project start date**, hogyan írjon alapvető
 - [Hogyan állítsuk be a projekt naptárát az Aspose.Tasks for Java-val](/tasks/java/calendars/properties/)
 - [Hogyan olvassuk be a projektinformációkat a Microsoft Projectből az Aspose.Tasks for Java-val](/tasks/java/project-properties/read-project-info/)
 - [MPP fájl betöltése Java - Projekt tulajdonságok kezelése az Aspose.Tasks segítségével](/tasks/java/project-management/default-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /ar/net/advanced-concepts/image-saving/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ الصور باستخدام Aspose.Tasks لـ .NET
 
 ## المقدمة
@@ -169,10 +165,3 @@ public static HtmlSaveOptions GetSaveOptions(int pageNumber)
 **آخر تحديث:** 2026-03-05  
 **تم الاختبار مع:** Aspose.Tasks 24.11 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

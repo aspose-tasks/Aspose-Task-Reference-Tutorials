@@ -8,10 +8,6 @@ url: /ja/net/advanced-features/assignment-baseline-collection/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用したプロジェクト管理ベースライン
 
 ## はじめに
@@ -153,10 +149,3 @@ A: はい、ベースライン日付と実績日付をプログラムで比較�
 **最終更新日:** 2026-03-19  
 **テスト環境:** Aspose.Tasks for .NET (latest)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

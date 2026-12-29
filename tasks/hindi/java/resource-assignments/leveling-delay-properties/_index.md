@@ -39,10 +39,6 @@ url: /hi/java/resource-assignments/leveling-delay-properties/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java के साथ संसाधन असाइनमेंट बनाएं
 
 इस व्यापक गाइड में आप Aspose.Tasks लाइब्रेरी for Java का उपयोग करके **resource assignment aspotasks कैसे बनाएं** सीखेंगे। चाहे आप एक कस्टम शेड्यूलिंग इंजन बना रहे हों, बड़े पैमाने पर प्रोजेक्ट अपडेट को स्वचालित कर रहे हों, या केवल डेस्कटॉप एप्लिकेशन के बिना Microsoft Project फ़ाइलों को संभालना चाहते हों, इन चरणों में महारत हासिल करने से आप अपने प्रोजेक्ट डेटा को सटीक और पूरी तरह नियंत्रित रख सकते हैं।
@@ -173,11 +169,3 @@ System.out.println("Process completed Successfully");
 - [Aspose.Tasks में संसाधन असाइनमेंट बनाएं](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks का उपयोग करके असाइनमेंट बजट जावा प्रबंधित करें](/tasks/java/resource-assignments/assignment-budget/)
 - [Aspose.Tasks में असाइनमेंट को रोकने और संसाधन असाइनमेंट को फिर से शुरू करने का तरीका](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

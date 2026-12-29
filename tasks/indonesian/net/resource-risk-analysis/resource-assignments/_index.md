@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/resource-risk-analysis/resource-assignments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menangani Penugasan Sumber Daya Proyek MS di Aspose.Tasks
 
 ## Perkenalan
@@ -79,9 +75,3 @@ Tentu saja, Aspose.Tasks menawarkan opsi penyesuaian yang luas untuk penetapan s
 Ya, Aspose.Tasks memungkinkan mengekspor data proyek ke berbagai format seperti XML, PDF, dan HTML, antara lain.
 ### Apakah dukungan teknis tersedia untuk pengguna Aspose.Tasks?
 Ya, Aspose menyediakan dukungan teknis khusus melalui forumnya dan saluran lainnya untuk membantu pengguna dengan pertanyaan atau masalah apa pun.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /el/net/task-table-management/table-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός πεδίων πίνακα στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -78,9 +74,3 @@ foreach (var field in table.TableFields)
 Ενημερώσεις για το Aspose.Tasks κυκλοφορούν τακτικά για να διασφαλίζεται η συμβατότητα και να εισάγονται νέες δυνατότητες.
 ### Υπάρχει κάποιο φόρουμ κοινότητας για υποστήριξη Aspose.Tasks;
  Ναι, μπορείτε να βρείτε βοήθεια και συζητήσεις για το[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /th/net/project-management-integration/project-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกข้อมูลโครงการ MS ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -79,9 +75,3 @@ foreach (var info in list)
  ตอบ: ได้ คุณสามารถรับการสนับสนุนด้านเทคนิคสำหรับ Aspose.Tasks สำหรับ .NET ผ่านทาง[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15)โดยคุณสามารถถามคำถามและขอความช่วยเหลือจากผู้เชี่ยวชาญได้
 ### คำถามที่ 5: ฉันสามารถลองใช้ Aspose.Tasks สำหรับ .NET ก่อนที่จะซื้อได้หรือไม่
  ตอบ: แน่นอน! คุณสามารถทดลองใช้ Aspose.Tasks สำหรับ .NET ได้ฟรีจาก[หน้าเผยแพร่](https://releases.aspose.com/)ให้คุณสำรวจฟีเจอร์ต่างๆ ก่อนตัดสินใจซื้อ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

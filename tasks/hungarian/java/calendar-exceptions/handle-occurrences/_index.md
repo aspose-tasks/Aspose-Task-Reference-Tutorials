@@ -70,10 +70,6 @@ url: /hu/java/calendar-exceptions/handle-occurrences/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Naptárkivétel létrehozása Java
 
 ## Bevezetés
@@ -177,11 +173,3 @@ A **java naptár oktatóanyag** követésével most már tudja, hogyan **hozzon 
 - [Naptárkivétel létrehozása Aspose Java-hoz](/tasks/java/calendar-exceptions/add-remove/)
 - [Naptárkivételek lekérése az Aspose.Tasks segítségével – asp tasks java oktatóanyag](/tasks/java/calendar-exceptions/retrieve/)
 - [Egyedi naptárkivételek létrehozása az Aspose.Tasks for Java segítségével](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /cs/java/task-properties/task-budget-work-cost/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spravovat rozpočet, práci a náklady v Aspose.Tasks Java
 
 Řízení financí projektu je základní odpovědností každého projektového manažera. V tomto tutoriálu se dozvíte **jak spravovat rozpočet** pro úkoly, práci a zdroje pomocí Aspose.Tasks Java API a také uvidíte, jak **vypočítat náklady úkolu**, když potřebujete přesné finanční výkaznictví. Na konci průvodce budete schopni číst, zobrazovat a manipulovat s poli souvisejícími s rozpočtem přímo ze souborů Microsoft Project.
@@ -116,10 +112,3 @@ A: Odkazujte na dokumentaci **[zde](https://reference.aspose.com/tasks/java/)** 
 **Poslední aktualizace:** 2026-02-28  
 **Testováno s:** Aspose.Tasks for Java 24.10  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

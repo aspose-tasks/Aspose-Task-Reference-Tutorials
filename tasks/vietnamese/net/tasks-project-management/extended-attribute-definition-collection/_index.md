@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định nghĩa thuộc tính mở rộng chính của MS Project trong Aspose.Tasks
 
 ## Giới thiệu
@@ -98,9 +94,3 @@ Trả lời: Có, các thuộc tính mở rộng được hỗ trợ trong hầu
 Trả lời: Aspose.Tasks tương thích với nhiều khung .NET khác nhau, đảm bảo tính linh hoạt và dễ tích hợp.
 ### Câu hỏi: Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Tasks ở đâu?
  Đáp: Bạn có thể ghé thăm[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) để được hỗ trợ và khám phá tài liệu[đây](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

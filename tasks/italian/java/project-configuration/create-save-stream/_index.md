@@ -58,10 +58,6 @@ url: /it/java/project-configuration/create-save-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare Aspose: creare e salvare un progetto vuoto in stream
 
 ## Introduzione
@@ -187,11 +183,3 @@ Sì, le licenze temporanee sono disponibili per l'acquisto nella pagina delle li
 - [Imposta la data di inizio del progetto in MS Project usando Aspose.Tasks per Java](/tasks/java/project-properties/write-project-info/)
 - [Come salvare il progetto come PDF con Aspose.Tasks – Guida all'esportazione](/tasks/java/project-file-operations/save-as-pdf/)
 - [Come creare un progetto aspose.tasks – Impostare i nuovi attributi delle attività](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

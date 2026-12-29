@@ -69,10 +69,6 @@ url: /cs/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sledujte rozpočet projektu pomocí typů nákladových akruací v Aspose.Tasks
 
 ## Úvod
@@ -173,15 +169,8 @@ A: Ne, knihovna v současnosti podporuje pouze čtyři vestavěné typy; vlastn�
 **Testováno s:** Aspose.Tasks 24.8 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Kalendář a plánování v Aspose.Tasks](/tasks/net/calendar-scheduling/)
 - [Zpracování sazeb MS Project s Aspose.Tasks pro .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [Jednoduchá správa zdrojů MS Project s Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

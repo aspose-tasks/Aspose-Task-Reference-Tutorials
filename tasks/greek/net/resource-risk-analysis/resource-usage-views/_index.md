@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/resource-risk-analysis/resource-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση προβολών χρήσης πόρων MS Project στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -64,9 +60,3 @@ project.Save(DataDir + "ResourceUsage_days_out.pdf", options);
  Α: Ναι, μπορείτε να επισκεφθείτε το[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15) για τυχόν απορίες, συζητήσεις ή ανάγκες υποστήριξης.
 ### Ε: Μπορώ να δοκιμάσω το Aspose.Tasks πριν από την αγορά;
  Α: Φυσικά, μπορείτε να εξερευνήσετε το Aspose.Tasks με διαθέσιμη δωρεάν δοκιμή[εδώ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /nl/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Volg het projectbudget met kosttoerekeningssoorten in Aspose.Tasks
 
 ## Introductie
@@ -172,15 +168,8 @@ A: Nee, de bibliotheek ondersteunt momenteel alleen de vier ingebouwde soorten; 
 **Getest met:** Aspose.Tasks 24.8 for .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Aspose.Tasks Calendar and Scheduling](/tasks/net/calendar-scheduling/)
 - [Handling MS Project Rates with Aspose.Tasks for .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [Effortlessly Manage MS Project Resources with Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

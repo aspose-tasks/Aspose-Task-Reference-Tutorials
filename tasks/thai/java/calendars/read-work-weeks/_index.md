@@ -66,10 +66,6 @@ url: /th/java/calendars/read-work-weeks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านสัปดาห์ทำงานจากปฏิทิน MS ด้วย Aspose.Tasks
 
 ## บทนำ
@@ -182,16 +178,8 @@ A: The Aspose community forum is the best place: [Aspose.Tasks forum](https://fo
 **ทดสอบกับ:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [เพิ่มปฏิทินลงในโครงการด้วย Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [ดึงข้อยกเว้นของปฏิทินด้วย Aspose.Tasks – บทแนะนำ asp tasks java](/tasks/java/calendar-exceptions/retrieve/)
 - [วิธีตั้งค่าปฏิทินและกำหนดวันทำงานใน MS Projectด้วย Aspose.Tasks](/tasks/java/calendars/define-weekdays/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

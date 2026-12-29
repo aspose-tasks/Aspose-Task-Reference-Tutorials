@@ -9,10 +9,6 @@ url: /ar/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين خط الأساس للمشروع – إدارة خط الأساس للتعيين في Aspose.Tasks
 
 ## المقدمة
@@ -135,13 +131,6 @@ Console.WriteLine("Assignment baseline 2 hashcode: " + assignmentBaseline2.GetHa
 
 **س: هل هناك نسخة تجريبية متاحة لـ Aspose.Tasks لـ .NET؟**  
 ج: نعم، يمكن للمطورين الحصول على نسخة تجريبية مجانية من Aspose.Tasks لـ .NET من [هنا](https://releases.aspose.com/)، مما يتيح لهم تقييم الميزات والقدرات قبل اتخاذ قرار الشراء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

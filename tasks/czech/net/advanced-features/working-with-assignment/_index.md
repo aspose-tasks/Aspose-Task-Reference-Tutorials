@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/advanced-features/working-with-assignment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s přiřazením v Aspose.Tasks
 
 ## Úvod
@@ -115,9 +111,3 @@ A4: Ano, jak je ukázáno v tomto tutoriálu, můžete nastavit různé obrysy, 
 ### Q5: Kde najdu podporu pro dotazy související s Aspose.Tasks?
 
 A5: Podporu najdete na[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) kde se odborníci a členové komunity aktivně zapojují do diskusí.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

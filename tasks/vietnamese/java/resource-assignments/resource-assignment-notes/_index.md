@@ -71,10 +71,6 @@ url: /vi/java/resource-assignments/resource-assignment-notes/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Ghi Chú vào Phân Công Tài Nguyên trong Aspose.Tasks
 
 ## Giới thiệu
@@ -193,11 +189,3 @@ Bằng cách thực hiện các bước này, bạn giờ đã biết **cách th
 - [Thêm tài nguyên vào dự án với Aspose.Tasks cho Java](/tasks/java/resource-management/create-resources/)
 - [Cách Thêm Tài Nguyên vào Dự Án và Xử Lý Thuộc Tính Độ Trễ Cân Bằng trong Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
 - [Cách Dừng Phân Công và Tiếp Tục Phân Công Tài Nguyên trong Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

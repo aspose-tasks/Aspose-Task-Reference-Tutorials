@@ -13,9 +13,7 @@ weight: 10
 
 Make sure to keep all shortcodes exactly.
 
-Now produce final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final output.
 
 # Geavanceerde AND-bewerking in Aspose.Tasks
 
@@ -157,10 +155,3 @@ Door de bovenstaande stappen te volgen, weet je nu **hoe je meerdere voorwaarden
 **Laatst bijgewerkt:** 2026-03-16  
 **Getest met:** Aspose.Tasks voor .NET (latest)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

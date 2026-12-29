@@ -68,10 +68,6 @@ url: /sv/java/calendar-exceptions/retrieve/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man hämtar kalenderundantag java med Aspose.Tasks
 
 ## Introduktion
@@ -180,13 +176,6 @@ I den här **asp tasks java tutorial** har vi lärt oss hur man hämtar kalender
 **Testat med:** Aspose.Tasks for Java 24.11  
 **Författare:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 ```
@@ -214,11 +203,3 @@ for (Calendar cal : project.getCalendars()) {
 - [Skapa anpassade kalenderundantag med Aspose.Tasks för Java](/tasks/java/calendar-exceptions/)
 - [Hur man använder Aspose.Tasks för att hämta MS Project‑kalenderinformation](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Hur man läser arbetsveckor Java från MS Project‑kalender Aspose.Tasks](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

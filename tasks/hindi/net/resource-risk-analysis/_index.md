@@ -7,10 +7,6 @@ weight: 26
 url: /hi/net/resource-risk-analysis/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.कार्य संसाधन प्रबंधन और जोखिम विश्लेषण
 
 ## परिचय
@@ -96,9 +92,3 @@ Aspose.Tasks API का उपयोग करके .NET में Microsoft �
 .NET के लिए Aspose.Tasks का उपयोग करके Microsoft प्रोजेक्ट फ़ाइलों में जोखिम पैटर्न को प्रभावी ढंग से प्रबंधित करना सीखें। शक्तिशाली जोखिम विश्लेषण उपकरणों के साथ परियोजना परिणामों में सुधार करें।
 ### [Aspose.Tasks के साथ MS प्रोजेक्ट में जोखिम पैटर्न प्रबंधित करें](./risk-pattern-collection/)
 .NET के लिए Aspose.Tasks का उपयोग करके Microsoft प्रोजेक्ट फ़ाइलों में जोखिम पैटर्न का प्रभावी ढंग से विश्लेषण और हेरफेर करना सीखें।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

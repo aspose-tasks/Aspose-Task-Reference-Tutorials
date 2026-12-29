@@ -7,10 +7,6 @@ weight: 23
 url: /de/net/tasks-project-management/gridlines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Passen Sie Gitterlinien in MS Project für Aspose.Tasks an
 
 ## Einführung
@@ -119,9 +115,3 @@ A: Ja, Aspose.Tasks für .NET bietet umfangreiche Dokumentation und Unterstützu
 ### F5: Gibt es eine Testversion für Aspose.Tasks für .NET?
 
  A: Ja, Sie können eine kostenlose Testversion von herunterladen[Aspose.Tasks für .NET von](https://forum.aspose.com/c/tasks/15). um die Funktionen zu erkunden, bevor Sie einen Kauf tätigen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

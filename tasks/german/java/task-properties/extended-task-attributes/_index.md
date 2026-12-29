@@ -9,10 +9,6 @@ url: /de/java/task-properties/extended-task-attributes/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erweiterte Aufgabenattribute mit Aspose.Tasks für Java lesen
 
 ## Einführung
@@ -124,10 +120,3 @@ Die Vollversion können Sie [hier](https://purchase.aspose.com/buy) erwerben.
 **Zuletzt aktualisiert:** 2026-01-28  
 **Getestet mit:** Aspose.Tasks Java API (neueste stabile Version)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

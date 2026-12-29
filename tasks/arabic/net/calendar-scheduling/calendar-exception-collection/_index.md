@@ -13,10 +13,6 @@ url: /ar/net/calendar-scheduling/calendar-exception-collection/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين التقويم القياسي ومعالجة الاستثناءات في Aspose.Tasks
 
 ## مقدمة
@@ -169,10 +165,3 @@ foreach (var calendarException in exceptions)
 **آخر تحديث:** 2026-04-09  
 **تم الاختبار مع:** Aspose.Tasks 24.12 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

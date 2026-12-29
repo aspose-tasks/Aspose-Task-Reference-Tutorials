@@ -76,10 +76,6 @@ url: /fr/java/currency/currency-codes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Récupérer le code de devise java à partir de MS Project avec Aspose.Tasks
 
 ## Introduction
@@ -184,11 +180,3 @@ R : Les licences temporaires sont disponibles depuis le [site web](https://purch
 - [Propriétés du projet Java – Lire les métadonnées avec Aspose.Tasks](/tasks/java/project-properties/)
 - [Comment lire les informations du projet à partir de Microsoft Project avec Aspose.Tasks pour Java](/tasks/java/project-properties/read-project-info/)
 - [Récupérer les codes de plan du projet MS dans Aspose.Tasks](/tasks/java/project-file-operations/retrieve-outline-codes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

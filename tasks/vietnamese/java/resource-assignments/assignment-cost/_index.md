@@ -54,10 +54,6 @@ url: /vi/java/resource-assignments/assignment-cost/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tính Độ Biến Đổi và Quản Lý Chi Phí Giao Nhiệm Vụ với Aspose.Tasks
 
 ## Giới thiệu
@@ -177,15 +173,8 @@ A: Thư viện chỉ lưu trữ các giá trị số nguyên; bạn phải tự 
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Quản lý ngân sách giao nhiệm vụ Java bằng Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Quản lý chi phí tài nguyên MS Project với Aspose.Tasks cho Java](/tasks/java/resource-management/resource-cost/)
 - [Tạo giao nhiệm vụ tài nguyên trong Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

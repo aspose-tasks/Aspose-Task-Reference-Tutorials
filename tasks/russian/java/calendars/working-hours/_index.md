@@ -66,10 +66,6 @@ url: /ru/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить календарь праздников и определить рабочие дни
 
 Управление календарями проектов является ключевой частью успешного планирования проектов. В этом руководстве вы **добавите календарь праздников**, **определите рабочие дни** для любой задачи и **извлечёте рабочие часы** из календаря MS Project с помощью Aspose.Tasks for Java. К концу руководства вы сможете **рассчитать продолжительность задачи**, настроить рабочие часы и надёжно **загрузить файл MPP**, чтобы получить необходимые данные — без установки Microsoft Project.
@@ -217,11 +213,3 @@ System.out.println();
 - [Добавить календарь в проект с Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Добавить праздники в календарь и сохранить как MPP с Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
 - [Создать пользовательские исключения календаря с Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

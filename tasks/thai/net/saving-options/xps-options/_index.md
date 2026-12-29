@@ -7,10 +7,6 @@ weight: 21
 url: /th/net/saving-options/xps-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง MSP เป็นตัวเลือก XPS ด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -66,9 +62,3 @@ project.Save(DataDir + "UseSvgOptions_out.xps", options);
 ตอบ: แน่นอนว่า Aspose.Tasks สำหรับ .NET มีตัวเลือกมากมายในการปรับแต่งพารามิเตอร์การเรนเดอร์ตามความต้องการของคุณ
 ### ถาม: ฉันจะรับการสนับสนุนหรือความช่วยเหลือเพิ่มเติมสำหรับ Aspose.Tasks for .NET ได้ที่ไหน
  ตอบ: คุณสามารถเยี่ยมชมได้ที่[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15) หากมีข้อสงสัยหรือความช่วยเหลือเกี่ยวกับ Aspose.Tasks สำหรับ .NET
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

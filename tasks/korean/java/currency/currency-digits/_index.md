@@ -62,10 +62,6 @@ url: /ko/java/currency/currency-digits/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 MS Project 통화 가져오기
 
 ## 소개
@@ -157,11 +153,3 @@ A: [Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15)에서 지원을 �
 - [java 프로젝트 속성 – Aspose.Tasks for Java를 사용하여 MPP에서 통화 기호 추출](/tasks/java/currency/currency-symbols/)
 - [Aspose.Tasks를 사용하여 MS Project에서 통화 가져오기](/tasks/java/currency/currency-codes/)
 - [Project 속성 Java – Aspose.Tasks로 메타데이터 읽기](/tasks/java/project-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

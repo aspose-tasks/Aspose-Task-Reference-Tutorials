@@ -7,10 +7,6 @@ weight: 24
 url: /sv/net/tasks-project-management/gridlines-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa Project Gridlines med Aspose.Tasks för .NET
 
 ## Introduktion
@@ -75,9 +71,3 @@ A: Absolut. Aspose.Tasks erbjuder omfattande alternativ för att skräddarsy rut
 A: Visst. Med Aspose.Tasks kan du införliva logik för att dynamiskt justera rutnätsinställningar baserat på projektdata eller användardefinierade kriterier.
 ### F: Var kan jag hitta fler resurser och support för Aspose.Tasks för .NET?
  A: Du kan utforska[dokumentation](https://reference.aspose.com/tasks/net/) för omfattande guider, besök[supportforum](https://forum.aspose.com/c/tasks/15) för hjälp eller överväga att skaffa en[tillfällig licens](https://purchase.aspose.com/temporary-license/) för utökad utvärdering.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

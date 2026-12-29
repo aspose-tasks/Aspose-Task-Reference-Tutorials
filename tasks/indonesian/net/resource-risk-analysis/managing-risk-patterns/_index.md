@@ -7,10 +7,6 @@ weight: 23
 url: /id/net/resource-risk-analysis/managing-risk-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Pola Risiko Proyek MS di Aspose.Tasks
 
 ## Perkenalan
@@ -126,9 +122,3 @@ J: Tentu saja, Aspose.Tasks memungkinkan penyesuaian pola risiko secara luas aga
 ### Q5: Apakah ada versi uji coba yang tersedia untuk Aspose.Tasks?
 
  J: Ya, Anda dapat mengakses uji coba gratis Aspose.Tasks dari[situs web](https://releases.aspose.com/) untuk menjelajahi fitur-fiturnya sebelum melakukan pembelian.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

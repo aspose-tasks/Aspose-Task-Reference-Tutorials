@@ -15,10 +15,6 @@ url: /id/net/calendar-scheduling/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tipe Bidang Kustom Aspose.Tasks – Kalender dan Penjadwalan
 
 ## Pendahuluan
@@ -183,10 +179,3 @@ Pelajari cara menangani durasi secara efektif di Aspose.Tasks untuk .NET dengan 
 **Terakhir Diperbarui:** 2026-04-06  
 **Diuji Dengan:** Aspose.Tasks 24.12 for .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

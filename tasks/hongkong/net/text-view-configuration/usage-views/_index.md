@@ -7,10 +7,6 @@ weight: 17
 url: /zh-hant/net/text-view-configuration/usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中配置使用情況視圖
 
 ## 介紹
@@ -78,9 +74,3 @@ project.Save(DataDir + "task_usage2_out.pdf", SaveFileFormat.Pdf);
 是的，探索免費試用版[這裡](https://releases.aspose.com/).
 ### Q：需要支援或有疑問嗎？
 造訪支援論壇[這裡](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

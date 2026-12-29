@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/rate-recurring-tasks/rate-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ मास्टर एमएस प्रोजेक्ट दरें
 
 ## परिचय
@@ -116,9 +112,3 @@ foreach (var rt in list)
 उत्तर: हाँ, आप अपनी आवश्यकताओं के साथ इसकी विशेषताओं और अनुकूलता का मूल्यांकन करने के लिए .NET के लिए Aspose.Tasks के निःशुल्क परीक्षण का लाभ उठा सकते हैं।
 ### प्रश्न: मैं .NET के लिए Aspose.Tasks का लाइसेंस कैसे खरीद सकता हूं?
  उ: आप .NET के लिए Aspose.Tasks के लिए लाइसेंस खरीद सकते हैं[वेबसाइट](https://purchase.aspose.com/temporary-license/)जो आपकी आवश्यकताओं के अनुरूप लचीले लाइसेंसिंग विकल्प प्रदान करता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

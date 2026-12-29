@@ -66,10 +66,6 @@ url: /ja/java/calendar-exceptions/handle-occurrences/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カレンダー例外の作成（Java）
 
 ## はじめに
@@ -171,10 +167,3 @@ A: はい、[website](https://releases.aspose.com/) から機能フルのトラ�
 - [Aspose for Java のカレンダー例外の作成](/tasks/java/calendar-exceptions/add-remove/)
 - [Aspose.Tasks でカレンダー例外を取得 – asp tasks java tutorial](/tasks/java/calendar-exceptions/retrieve/)
 - [Aspose.Tasks for Java でカスタムカレンダー例外を作成](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

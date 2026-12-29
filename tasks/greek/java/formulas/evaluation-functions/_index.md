@@ -52,10 +52,6 @@ url: /el/java/formulas/evaluation-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε εκτεταμένο χαρακτηριστικό σε τύπους Aspose.Tasks
 
 ## Εισαγωγή
@@ -165,11 +161,3 @@ A: Ναι, μπορείτε να αποκτήσετε μια προσωρινή 
 - [Προσαρμοσμένες στήλες και εκτεταμένα χαρακτηριστικά στη διαχείριση έργων Java](/tasks/java/project-management/extended-attributes/)
 - [Ανάγνωση εκτεταμένων χαρακτηριστικών εργασιών με Aspose.Tasks for Java](/tasks/java/task-properties/extended-task-attributes/)
 - [Πώς να χρησιμοποιήσετε το Aspose.Tasks for Java – Προσθήκη εκτεταμένων χαρακτηριστικών σε αναθέσεις πόρων](/tasks/java/resource-assignments/add-extended-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/task-table-management/task-baselines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان الخطوط الأساسية للمهام في Aspose.Tasks لـ .NET
 
 ## مقدمة
@@ -78,9 +74,3 @@ foreach (var data in baseline.TimephasedData)
  ج: اكتشف[توثيق](https://reference.aspose.com/tasks/net/) للحصول على مجموعة واسعة من البرامج التعليمية حول ميزات Aspose.Tasks.
 ### س: أين يمكنني شراء Aspose.Tasks لـ .NET؟
  ج: يمكنك شراء Aspose.Tasks بسهولة[هنا](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

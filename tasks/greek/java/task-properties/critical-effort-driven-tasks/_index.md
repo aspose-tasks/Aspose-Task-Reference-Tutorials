@@ -51,10 +51,6 @@ url: /el/java/task-properties/critical-effort-driven-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση κρίσιμων και εργασιών με κίνητρο προσπάθειας σε Java με το Aspose.Tasks
 
 Στη σύγχρονη διαχείριση έργων, η **διαχείριση κρίσιμων εργασιών java** αποτελεί καθημερινή πρόκληση για τους προγραμματιστές που πρέπει να διατηρούν τα χρονοδιαγράμματα εντός στόχων ενώ διαχειρίζονται εργασίες με κίνητρο προσπάθειας. Το Aspose.Tasks for Java σας παρέχει έναν καθαρό, προγραμματιστικό τρόπο για την αναγνώριση, την επιθεώρηση και την ενημέρωση των κρίσιμων και εργασιών με κίνητρο προσπάθειας χωρίς χειροκίνητη διαχείριση υπολογιστικών φύλλων.
@@ -177,11 +173,3 @@ for (Task tsk : collector.getTasks()) {
 - [Κρίσιμη Διαδρομή MS Project – Μαθήματα Aspose.Tasks Java](/tasks/java/project-management/critical-path/)
 - [Δημιουργία Εξαρτήσεων Εργασιών Διαχείρισης Έργου στο Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Διαχείριση Έργου Java: Ποσοστό Ολοκλήρωσης Εργασίας χρησιμοποιώντας το Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

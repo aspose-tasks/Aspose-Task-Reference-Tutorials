@@ -8,10 +8,6 @@ url: /zh-hant/java/project-file-operations/replace-calendar/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中取代行事曆 – 新增 MS Project 行事曆
 
 ## 介紹
@@ -142,10 +138,3 @@ A: 您可以前往 Aspose.Tasks 論壇 [here](https://forum.aspose.com/c/tasks/1
 **最後更新：** 2026-03-27  
 **測試環境：** Aspose.Tasks for Java 24.10  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

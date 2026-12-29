@@ -51,10 +51,6 @@ url: /vi/java/currency-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc thuộc tính tiền tệ Java với Aspose.Tasks
 
 ## Giới thiệu
@@ -167,10 +163,3 @@ A: Chắc chắn. Cùng một API hoạt động cho cả định dạng *.mpp* 
 - [thuộc tính dự án java – Trích xuất ký hiệu tiền tệ từ MPP bằng Aspose.Tasks cho Java](/tasks/java/currency/currency-symbols/)
 - [Cách lấy tiền tệ từ MS Project bằng Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Thuộc tính dự án Java – Đọc siêu dữ liệu với Aspose.Tasks](/tasks/java/project-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

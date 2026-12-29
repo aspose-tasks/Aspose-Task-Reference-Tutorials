@@ -7,10 +7,6 @@ weight: 30
 url: /hi/net/calendar-scheduling/duration-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में अवधि प्रबंधन
 
 ## परिचय
@@ -162,9 +158,3 @@ A4: हाँ, Aspose.Tasks MPP, XML और MPX सहित विभिन्�
 ### Q5: क्या .NET के लिए Aspose.Tasks के लिए कोई परीक्षण संस्करण उपलब्ध है?
 
 A5: हाँ, आप .NET के लिए Aspose.Tasks का निःशुल्क परीक्षण प्राप्त कर सकते हैं[यहाँ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

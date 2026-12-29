@@ -38,10 +38,6 @@ url: /ko/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 리소스 할당
 
 ## 소개
@@ -141,8 +137,6 @@ A: 아니요 – 하나의 Aspose.Tasks 라이선스로 지원되는 모든 Java
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 리소스 할당 튜토리얼
 ### [Aspose.Tasks for Java로 MS Project 조작 마스터하기](./add-extended-attributes/)
 Aspose.Tasks for Java를 사용해 MS Project 정보를 효율적으로 작성하는 방법을 배우세요. Java 개발자를 위한 단계별 가이드.  
@@ -178,8 +172,3 @@ Aspose.Tasks for Java를 사용해 리소스 할당에 대한 시계열 데이�
 - [Aspose.Tasks를 사용한 비용 변동성 계산 및 할당 비용 관리 방법](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks를 사용한 Java 할당 예산 관리](/tasks/java/resource-assignments/assignment-budget/)
 - [Aspose.Tasks를 사용한 Java 리소스 퍼센트 계산](/tasks/java/resource-management/percentage-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/tasks-project-management/filtering-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hatékony adatszűrés az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -84,9 +80,3 @@ V: Természetesen több szűrőt kombinálhat az Aspose.Tasks adatkinyerésének
  V: Igen, hivatkozhat az átfogóra[dokumentáció](https://reference.aspose.com/tasks/net/) az Aspose.Tasks részletes útmutatást nyújt.
 ### K: Elérhető technikai támogatás az Aspose.Tasks felhasználók számára?
  V: Igen, elérheti a technikai támogatást a következőn keresztül[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) bármilyen kérdés vagy probléma esetén.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

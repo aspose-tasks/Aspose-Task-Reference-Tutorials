@@ -70,10 +70,6 @@ url: /id/java/formulas/write-read-formulas/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat custom field aspose dan menyimpan file proyek
 
 ## Pendahuluan
@@ -188,11 +184,3 @@ Dalam **contoh rumus custom field** ini kami membahas cara **menyimpan file proy
 - [Cara Membuat File MPP – Membuat & Menyimpan Proyek Kosong dalam Format MPP dengan Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Cara Membuat Proyek aspose.tasks – Menetapkan Atribut Tugas Baru](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Membaca Atribut Tugas yang Diperluas dengan Aspose.Tasks untuk Java](/tasks/java/task-properties/extended-task-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

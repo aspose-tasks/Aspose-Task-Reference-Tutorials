@@ -7,10 +7,6 @@ weight: 12
 url: /es/net/outline-code-page-settings/outline-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definiciones de manejo del código de esquema de MS Project en Aspose.Tasks
 
 ## Introducción
@@ -97,9 +93,3 @@ R: Sí, Aspose.Tasks para .NET proporciona amplias funciones para manipular asig
 R: Por supuesto, Aspose.Tasks para .NET admite la lectura y escritura de campos personalizados, incluidos códigos de esquema, desde archivos de MS Project.
 ### P5: ¿Existe un foro comunitario para Aspose.Tasks para .NET?
  R: Sí, puedes unirte al foro comunitario de Aspose.Tasks para .NET[aquí](https://forum.aspose.com/c/tasks/15) para hacer preguntas, compartir conocimientos y colaborar con otros desarrolladores.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

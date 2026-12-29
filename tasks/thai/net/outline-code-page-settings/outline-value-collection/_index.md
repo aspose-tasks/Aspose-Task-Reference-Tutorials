@@ -7,10 +7,6 @@ weight: 17
 url: /th/net/outline-code-page-settings/outline-value-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการค่าโครงร่างโครงการ MS ด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -114,9 +110,3 @@ foreach (var outlineValue in outlineValues)
 ตอบ: ได้ Aspose.Tasks มี API มากมายเพื่อปรับแต่งรูปลักษณ์และลักษณะการทำงานของค่าเค้าร่างตามความต้องการของคุณ
 ### ถาม: ฉันจะหาแหล่งข้อมูลเพิ่มเติมและการสนับสนุนสำหรับ Aspose.Tasks ได้ที่ไหน
  ตอบ: คุณสามารถเยี่ยมชมได้ที่[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15) สำหรับการสนับสนุนชุมชนและการสำรวจ[เอกสารประกอบ](https://reference.aspose.com/tasks/net/) สำหรับข้อมูลโดยละเอียดเกี่ยวกับ API และคุณสมบัติต่างๆ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

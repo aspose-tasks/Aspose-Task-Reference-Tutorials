@@ -56,10 +56,6 @@ url: /th/java/resource-assignments/deal-with-variances/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจัดการความแปรปรวนของโครงการด้วย Aspose.Tasks สำหรับ Java
 
 ## บทนำ
@@ -166,15 +162,8 @@ A: Yes, you can avail of a free trial of Aspose.Tasks from [here](https://releas
 **ทดสอบด้วย:** Aspose.Tasks 24.12 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [การตรวจสอบค่าใช้จ่ายของโครงการด้วย Aspose.Tasks - เวลาเกินและงาน](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [จัดการค่าใช้จ่ายทรัพยากรของ MS Project ด้วย Aspose.Tasks สำหรับ Java](/tasks/java/resource-management/resource-cost/)
 - [ตั้งค่าวันที่เริ่มต้นโครงการใน MS Project ด้วย Aspose.Tasks สำหรับ Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

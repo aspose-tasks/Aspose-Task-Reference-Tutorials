@@ -69,10 +69,6 @@ url: /tr/java/task-properties/estimated-milestone-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.Tasks ile kritik görevleri belirleme
 
 ## Giriş
@@ -182,10 +178,3 @@ Aspose.Tasks for Java'da tahmini ve kilometre taşı görevlerini yönetmeyi ust
 - [Kritik Yol MS Project – Aspose.Tasks Java Öğreticisi](/tasks/java/project-management/critical-path/)
 - [Proje Yönetimi Java: Aspose.Tasks ile Görev % Tamamlanması](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Aspose.Tasks for Java ile Proje Varyanslarını Nasıl Yönetilir](/tasks/java/resource-assignments/deal-with-variances/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

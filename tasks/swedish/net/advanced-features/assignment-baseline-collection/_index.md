@@ -9,10 +9,6 @@ url: /sv/net/advanced-features/assignment-baseline-collection/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektledningsbaselines med Aspose.Tasks
 
 ## Introduction
@@ -152,10 +148,3 @@ A: Ja, du kan programatiskt jämföra baseline‑datum med faktiska datum och ge
 **Last Updated:** 2026-03-19  
 **Tested With:** Aspose.Tasks for .NET (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

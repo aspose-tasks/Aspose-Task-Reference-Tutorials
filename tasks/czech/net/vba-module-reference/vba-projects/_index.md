@@ -7,10 +7,6 @@ weight: 14
 url: /cs/net/vba-module-reference/vba-projects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Snadné zvládnutí projektů VBA s Aspose.Tasks
 
 ## Úvod
@@ -85,9 +81,3 @@ Odpověď: Ano, Aspose.Tasks se bez problémů integruje s jakýmkoli projektem 
  Odpověď: Můžete získat dočasnou licenci[tady](https://purchase.aspose.com/temporary-license/).
 ### Otázka: Kde mohu zakoupit Aspose.Tasks?
  A: Nákup Aspose.Tasks[tady](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

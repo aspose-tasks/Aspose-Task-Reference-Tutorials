@@ -9,10 +9,6 @@ url: /zh/java/project-file-operations/set-time-scale-count/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建项目 PDF – 自定义甘特图时间刻度
 
 ## 介绍
@@ -152,10 +148,3 @@ A: 在导入 `java.awt.Color` 后，使用 `view.getGanttChartProperties().setBa
 **最后更新：** 2026-03-29  
 **测试环境：** Aspose.Tasks for Java (latest)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

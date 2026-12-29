@@ -9,10 +9,6 @@ url: /tr/net/advanced-features/assignment-view-column/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te Atama Görünümüne Birden Çok Özel Sütun Ekleme
 
 ## Giriş
@@ -141,10 +137,3 @@ project.Save(OutDir + "UsingSpreadsheet2003SaveOptions_out.xml", options);
 **Son Güncelleme:** 2026-03-19  
 **Test Edilen Versiyon:** Aspose.Tasks 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

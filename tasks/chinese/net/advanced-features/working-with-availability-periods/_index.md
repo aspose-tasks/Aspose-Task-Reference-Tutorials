@@ -12,10 +12,6 @@ url: /zh/net/advanced-features/working-with-availability-periods/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将资源添加到项目并在 Aspose.Tasks 中设置可用性
 
 ## 介绍
@@ -132,10 +128,3 @@ A5：是的，临时许可证可在 [here](https://purchase.aspose.com/temporary
 **最后更新：** 2026-04-06  
 **测试环境：** Aspose.Tasks for .NET（最新稳定版）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

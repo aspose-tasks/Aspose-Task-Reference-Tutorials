@@ -10,9 +10,7 @@ url: /el/java/task-properties/handle-variances/
 weight: 19
 ---
 
- final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+ final answer.
 
 # Ορισμός ημερομηνίας έναρξης έργου & διαχείριση διαφορών εργασιών Aspose.Tasks
 
@@ -116,13 +114,6 @@ task.set(Tsk.STOP, cal.getTime());
 
 ### Μπορώ να κατεβάσω το Aspose.Tasks για Java;
 Ναι, κατεβάστε την τελευταία έκδοση του Aspose.Tasks for Java **[here](https://releases.aspose.com/tasks/java/)**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

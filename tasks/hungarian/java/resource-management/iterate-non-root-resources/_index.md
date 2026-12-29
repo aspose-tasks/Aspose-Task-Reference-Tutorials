@@ -48,10 +48,6 @@ url: /hu/java/resource-management/iterate-non-root-resources/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan iteráljunk erőforrásokon az Aspose.Tasks for Java használatával
 
 ## Bevezetés
@@ -156,11 +152,3 @@ Most már tudja, **hogyan iteráljunk erőforrásokon** — különösen a n
 - [Hogyan hozzunk létre erőforrásokat – Erőforrás‑kezelés az Aspose.Tasks for Java használatával](/tasks/java/resource-management/)
 - [Erőforrás hozzáadása projekthez az Aspose.Tasks for Java‑val](/tasks/java/resource-management/create-resources/)
 - [MS Project erőforrás‑költségek kezelése az Aspose.Tasks for Java‑val](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

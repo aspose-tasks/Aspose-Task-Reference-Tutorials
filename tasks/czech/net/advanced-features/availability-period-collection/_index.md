@@ -10,10 +10,6 @@ url: /cs/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostupnost zdrojů projektu: Sbírka období dostupnosti v Aspose.Tasks
 
 Správa **dostupnosti zdrojů projektu** je základní součástí úspěšného plánování projektu. V tomto tutoriálu se naučíte **jak spravovat dostupnost** zdrojů pomocí API Aspose.Tasks pro .NET, krok za krokem, od načtení projektu až po kopírování období mezi zdroji.
@@ -170,10 +166,3 @@ V tomto průvodci jsme pokryli vše, co potřebujete vědět pro správu **dostu
 **Last Updated:** 2026-03-21  
 **Tested With:** Aspose.Tasks for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

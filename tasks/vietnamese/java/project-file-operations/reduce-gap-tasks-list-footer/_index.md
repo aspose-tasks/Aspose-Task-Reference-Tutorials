@@ -44,10 +44,6 @@ url: /vi/java/project-file-operations/reduce-gap-tasks-list-footer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Dự Án sang PDF và Giảm Khoảng Cách Giữa Danh Sách Nhiệm Vụ và Chân Trang trong Aspose.Tasks
 
 ## Giới thiệu  
@@ -195,9 +191,3 @@ A: Aspose.Tasks truyền dữ liệu theo luồng và có thể xử lý các t�
 - [Lưu Dự Án dưới dạng Hình ảnh – Định dạng 24bppRgb với Aspose.Tasks](/tasks/java/project-file-operations/render-data-format-24bppRgb/)
 - [Lưu Dự Án dưới dạng Mẫu, CSV và Văn bản với Aspose.Tasks cho Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Cách Tạo Tệp MPP – Tạo & Lưu Dự Án Trống ở Định dạng MPP với Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -70,10 +70,6 @@ url: /fr/java/calendar-exceptions/retrieve/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment récupérer les exceptions de calendrier Java avec Aspose.Tasks
 
 ## Introduction
@@ -182,13 +178,6 @@ Dans ce **asp tasks java tutorial**, nous avons appris comment récupérer les e
 **Testé avec :** Aspose.Tasks for Java 24.11  
 **Auteur :** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 ```
@@ -216,11 +205,3 @@ for (Calendar cal : project.getCalendars()) {
 - [Créer des exceptions de calendrier personnalisées avec Aspose.Tasks pour Java](/tasks/java/calendar-exceptions/)
 - [Comment utiliser Aspose.Tasks pour récupérer les informations du calendrier MS Project](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Comment lire les semaines de travail Java à partir du calendrier MS Project avec Aspose.Tasks](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

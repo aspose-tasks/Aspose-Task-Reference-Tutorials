@@ -39,10 +39,6 @@ url: /zh-hant/java/project-file-operations/custom-views/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 中向專案新增檢視
 
 ## 介紹
@@ -195,10 +191,3 @@ A: 有，您可以在 [Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15)
 - [如何建立 MPP 檔案 – 使用 Aspose.Tasks 建立並儲存空白專案](/tasks/java/project-configuration/create-save-mpp/)
 - [在 Aspose.Tasks 中設定甘特圖檢視的資料目錄](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Java 載入 MPP 檔案 – 使用 Aspose.Tasks 管理專案屬性](/tasks/java/project-management/default-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

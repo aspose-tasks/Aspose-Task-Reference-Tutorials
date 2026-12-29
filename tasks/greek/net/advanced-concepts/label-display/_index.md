@@ -10,10 +10,6 @@ url: /el/net/advanced-concepts/label-display/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε την εμφάνιση ετικέτας στο Aspose.Tasks για .NET
 
 ## Εισαγωγή
@@ -175,10 +171,3 @@ A5: Ναι, το Aspose.Tasks προσφέρει απρόσκοπτες δυνα
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

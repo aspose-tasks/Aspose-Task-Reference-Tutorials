@@ -7,10 +7,6 @@ weight: 18
 url: /hi/net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ MS प्रोजेक्ट फ़ाइल हैंडलिंग में महारत हासिल करना
 
 ## परिचय
@@ -58,9 +54,3 @@ Console.WriteLine("ProjectFileFormat: " + info.ProjectFileFormat);
 उ: हां, आप Aspose.Tasks का उपयोग करके कस्टम प्रोजेक्ट फ़ील्ड के साथ काम कर सकते हैं और कस्टम फ़ील्ड जोड़ने, अपडेट करने या हटाने जैसे ऑपरेशन कर सकते हैं।
 ### प्रश्न: क्या मैं Aspose.Tasks का उपयोग करके प्रोजेक्ट रिपोर्ट तैयार कर सकता हूँ?
 उत्तर: हां, Aspose.Tasks आपको प्रोग्रामेटिक रूप से विभिन्न प्रकार की प्रोजेक्ट रिपोर्ट तैयार करने में सक्षम बनाता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ url: /th/java/project-configuration/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ MPP ด้วย Aspose.Tasks API การจัดการโครงการ
 
 ## บทนำ
@@ -105,25 +101,25 @@ API สามารถ **ส่งออกโครงการเดียว�
 
 **GanttChartView** คือคลาสที่ควบคุมลักษณะของ Gantt chart ในโครงการ Aspose.Tasks. เรียนรู้ศิลปะการกำหนดค่า Gantt chart view ใน Aspose.Tasks ด้วย Java. ในบทแนะนำนี้เราจะพาคุณผ่านการปรับแต่งการแสดงผลของโครงการ, รวมถึงสีของแถบ, ฟอนต์, และการตั้งค่า timescale, เพื่อให้ Gantt chart สื่อสารข้อมูลที่คุณต้องการอย่างชัดเจน
 
-พร้อมก้าวแรกหรือยัง? [Configure Gantt Chart View Tutorial]({{< relref "configure-gantt-chart" >}})
+พร้อมก้าวแรกหรือยัง? [Configure Gantt Chart View Tutorial](configure-gantt-chart/)
 
 ## วิธีสร้างไฟล์ MS Project ว่างใน Aspose.Tasks
 
 `Project` คือคลาสหลักที่แทนไฟล์ Microsoft Project ใน Aspose.Tasks. เริ่มต้นการเดินทางของคุณเพื่อจัดการไฟล์ Microsoft Project อย่างมีประสิทธิภาพใน Java. บทแนะนำนี้ให้ขั้นตอนง่าย ๆ เพื่อสร้างไฟล์ MS Project ว่าง (MPP) ด้วย Aspose.Tasks, เป็นพื้นฐานสำหรับโซลูชันการจัดการโครงการใด ๆ
 
-พร้อมสร้างไฟล์โครงการว่างหรือยัง? [Create Empty MS Project File Tutorial]({{< relref "create-empty-project-file" >}})
+พร้อมสร้างไฟล์โครงการว่างหรือยัง? [Create Empty MS Project File Tutorial](create-empty-project-file/)
 
 ## วิธีสร้างและบันทึกโครงการว่างในรูปแบบ MPP ด้วย Aspose.Tasks
 
 ทำให้การจัดการโครงการของคุณง่ายขึ้นด้วย Aspose.Tasks สำหรับ Java. เรียนรู้วิธี **สร้างและบันทึกไฟล์ MS Project ว่างในรูปแบบ MPP** อย่างง่ายดาย. บทแนะนำของเราจะพาคุณผ่านขั้นตอนต่าง ๆ เพื่อให้คุณได้สำรวจความสามารถของ Aspose.Tasks อย่างราบรื่น
 
-พร้อมทำให้การจัดการโครงการง่ายขึ้นหรือยัง? [Create & Save Empty Project Tutorial]({{< relref "create-save-mpp" >}})
+พร้อมทำให้การจัดการโครงการง่ายขึ้นหรือยัง? [Create & Save Empty Project Tutorial](create-save-mpp/)
 
 ## วิธีสร้างและบันทึกโครงการว่างไปยังสตรีมใน Aspose.Tasks
 
 `MemoryStream` (หรือ `ByteArrayOutputStream` ใน Java) คือสตรีมในหน่วยความจำที่เก็บข้อมูลไบต์โดยไม่ต้องเขียนลงดิสก์. ทำให้การจัดการโครงการของคุณเป็นเรื่องง่ายโดยเรียนรู้วิธีบันทึกโครงการไปยังสตรีมใน Java ด้วย Aspose.Tasks. บทแนะนำนี้ให้ขั้นตอนชัดเจน, ทำให้คุณสามารถดำเนินการได้อย่างง่ายดายและต่อมาส่งออกโครงการไปยังระบบอื่น ๆ
 
-พร้อมทำให้งานของคุณเป็นระบบอัตโนมัติหรือยัง? [Create and Save to Stream Tutorial]({{< relref "create-save-stream" >}})
+พร้อมทำให้งานของคุณเป็นระบบอัตโนมัติหรือยัง? [Create and Save to Stream Tutorial](create-save-stream/)
 
 ## ส่งออกโครงการเป็น PDF, HTML, และ XML
 
@@ -144,16 +140,16 @@ API สามารถ **ส่งออกโครงการเดียว�
 จำไว้ว่าให้ทำการ dispose สตรีมอย่างเหมาะสมเพื่อหลีกเลี่ยงการรั่วไหลของหน่วยความจำ, โดยเฉพาะในบริการที่มีการประมวลผลสูง
 
 ## บทแนะนำการกำหนดค่าโครงการ
-### [Configure Gantt Chart View in Aspose.Tasks Projects]({{< relref "configure-gantt-chart" >}})
+### [Configure Gantt Chart View in Aspose.Tasks Projects](configure-gantt-chart/)
 เรียนรู้วิธีกำหนดค่า Gantt MS Project Chart View ใน Aspose.Tasks ด้วย Java. ปรับแต่งโครงการและแสดงผลใน Gantt chart อย่างเป็นขั้นตอน
 
-### [Create Empty MS Project File in Aspose.Tasks]({{< relref "create-empty-project-file" >}})
+### [Create Empty MS Project File in Aspose.Tasks](create-empty-project-file/)
 เรียนรู้วิธีสร้างไฟล์ Microsoft Project ว่างใน Java ด้วย Aspose.Tasks. ขั้นตอนง่าย ๆ สำหรับการผสานอย่างราบรื่น
 
-### [Create & Save Empty Project in MPP Format with Aspose.Tasks]({{< relref "create-save-mpp" >}})
+### [Create & Save Empty Project in MPP Format with Aspose.Tasks](create-save-mpp/)
 เรียนรู้วิธีสร้างและบันทึกไฟล์ MS Project ว่าง (MPP) ด้วย Aspose.Tasks สำหรับ Java. ทำให้การจัดการโครงการเป็นเรื่องง่ายโดยไม่ต้องยุ่งยาก
 
-### [Create and Save Empty Project to Stream in Aspose.Tasks]({{< relref "create-save-stream" >}})
+### [Create and Save Empty Project to Stream in Aspose.Tasks](create-save-stream/)
 เรียนรู้วิธีสร้างและบันทึกไฟล์ MS Project ว่างไปยังสตรีมใน Java ด้วย Aspose.Tasks, ทำให้การจัดการโครงการเป็นเรื่องง่ายโดยไม่ต้องยุ่งยาก
 
 ## ตัวอย่างโค้ด: สร้างและบันทึกไฟล์ MPP
@@ -183,12 +179,6 @@ A: ลิขสิทธิ์มาตรฐานของ Aspose.Tasks คร
 **Tested With:** Aspose.Tasks for Java latest release  
 **Author:** Aspose  
 
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 
@@ -211,11 +201,3 @@ public class CreateMpp {
 - [How to Create Empty Project File in Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Create New Activity and Set Data Directory Using Aspose.Tasks for Java](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Set Project Start Date in MS Project using Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

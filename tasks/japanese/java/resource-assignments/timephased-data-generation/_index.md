@@ -39,10 +39,6 @@ url: /ja/java/resource-assignments/timephased-data-generation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のタイムフェーズ データでコンターを変更する方法
 
 ## はじめに
@@ -221,15 +217,8 @@ A: はい、[Aspose.Tasks フォーラム](https://forum.aspose.com/c/tasks/15) 
 **テスト環境:** Aspose.Tasks for Java (latest release)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Tasks でリソース割り当てを作成する](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks でリソースのタイムフェーズ データを読み取る](/tasks/java/resource-management/read-timephased-data/)
 - [Aspose.Tasks で割り当てを停止し、リソース割り当てを再開する方法](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

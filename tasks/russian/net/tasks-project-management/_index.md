@@ -7,10 +7,6 @@ weight: 23
 url: /ru/net/tasks-project-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Управление проектами и настройка
 
 ## Введение
@@ -136,9 +132,3 @@ url: /ru/net/tasks-project-management/
 Узнайте, как управлять коллекцией групповых критериев MS Project с помощью Aspose.Tasks для .NET. Пошаговое руководство для разработчиков.
 ### [Извлеките информацию верхнего и нижнего колонтитула с помощью Aspose.Tasks](./header-footer-information/)
 Научитесь извлекать информацию верхнего и нижнего колонтитула из файлов MS Project с помощью Aspose.Tasks для .NET. Простое, эффективное и удобное для разработчиков решение.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

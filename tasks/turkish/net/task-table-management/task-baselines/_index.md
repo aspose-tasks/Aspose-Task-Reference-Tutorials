@@ -7,10 +7,6 @@ weight: 16
 url: /tr/net/task-table-management/task-baselines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET'te Görev Temellerinde Uzmanlaşmak
 
 ## giriiş
@@ -78,9 +74,3 @@ C: Aspose.Tasks birden fazla .NET çerçevesiyle uyumludur ve geliştirme ortam�
  C: Keşfedin[dokümantasyon](https://reference.aspose.com/tasks/net/) Aspose.Tasks özellikleriyle ilgili çok çeşitli eğitimler için.
 ### S: Aspose.Tasks for .NET'i nereden satın alabilirim?
  C: Aspose.Tasks'ı rahatlıkla satın alabilirsiniz[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

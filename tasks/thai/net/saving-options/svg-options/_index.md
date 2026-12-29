@@ -7,10 +7,6 @@ weight: 20
 url: /th/net/saving-options/svg-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้าง SVG ได้อย่างง่ายดายสำหรับ Aspose.Tasks
 
 ## การแนะนำ
@@ -72,9 +68,3 @@ project.Save(DataDir + "UseSvgOptions_out.svg", options);
 
 ### ถาม: มีการสนับสนุนทางเทคนิคสำหรับผู้ใช้ Aspose.Tasks หรือไม่
 ตอบ: ได้ ผู้ใช้สามารถเข้าถึงการสนับสนุนด้านเทคนิคผ่านทางฟอรัม Aspose.Tasks หรือโดยการติดต่อทีมสนับสนุนโดยตรงเพื่อขอความช่วยเหลือหากมีข้อสงสัยหรือปัญหาใดๆ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /id/java/project-management/fiscal-year-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan XML & Mengelola Tahun Fiskal di Aspose.Tasks
 
 ## Pendahuluan
@@ -131,10 +127,3 @@ Mengelola properti tahun fiskal di Aspose.Tasks untuk Java sangat mudah. Dengan 
 **Terakhir Diperbarui:** 2026-04-01  
 **Diuji Dengan:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 23
 url: /hu/net/resource-risk-analysis/managing-risk-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az MS Project kockázati mintáinak kezelése az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -126,9 +122,3 @@ V: Természetesen az Aspose.Tasks lehetővé teszi a kockázati minták széles 
 ### 5. kérdés: Elérhető az Aspose.Tasks próbaverziója?
 
  V: Igen, elérheti az Aspose.Tasks ingyenes próbaverzióját a webhelyről[weboldal](https://releases.aspose.com/) hogy vásárlás előtt ismerkedjen meg funkcióival.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

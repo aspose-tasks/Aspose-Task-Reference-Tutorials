@@ -7,12 +7,7 @@ weight: 36
 url: /id/net/license-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manajemen Lisensi Aspose.Tasks
-
 
 ## Perkenalan
 
@@ -41,9 +36,3 @@ Siap untuk meningkatkan keterampilan Aspose.Tasks Anda? Selami tutorial kami dan
 Pelajari cara mengelola lisensi Aspose.Tasks di aplikasi .NET dengan lancar menggunakan pendekatan berbasis file atau berbasis aliran.
 ### [Mengukur Penggunaan di Aspose.Tasks](./metering-usage/)
 Pelajari cara memantau dan mengoptimalkan penggunaan Proyek MS Anda secara efektif dengan Aspose.Tasks untuk .NET. Panduan langkah demi langkah untuk manajemen proyek yang efisien.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

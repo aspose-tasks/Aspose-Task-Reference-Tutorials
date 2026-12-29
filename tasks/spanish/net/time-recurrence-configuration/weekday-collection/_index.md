@@ -7,10 +7,6 @@ weight: 11
 url: /es/net/time-recurrence-configuration/weekday-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominar los días laborables en Aspose.Tasks
 
 ## Introducción
@@ -101,9 +97,3 @@ R: Aspose.Tasks admite principalmente lenguajes .NET, pero también ofrece versi
  R: Consulte el[Aspose.Tasks para la documentación de .NET](https://reference.aspose.com/tasks/net/) para obtener información detallada.
 ### P: ¿Cómo obtengo una licencia temporal de Aspose.Tasks para .NET?
  R: Puede adquirir una licencia temporal del[página de licencia temporal](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

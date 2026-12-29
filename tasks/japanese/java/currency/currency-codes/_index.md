@@ -74,10 +74,6 @@ url: /ja/java/currency/currency-codes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project から Aspose.Tasks を使用して通貨コード（Java）を取得する
 
 ## はじめに
@@ -182,11 +178,3 @@ A: 一時ライセンスは [website](https://purchase.aspose.com/temporary-lice
 - [Project Properties Java – Aspose.Tasks でメタデータを読み取る](/tasks/java/project-properties/)
 - [Aspose.Tasks for Java を使用して Microsoft Project からプロジェクト情報を読み取る方法](/tasks/java/project-properties/read-project-info/)
 - [Aspose.Tasks で MS Project のアウトラインコードを取得する](/tasks/java/project-file-operations/retrieve-outline-codes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

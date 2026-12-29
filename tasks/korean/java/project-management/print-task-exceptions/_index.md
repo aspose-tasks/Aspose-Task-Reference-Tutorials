@@ -13,10 +13,6 @@ url: /ko/java/project-management/print-task-exceptions/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로젝트를 PDF로 내보내고 Aspose.Tasks에서 작업 쓰기 예외 처리하기
 
 ## 소개
@@ -128,10 +124,3 @@ A: API는 읽기 전용 작업에 대해 스레드 안전하지만, 저장 시�
 **마지막 업데이트:** 2026-04-24  
 **테스트 환경:** Aspose.Tasks Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

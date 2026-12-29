@@ -40,10 +40,6 @@ url: /ja/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のリソース割り当てにおけるレートスケールの読み取りと書き込み方法
 
 このチュートリアルでは、Aspose.Tasks for Java を使用してリソース割り当ての**レート**スケール設定を**読み取る方法**を学び、調整する方法を紹介します。スケジューラやレポートツールの構築、または単にプロジェクト更新を自動化したい場合でも、レートスケールの操作をマスターすれば、素材および作業リソースを細かく制御できます。
@@ -191,11 +187,3 @@ A: はい、Aspose.Tasks フォーラムは [here](https://forum.aspose.com/c/ta
 - [Aspose.Tasks でリソース割り当てを作成する](/tasks/java/resource-assignments/create-resource-assignments/)
 - [割り当ての変更方法 – Aspose で共有リソースを読み取る](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Aspose.Tasks でリソース割り当てにノートを追加する方法](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 32
 url: /ar/net/view-wbs-code-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض Aspose.Tasks وتكوين كود WBS
-
 
 ## مقدمة
 
@@ -62,9 +57,3 @@ url: /ar/net/view-wbs-code-configuration/
 تحسين إدارة المشروعات باستخدام Aspose.Tasks لـ .NET. تعلم كيفية إنشاء أقنعة WBS Code وإدارتها ونقلها بسهولة في هذا البرنامج التعليمي الشامل.
 ### [تحديد تسلسلات WBS في Aspose.Tasks](./wbs-sequences/)
 قم بتمكين إدارة مشروعك باستخدام Aspose.Tasks for .NET - حدد تسلسلات WBS بسلاسة وعزز الكفاءة دون عناء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

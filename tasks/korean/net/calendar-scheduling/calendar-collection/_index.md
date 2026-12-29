@@ -14,10 +14,6 @@ url: /ko/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 캘린더 컬렉션에서 작업 시간 설정
 
 이 튜토리얼에서는 Aspose.Tasks for .NET을 사용하여 **작업 시간 설정**하고 캘린더 컬렉션을 관리하는 방법을 배웁니다. 캘린더는 작업일, 휴일 및 예외를 정의하므로 이를 마스터하면 프로젝트 일정을 정확하게 제어할 수 있습니다. 또한 Microsoft Project에서 캘린더를 가져오고, 프로젝트에서 캘린더를 제거하고, 이름으로 캘린더를 가져오는 방법도 보여줍니다.
@@ -205,10 +201,3 @@ A: 예—프로젝트를 저장한 후 캘린더에 연결된 작업은 업데�
 **마지막 업데이트:** 2026-04-13  
 **테스트 대상:** Aspose.Tasks 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

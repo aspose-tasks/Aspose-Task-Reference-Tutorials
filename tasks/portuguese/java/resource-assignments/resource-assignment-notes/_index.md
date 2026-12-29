@@ -71,10 +71,6 @@ url: /pt/java/resource-assignments/resource-assignment-notes/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar Notas a Atribuições de Recursos no Aspose.Tasks
 
 ## Introdução
@@ -195,11 +191,3 @@ Seguindo estes passos, você agora sabe **como adicionar notas a atribuições d
 - [Adicionar recurso ao projeto com Aspose.Tasks para Java](/tasks/java/resource-management/create-resources/)
 - [Como Adicionar Recurso ao Projeto e Manipular Propriedades de Atraso de Nivelamento no Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
 - [Como Parar Atribuição e Retomar Atribuições de Recursos no Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

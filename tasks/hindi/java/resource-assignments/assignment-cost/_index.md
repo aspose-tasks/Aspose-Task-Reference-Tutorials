@@ -54,10 +54,6 @@ url: /hi/java/resource-assignments/assignment-cost/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ वैरिएंस कैसे गणना करें और असाइनमेंट लागत प्रबंधित करें
 
 ## परिचय
@@ -176,15 +172,8 @@ A: लाइब्रेरी कच्चे संख्यात्मक �
 **टेस्टेड विथ:** Aspose.Tasks for Java 24.11  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.Tasks का उपयोग करके जावा में असाइनमेंट बजट प्रबंधित करें](/tasks/java/resource-assignments/assignment-budget/)
 - [Aspose.Tasks for Java के साथ MS Project रिसोर्स लागत प्रबंधित करें](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks में रिसोर्स असाइनमेंट बनाएं](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

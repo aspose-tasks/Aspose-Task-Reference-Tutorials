@@ -7,10 +7,6 @@ weight: 18
 url: /th/net/tasks-project-management/filter-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้เกณฑ์การกรองโครงการ MS ด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -95,9 +91,3 @@ Console.WriteLine(criteria22.ToString());
 ตอบ: แน่นอน คุณสามารถปรับเกณฑ์ตัวกรองโดยทางโปรแกรมตามพารามิเตอร์ไดนามิก ซึ่งช่วยให้สามารถวิเคราะห์ข้อมูลโครงการแบบปรับเปลี่ยนได้
 ### ถาม: ฉันจะขอความช่วยเหลือได้ที่ไหนหากฉันประสบปัญหากับ Aspose.Tasks
  ตอบ: คุณสามารถเยี่ยมชมได้ที่[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15) เพื่อขอการสนับสนุนจากชุมชนหรือติดต่อโดยตรงกับฝ่ายสนับสนุน Aspose.Tasks เพื่อขอความช่วยเหลือส่วนบุคคล
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

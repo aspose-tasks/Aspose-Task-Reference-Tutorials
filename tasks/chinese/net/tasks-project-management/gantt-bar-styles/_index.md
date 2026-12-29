@@ -7,10 +7,6 @@ weight: 20
 url: /zh/net/tasks-project-management/gantt-bar-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 自定义甘特栏样式
 
 ## 介绍
@@ -74,9 +70,3 @@ Console.WriteLine("Style1.RightField: {0}", style1.RightField);
 答：是的，您可以使用 Aspose.Tasks API 创建新的自定义栏样式并根据您的项目需求自定义其属性。
 ### 问：除了甘特图之外，Aspose.Tasks 是否支持其他项目管理功能？
 答：是的，Aspose.Tasks 提供了一套全面的功能来处理项目管理数据，包括任务调度、资源管理和项目分析。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

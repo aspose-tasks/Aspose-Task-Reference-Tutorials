@@ -7,10 +7,6 @@ weight: 25
 url: /el/net/calendar-scheduling/daily-calendar-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθημερινή επανάληψη ημερολογίου στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -123,9 +119,3 @@ A4: Σίγουρα, το Aspose.Tasks προσφέρει επιλογές οπτ
 ### Ε5: Υπάρχει διαθέσιμη δοκιμαστική έκδοση για το Aspose.Tasks;
 
  A5: Ναι, μπορείτε να επωφεληθείτε από μια δωρεάν δοκιμή του Aspose.Tasks από[εδώ](https://releases.aspose.com/) για να εξερευνήσετε τα χαρακτηριστικά του πριν κάνετε μια αγορά.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

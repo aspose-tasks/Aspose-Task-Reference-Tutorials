@@ -7,10 +7,6 @@ weight: 13
 url: /pt/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando coleções de campos de tabela em Aspose.Tasks para .NET
 
 ## Introdução
@@ -117,9 +113,3 @@ Absolutamente! Conforme mostrado no tutorial, você pode adicionar, inserir, edi
  Visite a[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15)para obter suporte, fazer perguntas e colaborar com a comunidade.
 ### Existe uma avaliação gratuita disponível para Aspose.Tasks for .NET?
  Sim, você pode explorar os recursos do Aspose.Tasks for .NET com uma avaliação gratuita. Baixe[aqui](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

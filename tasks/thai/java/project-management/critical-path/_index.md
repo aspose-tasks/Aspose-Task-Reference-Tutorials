@@ -14,10 +14,6 @@ url: /th/java/project-management/critical-path/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เส้นทางสำคัญ MS Project – Aspose.Tasks Java
 
 ## บทนำ
@@ -128,10 +124,3 @@ A: แน่นอน. ตั้งค่าแฟล็ก `Tsk.IS_CRITICAL` �
 **อัปเดตล่าสุด:** 2026-04-01  
 **ทดสอบกับ:** Aspose.Tasks for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

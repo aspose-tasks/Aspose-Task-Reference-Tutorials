@@ -59,10 +59,6 @@ url: /vi/java/resource-assignments/create-resource-assignments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm tài nguyên vào dự án – Tạo phân công tài nguyên trong Aspose.Tasks
 
 ## Giới thiệu
@@ -156,14 +152,8 @@ A: Bạn có thể truy cập [Aspose.Tasks forum](https://forum.aspose.com/c/ta
 ResourceAssignment assn = project.getResourceAssignments().add(task, rsc);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách tạo tài nguyên – Quản lý tài nguyên với Aspose.Tasks cho Java](/tasks/java/resource-management/)
 - [Cách thêm ghi chú vào phân công tài nguyên trong Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Cách thêm tài nguyên vào dự án và xử lý thuộc tính độ trễ cân bằng trong Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

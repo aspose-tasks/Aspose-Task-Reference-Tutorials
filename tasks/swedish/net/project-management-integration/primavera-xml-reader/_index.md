@@ -7,10 +7,6 @@ weight: 13
 url: /sv/net/project-management-integration/primavera-xml-reader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använder MS Project Primavera XML Reader i Aspose.Tasks
 
 ## Introduktion
@@ -64,9 +60,3 @@ S: Ja, Aspose.Tasks tillhandahåller robusta funktioner för att effektivt hante
  S: Ja, tillfälliga licenser finns att köpa[här](https://purchase.aspose.com/temporary-license/).
 ### F: Var kan jag hitta omfattande dokumentation för Aspose.Tasks?
  S: Du kan hänvisa till den detaljerade dokumentationen[här](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

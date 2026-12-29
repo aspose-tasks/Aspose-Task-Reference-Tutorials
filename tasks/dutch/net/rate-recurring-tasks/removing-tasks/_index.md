@@ -7,10 +7,6 @@ weight: 15
 url: /nl/net/rate-recurring-tasks/removing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project-taken verwijderen met Aspose.Tasks
 
 ## Invoering
@@ -81,9 +77,3 @@ A: Aspose.Tasks biedt robuuste functionaliteit voor het ongedaan maken van bewer
 A: Absoluut, Aspose.Tasks biedt uitgebreide ondersteuning voor complexe projectstructuren, waardoor u met gemak taken, bronnen en andere projectelementen kunt manipuleren.
 ### Vraag: Is er een proefversie beschikbaar voor Aspose.Tasks?
  A: Ja, u kunt een gratis proefversie van Aspose.Tasks downloaden van[hier](https://releases.aspose.com/tasks/net/) om de functies ervan te verkennen voordat u een aankoop doet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

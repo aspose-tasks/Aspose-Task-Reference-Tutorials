@@ -7,10 +7,6 @@ weight: 24
 url: /pt/net/project-management-integration/project-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizando visualizações do MS Project em Aspose.Tasks
 
 ## Introdução
@@ -66,9 +62,3 @@ Você pode integrar visualizações de projeto personalizadas incorporando Aspos
  Sim, Aspose.Tasks for .NET fornece documentação e suporte abrangentes por meio de seu[fórum](https://forum.aspose.com/c/tasks/15) e[portal de documentação](https://reference.aspose.com/tasks/net/).
 ### 5. Posso experimentar o Aspose.Tasks for .NET antes de comprar?
  Sim, você pode aproveitar um[teste grátis](https://releases.aspose.com/) do Aspose.Tasks for .NET para avaliar seus recursos e capacidades antes de tomar uma decisão de compra.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

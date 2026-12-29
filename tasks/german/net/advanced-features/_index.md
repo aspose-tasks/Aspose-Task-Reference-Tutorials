@@ -10,10 +10,6 @@ url: /de/net/advanced-features/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Berechnungsmodus festlegen – Aspose.Tasks Erweiterte Funktionen
 
 ## Einführung
@@ -133,13 +129,6 @@ Entdecken Sie die Leistungsfähigkeit von Aspose.Tasks für .NET beim effiziente
 Erfahren Sie, wie Sie Berechnungsmodi effektiv in Aspose.Tasks für .NET verwalten, um die Projektplanung und Aufgabenabhängigkeiten zu optimieren.
 ### [Berechnungstyp in Aspose.Tasks](./calculation-type/)
 Erfahren Sie, wie Sie Wertberechnungen in .NET‑Projekten mit dem Berechnungstyp in der Aspose.Tasks‑Bibliothek anpassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Häufig gestellte Fragen
 

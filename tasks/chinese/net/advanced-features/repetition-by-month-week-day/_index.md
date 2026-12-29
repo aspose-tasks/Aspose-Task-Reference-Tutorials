@@ -12,10 +12,6 @@ url: /zh/net/advanced-features/repetition-by-month-week-day/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 中设置重复（月份、星期、天）
 
 ## 介绍
@@ -151,10 +147,3 @@ A5: 您可以参考 Aspose 网站上提供的详细[文档](https://reference.as
 **最后更新：** 2026-04-01  
 **测试环境：** Aspose.Tasks 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

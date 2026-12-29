@@ -64,10 +64,6 @@ url: /cs/java/resource-management/set-resource-properties/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání zdroje ms project a nastavení sazby v Aspose.Tasks
 
 ## Úvod
@@ -169,11 +165,3 @@ A: Plnou licenci můžete zakoupit na [stránce nákupu](https://purchase.aspose
 - [Jak vytvořit zdroje – Správa zdrojů s Aspose.Tasks pro Java](/tasks/java/resource-management/)
 - [Přidání zdroje do projektu s Aspose.Tasks pro Java](/tasks/java/resource-management/create-resources/)
 - [Jak přidat zdroj do projektu a spravovat vlastnosti zpoždění vyrovnání v Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ url: /hu/java/resource-management/read-timephased-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Időszakos adatok olvasása erőforrásokhoz az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -168,11 +164,3 @@ Ebben az útmutatóban megtanultuk, hogyan **get resource by id** és hogyan olv
 - [Erőforrás hozzáadása projekthez az Aspose.Tasks for Java segítségével](/tasks/java/resource-management/create-resources/)
 - [MS Project erőforrás költségek kezelése az Aspose.Tasks for Java segítségével](/tasks/java/resource-management/resource-cost/)
 - [Munkahét olvasása Java-ban a MS Project naptárból az Aspose.Tasks segítségével](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

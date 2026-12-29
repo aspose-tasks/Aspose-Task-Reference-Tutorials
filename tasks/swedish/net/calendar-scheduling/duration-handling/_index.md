@@ -7,10 +7,6 @@ weight: 30
 url: /sv/net/calendar-scheduling/duration-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Varaktighet Hantering i Aspose.Tasks
 
 ## Introduktion
@@ -162,9 +158,3 @@ S4: Ja, Aspose.Tasks stöder läsning och skrivning av Microsoft Project-filer i
 ### F5: Finns det en testversion tillgänglig för Aspose.Tasks för .NET?
 
 S5: Ja, du kan få en gratis provversion av Aspose.Tasks för .NET från[här](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /ko/net/view-wbs-code-configuration/view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Tasks를 사용하여 MS 프로젝트 뷰 열 마스터링
 
 ## 소개
@@ -86,9 +82,3 @@ A: Aspose.Tasks는 주로 Microsoft Project 파일에 중점을 둡니다. 그�
  답:`MyTextStyleCallback` 클래스는 특정 뷰에서 향상된 시각적 표현을 위해 텍스트 스타일을 사용자 정의하는 방법을 보여줍니다.
 ### Q: Aspose.Tasks에 대한 추가 리소스와 문서는 어디서 찾을 수 있나요?
  답: 다음을 참조하세요.[Aspose.Tasks 문서](https://reference.aspose.com/tasks/net/) 자세한 지침과 리소스를 확인하세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

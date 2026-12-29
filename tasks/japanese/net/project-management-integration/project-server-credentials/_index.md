@@ -7,10 +7,6 @@ weight: 22
 url: /ja/net/project-management-integration/project-server-credentials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での MS Project Server 資格情報の管理
 
 ## 導入
@@ -89,9 +85,3 @@ A: もちろん、Aspose.Tasks for .NET は、プロジェクト リソースへ
 A: はい、Aspose.Tasks for .NET は、試用目的の一時ライセンスや商用利用の完全ライセンスなど、柔軟なライセンス オプションを提供しています。
 ### Q: Aspose.Tasks for .NET に関するサポートやサポートはどこに問い合わせればよいですか?
  A: Aspose.Tasks for .NET に関する問い合わせやサポートが必要な場合は、次のサポート フォーラムにアクセスしてください。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15).## 完全なソース コード
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

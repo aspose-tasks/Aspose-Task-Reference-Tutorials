@@ -46,10 +46,6 @@ url: /zh/java/project-properties/write-project-info/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 MS Project 中使用 Aspose.Tasks for Java 设置项目开始日期
 
 ## 介绍
@@ -154,8 +150,3 @@ A: 可以，临时许可证适用于短期使用。您可以从 [here](https://p
 - [如何使用 Aspose.Tasks for Java 设置项目日历](/tasks/java/calendars/properties/)
 - [如何使用 Aspose.Tasks for Java 从 Microsoft Project 读取项目信息](/tasks/java/project-properties/read-project-info/)
 - [Load MPP File Java - 使用 Aspose.Tasks 管理项目属性](/tasks/java/project-management/default-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

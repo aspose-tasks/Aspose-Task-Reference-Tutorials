@@ -7,10 +7,6 @@ weight: 20
 url: /el/net/outline-code-page-settings/page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμορφώστε τις ρυθμίσεις σελίδας MS Project με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -83,9 +79,3 @@ project.Save(dataDir + "TestCanWritePageSettings.mpp", options);
 Α: Σίγουρα, μπορείτε να ενσωματώσετε αυτήν τη λειτουργία στη ροή εργασιών της εφαρμογής σας για να αυτοματοποιήσετε τη διαμόρφωση ρυθμίσεων σελίδας.
 ### Ε: Το Aspose.Tasks προσφέρει υποστήριξη για διαφορετικές μορφές αρχείων εκτός από το .mpp;
 Α: Ναι, το Aspose.Tasks υποστηρίζει διάφορες μορφές αρχείων όπως XML, MPT και HTML, μεταξύ άλλων.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

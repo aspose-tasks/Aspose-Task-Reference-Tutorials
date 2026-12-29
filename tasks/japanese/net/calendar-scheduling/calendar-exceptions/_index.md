@@ -12,10 +12,6 @@ url: /ja/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks でカレンダー例外を削除する
 
 ## はじめに
@@ -192,10 +188,3 @@ A: はい。例外を作成した後、その `WorkingTimes` コレクション�
 **最終更新日:** 2026-04-13  
 **テスト環境:** Aspose.Tasks for .NET（最新リリース）  
 **作成者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

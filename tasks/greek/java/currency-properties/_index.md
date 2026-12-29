@@ -51,10 +51,6 @@ url: /el/java/currency-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαβάζοντας ιδιότητες νομίσματος Java με Aspose.Tasks
 
 ## Εισαγωγή
@@ -161,9 +157,3 @@ A: Απόλυτα. Το ίδιο API λειτουργεί και για μορφ
 - [ιδιότητες έργου java – Εξαγωγή συμβόλου νομίσματος από MPP χρησιμοποιώντας Aspose.Tasks for Java](/tasks/java/currency/currency-symbols/)
 - [Πώς να ανακτήσετε το νόμισμα από MS Project με Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Ιδιότητες έργου Java – Ανάγνωση μεταδεδομένων με Aspose.Tasks](/tasks/java/project-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

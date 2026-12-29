@@ -7,10 +7,6 @@ weight: 11
 url: /zh/net/text-view-configuration/text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Tasks 中的文本样式自定义
 
 ## 介绍
@@ -71,9 +67,3 @@ project.Save(DataDir + "CustomizeTextStyle_out.pdf", options);
 是的，Aspose.Tasks 支持各种输出格式，例如 XLSX、PNG 和 HTML。相应地调整保存选项。
 ### 是否有一个社区可以让我寻求帮助或分享与 Aspose.Tasks 相关的经验？
 绝对可以，访问[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15)以获得社区支持和讨论。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

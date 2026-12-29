@@ -7,10 +7,6 @@ weight: 10
 url: /pt/net/tasks-project-management/earned-value-method-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Domine métodos de projeto MS de valor agregado com Aspose.Tasks
 
 ## Introdução
@@ -59,9 +55,3 @@ R: Sim, você pode aproveitar uma avaliação gratuita do Aspose.Tasks for .NET 
  R: Sim, licenças temporárias estão disponíveis para Aspose.Tasks for .NET. Você pode obtê-los em:[Licença Temporária](https://purchase.aspose.com/temporary-license/)
 ### P: Onde posso comprar o Aspose.Tasks para .NET?
  R: Você pode adquirir o Aspose.Tasks for .NET no site:[Comprar](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

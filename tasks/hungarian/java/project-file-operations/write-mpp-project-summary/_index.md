@@ -11,10 +11,6 @@ url: /hu/java/project-file-operations/write-mpp-project-summary/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a kulcsszavakat az MPP projekt összefoglalóban az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -137,10 +133,3 @@ A: Támogatást kaphat az Aspose.Tasks közösségi fórumon [here](https://foru
 **Legutóbb frissítve:** 2026-03-29  
 **Tesztelve:** Aspose.Tasks for Java 24.11 (legújabb a írás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

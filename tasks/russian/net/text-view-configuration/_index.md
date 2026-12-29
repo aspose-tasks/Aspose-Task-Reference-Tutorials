@@ -7,10 +7,6 @@ weight: 30
 url: /ru/net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конфигурация текста и представления Aspose.Tasks
 
 ## Введение
@@ -59,9 +55,3 @@ url: /ru/net/text-view-configuration/
 Изучите Aspose.Tasks для .NET, чтобы настроить уровни временной шкалы в представлении диаграммы Ганта для точной визуализации временной шкалы проекта.
 ### [Настройка представлений использования в Aspose.Tasks](./usage-views/)
 Узнайте, как настроить представления использования задач в Aspose.Tasks для .NET. Улучшите визуализацию проекта с помощью подробных шагов. Загрузите библиотеку прямо сейчас!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

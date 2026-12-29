@@ -35,10 +35,6 @@ url: /cs/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přečíst přiřazení sdílených zdrojů v Aspose.Tasks
 
 ## Úvod
@@ -134,15 +130,8 @@ Nyní víte, **jak číst přiřazení** ze sdílených zdrojů pomocí Aspose.T
 **Testováno s:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak upravit přiřazení – číst sdílené zdroje s Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Vytvořit přiřazení zdrojů v Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Jak přidat poznámky k přiřazením zdrojů v Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

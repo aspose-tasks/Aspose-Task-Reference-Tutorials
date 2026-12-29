@@ -62,10 +62,6 @@ url: /tr/java/resource-management/extended-resource-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.Tasks kullanarak genişletilmiş öznitelik oluşturma
 
 ## Giriş
@@ -206,8 +202,3 @@ C: `resource.getExtendedAttributes()` çağırıp koleksiyonu döngüyle gezerek
 - [Kaynak Oluşturma – Aspose.Tasks for Java ile Kaynak Yönetimi](/tasks/java/resource-management/)
 - [Özel Alan Oluşturma – Aspose - Genişletilmiş Öznitelikleri Yönetme](/tasks/java/project-management/extended-attributes/)
 - [Proje Oluşturma – Aspose.Tasks ile Yeni Görev Özniteliklerini Ayarlama](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

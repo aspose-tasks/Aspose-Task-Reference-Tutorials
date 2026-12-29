@@ -8,10 +8,6 @@ url: /zh/net/advanced-features/and-operator-all-conditions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中的所有条件使用 AND 运算符
 
 ## 介绍
@@ -140,13 +136,6 @@ A: 有，您可以通过[此处](https://forum.aspose.com/c/tasks/15)访问 Aspo
 ## 结论
 
 总之，在 Aspose.Tasks for .NET 中的所有条件中使用 **AND 运算符**，可以让您同时基于多个标准高效地过滤项目任务。通过遵循本教程提供的逐步指南，您可以将此功能无缝集成到项目管理工作流中，提升生产力和组织性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

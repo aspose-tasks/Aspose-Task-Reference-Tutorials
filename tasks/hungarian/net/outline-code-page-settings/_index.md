@@ -7,10 +7,6 @@ weight: 25
 url: /hu/net/outline-code-page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Vázlatkód és oldalbeállítások
 
 ## Bevezetés
@@ -77,9 +73,3 @@ Ismerje meg, hogyan állíthatja be az oldalmargókat a Microsoft Project fájlo
 Ismerje meg, hogyan konfigurálhatja az MS Project oldalbeállításait az Aspose.Tasks for .NET használatával. Egyszerű lépésekkel testreszabhatja a tájolást, a méretet és egyebeket.
 ### [Testreszabhatja az MS Project oldalnézeti beállításait az Aspose.Tasks alkalmazásban](./page-view-settings/)
 Ismerje meg, hogyan konfigurálhatja az Aspose.Tasks for .NET oldalnézeti beállításait a Microsoft Project-dokumentumok nyomtatási formátumának testreszabásához.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

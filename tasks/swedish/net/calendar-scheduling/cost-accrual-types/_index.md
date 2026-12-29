@@ -68,10 +68,6 @@ url: /sv/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spåra projektbudget med kostnadsackumulerings typer i Aspose.Tasks
 
 ## Introduktion
@@ -168,14 +164,8 @@ A: Nej, biblioteket stödjer för närvarande endast de fyra inbyggda typerna; a
 **Testat med:** Aspose.Tasks 24.8 för .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Aspose.Tasks Kalender och schemaläggning](/tasks/net/calendar-scheduling/)
 - [Hantera MS Project-priser med Aspose.Tasks för .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [Hantera MS Project-resurser enkelt med Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

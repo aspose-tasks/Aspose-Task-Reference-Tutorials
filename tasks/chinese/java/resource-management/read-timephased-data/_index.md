@@ -38,10 +38,6 @@ url: /zh/java/resource-management/read-timephased-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 读取 Aspose.Tasks 中资源的时间相位数据
 
 ## 简介
@@ -164,10 +160,3 @@ A: 您可以访问 [Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15) �
 - [使用 Aspose.Tasks for Java 向项目添加资源](/tasks/java/resource-management/create-resources/)
 - [使用 Aspose.Tasks for Java 管理 MS Project 资源成本](/tasks/java/resource-management/resource-cost/)
 - [使用 Aspose.Tasks 从 MS Project 日历读取工作周（Java）](/tasks/java/calendars/read-work-weeks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

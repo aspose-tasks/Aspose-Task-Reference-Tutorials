@@ -61,10 +61,6 @@ url: /zh/java/currency/currency-digits/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks 获取 ms project 货币
 
 ## 介绍
@@ -156,11 +152,3 @@ A: 您可以在 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 找到
 - [java 项目属性 – 使用 Aspose.Tasks for Java 从 MPP 提取货币符号](/tasks/java/currency/currency-symbols/)
 - [如何使用 Aspose.Tasks 从 MS Project 检索货币](/tasks/java/currency/currency-codes/)
 - [Project 属性 Java – 使用 Aspose.Tasks 读取元数据](/tasks/java/project-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

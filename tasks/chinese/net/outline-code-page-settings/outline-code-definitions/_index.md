@@ -7,10 +7,6 @@ weight: 12
 url: /zh/net/outline-code-page-settings/outline-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Outline 代码处理 Aspose.Tasks 中的定义
 
 ## 介绍
@@ -97,9 +93,3 @@ outline.Values.Add(value);
 答：当然，Aspose.Tasks for .NET 支持从 MS Project 文件读取和写入自定义字段，包括大纲代码。
 ### Q5：Aspose.Tasks for .NET 有社区论坛吗？
 答：是的，您可以加入 Aspose.Tasks for .NET 社区论坛[这里](https://forum.aspose.com/c/tasks/15)提出问题、分享知识并与其他开发人员协作。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

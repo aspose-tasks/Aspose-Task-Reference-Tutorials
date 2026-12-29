@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/outline-code-page-settings/outline-code-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bộ sưu tập các định nghĩa mã phác thảo trong Aspose.Tasks .NET
 
 ## Giới thiệu
@@ -89,9 +85,3 @@ Trả lời: Nếu định nghĩa mã phác thảo ở chế độ chỉ đọc,
 Trả lời: Aspose.Tasks cho .NET không áp đặt bất kỳ giới hạn cụ thể nào về số lượng định nghĩa mã phác thảo mà bạn có thể thêm vào dự án. Tuy nhiên, hãy xem xét những tác động về hiệu suất khi làm việc với một số lượng lớn các định nghĩa.
 ### Câu hỏi: Tôi có thể sử dụng định nghĩa mã phác thảo để nhóm các nhiệm vụ dựa trên tiêu chí tùy chỉnh không?
 Đáp: Có, định nghĩa mã phác thảo cho phép bạn phân loại các nhiệm vụ dựa trên tiêu chí tùy chỉnh, mang lại sự linh hoạt trong việc tổ chức dữ liệu dự án.## Mã nguồn hoàn chỉnh
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

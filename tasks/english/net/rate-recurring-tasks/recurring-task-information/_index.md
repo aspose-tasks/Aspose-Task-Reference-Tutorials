@@ -7,10 +7,6 @@ weight: 13
 url: /net/rate-recurring-tasks/recurring-task-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extracting Recurring Task Information in Aspose.Tasks
 
 ## Introduction
@@ -68,10 +64,3 @@ A: Yes, you can download a free trial from [here](https://releases.aspose.com/).
 A: You can find the documentation [here](https://reference.aspose.com/tasks/net/).
 ### Q: How can I get technical support for Aspose.Tasks for .NET?
 A: You can get technical support from the Aspose.Tasks forum [here](https://forum.aspose.com/c/tasks/15).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

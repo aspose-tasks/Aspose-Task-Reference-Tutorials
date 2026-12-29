@@ -7,10 +7,6 @@ weight: 13
 url: /ko/net/vba-module-reference/vba-module-collections/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 VBA 모듈 컬렉션 마스터하기
 
 ## 소개
@@ -78,9 +74,3 @@ Aspose.Tasks는 주로 C#과 같은 .NET 언어를 지원합니다. 그러나 �
  네, 임시 면허를 취득하실 수 있습니다[여기](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Tasks에 대한 자세한 문서는 어디에서 찾을 수 있나요?
  문서 살펴보기[여기](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /ru/java/task-properties/change-progress/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить прогресс в проекте MPP с использованием Java и Aspose.Tasks
 
 ## Введение
@@ -194,10 +190,3 @@ A: Используйте `project.setPassword("yourPassword");` перед вы
 - [Управление проектами Java: % завершения задачи с использованием Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Как обновить данные задачи в формат MPP с Aspose.Tasks для Java](/tasks/java/task-properties/update-task-data/)
 - [Чтение и установка приоритетов задач с Aspose.Tasks для Java](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

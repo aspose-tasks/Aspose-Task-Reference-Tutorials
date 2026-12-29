@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/file-format-options/configuring-xaml-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configureer MS Project XAML-opties met Aspose.Tasks voor .NET
 
 ## Invoering
@@ -74,9 +70,3 @@ A: Ja, Aspose.Tasks voor .NET ondersteunt integratie met verschillende projectma
 ### Vraag: Waar kan ik Aspose.Tasks voor .NET kopen?
 
  A: U kunt Aspose.Tasks voor .NET kopen bij[deze link](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

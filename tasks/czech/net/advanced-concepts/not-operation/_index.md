@@ -10,10 +10,6 @@ url: /cs/net/advanced-concepts/not-operation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # filtr úkolů pomocí NOT operace v Aspose.Tasks
 
 ## Úvod
@@ -151,10 +147,3 @@ Osvojením **filtrace úkolů pomocí NOT operace** a naučením **jak použít 
 **Poslední aktualizace:** 2026-03-14  
 **Testováno s:** Aspose.Tasks 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

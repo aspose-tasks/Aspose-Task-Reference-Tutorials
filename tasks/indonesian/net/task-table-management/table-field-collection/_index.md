@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Koleksi Bidang Tabel di Aspose.Tasks untuk .NET
 
 ## Perkenalan
@@ -117,9 +113,3 @@ Sangat! Seperti yang diperlihatkan dalam tutorial, Anda dapat menambah, menyisip
  Mengunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15)untuk mendapatkan dukungan, mengajukan pertanyaan, dan berkolaborasi dengan komunitas.
 ### Apakah ada uji coba gratis yang tersedia untuk Aspose.Tasks untuk .NET?
  Ya, Anda dapat menjelajahi fitur Aspose.Tasks untuk .NET dengan uji coba gratis. Unduh itu[Di Sini](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

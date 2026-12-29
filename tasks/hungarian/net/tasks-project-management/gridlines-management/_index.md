@@ -7,10 +7,6 @@ weight: 24
 url: /hu/net/tasks-project-management/gridlines-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A projekt rácsvonalainak testreszabása az Aspose.Tasks segítségével .NET-hez
 
 ## Bevezetés
@@ -75,9 +71,3 @@ V: Abszolút. Az Aspose.Tasks kiterjedt lehetőségeket kínál a rácsvonalak e
 V: Természetesen. Az Aspose.Tasks segítségével logikát építhet be a rácsvonal-beállítások dinamikus módosításához a projektadatok vagy a felhasználó által meghatározott kritériumok alapján.
 ### K: Hol találok további forrásokat és támogatást az Aspose.Tasks for .NET-hez?
  V: Felfedezheti a[dokumentáció](https://reference.aspose.com/tasks/net/) átfogó útmutatókért látogassa meg a[támogatói fórum](https://forum.aspose.com/c/tasks/15) segítségért, vagy fontolja meg a[ideiglenes engedély](https://purchase.aspose.com/temporary-license/) kiterjesztett értékeléshez.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

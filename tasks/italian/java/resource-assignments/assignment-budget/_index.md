@@ -42,10 +42,6 @@ url: /it/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestire il budget delle assegnazioni Java con Aspose.Tasks
 
 ## Introduzione
@@ -191,11 +187,3 @@ A: I valori di budget sono memorizzati come importi numerici; puoi applicare la 
 - [Come calcolare la varianza dei costi e gestire i costi delle assegnazioni con Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Monitoraggio dei costi di progetto con Aspose.Tasks - Straordinario e lavoro](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Gestire i costi delle risorse di MS Project con Aspose.Tasks per Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

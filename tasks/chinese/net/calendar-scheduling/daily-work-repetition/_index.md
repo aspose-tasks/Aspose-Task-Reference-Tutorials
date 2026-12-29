@@ -7,10 +7,6 @@ weight: 26
 url: /zh/net/calendar-scheduling/daily-work-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中的日常工作重复
 
 ## 介绍
@@ -104,9 +100,3 @@ A4：当然，Aspose.Tasks 支持将项目导出为各种格式，包括 PDF、H
 ### Q5：Aspose.Tasks 提供技术支持吗？
 
 A5：是的，Aspose.Tasks 通过其论坛提供全面的技术支持，您可以在其中寻求帮助、分享经验并与其他用户互动。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

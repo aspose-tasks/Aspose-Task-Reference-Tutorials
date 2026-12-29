@@ -15,10 +15,6 @@ url: /ko/java/project-management/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로젝트 관리
 
 ## 소개
@@ -117,10 +113,3 @@ A: 버그 수정 및 새로운 기능을 활용하려면 최신 안정 릴리스
 **마지막 업데이트:** 2026-04-01  
 **테스트 환경:** Aspose.Tasks for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

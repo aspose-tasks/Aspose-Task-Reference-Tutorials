@@ -15,10 +15,6 @@ url: /cs/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení pracovních hodin v kolekci kalendářů Aspose.Tasks
 
 V tomto tutoriálu se naučíte, jak **nastavit pracovní hodiny** a spravovat kolekce kalendářů pomocí Aspose.Tasks pro .NET. Kalendáře definují pracovní dny, svátky a výjimky, takže jejich ovládnutí vám umožní přesně řídit harmonogramy projektů. Také vám ukážeme, jak importovat kalendáře z Microsoft Project, odstranit kalendář z projektu a získat kalendář podle názvu.
@@ -206,10 +202,3 @@ A: Ano — úkoly propojené s kalendářem odrážejí aktualizované pracovn
 **Poslední aktualizace:** 2026-04-13  
 **Testováno s:** Aspose.Tasks 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

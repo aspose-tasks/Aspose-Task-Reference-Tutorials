@@ -9,10 +9,6 @@ url: /th/java/vba-integration/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง VBA Macros Java – การบูรณาการ VBA
 
 ## บทนำ
@@ -83,13 +79,6 @@ A: ไม่จำเป็น. VBA ทำงานภายในเวอร�
 ## บทเรียนการบูรณาการ VBA
 ### [ทำงานกับการบูรณาการ VBA ใน Aspose.Tasks](./work-with-vba/)
 เพิ่มประสิทธิภาพการจัดการโครงการด้วย Aspose.Tasks for Java - ปลดปล่อยการบูรณาการ VBA เพื่อกระบวนการทำงานที่เป็นระเบียบ สำรวจตอนนี้เพื่อการติดตามงานที่มีประสิทธิภาพ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

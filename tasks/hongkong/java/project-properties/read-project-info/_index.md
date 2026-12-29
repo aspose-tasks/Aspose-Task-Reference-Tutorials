@@ -12,10 +12,6 @@ url: /zh-hant/java/project-properties/read-project-info/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks for Java 讀取 Microsoft Project 的專案資訊
 
 ## 介紹
@@ -123,10 +119,3 @@ System.out.println("Calendar: " + project.get(Prj.CALENDAR).getName());
 **最後更新：** 2026-04-24  
 **測試版本：** Aspose.Tasks for Java 24.10  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

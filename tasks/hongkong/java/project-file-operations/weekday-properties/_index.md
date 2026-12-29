@@ -9,10 +9,6 @@ url: /zh-hant/java/project-file-operations/weekday-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 工作日屬性變更每月天數
 
 ## 介紹
@@ -124,10 +120,3 @@ A: 有，您可從他們的[網站](https://reference.aspose.com/tasks/java/)下
 **最後更新：** 2026-03-29  
 **測試環境：** Aspose.Tasks for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

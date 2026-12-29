@@ -7,10 +7,6 @@ weight: 23
 url: /vi/net/tasks-project-management/gridlines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh đường lưới trong MS Project cho Aspose.Tasks
 
 ## Giới thiệu
@@ -119,9 +115,3 @@ Trả lời: Có, Aspose.Tasks for .NET cung cấp tài liệu phong phú và h�
 ### Câu hỏi 5: Có phiên bản dùng thử cho Aspose.Tasks cho .NET không?
 
  Đ: Có, bạn có thể tải xuống phiên bản dùng thử miễn phí của[Aspose.Tasks cho .NET từ](https://forum.aspose.com/c/tasks/15). để khám phá các tính năng của nó trước khi mua hàng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

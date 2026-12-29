@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/project-management-integration/primavera-database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurálja az MS Project Primavera adatbázist az Aspose.Tasks alkalmazásban
 
 ## Bevezetés
@@ -79,9 +75,3 @@ V: Az Aspose.Tasks for .NET elsősorban a helyszíni projektmenedzsment megoldá
 V: Abszolút! Az Aspose.Tasks for .NET API-k gazdag készletét kínálja a projektadatok különböző formátumú olvasásához, írásához és kezeléséhez.
 ### K: Elérhető közösségi fórum vagy támogatási csatorna az Aspose.Tasks számára a .NET felhasználók számára?
  V: Igen, meglátogathatja a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15)közösségi támogatásért és segítségért bármilyen problémával vagy kérdéssel kapcsolatban.## Teljes forráskód
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

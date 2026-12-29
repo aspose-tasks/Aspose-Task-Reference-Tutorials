@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/saving-options/mpp-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Opsi Proyek MS dengan mudah untuk Aspose.Tasks
 
 ## Perkenalan
@@ -73,9 +69,3 @@ Untuk bantuan teknis, Anda dapat mengunjungi forum Aspose.Tasks[Di Sini](https:/
  Lisensi sementara memungkinkan Anda mengevaluasi Aspose.Tasks untuk .NET tanpa batasan apa pun. Anda dapat memperoleh lisensi sementara dari[Di Sini](https://purchase.aspose.com/temporary-license/).
 ### Di mana saya dapat membeli versi berlisensi Aspose.Tasks untuk .NET?
  Anda dapat membeli versi berlisensi Aspose.Tasks untuk .NET dari[Di Sini](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /nl/net/rate-recurring-tasks/recurring-task-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Informatie over terugkerende taken extraheren in Aspose.Tasks
 
 ## Invoering
@@ -68,9 +64,3 @@ A: Ja, Aspose.Tasks ondersteunt verschillende projectbestandsformaten zoals MPP,
  A: U kunt de documentatie vinden[hier](https://reference.aspose.com/tasks/net/).
 ### Vraag: Hoe kan ik technische ondersteuning krijgen voor Aspose.Tasks voor .NET?
  A: U kunt technische ondersteuning krijgen via het Aspose.Tasks-forum[hier](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

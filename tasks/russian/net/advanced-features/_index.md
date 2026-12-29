@@ -22,9 +22,7 @@ Let's produce final content.
 
 Be careful to keep markdown formatting exactly.
 
-Now produce final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final answer.
 
 # Установить режим расчёта – Расширенные возможности Aspose.Tasks
 
@@ -135,13 +133,6 @@ Aspose.Tasks предоставляет разработчикам деталь�
 Узнайте, как эффективно управлять режимами расчёта в Aspose.Tasks для .NET, чтобы упростить планирование проекта и зависимости задач.
 ### [Тип расчёта в Aspose.Tasks](./calculation-type/)
 Узнайте, как настраивать расчёт значений в .NET проектах с помощью типа расчёта в библиотеке Aspose.Tasks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Часто задаваемые вопросы
 

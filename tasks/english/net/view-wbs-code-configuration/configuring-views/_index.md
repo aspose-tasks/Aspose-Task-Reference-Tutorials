@@ -7,10 +7,6 @@ weight: 10
 url: /net/view-wbs-code-configuration/configuring-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Microsoft Project Views with Aspose.Tasks
 
 ## Introduction
@@ -84,10 +80,3 @@ Visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) for communit
 Absolutely, delve into the Aspose.Tasks documentation [here](https://reference.aspose.com/tasks/net/) for advanced customization options.
 ### Where can I purchase Aspose.Tasks for .NET?
 You can buy the library [here](https://purchase.aspose.com/buy) for a seamless project management experience.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

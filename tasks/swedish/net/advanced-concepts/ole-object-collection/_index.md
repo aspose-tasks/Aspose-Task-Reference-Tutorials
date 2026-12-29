@@ -13,9 +13,7 @@ weight: 23
 
 Be careful to preserve markdown formatting exactly, including code block placeholders.
 
-Let's craft final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final output.
 
 # Extrahera inbäddade filer från OLE-objekt i Aspose.Tasks
 
@@ -133,10 +131,3 @@ A: Du kan söka support och ställa frågor på Aspose.Tasks‑forumet [here](ht
 **Last Updated:** 2026-03-14  
 **Testad med:** Aspose.Tasks 24.11 for .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

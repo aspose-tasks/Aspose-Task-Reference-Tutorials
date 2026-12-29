@@ -49,10 +49,6 @@ url: /cs/java/task-baselines/baseline-task-scheduling/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst baseline a plánovat úkoly pomocí Aspose.Tasks
 
 V tomto průvodci se dozvíte **jak číst baseline** informace a programově plánovat úkoly pomocí Aspose.Tasks pro Java. Na konci tutoriálu budete schopni zachytit původní plán projektu, porovnat jej se skutečným průběhem a vytvořit zprávy o odchylkách – vše bez nutnosti instalace Microsoft Project.
@@ -167,11 +163,3 @@ System.out.println("Baseline Finish: " + baseline.getFinish());
 - [Vytvořit seznam úkolů Java – MS Project Baseline pomocí Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
 - [Jak nastavit dobu trvání baseline v Aspose.Tasks pro Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Vytvořit MPP projekt Java – změnit průběh úkolu pomocí Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

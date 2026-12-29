@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/view-wbs-code-configuration/wbs-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta WBS Kodu Tanımlarını Tanımlama
 
 ## giriiş
@@ -85,9 +81,3 @@ Aspose.Tasks ölçeklenebilirlik sunar ve projenizin karmaşıklığına bağlı
  Aspose.Tasks forumu (bağlantı[Destek](https://forum.aspose.com/c/tasks/15)) yardım istemek ve sorunları gidermek için değerli bir kaynaktır.
 ### Aspose.Tasks'ı satın almadan önce deneme sürümü mevcut mu?
  Evet, Aspose.Tasks'ın özelliklerini ve yeteneklerini şuraya erişerek keşfedebilirsiniz:[ücretsiz deneme](https://releases.aspose.com/) versiyon.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

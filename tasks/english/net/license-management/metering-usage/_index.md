@@ -7,10 +7,6 @@ weight: 17
 url: /net/license-management/metering-usage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metering MS Project Usage with Aspose.Tasks for .NET
 
 ## Introduction
@@ -83,10 +79,3 @@ A: Yes, an internet connection is required to communicate with Aspose's servers 
 A: Yes, you can track usage in real-time by periodically checking credits spent and bytes consumed.
 ### Q: Is metering MS Project usage available in the trial version?
 A: Yes, metering MS Project usage is available in both trial and licensed versions of Aspose.Tasks for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

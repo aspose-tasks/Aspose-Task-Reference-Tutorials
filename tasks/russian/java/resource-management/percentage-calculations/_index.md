@@ -36,10 +36,6 @@ url: /ru/java/resource-management/percentage-calculations/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # расчет процента ресурса java с Aspose.Tasks
 
 ## Введение
@@ -156,12 +152,3 @@ Aspose.Tasks поддерживает **более 30 форматов файл�
 - [Добавить ресурс в проект с Aspose.Tasks для Java](/tasks/java/resource-management/create-resources/)
 - [Управление затратами ресурсов MS Project с Aspose.Tasks для Java](/tasks/java/resource-management/resource-cost/)
 - [Вычисление процента завершения задач в Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /de/net/text-view-configuration/timeline-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beherrschen der Projektzeitleistenansichten in Aspose.Tasks
 
 ## Einführung
@@ -82,9 +78,3 @@ Absolut! Aspose.Tasks bietet die Flexibilität, das Erscheinungsbild jeder Aufga
  Ja, Sie können eine kostenlose Testversion ausprobieren[Hier](https://releases.aspose.com/).
 ### Wie erhalte ich eine temporäre Lizenz für Aspose.Tasks?
  Besorgen Sie sich eine temporäre Lizenz[Hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

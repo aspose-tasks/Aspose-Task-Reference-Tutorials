@@ -7,10 +7,6 @@ weight: 25
 url: /hi/net/advanced-features/repetition-by-month-day/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में माह दिवस के अनुसार पुनरावृत्ति
 
 ## परिचय
@@ -111,9 +107,3 @@ A3: बिल्कुल, Aspose.Tasks प्रोजेक्ट प्रब
 ### Q5: यदि मुझे कोई समस्या आती है या मेरे कोई प्रश्न हैं तो मैं कहां सहायता मांग सकता हूं?
 
  A5: आप यहां जा सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15) समुदाय या Aspose टीम से समर्थन प्राप्त करने के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

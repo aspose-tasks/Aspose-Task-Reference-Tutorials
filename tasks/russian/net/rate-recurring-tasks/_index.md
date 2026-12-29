@@ -7,12 +7,7 @@ weight: 28
 url: /ru/net/rate-recurring-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Управление скоростью и повторяющиеся задачи
-
 
 ## Введение
 
@@ -73,9 +68,3 @@ url: /ru/net/rate-recurring-tasks/
 Узнайте, как эффективно обрабатывать разделенные части MS Project с помощью Aspose.Tasks для .NET. Улучшите рабочий процесс управления проектами.
 ### [Соберите MS Project of Split Parts в Aspose.Tasks](./split-part-collection/)
 Узнайте, как собирать разделенные части в MS Project с помощью Aspose.Tasks для .NET. Это подробное руководство шаг за шагом проведет вас через весь процесс.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

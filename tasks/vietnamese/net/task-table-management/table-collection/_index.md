@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/task-table-management/table-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn thu thập bảng thành thạo trong Aspose.Tasks
 
 ## Giới thiệu
@@ -101,9 +97,3 @@ Chúc mừng! Bạn đã điều hướng thành công bối cảnh phức tạp
 Trả lời: Có, bạn có thể sử dụng project.Undo() để hoàn nguyên các thay đổi được thực hiện trong phiên.
 ### Câu hỏi: Có bất kỳ cân nhắc nào về hiệu suất khi làm việc với các dự án lớn không?
 Đáp: Để có hiệu suất tối ưu, hãy cân nhắc các hoạt động theo khối và tránh những lần lặp lại không cần thiết.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

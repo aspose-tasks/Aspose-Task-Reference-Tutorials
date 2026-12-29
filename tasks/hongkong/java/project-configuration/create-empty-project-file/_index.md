@@ -43,10 +43,6 @@ url: /zh-hant/java/project-configuration/create-empty-project-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中建立空的 MS Project 檔案
 
 ## 簡介
@@ -153,11 +149,3 @@ System.out.println("Project file generated Successfully");
 - [如何建立 MPP 檔案 – 使用 Aspose.Tasks 建立並儲存空的 MPP 格式專案](/tasks/java/project-configuration/create-save-mpp/)
 - [如何使用 Aspose.Tasks：建立並儲存空的專案至串流](/tasks/java/project-configuration/create-save-stream/)
 - [使用 Aspose.Tasks for Java 設定 MS Project 的專案開始日期](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

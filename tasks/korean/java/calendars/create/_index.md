@@ -78,10 +78,6 @@ url: /ko/java/calendars/create/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project에 Aspose.Tasks for Java로 캘린더 추가하는 방법
 
 ## 소개
@@ -191,17 +187,8 @@ A: Aspose.Tasks 커뮤니티 포럼이 훌륭한 자료입니다: [Aspose.Tasks 
 **테스트 환경:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **작성자:** Aspose  
 
-
-
 ## 관련 튜토리얼
 
 - [MS Project 캘린더에서 요일 정의하기 – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Aspose.Tasks를 사용한 Java 프로젝트 캘린더 설정](/tasks/java/calendars/properties/)
 - [Aspose.Tasks for Java로 사용자 정의 캘린더 예외 만들기](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

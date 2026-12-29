@@ -83,10 +83,6 @@ url: /hu/java/project-data-reading/read-group-definition/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csoportdefiníció adatok olvasása az Aspose.Tasks for Java-ban
 
 ## Bevezetés
@@ -223,11 +219,3 @@ Ebben az útmutatóban végigmentünk a **csoportdefiníció adatok olvasásána
 - [Hogyan olvassuk a projektinformációkat a Microsoft Projectből az Aspose.Tasks for Java-val](/tasks/java/project-properties/read-project-info/)
 - [Hogyan szerezzünk meg táblamezőket és olvassuk a táblaadatokat az Aspose.Tasks-ben](/tasks/java/project-data-reading/read-table-data/)
 - [gantt diagram olvasása java – Specifikus Gantt adatok kinyerése](/tasks/java/project-data-reading/read-specific-gantt-chart-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

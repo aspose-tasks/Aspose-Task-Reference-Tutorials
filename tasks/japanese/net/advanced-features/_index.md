@@ -8,10 +8,6 @@ url: /ja/net/advanced-features/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 計算モードの設定 – Aspose.Tasks 高度な機能
 
 ## はじめに
@@ -131,13 +127,6 @@ Aspose.Tasks for .NET で全条件に AND 演算子を使用し、プロジェ�
 .NET 用 Aspose.Tasks で計算モードを効果的に管理し、プロジェクトのスケジューリングとタスク依存関係を最適化する方法を学びます。
 ### [Aspose.Tasks の計算タイプ](./calculation-type/)
 .NET プロジェクトで Aspose.Tasks ライブラリの Calculation Type を使用して値の計算方法をカスタマイズする方法を学びます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## よくある質問
 

@@ -7,10 +7,6 @@ weight: 19
 url: /th/net/resource-risk-analysis/risk-analysis-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดค่าการวิเคราะห์ความเสี่ยงของโครงการ MS ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -118,9 +114,3 @@ analysisResult.SaveReport(DataDir + "AnalysisReport_out.pdf");
 ตอบ: ใช่ Aspose.Tasks มีเอกสารประกอบ บทช่วยสอน และฟอรัมการสนับสนุนเฉพาะเพื่อช่วยเหลือผู้ใช้ในการใช้คุณสมบัติต่างๆ ได้อย่างมีประสิทธิภาพและแก้ไขปัญหาใดๆ ที่พบ
 ### ถาม: Aspose.Tasks มีเวอร์ชันทดลองใช้งานหรือไม่
 ตอบ: ได้ ผู้ใช้สามารถใช้ประโยชน์จาก Aspose.Tasks เวอร์ชันทดลองใช้ฟรีเพื่อสำรวจขีดความสามารถและพิจารณาความเหมาะสมกับข้อกำหนดของโปรเจ็กต์ก่อนตัดสินใจซื้อ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

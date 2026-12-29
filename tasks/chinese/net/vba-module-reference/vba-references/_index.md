@@ -7,10 +7,6 @@ weight: 15
 url: /zh/net/vba-module-reference/vba-references/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 VBA 参考处理 - 分步指南
 
 ## 介绍
@@ -85,9 +81,3 @@ foreach (var reference in project.VbaProject.References)
 答：文档已提供[这里](https://reference.aspose.com/tasks/net/).
 ### 问：我可以购买 Aspose.Tasks 吗？
 答： 是的，您可以购买[这里](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

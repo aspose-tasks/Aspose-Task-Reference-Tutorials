@@ -39,10 +39,6 @@ url: /ko/java/project-file-operations/custom-views/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로젝트에 보기 추가하기 - Aspose.Tasks 사용
 
 ## 소개
@@ -195,11 +191,3 @@ A: 예, 다른 개발자와 Aspose 직원에게서 도움을 받을 수 있는 [
 - [MPP 파일 만들기 – Aspose.Tasks를 사용해 빈 프로젝트를 MPP 형식으로 생성 및 저장](/tasks/java/project-configuration/create-save-mpp/)
 - [Aspose.Tasks에서 Gantt 차트 보기를 위한 데이터 디렉터리 설정](/tasks/java/project-configuration/configure-gantt-chart/)
 - [MPP 파일 로드 Java - Aspose.Tasks로 프로젝트 속성 관리](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

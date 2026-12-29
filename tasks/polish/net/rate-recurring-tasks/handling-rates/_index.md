@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/rate-recurring-tasks/handling-rates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa stawek za projekty MS za pomocą Aspose.Tasks dla .NET
 
 ## Wstęp
@@ -83,9 +79,3 @@ Odp.: Absolutnie! Aspose.Tasks pozwala modyfikować istniejące stawki, dodawać
 Odp.: Tak, możesz wdrożyć niestandardowe obliczenia stawek za pomocą Aspose.Tasks, aby spełnić określone wymagania projektu.
 ### P: Czy dostępne jest forum społecznościowe lub wsparcie dla użytkowników Aspose.Tasks?
  Odpowiedź: Tak, możesz odwiedzić[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15)do szukania pomocy i interakcji z innymi użytkownikami.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

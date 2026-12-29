@@ -7,10 +7,6 @@ weight: 20
 url: /vi/net/project-management-integration/project-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất thông tin dự án MS trong Aspose.Tasks
 
 ## Giới thiệu
@@ -79,9 +75,3 @@ Trả lời: Có, Aspose.Tasks cho .NET tương thích với cả nền tảng W
  Đáp: Có, bạn có thể nhận hỗ trợ kỹ thuật cho Aspose.Tasks for .NET thông qua[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15), nơi bạn có thể đặt câu hỏi và tìm kiếm sự trợ giúp từ các chuyên gia.
 ### Câu hỏi 5: Tôi có thể dùng thử Aspose.Tasks cho .NET trước khi mua không?
  Đ: Chắc chắn rồi! Bạn có thể tận dụng bản dùng thử miễn phí Aspose.Tasks cho .NET từ[trang phát hành](https://releases.aspose.com/), cho phép bạn khám phá các tính năng của nó trước khi đưa ra quyết định mua hàng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

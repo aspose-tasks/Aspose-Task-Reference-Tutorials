@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/project-management-integration/print-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az MS Project nyomtatási beállításainak konfigurálása az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -67,9 +63,3 @@ V: Igen, az Aspose.Tasks for .NET célja, hogy támogassa a többszálú feldolg
  V: Igen, a felhasználók átfogó technikai támogatást érhetnek el a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15), ahol szakértőktől kérhetnek segítséget és útmutatást.
 ### K: Értékelhetem-e az Aspose.Tasks for .NET-et vásárlás előtt?
  V: Abszolút! Használhatja az Aspose.Tasks .NET ingyenes próbaverzióját[itt](https://releases.aspose.com/) hogy feltárja jellemzőit és funkcióit, mielőtt kötelezettséget vállalna.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

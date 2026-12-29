@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/vba-module-reference/vba-projects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Proyek VBA Menjadi Mudah dengan Aspose.Tasks
 
 ## Perkenalan
@@ -85,9 +81,3 @@ J: Ya, Aspose.Tasks terintegrasi secara mulus dengan proyek .NET apa pun, member
  A: Anda bisa mendapatkan lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
 ### T: Di mana saya dapat membeli Aspose.Tasks?
  A: Beli Aspose.Tugas[Di Sini](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

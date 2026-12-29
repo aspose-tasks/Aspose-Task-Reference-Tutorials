@@ -71,10 +71,6 @@ url: /zh-hant/java/formulas/work-with-formulas/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立測試專案並計算日期之間的天數
 
 在本教學中，您將 **建立測試專案** 並 **計算日期之間的天數**，方法是加入自訂欄位、定義延伸屬性，並透過 Aspose.Tasks for Java 套件套用 Microsoft Project 公式。無論是產生排程、計算截止日期，或是自動化報表，Aspose.Tasks 都能在不需安裝桌面版的情況下以程式方式操作 Project 資料，支援 50 多種輸入與輸出格式，且能在記憶體效能模式下處理上百頁的檔案。
@@ -190,10 +186,3 @@ A: 可取得臨時授權以進行短期測試；請至 [臨時授權申請頁面
 - [如何建立 MPP 檔案 – 使用 Aspose.Tasks 建立並儲存空白專案](/tasks/java/project-configuration/create-save-mpp/)
 - [使用 Aspose.Tasks for Java 設定 MS Project 專案開始日期](/tasks/java/project-properties/write-project-info/)
 - [在 Java 中使用 Aspose.Tasks 建立延伸屬性](/tasks/java/resource-management/extended-resource-attributes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

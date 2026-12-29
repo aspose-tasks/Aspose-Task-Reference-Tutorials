@@ -60,10 +60,6 @@ schemas:
       retrieve the stored value with `getNumericValue()` or `getTextValue()`.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create extended attribute in Java with Aspose.Tasks
 
 ## Introduction
@@ -206,9 +202,3 @@ A: Call `resource.getExtendedAttributes()` and iterate over the collection; retr
 - [How to Create Resources – Resource Management with Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [Create custom field Aspose - Handle extended attributes](/tasks/java/project-management/extended-attributes/)
 - [How to Create Project – Set New Task Attributes with Aspose.Tasks](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

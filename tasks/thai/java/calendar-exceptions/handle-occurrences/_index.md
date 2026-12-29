@@ -70,10 +70,6 @@ url: /th/java/calendar-exceptions/handle-occurrences/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างข้อยกเว้นปฏิทินใน Java
 
 ## บทนำ
@@ -179,11 +175,3 @@ By following this **java calendar tutorial** you now know how to **create calend
 - [สร้างข้อยกเว้นปฏิทิน Aspose สำหรับ Java](/tasks/java/calendar-exceptions/add-remove/)
 - [ดึงข้อยกเว้นปฏิทินด้วย Aspose.Tasks – asp tasks java tutorial](/tasks/java/calendar-exceptions/retrieve/)
 - [สร้างข้อยกเว้นปฏิทินแบบกำหนดเองด้วย Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

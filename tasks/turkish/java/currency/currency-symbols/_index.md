@@ -67,10 +67,6 @@ url: /tr/java/currency/currency-symbols/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java kullanarak mpp para birimi simgesini çıkarma
 
 ## Giriş
@@ -167,10 +163,3 @@ System.out.println(project.get(Prj.CURRENCY_SYMBOL));
 - [Project Properties Java – Aspose.Tasks ile Metaveri Okuma](/tasks/java/project-properties/)
 - [Aspose.Tasks ile MS Project'ten Para Birimini Alma](/tasks/java/currency/currency-codes/)
 - [Aspose.Tasks for Java kullanarak MS Project'te Proje Başlangıç Tarihini Ayarlama](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

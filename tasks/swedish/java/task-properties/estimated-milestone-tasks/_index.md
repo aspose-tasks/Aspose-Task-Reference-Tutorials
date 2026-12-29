@@ -69,10 +69,6 @@ url: /sv/java/task-properties/estimated-milestone-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifiera kritiska uppgifter i Java med Aspose.Tasks
 
 ## Introduktion
@@ -182,10 +178,3 @@ Att behärska hanteringen av uppskattade och milstolpsuppgifter i Aspose.Tasks f
 - [Kritisk väg MS Project – Aspose.Tasks Java-handledning](/tasks/java/project-management/critical-path/)
 - [Projektledning Java: Uppgift % klar med Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Hur man hanterar projektavvikelser med Aspose.Tasks för Java](/tasks/java/resource-assignments/deal-with-variances/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

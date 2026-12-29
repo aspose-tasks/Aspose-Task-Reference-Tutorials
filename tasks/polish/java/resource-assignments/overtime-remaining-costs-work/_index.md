@@ -66,10 +66,6 @@ url: /pl/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak monitorować nadgodziny i koszty pracy przy użyciu Aspose.Tasks
 
 W tym samouczku dowiesz się **jak monitorować nadgodziny** i koszty pracy przy użyciu Aspose.Tasks dla Javy. Przejdziemy przez ładowanie pliku MPP, iterację po przydziałach zasobów oraz wyodrębnianie danych o nadgodzinach, pozostałej pracy i kosztach, abyś mógł utrzymać projekty w harmonogramie i w ramach budżetu.
@@ -198,15 +194,8 @@ Monitorowanie nadgodzin, pozostałych kosztów i pracy jest podstawą efektywneg
 **Testowano z:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Zarządzaj kosztami zasobów MS Project przy użyciu Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [Jak obliczyć odchylenie kosztów i zarządzać kosztami przydziałów przy użyciu Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Dodaj zasób do projektu przy użyciu Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

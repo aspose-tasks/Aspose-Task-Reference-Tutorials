@@ -7,10 +7,6 @@ weight: 15
 url: /zh/net/tasks-project-management/field-helper/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中的 Field Helper MS 项目集成
 
 ## 介绍
@@ -80,9 +76,3 @@ Console.WriteLine("Title for Tsk.PercentWorkComplete: " + FieldHelper.GetDefault
 ### Q5：在哪里可以购买 Aspose.Tasks for .NET 的许可证？
 
 答：您可以从 Aspose 网站购买 Aspose.Tasks for .NET 的许可证[这里](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

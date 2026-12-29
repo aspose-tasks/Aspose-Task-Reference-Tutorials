@@ -46,10 +46,6 @@ url: /nl/java/task-links/define-link-type/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe koppeltypen in te stellen in Aspose.Tasks voor Java
 
 ## Introductie
@@ -156,11 +152,3 @@ A: Ja. Gebruik `new Project("file.mpp")` om MPP‑bestanden te laden en met hun 
 - [Maak cross‑project taakkoppeling in Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
 - [Stel project startdatum in en beheer boven‑ en onderliggende taken in Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Laad MPP‑bestand Java – Beheer projecteigenschappen met Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

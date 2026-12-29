@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/text-view-configuration/timeline-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение представлений временных шкал проекта в Aspose.Tasks
 
 ## Введение
@@ -82,9 +78,3 @@ project.Save("Your Document Directory/SetTimeScaleCount_out.pdf", SaveFileFormat
  Да, вы можете изучить бесплатную пробную версию[здесь](https://releases.aspose.com/).
 ### Как получить временную лицензию на Aspose.Tasks?
  Получить временную лицензию[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

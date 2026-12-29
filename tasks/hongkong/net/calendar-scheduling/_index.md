@@ -14,10 +14,6 @@ url: /zh-hant/net/calendar-scheduling/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 自訂欄位類型 – 行事曆與排程
 
 ## 簡介
@@ -228,10 +224,3 @@ Aspose.Tasks 提供功能豐富的 API，用於建立、編輯與查詢專案行
 **最後更新：** 2026-04-06  
 **測試環境：** Aspose.Tasks 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

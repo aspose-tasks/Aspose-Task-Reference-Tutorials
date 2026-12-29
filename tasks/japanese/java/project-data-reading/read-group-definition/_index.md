@@ -78,10 +78,6 @@ url: /ja/java/project-data-reading/read-group-definition/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java でグループ定義データを読み取る
 
 ## はじめに
@@ -216,10 +212,3 @@ A: API リファレンスは [Aspose.Tasks for Java ドキュメント](https://
 - [Aspose.Tasks for Java を使用して Microsoft Project からプロジェクト情報を読み取る方法](/tasks/java/project-properties/read-project-info/)
 - [Aspose.Tasks でテーブル フィールドを取得しテーブル データを読み取る方法](/tasks/java/project-data-reading/read-table-data/)
 - [Java でガントチャートを読み取る – 特定のガント データを抽出する](/tasks/java/project-data-reading/read-specific-gantt-chart-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/view-wbs-code-configuration/wbs-code-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks .NET 中的逐步 WBS 程式碼配置
 
 ## 介紹
@@ -97,9 +93,3 @@ project.Save(DataDir + @"AddWBSCodes_out.xml", SaveFileFormat.Xml);
 是的，有完整的文檔可供使用[這裡](https://reference.aspose.com/tasks/net/).
 ### 在哪裡可以購買 Aspose.Tasks？
 購買 Aspose.Tasks[這裡](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

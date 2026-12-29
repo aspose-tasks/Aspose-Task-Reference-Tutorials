@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Praca z kalendarzem w Aspose.Tasks
 
 ## Wstęp
@@ -503,9 +499,3 @@ O4: Tak, możesz tworzyć niestandardowe kalendarze, takie jak kalendarze nocnej
 ### P5: Czy mogę uzyskać informacje o wyjątkach kalendarza z plików projektu?
 
 O5: Tak, możesz łatwo uzyskać informacje o wyjątkach kalendarza z plików projektu za pomocą Aspose.Tasks dla .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

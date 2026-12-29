@@ -10,9 +10,7 @@ weight: 10
 
  any code block placeholders.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Cách Đọc VBA với Aspose.Tasks cho Java
 
@@ -155,10 +153,3 @@ Có, bạn có thể nhận giấy phép tạm thời [here](https://purchase.as
 **Cập nhật lần cuối:** 2026-03-14  
 **Được kiểm tra với:** Aspose.Tasks for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

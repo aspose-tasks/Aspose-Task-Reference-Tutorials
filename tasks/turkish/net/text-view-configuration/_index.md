@@ -7,10 +7,6 @@ weight: 30
 url: /tr/net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Metni ve Görünüm Yapılandırması
 
 ## giriiş
@@ -59,9 +55,3 @@ Aspose.Tasks for .NET'te zaman aşamalı veri toplamayı keşfedin. Adım adım 
 Hassas proje zaman çizelgesi görselleştirmesi için Gantt Grafiği görünümünüzdeki zaman ölçeği katmanlarını yapılandırmak üzere Aspose.Tasks for .NET'i keşfedin.
 ### [Aspose.Tasks'ta Kullanım Görünümlerini Yapılandırma](./usage-views/)
 Aspose.Tasks for .NET'te görev kullanım görünümlerini yapılandırmayı öğrenin. Ayrıntılı adımlarla proje görselleştirmesini geliştirin. Kütüphaneyi şimdi indirin!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

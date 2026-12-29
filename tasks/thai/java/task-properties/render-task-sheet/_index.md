@@ -9,10 +9,6 @@ url: /th/java/task-properties/render-task-sheet/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกโครงการเป็น PDF – แสดงแผ่นงานงานใน Aspose.Tasks
 
 ## บทนำ
@@ -112,10 +108,3 @@ A: ซื้อ Aspose.Tasks for Java [here](https://purchase.aspose.com/buy)
 **อัปเดตล่าสุด:** 2026-02-26  
 **ทดสอบด้วย:** Aspose.Tasks for Java 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

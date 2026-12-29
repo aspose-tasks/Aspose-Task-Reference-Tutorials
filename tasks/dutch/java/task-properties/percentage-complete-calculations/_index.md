@@ -10,10 +10,6 @@ url: /nl/java/task-properties/percentage-complete-calculations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Project Management Java: Bereken Taakpercentage Voltooid met Aspose.Tasks
 
 ## Introductie
@@ -131,10 +127,3 @@ A: Ja, je kunt bestanden die vanuit Project Online zijn geëxporteerd laden, zol
 **Laatst bijgewerkt:** 2026-02-23  
 **Getest met:** Aspose.Tasks for Java 24.11 (latest)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

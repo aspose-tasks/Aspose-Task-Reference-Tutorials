@@ -21,9 +21,7 @@ Now produce final content with same markdown.
 
 Make sure to keep shortcodes at top and bottom unchanged.
 
-Let's craft.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft.
 
 # إنشاء مهمة Aspose Java – إتقان خصائص المهمة
 
@@ -158,10 +156,3 @@ for (Task tsk : collector.getTasks()) {
 **آخر تحديث:** 2026-02-26  
 **تم الاختبار مع:** Aspose.Tasks for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

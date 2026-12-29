@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/license-management/managing-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks .NET에서 MS 프로젝트 라이센스 관리
 
 ## 소개
@@ -104,9 +100,3 @@ A: 유효한 라이선스가 없으면 Aspose.Tasks는 문서 크기 제한 및 
 ### Q: 여러 애플리케이션에 동일한 라이센스 파일을 사용할 수 있습니까?
 
 A: 예, 동일한 라이선스 사용자가 개발한 여러 애플리케이션에서 동일한 라이선스 파일을 사용할 수 있습니다. 그러나 라이선스가 Aspose가 지정한 사용 약관을 준수하는지 확인하세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

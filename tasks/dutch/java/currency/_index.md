@@ -50,10 +50,6 @@ url: /nl/java/currency/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe valuta symbool wijzigen in Java met Aspose.Tasks
 
 ## Inleiding  
@@ -168,11 +164,3 @@ A: Voor zeer grote .mpp‑bestanden kun je overwegen updates te batchen en `Proj
 - [Manage Currency Codes Java with Aspose.Tasks](/tasks/java/currency/)
 - [How to Retrieve Currency from MS Project with Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [How to Get Currency from MS Project using Aspose.Tasks](/tasks/java/currency/currency-digits/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

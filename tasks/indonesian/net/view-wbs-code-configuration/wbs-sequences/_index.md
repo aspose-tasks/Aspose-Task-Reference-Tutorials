@@ -7,10 +7,6 @@ weight: 16
 url: /id/net/view-wbs-code-configuration/wbs-sequences/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Urutan WBS dengan Aspose.Tasks untuk .NET
 
 ## Perkenalan
@@ -80,9 +76,3 @@ Sangat! Aspose.Tasks memberikan fleksibilitas dalam menentukan kode WBS sesuai d
  Mengunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) untuk berhubungan dengan masyarakat dan mencari bantuan.
 ### Apakah lisensi sementara tersedia?
  Ya, Anda bisa mendapatkan a[izin sementara](https://purchase.aspose.com/temporary-license/) untuk tujuan pengujian.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

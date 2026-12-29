@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/saving-options/html-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu MS Project dưới dạng HTML với Aspose.Tasks
 
 ## Giới thiệu
@@ -63,9 +59,3 @@ Trả lời: Có, Aspose.Tasks hỗ trợ nhiều phiên bản tệp Microsoft P
 Trả lời: Hoàn toàn có thể, bạn có thể trích xuất và đưa vào các trang hoặc phần cụ thể của dự án dựa trên yêu cầu của bạn.
 ### Câu hỏi: Có phiên bản dùng thử cho Aspose.Tasks không?
 Trả lời: Có, bạn có thể truy cập bản dùng thử miễn phí của Aspose.Tasks để khám phá các tính năng của nó trước khi mua hàng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 25
 url: /sv/net/advanced-features/repetition-by-month-day/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upprepning efter månad Dag i Aspose.Tasks
 
 ## Introduktion
@@ -111,9 +107,3 @@ S3: Absolut, Aspose.Tasks erbjuder ett brett utbud av funktioner för projektled
 ### F5: Var kan jag söka hjälp om jag stöter på problem eller har frågor?
 
  A5: Du kan besöka[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) att söka stöd från samhället eller Aspose-teamet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

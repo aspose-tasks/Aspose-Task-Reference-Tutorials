@@ -7,10 +7,6 @@ weight: 16
 url: /es/net/view-wbs-code-configuration/wbs-sequences/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominar las secuencias WBS con Aspose.Tasks para .NET
 
 ## Introducción
@@ -80,9 +76,3 @@ Sí, Aspose.Tasks es compatible con .NET Core, lo que le permite crear aplicacio
  Visita el[Foro Aspose.Tasks](https://forum.aspose.com/c/tasks/15) para conectarse con la comunidad y buscar ayuda.
 ### ¿Hay licencias temporales disponibles?
  Sí, puedes obtener un[licencia temporal](https://purchase.aspose.com/temporary-license/) con fines de prueba.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

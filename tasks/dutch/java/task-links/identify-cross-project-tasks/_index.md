@@ -43,10 +43,6 @@ url: /nl/java/task-links/identify-cross-project-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identificeer cross‑projecttaken in Aspose.Tasks
 
 ## Inleiding
@@ -147,11 +143,3 @@ A: Bezoek het Aspose.Tasks‑ondersteuningsforum **[hier](https://forum.aspose.c
 - [Maak projectmanagementtaak‑afhankelijkheden in Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Stel projectstartdatum in en beheer hoofd‑ en sub‑taken in Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Maak MPP‑project Java – wijzig taakvoortgang met Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

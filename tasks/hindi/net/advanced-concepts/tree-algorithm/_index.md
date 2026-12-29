@@ -9,10 +9,6 @@ url: /hi/net/advanced-concepts/tree-algorithm/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में ट्री एल्गोरिदम के साथ प्रोजेक्ट में रिसोर्स जोड़ें
 
 ## परिचय
@@ -161,10 +157,3 @@ A: प्रत्येक रिसोर्स को `project.ResourceAssign
 **Last Updated:** 2026-03-19  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

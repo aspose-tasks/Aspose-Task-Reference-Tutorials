@@ -74,10 +74,6 @@ url: /hi/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET में कस्टम प्रॉपर्टी कैसे जोड़ें
 
 ## परिचय
@@ -232,9 +228,3 @@ project.CustomProps.Clear();
 - [Aspose.Tasks for .NET का उपयोग करके बिल्ट‑इन प्रोजेक्ट प्रॉपर्टीज़ कैसे पढ़ें](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [Aspose.Tasks में MS Project एट्रिब्यूट्स कलेक्शन प्रबंधित करें](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [Aspose.Tasks कस्टम फ़ील्ड टाइप्स – कैलेंडर और शेड्यूलिंग](/tasks/net/calendar-scheduling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

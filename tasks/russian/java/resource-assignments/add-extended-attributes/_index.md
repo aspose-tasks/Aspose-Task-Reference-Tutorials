@@ -61,10 +61,6 @@ url: /ru/java/resource-assignments/add-extended-attributes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение манипуляций с MS Project с помощью Aspose.Tasks для Java
 
 ## Введение
@@ -173,14 +169,8 @@ A: Да, временные лицензии доступны для кратк�
 **Тестировано с:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как добавить заметки к назначениям ресурсов в Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Как читать шкалу ставок и записывать шкалу ставок для назначений ресурсов в Aspose.Tasks](/tasks/java/resource-assignments/read-write-rate-scale/)
 - [Как добавить ресурс в проект и управлять свойствами задержки выравнивания в Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

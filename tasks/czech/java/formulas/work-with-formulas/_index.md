@@ -73,10 +73,6 @@ url: /cs/java/formulas/work-with-formulas/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte testovací projekt a vypočítejte dny mezi daty
 
 V tomto tutoriálu **vytvoříte testovací projekt** a **vypočítáte dny mezi daty** přidáním vlastního pole, definováním rozšířeného atributu a použitím vzorce Microsoft Project prostřednictvím knihovny Aspose.Tasks pro Javu. Ať už potřebujete generovat harmonogramy, vypočítat termíny nebo automatizovat reportování, Aspose.Tasks vám umožňuje programově manipulovat s daty Projectu bez instalace desktopové aplikace, podporuje více než 50 vstupních a výstupních formátů a zpracovává soubory o stovkách stránek v paměťově úsporném režimu.
@@ -193,11 +189,3 @@ A: Dočasná licence je k dispozici pro krátkodobé testování; můžete ji po
 - [Jak vytvořit soubor MPP – Vytvořit a uložit prázdný projekt ve formátu MPP pomocí Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Nastavit datum zahájení projektu v MS Project pomocí Aspose.Tasks pro Java](/tasks/java/project-properties/write-project-info/)
 - [Jak vytvořit rozšířený atribut v Javě s Aspose.Tasks](/tasks/java/resource-management/extended-resource-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

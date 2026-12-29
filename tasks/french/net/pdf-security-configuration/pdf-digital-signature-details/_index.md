@@ -7,10 +7,6 @@ weight: 10
 url: /fr/net/pdf-security-configuration/pdf-digital-signature-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurer la signature numérique MS Project PDF avec Aspose.Tasks
 
 ## Introduction
@@ -90,9 +86,3 @@ R : Oui, vous pouvez personnaliser l'apparence de la signature numérique, notam
 R : Non, une fois qu'une signature numérique est appliquée à un PDF, elle ne peut pas être supprimée ou mise à jour. Cependant, vous pouvez ajouter des signatures supplémentaires si nécessaire.
 ### Q : Existe-t-il des limitations quant à la taille ou à la complexité du fichier Microsoft Project ?
 : Aspose.Tasks peut gérer des fichiers Microsoft Project de différentes tailles et complexités sans limitations. Cependant, les performances peuvent varier en fonction du matériel et des ressources disponibles.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

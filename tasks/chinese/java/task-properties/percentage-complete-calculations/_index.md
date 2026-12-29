@@ -16,9 +16,7 @@ Check that we didn't translate any URLs, file paths, variable names, code block 
 
 All good.
 
-Now output only translated content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now output only translated content.
 
 # 项目管理 Java：使用 Aspose.Tasks 计算任务完成百分比
 
@@ -137,10 +135,3 @@ A: 是的，只要以 .mpp 格式保存，您就可以加载从 Project Online �
 **最后更新：** 2026-02-23  
 **测试版本：** Aspose.Tasks for Java 24.11（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

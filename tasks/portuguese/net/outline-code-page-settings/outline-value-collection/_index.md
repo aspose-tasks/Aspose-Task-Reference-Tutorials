@@ -7,10 +7,6 @@ weight: 17
 url: /pt/net/outline-code-page-settings/outline-value-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciar valores de contorno do MS Project com Aspose.Tasks
 
 ## Introdução
@@ -114,9 +110,3 @@ R: Você pode implementar mecanismos de tratamento de erros, como blocos try-cat
 R: Sim, Aspose.Tasks fornece APIs abrangentes para personalizar a aparência e o comportamento dos valores de contorno de acordo com seus requisitos.
 ### P: Onde posso encontrar recursos adicionais e suporte para Aspose.Tasks?
  R: Você pode visitar o[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) para apoio da comunidade e explorar o[documentação](https://reference.aspose.com/tasks/net/) para obter informações detalhadas sobre APIs e recursos.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

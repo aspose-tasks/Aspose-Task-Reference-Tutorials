@@ -7,10 +7,6 @@ weight: 13
 url: /ko/net/outline-code-page-settings/outline-code-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks .NET의 개요 코드 정의 컬렉션
 
 ## 소개
@@ -89,9 +85,3 @@ A: 개요 코드 정의가 읽기 전용인 경우 직접 수정할 수 없습�
 A: .NET용 Aspose.Tasks는 프로젝트에 추가할 수 있는 개요 코드 정의 수에 특정 제한을 두지 않습니다. 그러나 많은 수의 정의로 작업할 때는 성능에 미치는 영향을 고려하십시오.
 ### Q: 개요 코드 정의를 사용하여 사용자 지정 기준에 따라 작업을 그룹화할 수 있습니까?
 A: 예, 개요 코드 정의를 사용하면 사용자 정의 기준에 따라 작업을 분류할 수 있으므로 프로젝트 데이터 구성에 유연성이 제공됩니다.## 완전한 소스 코드
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

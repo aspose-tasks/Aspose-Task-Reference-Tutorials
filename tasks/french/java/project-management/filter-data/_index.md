@@ -36,10 +36,6 @@ url: /fr/java/project-management/filter-data/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment filtrer les fichiers MPP avec Aspose.Tasks pour Java
 
 ## Introduction
@@ -118,12 +114,6 @@ Le filtrage s’exécute entièrement en mémoire et traite généralement un pr
 - [Charger un fichier MPP Java - Gérer les propriétés du projet avec Aspose.Tasks](/tasks/java/project-management/default-properties/)
 - [Aspose.Tasks Java - Lecture sans effort des données MS Project Online](/tasks/java/project-data-reading/read-project-online/)
 - [Définir la date de début du projet dans MS Project avec Aspose.Tasks pour Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.tasks.Filter;

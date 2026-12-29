@@ -76,10 +76,6 @@ url: /hi/java/currency/currency-codes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project से Aspose.Tasks के साथ जावा में मुद्रा कोड प्राप्त करें
 
 ## परिचय
@@ -185,11 +181,3 @@ A: अस्थायी लाइसेंस [website](https://purchase.aspose
 - [Project Properties Java – Aspose.Tasks के साथ मेटाडेटा पढ़ें](/tasks/java/project-properties/)
 - [Microsoft Project से प्रोजेक्ट जानकारी पढ़ने के लिए Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [Aspose.Tasks में MS Project आउटलाइन कोड प्राप्त करें](/tasks/java/project-file-operations/retrieve-outline-codes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

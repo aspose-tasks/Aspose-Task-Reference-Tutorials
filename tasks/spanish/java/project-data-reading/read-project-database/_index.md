@@ -75,10 +75,6 @@ url: /es/java/project-data-reading/read-project-database/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar proyecto como PDF y leer la base de datos de Microsoft Project con Aspose.Tasks para Java
 
 ## Introducción
@@ -208,11 +204,3 @@ Al seguir esta guía paso a paso, ahora sabe cómo **leer la base de datos de Mi
 - [Cómo guardar proyecto como PDF con Aspose.Tasks – Guía de exportación](/tasks/java/project-file-operations/save-as-pdf/)
 - [Guardar proyecto como PDF – Renderizar hoja de tareas con Aspose.Tasks para Java](/tasks/java/task-properties/render-task-sheet/)
 - [Exportar proyecto a PDF y reducir la brecha entre la lista de tareas y el pie de página en Aspose.Tasks](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

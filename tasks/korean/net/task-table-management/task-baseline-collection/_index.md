@@ -7,10 +7,6 @@ weight: 17
 url: /ko/net/task-table-management/task-baseline-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks의 작업 기준선 수집
 
 ## 소개
@@ -74,9 +70,3 @@ A: Aspose.Tasks for .NET은 작업 수에 엄격한 제한을 두지 않아 다�
 답: 물론이죠! 기본 세부 사항을 인쇄할 때 형식을 완벽하게 제어할 수 있으므로 특정 요구 사항에 맞게 조정할 수 있습니다.
 ### Q: 문제가 발생하거나 추가 질문이 있는 경우 어디서 도움을 받을 수 있나요?
  답: 다음을 방문하세요.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15) 전담 지원 및 지역 사회 지원을 위해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/rate-recurring-tasks/handling-rates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός ποσοστών έργων MS με το Aspose.Tasks για .NET
 
 ## Εισαγωγή
@@ -83,9 +79,3 @@ rate2.CostPerUse = 2m;
 Α: Ναι, μπορείτε να εφαρμόσετε υπολογισμούς προσαρμοσμένου ποσοστού χρησιμοποιώντας το Aspose.Tasks για να ικανοποιήσετε συγκεκριμένες απαιτήσεις έργου.
 ### Ε: Υπάρχει διαθέσιμο φόρουμ κοινότητας ή υποστήριξη για τους χρήστες του Aspose.Tasks;
  Α: Ναι, μπορείτε να επισκεφθείτε το[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15)για να αναζητήσετε βοήθεια και να αλληλεπιδράσετε με άλλους χρήστες.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ url: /id/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca Penugasan Sumber Daya Bersama di Aspose.Tasks
 
 ## Pendahuluan
@@ -134,15 +130,8 @@ Anda kini mengetahui **cara membaca penugasan** dari sumber daya bersama menggun
 **Diuji Dengan:** Aspose.Tasks untuk Java 24.12  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Memodifikasi Penugasan – Baca Sumber Daya Bersama dengan Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Buat Penugasan Sumber Daya di Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Cara Menambahkan Catatan ke Penugasan Sumber Daya di Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /sv/net/saving-options/mpp-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara MS-projektalternativ för Aspose.Tasks utan ansträngning
 
 ## Introduktion
@@ -73,9 +69,3 @@ För teknisk hjälp kan du besöka Aspose.Tasks-forumet[här](https://forum.aspo
  En tillfällig licens låter dig utvärdera Aspose.Tasks för .NET utan några begränsningar. Du kan skaffa en tillfällig licens från[här](https://purchase.aspose.com/temporary-license/).
 ### Var kan jag köpa en licensierad version av Aspose.Tasks för .NET?
  Du kan köpa en licensierad version av Aspose.Tasks för .NET från[här](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

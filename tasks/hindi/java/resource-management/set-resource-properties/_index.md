@@ -64,10 +64,6 @@ url: /hi/java/resource-management/set-resource-properties/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में रिसोर्स एमएस प्रोजेक्ट जोड़ें और रेट सेट करें
 
 ## परिचय
@@ -169,10 +165,3 @@ A: आप पूर्ण लाइसेंस [purchase page](https://purchase
 - [कैसे रिसोर्स बनाएं – Aspose.Tasks for Java के साथ रिसोर्स मैनेजमेंट](/tasks/java/resource-management/)
 - [Aspose.Tasks for Java के साथ प्रोजेक्ट में रिसोर्स जोड़ें](/tasks/java/resource-management/create-resources/)
 - [Aspose.Tasks में प्रोजेक्ट में रिसोर्स जोड़ना और लेवलिंग डिले प्रॉपर्टीज़ को संभालना कैसे करें](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

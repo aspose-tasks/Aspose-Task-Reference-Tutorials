@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/view-wbs-code-configuration/configuring-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Tampilan Proyek Microsoft dengan Aspose.Tasks
 
 ## Perkenalan
@@ -84,9 +80,3 @@ Aspose.Tasks terutama dirancang untuk Microsoft Project, memastikan integrasi da
  Tentu saja, pelajari dokumentasi Aspose.Tasks[Di Sini](https://reference.aspose.com/tasks/net/) untuk opsi penyesuaian lanjutan.
 ### Di mana saya dapat membeli Aspose.Tasks untuk .NET?
  Anda dapat membeli perpustakaan[Di Sini](https://purchase.aspose.com/buy) untuk pengalaman manajemen proyek yang lancar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

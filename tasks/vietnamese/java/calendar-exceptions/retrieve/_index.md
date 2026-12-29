@@ -68,10 +68,6 @@ url: /vi/java/calendar-exceptions/retrieve/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy ngoại lệ lịch java với Aspose.Tasks
 
 ## Giới thiệu
@@ -180,13 +176,6 @@ Trong **asp tasks java tutorial** này, chúng ta đã học cách lấy ngoại
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 ```
@@ -214,11 +203,3 @@ for (Calendar cal : project.getCalendars()) {
 - [Tạo Ngoại lệ Lịch Tùy chỉnh với Aspose.Tasks cho Java](/tasks/java/calendar-exceptions/)
 - [Cách Sử dụng Aspose.Tasks để Lấy Thông tin Lịch MS Project](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Cách Đọc Tuần Làm Việc Java từ Lịch MS Project bằng Aspose.Tasks](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ url: /zh-hant/java/resource-assignments/timephased-data-generation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 中變更輪廓以產生時間相位資料
 
 ## 介紹
@@ -220,15 +216,8 @@ A: 有，您可前往 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 
 **測試環境：** Aspose.Tasks for Java（最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [在 Aspose.Tasks 中建立資源指派](/tasks/java/resource-assignments/create-resource-assignments/)
 - [在 Aspose.Tasks 中讀取資源的時間相位資料](/tasks/java/resource-management/read-timephased-data/)
 - [如何停止指派並恢復資源指派於 Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -67,10 +67,6 @@ url: /vi/java/currency/currency-symbols/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất ký hiệu tiền tệ mpp bằng Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -167,11 +163,3 @@ A: Giấy phép tạm thời được cung cấp trên [trang giấy phép tạm
 - [Thuộc tính Dự án Java – Đọc Metadata với Aspose.Tasks](/tasks/java/project-properties/)
 - [Cách Lấy Tiền tệ từ MS Project bằng Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Đặt Ngày Bắt đầu Dự án trong MS Project bằng Aspose.Tasks cho Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

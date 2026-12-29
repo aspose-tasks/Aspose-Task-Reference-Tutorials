@@ -65,10 +65,6 @@ url: /java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calculate overtime work for resources with Aspose.Tasks
 
 ## Introduction
@@ -177,11 +173,3 @@ A: All recent releases (2022‑2025) support the overtime fields used in this tu
 - [Add resource to project with Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [Project Cost Monitoring with Aspose.Tasks - Overtime & Work](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Manage MS Project Resource Costs with Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

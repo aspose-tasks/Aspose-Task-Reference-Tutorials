@@ -46,10 +46,6 @@ url: /th/java/task-links/define-link-type/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าประเภทลิงก์ใน Aspose.Tasks สำหรับ Java
 
 ## บทนำ
@@ -156,10 +152,3 @@ A: รองรับ. ใช้ `new Project("file.mpp")` เพื่อโห
 - [สร้างลิงก์งานข้ามโครงการใน Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
 - [ตั้งค่าวันเริ่มต้นโครงการและจัดการงานพาเรนท์และชิลด์ใน Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [โหลดไฟล์ MPP ด้วย Java - จัดการคุณสมบัติโครงการด้วย Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

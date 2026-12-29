@@ -7,10 +7,6 @@ weight: 21
 url: /vi/net/saving-options/xps-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi tùy chọn MSP sang XPS với Aspose.Tasks
 
 ## Giới thiệu
@@ -66,9 +62,3 @@ Trả lời: Có, Aspose.Tasks for .NET hỗ trợ nhiều định dạng đầu
 Trả lời: Hoàn toàn có thể, Aspose.Tasks for .NET cung cấp các tùy chọn mở rộng để tùy chỉnh các tham số hiển thị theo yêu cầu của bạn.
 ### Câu hỏi: Tôi có thể tìm hỗ trợ hoặc hỗ trợ bổ sung cho Aspose.Tasks cho .NET ở đâu?
  Đáp: Bạn có thể ghé thăm[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) nếu có bất kỳ thắc mắc hoặc hỗ trợ nào liên quan đến Aspose.Tasks for .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /sv/java/project-management/default-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs in MPP-fil Java – Hantera projekt egenskaper med Aspose.Tasks
 
 ## Introduktion
@@ -159,14 +155,8 @@ I den här handledningen gick vi igenom hur man **load MPP file Java** projekt, 
 **Testad med:** Aspose.Tasks for Java 24.12 (senaste vid skrivandet)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Ställ in projektets startdatum i MS Project med Aspose.Tasks för Java](/tasks/java/project-properties/write-project-info/)
 - [Hur man ställer in projektkalender med Aspose.Tasks för Java](/tasks/java/calendars/properties/)
 - [Hur man skapar MPP-fil – Skapa och spara tomt projekt i MPP-format med Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -32,10 +32,6 @@ url: /id/net/calendar-scheduling/css-saving-arguments/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyesuaikan CSS Saat Menyimpan Proyek dengan Aspose.Tasks
 
 Dalam panduan ini Anda akan menemukan **cara menyesuaikan CSS** selama ekspor HTML file Microsoft Project menggunakan Aspose.Tasks untuk .NET. Dengan menyesuaikan argumen penyimpanan CSS, Anda mendapatkan kontrol penuh atas gaya visual halaman HTML yang dihasilkan, sehingga output sesuai dengan merek atau standar pelaporan Anda.
@@ -201,12 +197,3 @@ A: Ya, atur `HtmlSaveOptions.EmbeddedCss = true` untuk menyisipkan stylesheet se
 - [Simpan MS Project sebagai HTML dengan Aspose.Tasks](/tasks/net/saving-options/html-save-options/)
 - [Mengimplementasikan Callback Penyimpanan Halaman di Aspose.Tasks](/tasks/net/advanced-concepts/page-saving-callback/)
 - [Menangani Penyimpanan Gambar di Aspose.Tasks](/tasks/net/advanced-concepts/image-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

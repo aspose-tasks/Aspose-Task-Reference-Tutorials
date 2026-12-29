@@ -7,10 +7,6 @@ weight: 17
 url: /it/java/task-properties/handle-priorities/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestire le priorità delle attività in Aspose.Tasks
 
 ## introduzione
@@ -62,9 +58,3 @@ Sì, Aspose.Tasks per Java è adatto sia per applicazioni desktop che web.
  Sì, puoi ottenere licenze temporanee[Qui](https://purchase.aspose.com/temporary-license/).
 ### D: Dove posso trovare la documentazione dettagliata?
  Fare riferimento alla documentazione[Qui](https://reference.aspose.com/tasks/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

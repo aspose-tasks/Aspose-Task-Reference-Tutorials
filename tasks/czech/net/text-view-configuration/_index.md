@@ -7,10 +7,6 @@ weight: 30
 url: /cs/net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Text and View Configuration
 
 ## Úvod
@@ -59,9 +55,3 @@ Prozkoumejte časově uspořádaný sběr dat v Aspose.Tasks pro .NET. Podrobný
 Prozkoumejte Aspose.Tasks for .NET a nakonfigurujte úrovně časové osy v zobrazení Ganttova diagramu pro přesnou vizualizaci časové osy projektu.
 ### [Konfigurace zobrazení použití v Aspose.Tasks](./usage-views/)
 Naučte se konfigurovat zobrazení využití úloh v Aspose.Tasks pro .NET. Vylepšete vizualizaci projektu pomocí podrobných kroků. Stáhněte si knihovnu nyní!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

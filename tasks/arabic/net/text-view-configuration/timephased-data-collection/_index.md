@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/text-view-configuration/timephased-data-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان جمع البيانات على مراحل في Aspose.Tasks
 
 ## مقدمة
@@ -127,9 +123,3 @@ foreach (var timephasedData in tds)
  نعم، يمكنك استكشاف ميزات Aspose.Tasks لـ .NET عن طريق الوصول إلى[تجربة مجانية](https://releases.aspose.com/).
 ### أين يمكنني شراء ترخيص Aspose.Tasks لـ .NET؟
 يمكنك شراء ترخيص Aspose.Tasks لـ .NET[هنا](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 21
 url: /zh/net/saving-options/xps-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 将 MSP 转换为 XPS 选项
 
 ## 介绍
@@ -66,9 +62,3 @@ project.Save(DataDir + "UseSvgOptions_out.xps", options);
 答：当然，Aspose.Tasks for .NET 提供了广泛的选项来根据您的要求自定义渲染参数。
 ### 问：在哪里可以找到有关 Aspose.Tasks for .NET 的其他支持或帮助？
 答：您可以访问[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15)有关 Aspose.Tasks for .NET 的任何疑问或帮助。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

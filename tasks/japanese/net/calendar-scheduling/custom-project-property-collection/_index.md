@@ -73,10 +73,6 @@ url: /ja/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NETでカスタムプロパティを追加する方法
 
 ## はじめに
@@ -233,10 +229,3 @@ A: 任意の質問や支援については Aspose.Tasks フォーラム [Aspose.
 - [Aspose.Tasks for .NETで組み込みプロジェクトプロパティを読み取る方法](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [Aspose.TasksでMS Project属性コレクションを管理する](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [Aspose.Tasks カスタムフィールドタイプ – カレンダーとスケジューリング](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

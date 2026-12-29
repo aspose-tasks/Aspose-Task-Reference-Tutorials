@@ -10,10 +10,6 @@ url: /hi/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ कार्यों में ओवरटाइम कैसे प्रबंधित करें
 
 ## Introduction
@@ -111,10 +107,3 @@ Aspose.Tasks for Java **ओवरटाइम कैसे प्रबंधि
 **अंतिम अपडेट:** 2026-02-23  
 **परीक्षण किया गया:** Aspose.Tasks for Java (latest version)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

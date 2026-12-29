@@ -62,10 +62,6 @@ url: /java/project-configuration/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate MPP files with Aspose.Tasks project management API
 
 ## Introduction
@@ -107,25 +103,25 @@ The API can **export the same project to PDF, HTML, XML, or a byte array** in a 
 
 **GanttChartView** is the class that controls the appearance of the Gantt chart in an Aspose.Tasks project. Learn the art of how to configure Gantt chart views in Aspose.Tasks using Java. In this tutorial, we'll guide you through customizing your project's visual representation, including bar colors, fonts, and timescale settings, so your Gantt charts convey exactly the information you need.
 
-Ready to take the first step? [Configure Gantt Chart View Tutorial]({{< relref "configure-gantt-chart" >}})
+Ready to take the first step? [Configure Gantt Chart View Tutorial](configure-gantt-chart/)
 
 ## How to create empty MS Project file in Aspose.Tasks
 
 `Project` is the core class representing a Microsoft Project file in Aspose.Tasks. Embark on your journey to efficiently handle Microsoft Project files in Java. This tutorial provides simple steps to create empty MS Project files (MPP) using Aspose.Tasks, laying the groundwork for any project‑management solution.
 
-Ready to create your empty project file? [Create Empty MS Project File Tutorial]({{< relref "create-empty-project-file" >}})
+Ready to create your empty project file? [Create Empty MS Project File Tutorial](create-empty-project-file/)
 
 ## How to create & save empty project in MPP format with Aspose.Tasks
 
 Simplify your project management tasks with Aspose.Tasks for Java. Learn how to **create and save an empty MS Project file in MPP format** effortlessly. Our tutorial guides you through the steps, ensuring a smooth experience as you explore the capabilities of Aspose.Tasks.
 
-Ready to simplify project management? [Create & Save Empty Project Tutorial]({{< relref "create-save-mpp" >}})
+Ready to simplify project management? [Create & Save Empty Project Tutorial](create-save-mpp/)
 
 ## How to create and save empty project to stream in Aspose.Tasks
 
 `MemoryStream` (or `ByteArrayOutputStream` in Java) is an in‑memory stream that holds binary data without writing to disk. Effortlessly streamline your project management tasks by learning how to save a project to a stream in Java with Aspose.Tasks. This tutorial provides clear steps, ensuring you can navigate the process with ease and later export the project to other systems.
 
-Ready to streamline your tasks? [Create and Save to Stream Tutorial]({{< relref "create-save-stream" >}})
+Ready to streamline your tasks? [Create and Save to Stream Tutorial](create-save-stream/)
 
 ## Export project to PDF, HTML, and XML
 
@@ -146,16 +142,16 @@ When you **save project to stream**, you gain flexibility to:
 Remember to dispose of the stream properly to avoid memory leaks, especially in high‑throughput services.
 
 ## Project configuration tutorials
-### [Configure Gantt Chart View in Aspose.Tasks Projects]({{< relref "configure-gantt-chart" >}})
+### [Configure Gantt Chart View in Aspose.Tasks Projects](configure-gantt-chart/)
 Learn how to configure the Gantt MS Project Chart View in Aspose.Tasks using Java. Customize project and visualize them in the Gantt chart with step‑by‑step.
 
-### [Create Empty MS Project File in Aspose.Tasks]({{< relref "create-empty-project-file" >}})
+### [Create Empty MS Project File in Aspose.Tasks](create-empty-project-file/)
 Learn how to create empty Microsoft Project files in Java using Aspose.Tasks. Easy steps for seamless integration.
 
-### [Create & Save Empty Project in MPP Format with Aspose.Tasks]({{< relref "create-save-mpp" >}})
+### [Create & Save Empty Project in MPP Format with Aspose.Tasks](create-save-mpp/)
 Learn how to create and save an empty MS Project file (MPP) using Aspose.Tasks for Java. Simplify project management tasks effortlessly.
 
-### [Create and Save Empty Project to Stream in Aspose.Tasks]({{< relref "create-save-stream" >}})
+### [Create and Save Empty Project to Stream in Aspose.Tasks](create-save-stream/)
 Learn to create and save empty MS Project files to a stream in Java with Aspose.Tasks, simplifying project management tasks effortlessly.
 
 ## Sample code: create and save an MPP file
@@ -185,12 +181,6 @@ A: A standard Aspose.Tasks license covers all export functionalities, including 
 **Tested With:** Aspose.Tasks for Java latest release  
 **Author:** Aspose  
 
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 
@@ -213,11 +203,3 @@ public class CreateMpp {
 - [How to Create Empty Project File in Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Create New Activity and Set Data Directory Using Aspose.Tasks for Java](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Set Project Start Date in MS Project using Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

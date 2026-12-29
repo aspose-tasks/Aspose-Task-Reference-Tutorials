@@ -10,10 +10,6 @@ url: /el/net/advanced-concepts/ole-object-collection/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Ενσωματωμένων Αρχείων από Αντικείμενα OLE στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -130,10 +126,3 @@ foreach (var oleObject in project.OleObjects)
 **Τελευταία ενημέρωση:** 2026-03-14  
 **Δοκιμάστηκε με:** Aspose.Tasks 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

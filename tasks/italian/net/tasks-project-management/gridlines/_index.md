@@ -7,10 +7,6 @@ weight: 23
 url: /it/net/tasks-project-management/gridlines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizza le griglie in MS Project per Aspose.Tasks
 
 ## introduzione
@@ -119,9 +115,3 @@ R: Sì, Aspose.Tasks per .NET offre ampia documentazione e supporto per l'integr
 ### Q5: È disponibile una versione di prova per Aspose.Tasks per .NET?
 
  R: Sì, puoi scaricare una versione di prova gratuita di[Aspose.Tasks per .NET da](https://forum.aspose.com/c/tasks/15). per esplorarne le funzionalità prima di effettuare un acquisto.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

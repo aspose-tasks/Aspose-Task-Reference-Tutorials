@@ -10,10 +10,6 @@ url: /hu/java/task-properties/wbs-associated-with-task/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számozzuk újra a WBS-t az Aspose.Tasks for Java-ban
 
 ## Introduction
@@ -151,10 +147,3 @@ A: Nem. A metódus csak a WBS karakterláncot frissíti; a feladakhivatkozások 
 **Last Updated:** 2026-03-03  
 **Tested With:** Aspose.Tasks for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

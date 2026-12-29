@@ -10,10 +10,6 @@ url: /de/net/advanced-concepts/not-operation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filteraufgaben nicht Operation in Aspose.Tasks
 
 ## Einführung
@@ -153,10 +149,3 @@ Durch das Beherrschen der **Filteraufgaben‑Nicht‑Operation** und das Erlerne
 **Zuletzt aktualisiert:** 2026-03-14  
 **Getestet mit:** Aspose.Tasks 24.11 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

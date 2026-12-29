@@ -72,10 +72,6 @@ url: /el/java/calendar-exceptions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εξαιρέσεις ημερολογίου με Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -173,10 +169,3 @@ weight: 20
 **Τελευταία ενημέρωση:** 2026-11-06  
 **Δοκιμή με:** Aspose.Tasks for Java 24.11  
 **Συγγραφέας:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定專案開始日期並管理 Aspose.Tasks 中的父子任務
 
 ## 介紹
@@ -157,10 +153,3 @@ proj.save(dataDir + "ProjectJava.mpp", SaveFileFormat.Mpp);
 **最後更新日期：** 2026-02-23  
 **測試環境：** Aspose.Tasks for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

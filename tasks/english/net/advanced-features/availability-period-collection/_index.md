@@ -8,10 +8,6 @@ url: /net/advanced-features/availability-period-collection/
 date: 2026-03-21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Project Resource Availability: Collection of Availability Periods in Aspose.Tasks
 
 Managing **project resource availability** is a core part of successful project planning. In this tutorial you’ll learn **how to manage availability** for resources using the Aspose.Tasks for .NET API, step by step, from loading a project to copying periods between resources.
@@ -168,10 +164,3 @@ In this guide we covered everything you need to know to manage **project resourc
 **Last Updated:** 2026-03-21  
 **Tested With:** Aspose.Tasks for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

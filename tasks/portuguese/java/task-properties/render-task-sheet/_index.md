@@ -21,9 +21,7 @@ Then backtop button shortcode.
 
 Make sure to keep all shortcodes exactly.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Salvar Projeto como PDF – Renderizar Folha de Tarefas no Aspose.Tasks
 
@@ -124,10 +122,3 @@ Seguindo estas etapas, você aprendeu como **salvar projeto como PDF**, especifi
 **Last Updated:** 2026-02-26  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

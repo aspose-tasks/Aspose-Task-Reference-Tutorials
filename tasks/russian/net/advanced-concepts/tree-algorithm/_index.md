@@ -10,10 +10,6 @@ url: /ru/net/advanced-concepts/tree-algorithm/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление ресурса в проект с использованием алгоритма дерева в Aspose.Tasks
 
 ## Введение
@@ -161,10 +157,3 @@ A5: Да, временную лицензию для тестирования м
 **Последнее обновление:** 2026-03-19  
 **Тестировано с:** Aspose.Tasks 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

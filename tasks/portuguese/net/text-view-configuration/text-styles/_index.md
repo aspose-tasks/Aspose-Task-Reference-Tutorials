@@ -7,10 +7,6 @@ weight: 11
 url: /pt/net/text-view-configuration/text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando a personalização de estilo de texto em Aspose.Tasks
 
 ## Introdução
@@ -71,9 +67,3 @@ Certamente, você pode omitir o código de personalização ou definir explicita
 Sim, Aspose.Tasks suporta vários formatos de saída, como XLSX, PNG e HTML. Ajuste as opções de salvamento de acordo.
 ### Existe uma comunidade onde posso buscar ajuda ou compartilhar experiências relacionadas ao Aspose.Tasks?
  Com certeza, visite o[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) para apoio e discussões da comunidade.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

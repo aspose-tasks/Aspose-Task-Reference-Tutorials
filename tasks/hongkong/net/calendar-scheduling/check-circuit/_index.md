@@ -13,10 +13,6 @@ url: /zh-hant/net/calendar-scheduling/check-circuit/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 中檢查電路
 
 ## 介紹
@@ -115,10 +111,3 @@ A: 您可從 [here](https://purchase.aspose.com/buy) 購買 Aspose.Tasks for .NE
 **最後更新：** 2026-04-09  
 **測試環境：** Aspose.Tasks for .NET（最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

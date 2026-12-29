@@ -41,10 +41,6 @@ url: /sv/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera uppdragsbudget Java med Aspose.Tasks
 
 ## Introduktion
@@ -190,11 +186,3 @@ A: Budgetvärden lagras som numeriska belopp; du kan tillämpa valutakonverterin
 - [Hur man beräknar kostnadsavvikelse och hanterar uppdragskostnader med Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Projektkostnadsövervakning med Aspose.Tasks - Övertid & arbete](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Hantera MS Project-resurskostnader med Aspose.Tasks för Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

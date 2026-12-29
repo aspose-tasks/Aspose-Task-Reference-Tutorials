@@ -10,10 +10,6 @@ url: /id/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengelola Lembur pada Tugas dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -111,10 +107,3 @@ Aspose.Tasks untuk Java menyederhanakan **cara mengelola lembur** dalam tugas pr
 **Terakhir Diperbarui:** 2026-02-23  
 **Diuji Dengan:** Aspose.Tasks untuk Java (versi terbaru)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

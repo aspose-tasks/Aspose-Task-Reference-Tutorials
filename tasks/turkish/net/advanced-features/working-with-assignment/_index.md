@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/advanced-features/working-with-assignment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Ödevlerle Çalışmak
 
 ## giriiş
@@ -115,9 +111,3 @@ C4: Evet, bu eğitimde gösterildiği gibi proje gereksinimlerinize göre kaplum
 ### S5: Aspose.Tasks ile ilgili sorgular için desteği nerede bulabilirim?
 
 Cevap 5: Şu adreste destek bulabilirsiniz:[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) uzmanların ve topluluk üyelerinin aktif olarak tartışmalara katıldığı yer.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

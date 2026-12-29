@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/outline-code-page-settings/outline-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile MS Project Outline Maskelerinde Ustalaşın
 
 ## giriiş
@@ -115,9 +111,3 @@ C: Kesinlikle! Uzunluklarını, düzeylerini, ayırıcılarını ve türlerini �
 C: Evet, Aspose.Tasks for .NET web siteleri aracılığıyla kapsamlı belgeler ve özel destek sunuyor ve[forumlar](https://forum.aspose.com/c/tasks/15).
 ### S5: Aspose.Tasks for .NET'in ücretsiz deneme sürümü mevcut mu?
  C: Evet, Aspose.Tasks for .NET'in ücretsiz deneme sürümüne kendi sitelerinden erişebilirsiniz.[İnternet sitesi](https://releases.aspose.com/tasks/net/). Bir satın alma işlemi yapmadan önce özelliklerini ve işlevlerini keşfetmek için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

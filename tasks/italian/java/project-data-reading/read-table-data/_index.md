@@ -39,10 +39,6 @@ url: /it/java/project-data-reading/read-table-data/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come ottenere i campi della tabella e leggere i dati della tabella in Aspose.Tasks
 
 ## Introduzione
@@ -159,9 +155,3 @@ Seguendo questi passaggi ora sai come **ottenere i campi della tabella** e legge
 - [Come leggere le informazioni del progetto da Microsoft Project con Aspose.Tasks per Java](/tasks/java/project-properties/read-project-info/)
 - [Leggi il database di Microsoft Project con Aspose.Tasks per Java](/tasks/java/project-data-reading/read-project-database/)
 - [java read access database: Leggi i dati del progetto con Aspose.Tasks](/tasks/java/project-data-reading/read-access-database/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -56,10 +56,6 @@ url: /tr/java/calendars/properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.Tasks kullanarak MS Project takvimini nasıl düzenlenir
 
 ## Giriş
@@ -194,11 +190,3 @@ A: Evet, Aspose lisanslı tüm kullanıcılar için özel forumlar, e‑posta de
 - [Java için Proje Takvimi Oluşturma – Aspose.Tasks for Java Rehberi](/tasks/java/)
 - [Java'da Proje Dosyalarını Yükleme ve Proje Özelliklerini Yönetme](/tasks/java/project-management/default-properties/)
 - [Aspose.Tasks for Java kullanarak MS Project'te Proje Başlangıç Tarihini Ayarlama](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

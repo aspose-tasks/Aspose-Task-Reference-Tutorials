@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/vba-module-reference/vba-projects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBA-projektek elsajátítása egyszerűen az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -85,9 +81,3 @@ V: Igen, az Aspose.Tasks zökkenőmentesen integrálható bármely .NET-projektb
  V: Kaphat ideiglenes engedélyt[itt](https://purchase.aspose.com/temporary-license/).
 ### K: Hol vásárolhatom meg az Aspose.Tasks-t?
  V: Vásároljon Aspose.Tasks-t[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

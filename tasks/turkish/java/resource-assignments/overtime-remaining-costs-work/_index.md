@@ -66,10 +66,6 @@ url: /tr/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Fazla Mesai ve İş Maliyetlerini Nasıl İzlersiniz
 
 Bu öğreticide, Aspose.Tasks for Java kullanarak **fazla mesaiyi nasıl izleyebileceğinizi** ve iş maliyetlerini öğreneceksiniz. Bir MPP dosyasını yüklemeyi, kaynak atamalarını döngüyle gezmeyi ve fazla mesai, kalan iş ve maliyet verilerini çıkarmayı adım adım göstereceğiz, böylece projeleri zaman çizelgesinde ve bütçe içinde tutabilirsiniz.
@@ -194,15 +190,8 @@ Fazla mesai, kalan maliyetler ve işi izlemek, etkili **proje maliyet izleme**ni
 **Test Edilen:** Aspose.Tasks for Java 24.12  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Tasks for Java ile MS Project Kaynak Maliyetlerini Yönetme](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks ile Maliyet Sapmasını Hesaplama ve Atama Maliyetlerini Yönetme](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks for Java ile Projeye Kaynak Ekleme](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -14,10 +14,6 @@ url: /hu/net/calendar-scheduling/check-circuit/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizhetjük a circuit ellenőrzést az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -116,10 +112,3 @@ Ezzel az útmutatóval megtanultad, hogyan **check circuit-et** ellenőrizhetsz 
 **Utoljára frissítve:** 2026-04-09  
 **Tesztelve a következővel:** Aspose.Tasks for .NET (legújabb verzió)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /es/net/outline-code-page-settings/outline-value-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administre los valores del esquema del proyecto MS con Aspose.Tasks
 
 ## Introducción
@@ -114,9 +110,3 @@ R: Puede implementar mecanismos de manejo de errores, como bloques try-catch, pa
 R: Sí, Aspose.Tasks proporciona API completas para personalizar la apariencia y el comportamiento de los valores de esquema según sus requisitos.
 ### P: ¿Dónde puedo encontrar recursos adicionales y soporte para Aspose.Tasks?
  R: Puedes visitar el[Foro Aspose.Tasks](https://forum.aspose.com/c/tasks/15) para obtener apoyo de la comunidad y explorar[documentación](https://reference.aspose.com/tasks/net/) para obtener información detallada sobre API y funciones.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

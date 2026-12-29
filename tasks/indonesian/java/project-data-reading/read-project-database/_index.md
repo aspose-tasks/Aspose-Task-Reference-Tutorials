@@ -74,10 +74,6 @@ url: /id/java/project-data-reading/read-project-database/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan proyek sebagai PDF dan baca basis data Microsoft Project dengan Aspose.Tasks untuk Java
 
 ## Pendahuluan
@@ -207,11 +203,3 @@ Dengan mengikuti panduan langkah‑demi‑langkah ini, Anda kini tahu cara **mem
 - [Cara Menyimpan Proyek sebagai PDF dengan Aspose.Tasks – Panduan Ekspor](/tasks/java/project-file-operations/save-as-pdf/)
 - [Simpan Proyek sebagai PDF – Render Lembar Tugas dengan Aspose.Tasks untuk Java](/tasks/java/task-properties/render-task-sheet/)
 - [Ekspor Proyek ke PDF dan Kurangi Jarak Antara Daftar Tugas dan Footer di Aspose.Tasks](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

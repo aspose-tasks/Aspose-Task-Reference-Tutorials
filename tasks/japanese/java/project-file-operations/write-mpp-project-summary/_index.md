@@ -8,10 +8,6 @@ url: /ja/java/project-file-operations/write-mpp-project-summary/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MPP プロジェクト サマリーでキーワードを設定する方法 (Aspose.Tasks 使用)
 
 ## はじめに
@@ -135,10 +131,3 @@ System.out.println("Last Printed: " + project.get(Prj.LAST_PRINTED).toString());
 **最終更新日:** 2026-03-29  
 **テスト環境:** Aspose.Tasks for Java 24.11 (執筆時点での最新バージョン)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

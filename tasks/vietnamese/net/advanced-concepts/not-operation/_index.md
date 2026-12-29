@@ -16,9 +16,7 @@ All good.
 
 Now produce final content with translations. Ensure markdown formatting preserved.
 
-Let's craft final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final answer.
 
 # lọc tác vụ không hoạt động trong Aspose.Tasks
 
@@ -157,10 +155,3 @@ Bằng cách nắm vững **lọc tác vụ không hoạt động** và học **
 **Cập nhật lần cuối:** 2026-03-14  
 **Kiểm tra với:** Aspose.Tasks 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

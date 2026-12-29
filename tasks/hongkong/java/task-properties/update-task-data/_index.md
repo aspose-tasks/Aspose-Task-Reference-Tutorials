@@ -8,10 +8,6 @@ url: /zh-hant/java/task-properties/update-task-data/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將任務資料更新為 MPP 格式於 Aspose.Tasks
 
 ## Introduction
@@ -148,13 +144,6 @@ A: Visit the support forum [here](https://forum.aspose.com/c/tasks/15).
 
 ### Q: Do you offer temporary licenses for testing purposes?
 A: Yes, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

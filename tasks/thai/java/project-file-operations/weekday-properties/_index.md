@@ -10,10 +10,6 @@ url: /th/java/project-file-operations/weekday-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนจำนวนวันต่อเดือนด้วยคุณสมบัติวันทำงานของ Aspose.Tasks
 
 ## บทนำ
@@ -129,10 +125,3 @@ A: ใช่, คุณสามารถดาวน์โหลดเวอร
 **อัปเดตล่าสุด:** 2026-03-29  
 **ทดสอบด้วย:** Aspose.Tasks for Java 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

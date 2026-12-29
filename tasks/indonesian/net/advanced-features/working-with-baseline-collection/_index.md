@@ -13,10 +13,6 @@ url: /id/net/advanced-features/working-with-baseline-collection/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Semua Baseline dengan Koleksi Baseline Aspose.Tasks
 
 ## Pendahuluan
@@ -142,10 +138,3 @@ Dalam panduan ini kami menunjukkan cara **menghapus semua baseline** dari sebuah
 **Terakhir Diperbarui:** 2026-04-06  
 **Diuji Dengan:** Aspose.Tasks 24.12 for .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /vi/java/task-baselines/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baseline nhiệm vụ
 
 ## Giới thiệu
@@ -187,11 +183,3 @@ Tìm hiểu cách quản lý hiệu quả baseline nhiệm vụ trong MS Project
 - [Lập lịch Baseline – Quản lý Dự án với Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Cách Đặt Thời lượng Baseline trong Aspose.Tasks cho Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Tạo Dự án MPP Java – Thay đổi Tiến độ Nhiệm vụ với Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

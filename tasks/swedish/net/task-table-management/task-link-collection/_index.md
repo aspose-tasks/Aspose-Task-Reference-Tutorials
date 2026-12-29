@@ -7,10 +7,6 @@ weight: 19
 url: /sv/net/task-table-management/task-link-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera uppgiftslänkar i Aspose.Tasks
 
 ## Introduktion
@@ -91,9 +87,3 @@ För närvarande stöder Aspose.Tasks standarduppgiftslänktyper, och anpassade 
 Aspose.Tasks kan hantera stora projektfiler effektivt med minimal prestandapåverkan.
 ### Finns det ett communityforum för Aspose.Tasks-support?
  Ja, du kan hitta stöd och engagera dig i samhället på[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

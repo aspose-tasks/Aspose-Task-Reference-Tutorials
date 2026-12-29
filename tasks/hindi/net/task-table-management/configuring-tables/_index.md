@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/task-table-management/configuring-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Tasks में मास्टर टेबल कॉन्फ़िगरेशन
 
 ## परिचय
@@ -74,9 +70,3 @@ project.Save(DataDir + "WorkWithTable_out.mpp", SaveFileFormat.Mpp);
  उत्तर: हां, आप नि:शुल्क परीक्षण संस्करण का पता लगा सकते हैं[यहाँ](https://releases.aspose.com/).
 ### प्रश्न: मैं Aspose.Tasks कहां से खरीद सकता हूं?
  उ: आप पूरा लाइसेंस खरीद सकते हैं[यहाँ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

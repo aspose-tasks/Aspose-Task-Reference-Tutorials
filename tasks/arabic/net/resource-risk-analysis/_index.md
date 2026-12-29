@@ -7,10 +7,6 @@ weight: 26
 url: /ar/net/resource-risk-analysis/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks إدارة الموارد وتحليل المخاطر
 
 ## مقدمة
@@ -96,9 +92,3 @@ url: /ar/net/resource-risk-analysis/
 تعرف على كيفية إدارة أنماط المخاطر بشكل فعال في ملفات Microsoft Project باستخدام Aspose.Tasks لـ .NET. تحسين نتائج المشروع باستخدام أدوات تحليل المخاطر القوية.
 ### [إدارة أنماط المخاطر في مشروع MS باستخدام Aspose.Tasks](./risk-pattern-collection/)
 تعرف على كيفية تحليل أنماط المخاطر ومعالجتها بشكل فعال في ملفات Microsoft Project باستخدام Aspose.Tasks لـ .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

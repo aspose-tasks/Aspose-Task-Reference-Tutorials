@@ -7,10 +7,6 @@ weight: 14
 url: /pl/net/time-recurrence-configuration/working-time-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie czasu pracy w Aspose.Tasks
 
 ## Wstęp
@@ -120,9 +116,3 @@ Z pewnością! Aspose.Tasks bezproblemowo integruje się z innymi bibliotekami .
  Tak, możesz przeglądać Aspose.Tasks w ramach bezpłatnej wersji próbnej, odwiedzając stronę[ten link](https://releases.aspose.com/).
 ### Gdzie mogę szukać wsparcia dla Aspose.Tasks?
  W razie jakichkolwiek pytań lub pomocy odwiedź stronę[Forum wsparcia Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

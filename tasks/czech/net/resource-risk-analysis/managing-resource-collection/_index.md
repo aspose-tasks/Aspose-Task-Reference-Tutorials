@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/resource-risk-analysis/managing-resource-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa kolekce zdrojů projektu v Aspose.Tasks
 
 ## Úvod
@@ -105,9 +101,3 @@ Odpověď: Ano, Aspose.Tasks podporuje multi-threading, což umožňuje souběž
 ### Otázka: Je pro uživatele Aspose.Tasks k dispozici technická podpora?
 
  Odpověď: Ano, uživatelé Aspose.Tasks mají přístup k technické podpoře prostřednictvím fóra[tady](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -81,10 +81,6 @@ url: /ar/java/project-data-reading/read-group-definition/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة بيانات تعريف المجموعة في Aspose.Tasks for Java
 
 ## مقدمة
@@ -221,11 +217,3 @@ System.out.println("Ascending/Descending: " + criterion.getAscending());
 - [كيفية قراءة معلومات المشروع من Microsoft Project باستخدام Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [كيفية الحصول على حقول الجدول وقراءة بيانات الجدول في Aspose.Tasks](/tasks/java/project-data-reading/read-table-data/)
 - [قراءة مخطط جانت java – استخراج بيانات جانت محددة](/tasks/java/project-data-reading/read-specific-gantt-chart-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /es/net/text-view-configuration/timeline-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominar las vistas de las líneas de tiempo del proyecto en Aspose.Tasks
 
 ## Introducción
@@ -82,9 +78,3 @@ Sí, Aspose.Tasks admite varios marcos .NET, lo que garantiza la compatibilidad 
  Sí, puedes explorar una prueba gratuita.[aquí](https://releases.aspose.com/).
 ### ¿Cómo obtengo una licencia temporal para Aspose.Tasks?
  Obtener una licencia temporal[aquí](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

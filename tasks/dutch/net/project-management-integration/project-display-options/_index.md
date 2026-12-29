@@ -7,10 +7,6 @@ weight: 17
 url: /nl/net/project-management-integration/project-display-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Weergaveopties voor MS Project configureren in Aspose.Tasks
 
 ## Invoering
@@ -91,9 +87,3 @@ A: Nee, sommige opties kunnen specifiek zijn voor bepaalde versies van MS Projec
 A: Ja, u kunt de weergaveopties terugzetten naar hun standaardwaarden met behulp van de Aspose.Tasks API.
 ### Vraag: Zijn er beperkingen bij het programmatisch aanpassen van weergaveopties?
 A: Hoewel Aspose.Tasks uitgebreide aanpassingsmogelijkheden biedt, zijn bepaalde weergaveopties mogelijk niet programmatisch toegankelijk vanwege beperkingen in de MS Project-bestandsindeling.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

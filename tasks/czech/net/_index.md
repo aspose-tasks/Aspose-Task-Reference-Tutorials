@@ -9,10 +9,6 @@ url: /cs/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení projektu jako PDF s Aspose.Tasks pro .NET – komplexní tutoriály
 
 ## Úvod
@@ -82,13 +78,6 @@ Prozkoumejte možnosti formátů souborů Aspose.Tasks a ovládněte konfiguraci
 Objevte, jak zvýšit zabezpečení vašich PDF souborů Microsoft Project pomocí Aspose.Tasks pro .NET. Naučte se techniky digitálního podpisu a šifrování.
 ### [Správa licencí Aspose.Tasks](./license-management/)
 Odemkněte sílu Aspose.Tasks pro .NET pomocí našich komplexních tutoriálů. Spravujte licence a optimalizujte využití MS Project pro efektivní řízení projektů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

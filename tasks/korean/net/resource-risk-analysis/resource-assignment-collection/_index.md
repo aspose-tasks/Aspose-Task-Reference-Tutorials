@@ -7,10 +7,6 @@ weight: 12
 url: /ko/net/resource-risk-analysis/resource-assignment-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks의 자원 할당 수집
 
 ## 소개
@@ -100,9 +96,3 @@ A: 예, Aspose.Tasks for .NET은 MPP, MPT 및 XML 형식을 포함한 다양한 
  A: 예, 평가 목적으로 임시 라이선스를 사용할 수 있습니다. 당신은 하나를 얻을 수 있습니다[여기](https://purchase.aspose.com/temporary-license/).
 ### Q: .NET용 Aspose.Tasks의 정식 라이선스는 어디에서 구매할 수 있나요?
  A: Aspose 온라인 스토어에서 정식 라이선스를 구매할 수 있습니다.[여기](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

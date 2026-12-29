@@ -7,10 +7,6 @@ weight: 30
 url: /ko/net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 텍스트 및 보기 구성
 
 ## 소개
@@ -59,9 +55,3 @@ Tiff 압축을 선택할 때 Aspose.Tasks for .NET의 강력한 기능을 살펴
 정확한 프로젝트 타임라인 시각화를 위해 Gantt 차트 보기에서 기간 계층을 구성하려면 .NET용 Aspose.Tasks를 탐색하세요.
 ### [Aspose.Tasks에서 사용량 보기 구성](./usage-views/)
 .NET용 Aspose.Tasks에서 작업 사용량 보기를 구성하는 방법을 알아보세요. 세부 단계를 통해 프로젝트 시각화를 향상합니다. 지금 라이브러리를 다운로드하세요!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

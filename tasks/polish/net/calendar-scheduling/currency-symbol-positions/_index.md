@@ -61,10 +61,6 @@ url: /pl/net/calendar-scheduling/currency-symbol-positions/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak umieścić symbol waluty po kwocie w Aspose.Tasks
 
 ## Wprowadzenie
@@ -170,11 +166,3 @@ Kontrolowanie **currency symbol after amount** jest kluczowym elementem raportow
 - [Zarządzanie kolekcją kalendarzy w Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-collection/)
 - [Kolekcja wyjątków kalendarza w Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-exception-collection/)
 - [Obsługa stawek MS Project w Aspose.Tasks dla .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

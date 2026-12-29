@@ -73,10 +73,6 @@ url: /zh/java/calendars/make-standard/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中添加默认日历 aspose.tasks
 
 ## 介绍
@@ -191,10 +187,3 @@ A: 可以，您可以在 [Aspose 网站](https://purchase.aspose.com/buy) 上获
 - [使用 Aspose.Tasks for Java 将日历添加到项目](/tasks/java/calendars/create/)
 - [如何使用 Aspose.Tasks 在 Java 中设置项目日历](/tasks/java/calendars/properties/)
 - [使用 Aspose.Tasks for Java 创建自定义日历例外](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

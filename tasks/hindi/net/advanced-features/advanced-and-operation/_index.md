@@ -9,10 +9,6 @@ url: /hi/net/advanced-features/advanced-and-operation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में उन्नत AND ऑपरेशन
 
 ## Introduction
@@ -151,10 +147,3 @@ Aspose.Tasks for .NET एक मजबूत API है जो डेवलप�
 **अंतिम अपडेट:** 2026-03-16  
 **परीक्षित संस्करण:** Aspose.Tasks for .NET (latest)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

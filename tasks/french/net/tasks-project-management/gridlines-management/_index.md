@@ -7,10 +7,6 @@ weight: 24
 url: /fr/net/tasks-project-management/gridlines-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnalisez le quadrillage du projet avec Aspose.Tasks pour .NET
 
 ## Introduction
@@ -75,9 +71,3 @@ R : Absolument. Aspose.Tasks fournit de nombreuses options pour personnaliser le
 R : Certainement. Avec Aspose.Tasks, vous pouvez intégrer une logique pour ajuster dynamiquement les paramètres du quadrillage en fonction des données du projet ou de critères définis par l'utilisateur.
 ### Q : Où puis-je trouver davantage de ressources et d'assistance pour Aspose.Tasks pour .NET ?
  R : Vous pouvez explorer le[Documentation](https://reference.aspose.com/tasks/net/) pour des guides complets, visitez le[forum d'entraide](https://forum.aspose.com/c/tasks/15) pour obtenir de l'aide, ou envisagez d'obtenir un[permis temporaire](https://purchase.aspose.com/temporary-license/) pour une évaluation approfondie.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

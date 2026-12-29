@@ -7,10 +7,6 @@ weight: 18
 url: /cs/net/task-table-management/task-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa kolekcí úkolů v Aspose.Tasks
 
 ## Úvod
@@ -101,9 +97,3 @@ Absolutně! Aspose.Tasks poskytuje všestranné možnosti exportu, včetně PDF,
  Ano, můžete najít podporu a zapojit se do komunity na[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 ### Mohu získat dočasnou licenci pro Aspose.Tasks?
  Ano, můžete získat dočasnou licenci[tady](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /pt/net/advanced-features/assignment-view-column/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Múltiplas Colunas Personalizadas à Visualização de Atribuições no Aspose.Tasks
 
 ## Introdução
@@ -144,10 +140,3 @@ O segundo parâmetro do construtor `AssignmentViewColumn` controla a largura da 
 **Última atualização:** 2026-03-19  
 **Testado com:** Aspose.Tasks 24.12 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

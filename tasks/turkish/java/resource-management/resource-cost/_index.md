@@ -55,10 +55,6 @@ url: /tr/java/resource-management/resource-cost/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project'te Maliyetleri Yönetme Aspose.Tasks for Java ile
 
 ## Giriş
@@ -168,9 +164,3 @@ Aspose.Tasks, **30+ dosya formatını** (`.mpp`, `.xml` ve `.xlsx` dahil) destek
 - [Aspose.Tasks ile Maliyet Varyansını Hesaplama ve Atama Maliyetlerini Yönetme](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks'te Görevler için Bütçe, İş ve Maliyet Yönetimi](/tasks/java/task-properties/task-budget-work-cost/)
 - [Aspose.Tasks for Java ile projeye kaynak ekleme](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

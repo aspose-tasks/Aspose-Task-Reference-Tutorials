@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/project-management-integration/presentation-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में MS प्रोजेक्ट प्रेजेंटेशन को प्रारूपित करें
 
 ## परिचय
@@ -96,9 +92,3 @@ project.Save(DataDir + "ResourceSheetView_out.pdf", options);
 
 ### Q5: क्या मुझे परीक्षण उद्देश्यों के लिए अस्थायी लाइसेंस की आवश्यकता है?
  उ: यदि आपको परीक्षण या मूल्यांकन उद्देश्यों के लिए अस्थायी लाइसेंस की आवश्यकता है, तो आप यहां से एक प्राप्त कर सकते हैं[अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/) Aspose वेबसाइट पर।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

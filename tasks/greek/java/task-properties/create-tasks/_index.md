@@ -73,10 +73,6 @@ url: /el/java/task-properties/create-tasks/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε χρονοδιάγραμμα έργου με Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -196,10 +192,3 @@ Task subtask = task.getChildren().add("Subtask1");
 - [Ορισμός ημερομηνίας έναρξης έργου στο MS Project χρησιμοποιώντας Aspose.Tasks για Java](/tasks/java/project-properties/write-project-info/)
 - [Δημιουργία εξαρτήσεων εργασιών διαχείρισης έργου στο Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Πώς να προσθέσετε πόρο σε έργο και να δημιουργήσετε αναθέσεις πόρων στο Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

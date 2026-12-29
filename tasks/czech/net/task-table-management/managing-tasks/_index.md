@@ -7,10 +7,6 @@ weight: 15
 url: /cs/net/task-table-management/managing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa úkolů v Aspose.Tasks
 
 ## Úvod
@@ -150,9 +146,3 @@ Odpověď: Ano, Aspose.Tasks podporuje různé .NET frameworky, což zajišťuje
 A: Rozhodně! Aspose.Tasks poskytuje rozsáhlé možnosti přizpůsobení vlastností úloh. Další podrobnosti naleznete v dokumentaci.
 ### Otázka: Jak získám podporu pro Aspose.Tasks?
  A: Navštivte[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) za podporu komunity a diskuze.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

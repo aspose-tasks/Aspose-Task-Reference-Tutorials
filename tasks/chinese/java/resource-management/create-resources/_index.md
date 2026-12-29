@@ -66,10 +66,6 @@ url: /zh/java/resource-management/create-resources/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for Java 向 MS Project 添加资源
 
 ## 介绍
@@ -156,11 +152,3 @@ Resource resource = project.getResources().add("ResourceName");
 - [如何创建资源 – 使用 Aspose.Tasks for Java 进行资源管理](/tasks/java/resource-management/)
 - [使用 Aspose.Tasks for Java 管理 MS Project 资源成本](/tasks/java/resource-management/resource-cost/)
 - [如何向项目添加资源并在 Aspose.Tasks 中处理平衡延迟属性](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/view-wbs-code-configuration/configuring-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheersing van Microsoft-projectweergaven met Aspose.Tasks
 
 ## Invoering
@@ -84,9 +80,3 @@ Aspose.Tasks is primair ontworpen voor Microsoft Project en zorgt voor een naadl
  Absoluut, duik in de Aspose.Tasks-documentatie[hier](https://reference.aspose.com/tasks/net/) voor geavanceerde aanpassingsmogelijkheden.
 ### Waar kan ik Aspose.Tasks voor .NET kopen?
  Je kunt de bibliotheek kopen[hier](https://purchase.aspose.com/buy) voor een naadloze projectmanagementervaring.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

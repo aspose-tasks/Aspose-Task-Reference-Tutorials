@@ -75,10 +75,6 @@ url: /vi/java/currency/currency-codes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy mã tiền tệ java từ MS Project với Aspose.Tasks
 
 ## Giới thiệu
@@ -184,10 +180,3 @@ A: Giấy phép tạm thời có sẵn trên [trang web](https://purchase.aspose
 - [Thuộc tính Project Java – Đọc Metadata với Aspose.Tasks](/tasks/java/project-properties/)
 - [Cách Đọc Thông tin Dự án từ Microsoft Project với Aspose.Tasks cho Java](/tasks/java/project-properties/read-project-info/)
 - [Lấy Mã Outline của MS Project trong Aspose.Tasks](/tasks/java/project-file-operations/retrieve-outline-codes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

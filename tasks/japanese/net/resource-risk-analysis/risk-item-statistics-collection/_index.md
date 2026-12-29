@@ -7,10 +7,6 @@ weight: 22
 url: /ja/net/resource-risk-analysis/risk-item-statistics-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks で MS プロジェクトのリスク項目統計を収集する
 
 ## 導入
@@ -94,9 +90,3 @@ A: もちろん、Aspose.Tasks はエンタープライズ レベルのプロジ
 A: はい、Aspose.Tasks では、特定のプロジェクト要件やシナリオに合わせてリスク分析設定を柔軟に構成できます。
 ### Q: Aspose.Tasks ユーザーはテクニカル サポートを利用できますか?
  A: はい、Aspose.Tasks ユーザーは、Aspose を通じてテクニカル サポートにアクセスできます。[フォーラム](https://forum.aspose.com/c/tasks/15)、質問したり、問題を報告したり、コミュニティと交流したりできます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

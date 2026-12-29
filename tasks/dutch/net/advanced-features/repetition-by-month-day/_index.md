@@ -7,10 +7,6 @@ weight: 25
 url: /nl/net/advanced-features/repetition-by-month-day/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herhaling per maanddag in Aspose.Tasks
 
 ## Invoering
@@ -111,9 +107,3 @@ A3: Absoluut, Aspose.Tasks biedt een breed scala aan functies voor projectbeheer
 ### Vraag 5: Waar kan ik hulp zoeken als ik problemen tegenkom of vragen heb?
 
  A5: U kunt de bezoeken[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) om steun te zoeken bij de gemeenschap of het Aspose-team.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

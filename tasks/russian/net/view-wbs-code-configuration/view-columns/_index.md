@@ -7,10 +7,6 @@ weight: 12
 url: /ru/net/view-wbs-code-configuration/view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение столбцов представления MS Project с помощью Aspose.Tasks для .NET
 
 ## Введение
@@ -86,9 +82,3 @@ project.Save(OutDir + "WorkWithViewColumn_out.pdf", options);
  А:`MyTextStyleCallback` Класс демонстрирует, как настроить стили текста для улучшения визуального представления в определенных представлениях.
 ### Вопрос: Где я могу найти дополнительные ресурсы и документацию для Aspose.Tasks?
  О: Обратитесь к[Документация Aspose.Tasks](https://reference.aspose.com/tasks/net/) за подробные рекомендации и ресурсы.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

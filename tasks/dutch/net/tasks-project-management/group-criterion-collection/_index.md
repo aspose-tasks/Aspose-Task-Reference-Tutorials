@@ -7,10 +7,6 @@ weight: 28
 url: /nl/net/tasks-project-management/group-criterion-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer MS-projectgroepcriteria met Aspose.Tasks
 
 ## Invoering
@@ -132,9 +128,3 @@ A: Absoluut, u kunt meerdere criteria aan een groep toevoegen door ze allemaal t
 ### Vraag 5: Hoe kan ik ondersteuning krijgen als ik problemen tegenkom?
 
  A: Als u vragen heeft of problemen ondervindt, kunt u ondersteuning zoeken op het Aspose.Tasks-forum[hier](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

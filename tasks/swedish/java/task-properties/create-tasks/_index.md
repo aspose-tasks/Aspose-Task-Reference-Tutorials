@@ -73,10 +73,6 @@ url: /sv/java/task-properties/create-tasks/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar projektschema med Aspose.Tasks för Java
 
 ## Introduktion
@@ -199,10 +195,3 @@ Task subtask = task.getChildren().add("Subtask1");
 - [Ställ in projektets startdatum i MS Project med Aspose.Tasks för Java](/tasks/java/project-properties/write-project-info/)
 - [Skapa uppgiftsberoenden för projektledning i Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Hur man lägger till resurs i projekt och skapar resursallokeringar i Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

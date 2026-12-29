@@ -7,10 +7,6 @@ weight: 23
 url: /ko/net/tasks-project-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 프로젝트 관리 및 사용자 정의
 
 ## 소개
@@ -136,9 +132,3 @@ Aspose.Tasks를 사용하여 .NET에서 프로그래밍 방식으로 MS 프로�
 .NET용 Aspose.Tasks를 사용하여 Group Criterion MS 프로젝트 컬렉션을 관리하는 방법을 알아보세요. 개발자를 위한 단계별 가이드.
 ### [Aspose.Tasks를 사용하여 머리글 및 바닥글 정보 추출](./header-footer-information/)
 .NET용 Aspose.Tasks를 사용하여 MS 프로젝트 파일에서 머리글 및 바닥글 정보를 추출하는 방법을 알아보세요. 쉽고 효율적이며 개발자 친화적인 솔루션입니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

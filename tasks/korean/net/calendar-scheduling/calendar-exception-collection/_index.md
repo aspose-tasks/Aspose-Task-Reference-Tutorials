@@ -13,10 +13,6 @@ url: /ko/net/calendar-scheduling/calendar-exception-collection/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 표준 캘린더 설정 및 예외 처리
 
 ## 소개
@@ -171,10 +167,3 @@ A: 예, 특정 일정 요구에 맞게 예외 내 개별 날짜의 작업 시간
 **마지막 업데이트:** 2026-04-09  
 **테스트 환경:** Aspose.Tasks 24.12 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

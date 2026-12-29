@@ -47,10 +47,6 @@ url: /th/java/project-properties/write-project-info/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าวันที่เริ่มต้นโครงการใน MS Project ด้วย Aspose.Tasks for Java
 
 ## บทนำ
@@ -153,9 +149,3 @@ A: ได้, มีใบอนุญาตชั่วคราวสำหร
 - [วิธีตั้งปฏิทินโครงการด้วย Aspose.Tasks for Java](/tasks/java/calendars/properties/)
 - [วิธีอ่านข้อมูลโครงการจาก Microsoft Project ด้วย Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [โหลดไฟล์ MPP ด้วย Java - จัดการคุณสมบัติโครงการด้วย Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

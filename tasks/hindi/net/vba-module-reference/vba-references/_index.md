@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/vba-module-reference/vba-references/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वीबीए संदर्भ प्रबंधन में महारत हासिल करना - एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -85,9 +81,3 @@ foreach (var reference in project.VbaProject.References)
  उत्तर: दस्तावेज़ उपलब्ध है[यहाँ](https://reference.aspose.com/tasks/net/).
 ### प्रश्न: क्या मैं Aspose.Tasks खरीद सकता हूँ?
  उत्तर: हाँ, आप इसे खरीद सकते हैं[यहाँ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

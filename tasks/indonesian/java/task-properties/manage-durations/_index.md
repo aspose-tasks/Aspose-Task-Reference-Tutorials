@@ -10,10 +10,6 @@ url: /id/java/task-properties/manage-durations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Tugas ke Proyek dan Kelola Durasi dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -139,10 +135,3 @@ A: API akan memunculkan `ArgumentOutOfRangeException`. Selalu validasi bahwa dur
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Tasks for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

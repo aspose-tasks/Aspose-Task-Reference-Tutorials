@@ -17,9 +17,7 @@ Also "Quick Answers" -> "त्वरित उत्तर". Good.
 
 Make sure to keep markdown formatting.
 
-Now produce final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final answer.
 
 # Aspose.Tasks में Microsoft Project डेटाबेस के लिए सेटिंग्स
 
@@ -135,10 +133,3 @@ project.Save(OutDir + "ImportProjectDataFromDatabase_out.mpp", SaveFileFormat.Mp
 **अंतिम अपडेट:** 2026-03-14  
 **परीक्षण किया गया:** Aspose.Tasks 24.12 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

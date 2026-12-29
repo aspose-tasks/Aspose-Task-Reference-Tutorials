@@ -75,10 +75,6 @@ url: /java/calendar-exceptions/define-weekdays/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schedule Non Working Days – Create Project Calendar Aspose
 
 ### Introduction
@@ -209,11 +205,3 @@ By following these steps you now know how to **schedule non working days** by cr
 - [Add calendar to project with Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Create Calendar Exception Aspose for Java](/tasks/java/calendar-exceptions/add-remove/)
 - [How to Set Calendar and Define Weekdays in MS Project with Aspose.Tasks](/tasks/java/calendars/define-weekdays/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

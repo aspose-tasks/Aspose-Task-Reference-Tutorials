@@ -53,10 +53,6 @@ url: /hi/java/project-management/determine-version/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोजेक्ट संस्करण कैसे प्राप्त करें – Aspose Tasks Java ट्यूटोरियल
 
 इस **Aspose Tasks Java ट्यूटोरियल** में आप Microsoft Project फ़ाइल का **प्रोजेक्ट संस्करण कैसे प्राप्त करें** और Aspose.Tasks लाइब्रेरी फॉर Java का उपयोग करके **अंतिम सहेजा गया दिनांक कैसे प्राप्त करें** सीखेंगे। फ़ाइल संस्करण और सहेजने का टाइमस्टैम्प जानने से आप संगतता समस्याओं से बच सकते हैं, माइग्रेशन नीतियों को लागू कर सकते हैं, और सटीक ऑडिट लॉग रख सकते हैं। हम हर चरण को—पर्यावरण सेटअप से लेकर संस्करण और दिनांक प्रिंट करने तक—विस्तार से दिखाएंगे, ताकि आप इस जाँच को किसी भी Java एप्लिकेशन में आत्मविश्वास के साथ एम्बेड कर सकें।
@@ -173,14 +169,8 @@ A: पुराने फ़ाइल को लोड करें, फिर `
 **परीक्षित संस्करण:** Aspose.Tasks for Java 24.11  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [MS Project में प्रोजेक्ट प्रारंभ तिथि सेट करें Aspose.Tasks for Java का उपयोग करके](/tasks/java/project-properties/write-project-info/)
 - [Aspose.Tasks for Java के साथ माइक्रोसॉफ्ट प्रोजेक्ट डेटाबेस पढ़ें](/tasks/java/project-data-reading/read-project-database/)
 - [Aspose.Tasks for Java के साथ प्रोजेक्ट को टेम्प्लेट, CSV, और टेक्स्ट के रूप में सहेजें](/tasks/java/project-file-operations/save-csv-text-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

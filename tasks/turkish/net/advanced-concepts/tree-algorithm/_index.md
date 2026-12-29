@@ -9,10 +9,6 @@ url: /tr/net/advanced-concepts/tree-algorithm/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te Ağaç Algoritmasıyla Projeye Kaynak Ekleme
 
 ## Giriş
@@ -159,10 +155,3 @@ A: Her kaynağı `project.ResourceAssignments.Add(task, resource)` ile ekleyin; 
 **Son Güncelleme:** 2026-03-19  
 **Test Edilen:** Aspose.Tasks 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

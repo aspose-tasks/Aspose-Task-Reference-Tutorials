@@ -7,10 +7,6 @@ weight: 23
 url: /cs/net/task-table-management/task-start-date-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace typů dat zahájení úlohy v Aspose.Tasks
 
 V dynamickém světě projektového řízení je nastavení správného data zahájení úkolů zásadní. Aspose.Tasks for .NET poskytuje výkonné řešení pro snadnou konfiguraci typů dat zahájení úloh. V tomto tutoriálu vás provedeme celým procesem a rozdělíme jej do jednoduchých kroků, abychom zajistili bezproblémovou integraci.
@@ -58,9 +54,3 @@ Ano, datum zahájení pro každý úkol můžete individuálně upravit pomocí 
  Viz dokumentace[tady](https://reference.aspose.com/tasks/net/) pro hloubkový náhled do Aspose.Tasks pro .NET.
 ### Q5: Mohu získat dočasnou licenci pro Aspose.Tasks?
  Ano, můžete získat dočasnou licenci[tady](https://purchase.aspose.com/temporary-license/) pro účely testování a hodnocení.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

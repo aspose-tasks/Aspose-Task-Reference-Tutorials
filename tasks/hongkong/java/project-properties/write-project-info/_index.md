@@ -46,10 +46,6 @@ url: /zh-hant/java/project-properties/write-project-info/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for Java 在 MS Project 中設定專案開始日期
 
 ## 介紹
@@ -154,9 +150,3 @@ project.save(dataDir + "project3.xml", SaveFileFormat.Xml);
 - [如何使用 Aspose.Tasks for Java 設定專案行事曆](/tasks/java/calendars/properties/)
 - [如何使用 Aspose.Tasks for Java 從 Microsoft Project 讀取專案資訊](/tasks/java/project-properties/read-project-info/)
 - [載入 MPP 檔案（Java）- 使用 Aspose.Tasks 管理專案屬性](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

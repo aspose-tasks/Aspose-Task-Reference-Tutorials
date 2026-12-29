@@ -66,10 +66,6 @@ url: /zh/java/task-links/predecessor-successor-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for Java 管理项目任务依赖
 
 ## 简介
@@ -171,11 +167,3 @@ for (TaskLink tsklnk : allinks) {
 - [Create Project Management Task Dependencies in Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Set Project Start Date and Manage Parent and Child Tasks in Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Read and Set Task Priorities with Aspose.Tasks for Java](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

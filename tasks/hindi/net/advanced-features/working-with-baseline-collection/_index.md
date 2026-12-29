@@ -13,10 +13,6 @@ url: /hi/net/advanced-features/working-with-baseline-collection/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks बेसलाइन कलेक्शन के साथ सभी बेसलाइन हटाएँ
 
 ## परिचय
@@ -142,10 +138,3 @@ foreach (var baseline in baselines)
 **अंतिम अपडेट:** 2026-04-06  
 **परीक्षित संस्करण:** Aspose.Tasks 24.12 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hu/net/advanced-concepts/image-saving/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk képeket az Aspose.Tasks for .NET használatával
 
 ## Bevezetés
@@ -170,10 +166,3 @@ A5: Igen, ingyenes próbaverziót szerezhet az Aspose.Tasks‑hez a [itt](https:
 **Utolsó frissítés:** 2026-03-05  
 **Tesztelve:** Aspose.Tasks 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

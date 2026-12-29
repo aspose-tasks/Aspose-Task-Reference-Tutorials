@@ -13,10 +13,6 @@ url: /hi/net/advanced-features/styling-bar/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में बार स्टाइलिंग कैसे बदलें
 
 ## परिचय
@@ -177,10 +173,3 @@ A5: हाँ, आप Aspose.Tasks for .NET API का उपयोग करक
 **अंतिम अपडेट:** 2026-04-06  
 **परीक्षण किया गया:** Aspose.Tasks 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

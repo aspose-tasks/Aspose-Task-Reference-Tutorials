@@ -59,10 +59,6 @@ url: /ru/java/resource-management/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать ресурсы в MS Project с помощью Aspose.Tasks для Java
 
 ## Введение
@@ -218,15 +214,8 @@ A: Конечно. Вы можете определить пользовател
 **Тестировано с:** Aspose.Tasks for Java (latest 2026 release)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебные материалы
 
 - [Управление стоимостью ресурсов MS Project с Aspose.Tasks для Java](/tasks/java/resource-management/resource-cost/)
 - [Как рассчитать отклонение стоимости и управлять затратами назначений с Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Как добавить ресурс в проект и обработать свойства задержки уровневания в Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

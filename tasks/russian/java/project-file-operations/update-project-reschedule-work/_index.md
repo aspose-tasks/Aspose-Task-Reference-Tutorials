@@ -10,10 +10,6 @@ url: /ru/java/project-file-operations/update-project-reschedule-work/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Перепланировать незавершённую работу и обновить файлы MS Project с помощью Aspose.Tasks
 
 ## Введение
@@ -129,10 +125,3 @@ A: Конечно. Используйте `SaveFileFormat.MPP` для сохра
 **Последнее обновление:** 2026-03-29  
 **Тестировано с:** Aspose.Tasks for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

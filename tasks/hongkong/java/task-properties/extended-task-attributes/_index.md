@@ -8,10 +8,6 @@ url: /zh-hant/java/task-properties/extended-task-attributes/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for Java 讀取擴充任務屬性
 
 ## 簡介
@@ -123,10 +119,3 @@ switch (ea.getAttributeDefinition().getCfType()) {
 **最後更新：** 2026-01-28  
 **測試環境：** Aspose.Tasks Java API（最新穩定版）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

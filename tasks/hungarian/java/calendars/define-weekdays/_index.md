@@ -76,10 +76,6 @@ url: /hu/java/calendars/define-weekdays/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a naptárat az MS Projectben és definiáljuk a hétköznapokat
 
 Ebben az útmutatóban megtanulja, hogyan állítsa be a naptárat egy MS Project fájlban programozott módon, definiálja a hétköznapokat, és testreszabott munkanapokat konfiguráljon az Aspose.Tasks Java könyvtár segítségével. Akár ütemező motor fejlesztésén dolgozik, ERP rendszerekkel integrál, vagy projekttervet kell generálnia a Microsoft Project megnyitása nélkül, az alábbi lépések megmutatják, hogyan hozhat létre egy naptárat, állíthat be napi munkaórákat, és adhat hozzá hétvégi munkanapokat néhány kódsorral.
@@ -210,10 +206,3 @@ Most már tudja, **hogyan állítsa be a naptárat** az MS Projectben, definiál
 - [Naptár hozzáadása projekthez az Aspose.Tasks for Java használatával](/tasks/java/calendars/create/)
 - [Munkanapok és munkaórák meghatározása az Aspose.Tasks segítségével](/tasks/java/calendars/working-hours/)
 - [Ünnepnapok hozzáadása a naptárhoz és mentés MPP formátumban az Aspose.Tasks használatával](/tasks/java/calendars/update-to-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

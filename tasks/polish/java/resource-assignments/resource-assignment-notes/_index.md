@@ -71,10 +71,6 @@ url: /pl/java/resource-assignments/resource-assignment-notes/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać notatki do przydziałów zasobów w Aspose.Tasks
 
 ## Wprowadzenie
@@ -193,11 +189,3 @@ Postępując zgodnie z tymi krokami, teraz wiesz **jak dodać notatki do przydzi
 - [Dodaj zasób do projektu przy użyciu Aspose.Tasks dla Java](/tasks/java/resource-management/create-resources/)
 - [Jak dodać zasób do projektu i obsłużyć właściwości opóźnienia poziomowania w Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
 - [Jak zatrzymać przydział i wznowić przydziały zasobów w Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

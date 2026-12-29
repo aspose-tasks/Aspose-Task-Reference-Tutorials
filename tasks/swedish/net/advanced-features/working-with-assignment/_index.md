@@ -7,10 +7,6 @@ weight: 13
 url: /sv/net/advanced-features/working-with-assignment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med uppdrag i Aspose.Tasks
 
 ## Introduktion
@@ -115,9 +111,3 @@ S4: Ja, som visas i denna handledning kan du ställa in olika konturer som sköl
 ### F5: Var kan jag hitta stöd för Aspose.Tasks-relaterade frågor?
 
 S5: Du kan hitta support på[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) där experter och samhällsmedlemmar aktivt engagerar sig i diskussioner.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

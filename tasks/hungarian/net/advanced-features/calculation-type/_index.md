@@ -10,10 +10,6 @@ url: /hu/net/advanced-features/calculation-type/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a számítási típust az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -133,10 +129,3 @@ A5: A [Aspose.Tasks for .NET](https://reference.aspose.com/tasks/net/) dokument�
 **Utoljára frissítve:** 2026-03-24  
 **Tesztelt verzió:** Aspose.Tasks for .NET (legújabb kiadás)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ url: /pt/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciar Orçamento de Atribuição Java com Aspose.Tasks
 
 ## Introdução
@@ -187,11 +183,3 @@ A: Os valores de orçamento são armazenados como quantias numéricas; você pod
 - [Como Calcular Variação de Custos e Gerenciar Custos de Atribuição com Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Monitoramento de Custos do Projeto com Aspose.Tasks - Horas Extras e Trabalho](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Gerenciar Custos de Recursos do MS Project com Aspose.Tasks para Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

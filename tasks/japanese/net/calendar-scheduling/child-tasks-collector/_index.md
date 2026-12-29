@@ -14,10 +14,6 @@ url: /ja/net/calendar-scheduling/child-tasks-collector/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks で子タスクコレクターを作成する
 
 ## はじめに
@@ -130,10 +126,3 @@ A: もちろんです！[リリースページ](https://releases.aspose.com/) �
 **最終更新日:** 2026-04-13  
 **テスト環境:** Aspose.Tasks 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 24
 url: /ja/net/task-table-management/task-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET のタスク使用状況ビューをマスターする
 
 ## 導入
@@ -81,9 +77,3 @@ Aspose.Tasks は、GanttChart、ResourceUsage などを含むさまざまなプ�
 もちろん、プロジェクト内の個々のタスクのタイムスケール設定をカスタマイズすることもできます。
 ### Aspose.Tasks のサポートを受けたり支援を求めたりするにはどうすればよいですか?
 訪問[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)コミュニティのサポートと指導のために。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

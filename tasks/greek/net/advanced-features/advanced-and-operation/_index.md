@@ -10,10 +10,6 @@ url: /el/net/advanced-features/advanced-and-operation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προχωρημένη Λειτουργία AND στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -150,10 +146,3 @@ A: Ναι—αντικαταστήστε το `Task` με το `Resource` και
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Tasks for .NET (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

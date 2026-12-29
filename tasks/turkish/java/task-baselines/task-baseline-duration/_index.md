@@ -67,10 +67,6 @@ url: /tr/java/task-baselines/task-baseline-duration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proje ilerlemesini izlemek için temel süreyi nasıl ayarlarsınız
 
 ## Giriş
@@ -204,11 +200,3 @@ C: Aspose.Tasks tek‑proje .mpp dosyalarıyla çalışır. Çoklu‑proje senar
 - [Görev Listesi Oluştur Java – Aspose.Tasks kullanarak MS Project Temeli](/tasks/java/task-baselines/create-task-baseline/)
 - [MPP Projesi Oluştur Java – Aspose.Tasks ile Görev İlerlemesini Değiştir](/tasks/java/task-properties/change-progress/)
 - [Proje Yönetimi Temeli – Aspose.Tasks ile Görev Zamanlaması](/tasks/java/task-baselines/baseline-task-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

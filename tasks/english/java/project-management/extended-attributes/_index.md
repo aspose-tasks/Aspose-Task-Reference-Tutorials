@@ -14,10 +14,6 @@ keywords:
 - define extended attribute
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add custom column with Aspose.Tasks: Handle extended attributes
 
 In modern project‑management solutions you often need to **add custom column** data that isn’t covered by the out‑of‑the‑box MS Project fields. Aspose.Tasks for Java gives you a clean API to **create custom field** definitions, attach them to tasks, and persist the changes back to the project file. In this hands‑on guide we’ll walk through every step—from defining the extended attribute to saving the project—so you can start customizing your schedules today.
@@ -193,14 +189,6 @@ A: Custom columns saved in newer Aspose.Tasks versions remain readable by older 
 
 ## Related Tutorials
 
-- [Add Extended Attributes to Tasks in Aspose.Tasks]({{< relref "java/task-properties/add-extended-attributes/_index.md" >}})
-- [How to Create Project – Set New Task Attributes with Aspose.Tasks]({{< relref "java/project-file-operations/set-attributes-new-tasks/_index.md" >}})
-- [How to Create View - Custom MS Project Views in Aspose.Tasks]({{< relref "java/project-file-operations/custom-views/_index.md" >}})
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Add Extended Attributes to Tasks in Aspose.Tasks](../../task-properties/add-extended-attributes/)
+- [How to Create Project – Set New Task Attributes with Aspose.Tasks](../../project-file-operations/set-attributes-new-tasks/)
+- [How to Create View - Custom MS Project Views in Aspose.Tasks](../../project-file-operations/custom-views/)

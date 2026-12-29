@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/resource-risk-analysis/managing-resource-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Proje Kaynağı Koleksiyonunu Yönetme
 
 ## giriiş
@@ -105,9 +101,3 @@ C: Evet, Aspose.Tasks çoklu iş parçacığını destekleyerek performansı art
 ### S: Aspose.Tasks kullanıcıları için teknik destek mevcut mu?
 
  C: Evet, Aspose.Tasks kullanıcıları teknik desteğe forum aracılığıyla erişebilirler[Burada](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

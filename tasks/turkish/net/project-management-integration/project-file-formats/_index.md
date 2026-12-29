@@ -7,10 +7,6 @@ weight: 18
 url: /tr/net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile MS Project Dosya İşleme konusunda uzmanlaşmak
 
 ## giriiş
@@ -58,9 +54,3 @@ C: Aspose.Tasks kesinlikle proje verilerini yönetmek için görevler, kaynaklar
 C: Evet, Aspose.Tasks'ı kullanarak özel proje alanlarıyla çalışabilir ve özel alan ekleme, güncelleme veya kaldırma gibi işlemleri gerçekleştirebilirsiniz.
 ### S: Aspose.Tasks'ı kullanarak proje raporları oluşturabilir miyim?
 C: Evet, Aspose.Tasks programlı olarak çeşitli türde proje raporları oluşturmanıza olanak sağlar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

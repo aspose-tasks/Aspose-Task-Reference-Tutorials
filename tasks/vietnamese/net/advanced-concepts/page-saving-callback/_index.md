@@ -17,9 +17,7 @@ Now the closing shortcodes.
 
 Make sure to keep all shortcodes exactly.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Triển khai callback lưu trang trong Aspose.Tasks
 
@@ -150,10 +148,3 @@ A: Bạn có thể truy cập [diễn đàn Aspose.Tasks](https://forum.aspose.c
 **Cập nhật lần cuối:** 2026-03-16  
 **Đã kiểm tra với:** Aspose.Tasks 24.12 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /id/net/advanced-features/repetition-by-month-week-day/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Pengulangan di Aspose.Tasks (Bulan, Minggu, Hari)
 
 ## Pendahuluan
@@ -153,10 +149,3 @@ A5: Anda dapat merujuk ke [dokumentasi](https://reference.aspose.com/tasks/net/)
 **Terakhir Diperbarui:** 2026-04-01  
 **Diuji Dengan:** Aspose.Tasks 24.11 for .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

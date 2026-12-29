@@ -58,10 +58,6 @@ url: /sv/java/project-configuration/create-save-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här använder du aspose: skapa och spara ett tomt projekt till en ström
 
 ## Introduktion
@@ -187,11 +183,3 @@ A: Biblioteket validerar automatiskt utdata mot det officiella schemat när du s
 - [Ställ in projektets startdatum i MS Project med Aspose.Tasks för Java](/tasks/java/project-properties/write-project-info/)
 - [Hur man sparar projekt som PDF med Aspose.Tasks – Exportguide](/tasks/java/project-file-operations/save-as-pdf/)
 - [Hur man skapar projekt aspose.tasks – Sätt nya uppgiftsegenskaper](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

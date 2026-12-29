@@ -69,10 +69,6 @@ url: /vi/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Theo dõi ngân sách dự án với các loại tích luỹ chi phí trong Aspose.Tasks
 
 ## Giới thiệu
@@ -173,15 +169,8 @@ A: Không, thư viện hiện chỉ hỗ trợ bốn loại tích luỹ có sẵ
 **Kiểm tra với:** Aspose.Tasks 24.8 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Lịch và Lập lịch Aspose.Tasks](/tasks/net/calendar-scheduling/)
 - [Xử lý mức giá MS Project với Aspose.Tasks cho .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [Quản lý tài nguyên MS Project một cách dễ dàng với Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

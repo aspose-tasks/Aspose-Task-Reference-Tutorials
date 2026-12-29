@@ -66,9 +66,7 @@ But we must keep the same format: **Last Updated:** 2026-03-16 etc. Should trans
 
 Let's translate.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Implementacja wywołania zwrotnego zapisu strony w Aspose.Tasks
 
@@ -201,10 +199,3 @@ A: Możesz odwiedzić [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) 
 **Ostatnia aktualizacja:** 2026-03-16  
 **Testowane z:** Aspose.Tasks 24.12 dla .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

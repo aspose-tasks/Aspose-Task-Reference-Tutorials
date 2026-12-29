@@ -7,10 +7,6 @@ weight: 11
 url: /net/rate-recurring-tasks/rate-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master MS Project Rates with Aspose.Tasks
 
 ## Introduction
@@ -116,10 +112,3 @@ A: Yes, you can find comprehensive documentation and access to support forums on
 A: Yes, you can avail of a free trial of Aspose.Tasks for .NET to evaluate its features and compatibility with your requirements.
 ### Q: How can I purchase a license for Aspose.Tasks for .NET?
 A: You can purchase a license for Aspose.Tasks for .NET from the [website](https://purchase.aspose.com/temporary-license/), which provides flexible licensing options to suit your needs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

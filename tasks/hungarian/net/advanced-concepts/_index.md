@@ -10,10 +10,6 @@ url: /hu/net/advanced-concepts/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldal mentési visszahívás implementálása az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -114,12 +110,6 @@ Tanuld meg, hogyan kezeld hatékonyan a nullable bool típusokat az Aspose.Tasks
 Tanuld meg, hogyan dolgozz hatékonyan OLE objektumokkal .NET alkalmazásokban az Aspose.Tasks segítségével, bővítve projektmenedzsment képességeidet.
 ### [OLE objektumok gyűjteménye az Aspose.Tasks-ben](./ole-object-collection/)
 Tanuld meg, hogyan kezeld az OLE objektumokat az Aspose.Tasks for .NET-ben ezzel az átfogó útmutatóval. Mesteri szinten kezeld a beágyazott fájlokat projektdokumentumokban könnyedén.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Gyakran Ismételt Kérdések
 

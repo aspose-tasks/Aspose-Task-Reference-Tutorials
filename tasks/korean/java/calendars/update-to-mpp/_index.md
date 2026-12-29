@@ -79,10 +79,6 @@ url: /ko/java/calendars/update-to-mpp/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 휴일을 캘린더에 추가하고 Aspose.Tasks로 MPP 저장
 
 ## 소개
@@ -212,13 +208,7 @@ A: Aspose 웹사이트를 통해 임시 라이선스를 요청할 수 있습니�
 **테스트 환경:** Aspose.Tasks for Java 24.12  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 - [Aspose.Tasks for Java를 사용하여 프로젝트에 캘린더 추가](/tasks/java/calendars/create/)
 - [MS Project 캘린더에서 평일 정의 방법 – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Aspose.Tasks for Java로 사용자 지정 캘린더 예외 만들기](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

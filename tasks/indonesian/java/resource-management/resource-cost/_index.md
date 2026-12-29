@@ -55,10 +55,6 @@ url: /id/java/resource-management/resource-cost/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengelola Biaya di MS Project dengan Aspose.Tasks untuk Java
 
 ## Pendahuluan
@@ -168,9 +164,3 @@ A: Anda dapat mengunduh lisensi evaluasi 30‑hari dari situs web Aspose untuk m
 - [Cara Menghitung Variansi Biaya dan Mengelola Biaya Penugasan dengan Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Manajemen Anggaran, Pekerjaan, dan Biaya untuk Tugas di Aspose.Tasks](/tasks/java/task-properties/task-budget-work-cost/)
 - [Menambahkan sumber daya ke proyek dengan Aspose.Tasks untuk Java](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

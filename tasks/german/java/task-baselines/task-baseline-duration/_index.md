@@ -67,10 +67,6 @@ url: /de/java/task-baselines/task-baseline-duration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Basislänge festlegt, um den Projektfortschritt zu verfolgen
 
 ## Einführung
@@ -205,11 +201,3 @@ Sie finden Unterstützung für Aspose.Tasks im [Aspose.Tasks‑Forum](https://fo
 - [Aufgabenliste in Java erstellen – MS Project‑Basislinie mit Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
 - [MPP‑Projekt in Java erstellen – Aufgabenfortschritt mit Aspose.Tasks ändern](/tasks/java/task-properties/change-progress/)
 - [Projektmanagement‑Basislinie – Aufgabenplanung mit Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

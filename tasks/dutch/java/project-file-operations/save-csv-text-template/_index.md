@@ -48,10 +48,6 @@ url: /nl/java/project-file-operations/save-csv-text-template/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export MPP naar CSV, Tekst & Sjabloon met Aspose.Tasks voor Java
 
 ## Inleiding
@@ -175,9 +171,3 @@ A: Het is volledig cross‑platform en werkt op Windows, macOS en Linux met elke
 - [Hoe een MPP‑bestand maken – Leeg project maken & opslaan in MPP‑formaat met Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [MPP‑bestand laden Java - Projecteigenschappen beheren met Aspose.Tasks](/tasks/java/project-management/default-properties/)
 - [Hoe MPP exporteren naar Excel met Aspose.Tasks voor Java](/tasks/java/project-file-operations/save-data-to-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

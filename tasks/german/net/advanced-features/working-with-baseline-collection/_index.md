@@ -13,10 +13,6 @@ url: /de/net/advanced-features/working-with-baseline-collection/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle Baselines mit Aspose.Tasks Baseline Collection löschen
 
 ## Einführung
@@ -142,10 +138,3 @@ In diesem Leitfaden haben wir gezeigt, wie man **alle Baselines** einer Ressourc
 **Zuletzt aktualisiert:** 2026-04-06  
 **Getestet mit:** Aspose.Tasks 24.12 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

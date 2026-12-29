@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/text-view-configuration/text-item-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textobjekttyp Anpassningsguide i Aspose.Tasks
 
 ## Introduktion
@@ -80,9 +76,3 @@ Grattis! Du har precis skrapat på ytan för att hantera textobjekttyper i Aspos
 S: Utforska fler självstudier i Aspose.Tasks-dokumentationen.
 ### F: Var kan jag köpa Aspose.Tasks för .NET?
  S: Köp biblioteket[här](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

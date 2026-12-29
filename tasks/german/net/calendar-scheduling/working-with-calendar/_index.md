@@ -7,10 +7,6 @@ weight: 10
 url: /de/net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeiten mit dem Kalender in Aspose.Tasks
 
 ## Einführung
@@ -503,9 +499,3 @@ A4: Ja, Sie können mit Aspose.Tasks für .NET-APIs benutzerdefinierte Kalender 
 ### F5: Kann ich Informationen zu Kalenderausnahmen aus Projektdateien abrufen?
 
 A5: Ja, Sie können mit Aspose.Tasks für .NET problemlos Informationen zu Kalenderausnahmen aus Projektdateien abrufen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

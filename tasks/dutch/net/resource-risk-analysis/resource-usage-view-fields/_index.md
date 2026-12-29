@@ -7,10 +7,6 @@ weight: 16
 url: /nl/net/resource-risk-analysis/resource-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verzameling van weergavevelden voor resourcegebruik in Aspose.Tasks
 
 ## Invoering
@@ -73,9 +69,3 @@ EEN: Absoluut! Aspose.Tasks voor .NET biedt uitgebreide functionaliteit voor het
  A: Ja, u kunt toegang krijgen tot een gratis proefversie van de[website](https://releases.aspose.com/).
 ### Vraag: Hoe kan ik een tijdelijke licentie verkrijgen voor Aspose.Tasks voor .NET?
  A: U kunt een tijdelijke licentie verkrijgen bij de[aankooppagina](https://purchase.aspose.com/temporary-license/) voor evaluatiedoeleinden.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

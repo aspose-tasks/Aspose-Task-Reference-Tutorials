@@ -48,10 +48,6 @@ url: /ja/java/formulas/evaluation-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks の数式で拡張属性を追加する方法
 
 ## はじめに
@@ -159,11 +155,3 @@ A: はい、テスト目的で使用できる一時ライセンスを Aspose の
 - [Java プロジェクト管理におけるカスタム列と拡張属性](/tasks/java/project-management/extended-attributes/)
 - [Aspose.Tasks for Java で拡張タスク属性を読み取る](/tasks/java/task-properties/extended-task-attributes/)
 - [Aspose.Tasks for Java の使用方法 – リソース割り当てに拡張属性を追加](/tasks/java/resource-assignments/add-extended-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

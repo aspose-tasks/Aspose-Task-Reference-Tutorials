@@ -69,10 +69,6 @@ url: /sv/java/calendar-exceptions/handle-occurrences/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa kalenderundantag Java
 
 ## Introduktion
@@ -178,11 +174,3 @@ Genom att följa denna **java calendar tutorial** vet du nu hur du **skapar kale
 - [Skapa kalenderundantag Aspose för Java](/tasks/java/calendar-exceptions/add-remove/)
 - [Hämta kalenderundantag med Aspose.Tasks – asp tasks java tutorial](/tasks/java/calendar-exceptions/retrieve/)
 - [Skapa anpassade kalenderundantag med Aspose.Tasks för Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /vi/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt ngày bắt đầu dự án và quản lý nhiệm vụ cha và con trong Aspose.Tasks
 
 ## Giới thiệu
@@ -159,10 +155,3 @@ Tài liệu có sẵn [tại đây](https://reference.aspose.com/tasks/java/).
 **Cập nhật lần cuối:** 2026-02-23  
 **Đã kiểm tra với:** Aspose.Tasks cho Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /zh/java/project-management/update-mpp/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 中添加任务并更新 MPP 文件
 
 ## 介绍
@@ -173,11 +169,3 @@ project.save(dataDir + "AfterLinking.mpp", SaveFileFormat.Mpp);
 - [如何创建 MPP 文件 – 使用 Aspose.Tasks 创建并保存空项目为 MPP 格式](/tasks/java/project-configuration/create-save-mpp/)
 - [如何创建项目 – 使用 Aspose.Tasks 设置新任务属性](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Java 创建任务列表 – 使用 Aspose.Tasks 设置 MS Project 基线](/tasks/java/task-baselines/create-task-baseline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

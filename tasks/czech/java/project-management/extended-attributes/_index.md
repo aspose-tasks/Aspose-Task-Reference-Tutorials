@@ -7,10 +7,6 @@ weight: 13
 url: /cs/java/project-management/extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování rozšířených atributů v projektech Aspose.Tasks
 
 ## Úvod
@@ -92,9 +88,3 @@ Odpověď: Aspose.Tasks vám samozřejmě umožňuje definovat vlastní typy roz
  Odpověď: Komplexní dokumentaci najdete na webu Aspose.Tasks[dokumentace](https://reference.aspose.com/tasks/java/).
 ### Otázka: Je pro uživatele Aspose.Tasks k dispozici technická podpora?
  Odpověď: Ano, k technické podpoře můžete přistupovat prostřednictvím fóra Aspose.Tasks[webová stránka](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

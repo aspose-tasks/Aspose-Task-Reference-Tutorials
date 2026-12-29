@@ -7,10 +7,6 @@ weight: 22
 url: /hu/net/tasks-project-management/gantt-chart-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A Gantt-diagram nézeteinek elsajátítása az Aspose.Tasks programban
 
 ## Bevezetés
@@ -115,9 +111,3 @@ V: Az Aspose.Tasks teljes mértékben támogatja a Gantt-diagram nézetek többf
 V: Igen, az Aspose.Tasks fejlett ütemezési algoritmusokat biztosít az összetett projektütemezések hatékony kezelésére.
 ### K: Van olyan közösségi fórum, ahol segítséget kérhetek, vagy megoszthatom az Aspose.Tasks-szal kapcsolatos tapasztalataimat?
  V: Igen, meglátogathatja a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) kapcsolatba léphet más felhasználókkal, kérdéseket tehet fel, és megoldásokat találhat kérdéseire.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

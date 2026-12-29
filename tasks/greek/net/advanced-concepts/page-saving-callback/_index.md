@@ -10,10 +10,6 @@ url: /el/net/advanced-concepts/page-saving-callback/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υλοποίηση της κλήσης αποθήκευσης σελίδας στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -145,10 +141,3 @@ A: Μπορείτε να επισκεφθείτε το [Aspose.Tasks forum](http
 **Τελευταία ενημέρωση:** 2026-03-16  
 **Δοκιμάστηκε με:** Aspose.Tasks 24.12 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /cs/net/tasks-project-management/gantt-bar-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobení stylů Ganttových pruhů pomocí Aspose.Tasks
 
 ## Úvod
@@ -74,9 +70,3 @@ Odpověď: Aspose.Tasks nabízí kompatibilitu s různými verzemi Microsoft Pro
 Odpověď: Ano, pomocí rozhraní API Aspose.Tasks můžete vytvářet nové vlastní styly pruhů a upravovat jejich vlastnosti podle potřeb vašeho projektu.
 ### Otázka: Podporuje Aspose.Tasks jiné funkce projektového řízení kromě Ganttových diagramů?
 Odpověď: Ano, Aspose.Tasks poskytuje komplexní sadu funkcí pro práci s daty projektového řízení, včetně plánování úloh, správy zdrojů a projektové analýzy.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

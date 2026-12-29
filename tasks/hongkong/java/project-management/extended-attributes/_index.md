@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/java/project-management/extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 處理 Aspose.Tasks 專案中的擴充屬性
 
 ## 介紹
@@ -92,9 +88,3 @@ prj.save(dataDir + "project5.xml", SaveFileFormat.Xml);
 答：您可以在 Aspose.Tasks 網站上找到全面的文檔[文件](https://reference.aspose.com/tasks/java/).
 ### Q：Aspose.Tasks 用戶可以獲得技術支援嗎？
 答：是的，您可以透過 Aspose.Tasks 論壇獲得技術支持[網站](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

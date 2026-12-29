@@ -8,10 +8,6 @@ url: /zh/java/project-file-operations/replace-calendar/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中替换日历 – 添加日历 MS Project
 
 ## 介绍
@@ -142,10 +138,3 @@ A: 您可以访问 Aspose.Tasks 论坛 [here](https://forum.aspose.com/c/tasks/1
 **最后更新：** 2026-03-27  
 **测试环境：** Aspose.Tasks for Java 24.10  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

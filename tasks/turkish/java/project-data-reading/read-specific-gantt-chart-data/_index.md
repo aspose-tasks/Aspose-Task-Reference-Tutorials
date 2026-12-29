@@ -70,10 +70,6 @@ url: /tr/java/project-data-reading/read-specific-gantt-chart-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da gantt’i pdf’ye dışa aktar – belirli verileri çıkarma
 
 ## Giriş
@@ -206,8 +202,6 @@ C: `project.save("output.mpp");` metodunu çağırarak yapılan tüm değişikli
 **Test Edilen Versiyon:** Aspose.Tasks for Java 24.12  
 **Yazar:** Aspose  
 
-
-
 ```java
 import com.aspose.tasks.DateLabel;
 import com.aspose.tasks.DayType;
@@ -279,11 +273,3 @@ System.out.println("BottomTimescaleTier.Count: " + view.getBottomTimescaleTier()
 - [Aspose.Tasks ile Projeyi PDF olarak Kaydet – Dışa Aktarma Kılavuzu](/tasks/java/project-file-operations/save-as-pdf/)
 - [Proje PDF Oluştur – Gantt Şeması Zaman Ölçeğini Özelleştir](/tasks/java/project-file-operations/set-time-scale-count/)
 - [Aspose.Tasks ile Projeyi PDF’ye Dışa Aktar ve Görev Listesi ile Altbilgi Arasındaki Boşluğu Azalt](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

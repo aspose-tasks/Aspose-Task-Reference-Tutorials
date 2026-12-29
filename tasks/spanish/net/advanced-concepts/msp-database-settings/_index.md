@@ -20,10 +20,6 @@ Proceed.
 
 Let's write.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración de la base de datos de Microsoft Project en Aspose.Tasks
 
 ## Introducción
@@ -140,10 +136,3 @@ R: Incrementa el valor de `ConnectTimeout` en la cadena de conexión y considera
 **Última actualización:** 2026-03-14  
 **Probado con:** Aspose.Tasks 24.12 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

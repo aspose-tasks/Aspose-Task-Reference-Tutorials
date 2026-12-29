@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/text-view-configuration/tiff-compression/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiff tömörítési útmutató az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -62,9 +58,3 @@ Az Aspose.Tasks elsősorban a .NET-integrációra összpontosít. Azonban felfed
  Bármilyen kérdés vagy megbeszélés esetén keresse fel a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Tasks számára?
  Ideiglenes engedély megszerzéséhez látogassa meg a[ideiglenes licenc oldal](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

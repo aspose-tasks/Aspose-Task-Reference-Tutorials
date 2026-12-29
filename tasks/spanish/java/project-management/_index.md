@@ -16,10 +16,6 @@ url: /es/java/project-management/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestión de Proyectos
 
 ## Introducción
@@ -118,10 +114,3 @@ A: Se recomienda la última versión estable (por ejemplo, Aspose.Tasks 24.12) p
 **Last Updated:** 2026-04-01  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

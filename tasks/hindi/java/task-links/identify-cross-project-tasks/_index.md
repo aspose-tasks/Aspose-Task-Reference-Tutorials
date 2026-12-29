@@ -44,10 +44,6 @@ url: /hi/java/task-links/identify-cross-project-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में क्रॉस प्रोजेक्ट टास्क पहचानें
 
 ## परिचय
@@ -146,11 +142,3 @@ A: Aspose.Tasks सपोर्ट फ़ोरम **[here](https://forum.aspose
 - [Aspose.Tasks में प्रोजेक्ट मैनेजमेंट टास्क डिपेंडेंसी बनाएं](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks में प्रोजेक्ट स्टार्ट डेट सेट करें और पैरेंट व चाइल्ड टास्क प्रबंधित करें](/tasks/java/task-properties/parent-child-tasks/)
 - [MPP प्रोजेक्ट जावा बनाएं – Aspose.Tasks के साथ टास्क प्रोग्रेस बदलें](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

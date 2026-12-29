@@ -7,10 +7,6 @@ weight: 17
 url: /th/net/task-table-management/task-baseline-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรวบรวมงานพื้นฐานใน Aspose.Tasks
 
 ## การแนะนำ
@@ -74,9 +70,3 @@ for (var i = 0; i < baselines.Count; i++)
 ตอบ: แน่นอน! คุณสามารถควบคุมการจัดรูปแบบได้อย่างเต็มที่เมื่อพิมพ์รายละเอียดพื้นฐาน ซึ่งช่วยให้คุณปรับแต่งให้ตรงตามความต้องการเฉพาะของคุณได้
 ### ถาม: ฉันจะขอความช่วยเหลือได้ที่ไหนหากฉันประสบปัญหาหรือมีคำถามเพิ่มเติม
  ตอบ: เยี่ยมชม[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15) สำหรับการสนับสนุนโดยเฉพาะและการช่วยเหลือชุมชน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

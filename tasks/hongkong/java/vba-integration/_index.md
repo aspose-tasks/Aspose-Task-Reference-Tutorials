@@ -8,10 +8,6 @@ url: /zh-hant/java/vba-integration/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 VBA 宏 Java – VBA 整合
 
 ## 介紹
@@ -81,12 +77,7 @@ A: 不需要。VBA 於桌面版 Microsoft Project 內執行，伺服器僅需安
 
 ## VBA 整合教學
 ### [使用 VBA 整合於 Aspose.Tasks](./work-with-vba/)
-提升專案管理效能，使用 Aspose.Tasks for Java 釋放 VBA 整合，實現工作流程順暢、任務追蹤高效！{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+提升專案管理效能，使用 Aspose.Tasks for Java 釋放 VBA 整合，實現工作流程順暢、任務追蹤高效！
 
 ---
 

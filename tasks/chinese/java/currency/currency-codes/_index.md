@@ -73,10 +73,6 @@ url: /zh/java/currency/currency-codes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 从 MS Project 检索货币代码（Java）
 
 ## 介绍
@@ -180,10 +176,3 @@ A: 提供免费试用，您可以评估所有功能，包括货币代码提取�
 - [Project Properties Java – 使用 Aspose.Tasks 读取元数据](/tasks/java/project-properties/)
 - [如何使用 Aspose.Tasks for Java 从 Microsoft Project 读取项目信息](/tasks/java/project-properties/read-project-info/)
 - [在 Aspose.Tasks 中检索 MS Project 大纲代码](/tasks/java/project-file-operations/retrieve-outline-codes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

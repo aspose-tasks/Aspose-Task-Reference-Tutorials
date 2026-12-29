@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định cấu hình chi tiết mã hóa MS Project PDF trong Aspose.Tasks
 
 ## Giới thiệu
@@ -74,9 +70,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách định cấu hình
 Trả lời: Mặc dù Aspose.Tasks không có giới hạn cụ thể nào nhưng bạn nên sử dụng mật khẩu mạnh để tăng cường bảo mật.
 ### Câu hỏi: Có thể giải mã các tệp PDF được mã hóa bằng chương trình không?
 Trả lời: Aspose.Tasks cung cấp API để hoạt động với các tệp PDF được mã hóa, cho phép giải mã bằng thông tin xác thực phù hợp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

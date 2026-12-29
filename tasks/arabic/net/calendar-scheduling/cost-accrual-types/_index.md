@@ -68,10 +68,6 @@ url: /ar/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تتبع ميزانية المشروع باستخدام أنواع تراكم التكلفة في Aspose.Tasks
 
 ## مقدمة
@@ -172,14 +168,8 @@ resource.Set(Rsc.AccrueAt, CostAccrualType.End);
 **تم الاختبار مع:** Aspose.Tasks 24.8 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تقويم وجدولة Aspose.Tasks](/tasks/net/calendar-scheduling/)
 - [معالجة أسعار مشروع MS باستخدام Aspose.Tasks لـ .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [إدارة موارد مشروع MS بسهولة مع Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

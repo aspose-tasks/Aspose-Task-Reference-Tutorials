@@ -7,10 +7,6 @@ weight: 16
 url: /fr/net/resource-risk-analysis/resource-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Collection de champs d'affichage de l'utilisation des ressources dans Aspose.Tasks
 
 ## Introduction
@@ -73,9 +69,3 @@ R : Absolument ! Aspose.Tasks pour .NET fournit des fonctionnalités étendues p
  R : Oui, vous pouvez accéder à une version d'essai gratuite à partir du[site web](https://releases.aspose.com/).
 ### Q : Comment puis-je obtenir une licence temporaire pour Aspose.Tasks pour .NET ?
  R : Vous pouvez acquérir une licence temporaire auprès du[page d'achat](https://purchase.aspose.com/temporary-license/) à des fins d’évaluation.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ url: /el/java/resource-assignments/deal-with-variances/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαχειριστείτε τις αποκλίσεις έργου με το Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -167,15 +163,8 @@ A: Ναι, μπορείτε να επωφεληθείτε από μια δωρε
 **Tested With:** Aspose.Tasks 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Παρακολούθηση Κόστους Έργου με Aspose.Tasks - Υπέρβαση Ωρας & Εργασία](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Διαχείριση Κόστους Πόρων MS Project με Aspose.Tasks για Java](/tasks/java/resource-management/resource-cost/)
 - [Ορισμός Ημερομηνίας Έναρξης Έργου στο MS Project χρησιμοποιώντας Aspose.Tasks για Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

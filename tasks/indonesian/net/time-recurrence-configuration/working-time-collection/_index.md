@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/time-recurrence-configuration/working-time-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Waktu Kerja di Aspose.Tugas
 
 ## Perkenalan
@@ -120,9 +116,3 @@ Tentu! Aspose.Tasks terintegrasi secara mulus dengan pustaka .NET lainnya, menin
  Ya, Anda dapat menjelajahi Aspose.Tasks dengan uji coba gratis dengan mengunjungi[Link ini](https://releases.aspose.com/).
 ### Di mana saya dapat mencari dukungan untuk Aspose.Tasks?
  Untuk pertanyaan atau bantuan apa pun, kunjungi[Forum dukungan Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

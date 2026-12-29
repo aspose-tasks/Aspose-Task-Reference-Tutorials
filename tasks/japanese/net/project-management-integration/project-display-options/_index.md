@@ -7,10 +7,6 @@ weight: 17
 url: /ja/net/project-management-integration/project-display-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での MS プロジェクト表示オプションの構成
 
 ## 導入
@@ -91,9 +87,3 @@ A: いいえ、一部のオプションは MS Project の特定のバージョ�
 A: はい、Aspose.Tasks API を使用して表示オプションをデフォルト値にリセットできます。
 ### Q: 表示オプションをプログラムでカスタマイズする場合に制限はありますか?
 A: Aspose.Tasks は広範なカスタマイズ機能を提供しますが、MS Project ファイル形式の制限により、特定の表示オプションにプログラムからアクセスできない場合があります。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hi/java/project-file-operations/set-time-scale-count/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोजेक्ट PDF बनाएं – गैंट चार्ट टाइम स्केल को कस्टमाइज़ करें
 
 ## परिचय
@@ -153,10 +149,3 @@ A: `java.awt.Color` इम्पोर्ट करने के बाद `view
 **अंतिम अपडेट:** 2026-03-29  
 **परीक्षण किया गया:** Aspose.Tasks for Java (latest)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

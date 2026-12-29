@@ -51,10 +51,6 @@ url: /id/net/calendar-scheduling/csv-options/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Sumber Daya ke CSV dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -184,8 +180,6 @@ A: Anda dapat mengunjungi [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/
 **Diuji Dengan:** Aspose.Tasks 24.10 for .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 ```
@@ -195,8 +189,3 @@ project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 - [Kelola Sumber Daya MS Project dengan Mudah menggunakan Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
 - [Menguasai Data Proyek dengan Aspose.Tasks](/tasks/net/project-management-integration/project-data/)
 - [Opsi Format File Aspose.Tasks](/tasks/net/file-format-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

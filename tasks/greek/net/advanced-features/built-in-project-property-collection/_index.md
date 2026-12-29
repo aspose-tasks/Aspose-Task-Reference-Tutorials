@@ -10,10 +10,6 @@ url: /el/net/advanced-features/built-in-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωματωμένη Συλλογή Ιδιοτήτων Έργου στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -134,10 +130,3 @@ A7: Καλέστε `project.Save("UpdatedProject.mpp")` καθορίζοντας
 **Τελευταία Ενημέρωση:** 2026-03-21  
 **Δοκιμασμένο Με:** Aspose.Tasks 24.12 για .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

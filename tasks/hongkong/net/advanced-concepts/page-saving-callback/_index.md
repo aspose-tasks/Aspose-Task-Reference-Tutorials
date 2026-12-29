@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-concepts/page-saving-callback/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中實作頁面保存回呼
 
 ## 簡介
@@ -141,10 +137,3 @@ A: 您可前往 [Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15) 尋�
 **最後更新：** 2026-03-16  
 **測試環境：** Aspose.Tasks 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

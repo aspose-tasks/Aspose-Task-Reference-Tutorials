@@ -10,10 +10,6 @@ url: /tr/java/project-file-operations/write-mpp-project-summary/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile MPP Proje Özeti'nde Anahtar Kelimeleri Ayarlama
 
 ## Giriş
@@ -136,10 +132,3 @@ A: Aspose.Tasks topluluk forumundan [burada](https://forum.aspose.com/c/tasks/15
 **Son Güncelleme:** 2026-03-29  
 **Test Edilen Versiyon:** Aspose.Tasks for Java 24.11 (yazım zamanındaki en son)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

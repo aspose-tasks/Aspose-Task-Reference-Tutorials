@@ -9,10 +9,6 @@ url: /vi/net/advanced-concepts/ole-object-collection/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất tệp nhúng từ các đối tượng OLE trong Aspose.Tasks
 
 ## Giới thiệu
@@ -129,10 +125,3 @@ A: Bạn có thể tìm kiếm hỗ trợ và đặt câu hỏi trên diễn đ�
 **Cập nhật lần cuối:** 2026-03-14  
 **Kiểm tra với:** Aspose.Tasks 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

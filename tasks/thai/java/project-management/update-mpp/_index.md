@@ -52,10 +52,6 @@ url: /th/java/project-management/update-mpp/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มงานและอัปเดตไฟล์ MPP ใน Aspose.Tasks
 
 ## บทนำ
@@ -173,11 +169,3 @@ A: ได้—ใช้ `project.save("output.pdf", SaveFileFormat.Pdf);` ห�
 - [วิธีสร้างไฟล์ MPP – สร้างและบันทึกโครงการเปล่าในรูปแบบ MPP ด้วย Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [วิธีสร้างโครงการ – ตั้งค่าแอตทริบิวต์งานใหม่ด้วย Aspose.Tasks](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [สร้างรายการงาน Java – ฐานข้อมูลโครงการ MS ด้วย Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

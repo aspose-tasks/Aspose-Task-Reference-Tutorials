@@ -39,10 +39,6 @@ url: /el/java/task-links/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να συνδέσετε εργασίες με το Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -122,15 +118,8 @@ A: Ναι, μπορείτε να εξάγετε το έργο σε PDF ή HTML �
 **Δοκιμή με:** Aspose.Tasks for Java 24.10  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Δημιουργία συνδέσμου εργασίας στο Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Πώς να ορίσετε τύπους συνδέσμων στο Aspose.Tasks for Java](/tasks/java/task-links/define-link-type/)
 - [Δημιουργία συνδέσμου εργασίας δια‑πρότζεκτ στο Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

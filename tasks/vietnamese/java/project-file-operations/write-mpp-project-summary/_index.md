@@ -9,10 +9,6 @@ url: /vi/java/project-file-operations/write-mpp-project-summary/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Từ Khóa trong Tóm Tắt Dự Án MPP bằng Aspose.Tasks
 
 ## Giới thiệu
@@ -136,10 +132,3 @@ A: You can get support from the Aspose.Tasks community forum [here](https://foru
 **Cập nhật lần cuối:** 2026-03-29  
 **Được kiểm tra với:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

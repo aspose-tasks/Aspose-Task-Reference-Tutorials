@@ -7,10 +7,6 @@ weight: 14
 url: /cs/net/view-wbs-code-configuration/wbs-code-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace kódu WBS krok za krokem v Aspose.Tasks .NET
 
 ## Úvod
@@ -97,9 +93,3 @@ V tomto tutoriálu jsme prozkoumali krok za krokem proces konfigurace masky kód
  Ano, kompletní dokumentace je k dispozici[tady](https://reference.aspose.com/tasks/net/).
 ### Kde mohu zakoupit Aspose.Tasks?
  Nákup Aspose.Tasks[tady](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

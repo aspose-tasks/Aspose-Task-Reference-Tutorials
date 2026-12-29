@@ -7,10 +7,6 @@ weight: 15
 url: /sv/net/resource-risk-analysis/resource-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera MS Project Resource Usage Views i Aspose.Tasks
 
 ## Introduktion
@@ -64,9 +60,3 @@ S: Ja, Aspose.Tasks stöder en mängd olika utdataformat inklusive XLSX, MPP, XM
  A: Ja, du kan besöka[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) för eventuella frågor, diskussioner eller supportbehov.
 ### F: Kan jag prova Aspose.Tasks innan jag köper?
  S: Naturligtvis kan du utforska Aspose.Tasks med en gratis provperiod tillgänglig[här](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

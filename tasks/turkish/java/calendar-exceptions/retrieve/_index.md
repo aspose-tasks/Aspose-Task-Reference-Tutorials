@@ -69,10 +69,6 @@ url: /tr/java/calendar-exceptions/retrieve/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.Tasks kullanarak takvim istisnalarını nasıl alabilirsiniz
 
 ## Giriş
@@ -179,13 +175,6 @@ Bu **asp tasks java tutorial** içinde Aspose.Tasks for Java kullanarak MS Proje
 **Test Edilen Versiyon:** Aspose.Tasks for Java 24.11  
 **Yazar:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 ```
@@ -213,11 +202,3 @@ for (Calendar cal : project.getCalendars()) {
 - [Aspose.Tasks for Java ile Özel Takvim İstisnaları Oluşturma](/tasks/java/calendar-exceptions/)
 - [Aspose.Tasks ile MS Project Takvim Bilgilerini Nasıl Alırsınız](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Aspose.Tasks ile MS Project Takviminden Java Çalışma Haftalarını Okuma](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

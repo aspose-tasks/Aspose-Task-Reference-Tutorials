@@ -7,10 +7,6 @@ weight: 17
 url: /ko/net/rate-recurring-tasks/save-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에 다양한 형식으로 MS 프로젝트 파일 저장
 
 ## 소개
@@ -61,9 +57,3 @@ A: Aspose.Tasks 커뮤니티 포럼에서 지원을 받을 수 있습니다.[여
  A: 예, 평가 목적으로 임시 라이선스를 사용할 수 있습니다. 하나를 얻을 수 있습니다[여기](https://purchase.aspose.com/temporary-license/).
 ### Q: Aspose.Tasks의 가격은 얼마입니까?
  A: 가격 정보는 Aspose.Tasks 구매 페이지에서 확인할 수 있습니다.[여기](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

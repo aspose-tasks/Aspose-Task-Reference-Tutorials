@@ -54,10 +54,6 @@ url: /sv/java/resource-assignments/assignment-cost/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man beräknar varians och hanterar tilldelningskostnader med Aspose.Tasks
 
 ## Introduktion
@@ -178,15 +174,8 @@ A: Biblioteket lagrar råa numeriska värden; du måste själv tillämpa eventue
 **Testad med:** Aspose.Tasks for Java 24.11  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hantera tilldelningsbudget Java med Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Hantera MS Project-resurskostnader med Aspose.Tasks för Java](/tasks/java/resource-management/resource-cost/)
 - [Skapa resurs‑tilldelningar i Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

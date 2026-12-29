@@ -7,10 +7,6 @@ weight: 26
 url: /zh-hant/net/tasks-project-management/group-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中管理專案集合
 
 ## 介紹
@@ -114,9 +110,3 @@ Aspose.Tasks for .NET 主要針對 .NET 框架，但它可以用於 .NET Core �
 您可以透過以下方式獲得對 Aspose.Tasks for .NET 的支持[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15).
 ### Aspose.Tasks for .NET 有沒有試用版？
 是的，您可以從以下位置下載 Aspose.Tasks for .NET 的免費試用版：[網站](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

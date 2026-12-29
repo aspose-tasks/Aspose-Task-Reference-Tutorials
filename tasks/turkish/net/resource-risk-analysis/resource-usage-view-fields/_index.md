@@ -7,10 +7,6 @@ weight: 16
 url: /tr/net/resource-risk-analysis/resource-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Kaynak Kullanımı Görünümü Alanlarının Toplanması
 
 ## giriiş
@@ -73,9 +69,3 @@ C: Kesinlikle! Aspose.Tasks for .NET, Kaynak Kullanımı Görünümü Alanların
  C: Evet, ücretsiz deneme sürümüne şuradan erişebilirsiniz:[İnternet sitesi](https://releases.aspose.com/).
 ### S: Aspose.Tasks for .NET için nasıl geçici lisans alabilirim?
  C: Geçici lisansı şu adresten alabilirsiniz:[satın alma sayfası](https://purchase.aspose.com/temporary-license/) değerlendirme amaçlı.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

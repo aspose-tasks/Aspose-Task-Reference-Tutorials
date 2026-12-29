@@ -59,10 +59,6 @@ url: /zh-hant/net/calendar-scheduling/currency-symbol-positions/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 中將貨幣符號放在金額之後
 
 ## 簡介
@@ -168,11 +164,3 @@ A: 您可從 [here](https://purchase.aspose.com/buy) 購買授權。
 - [管理 Aspose.Tasks 中的行事曆集合](/tasks/net/calendar-scheduling/calendar-collection/)
 - [Aspose.Tasks 行事曆例外集合](/tasks/net/calendar-scheduling/calendar-exception-collection/)
 - [使用 Aspose.Tasks for .NET 處理 MS Project 费率](/tasks/net/rate-recurring-tasks/handling-rates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

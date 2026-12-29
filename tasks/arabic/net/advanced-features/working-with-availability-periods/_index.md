@@ -13,10 +13,6 @@ url: /ar/net/advanced-features/working-with-availability-periods/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مورد إلى المشروع وتحديد التوفر في Aspose.Tasks
 
 ## مقدمة
@@ -133,10 +129,3 @@ foreach (var period in resource.AvailabilityPeriods)
 **آخر تحديث:** 2026-04-06  
 **تم الاختبار مع:** Aspose.Tasks for .NET (أحدث إصدار ثابت)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 30
 url: /tr/net/calendar-scheduling/duration-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Süre İşleme
 
 ## giriiş
@@ -162,9 +158,3 @@ Cevap4: Evet, Aspose.Tasks, MPP, XML ve MPX dahil olmak üzere çeşitli formatl
 ### S5: Aspose.Tasks for .NET'in deneme sürümü mevcut mu?
 
 Cevap5: Evet, Aspose.Tasks for .NET'in ücretsiz deneme sürümünü şu adresten edinebilirsiniz:[Burada](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

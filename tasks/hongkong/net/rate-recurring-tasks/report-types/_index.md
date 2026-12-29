@@ -7,10 +7,6 @@ weight: 16
 url: /zh-hant/net/rate-recurring-tasks/report-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 掌握 MS 專案報告
 
 ## 介紹
@@ -61,9 +57,3 @@ using (var stream = new FileStream(OutDir + "Burndown_out.pdf", FileMode.Create)
 答：您可以獲得社區的支持[這裡](https://forum.aspose.com/c/tasks/15).
 ### Q5：如何下載 Aspose.Tasks for .NET？
 答：您可以從以下位置下載 Aspose.Tasks for .NET[這裡](https://releases.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/text-view-configuration/text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में टेक्स्ट शैली अनुकूलन में महारत हासिल करना
 
 ## परिचय
@@ -71,9 +67,3 @@ project.Save(DataDir + "CustomizeTextStyle_out.pdf", options);
 हाँ, Aspose.Tasks XLSX, PNG और HTML जैसे विभिन्न आउटपुट स्वरूपों का समर्थन करता है। सेव विकल्पों को तदनुसार समायोजित करें।
 ### क्या कोई समुदाय है जहां मैं सहायता मांग सकता हूं या Aspose.Tasks से संबंधित अनुभव साझा कर सकता हूं?
  बिल्कुल, विजिट करें[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15) सामुदायिक समर्थन और चर्चा के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

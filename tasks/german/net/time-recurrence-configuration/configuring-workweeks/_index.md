@@ -7,10 +7,6 @@ weight: 16
 url: /de/net/time-recurrence-configuration/configuring-workweeks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beherrschen der Arbeitswochenkonfiguration in Aspose.Tasks
 
 ## Einführung
@@ -96,9 +92,3 @@ Während Aspose.Tasks robuste Import-/Exportfunktionen bietet, sind Arbeitswoche
 Ab der aktuellen Version gibt es keine vordefinierte Begrenzung für die Anzahl der Arbeitswochen, die Sie in einem Projekt konfigurieren können.
 ### Gibt es integrierte Vorlagen für gemeinsame Arbeitswochen?
 Ja, Aspose.Tasks enthält eine Standardkalendervorlage, die Sie als Ausgangspunkt für Ihr Projekt verwenden können.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

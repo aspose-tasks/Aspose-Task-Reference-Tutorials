@@ -66,10 +66,6 @@ url: /ar/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية مراقبة العمل الإضافي وتكاليف العمل باستخدام Aspose.Tasks
 
 في هذا البرنامج التعليمي ستتعلم **كيفية مراقبة العمل الإضافي** وتكاليف العمل باستخدام Aspose.Tasks for Java. سنستعرض تحميل ملف MPP، والتكرار عبر تعيينات الموارد، واستخراج بيانات العمل الإضافي، والعمل المتبقي، والتكلفة حتى تتمكن من الحفاظ على المشاريع ضمن الجدول الزمني والميزانية.
@@ -193,15 +189,8 @@ for (ResourceAssignment ra : project.getResourceAssignments()) {
 **تم الاختبار مع:** Aspose.Tasks for Java 24.12  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إدارة تكاليف موارد MS Project باستخدام Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [كيفية حساب تباين التكلفة وإدارة تكاليف التعيينات باستخدام Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [إضافة مورد إلى المشروع باستخدام Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

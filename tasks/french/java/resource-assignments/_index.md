@@ -40,10 +40,6 @@ url: /fr/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Affectations de ressources
 
 ## Introduction
@@ -143,8 +139,6 @@ R : Non – une seule licence Aspose.Tasks couvre toutes les versions Java pri
 **Testé avec :** Aspose.Tasks for Java 24.12  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels d'affectations de ressources
 ### [Maîtriser la manipulation de MS Project avec Aspose.Tasks pour Java](./add-extended-attributes/)
 Apprenez comment écrire efficacement les informations MS Project à l'aide d'Aspose.Tasks pour Java. Guide étape par étape pour les développeurs Java.  
@@ -180,8 +174,3 @@ Apprenez comment générer des données temporelles pour les affectations de res
 - [Comment calculer la variance des coûts et gérer les coûts d'affectation avec Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Gérer le budget des affectations Java avec Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [calculer le pourcentage de ressource java avec Aspose.Tasks](/tasks/java/resource-management/percentage-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

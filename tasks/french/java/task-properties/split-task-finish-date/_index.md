@@ -10,10 +10,6 @@ url: /fr/java/task-properties/split-task-finish-date/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Date de fin de tâche fractionnée dans Aspose.Tasks
 
 ## Introduction
@@ -116,10 +112,3 @@ R : Utilisez `java.time.format.DateTimeFormatter` sur l’objet `Date` retourn
 **Dernière mise à jour :** 2026-02-26  
 **Testé avec :** Aspose.Tasks for Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

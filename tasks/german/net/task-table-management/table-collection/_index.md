@@ -7,10 +7,6 @@ weight: 11
 url: /de/net/task-table-management/table-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leitfaden zum Beherrschen von Tabellensammlungen in Aspose.Tasks
 
 ## Einführung
@@ -101,9 +97,3 @@ A: Ab der neuesten Version gibt es keine vordefinierten Beschränkungen für die
 A: Ja, Sie können project.Undo() verwenden, um während der Sitzung vorgenommene Änderungen rückgängig zu machen.
 ### F: Gibt es Leistungsaspekte bei der Arbeit mit großen Projekten?
 A: Für eine optimale Leistung sollten Sie Stapelverarbeitungsvorgänge in Betracht ziehen und unnötige Iterationen vermeiden.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

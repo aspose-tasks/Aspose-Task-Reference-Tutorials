@@ -8,10 +8,6 @@ url: /net/advanced-features/
 date: 2026-03-16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Calculation Mode – Aspose.Tasks Advanced Features
 
 ## Introduction
@@ -141,13 +137,6 @@ Learn how to manage calculation modes effectively in Aspose.Tasks for .NET to st
 ### [Calculation Type in Aspose.Tasks](./calculation-type/)
 Learn how to customize value calculations in .NET projects with Calculation Type in Aspose.Tasks library.
 
-
-
-
-
-
-
-
 ## Frequently asked questions
 
 **Q: How do I change the calculation mode at runtime?**  
@@ -170,10 +159,3 @@ A: Check the “Working with Availability Periods” and “Collection of Availa
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

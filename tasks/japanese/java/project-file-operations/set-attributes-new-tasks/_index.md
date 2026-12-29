@@ -9,10 +9,6 @@ url: /ja/java/project-file-operations/set-attributes-new-tasks/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プロジェクト aspose.tasks の作成方法 – 新しいタスク属性の設定
 
 ## はじめに
@@ -121,10 +117,3 @@ A: もちろんです。`NEW_TASK_DURATION`、`NEW_TASK_COST`、`NEW_TASK_PRIORI
 **最終更新日:** 2026-03-29  
 **テスト環境:** Aspose.Tasks for Java 24.12 (執筆時点での最新バージョン)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

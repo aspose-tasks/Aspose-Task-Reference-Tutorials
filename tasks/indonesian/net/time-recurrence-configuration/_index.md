@@ -7,10 +7,6 @@ weight: 33
 url: /id/net/time-recurrence-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasi Waktu dan Pola Pengulangan Aspose.Tasks
 
 ## Perkenalan
@@ -64,9 +60,3 @@ Pelajari cara mengonfigurasi minggu kerja dengan mudah di Aspose.Tasks untuk .NE
 Pelajari cara menyesuaikan minggu kerja di Aspose.Tasks untuk .NET. Panduan langkah demi langkah untuk membuat kalender proyek yang dipersonalisasi. Unduh sekarang!
 ### [Mengonfigurasi Pola Pengulangan Tahunan di Aspose.Tasks](./yearly-recurrence-patterns/)
 Pelajari cara mengonfigurasi pola pengulangan tahunan di Aspose.Tasks untuk .NET. Tingkatkan keterampilan manajemen proyek Anda dengan panduan langkah demi langkah ini.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

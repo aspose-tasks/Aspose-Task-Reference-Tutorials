@@ -15,9 +15,7 @@ weight: 30
 
 All good.
 
-Now produce final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final answer.
 
 # Hur man återupptar en uppgift och stoppar en uppgift i Aspose.Tasks
 
@@ -140,10 +138,3 @@ I den här guiden gick vi igenom **how to resume task** och **how to stop task**
 **Senast uppdaterad:** 2026-02-26  
 **Testad med:** Aspose.Tasks for Java 24.11  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

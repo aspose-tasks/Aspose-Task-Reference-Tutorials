@@ -49,10 +49,6 @@ url: /ar/java/resource-management/write-updated-resource-data/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث موارد متعددة في Aspose.Tasks لـ Java
 
 ## مقدمة
@@ -181,15 +177,8 @@ project.save(resultFile, SaveFileFormat.Mpp);
 **تم الاختبار مع:** Aspose.Tasks for Java 24.12  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إضافة مورد إلى المشروع باستخدام Aspose.Tasks لـ Java](/tasks/java/resource-management/create-resources/)
 - [إدارة تكاليف موارد MS Project باستخدام Aspose.Tasks لـ Java](/tasks/java/resource-management/resource-cost/)
 - [كيفية تصدير MPP إلى Excel باستخدام Aspose.Tasks لـ Java](/tasks/java/project-file-operations/save-data-to-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /it/net/task-table-management/task-baselines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare le linee di base delle attività in Aspose.Tasks per .NET
 
 ## introduzione
@@ -78,9 +74,3 @@ R: Aspose.Tasks è compatibile con più framework .NET, fornendo flessibilità n
  R: Esplora il[documentazione](https://reference.aspose.com/tasks/net/) per una vasta gamma di tutorial sulle funzionalità di Aspose.Tasks.
 ### D: Dove posso acquistare Aspose.Tasks per .NET?
  R: Puoi acquistare comodamente Aspose.Tasks[Qui](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

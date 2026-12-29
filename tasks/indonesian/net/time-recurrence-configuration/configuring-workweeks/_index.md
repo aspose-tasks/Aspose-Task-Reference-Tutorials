@@ -7,10 +7,6 @@ weight: 16
 url: /id/net/time-recurrence-configuration/configuring-workweeks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Konfigurasi Minggu Kerja di Aspose.Tasks
 
 ## Perkenalan
@@ -96,9 +92,3 @@ Meskipun Aspose.Tasks memberikan kemampuan impor/ekspor yang kuat, minggu kerja 
 Pada versi saat ini, tidak ada batasan yang ditentukan sebelumnya mengenai jumlah minggu kerja yang dapat Anda konfigurasi dalam sebuah proyek.
 ### Apakah ada templat bawaan untuk minggu kerja umum?
 Ya, Aspose.Tasks menyertakan templat kalender standar yang dapat Anda gunakan sebagai titik awal untuk proyek Anda.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

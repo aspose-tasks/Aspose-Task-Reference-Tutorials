@@ -7,10 +7,6 @@ weight: 21
 url: /hu/net/saving-options/xps-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertálja az MSP-t XPS-beállításokká az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -66,9 +62,3 @@ V: Igen, az Aspose.Tasks for .NET támogatja a különféle kimeneti formátumok
 V: Természetesen az Aspose.Tasks for .NET kiterjedt lehetőségeket kínál a megjelenítési paraméterek igényeinek megfelelő testreszabásához.
 ### K: Hol találok további támogatást vagy segítséget az Aspose.Tasks for .NET-hez?
  V: Meglátogathatja a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) az Aspose.Tasks for .NET-hez kapcsolódó kérdésekért vagy segítségért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

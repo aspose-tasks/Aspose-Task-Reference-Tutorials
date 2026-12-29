@@ -7,10 +7,6 @@ weight: 16
 url: /net/task-table-management/task-baselines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Task Baselines in Aspose.Tasks for .NET
 
 ## Introduction
@@ -78,10 +74,3 @@ A: Visit [here](https://purchase.aspose.com/temporary-license/) to obtain a temp
 A: Explore the [documentation](https://reference.aspose.com/tasks/net/) for a wide range of tutorials on Aspose.Tasks features.
 ### Q: Where can I purchase Aspose.Tasks for .NET?
 A: You can conveniently purchase Aspose.Tasks [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

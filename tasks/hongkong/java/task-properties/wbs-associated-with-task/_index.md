@@ -8,10 +8,6 @@ url: /zh-hant/java/task-properties/wbs-associated-with-task/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks for Java 中重新編號 WBS
 
 ## 簡介
@@ -149,10 +145,3 @@ A: 不會。此方法僅更新 WBS 字串；任務連結與限制保持不變。
 **最後更新：** 2026-03-03  
 **測試環境：** Aspose.Tasks for Java 24.12 (latest)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

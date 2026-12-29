@@ -7,10 +7,6 @@ weight: 23
 url: /vi/net/task-table-management/task-start-date-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định cấu hình các loại ngày bắt đầu nhiệm vụ trong Aspose.Tasks
 
 Trong thế giới năng động của quản lý dự án, việc thiết lập ngày bắt đầu phù hợp cho các nhiệm vụ là rất quan trọng. Aspose.Tasks for .NET cung cấp một giải pháp mạnh mẽ để định cấu hình các loại ngày bắt đầu tác vụ một cách dễ dàng. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn thực hiện quy trình, chia nhỏ quy trình thành các bước đơn giản để đảm bảo tích hợp liền mạch.
@@ -58,9 +54,3 @@ Có, bạn có thể tùy chỉnh ngày bắt đầu cho từng tác vụ riêng
  Tham khảo tài liệu[đây](https://reference.aspose.com/tasks/net/) để biết thông tin chuyên sâu về Aspose.Tasks cho .NET.
 ### Câu hỏi 5: Tôi có thể xin giấy phép tạm thời cho Aspose.Tasks không?
  Có, bạn có thể nhận được giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/) nhằm mục đích kiểm tra và đánh giá.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

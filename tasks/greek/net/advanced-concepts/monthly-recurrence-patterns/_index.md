@@ -9,10 +9,6 @@ url: /el/net/advanced-concepts/monthly-recurrence-patterns/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Μηνιαίας Επαναλαμβανόμενης Εργασίας με Aspose.Tasks
 
 ## Εισαγωγή
@@ -161,10 +157,3 @@ project.Save(OutDir + "CanAddRecurringTask_Months_EndByRecurrenceRange_Test_out.
 **Τελευταία Ενημέρωση:** 2026-03-08  
 **Δοκιμάστηκε Με:** Aspose.Tasks 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

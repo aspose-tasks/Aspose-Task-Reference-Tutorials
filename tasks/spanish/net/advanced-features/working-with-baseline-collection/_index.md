@@ -13,10 +13,6 @@ url: /es/net/advanced-features/working-with-baseline-collection/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar todas las líneas base con la colección Baseline de Aspose.Tasks
 
 ## Introducción
@@ -144,10 +140,3 @@ En esta guía demostramos cómo **eliminar todas las líneas base** de un recurs
 **Última actualización:** 2026-04-06  
 **Probado con:** Aspose.Tasks 24.12 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

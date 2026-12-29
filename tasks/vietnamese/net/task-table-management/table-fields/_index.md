@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/task-table-management/table-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý các trường bảng trong Aspose.Tasks
 
 ## Giới thiệu
@@ -78,9 +74,3 @@ Kể từ phiên bản mới nhất, không có giới hạn nghiêm ngặt nào
 Các bản cập nhật cho Aspose.Tasks được phát hành thường xuyên để đảm bảo khả năng tương thích và giới thiệu các tính năng mới.
 ### Có diễn đàn cộng đồng nào hỗ trợ Aspose.Tasks không?
  Có, bạn có thể tìm trợ giúp và thảo luận trên[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

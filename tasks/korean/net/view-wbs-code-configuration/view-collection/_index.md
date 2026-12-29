@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/view-wbs-code-configuration/view-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks .NET을 사용한 간편한 MS 프로젝트 뷰 관리
 
 ## 소개
@@ -101,9 +97,3 @@ Aspose.Tasks는 다양한 .NET Framework 버전과 호환되도록 설계되었�
  Aspose.Tasks 커뮤니티에 참여하세요.[법정](https://forum.aspose.com/c/tasks/15) 문의사항이나 도움이 필요하시면
 ### Aspose.Tasks에 임시 라이선스를 사용할 수 있나요?
  예, 임시 라이선스를 살펴보세요[여기](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

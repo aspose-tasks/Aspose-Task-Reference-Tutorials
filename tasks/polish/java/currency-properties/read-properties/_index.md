@@ -74,10 +74,6 @@ url: /pl/java/currency-properties/read-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uzyskać symbol waluty java przy użyciu Aspose.Tasks
 
 ## Wprowadzenie
@@ -200,10 +196,3 @@ Teraz wiesz, jak **get currency symbol java** i **extract currency code java** z
 - [currency code java – Jak ustawić w projektach Aspose.Tasks](/tasks/java/currency-properties/set-properties/)
 - [java project properties – Wyodrębnić symbol waluty z MPP przy użyciu Aspose.Tasks for Java](/tasks/java/currency/currency-symbols/)
 - [Zarządzanie kodami walut Java przy użyciu Aspose.Tasks](/tasks/java/currency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

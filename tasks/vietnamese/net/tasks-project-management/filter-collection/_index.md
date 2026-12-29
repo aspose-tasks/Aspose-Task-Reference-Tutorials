@@ -7,10 +7,6 @@ weight: 17
 url: /vi/net/tasks-project-management/filter-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý hiệu quả bộ lọc dự án MS với Aspose.Tasks
 
 ## Giới thiệu
@@ -108,9 +104,3 @@ Trả lời: Có, Aspose.Tasks hỗ trợ nhiều định dạng tệp MS Projec
 Trả lời: Có, Aspose.Tasks cung cấp tài liệu, hướng dẫn mở rộng và diễn đàn hỗ trợ chuyên dụng để hỗ trợ các nhà phát triển ở mọi bước triển khai dự án của họ.
 ### Câu hỏi: Có phiên bản dùng thử cho Aspose.Tasks không?
 Trả lời: Có, các nhà phát triển có thể truy cập phiên bản dùng thử miễn phí của Aspose.Tasks để khám phá các tính năng của nó trước khi đưa ra quyết định mua hàng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

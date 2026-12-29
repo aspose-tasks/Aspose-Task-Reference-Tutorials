@@ -10,10 +10,6 @@ url: /el/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διαχειριστείτε τις Υπερωρίες σε Εργασίες με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -111,10 +107,3 @@ for (Task tsk : project.getRootTask().getChildren()) {
 **Τελευταία ενημέρωση:** 2026-02-23  
 **Δοκιμάστηκε με:** Aspose.Tasks for Java (latest version)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

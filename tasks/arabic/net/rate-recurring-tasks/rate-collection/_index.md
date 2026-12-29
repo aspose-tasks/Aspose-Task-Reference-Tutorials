@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/rate-recurring-tasks/rate-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان أسعار مشروع MS باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -116,9 +112,3 @@ foreach (var rt in list)
 ج: نعم، يمكنك الاستفادة من النسخة التجريبية المجانية من Aspose.Tasks لـ .NET لتقييم ميزاته ومدى توافقه مع متطلباتك.
 ### س: كيف يمكنني شراء ترخيص Aspose.Tasks لـ .NET؟
  ج: يمكنك شراء ترخيص Aspose.Tasks لـ .NET من[موقع إلكتروني](https://purchase.aspose.com/temporary-license/)، والذي يوفر خيارات ترخيص مرنة لتناسب احتياجاتك.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

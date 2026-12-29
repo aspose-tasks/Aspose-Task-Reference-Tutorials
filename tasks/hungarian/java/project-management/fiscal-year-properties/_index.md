@@ -14,10 +14,6 @@ url: /hu/java/project-management/fiscal-year-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML mentése és pénzügyi év kezelése az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -131,10 +127,3 @@ A pénzügyi év tulajdonságainak kezelése az Aspose.Tasks for Java-ban egysze
 **Utolsó frissítés:** 2026-04-01  
 **Tesztelve:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

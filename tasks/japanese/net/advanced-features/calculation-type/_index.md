@@ -8,10 +8,6 @@ url: /ja/net/advanced-features/calculation-type/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks で計算タイプを設定する方法
 
 ## はじめに
@@ -131,10 +127,3 @@ A5: 詳細なガイドやサポートは、[Aspose.Tasks for .NET](https://refer
 **最終更新日:** 2026-03-24  
 **テスト環境:** Aspose.Tasks for .NET（最新リリース）  
 **作成者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

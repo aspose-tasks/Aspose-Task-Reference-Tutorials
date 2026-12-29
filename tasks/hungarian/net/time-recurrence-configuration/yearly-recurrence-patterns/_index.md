@@ -7,10 +7,6 @@ weight: 18
 url: /hu/net/time-recurrence-configuration/yearly-recurrence-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az éves ismétlődési minták elsajátítása az Aspose.Tasks-ban .NET-hez
 
 ## Bevezetés
@@ -75,9 +71,3 @@ Ebben az oktatóanyagban megvizsgáltuk az éves ismétlődési minták konfigur
  Meglátogatni a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) közösségi támogatásért és segítségért.
 ### Vásárlás előtt ingyenesen kipróbálhatom az Aspose.Tasks-t?
  Igen, felfedezheti az ingyenes próbaverziót[itt](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

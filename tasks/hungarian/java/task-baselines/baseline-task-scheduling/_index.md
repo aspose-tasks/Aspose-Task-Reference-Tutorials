@@ -53,10 +53,6 @@ url: /hu/java/task-baselines/baseline-task-scheduling/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk el az alapvonalat és ütemezzük a feladatokat az Aspose.Tasks segítségével
 
 Ebben az útmutatóban megtudja, **hogyan olvassa el az alapvonal** információkat, és hogyan ütemezze a feladatokat programozottan az Aspose.Tasks for Java segítségével. A tutorial végére képes lesz rögzíteni az eredeti projekttervet, összehasonlítani a tényleges előrehaladással, és varianciajelentéseket generálni – mindezt anélkül, hogy a Microsoft Project telepítve lenne.
@@ -156,13 +152,6 @@ A: Teljesen lehetséges. Szerezze be az egyes alapvonalakat a `task.getBaselines
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 System.out.println("Baseline Finish: " + baseline.getFinish());
 ```
@@ -172,11 +161,3 @@ System.out.println("Baseline Finish: " + baseline.getFinish());
 - [Create Task List Java – MS Project Baseline using Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
 - [How to Set Baseline Duration in Aspose.Tasks for Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Create MPP Project Java – Change Task Progress with Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

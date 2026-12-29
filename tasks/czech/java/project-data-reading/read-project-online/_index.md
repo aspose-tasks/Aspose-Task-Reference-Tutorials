@@ -10,10 +10,6 @@ url: /cs/java/project-data-reading/read-project-online/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose tasks java: Snadné čtení dat MS Project Online
 
 ## Úvod
@@ -120,10 +116,3 @@ A: Pokud narazíte na problémy nebo máte dotazy, můžete požádat o pomoc na
 **Poslední aktualizace:** 2025-12-15  
 **Testováno s:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

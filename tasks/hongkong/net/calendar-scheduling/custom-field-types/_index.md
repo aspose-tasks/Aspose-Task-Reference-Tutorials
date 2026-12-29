@@ -62,10 +62,6 @@ url: /zh-hant/net/calendar-scheduling/custom-field-types/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 中新增自訂欄位類型
 
 ## 簡介
@@ -163,15 +159,8 @@ A: 有，您可前往 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 
 **測試環境：** Aspose.Tasks 24.12 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [精通 Aspose.Tasks 中的 MS Project 延伸屬性定義](/tasks/net/tasks-project-management/extended-attribute-definition-collection/)
 - [使用 Aspose.Tasks 操作 MS Project 延伸屬性](/tasks/net/tasks-project-management/working-with-extended-attributes/)
 - [Aspose.Tasks 中的欄位助手與 MS Project 整合](/tasks/net/tasks-project-management/field-helper/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

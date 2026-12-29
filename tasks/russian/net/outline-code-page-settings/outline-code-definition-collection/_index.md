@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/outline-code-page-settings/outline-code-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Коллекция определений структурного кода в Aspose.Tasks .NET
 
 ## Введение
@@ -89,9 +85,3 @@ project.Save(DataDir + "ModifiedOutlineCodes.mpp", SaveFileFormat.MPP);
 О: Aspose.Tasks for .NET не накладывает каких-либо конкретных ограничений на количество определений структурного кода, которые вы можете добавить в проект. Однако учтите влияние на производительность при работе с большим количеством определений.
 ### Вопрос: Могу ли я использовать определения структурного кода для группировки задач на основе пользовательских критериев?
 О: Да, определения структурного кода позволяют классифицировать задачи на основе пользовательских критериев, обеспечивая гибкость в организации данных проекта. ## Полный исходный код
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

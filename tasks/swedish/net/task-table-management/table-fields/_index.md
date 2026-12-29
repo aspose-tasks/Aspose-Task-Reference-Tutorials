@@ -7,10 +7,6 @@ weight: 12
 url: /sv/net/task-table-management/table-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera tabellfält i Aspose.Tasks
 
 ## Introduktion
@@ -78,9 +74,3 @@ Från och med den senaste versionen finns det inga strikta begränsningar för a
 Uppdateringar för Aspose.Tasks släpps regelbundet för att säkerställa kompatibilitet och introducera nya funktioner.
 ### Finns det ett communityforum för Aspose.Tasks-support?
  Ja, du kan hitta hjälp och diskussioner om[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/tasks-project-management/earned-value-method-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master Earned Value MS Project metody s Aspose.Tasks
 
 ## Úvod
@@ -59,9 +55,3 @@ Odpověď: Ano, můžete využít bezplatnou zkušební verzi Aspose.Tasks pro .
  Odpověď: Ano, dočasné licence jsou k dispozici pro Aspose.Tasks pro .NET. Můžete je získat z:[Dočasná licence](https://purchase.aspose.com/temporary-license/)
 ### Otázka: Kde mohu zakoupit Aspose.Tasks pro .NET?
  Odpověď: Aspose.Tasks pro .NET si můžete zakoupit na webu:[Nákup](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

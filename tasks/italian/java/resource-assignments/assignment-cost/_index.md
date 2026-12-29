@@ -54,10 +54,6 @@ url: /it/java/resource-assignments/assignment-cost/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come calcolare la varianza e gestire i costi delle assegnazioni con Aspose.Tasks
 
 ## Introduzione
@@ -177,15 +173,8 @@ A: La libreria memorizza valori numerici grezzi; devi applicare tu stesso qualsi
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Gestisci il budget delle assegnazioni Java usando Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Gestisci i costi delle risorse di MS Project con Aspose.Tasks per Java](/tasks/java/resource-management/resource-cost/)
 - [Crea assegnazioni di risorse in Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

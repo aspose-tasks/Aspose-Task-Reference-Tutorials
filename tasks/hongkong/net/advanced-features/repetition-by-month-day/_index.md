@@ -7,10 +7,6 @@ weight: 25
 url: /zh-hant/net/advanced-features/repetition-by-month-day/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中按月日重複
 
 ## 介紹
@@ -111,9 +107,3 @@ A3：當然，Aspose.Tasks 為專案管理提供了廣泛的功能，包括任�
 ### Q5：如果我遇到問題或有疑問，可以到哪裡尋求協助？
 
  A5：您可以訪問[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15)尋求社區或 Aspose 團隊的支持。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

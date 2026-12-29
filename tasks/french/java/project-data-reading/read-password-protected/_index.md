@@ -30,9 +30,7 @@ Proceed.
 
 At end, "Last Updated:" keep date.
 
-Ok produce final.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Ok produce final.
 
 # Comment lire les fichiers MPP en Java avec Aspose.Tasks
 
@@ -126,10 +124,3 @@ R : Vous pouvez nécessiter une licence temporaire pour certaines fonctionnali
 **Dernière mise à jour :** 2026-02-18  
 **Testé avec :** Aspose.Tasks pour Java 24.12  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

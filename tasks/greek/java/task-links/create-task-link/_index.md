@@ -63,10 +63,6 @@ url: /el/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εξαρτήσεων εργασιών διαχείρισης έργου στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -175,9 +171,3 @@ A: Ασφαλίστε το αντίγραφό σας επισκεπτόμενο�
 - [Δημιουργία Εργασιών Aspose Java – Ιδιότητες Εργασίας](/tasks/java/task-properties/)
 - [Βάση Διαχείρισης Έργου – Προγραμματισμός Εργασιών με Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Πώς να Δημιουργήσετε Πόρους – Διαχείριση Πόρων με Aspose.Tasks για Java](/tasks/java/resource-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 25
 url: /nl/net/calendar-scheduling/daily-calendar-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dagelijkse kalenderherhaling in Aspose.Tasks
 
 ## Invoering
@@ -123,9 +119,3 @@ A4: Zeker, Aspose.Tasks biedt visualisatie-opties waarmee u terugkerende taken e
 ### V5: Is er een proefversie beschikbaar voor Aspose.Tasks?
 
  A5: Ja, u kunt profiteren van een gratis proefperiode van Aspose.Tasks vanaf[hier](https://releases.aspose.com/) om de functies ervan te verkennen voordat u een aankoop doet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

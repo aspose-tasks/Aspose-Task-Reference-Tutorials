@@ -63,10 +63,6 @@ url: /ru/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание зависимостей задач управления проектом в Aspose.Tasks
 
 ## Введение
@@ -177,9 +173,3 @@ A: Приобретите копию, посетив [страницу поку�
 - [Создание задач Aspose Java – Свойства задачи](/tasks/java/task-properties/)
 - [Базовый план управления проектом – Планирование задач с Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Как создать ресурсы – Управление ресурсами с Aspose.Tasks для Java](/tasks/java/resource-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -72,10 +72,6 @@ url: /pl/java/task-properties/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Właściwości zadania
 
 ## Wprowadzenie
@@ -324,10 +320,3 @@ A: Każda wersja Aspose.Tasks wydana po 2022 roku w pełni obsługuje Java 11 
 - [Jak utworzyć projekt aspose.tasks – Ustaw nowe atrybuty zadania](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Utwórz zależności zadań zarządzania projektem w Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Odczyt i ustawianie priorytetów zadań z Aspose.Tasks dla Java](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

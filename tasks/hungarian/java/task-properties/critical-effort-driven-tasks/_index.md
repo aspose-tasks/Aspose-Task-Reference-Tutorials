@@ -51,10 +51,6 @@ url: /hu/java/task-properties/critical-effort-driven-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kritikus és erőforrás‑vezérelt feladatok kezelése Java-ban az Aspose.Tasks segítségével
 
 A modern projektmenedzsmentben a **manage critical tasks java** mindennapi kihívás a fejlesztők számára, akiknek a menetrendet nyomon kell követniük, miközben erőforrás‑vezérelt munkákat kezelnek. Az Aspose.Tasks for Java tiszta, programozott módot biztosít a kritikus és erőforrás‑vezérelt feladatok azonosítására, vizsgálatára és frissítésére anélkül, hogy manuálisan táblázatkezelőkkel kellene bajlódni.
@@ -179,11 +175,3 @@ for (Task tsk : collector.getTasks()) {
 - [Kritikus út MS Project – Aspose.Tasks Java oktatóanyag](/tasks/java/project-management/critical-path/)
 - [Projektmenedzsment feladatfüggőségek létrehozása az Aspose.Tasks-ben](/tasks/java/task-links/create-task-link/)
 - [Projektmenedzsment Java: Feladat % kész állapot az Aspose.Tasks használatával](/tasks/java/task-properties/percentage-complete-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

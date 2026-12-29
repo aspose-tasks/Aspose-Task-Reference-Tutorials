@@ -39,10 +39,6 @@ url: /sv/java/task-links/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man länkar uppgifter med Aspose.Tasks för Java
 
 ## Introduktion
@@ -122,15 +118,8 @@ A: Ja, du kan exportera projektet till PDF eller HTML där länkar visas som pil
 **Testad med:** Aspose.Tasks for Java 24.10  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Skapa uppgiftslänk i Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Hur man ställer in länktyper i Aspose.Tasks för Java](/tasks/java/task-links/define-link-type/)
 - [Skapa kors‑projektuppgiftslänk i Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

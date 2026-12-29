@@ -74,10 +74,6 @@ url: /cs/java/project-data-reading/read-project-database/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte projekt jako PDF a načtěte databázi Microsoft Project pomocí Aspose.Tasks pro Java
 
 ## Úvod
@@ -207,11 +203,3 @@ Podle tohoto krok‑za‑krokem průvodce nyní víte, jak **read Microsoft Proj
 - [Jak uložit projekt jako PDF s Aspose.Tasks – Průvodce exportem](/tasks/java/project-file-operations/save-as-pdf/)
 - [Uložit projekt jako PDF – Vykreslit list úkolů s Aspose.Tasks pro Java](/tasks/java/task-properties/render-task-sheet/)
 - [Exportovat projekt do PDF a snížit mezeru mezi seznamem úkolů a patičkou v Aspose.Tasks](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

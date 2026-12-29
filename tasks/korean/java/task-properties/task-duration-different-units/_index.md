@@ -9,10 +9,6 @@ url: /ko/java/task-properties/task-duration-different-units/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 다양한 단위로 기간 가져오기
 
 ## 소개
@@ -140,10 +136,3 @@ A: 네, [무료 체험](https://releases.aspose.com/)을 통해 기능을 평가
 **마지막 업데이트:** 2026-02-28  
 **테스트 환경:** Aspose.Tasks for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

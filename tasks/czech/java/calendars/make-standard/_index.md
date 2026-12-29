@@ -77,10 +77,6 @@ url: /cs/java/calendars/make-standard/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat výchozí kalendář aspose.tasks v Javě
 
 ## Úvod
@@ -195,10 +191,3 @@ A: Ano, můžete si vyzkoušet bezplatnou zkušební verzi dostupnou na [webu As
 - [Přidat kalendář do projektu s Aspose.Tasks pro Java](/tasks/java/calendars/create/)
 - [Jak nastavit kalendář projektu v Javě s Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Vytvořit vlastní výjimky kalendáře s Aspose.Tasks pro Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

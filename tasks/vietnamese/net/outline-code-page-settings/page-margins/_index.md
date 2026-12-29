@@ -7,10 +7,6 @@ weight: 19
 url: /vi/net/outline-code-page-settings/page-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dễ dàng đặt lề trang dự án MS với Aspose.Tasks
 
 ## Giới thiệu
@@ -79,9 +75,3 @@ Trả lời: Aspose.Tasks cung cấp tính linh hoạt trong việc thiết lậ
 Trả lời: Có, Aspose.Tasks cung cấp một bộ tính năng toàn diện để quản lý dự án, bao gồm lập kế hoạch nhiệm vụ, phân bổ nguồn lực và báo cáo.
 ### Câu hỏi: Tôi có thể tích hợp Aspose.Tasks vào ứng dụng web không?
 Đ: Chắc chắn rồi! Aspose.Tasks cho .NET có thể được tích hợp liền mạch vào các ứng dụng web để nâng cao khả năng quản lý dự án.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

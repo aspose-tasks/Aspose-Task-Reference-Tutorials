@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/text-view-configuration/timeline-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí zobrazení časové osy projektu v Aspose.Tasks
 
 ## Úvod
@@ -82,9 +78,3 @@ Absolutně! Aspose.Tasks poskytuje flexibilitu pro přizpůsobení vzhledu každ
  Ano, můžete vyzkoušet bezplatnou zkušební verzi[tady](https://releases.aspose.com/).
 ### Jak získám dočasnou licenci pro Aspose.Tasks?
  Získejte dočasnou licenci[tady](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

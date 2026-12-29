@@ -58,10 +58,6 @@ url: /tr/net/calendar-scheduling/copy-options/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te Kopyalama Seçenekleriyle Proje Verilerini Kopyalama
 
 ## Giriş
@@ -212,14 +208,8 @@ copyToOptions.CopyViewData = false;
 project.CopyTo(mppProject, copyToOptions);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Tasks ile Proje Verilerini Ustalaştırma](/tasks/net/project-management-integration/project-data/)
 - [Aspose.Tasks için MS Project Kaydetme Seçeneklerini Ustalaştırma](/tasks/net/saving-options/general-save-options/)
 - [Aspose.Tasks Takvim ve Zamanlama](/tasks/net/calendar-scheduling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

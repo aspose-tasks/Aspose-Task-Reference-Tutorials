@@ -15,10 +15,6 @@ url: /el/net/calendar-scheduling/child-tasks-collector/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Συλλογέα Παιδικών Εργασιών στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -131,10 +127,3 @@ foreach (var task in collector.Tasks)
 **Τελευταία ενημέρωση:** 2026-04-13  
 **Δοκιμασμένο με:** Aspose.Tasks 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

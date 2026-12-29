@@ -7,10 +7,6 @@ weight: 19
 url: /ru/net/outline-code-page-settings/page-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Легко настройте поля страницы проекта MS с помощью Aspose.Tasks
 
 ## Введение
@@ -79,9 +75,3 @@ project.Save(DataDir + "WorkWithPageMargins_out.mpp", SaveFileFormat.Mpp);
 О: Да, Aspose.Tasks предлагает полный набор функций для управления проектами, включая планирование задач, распределение ресурсов и отчетность.
 ### Вопрос: Могу ли я интегрировать Aspose.Tasks в веб-приложения?
 А: Абсолютно! Aspose.Tasks для .NET можно легко интегрировать в веб-приложения для расширения возможностей управления проектами.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

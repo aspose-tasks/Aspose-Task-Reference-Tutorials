@@ -77,10 +77,6 @@ url: /th/java/formulas/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ไวยากรณ์สูตร ms project กับ Aspose.Tasks สำหรับ Java
 
 ในคู่มือฉบับครอบคลุมนี้คุณจะ **สร้างสูตร MS Project** ด้วย Aspose.Tasks สำหรับ Java ทำให้คุณสามารถ **จัดการไฟล์ MS Project** และ **คำนวณค่าของงาน** อย่างอัตโนมัติ ไม่ว่าคุณจะเป็นผู้จัดการโครงการที่ทำการคำนวณต้นทุนโดยอัตโนมัติหรือเป็นนักพัฒนาที่ขยายความสามารถของ MS Project คุณจะได้ผ่านสถานการณ์จริงที่สามารถนำไปใช้ได้ทันที
@@ -188,11 +184,3 @@ A: ประมวลผลงานเป็นชุด, ใช้ `FormulaEva
 - [คำนวณจำนวนวันระหว่างวันที่โดยใช้ Aspose.Tasks Java API](/tasks/java/formulas/work-with-formulas/)
 - [วิธีสร้างไฟล์โครงการเปล่าใน Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [สร้างโครงการ MPP ด้วย Java – เปลี่ยนความคืบหน้าของงานด้วย Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

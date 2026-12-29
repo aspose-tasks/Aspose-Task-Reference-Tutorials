@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/view-wbs-code-configuration/view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Kolom Tampilan Proyek MS dengan Aspose.Tasks untuk .NET
 
 ## Perkenalan
@@ -86,9 +82,3 @@ J: Aspose.Tasks terutama berfokus pada file Microsoft Project; namun, Anda dapat
  J: Itu`MyTextStyleCallback` kelas mendemonstrasikan cara menyesuaikan gaya teks untuk meningkatkan representasi visual dalam tampilan tertentu.
 ### T: Di mana saya dapat menemukan sumber daya dan dokumentasi tambahan untuk Aspose.Tasks?
  J: Lihat[Dokumentasi Aspose.Tasks](https://reference.aspose.com/tasks/net/) untuk panduan dan sumber daya yang mendalam.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /pl/net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skonfiguruj szczegóły szyfrowania plików PDF MS Project w Aspose.Tasks
 
 ## Wstęp
@@ -74,9 +70,3 @@ Odpowiedź: Nie, po zaszyfrowaniu i zapisaniu pliku PDF nie można zmienić szcz
 Odp.: Chociaż Aspose.Tasks nie nakłada żadnych konkretnych ograniczeń, zaleca się używanie silnych haseł w celu zwiększenia bezpieczeństwa.
 ### P: Czy zaszyfrowane pliki PDF można odszyfrować programowo?
 Odp.: Aspose.Tasks zapewnia interfejsy API do pracy z zaszyfrowanymi plikami PDF, umożliwiając odszyfrowanie przy użyciu odpowiednich poświadczeń.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

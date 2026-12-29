@@ -44,10 +44,6 @@ url: /cs/java/task-links/identify-cross-project-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifikace úkolů napříč projekty v Aspose.Tasks
 
 ## Úvod
@@ -148,11 +144,3 @@ A: Navštivte fórum podpory Aspose.Tasks **[zde](https://forum.aspose.com/c/tas
 - [Vytvoření závislostí úkolů v řízení projektů v Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Nastavení data zahájení projektu a správa nadřazených a podřízených úkolů v Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Vytvoření MPP projektu v Javě – změna postupu úkolu pomocí Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

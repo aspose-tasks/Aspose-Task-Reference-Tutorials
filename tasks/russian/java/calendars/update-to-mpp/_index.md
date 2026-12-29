@@ -79,10 +79,6 @@ url: /ru/java/calendars/update-to-mpp/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавьте праздничные дни в календарь и сохраните как MPP с Aspose.Tasks
 
 ## Введение
@@ -229,14 +225,8 @@ A: Временные лицензии можно запросить через 
 **Тестировано с:** Aspose.Tasks for Java 24.12  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебные материалы
 
 - [Добавить календарь в проект с Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Как определить будние дни в календарях MS Project – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Создать пользовательские исключения календаря с Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /th/net/task-table-management/task-link-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการลิงค์งานใน Aspose.Tasks
 
 ## การแนะนำ
@@ -91,9 +87,3 @@ foreach (var link in taskLinks)
 Aspose.Tasks สามารถจัดการไฟล์โปรเจ็กต์ขนาดใหญ่ได้อย่างมีประสิทธิภาพโดยมีผลกระทบต่อประสิทธิภาพน้อยที่สุด
 ### มีฟอรัมชุมชนสำหรับการสนับสนุน Aspose.Tasks หรือไม่
  ใช่ คุณสามารถหาการสนับสนุนและมีส่วนร่วมกับชุมชนได้ที่[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

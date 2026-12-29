@@ -76,10 +76,6 @@ url: /id/java/calendars/define-weekdays/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur kalender ms project dan menentukan hari kerja
 
 Dalam tutorial ini Anda akan belajar **cara mengatur kalender** dalam file MS Project secara programatik, mendefinisikan hari kerja, dan mengonfigurasi hari kerja khusus menggunakan pustaka Aspose.Tasks untuk Java. Baik Anda membangun mesin penjadwalan, mengintegrasikan dengan sistem ERP, atau perlu menghasilkan rencana proyek tanpa membuka Microsoft Project, langkah‑langkah di bawah ini menunjukkan cara membuat kalender, mengatur jam kerja harian, dan menambahkan hari kerja akhir pekan hanya dalam beberapa baris kode.
@@ -210,10 +206,3 @@ Anda kini tahu **cara mengatur kalender** di MS Project, mendefinisikan hari ker
 - [Tambahkan kalender ke proyek dengan Aspose.Tasks untuk Java](/tasks/java/calendars/create/)
 - [Tentukan Hari Kerja & Jam Kerja dengan Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [Tambahkan Hari Libur ke Kalender dan Simpan sebagai MPP dengan Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

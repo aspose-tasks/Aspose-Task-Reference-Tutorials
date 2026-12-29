@@ -15,10 +15,6 @@ url: /ru/java/project-properties/read-project-info/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как считывать информацию о проекте из Microsoft Project с помощью Aspose.Tasks for Java
 
 ## Введение
@@ -126,10 +122,3 @@ System.out.println("Calendar: " + project.get(Prj.CALENDAR).getName());
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Tasks for Java 24.10  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

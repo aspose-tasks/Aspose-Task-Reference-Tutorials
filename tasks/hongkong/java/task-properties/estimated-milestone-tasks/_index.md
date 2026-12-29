@@ -65,10 +65,6 @@ url: /zh-hant/java/task-properties/estimated-milestone-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.Tasks 識別關鍵任務
 
 ## 介紹
@@ -178,10 +174,3 @@ A: 您可在 [temporary license request page](https://purchase.aspose.com/tempor
 - [關鍵路徑 MS Project – Aspose.Tasks Java 教學](/tasks/java/project-management/critical-path/)
 - [Project Management Java：使用 Aspose.Tasks 的任務完成百分比](/tasks/java/task-properties/percentage-complete-calculations/)
 - [如何使用 Aspose.Tasks for Java 處理專案變異](/tasks/java/resource-assignments/deal-with-variances/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

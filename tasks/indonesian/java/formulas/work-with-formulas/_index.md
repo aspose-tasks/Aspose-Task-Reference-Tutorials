@@ -74,10 +74,6 @@ url: /id/java/formulas/work-with-formulas/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat proyek uji dan hitung hari antara tanggal
 
 Dalam tutorial ini Anda akan **membuat proyek uji** dan **menghitung hari antara tanggal** dengan menambahkan bidang khusus, mendefinisikan atribut ekstensi, dan menerapkan formula Microsoft Project melalui pustaka Aspose.Tasks untuk Java. Baik Anda perlu menghasilkan jadwal, menghitung tenggat waktu, atau mengotomatisasi pelaporan, Aspose.Tasks memungkinkan Anda memanipulasi data Project secara programatis tanpa instalasi desktop, mendukung lebih dari 50 format input dan output serta menangani file ratusan halaman dalam mode efisien memori.
@@ -196,11 +192,3 @@ A: Lisensi sementara tersedia untuk pengujian jangka pendek; Anda dapat memintan
 - [Cara Membuat File MPP – Buat & Simpan Proyek Kosong dalam Format MPP dengan Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Atur Tanggal Mulai Proyek di MS Project menggunakan Aspose.Tasks untuk Java](/tasks/java/project-properties/write-project-info/)
 - [Cara membuat atribut ekstensi di Java dengan Aspose.Tasks](/tasks/java/resource-management/extended-resource-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

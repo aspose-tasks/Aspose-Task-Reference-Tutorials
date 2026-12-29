@@ -7,10 +7,6 @@ weight: 28
 url: /th/net/calendar-scheduling/day-type-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการคอลเลกชันประเภทวันใน Aspose.Tasks
 
 ## การแนะนำ
@@ -147,9 +143,3 @@ A2: ใช่ Aspose.Tasks สำหรับ .NET รองรับทั้�
 ### คำถามที่ 5: ฉันสามารถซื้อใบอนุญาตชั่วคราวสำหรับ Aspose.Tasks สำหรับ .NET ได้หรือไม่
 
  A5: ใช่ ใบอนุญาตชั่วคราวสามารถซื้อได้จาก[เว็บไซต์กำหนด](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

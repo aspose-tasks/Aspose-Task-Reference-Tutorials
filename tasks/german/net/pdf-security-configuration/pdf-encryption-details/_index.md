@@ -7,10 +7,6 @@ weight: 11
 url: /de/net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurieren Sie die PDF-Verschlüsselungsdetails für MS Project in Aspose.Tasks
 
 ## Einführung
@@ -74,9 +70,3 @@ A: Nein, sobald das PDF verschlüsselt und gespeichert wurde, können die Versch
 A: Aspose.Tasks unterliegt zwar keinen besonderen Einschränkungen, es wird jedoch empfohlen, zur Erhöhung der Sicherheit sichere Passwörter zu verwenden.
 ### F: Können verschlüsselte PDFs programmgesteuert entschlüsselt werden?
 A: Aspose.Tasks stellt APIs für die Arbeit mit verschlüsselten PDFs bereit und ermöglicht die Entschlüsselung mit entsprechenden Anmeldeinformationen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

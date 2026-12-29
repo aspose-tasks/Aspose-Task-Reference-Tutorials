@@ -76,10 +76,6 @@ url: /vi/java/calendars/define-weekdays/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập lịch trong MS Project và xác định các ngày trong tuần
 
 Trong hướng dẫn này, bạn sẽ học **cách thiết lập lịch** trong một tệp MS Project một cách lập trình, xác định các ngày trong tuần và cấu hình các ngày làm việc tùy chỉnh bằng thư viện Aspose.Tasks cho Java. Cho dù bạn đang xây dựng một công cụ lập lịch, tích hợp với hệ thống ERP, hoặc cần tạo một kế hoạch dự án mà không mở Microsoft Project, các bước dưới đây sẽ chỉ cho bạn cách tạo lịch, đặt giờ làm việc hàng ngày và thêm các ngày làm việc cuối tuần chỉ trong vài dòng mã.
@@ -210,10 +206,3 @@ Bây giờ bạn đã biết **cách thiết lập lịch** trong MS Project, x�
 - [Thêm lịch vào dự án với Aspose.Tasks cho Java](/tasks/java/calendars/create/)
 - [Xác định Ngày làm việc & Giờ làm việc với Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [Thêm ngày lễ vào lịch và lưu dưới dạng MPP với Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

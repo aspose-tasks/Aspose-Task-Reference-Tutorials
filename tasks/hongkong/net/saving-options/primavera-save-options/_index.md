@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/saving-options/primavera-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 儲存 MS 專案選項 Primavera
 
 ## 介紹
@@ -65,9 +61,3 @@ project.Save(DataDir + "WorkWithPrimaveraSaveOptions_out.xer", options);
 答：是的，您可以從以下位置下載 Aspose.Tasks 的免費試用版：[這裡](https://releases.aspose.com/)探索其特性和功能。
 ### Q：如果在使用 Aspose.Tasks 時遇到問題或有疑問，我可以在哪裡獲得支援？
 答：您可以向 Aspose.Tasks 社群和支援團隊尋求協助[論壇](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

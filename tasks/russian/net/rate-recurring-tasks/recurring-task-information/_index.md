@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/rate-recurring-tasks/recurring-task-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение информации о повторяющихся задачах в Aspose.Tasks
 
 ## Введение
@@ -68,9 +64,3 @@ foreach (var task in project.RootTask.SelectAllChildTasks())
  О: Вы можете найти документацию[здесь](https://reference.aspose.com/tasks/net/).
 ### Вопрос: Как я могу получить техническую поддержку по Aspose.Tasks для .NET?
  О: Вы можете получить техническую поддержку на форуме Aspose.Tasks.[здесь](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

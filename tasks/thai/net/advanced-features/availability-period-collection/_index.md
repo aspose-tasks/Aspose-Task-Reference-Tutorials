@@ -9,10 +9,6 @@ url: /th/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ความพร้อมของทรัพยากรโครงการ: การรวบรวมช่วงเวลาความพร้อมใน Aspose.Tasks
 
 การจัดการ **ความพร้อมของทรัพยากรโครงการ** เป็นส่วนสำคัญของการวางแผนโครงการที่ประสบความสำเร็จ. ในบทเรียนนี้คุณจะได้เรียนรู้ **วิธีจัดการความพร้อม** ของทรัพยากรโดยใช้ Aspose.Tasks for .NET API ทีละขั้นตอน ตั้งแต่การโหลดโครงการจนถึงการคัดลอกช่วงเวลาระหว่างทรัพยากร.
@@ -169,10 +165,3 @@ A: There is no hard‑coded limit, but very large collections may affect perform
 **อัปเดตล่าสุด:** 2026-03-21  
 **ทดสอบด้วย:** Aspose.Tasks for .NET (latest release)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

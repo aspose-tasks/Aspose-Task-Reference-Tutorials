@@ -67,10 +67,6 @@ url: /cs/java/task-baselines/task-baseline-duration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit dobu trvání základní linie pro sledování postupu projektu
 
 ## Úvod
@@ -204,11 +200,3 @@ A: Aspose.Tasks pracuje s jednoprojkovými .mpp soubory. Pro scénáře s více 
 - [Vytvořit seznam úkolů v Javě – základní linie MS Project pomocí Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
 - [Vytvořit MPP projekt v Javě – změna postupu úkolu pomocí Aspose.Tasks](/tasks/java/task-properties/change-progress/)
 - [Základní linie řízení projektu – plánování úkolů pomocí Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

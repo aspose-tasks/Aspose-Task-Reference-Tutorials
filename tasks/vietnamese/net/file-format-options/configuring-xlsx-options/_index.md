@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/file-format-options/configuring-xlsx-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định cấu hình tùy chọn MS Project XLSX trong Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -96,9 +92,3 @@ Trả lời: Aspose.Tasks cho .NET được thiết kế chủ yếu cho nền t
 ### Câu hỏi: Có bất kỳ tùy chọn giấy phép tạm thời nào dành cho mục đích thử nghiệm không?
 
  Đáp: Có, bạn có thể xin giấy phép tạm thời từ[Trang giấy phép tạm thời Aspose.Tasks](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

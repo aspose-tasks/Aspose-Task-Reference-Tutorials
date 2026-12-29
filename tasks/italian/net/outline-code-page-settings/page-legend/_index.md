@@ -7,10 +7,6 @@ weight: 18
 url: /it/net/outline-code-page-settings/page-legend/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurazione delle legende di MS Project in Aspose.Tasks
 
 ## introduzione
@@ -91,9 +87,3 @@ R: Le licenze temporanee offrono accesso completo ad Aspose.Tasks per le funzion
 R: Assolutamente, Aspose.Tasks per .NET offre ampie opzioni di personalizzazione, consentendoti di personalizzare le legende delle pagine in base ai requisiti specifici del tuo progetto.
 ### D: Dove posso trovare supporto o forum della community per Aspose.Tasks per .NET?
  R: Puoi cercare supporto e interagire con la comunità su[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15), dove puoi trovare risposte alle tue domande e interagire con altri sviluppatori.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

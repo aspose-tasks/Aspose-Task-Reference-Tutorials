@@ -7,10 +7,6 @@ weight: 21
 url: /ja/net/tasks-project-management/gantt-chart-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用してガント チャートの列をカスタマイズする
 
 ## 導入
@@ -105,9 +101,3 @@ A: Aspose.Tasks for .NET は、複雑なプロジェクト構造を管理する�
 A: Aspose.Tasks for .NET は広範なカスタマイズ オプションを提供しており、制限なくガント チャートに多数の列を追加できます。
 ### Q: Aspose.Tasks for .NET の追加のサポートとリソースはどこで見つけられますか?
 A: Aspose.Tasks for .NET が提供するドキュメント、コミュニティ フォーラム、サポート チャネルを調べて、包括的なリソースや支援にアクセスできます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

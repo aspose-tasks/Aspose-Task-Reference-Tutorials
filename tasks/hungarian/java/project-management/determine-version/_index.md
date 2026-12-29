@@ -53,10 +53,6 @@ url: /hu/java/project-management/determine-version/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet lekérni a projekt verzióját – Aspose Tasks Java útmutató
 
 Ebben a **Aspose Tasks Java útmutatóban** megtanulja, **hogyan lehet lekérni a projekt verzióját** egy Microsoft Project fájlból, valamint hogyan **kérhető le az utolsó mentés dátuma** az Aspose.Tasks Java könyvtár segítségével. A fájl verziójának és a mentés időbélyegének ismerete segít elkerülni a kompatibilitási problémákat, érvényesíteni a migrációs irányelveket, és pontos audit naplókat vezetni. Lépésről lépésre végigvezetjük – a környezet beállításától a verzió és dátum kiírásáig –, hogy magabiztosan beépíthesse ezt az ellenőrzést bármely Java alkalmazásba.
@@ -167,15 +163,8 @@ Most már elsajátítottad, **hogyan kell lekérni a projekt verzióját** és *
 **Tesztelve a következővel:** Aspose.Tasks for Java 24.11  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Projekt kezdő dátum beállítása MS Projectben az Aspose.Tasks for Java használatával](/tasks/java/project-properties/write-project-info/)
 - [Microsoft Project adatbázis olvasása az Aspose.Tasks for Java segítségével](/tasks/java/project-data-reading/read-project-database/)
 - [Projekt mentése sablonként, CSV‑ként és szövegként az Aspose.Tasks for Java használatával](/tasks/java/project-file-operations/save-csv-text-template/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /de/net/vba-module-reference/managing-vba-modules/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwalten von VBA-Modulen in Aspose.Tasks
 
 ## Einführung
@@ -80,9 +76,3 @@ Absolut! Aspose.Tasks bietet Methoden, um den Quellcode von VBA-Modulen nicht nu
 Ja, Sie können auf eine kostenlose Testversion zugreifen[Hier](https://releases.aspose.com/).
 ### Wie kann ich Unterstützung erhalten oder Hilfe bei Problemen im Zusammenhang mit Aspose.Tasks suchen?
 Besuchen Sie uns gerne[Aspose.Tasks-Forum](https://forum.aspose.com/c/tasks/15) für die Unterstützung der Gemeinschaft.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

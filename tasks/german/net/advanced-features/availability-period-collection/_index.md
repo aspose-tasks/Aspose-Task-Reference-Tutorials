@@ -11,10 +11,6 @@ url: /de/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektressourcenverfügbarkeit: Sammlung von Verfügbarkeitszeiträumen in Aspose.Tasks
 
 Die Verwaltung **von Projektressourcenverfügbarkeit** ist ein zentraler Bestandteil erfolgreicher Projektplanung. In diesem Tutorial lernen Sie **wie man Verfügbarkeit** für Ressourcen mit der Aspose.Tasks für .NET API Schritt für Schritt verwaltet, vom Laden eines Projekts bis zum Kopieren von Zeiträumen zwischen Ressourcen.
@@ -171,10 +167,3 @@ In diesem Leitfaden haben wir alles behandelt, was Sie wissen müssen, um **Proj
 **Zuletzt aktualisiert:** 2026-03-21  
 **Getestet mit:** Aspose.Tasks for .NET (latest release)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

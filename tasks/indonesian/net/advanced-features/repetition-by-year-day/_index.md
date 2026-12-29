@@ -14,10 +14,6 @@ url: /id/net/advanced-features/repetition-by-year-day/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penjadwalan Tugas Manajemen Proyek dengan Pengulangan Hari Tahun di Aspose.Tasks
 
 ## Pendahuluan
@@ -136,10 +132,3 @@ Akhirnya, kami **menyimpan proyek sebagai file MPP**, sehingga siap dibuka di Mi
 **Terakhir Diperbarui:** 2026-04-03  
 **Diuji Dengan:** Aspose.Tasks 24.12 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

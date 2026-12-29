@@ -59,10 +59,6 @@ url: /hi/java/project-configuration/create-save-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose का उपयोग कैसे करें: खाली प्रोजेक्ट बनाएं और स्ट्रीम में सहेजें
 
 ## परिचय
@@ -188,11 +184,3 @@ System.out.println("Project file generated Successfully");
 - [MS Project में Aspose.Tasks for Java का उपयोग करके प्रोजेक्ट प्रारंभ तिथि सेट करें](/tasks/java/project-properties/write-project-info/)
 - [Aspose.Tasks के साथ प्रोजेक्ट को PDF के रूप में सहेजें – एक्सपोर्ट गाइड](/tasks/java/project-file-operations/save-as-pdf/)
 - [Aspose.Tasks के साथ प्रोजेक्ट बनाएं – नई टास्क एट्रिब्यूट सेट करें](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

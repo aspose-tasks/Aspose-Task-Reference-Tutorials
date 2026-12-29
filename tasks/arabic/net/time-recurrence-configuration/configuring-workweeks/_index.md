@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/time-recurrence-configuration/configuring-workweeks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان تكوين أسبوع العمل في Aspose.Tasks
 
 ## مقدمة
@@ -96,9 +92,3 @@ foreach (var workWeek in calendar.WorkWeeks)
 اعتبارًا من الإصدار الحالي، لا يوجد حد محدد مسبقًا لعدد أسابيع العمل التي يمكنك تكوينها في المشروع.
 ### هل هناك أي قوالب مضمنة لأسابيع العمل المشتركة؟
 نعم، يتضمن Aspose.Tasks قالب تقويم قياسي يمكنك استخدامه كنقطة بداية لمشروعك.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

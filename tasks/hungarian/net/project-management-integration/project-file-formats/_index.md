@@ -7,10 +7,6 @@ weight: 18
 url: /hu/net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project fájlkezelés elsajátítása az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -58,9 +54,3 @@ V: Természetesen az Aspose.Tasks kiterjedt funkcionalitást biztosít a projekt
 V: Igen, az Aspose.Tasks segítségével dolgozhat egyéni projektmezőkkel, és olyan műveleteket hajthat végre, mint az egyéni mezők hozzáadása, frissítése vagy eltávolítása.
 ### K: Létrehozhatok projektjelentéseket az Aspose.Tasks segítségével?
 V: Igen, az Aspose.Tasks segítségével különféle típusú projektjelentéseket készíthet programozottan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

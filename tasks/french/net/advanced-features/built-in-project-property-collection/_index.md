@@ -9,10 +9,6 @@ url: /fr/net/advanced-features/built-in-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Collection de propriétés de projet intégrées dans Aspose.Tasks
 
 ## Introduction
@@ -140,10 +136,3 @@ Parcourir la collection vous fournit un instantané complet de chaque champ de m
 **Last Updated:** 2026-03-21  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

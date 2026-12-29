@@ -9,10 +9,6 @@ url: /th/java/task-properties/percentage-complete-calculations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการโครงการ Java: คำนวณเปอร์เซ็นต์ความสำเร็จของงานด้วย Aspose.Tasks
 
 ## บทนำ
@@ -130,10 +126,3 @@ for (Task tsk : alTasks) {
 **อัปเดตล่าสุด:** 2026-02-23  
 **ทดสอบกับ:** Aspose.Tasks for Java 24.11 (latest)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

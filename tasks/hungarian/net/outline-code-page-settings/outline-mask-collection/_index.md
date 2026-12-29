@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/outline-code-page-settings/outline-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master MS Project Outline Masks with Aspose.Tasks
 
 ## Bevezetés
@@ -115,9 +111,3 @@ V: Abszolút! A vázlatmaszkokat testreszabhatja a hosszuk, szintjük, elválasz
 V: Igen, az Aspose.Tasks for .NET átfogó dokumentációt és dedikált támogatást kínál webhelyükön és[fórumok](https://forum.aspose.com/c/tasks/15).
 ### 5. kérdés: Elérhető ingyenes próbaverzió az Aspose.Tasks for .NET számára?
  V: Igen, elérheti az Aspose.Tasks ingyenes próbaverzióját a .NET-hez az ő webhelyükről[weboldal](https://releases.aspose.com/tasks/net/). hogy vásárlás előtt felfedezze a szolgáltatásait és funkcióit.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

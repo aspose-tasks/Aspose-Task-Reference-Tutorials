@@ -7,10 +7,6 @@ weight: 18
 url: /ar/net/tasks-project-management/filter-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان معايير تصفية مشروع MS باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -95,9 +91,3 @@ Explanation: يقوم هذا الجزء باسترجاع وعرض معلومات
 ج: بالتأكيد، يمكنك ضبط معايير التصفية برمجيًا استنادًا إلى المعلمات الديناميكية، مما يتيح تحليل بيانات المشروع التكيفي.
 ### س: أين يمكنني طلب المساعدة إذا واجهت مشاكل مع Aspose.Tasks؟
  ج: يمكنك زيارة[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15) لطلب الدعم من المجتمع أو التواصل مباشرة مع دعم Aspose.Tasks للحصول على مساعدة شخصية.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

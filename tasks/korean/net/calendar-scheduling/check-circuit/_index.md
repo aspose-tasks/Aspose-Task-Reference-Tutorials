@@ -14,10 +14,6 @@ url: /ko/net/calendar-scheduling/check-circuit/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 회로 확인 방법
 
 ## 소개
@@ -116,10 +112,3 @@ A: 전체 버전은 [here](https://purchase.aspose.com/buy)에서 구매할 수 
 **Last Updated:** 2026-04-09  
 **Tested With:** Aspose.Tasks for .NET (latest version)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

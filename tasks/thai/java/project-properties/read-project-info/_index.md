@@ -13,10 +13,6 @@ url: /th/java/project-properties/read-project-info/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านข้อมูลโครงการจาก Microsoft Project ด้วย Aspose.Tasks for Java
 
 ## คำนำ
@@ -124,10 +120,3 @@ System.out.println("Calendar: " + project.get(Prj.CALENDAR).getName());
 **อัปเดตล่าสุด:** 2026-04-24  
 **ทดสอบด้วย:** Aspose.Tasks for Java 24.10  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

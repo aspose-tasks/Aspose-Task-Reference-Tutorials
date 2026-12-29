@@ -11,10 +11,6 @@ url: /el/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαθεσιμότητα Πόρων Έργου: Συλλογή Περιόδων Διαθεσιμότητας στο Aspose.Tasks
 
 Η διαχείριση **διαθεσιμότητας πόρων έργου** αποτελεί βασικό μέρος της επιτυχημένης προγραμματισμού έργου. Σε αυτό το tutorial θα μάθετε **πώς να διαχειρίζεστε τη διαθεσιμότητα** για πόρους χρησιμοποιώντας το Aspose.Tasks for .NET API, βήμα προς βήμα, από τη φόρτωση ενός έργου μέχρι την αντιγραφή περιόδων μεταξύ πόρων.
@@ -171,10 +167,3 @@ A: Δεν υπάρχει σκληρό όριο, αλλά πολύ μεγάλες
 **Τελευταία Ενημέρωση:** 2026-03-21  
 **Δοκιμή Με:** Aspose.Tasks for .NET (τελευταία έκδοση)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /es/net/advanced-concepts/not-operation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # filtrar tareas sin operación en Aspose.Tasks
 
 ## Introducción
@@ -151,10 +147,3 @@ Al dominar la **operación de filtro de tareas no** y aprender **cómo usar el f
 **Última actualización:** 2026-03-14  
 **Probado con:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

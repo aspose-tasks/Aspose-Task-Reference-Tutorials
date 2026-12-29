@@ -23,10 +23,6 @@ Make sure not to translate URLs.
 
 Proceed.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استئناف المهمة وإيقاف المهمة في Aspose.Tasks
 
 ## مقدمة
@@ -148,10 +144,3 @@ for (Task tsk : collector.getTasks()) {
 **آخر تحديث:** 2026-02-26  
 **تم الاختبار مع:** Aspose.Tasks for Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

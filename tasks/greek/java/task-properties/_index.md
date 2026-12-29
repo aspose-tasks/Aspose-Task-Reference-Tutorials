@@ -72,10 +72,6 @@ url: /el/java/task-properties/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ιδιότητες εργασίας
 
 ## Εισαγωγή
@@ -300,10 +296,3 @@ weight: 34
 - [Πώς να δημιουργήσετε έργο aspose.tasks – Ορισμός νέων χαρακτηριστικών εργασίας](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Δημιουργία εξαρτήσεων εργασιών διαχείρισης έργου στο Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Ανάγνωση και ορισμός προτεραιοτήτων εργασίας με Aspose.Tasks για Java](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

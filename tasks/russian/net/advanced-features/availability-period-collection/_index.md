@@ -10,10 +10,6 @@ url: /ru/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступность ресурсов проекта: коллекция периодов доступности в Aspose.Tasks
 
 Управление **доступностью ресурсов проекта** является ключевой частью успешного планирования. В этом руководстве вы узнаете **как управлять доступностью** ресурсов с помощью API Aspose.Tasks for .NET, шаг за шагом, от загрузки проекта до копирования периодов между ресурсами.
@@ -170,10 +166,3 @@ otherResource.AvailabilityPeriods.Remove(period2013);
 **Последнее обновление:** 2026-03-21  
 **Тестировано с:** Aspose.Tasks for .NET (последний релиз)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

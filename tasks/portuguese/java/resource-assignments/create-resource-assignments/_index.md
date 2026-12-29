@@ -60,10 +60,6 @@ url: /pt/java/resource-assignments/create-resource-assignments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Recurso ao Projeto – Criar Atribuições de Recurso no Aspose.Tasks
 
 ## Introdução
@@ -157,15 +153,8 @@ A: Você pode visitar o [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15
 ResourceAssignment assn = project.getResourceAssignments().add(task, rsc);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Como Criar Recursos – Gerenciamento de Recursos com Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [Como Adicionar Notas às Atribuições de Recurso no Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Como Adicionar Recurso ao Projeto e Manipular Propriedades de Atraso de Nivelamento no Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

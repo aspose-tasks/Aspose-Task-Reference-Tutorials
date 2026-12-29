@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/time-recurrence-configuration/working-times/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace pracovní doby v Aspose.Tasks
 
 ## Úvod
@@ -90,9 +86,3 @@ Ano, Aspose.Tasks usnadňuje integraci s různými nástroji pro řízení proje
 Aspose.Tasks podporuje více formátů souborů, což umožňuje bezproblémový import/export dat projektu.
 ### Jak často jsou vydávány aktualizace Aspose.Tasks?
 Aktualizace jsou pravidelně vydávány, aby byla zajištěna kompatibilita s nejnovějšími technologiemi a reagovaly na zpětnou vazbu uživatelů.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

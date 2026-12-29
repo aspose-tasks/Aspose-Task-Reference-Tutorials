@@ -7,10 +7,6 @@ weight: 23
 url: /es/net/tasks-project-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Gestión y personalización de proyectos
 
 ## Introducción
@@ -136,9 +132,3 @@ Explore cómo manipular archivos de MS Project mediante programación en .NET us
 Aprenda a administrar la colección de Group Criterion MS Project usando Aspose.Tasks para .NET. Guía paso a paso para desarrolladores.
 ### [Extraiga información de encabezado y pie de página con Aspose.Tasks](./header-footer-information/)
 Aprenda a extraer información de encabezado y pie de página de archivos de MS Project usando Aspose.Tasks para .NET. Solución fácil, eficiente y amigable para los desarrolladores.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

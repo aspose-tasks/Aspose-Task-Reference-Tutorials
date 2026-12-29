@@ -10,10 +10,6 @@ url: /fr/net/advanced-features/assignment-view-column/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter plusieurs colonnes personnalisées à la vue d'affectation dans Aspose.Tasks
 
 ## Introduction
@@ -144,10 +140,3 @@ Le deuxième paramètre du constructeur `AssignmentViewColumn` contrôle la larg
 **Last Updated:** 2026-03-19  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

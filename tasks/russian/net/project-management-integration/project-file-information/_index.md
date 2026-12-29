@@ -7,10 +7,6 @@ weight: 19
 url: /ru/net/project-management-integration/project-file-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить информацию о файле проекта MS в Aspose.Tasks
 
 ## Введение
@@ -64,9 +60,3 @@ Console.WriteLine("ProjectFileFormat: " + info.ProjectFileFormat);
  Да, вы можете получить доступ к бесплатной пробной версии Aspose.Tasks.[здесь](https://releases.aspose.com/).
 ### Где я могу получить поддержку для Aspose.Tasks?
  Вы можете получить поддержку Aspose.Tasks через[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15).## Полный исходный код
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

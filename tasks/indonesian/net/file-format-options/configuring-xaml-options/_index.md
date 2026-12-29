@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/file-format-options/configuring-xaml-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasikan Opsi MS Project XAML dengan Aspose.Tasks untuk .NET
 
 ## Perkenalan
@@ -74,9 +70,3 @@ J: Ya, Aspose.Tasks untuk .NET mendukung integrasi dengan berbagai alat manajeme
 ### T: Di mana saya dapat membeli Aspose.Tasks untuk .NET?
 
  J: Anda dapat membeli Aspose.Tasks untuk .NET dari[Link ini](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

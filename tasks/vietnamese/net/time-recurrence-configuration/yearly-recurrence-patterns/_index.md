@@ -7,10 +7,6 @@ weight: 18
 url: /vi/net/time-recurrence-configuration/yearly-recurrence-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững các mẫu lặp lại hàng năm trong Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -75,9 +71,3 @@ Trong hướng dẫn này, chúng ta đã khám phá quy trình định cấu h�
  Tham quan[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) để được cộng đồng hỗ trợ và giúp đỡ.
 ### Tôi có thể dùng thử Aspose.Tasks miễn phí trước khi mua không?
  Có, bạn có thể khám phá bản dùng thử miễn phí[đây](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /ru/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отслеживать сверхурочную работу и затраты труда с помощью Aspose.Tasks
 
 В этом руководстве вы узнаете **как отслеживать сверхурочную работу** и затраты труда, используя Aspose.Tasks для Java. Мы пройдем процесс загрузки файла MPP, перебора назначений ресурсов и извлечения данных о сверхурочной работе, оставшейся работе и затратах, чтобы вы могли держать проекты в графике и в рамках бюджета.
@@ -196,15 +192,8 @@ API предоставляет свойства `RemainingCost` и `RemainingWor
 **Тестировано с:** Aspose.Tasks for Java 24.12  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Управление затратами ресурсов MS Project с помощью Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [Как рассчитать отклонения затрат и управлять затратами назначений с помощью Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Добавление ресурса в проект с помощью Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

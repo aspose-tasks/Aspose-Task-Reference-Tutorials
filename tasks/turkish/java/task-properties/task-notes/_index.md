@@ -10,10 +10,6 @@ url: /tr/java/task-properties/task-notes/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Proje Görevi Oluştur – Aspose.Tasks ile Görev Notları
 
 ## Giriş
@@ -104,10 +100,3 @@ Aspose.Tasks for Java'da görev notlarını yönetmek, **how to create project t
 **Last Updated:** 2026-03-03  
 **Tested With:** Aspose.Tasks for Java 24.11 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

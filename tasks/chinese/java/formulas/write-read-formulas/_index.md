@@ -68,10 +68,6 @@ url: /zh/java/formulas/write-read-formulas/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建自定义字段 aspose 并保存项目文件
 
 ## 介绍
@@ -186,10 +182,3 @@ A: 访问 [Aspose.Tasks community forum](https://forum.aspose.com/c/tasks/15) �
 - [如何创建 MPP 文件 – 使用 Aspose.Tasks 创建并保存空项目（MPP 格式）](/tasks/java/project-configuration/create-save-mpp/)
 - [如何创建项目 aspose.tasks – 设置新任务属性](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [使用 Aspose.Tasks for Java 读取扩展任务属性](/tasks/java/task-properties/extended-task-attributes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

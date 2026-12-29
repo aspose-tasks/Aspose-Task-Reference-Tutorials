@@ -41,10 +41,6 @@ url: /cs/java/resource-assignments/timephased-data-generation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit konturu v Aspose.Tasks pro časově fázovaná data
 
 ## Úvod
@@ -223,15 +219,8 @@ A: Ano, můžete navštívit [Aspose.Tasks fórum](https://forum.aspose.com/c/ta
 **Tested With:** Aspose.Tasks pro Java (nejnovější verze)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořit přiřazení zdrojů v Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Číst časově fázovaná data pro zdroje v Aspose.Tasks](/tasks/java/resource-management/read-timephased-data/)
 - [Jak zastavit přiřazení a obnovit přiřazení zdrojů v Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /sv/java/task-properties/manage-task-cost/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beräkna projektkostnadsavvikelse med Aspose.Tasks
 
 ## Introduktion
@@ -134,10 +130,3 @@ A: Besök supportforumet **[här](https://forum.aspose.com/c/tasks/15)**.
 **Senast uppdaterad:** 2026-02-20  
 **Testad med:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

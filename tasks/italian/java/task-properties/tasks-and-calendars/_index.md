@@ -10,10 +10,6 @@ url: /it/java/task-properties/tasks-and-calendars/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi attività al progetto e gestisci i calendari con Aspose.Tasks per Java
 
 ## Introduzione
@@ -117,10 +113,3 @@ Congratulazioni! Hai imparato con successo come **add task to project**, creare 
 **Ultimo aggiornamento:** 2026-02-28  
 **Testato con:** Aspose.Tasks for Java 24.12  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

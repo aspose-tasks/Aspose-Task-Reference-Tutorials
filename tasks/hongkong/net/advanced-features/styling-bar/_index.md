@@ -12,10 +12,6 @@ url: /zh-hant/net/advanced-features/styling-bar/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何變更 Aspose.Tasks 中的條形樣式
 
 ## 介紹
@@ -174,10 +170,3 @@ A: 不需要，樣式會在儲存操作時套用；僅在排程變更時才需�
 **最後更新：** 2026-04-06  
 **測試環境：** Aspose.Tasks 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

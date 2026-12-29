@@ -7,10 +7,6 @@ weight: 23
 url: /th/net/task-table-management/task-start-date-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดค่าประเภทวันที่เริ่มต้นงานใน Aspose.Tasks
 
 ในโลกที่มีการเปลี่ยนแปลงตลอดเวลาของการจัดการโครงการ การกำหนดวันเริ่มต้นงานให้ถูกต้องถือเป็นสิ่งสำคัญ Aspose.Tasks for .NET มอบโซลูชันที่มีประสิทธิภาพในการกำหนดค่าประเภทวันที่เริ่มต้นงานได้อย่างง่ายดาย ในบทช่วยสอนนี้ เราจะแนะนำคุณตลอดกระบวนการ โดยแบ่งออกเป็นขั้นตอนง่ายๆ เพื่อให้แน่ใจว่าจะบูรณาการได้อย่างราบรื่น
@@ -58,9 +54,3 @@ project.Save(DataDir + "SetAttributesForNewTasks_out.xml", SaveFileFormat.Xml);
  โปรดดูเอกสารประกอบ[ที่นี่](https://reference.aspose.com/tasks/net/) สำหรับข้อมูลเชิงลึกเกี่ยวกับ Aspose.Tasks สำหรับ .NET
 ### คำถามที่ 5: ฉันสามารถขอรับใบอนุญาตชั่วคราวสำหรับ Aspose.Tasks ได้หรือไม่
  ใช่ คุณสามารถรับใบอนุญาตชั่วคราวได้[ที่นี่](https://purchase.aspose.com/temporary-license/) เพื่อวัตถุประสงค์ในการทดสอบและประเมินผล
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

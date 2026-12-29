@@ -7,10 +7,6 @@ weight: 25
 url: /pl/net/task-table-management/task-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odsłonięcie pól widoku wykorzystania zadań w Aspose.Tasks
 
 ## Wstęp
@@ -70,9 +66,3 @@ Aspose.Tasks skupia się przede wszystkim na aplikacjach .NET. Można jednak eks
  Tak, możesz nabyć licencje tymczasowe[Tutaj](https://purchase.aspose.com/temporary-license/) do krótkotrwałego użytkowania.
 ### Jakie formaty plików są obsługiwane dla dokumentów projektu?
 Aspose.Tasks dla .NET obsługuje różne formaty, w tym MPP, XML i CSV.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/task-table-management/table-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по освоению коллекций таблиц в Aspose.Tasks
 
 ## Введение
@@ -101,9 +97,3 @@ foreach (var table in list)
 О: Да, вы можете использовать project.Undo() для отмены изменений, внесенных во время сеанса.
 ### Вопрос: Есть ли какие-либо соображения по поводу производительности при работе с большими проектами?
 О: Для достижения оптимальной производительности рассмотрите возможность пакетной обработки и избегайте ненужных итераций.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

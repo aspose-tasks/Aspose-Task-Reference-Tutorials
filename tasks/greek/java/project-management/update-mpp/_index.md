@@ -54,10 +54,6 @@ url: /el/java/project-management/update-mpp/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Εργασία και να Ενημερώσετε το Αρχείο MPP στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -173,11 +169,3 @@ project.save(dataDir + "AfterLinking.mpp", SaveFileFormat.Mpp);
 - [Πώς να Δημιουργήσετε Αρχείο MPP – Δημιουργία & Αποθήκευση Κεντρικού Έργου σε Μορφή MPP με Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Πώς να Δημιουργήσετε Έργο – Ορισμός Νέων Ιδιοτήτων Εργασίας με Aspose.Tasks](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Δημιουργία Λίστας Εργασιών Java – Βάση MS Project χρησιμοποιώντας Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

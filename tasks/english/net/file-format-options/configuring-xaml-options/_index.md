@@ -7,10 +7,6 @@ weight: 10
 url: /net/file-format-options/configuring-xaml-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configure MS Project XAML Options with Aspose.Tasks for .NET
 
 ## Introduction
@@ -74,10 +70,3 @@ A: You may require a temporary license for certain advanced features, which can 
 ### Q: Where can I purchase Aspose.Tasks for .NET?
 
 A: You can purchase Aspose.Tasks for .NET from [this link](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

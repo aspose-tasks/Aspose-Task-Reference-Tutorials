@@ -7,10 +7,6 @@ weight: 19
 url: /ru/net/resource-risk-analysis/risk-analysis-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка анализа рисков MS Project в Aspose.Tasks
 
 ## Введение
@@ -118,9 +114,3 @@ analysisResult.SaveReport(DataDir + "AnalysisReport_out.pdf");
 О: Да, Aspose.Tasks предлагает исчерпывающую документацию, учебные пособия и специальный форум поддержки, которые помогают пользователям эффективно использовать его функции и решать любые возникающие проблемы.
 ### Вопрос: Доступна ли пробная версия для Aspose.Tasks?
 О: Да, пользователи могут воспользоваться бесплатной пробной версией Aspose.Tasks, чтобы изучить ее возможности и определить ее пригодность для требований своего проекта, прежде чем совершать покупку.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /nl/net/project-management-integration/project-file-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Haal MS Project-bestandsinformatie op in Aspose.Tasks
 
 ## Invoering
@@ -64,9 +60,3 @@ Absoluut, Aspose.Tasks biedt uitgebreide mogelijkheden voor het programmatisch l
  Ja, u heeft toegang tot een gratis proefversie van Aspose.Tasks[hier](https://releases.aspose.com/).
 ### Waar kan ik ondersteuning krijgen voor Aspose.Tasks?
  U kunt ondersteuning krijgen voor Aspose.Tasks via de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15).## Volledige broncode
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

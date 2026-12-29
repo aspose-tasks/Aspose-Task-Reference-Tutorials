@@ -13,10 +13,6 @@ url: /ko/net/advanced-features/repetition-by-month-week-day/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 반복 설정 방법 (월, 주, 일)
 
 ## 소개
@@ -152,10 +148,3 @@ A5: 라이브러리 활용에 대한 심층 가이드를 위해 Aspose 웹사이
 **마지막 업데이트:** 2026-04-01  
 **테스트 환경:** Aspose.Tasks 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

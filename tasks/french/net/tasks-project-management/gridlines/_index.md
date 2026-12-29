@@ -7,10 +7,6 @@ weight: 23
 url: /fr/net/tasks-project-management/gridlines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnaliser le quadrillage dans MS Project pour Aspose.Tasks
 
 ## Introduction
@@ -119,9 +115,3 @@ R : Absolument, vous pouvez personnaliser non seulement le motif mais également
 ### Q5 : Existe-t-il une version d'essai disponible pour Aspose.Tasks pour .NET ?
 
  R : Oui, vous pouvez télécharger une version d'essai gratuite de[Aspose.Tasks pour .NET à partir de](https://forum.aspose.com/c/tasks/15). pour explorer ses fonctionnalités avant de faire un achat.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

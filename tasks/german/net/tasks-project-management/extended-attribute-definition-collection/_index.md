@@ -7,10 +7,6 @@ weight: 14
 url: /de/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beherrschen Sie erweiterte Attributdefinitionen von MS Project in Aspose.Tasks
 
 ## Einführung
@@ -98,9 +94,3 @@ A: Auf jeden Fall können erweiterte Attribute verwendet werden, um benutzerdefi
 A: Aspose.Tasks ist mit verschiedenen .NET-Frameworks kompatibel und gewährleistet so Flexibilität und einfache Integration.
 ### F: Wo finde ich weitere Ressourcen und Unterstützung für Aspose.Tasks?
  A: Sie können die besuchen[Aspose.Tasks-Forum](https://forum.aspose.com/c/tasks/15) für Unterstützung und erkunden Sie die Dokumentation[Hier](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

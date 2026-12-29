@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان مجموعات حقول الجدول في Aspose.Tasks لـ .NET
 
 ## مقدمة
@@ -117,9 +113,3 @@ else
  قم بزيارة[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15)للحصول على الدعم وطرح الأسئلة والتعاون مع المجتمع.
 ### هل تتوفر نسخة تجريبية مجانية من Aspose.Tasks لـ .NET؟
  نعم، يمكنك استكشاف ميزات Aspose.Tasks لـ .NET من خلال النسخة التجريبية المجانية. تنزيله[هنا](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

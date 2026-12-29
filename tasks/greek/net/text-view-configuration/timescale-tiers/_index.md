@@ -7,10 +7,6 @@ weight: 16
 url: /el/net/text-view-configuration/timescale-tiers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση βαθμίδων χρονικής κλίμακας γραφήματος Gantt στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -92,9 +88,3 @@ project.Save(DataDir+ "CustomizeTimescaleTierLabels_out.pdf", pdfSaveOptions);
 Σίγουρα, μπορείτε να εξερευνήσετε διάφορες μορφές και στυλ για την αναπαράσταση χρονοδιαγράμματος ώστε να ταιριάζει καλύτερα στο πλαίσιο του έργου σας.
 ### Υπάρχει κάποιο φόρουμ κοινότητας για υποστήριξη Aspose.Tasks;
  Ναι, επισκεφθείτε το[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15) για κοινοτική υποστήριξη και συζητήσεις.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

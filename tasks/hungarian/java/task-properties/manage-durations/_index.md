@@ -10,10 +10,6 @@ url: /hu/java/task-properties/manage-durations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feladat hozzáadása a projekthez és időtartamok kezelése az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -138,10 +134,3 @@ A: Az API `ArgumentOutOfRangeException` kivételt dob. Mindig ellenőrizze, hogy
 **Legutóbb frissítve:** 2026-02-20  
 **Tesztelve:** Aspose.Tasks for Java (legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

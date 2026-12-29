@@ -47,10 +47,6 @@ url: /cs/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení typu omezení C# s Aspose.Tasks
 
 Když potřebujete **nastavit typ omezení C#** v plánování projektu, Aspose.Tasks pro .NET vám poskytuje čistý programový způsob, jak řídit data úkolů. V tomto tutoriálu projdeme přesné kroky – načtení projektu, aplikaci omezení a uložení výsledku – abyste mohli s jistotou spravovat jak jednoduché, tak složité plány.
@@ -151,8 +147,6 @@ A: Podporu získáte návštěvou jejich [forum](https://forum.aspose.com/c/task
 **Testováno s:** Aspose.Tasks 24.11 pro .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -165,8 +159,3 @@ using Aspose.Tasks.Visualization;
 - [Aspose.Tasks Kalendář a plánování](/tasks/net/calendar-scheduling/)
 - [Konfigurace typů počátečních dat úkolů v Aspose.Tasks](/tasks/net/task-table-management/task-start-date-types/)
 - [Získání informací o souboru MS Project v Aspose.Tasks](/tasks/net/project-management-integration/project-file-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

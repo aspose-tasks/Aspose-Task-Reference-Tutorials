@@ -10,10 +10,6 @@ url: /el/java/task-properties/update-task-data/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση Δεδομένων Εργασιών σε Μορφή MPP στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -150,13 +146,6 @@ project.save(dataDir + "WritingUpdatedTaskDataToMpp.mpp", SaveFileFormat.Mpp);
 
 ### Π: Προσφέρετε προσωρινές άδειες για δοκιμαστικούς σκοπούς;
 Α: Ναι, μπορείτε να αποκτήσετε μια προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,10 +7,6 @@ weight: 23
 url: /hi/net/tasks-project-management/gridlines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के लिए MS प्रोजेक्ट में ग्रिडलाइन्स को कस्टमाइज़ करें
 
 ## परिचय
@@ -119,9 +115,3 @@ project.Save(DataDir + "PrintProjectPagesToSeparateFiles_out.png", options);
 ### Q5: क्या .NET के लिए Aspose.Tasks के लिए कोई परीक्षण संस्करण उपलब्ध है?
 
  उत्तर: हाँ, आप इसका निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं[.NET के लिए Aspose.Tasks से](https://forum.aspose.com/c/tasks/15). खरीदारी करने से पहले इसकी विशेषताओं का पता लगाएं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

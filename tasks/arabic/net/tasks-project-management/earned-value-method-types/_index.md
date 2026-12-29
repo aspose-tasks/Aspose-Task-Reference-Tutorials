@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/tasks-project-management/earned-value-method-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان أساليب مشروع MS ذات القيمة المكتسبة باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -59,9 +55,3 @@ project.Set(Prj.DefaultTaskEVMethod, EarnedValueMethodType.PercentComplete);
  ج: نعم، تتوفر تراخيص مؤقتة لـ Aspose.Tasks لـ .NET. يمكنك الحصول عليها من:[ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 ### س: أين يمكنني شراء Aspose.Tasks لـ .NET؟
  ج: يمكنك شراء Aspose.Tasks لـ .NET من موقع الويب:[شراء](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

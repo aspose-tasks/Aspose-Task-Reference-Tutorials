@@ -32,10 +32,6 @@ url: /vi/net/calendar-scheduling/css-saving-arguments/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tùy Chỉnh CSS Khi Lưu Dự Án Với Aspose.Tasks
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách tùy chỉnh CSS** trong quá trình xuất HTML của tệp Microsoft Project bằng cách sử dụng Aspose.Tasks cho .NET. Bằng cách điều chỉnh các đối số lưu CSS, bạn có toàn quyền kiểm soát kiểu dáng trực quan của các trang HTML được tạo, giúp đầu ra phù hợp với thương hiệu hoặc tiêu chuẩn báo cáo của bạn.
@@ -201,11 +197,3 @@ A: Có, đặt `HtmlSaveOptions.EmbeddedCss = true` để nhúng stylesheet vào
 - [Lưu MS Project dưới dạng HTML với Aspose.Tasks](/tasks/net/saving-options/html-save-options/)
 - [Triển khai Callback Lưu Trang trong Aspose.Tasks](/tasks/net/advanced-concepts/page-saving-callback/)
 - [Xử lý Lưu Hình Ảnh trong Aspose.Tasks](/tasks/net/advanced-concepts/image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

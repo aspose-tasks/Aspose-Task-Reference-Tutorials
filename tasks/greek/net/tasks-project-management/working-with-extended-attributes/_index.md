@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/tasks-project-management/working-with-extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειριστείτε τα εκτεταμένα χαρακτηριστικά του MS Project με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -78,9 +74,3 @@ foreach (var task in project.RootTask.Children)
 Ναι, το Aspose.Tasks για .NET παρέχει εκτεταμένες δυνατότητες για την προσαρμογή των εκτεταμένων χαρακτηριστικών για να ταιριάζουν στις συγκεκριμένες ανάγκες του έργου σας.
 ### Πού μπορώ να λάβω υποστήριξη εάν αντιμετωπίσω προβλήματα κατά τη χρήση του Aspose.Tasks για .NET;
  Μπορείτε να λάβετε υποστήριξη από το φόρουμ κοινότητας Aspose.Tasks[εδώ](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ schemas:
       by available system memory and the underlying file format specifications.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link Tasks Across Projects Using Aspose.Tasks for Java
 
 ## Introduction
@@ -241,11 +237,3 @@ System.out.println("Process completed Successfully");
 - [Create Task Link in Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Create Tasks Aspose Java – Task Properties](/tasks/java/task-properties/)
 - [Create Empty MS Project File in Aspose.Tasks](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

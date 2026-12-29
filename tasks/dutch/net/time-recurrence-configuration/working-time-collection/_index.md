@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/time-recurrence-configuration/working-time-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werktijden beheersen in Aspose.Tasks
 
 ## Invoering
@@ -120,9 +116,3 @@ Zeker! Aspose.Tasks kan naadloos worden geïntegreerd met andere .NET-bibliothek
  Ja, u kunt Aspose.Tasks verkennen met een gratis proefperiode door te bezoeken[deze link](https://releases.aspose.com/).
 ### Waar kan ik ondersteuning zoeken voor Aspose.Tasks?
  Voor vragen of hulp kunt u terecht op de[Ondersteuningsforum van Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/view-wbs-code-configuration/configuring-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Microsoft Project Görünümlerinde Uzmanlaşma
 
 ## giriiş
@@ -84,9 +80,3 @@ Aspose.Tasks öncelikli olarak Microsoft Project için tasarlanmış olup kusurs
  Kesinlikle Aspose.Tasks belgelerini inceleyin[Burada](https://reference.aspose.com/tasks/net/) Gelişmiş özelleştirme seçenekleri için.
 ### Aspose.Tasks for .NET'i nereden satın alabilirim?
  Kütüphaneyi satın alabilirsiniz[Burada](https://purchase.aspose.com/buy) Kusursuz bir proje yönetimi deneyimi için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

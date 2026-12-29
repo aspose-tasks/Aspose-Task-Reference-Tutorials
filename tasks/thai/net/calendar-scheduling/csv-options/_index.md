@@ -50,10 +50,6 @@ url: /th/net/calendar-scheduling/csv-options/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกทรัพยากรเป็น CSV ด้วย Aspose.Tasks
 
 ## บทนำ
@@ -186,8 +182,6 @@ A: คุณสามารถเยี่ยมชม [Aspose.Tasks forum](http
 **ทดสอบด้วย:** Aspose.Tasks 24.10 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 ```
@@ -197,7 +191,3 @@ project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 - [จัดการทรัพยากร MS Project อย่างง่ายด้วย Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
 - [เชี่ยวชาญข้อมูลโครงการด้วย Aspose.Tasks](/tasks/net/project-management-integration/project-data/)
 - [ตัวเลือกรูปแบบไฟล์ของ Aspose.Tasks](/tasks/net/file-format-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 25
 url: /el/net/advanced-features/repetition-by-month-day/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επανάληψη ανά μήνα ημέρα στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -111,9 +107,3 @@ A3: Οπωσδήποτε, το Aspose.Tasks προσφέρει ένα ευρύ �
 ### Ε5: Πού μπορώ να αναζητήσω βοήθεια εάν αντιμετωπίζω προβλήματα ή έχω απορίες;
 
  A5: Μπορείτε να επισκεφθείτε το[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15) να αναζητήσετε υποστήριξη από την κοινότητα ή την ομάδα Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

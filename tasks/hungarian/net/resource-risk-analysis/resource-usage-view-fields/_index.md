@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/resource-risk-analysis/resource-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Aspose.Tasks erőforrás-használati nézetmezőinek gyűjteménye
 
 ## Bevezetés
@@ -73,9 +69,3 @@ V: Abszolút! Az Aspose.Tasks for .NET kiterjedt funkcionalitást biztosít az e
  V: Igen, elérheti az ingyenes próbaverziót a[weboldal](https://releases.aspose.com/).
 ### K: Hogyan szerezhetek ideiglenes licencet az Aspose.Tasks for .NET számára?
  V: Ideiglenes licencet szerezhet be a[vásárlási oldal](https://purchase.aspose.com/temporary-license/) értékelési célokra.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

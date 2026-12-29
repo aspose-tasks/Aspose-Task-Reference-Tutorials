@@ -68,10 +68,6 @@ url: /zh/java/project-data-reading/read-specific-gantt-chart-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中将甘特图导出为 PDF – 提取特定数据
 
 ## 介绍
@@ -272,11 +268,3 @@ System.out.println("BottomTimescaleTier.Count: " + view.getBottomTimescaleTier()
 - [如何使用 Aspose.Tasks 将项目保存为 PDF – 导出指南](/tasks/java/project-file-operations/save-as-pdf/)
 - [创建项目 PDF – 定制甘特图时间尺度](/tasks/java/project-file-operations/set-time-scale-count/)
 - [导出项目为 PDF 并在 Aspose.Tasks 中减少任务列表与页脚之间的间距](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

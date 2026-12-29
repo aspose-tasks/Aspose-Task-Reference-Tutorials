@@ -62,10 +62,6 @@ url: /th/java/resource-management/set-resource-properties/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มทรัพยากร ms project และตั้งอัตราใน Aspose.Tasks
 
 ## บทนำ
@@ -167,10 +163,3 @@ rsc.set(Rsc.OVERTIME_RATE, BigDecimal.valueOf(20));
 - [วิธีสร้างทรัพยากร – การจัดการทรัพยากรด้วย Aspose.Tasks สำหรับ Java](/tasks/java/resource-management/)
 - [เพิ่มทรัพยากรลงในโปรเจกต์ด้วย Aspose.Tasks สำหรับ Java](/tasks/java/resource-management/create-resources/)
 - [วิธีเพิ่มทรัพยากรลงในโปรเจกต์และจัดการคุณสมบัติการหน่วงเวลา Leveling ใน Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

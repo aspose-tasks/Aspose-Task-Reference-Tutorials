@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nakonfigurujte podrobnosti o šifrování PDF MS Project v Aspose.Tasks
 
 ## Úvod
@@ -74,9 +70,3 @@ Odpověď: Ne, jakmile je PDF zašifrováno a uloženo, nelze podrobnosti šifro
 Odpověď: Přestože Aspose.Tasks neukládá žádná specifická omezení, pro lepší zabezpečení se doporučuje používat silná hesla.
 ### Otázka: Lze šifrované soubory PDF dešifrovat programově?
 Odpověď: Aspose.Tasks poskytuje rozhraní API pro práci se šifrovanými soubory PDF, což umožňuje dešifrování pomocí příslušných pověření.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

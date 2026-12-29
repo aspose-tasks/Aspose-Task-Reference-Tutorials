@@ -7,10 +7,6 @@ weight: 29
 url: /zh-hant/net/calendar-scheduling/database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中的資料庫設置
 
 ## 介紹
@@ -106,9 +102,3 @@ A3：你可以找到文檔[這裡](https://reference.aspose.com/tasks/net/).
 ### Q5：我需要臨時授權才能使用 Aspose.Tasks for .NET 嗎？
 
  A5：如果您想評估該庫的全部功能，您可以從以下地址取得臨時許可證：[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

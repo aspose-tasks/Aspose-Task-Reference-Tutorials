@@ -47,10 +47,6 @@ url: /ru/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить тип ограничения C# с Aspose.Tasks
 
 Когда вам нужно **set constraint type C#** в графике проекта, Aspose.Tasks for .NET предоставляет чистый программный способ управления датами задач. В этом руководстве мы пройдем все шаги — загрузку проекта, применение ограничения и сохранение результата — чтобы вы могли уверенно управлять как простыми, так и сложными графиками.
@@ -151,8 +147,6 @@ A: Поддержку можно получить, посетив их [фору
 **Тестировано с:** Aspose.Tasks 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -165,7 +159,3 @@ using Aspose.Tasks.Visualization;
 - [Календарь и планирование Aspose.Tasks](/tasks/net/calendar-scheduling/)
 - [Настройка типов даты начала задачи в Aspose.Tasks](/tasks/net/task-table-management/task-start-date-types/)
 - [Получение информации о файле MS Project в Aspose.Tasks](/tasks/net/project-management-integration/project-file-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

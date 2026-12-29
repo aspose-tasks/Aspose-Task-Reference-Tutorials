@@ -62,10 +62,6 @@ url: /el/java/resource-management/extended-resource-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εκτεταμένο χαρακτηριστικό σε Java με Aspose.Tasks
 
 ## Εισαγωγή
@@ -206,8 +202,3 @@ A: Καλέστε `resource.getExtendedAttributes()` και επαναλάβετ
 - [Πώς να Δημιουργήσετε Πόρους – Διαχείριση Πόρων με Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [Δημιουργία προσαρμοσμένου πεδίου Aspose - Διαχείριση εκτεταμένων χαρακτηριστικών](/tasks/java/project-management/extended-attributes/)
 - [Πώς να Δημιουργήσετε Έργο – Ορισμός Νέων Χαρακτηριστικών Εργασιών με Aspose.Tasks](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

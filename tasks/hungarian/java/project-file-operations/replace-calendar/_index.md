@@ -10,10 +10,6 @@ url: /hu/java/project-file-operations/replace-calendar/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Replace Calendar in Aspose.Tasks – Add Calendar MS Project
 
 ## Bevezetés
@@ -144,10 +140,3 @@ A: Látogasson el az Aspose.Tasks fórumra [itt](https://forum.aspose.com/c/task
 **Utolsó frissítés:** 2026-03-27  
 **Tesztelve:** Aspose.Tasks for Java 24.10  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

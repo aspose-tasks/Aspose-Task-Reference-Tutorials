@@ -70,10 +70,6 @@ url: /el/java/calendar-exceptions/handle-occurrences/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εξαίρεσης Ημερολογίου Java
 
 ## Εισαγωγή
@@ -175,10 +171,3 @@ except.setType(CalendarExceptionType.YearlyByDay);
 - [Δημιουργία Εξαίρεσης Ημερολογίου Aspose για Java](/tasks/java/calendar-exceptions/add-remove/)
 - [Ανάκτηση Εξαίρεσεων Ημερολογίου με Aspose.Tasks – asp tasks java tutorial](/tasks/java/calendar-exceptions/retrieve/)
 - [Δημιουργία Προσαρμοσμένων Εξαίρεσεων Ημερολογίου με Aspose.Tasks για Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

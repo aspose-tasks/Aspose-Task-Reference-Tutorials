@@ -7,10 +7,6 @@ weight: 14
 url: /el/net/view-wbs-code-configuration/wbs-code-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βήμα προς βήμα Ρύθμιση κώδικα WBS στο Aspose.Tasks .NET
 
 ## Εισαγωγή
@@ -97,9 +93,3 @@ project.Save(DataDir + @"AddWBSCodes_out.xml", SaveFileFormat.Xml);
  Ναι, η πλήρης τεκμηρίωση είναι διαθέσιμη[εδώ](https://reference.aspose.com/tasks/net/).
 ### Πού μπορώ να αγοράσω το Aspose.Tasks;
  Αγορά Aspose.Tasks[εδώ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

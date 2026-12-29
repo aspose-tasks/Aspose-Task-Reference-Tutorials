@@ -7,10 +7,6 @@ weight: 29
 url: /de/net/task-table-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Aufgabenverwaltung und Tabellenformatierung
 
 ## Einführung
@@ -97,9 +93,3 @@ Entdecken Sie Aspose.Tasks für .NET, um mühelos Startdatumstypen für Aufgaben
 Entdecken Sie Aspose.Tasks für .NET, um Projektdaten mühelos zu verwalten und zu visualisieren. Tauchen Sie ein in die Felder der Aufgabennutzungsansicht, um erweiterte Projekteinblicke zu erhalten.
 ### [Sammlung von Feldern zur Aufgabenverwendungsansicht in Aspose.Tasks](./task-usage-view-fields/)
 Entdecken Sie Aspose.Tasks für .NET und erfahren Sie, wie Sie Aufgabennutzungsansichten konfigurieren. Passen Sie die Zeitskaleneinstellungen an und verbessern Sie die visuelle Darstellung Ihres Projektmanagements.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /ko/net/resource-risk-analysis/risk-analyzer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 MS 프로젝트 위험 분석
 
 ## 소개
@@ -104,9 +100,3 @@ A: 예, 프로젝트의 특정 요구 사항에 따라 위험 분석 설정을 �
 A: Aspose.Tasks는 주로 .NET 언어를 대상으로 하지만 Java에 대한 지원도 제공합니다.
 ### Q: Aspose.Tasks에 대한 추가 지원은 어디서 찾을 수 있나요?
  A: Aspose.Tasks 문서를 살펴보거나 지원 센터를 방문하세요.[법정]( https://forum.aspose.com/c/tasks/15) 도움을 위해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

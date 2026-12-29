@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/task-table-management/configuring-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση κύριου πίνακα στο Aspose.Tasks για .NET
 
 ## Εισαγωγή
@@ -74,9 +70,3 @@ project.Save(DataDir + "WorkWithTable_out.mpp", SaveFileFormat.Mpp);
  Α: Ναι, μπορείτε να εξερευνήσετε τη δωρεάν δοκιμαστική έκδοση[εδώ](https://releases.aspose.com/).
 ### Ε: Πού μπορώ να αγοράσω το Aspose.Tasks;
  Α: Μπορείτε να αγοράσετε την πλήρη άδεια[εδώ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

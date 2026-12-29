@@ -61,10 +61,6 @@ url: /zh/java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 计算资源的加班工作
 
 ## 介绍
@@ -171,10 +167,3 @@ A: 所有近期版本（2022‑2025）均支持本教程中使用的加班字段
 - [使用 Aspose.Tasks for Java 向项目添加资源](/tasks/java/resource-management/create-resources/)
 - [使用 Aspose.Tasks 进行项目成本监控 - 加班与工作](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [使用 Aspose.Tasks for Java 管理 MS Project 资源成本](/tasks/java/resource-management/resource-cost/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

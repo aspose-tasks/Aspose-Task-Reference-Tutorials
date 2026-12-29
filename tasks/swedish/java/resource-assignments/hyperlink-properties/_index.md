@@ -39,10 +39,6 @@ url: /sv/java/resource-assignments/hyperlink-properties/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så ställer du in hyperlänksegenskaper för tilldelningar i Aspose.Tasks
 
 ## Introduktion
@@ -139,14 +135,6 @@ Genom att följa dessa steg vet du nu **hur du ställer in hyperlänk**‑egensk
 - [Skapa resurs‑tilldelningar i Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Hur man lägger till anteckningar till resurs‑tilldelningar i Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Hantera tilldelningsbudget i Java med Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.tasks.Asn;

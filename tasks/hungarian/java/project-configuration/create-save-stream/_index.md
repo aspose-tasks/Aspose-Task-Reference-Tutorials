@@ -59,10 +59,6 @@ url: /hu/java/project-configuration/create-save-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az aspose: üres projekt létrehozása és mentése adatfolyamba
 
 ## Bevezetés
@@ -188,10 +184,3 @@ A: A könyvtár automatikusan ellenőrzi a kimenetet a hivatalos séma szerint, 
 - [Projekt kezdési dátum beállítása MS Projectben az Aspose.Tasks for Java használatával](/tasks/java/project-properties/write-project-info/)
 - [Hogyan mentse a projektet PDF‑ként az Aspose.Tasks segítségével – Export útmutató](/tasks/java/project-file-operations/save-as-pdf/)
 - [Hogyan hozzon létre projektet aspose.tasks‑szel – Új feladat attribútumok beállítása](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

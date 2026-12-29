@@ -7,10 +7,6 @@ weight: 19
 url: /hi/net/rate-recurring-tasks/split-part-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में स्प्लिट पार्ट्स का MS प्रोजेक्ट एकत्रित करें
 
 ## परिचय
@@ -72,9 +68,3 @@ Console.WriteLine("Split start: " + split.Start);
  उत्तर: अस्थायी लाइसेंस यहां से प्राप्त किया जा सकता है[यहाँ](https://purchase.aspose.com/temporary-license/) अल्पकालिक उपयोग के लिए.
 ### प्रश्न: मैं Aspose.Tasks के संबंध में सहायता या सहायता कहां से मांग सकता हूं?
  उत्तर: आप Aspose.Tasks फोरम पर जा सकते हैं[यहाँ](https://forum.aspose.com/c/tasks/15)समुदाय या Aspose सहायता टीम से सहायता लेने के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

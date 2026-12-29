@@ -10,10 +10,6 @@ url: /es/net/advanced-concepts/label-display/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer la visualización de etiquetas en Aspose.Tasks para .NET
 
 ## Introducción
@@ -175,10 +171,3 @@ R5: Sí, Aspose.Tasks ofrece capacidades de integración sin problemas, facilita
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

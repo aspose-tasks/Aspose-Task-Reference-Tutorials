@@ -78,10 +78,6 @@ url: /zh-hant/java/project-configuration/configure-gantt-chart/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for Java 建立活動並設定資料目錄的方法
 
 ## 介紹
@@ -225,11 +221,3 @@ A: 需要，您可從 **臨時授權申請頁面** 取得臨時授權。
 - [如何在 Aspose.Tasks（MS Project）中建立空白專案檔案](/tasks/java/project-configuration/create-empty-project-file/)
 - [如何建立 MPP 檔案 – 使用 Aspose.Tasks 建立並儲存空白 MPP 格式專案](/tasks/java/project-configuration/create-save-mpp/)
 - [如何建立專案 aspose.tasks – 設定新工作項目屬性](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

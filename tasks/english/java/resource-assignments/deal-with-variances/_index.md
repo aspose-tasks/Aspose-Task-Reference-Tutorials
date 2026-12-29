@@ -55,10 +55,6 @@ schemas:
       to evaluate its features before making a purchase.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Handle Project Variances with Aspose.Tasks for Java
 
 ## Introduction
@@ -166,15 +162,8 @@ A: Yes, you can avail of a free trial of Aspose.Tasks from [here](https://releas
 **Tested With:** Aspose.Tasks 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Project Cost Monitoring with Aspose.Tasks - Overtime & Work](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Manage MS Project Resource Costs with Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [Set Project Start Date in MS Project using Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

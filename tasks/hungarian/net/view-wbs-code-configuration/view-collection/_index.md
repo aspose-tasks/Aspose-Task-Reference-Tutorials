@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/view-wbs-code-configuration/view-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könnyű MS Project Views kezelés az Aspose.Tasks .NET segítségével
 
 ## Bevezetés
@@ -101,9 +97,3 @@ Igen, hozzáférhet az ingyenes próbaverzióhoz[itt](https://releases.aspose.co
  Vegyen részt az Aspose.Tasks közösséggel a[fórum](https://forum.aspose.com/c/tasks/15) bármilyen kérdésért vagy segítségért.
 ### Rendelkezésre állnak ideiglenes licencek az Aspose.Tasks számára?
  Igen, fedezze fel az ideiglenes licenceket[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /ru/java/project-management/default-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка MPP файла Java – Управление свойствами проекта с Aspose.Tasks
 
 ## Введение
@@ -160,14 +156,8 @@ A: Вы можете получить временную лицензию со [
 **Тестировано с:** Aspose.Tasks for Java 24.12 (последняя на момент написания)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Установить дату начала проекта в MS Project с помощью Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
 - [Как установить календарь проекта с Aspose.Tasks for Java](/tasks/java/calendars/properties/)
 - [Как создать MPP файл — создать и сохранить пустой проект в формате MPP с Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 21
 url: /vi/net/resource-risk-analysis/risk-item-statistics/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thống kê các mục rủi ro trong Aspose.Tasks
 
 ## Giới thiệu
@@ -96,9 +92,3 @@ Chúng tôi cố gắng liên tục cải tiến Aspose.Tasks bằng cách phát
 Chắc chắn! Nhóm hỗ trợ tận tâm của chúng tôi luôn sẵn sàng trên[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) để hỗ trợ bạn với bất kỳ thắc mắc hoặc thách thức nào bạn có thể gặp phải trong quá trình triển khai.
 ### Bạn có cung cấp giấy phép tạm thời cho các dự án ngắn hạn không?
  Có, nếu bạn yêu cầu Aspose.Tasks cho một dự án ngắn hạn, bạn có thể tận dụng dịch vụ tiện lợi của chúng tôi[giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) tùy chọn để đáp ứng nhu cầu cấp phép của bạn mà không cần bất kỳ cam kết dài hạn nào.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

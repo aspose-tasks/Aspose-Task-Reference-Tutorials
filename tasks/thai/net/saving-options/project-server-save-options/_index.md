@@ -7,10 +7,6 @@ weight: 16
 url: /th/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เซิร์ฟเวอร์บันทึกตัวเลือกโครงการ MS สำหรับ Aspose.Tasks
 
 ## การแนะนำ
@@ -77,9 +73,3 @@ manager.CreateNewProject(project, options);
 ตอบ: ได้ คุณสามารถปรับแต่งตัวเลือกการบันทึก เช่น ชื่อโปรเจ็กต์ การหมดเวลา และช่วงเวลาการโพลให้เหมาะกับความต้องการของคุณได้
 ### ถาม: ฉันจะรับการสนับสนุนสำหรับ Aspose.Tasks ได้ที่ไหน
  ตอบ: คุณสามารถค้นหาการสนับสนุนและความช่วยเหลือได้ที่[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

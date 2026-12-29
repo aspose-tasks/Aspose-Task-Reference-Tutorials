@@ -7,10 +7,6 @@ weight: 17
 url: /ko/net/license-management/metering-usage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Tasks를 사용하여 MS 프로젝트 사용량 측정
 
 ## 소개
@@ -83,9 +79,3 @@ A: 네, 사용량 측정을 위해 Aspose 서버와 통신하려면 인터넷 �
 A: 예, 주기적으로 사용된 크레딧과 소비된 바이트를 확인하여 실시간으로 사용량을 추적할 수 있습니다.
 ### Q: 평가판에서도 MS Project 사용량 측정이 가능합니까?
 A: 예, MS 프로젝트 사용량 측정은 Aspose.Tasks for .NET의 평가판과 라이선스 버전 모두에서 사용할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

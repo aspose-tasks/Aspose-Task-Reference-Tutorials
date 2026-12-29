@@ -40,10 +40,6 @@ url: /hu/java/project-file-operations/custom-views/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk nézetet a projekthez az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -196,11 +192,3 @@ V: Igen, segítséget kaphat más fejlesztőktől és az Aspose személyzettől 
 - [Hogyan hozzunk létre MPP fájlt – Üres projekt létrehozása és mentése MPP formátumban az Aspose.Tasks segítségével](/tasks/java/project-configuration/create-save-mpp/)
 - [Adatkönyvtár beállítása a Gantt-diagram nézethez az Aspose.Tasks-ben](/tasks/java/project-configuration/configure-gantt-chart/)
 - [MPP fájl betöltése Java - Projekt tulajdonságok kezelése az Aspose.Tasks segítségével](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /ar/net/advanced-features/layout-builder-out-of-memory/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة نفاد الذاكرة باستخدام Aspose.Tasks Layout Builder
 
 ## المقدمة
@@ -151,10 +147,3 @@ catch (BitmapInvalidSizeException ex)
 **آخر تحديث:** 2026-03-24  
 **تم الاختبار مع:** Aspose.Tasks 24.11 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

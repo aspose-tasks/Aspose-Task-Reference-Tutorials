@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/rate-recurring-tasks/recurring-intervals/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での簡単な MS プロジェクトの定期的な間隔
 
 ## 導入
@@ -109,9 +105,3 @@ project.Save(DataDir + "WorkWithRecurringInterval_out.pdf", SaveFileFormat.Pdf);
 はい、次から一時ライセンスを購入できます。[ここ](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Tasks for .NET の完全なドキュメントはどこで見つけられますか?
 完全なドキュメントはこちらからご覧いただけます[ここ](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

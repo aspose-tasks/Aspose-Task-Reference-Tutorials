@@ -10,10 +10,6 @@ url: /el/java/project-file-operations/write-mpp-project-summary/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε λέξεις‑κλειδιά στην περίληψη έργου MPP με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -137,10 +133,3 @@ System.out.println("Last Printed: " + project.get(Prj.LAST_PRINTED).toString());
 **Τελευταία ενημέρωση:** 2026-03-29  
 **Δοκιμάστηκε με:** Aspose.Tasks for Java 24.11 (τελευταία έκδοση κατά τη συγγραφή)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

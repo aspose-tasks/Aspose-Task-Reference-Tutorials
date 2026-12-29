@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/project-management-integration/presentation-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดรูปแบบการนำเสนอโครงการ MS ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -96,9 +92,3 @@ project.Save(DataDir + "ResourceSheetView_out.pdf", options);
 
 ### คำถามที่ 5: ฉันจำเป็นต้องมีใบอนุญาตชั่วคราวเพื่อการทดสอบหรือไม่
  ตอบ: หากคุณต้องการใบอนุญาตชั่วคราวเพื่อวัตถุประสงค์ในการทดสอบหรือประเมินผล คุณสามารถขอรับใบอนุญาตได้จาก[หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) บนเว็บไซต์ Aspose
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

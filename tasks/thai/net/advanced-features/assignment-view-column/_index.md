@@ -9,10 +9,6 @@ url: /th/net/advanced-features/assignment-view-column/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มหลายคอลัมน์ที่กำหนดเองในมุมมองการมอบหมายใน Aspose.Tasks
 
 ## บทนำ
@@ -143,10 +139,3 @@ project.Save(OutDir + "UsingSpreadsheet2003SaveOptions_out.xml", options);
 **อัปเดตล่าสุด:** 2026-03-19  
 **ทดสอบด้วย:** Aspose.Tasks 24.12 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

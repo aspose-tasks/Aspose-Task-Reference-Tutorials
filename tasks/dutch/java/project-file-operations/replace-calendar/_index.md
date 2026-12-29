@@ -10,10 +10,6 @@ url: /nl/java/project-file-operations/replace-calendar/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kalender vervangen in Aspose.Tasks – Kalender MS Project toevoegen
 
 ## Inleiding
@@ -144,10 +140,3 @@ A: Bezoek het Aspose.Tasks‑forum [here](https://forum.aspose.com/c/tasks/15) v
 **Laatst bijgewerkt:** 2026-03-27  
 **Getest met:** Aspose.Tasks for Java 24.10  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

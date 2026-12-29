@@ -10,10 +10,6 @@ url: /el/java/task-properties/render-task-sheet/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Έργου ως PDF – Απόδοση Φύλλου Εργασιών στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -113,10 +109,3 @@ A: Αγοράστε το Aspose.Tasks για Java [εδώ](https://purchase.as
 **Τελευταία Ενημέρωση:** 2026-02-26  
 **Δοκιμάστηκε Με:** Aspose.Tasks for Java 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

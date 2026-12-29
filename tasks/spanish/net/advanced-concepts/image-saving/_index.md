@@ -10,10 +10,6 @@ url: /es/net/advanced-concepts/image-saving/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar imágenes con Aspose.Tasks para .NET
 
 ## Introducción
@@ -170,10 +166,3 @@ A5: Sí, puede obtener una prueba gratuita de Aspose.Tasks desde [aquí](https:/
 **Last Updated:** 2026-03-05  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 32
 url: /th/net/view-wbs-code-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks View และการกำหนดค่ารหัส WBS
-
 
 ## การแนะนำ
 
@@ -62,9 +57,3 @@ Aspose.Tasks สำหรับ .NET ช่วยให้การจัดก�
 ปรับปรุงการจัดการโครงการด้วย Aspose.Tasks สำหรับ .NET เรียนรู้การสร้าง จัดการ และถ่ายโอน WBS Code Masks ได้อย่างง่ายดายในบทช่วยสอนที่ครอบคลุมนี้
 ### [การกำหนดลำดับ WBS ใน Aspose.Tasks](./wbs-sequences/)
 เสริมศักยภาพการจัดการโครงการของคุณด้วย Aspose.Tasks สำหรับ .NET – กำหนดลำดับ WBS ได้อย่างราบรื่นและเพิ่มประสิทธิภาพได้อย่างง่ายดาย
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

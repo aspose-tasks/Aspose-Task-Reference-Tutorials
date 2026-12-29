@@ -9,10 +9,6 @@ url: /id/java/task-properties/task-timephased-data/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose.Tasks untuk Data Waktu Tugas
 
 ## Pendahuluan
@@ -155,10 +151,3 @@ A: Anda dapat membeli Aspose.Tasks for Java [di sini](https://purchase.aspose.co
 **Terakhir Diperbarui:** 2026-02-28  
 **Diuji Dengan:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

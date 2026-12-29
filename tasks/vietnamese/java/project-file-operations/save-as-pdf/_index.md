@@ -9,10 +9,6 @@ url: /vi/java/project-file-operations/save-as-pdf/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Dự Án dưới dạng PDF với Aspose.Tasks – Hướng Dẫn Xuất
 
 ## Giới thiệu
@@ -124,10 +120,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết **cách lưu dự 
 **Cập nhật lần cuối:** 2026-03-27  
 **Đã kiểm tra với:** Aspose.Tasks cho Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

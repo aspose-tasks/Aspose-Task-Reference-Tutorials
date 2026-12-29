@@ -14,10 +14,6 @@ url: /zh/net/calendar-scheduling/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 自定义字段类型 – 日历和调度
 
 ## 介绍
@@ -202,10 +198,3 @@ Aspose.Tasks 提供丰富的 API 用于创建、编辑和查询项目日历。�
 **最后更新：** 2026-04-06  
 **测试版本：** Aspose.Tasks 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

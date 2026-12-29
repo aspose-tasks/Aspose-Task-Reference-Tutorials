@@ -7,10 +7,6 @@ weight: 13
 url: /pl/net/resource-risk-analysis/managing-resource-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie kolekcją zasobów projektu w Aspose.Tasks
 
 ## Wstęp
@@ -105,9 +101,3 @@ O: Tak, Aspose.Tasks obsługuje wielowątkowość, umożliwiając jednoczesne op
 ### P: Czy dostępna jest pomoc techniczna dla użytkowników Aspose.Tasks?
 
  O: Tak, użytkownicy Aspose.Tasks mogą uzyskać dostęp do pomocy technicznej za pośrednictwem forum[Tutaj](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

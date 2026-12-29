@@ -10,10 +10,6 @@ url: /id/net/advanced-concepts/tree-algorithm/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Sumber Daya ke Proyek dengan Algoritma Pohon di Aspose.Tasks
 
 ## Introduction
@@ -164,10 +160,3 @@ A: Tambahkan setiap sumber daya dengan `project.ResourceAssignments.Add(task, re
 **Last Updated:** 2026-03-19  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

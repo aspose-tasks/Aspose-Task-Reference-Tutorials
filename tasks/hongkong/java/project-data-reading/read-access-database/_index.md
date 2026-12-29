@@ -69,10 +69,6 @@ url: /zh-hant/java/project-data-reading/read-access-database/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何讀取 Access：使用 Aspose.Tasks 的 Java Access DB 轉 XML
 
 ## 介紹
@@ -179,11 +175,3 @@ project.save(dataDir + "project1.xml", SaveFileFormat.Xml);
 - [將專案儲存為 PDF 並使用 Aspose.Tasks for Java 讀取專案資料庫](/tasks/java/project-data-reading/read-project-database/)
 - [如何取得表格欄位並在 Aspose.Tasks 中讀取表格資料](/tasks/java/project-data-reading/read-table-data/)
 - [如何使用 Aspose.Tasks for Java 讀取 Microsoft Project 的專案資訊](/tasks/java/project-properties/read-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

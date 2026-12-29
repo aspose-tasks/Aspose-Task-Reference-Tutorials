@@ -38,10 +38,6 @@ url: /tr/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kaynak Atamaları
 
 ## Giriş
@@ -158,8 +154,6 @@ C: Hayır – tek bir Aspose.Tasks lisansı, desteklenen tüm Java sürümlerini
 **Test Edilen:** Aspose.Tasks for Java 24.12  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kaynak Atamaları Eğitimleri
 ### [Aspose.Tasks for Java ile MS Project Manipülasyonunu Ustalaşma](./add-extended-attributes/)
 Java için Aspose.Tasks kullanarak MS Project bilgilerini verimli bir şekilde nasıl yazacağınızı öğrenin. Java geliştiricileri için adım adım rehber.  
@@ -195,8 +189,3 @@ Aspose.Tasks for Java kullanarak kaynak atamaları için zaman aşamalı veri ol
 - [How to Calculate Cost Variance and Manage Assignment Costs with Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Manage Assignment Budget Java using Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [calculate resource percentage java using Aspose.Tasks](/tasks/java/resource-management/percentage-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

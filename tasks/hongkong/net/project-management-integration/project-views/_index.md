@@ -7,10 +7,6 @@ weight: 24
 url: /zh-hant/net/project-management-integration/project-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中自訂 MS 專案視圖
 
 ## 介紹
@@ -66,9 +62,3 @@ project.Save(OutDir + "WorkWithProjectView_AssignmentView_out.pdf", options);
 是的，Aspose.Tasks for .NET 透過其[論壇](https://forum.aspose.com/c/tasks/15)和[文件入口網站](https://reference.aspose.com/tasks/net/).
 ### 5. 我可以在購買前試用 Aspose.Tasks for .NET 嗎？
 是的，您可以利用[免費試用](https://releases.aspose.com/)Aspose.Tasks for .NET 在做出購買決定之前評估其特性和功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

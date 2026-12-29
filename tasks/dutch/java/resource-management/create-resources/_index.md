@@ -69,10 +69,6 @@ url: /nl/java/resource-management/create-resources/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resource ms project toevoegen met Aspose.Tasks voor Java
 
 ## Inleiding
@@ -157,11 +153,3 @@ A: Het voorbeeld werkt met alle recente releases; we hebben het getest met Aspos
 - [Hoe resources maken – Resourcebeheer met Aspose.Tasks voor Java](/tasks/java/resource-management/)
 - [Beheer MS Project resourcekosten met Aspose.Tasks voor Java](/tasks/java/resource-management/resource-cost/)
 - [Hoe een resource aan een project toevoegen en Leveling Delay‑eigenschappen afhandelen in Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

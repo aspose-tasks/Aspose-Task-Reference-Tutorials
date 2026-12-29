@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/time-recurrence-configuration/workgroup-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könnyű munkacsoportkezelés az Aspose.Tasks segítségével .NET-hez
 
 ## Bevezetés
@@ -52,9 +48,3 @@ Igen, különböző munkacsoporttípusokat állíthat be egy erőforráshoz a pr
  Igen, elérheti az ingyenes próbaverziót innen[itt](https://releases.aspose.com/).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Tasks számára?
  Kaphat ideiglenes engedélyt[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /el/java/project-data-reading/read-project-database/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση έργου ως PDF και ανάγνωση βάσης δεδομένων Microsoft Project με Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -207,10 +203,3 @@ A: Για πρόσθετη βοήθεια, επισκεφθείτε το φόρ�
 - [Πώς να αποθηκεύσετε το έργο ως PDF με Aspose.Tasks – Οδηγός εξαγωγής](/tasks/java/project-file-operations/save-as-pdf/)
 - [Αποθήκευση έργου ως PDF – Απόδοση φύλλου εργασιών με Aspose.Tasks for Java](/tasks/java/task-properties/render-task-sheet/)
 - [Εξαγωγή έργου σε PDF και μείωση του κενά μεταξύ λίστας εργασιών και υποσέλιδου στο Aspose.Tasks](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

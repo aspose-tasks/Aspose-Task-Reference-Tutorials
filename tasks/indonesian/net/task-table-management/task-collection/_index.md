@@ -7,10 +7,6 @@ weight: 18
 url: /id/net/task-table-management/task-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Kumpulan Tugas di Aspose.Tasks
 
 ## Perkenalan
@@ -101,9 +97,3 @@ Sangat! Aspose.Tasks menyediakan opsi ekspor serbaguna, termasuk PDF, XLSX, dan 
  Ya, Anda dapat menemukan dukungan dan terlibat dengan komunitas di[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15).
 ### Bisakah saya mendapatkan lisensi sementara untuk Aspose.Tasks?
  Ya, Anda bisa mendapatkan lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

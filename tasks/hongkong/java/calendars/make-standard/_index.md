@@ -73,10 +73,6 @@ url: /zh-hant/java/calendars/make-standard/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Tasks 添加預設行事曆
 
 ## 介紹
@@ -193,10 +189,3 @@ A: 可以，您可在 [Aspose 官方網站](https://purchase.aspose.com/buy) 下
 - [使用 Aspose.Tasks for Java 為專案新增行事曆](/tasks/java/calendars/create/)
 - [如何使用 Aspose.Tasks 設定 Java 專案行事曆](/tasks/java/calendars/properties/)
 - [使用 Aspose.Tasks for Java 建立自訂行事曆例外](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

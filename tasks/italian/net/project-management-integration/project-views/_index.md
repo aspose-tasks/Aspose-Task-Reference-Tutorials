@@ -7,10 +7,6 @@ weight: 24
 url: /it/net/project-management-integration/project-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizzazione delle visualizzazioni di MS Project in Aspose.Tasks
 
 ## introduzione
@@ -66,9 +62,3 @@ Sì, Aspose.Tasks per .NET supporta un'ampia gamma di formati di file di Microso
  Sì, Aspose.Tasks per .NET fornisce documentazione e supporto completi attraverso il suo[Forum](https://forum.aspose.com/c/tasks/15) E[portale di documentazione](https://reference.aspose.com/tasks/net/).
 ### 5. Posso provare Aspose.Tasks per .NET prima dell'acquisto?
  Sì, puoi avvalerti di a[prova gratuita](https://releases.aspose.com/) di Aspose.Tasks per .NET per valutarne le caratteristiche e le capacità prima di prendere una decisione di acquisto.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

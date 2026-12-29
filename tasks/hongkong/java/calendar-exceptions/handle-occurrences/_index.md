@@ -68,10 +68,6 @@ url: /zh-hant/java/calendar-exceptions/handle-occurrences/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立日曆例外（Java）
 
 ## 介紹
@@ -175,10 +171,3 @@ A: 是的，您可以從 [網站](https://releases.aspose.com/) 下載完整功�
 - [建立日曆例外（Aspose for Java）](/tasks/java/calendar-exceptions/add-remove/)
 - [取得日曆例外（Aspose.Tasks） – asp tasks java 教學](/tasks/java/calendar-exceptions/retrieve/)
 - [建立自訂日曆例外（Aspose.Tasks for Java）](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

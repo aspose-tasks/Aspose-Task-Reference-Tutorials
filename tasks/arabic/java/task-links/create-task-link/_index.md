@@ -62,10 +62,6 @@ url: /ar/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تبعيات مهام إدارة المشروع في Aspose.Tasks
 
 ## المقدمة
@@ -174,9 +170,3 @@ System.out.println("Task Link Creation Process Completed Successfully");
 - [إنشاء مهام Aspose Java – خصائص المهمة](/tasks/java/task-properties/)
 - [الخط الأساسي لإدارة المشروع – جدولة المهام باستخدام Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [كيفية إنشاء الموارد – إدارة الموارد مع Aspose.Tasks للغة Java](/tasks/java/resource-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

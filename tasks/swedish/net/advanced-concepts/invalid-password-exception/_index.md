@@ -15,9 +15,7 @@ Finally backtop button shortcode.
 
 Make sure to preserve all markdown formatting, code block placeholders, shortcodes.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Hur man hanterar ogiltigt lösenordsexception i Aspose.Tasks
 
@@ -140,10 +138,3 @@ A: Ja, samma `try/catch`‑mönster fungerar på alla stödda .NET‑runtime‑m
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

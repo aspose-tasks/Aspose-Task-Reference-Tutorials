@@ -7,10 +7,6 @@ weight: 23
 url: /pl/net/resource-risk-analysis/managing-risk-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie wzorcami ryzyka projektu MS w Aspose.Tasks
 
 ## Wstęp
@@ -126,9 +122,3 @@ Odpowiedź: Oczywiście, Aspose.Tasks umożliwia szerokie dostosowywanie wzorcó
 ### P5: Czy dostępna jest wersja próbna Aspose.Tasks?
 
  Odp.: Tak, możesz uzyskać dostęp do bezpłatnej wersji próbnej Aspose.Tasks z poziomu[strona internetowa](https://releases.aspose.com/) aby zapoznać się z jego funkcjami przed dokonaniem zakupu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

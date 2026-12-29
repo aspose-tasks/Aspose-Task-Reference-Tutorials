@@ -42,10 +42,6 @@ url: /tr/java/project-file-operations/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Takvimini Güncelle – Proje Dosyası İşlemleri
 
 ## Giriş
@@ -208,14 +204,8 @@ A: Atamaları güncelledikten sonra `project.reschedule()` metodunu çağırın;
 **Test Edilen:** Aspose.Tasks for Java 24.11  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.Tasks for Java ile MPP'yi Excel'e Dışa Aktarma](/tasks/java/project-file-operations/save-data-to-excel/)
 - [Aspose.Tasks – PDF Olarak Kaydetme](/tasks/java/project-file-operations/save-as-pdf/)
 - [Aspose.Tasks for Java ile MS Project'te Proje Başlangıç Tarihini Ayarlama](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

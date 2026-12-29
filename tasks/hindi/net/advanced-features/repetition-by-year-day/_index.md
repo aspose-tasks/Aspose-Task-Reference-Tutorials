@@ -14,10 +14,6 @@ url: /hi/net/advanced-features/repetition-by-year-day/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में वर्ष दिवस पुनरावृत्ति के साथ प्रोजेक्ट मैनेजमेंट टास्क शेड्यूलिंग
 
 ## परिचय
@@ -137,10 +133,3 @@ A: बिल्कुल, Aspose.Tasks सभी आकार के प्र�
 **अंतिम अपडेट:** 2026-04-03  
 **परीक्षित संस्करण:** Aspose.Tasks 24.12 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

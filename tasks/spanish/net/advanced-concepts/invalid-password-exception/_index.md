@@ -10,10 +10,6 @@ url: /es/net/advanced-concepts/invalid-password-exception/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo manejar la excepción de contraseña inválida en Aspose.Tasks
 
 En esta guía, aprenderás **cómo manejar la excepción de contraseña inválida** al trabajar con Aspose.Tasks para .NET. Las excepciones son una parte normal del desarrollo, pero manejarlas correctamente mantiene tu aplicación estable y a tus usuarios satisfechos. Cuando un archivo de proyecto está protegido con una contraseña, Aspose.Tasks lanza una `InvalidPasswordException`. Te mostraremos paso a paso los pasos exactos que necesitas para capturar y gestionar esta situación de forma elegante.
@@ -135,10 +131,3 @@ R: Sí, el mismo patrón `try/catch` funciona en todos los runtimes .NET compati
 **Última actualización:** 2026-03-08  
 **Probado con:** Aspose.Tasks 24.11 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

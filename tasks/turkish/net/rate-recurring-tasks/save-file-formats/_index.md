@@ -7,10 +7,6 @@ weight: 17
 url: /tr/net/rate-recurring-tasks/save-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Project Dosyalarını Çeşitli Formatlarda Kaydetme
 
 ## giriiş
@@ -61,9 +57,3 @@ C: Aspose.Tasks topluluk forumundan destek alabilirsiniz[Burada](https://forum.a
  C: Evet, değerlendirme amaçlı olarak geçici lisanslar mevcuttur. Bir tane alabilirsiniz[Burada](https://purchase.aspose.com/temporary-license/).
 ### S: Aspose.Tasks'ın fiyatı nedir?
  C: Fiyatlandırma bilgilerini Aspose.Tasks satın alma sayfasında bulabilirsiniz[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

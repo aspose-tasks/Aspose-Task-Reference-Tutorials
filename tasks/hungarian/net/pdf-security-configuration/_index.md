@@ -7,10 +7,6 @@ weight: 35
 url: /hu/net/pdf-security-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks PDF biztonsági konfigurációja
 
 ## Bevezetés
@@ -42,9 +38,3 @@ Egy olyan világban, ahol az adatbiztonság nem alku tárgya, az Aspose.Tasks el
 Ismerje meg, hogyan konfigurálhatja a Microsoft Project PDF digitális aláírás részleteit az Aspose.Tasks for .NET használatával. Biztosítsa projektfájljai biztonságát és hitelességét.
 ### [Konfigurálja az MS Project PDF titkosítási részleteit az Aspose.Tasks-ban](./pdf-encryption-details/)
 Ismerje meg, hogyan konfigurálhatja az MS Project PDF titkosítási részleteit az Aspose.Tasks for .NET webhelyen. Biztosítsa projektfájljait felhasználói és tulajdonosi jelszavakkal.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

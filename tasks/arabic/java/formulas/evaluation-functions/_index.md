@@ -50,10 +50,6 @@ url: /ar/java/formulas/evaluation-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة سمة موسعة في صيغ Aspose.Tasks
 
 ## مقدمة
@@ -163,11 +159,3 @@ task.getExtendedAttributes().add(a);
 - [الأعمدة المخصصة والسمات الموسعة في إدارة مشاريع Java](/tasks/java/project-management/extended-attributes/)
 - [قراءة السمات الموسعة للمهام باستخدام Aspose.Tasks for Java](/tasks/java/task-properties/extended-task-attributes/)
 - [كيفية استخدام Aspose.Tasks for Java – إضافة سمات موسعة لتعيينات الموارد](/tasks/java/resource-assignments/add-extended-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

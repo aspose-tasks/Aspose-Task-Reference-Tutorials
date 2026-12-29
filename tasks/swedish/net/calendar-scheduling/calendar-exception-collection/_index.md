@@ -13,10 +13,6 @@ url: /sv/net/calendar-scheduling/calendar-exception-collection/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in standardkalender och hantera undantag i Aspose.Tasks
 
 ## Introduktion
@@ -171,10 +167,3 @@ Genom att först **setting a standard calendar** och sedan lägga till anpassade
 **Senast uppdaterad:** 2026-04-09  
 **Testat med:** Aspose.Tasks 24.12 for .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

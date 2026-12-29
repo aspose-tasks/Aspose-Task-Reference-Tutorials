@@ -13,10 +13,6 @@ url: /el/net/advanced-features/styling-bar/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αλλάξετε το Στυλ Μπάρων στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -177,10 +173,3 @@ A: Όχι, τα στυλ εφαρμόζονται κατά τη λειτουργ
 **Τελευταία Ενημέρωση:** 2026-04-06  
 **Δοκιμή με:** Aspose.Tasks 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

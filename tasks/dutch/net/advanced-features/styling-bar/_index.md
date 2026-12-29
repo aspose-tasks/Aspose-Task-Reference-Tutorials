@@ -13,10 +13,6 @@ url: /nl/net/advanced-features/styling-bar/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de balkstijlen wijzigen in Aspose.Tasks
 
 ## Inleiding
@@ -177,10 +173,3 @@ A: Nee, stijlen worden toegepast tijdens de opslaactie; herberekening is alleen 
 **Laatst bijgewerkt:** 2026-04-06  
 **Getest met:** Aspose.Tasks 24.11 voor .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

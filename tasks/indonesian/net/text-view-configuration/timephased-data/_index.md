@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/text-view-configuration/timephased-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kuasai Penanganan Data Bertahap Waktu dengan Aspose.Tasks untuk .NET
 
 ## Perkenalan
@@ -96,9 +92,3 @@ Aspose.Tasks terutama dirancang untuk pengembangan .NET. Namun, fungsinya dapat 
  Pelajari tentang lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
 ### Di mana saya dapat menemukan dokumentasi Aspose.Tasks untuk .NET?
  Lihat secara komprehensif[dokumentasi](https://reference.aspose.com/tasks/net/) untuk informasi rinci.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

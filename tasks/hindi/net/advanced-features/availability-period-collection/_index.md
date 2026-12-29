@@ -10,10 +10,6 @@ url: /hi/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोजेक्ट रिसोर्स उपलब्धता: Aspose.Tasks में उपलब्धता अवधि का संग्रह
 
 **प्रोजेक्ट रिसोर्स उपलब्धता** को प्रबंधित करना सफल प्रोजेक्ट योजना का एक मुख्य हिस्सा है। इस ट्यूटोरियल में आप **उपलब्धता को प्रबंधित करने** के बारे में चरण‑दर‑चरण सीखेंगे, Aspose.Tasks for .NET API का उपयोग करके, प्रोजेक्ट लोड करने से लेकर रिसोर्स के बीच अवधि कॉपी करने तक।
@@ -170,10 +166,3 @@ A: कोई हार्ड‑कोडेड सीमा नहीं है,
 **अंतिम अपडेट:** 2026-03-21  
 **परीक्षण किया गया:** Aspose.Tasks for .NET (latest release)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

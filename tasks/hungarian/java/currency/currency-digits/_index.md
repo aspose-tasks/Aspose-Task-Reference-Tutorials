@@ -65,10 +65,6 @@ url: /hu/java/currency/currency-digits/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerezze meg a MS Project pénznemét az Aspose.Tasks használatával
 
 ## Bevezetés
@@ -158,11 +154,3 @@ V: Támogatást a [Aspose.Tasks fórumon](https://forum.aspose.com/c/tasks/15) t
 - [java projekt tulajdonságok – Pénznem szimbólum kinyerése MPP-ből az Aspose.Tasks for Java használatával](/tasks/java/currency/currency-symbols/)
 - [Hogyan nyerjünk ki pénznemet a MS Projectből az Aspose.Tasks segítségével](/tasks/java/currency/currency-codes/)
 - [Project tulajdonságok Java – Metaadatok olvasása az Aspose.Tasks segítségével](/tasks/java/project-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

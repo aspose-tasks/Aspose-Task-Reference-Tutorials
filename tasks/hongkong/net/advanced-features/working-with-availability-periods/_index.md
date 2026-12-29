@@ -12,10 +12,6 @@ url: /zh-hant/net/advanced-features/working-with-availability-periods/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中將資源加入專案並設定可用性
 
 ## 介紹
@@ -137,10 +133,3 @@ A5：有，臨時授權可於[此處](https://purchase.aspose.com/temporary-lice
 **最後更新：** 2026-04-06  
 **測試環境：** Aspose.Tasks for .NET（最新穩定版）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-features/assignment-baseline-collection/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 的專案管理基準線
 
 ## 介紹
@@ -153,10 +149,3 @@ A：是的，您可以程式化比較基準線日期與實際日期，並使用�
 **最後更新：** 2026-03-19  
 **測試環境：** Aspose.Tasks for .NET (latest)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

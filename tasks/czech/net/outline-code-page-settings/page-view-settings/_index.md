@@ -7,10 +7,6 @@ weight: 21
 url: /cs/net/outline-code-page-settings/page-view-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobte nastavení zobrazení stránky MS Project v Aspose.Tasks
 
 ## Úvod
@@ -82,9 +78,3 @@ Odpověď: Ano, nastavení zobrazení stránky můžete upravit nezávisle pro k
 Odpověď: Aspose.Tasks nabízí kompatibilitu s Microsoft Project 2003 a novějšími verzemi.
 ### Otázka: Kde najdu další pomoc nebo podporu pro Aspose.Tasks?
  A: Můžete navštívit[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) pro jakékoli dotazy nebo problémy, se kterými se během používání setkáte.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

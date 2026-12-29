@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/view-wbs-code-configuration/view-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Moeiteloos MS Project Views-beheer met Aspose.Tasks .NET
 
 ## Invoering
@@ -101,9 +97,3 @@ Ja, u krijgt toegang tot een gratis proefperiode[hier](https://releases.aspose.c
  Neem contact op met de Aspose.Tasks-community op de[forum](https://forum.aspose.com/c/tasks/15) voor eventuele vragen of hulp.
 ### Zijn er tijdelijke licenties beschikbaar voor Aspose.Tasks?
  Ja, bekijk tijdelijke licenties[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

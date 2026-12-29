@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/project-management-integration/presentation-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση παρουσίασης έργου MS στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -96,9 +92,3 @@ project.Save(DataDir + "ResourceSheetView_out.pdf", options);
 
 ### Ε5: Χρειάζομαι μια προσωρινή άδεια για σκοπούς δοκιμής;
  Α: Εάν χρειάζεστε μια προσωρινή άδεια για σκοπούς δοκιμών ή αξιολόγησης, μπορείτε να αποκτήσετε μια από το[σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/) στον ιστότοπο Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

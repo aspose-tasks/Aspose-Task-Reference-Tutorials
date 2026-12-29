@@ -7,10 +7,6 @@ weight: 24
 url: /es/net/tasks-project-management/gridlines-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalice las líneas de división del proyecto con Aspose.Tasks para .NET
 
 ## Introducción
@@ -75,9 +71,3 @@ R: Absolutamente. Aspose.Tasks ofrece amplias opciones para adaptar las líneas 
 R: Ciertamente. Con Aspose.Tasks, puede incorporar lógica para ajustar dinámicamente la configuración de la línea de cuadrícula según los datos del proyecto o los criterios definidos por el usuario.
 ### P: ¿Dónde puedo encontrar más recursos y soporte para Aspose.Tasks para .NET?
  R: Puedes explorar el[documentación](https://reference.aspose.com/tasks/net/) para guías completas, visite el[Foro de soporte](https://forum.aspose.com/c/tasks/15) para obtener ayuda o considere obtener un[licencia temporal](https://purchase.aspose.com/temporary-license/) para evaluación extendida.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

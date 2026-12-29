@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/text-view-configuration/timephased-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheers tijdgebonden gegevensverwerking met Aspose.Tasks voor .NET
 
 ## Invoering
@@ -96,9 +92,3 @@ Aspose.Tasks is voornamelijk ontworpen voor .NET-ontwikkeling. De functionalitei
  Meer informatie over tijdelijke licenties[hier](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik de documentatie voor Aspose.Tasks voor .NET vinden?
  Raadpleeg het uitgebreide[documentatie](https://reference.aspose.com/tasks/net/) voor gedetailleerde informatie.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

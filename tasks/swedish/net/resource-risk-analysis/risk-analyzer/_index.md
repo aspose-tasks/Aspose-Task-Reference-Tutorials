@@ -7,10 +7,6 @@ weight: 20
 url: /sv/net/resource-risk-analysis/risk-analyzer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analysera MS-projektrisker med Aspose.Tasks
 
 ## Introduktion
@@ -104,9 +100,3 @@ S: Ja, du kan skräddarsy riskanalysinställningarna efter ditt projekts specifi
 S: Aspose.Tasks riktar sig främst till .NET-språk, men det erbjuder även stöd för Java.
 ### F: Var kan jag hitta ytterligare stöd för Aspose.Tasks?
  S: Du kan utforska Aspose.Tasks-dokumentationen eller besöka supporten[forum]( https://forum.aspose.com/c/tasks/15) för assistens.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

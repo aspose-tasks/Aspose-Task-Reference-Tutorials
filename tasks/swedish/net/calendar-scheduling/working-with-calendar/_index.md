@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med Kalender i Aspose.Tasks
 
 ## Introduktion
@@ -503,9 +499,3 @@ S4: Ja, du kan skapa anpassade kalendrar som nattskiftskalendrar med Aspose.Task
 ### F5: Kan jag hämta information om kalenderundantag från projektfiler?
 
 S5: Ja, du kan enkelt hämta information om kalenderundantag från projektfiler med Aspose.Tasks för .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

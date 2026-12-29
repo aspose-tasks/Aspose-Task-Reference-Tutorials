@@ -62,10 +62,6 @@ url: /hu/java/resource-management/extended-resource-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre kiterjesztett attribútumot Java-ban az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -206,8 +202,3 @@ A: Hívd meg a `resource.getExtendedAttributes()` metódust és iterálj a gyűj
 - [Hogyan hozzunk létre erőforrásokat – Erőforrás-kezelés az Aspose.Tasks for Java segítségével](/tasks/java/resource-management/)
 - [Egyéni mező létrehozása Aspose - Kiterjesztett attribútumok kezelése](/tasks/java/project-management/extended-attributes/)
 - [Hogyan hozzunk létre projektet – Új feladat attribútumok beállítása az Aspose.Tasks segítségével](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

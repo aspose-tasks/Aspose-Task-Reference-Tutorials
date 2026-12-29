@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/rate-recurring-tasks/rate-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile MS Proje Hızlarında Ustalaşın
 
 ## giriiş
@@ -116,9 +112,3 @@ C: Aspose.Tasks for .NET kesinlikle farklı sürümlerdeki MS Project dosyaları
 C: Evet, Aspose.Tasks for .NET'in özelliklerini ve gereksinimlerinize uygunluğunu değerlendirmek için ücretsiz deneme sürümünden yararlanabilirsiniz.
 ### S: Aspose.Tasks for .NET lisansını nasıl satın alabilirim?
  C: Aspose.Tasks for .NET lisansını şu adresten satın alabilirsiniz:[İnternet sitesi](https://purchase.aspose.com/temporary-license/)İhtiyaçlarınıza uyacak esnek lisanslama seçenekleri sunan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

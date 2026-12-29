@@ -7,10 +7,6 @@ weight: 12
 url: /zh/net/text-view-configuration/tiff-compression/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中的 Tiff 压缩指南
 
 ## 介绍
@@ -62,9 +58,3 @@ Aspose.Tasks 主要关注.NET 集成。但是，您可以探索 API 功能，看
 如有任何疑问或讨论，请访问[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15).
 ### 我如何获得 Aspose.Tasks 的临时许可证？
 要获得临时许可证，请访问[临时许可证页面](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

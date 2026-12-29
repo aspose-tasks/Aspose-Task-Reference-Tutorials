@@ -47,10 +47,6 @@ url: /tr/java/task-links/define-link-type/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java'da bağlantı türlerini nasıl ayarlarsınız
 
 ## Giriş
@@ -157,11 +153,3 @@ Konsol, `StartToStart`, `FinishToStart` gibi değerleri çıktılar ve önce aya
 - [Aspose.Tasks'te Çapraz Proje Görev Bağlantısı Oluşturma](/tasks/java/task-links/create-cross-project-task-link/)
 - [Aspose.Tasks'te Proje Başlangıç Tarihini Ayarlama ve Üst‑Alt Görevleri Yönetme](/tasks/java/task-properties/parent-child-tasks/)
 - [Aspose.Tasks ile MPP Dosyasını Java'da Yükleme - Proje Özelliklerini Yönetme](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

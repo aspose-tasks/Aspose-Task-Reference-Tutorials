@@ -75,10 +75,6 @@ url: /cs/java/currency/currency-codes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení měnového kódu java z MS Project pomocí Aspose.Tasks
 
 ## Úvod
@@ -181,11 +177,3 @@ A: Dočasné licence jsou k dispozici na [webu](https://purchase.aspose.com/temp
 - [Vlastnosti projektu Java – Čtení metadat s Aspose.Tasks](/tasks/java/project-properties/)
 - [Jak číst informace o projektu z Microsoft Project s Aspose.Tasks pro Java](/tasks/java/project-properties/read-project-info/)
 - [Načtení outline kódů MS Project v Aspose.Tasks](/tasks/java/project-file-operations/retrieve-outline-codes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

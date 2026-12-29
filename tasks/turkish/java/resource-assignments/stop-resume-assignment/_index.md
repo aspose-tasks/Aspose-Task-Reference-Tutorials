@@ -51,10 +51,6 @@ url: /tr/java/resource-assignments/stop-resume-assignment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Kaynak Atamasını Durdurmak – Aspose.Tasks ile Yeniden Başlatma
 
 ## Giriş
@@ -166,9 +162,3 @@ Bu adımları izleyerek artık **Java'da kaynak atamasını durdurma** yöntemin
 - [Aspose.Tasks'te Kaynak Atamaları Oluşturma](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks ile Maliyet Varyansını Hesaplama ve Atama Maliyetlerini Yönetme](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks'te Kaynak Atamalarına Not Ekleme](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

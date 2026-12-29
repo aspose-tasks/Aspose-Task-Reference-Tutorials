@@ -10,10 +10,6 @@ url: /hu/java/task-properties/percentage-complete-calculations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektmenedzsment Java: Feladat százalékos befejezésének kiszámítása az Aspose.Tasks segítségével
 
 ## Introduction
@@ -139,10 +135,3 @@ A: Igen, betöltheti a Project Online-ból exportált fájlokat, amennyiben .mpp
 **Legutóbb frissítve:** 2026-02-23  
 **Tesztelve a következővel:** Aspose.Tasks for Java 24.11 (latest)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

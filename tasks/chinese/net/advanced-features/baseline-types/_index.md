@@ -14,10 +14,6 @@ url: /zh/net/advanced-features/baseline-types/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中不同类型的基线
 
 ## 介绍
@@ -107,10 +103,3 @@ A: 可以，您可以通过网站提供的免费试用来体验 Aspose.Tasks 的
 **最后更新：** 2026-04-30  
 **测试环境：** Aspose.Tasks for .NET (latest stable release)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /de/java/task-properties/manage-durations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aufgabe zum Projekt hinzufügen und Dauer verwalten mit Aspose.Tasks
 
 ## Einleitung
@@ -138,10 +134,3 @@ A: Die API wirft eine `ArgumentOutOfRangeException`. Validieren Sie stets, dass 
 **Zuletzt aktualisiert:** 2026-02-20  
 **Getestet mit:** Aspose.Tasks für Java (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

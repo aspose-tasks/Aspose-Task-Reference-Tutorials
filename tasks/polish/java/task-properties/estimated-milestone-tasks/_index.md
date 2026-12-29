@@ -69,10 +69,6 @@ url: /pl/java/task-properties/estimated-milestone-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zidentyfikuj krytyczne zadania w Javie z Aspose.Tasks
 
 ## Wprowadzenie
@@ -181,10 +177,3 @@ Opanowanie obsługi zadań szacowanych i kamieni milowych w Aspose.Tasks for Jav
 - [Ścieżka krytyczna MS Project – Samouczek Aspose.Tasks Java](/tasks/java/project-management/critical-path/)
 - [Zarządzanie projektami Java: Procent ukończenia zadania przy użyciu Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Jak obsługiwać odchylenia projektu przy użyciu Aspose.Tasks for Java](/tasks/java/resource-assignments/deal-with-variances/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

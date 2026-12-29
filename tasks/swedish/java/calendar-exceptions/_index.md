@@ -70,10 +70,6 @@ url: /sv/java/calendar-exceptions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du kalenderundantag med Aspose.Tasks för Java
 
 ## Introduktion
@@ -171,10 +167,3 @@ A: Alla funktioner finns i den nuvarande stabila versionen av Aspose.Tasks för 
 **Senast uppdaterad:** 2026-11-06  
 **Testad med:** Aspose.Tasks för Java 24.11  
 **Författare:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

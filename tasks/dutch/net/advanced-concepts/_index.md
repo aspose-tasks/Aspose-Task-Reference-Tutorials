@@ -10,10 +10,6 @@ url: /nl/net/advanced-concepts/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementeer Page Saving Callback in Aspose.Tasks
 
 ## Introductie
@@ -88,13 +84,6 @@ Werk efficiënt met OLE-objecten in .NET-toepassingen met behulp van Aspose.Task
 ## Collectie van OLE-objecten in Aspose.Tasks
 
 Beheer OLE-objecten in Aspose.Tasks voor .NET met deze uitgebreide tutorial. Verwerven expertise in het afhandelen van ingesloten bestanden binnen projectdocumenten, waardoor een naadloze integratie van OLE-objecten in uw projecten wordt gegarandeerd. [Read more](./ole-object-collection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Veelgestelde vragen
 

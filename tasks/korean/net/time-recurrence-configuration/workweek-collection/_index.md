@@ -7,10 +7,6 @@ weight: 17
 url: /ko/net/time-recurrence-configuration/workweek-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 근무 주간 사용자 정의
 
 ## 소개
@@ -88,9 +84,3 @@ foreach (var workWeek in calendar.WorkWeeks)
 물론 Aspose.Tasks를 사용하면 Microsoft Project를 포함한 다양한 형식으로 프로젝트를 저장할 수 있습니다.
 ### Aspose.Tasks 관련 쿼리에 대한 지원은 어디서 구할 수 있나요?
  방문하다[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15) 어떤 지원이나 지원을 위해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

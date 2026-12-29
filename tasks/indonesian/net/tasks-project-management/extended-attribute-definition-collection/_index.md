@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kuasai Proyek MS Definisi Atribut yang Diperluas di Aspose.Tasks
 
 ## Perkenalan
@@ -98,9 +94,3 @@ J: Tentu saja, atribut yang diperluas dapat digunakan untuk menghitung kolom khu
 J: Aspose.Tasks kompatibel dengan berbagai kerangka .NET, memastikan fleksibilitas dan kemudahan integrasi.
 ### T: Di mana saya dapat menemukan lebih banyak sumber daya dan dukungan untuk Aspose.Tasks?
  A: Anda dapat mengunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) untuk dukungan dan menjelajahi dokumentasi[Di Sini](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

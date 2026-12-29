@@ -65,10 +65,6 @@ url: /it/java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calcolare il lavoro straordinario per le risorse con Aspose.Tasks
 
 ## Introduzione
@@ -175,11 +171,3 @@ R: Tutte le versioni recenti (2022‑2025) supportano i campi degli straordinari
 - [Aggiungere risorsa al progetto con Aspose.Tasks per Java](/tasks/java/resource-management/create-resources/)
 - [Monitoraggio dei costi del progetto con Aspose.Tasks - Straordinari e Lavoro](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Gestire i costi delle risorse MS Project con Aspose.Tasks per Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

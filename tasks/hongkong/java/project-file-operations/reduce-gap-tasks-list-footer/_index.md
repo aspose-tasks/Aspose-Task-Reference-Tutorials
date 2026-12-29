@@ -41,10 +41,6 @@ url: /zh-hant/java/project-file-operations/reduce-gap-tasks-list-footer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出專案為 PDF 並減少 Aspose.Tasks 中任務清單與頁腳之間的間距
 
 ## 簡介  
@@ -192,8 +188,3 @@ A: Aspose.Tasks 以串流方式處理資料，能在不將整個檔案載入記�
 - [將專案儲存為圖片 – 24bppRgb 格式與 Aspose.Tasks](/tasks/java/project-file-operations/render-data-format-24bppRgb/)
 - [將專案儲存為範本、CSV 與文字與 Aspose.Tasks for Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [如何建立 MPP 檔案 – 使用 Aspose.Tasks 建立與儲存空白專案為 MPP 格式](/tasks/java/project-configuration/create-save-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /fr/java/project-management/print-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imprimer des pages pour séparer l'image dans Aspose.Tasks
 
 ## Introduction
@@ -83,9 +79,3 @@ R : Oui, Aspose.Tasks for Java est compatible avec la plupart des environnements
 R : Oui, Aspose.Tasks for Java prend en charge l'exportation des données de projet vers divers formats tels que PDF, HTML, XLSX, etc., offrant ainsi une flexibilité dans la visualisation des données et la création de rapports.
 ### Q : Existe-t-il un support communautaire disponible pour Aspose.Tasks pour Java ?
  R : Oui, vous pouvez trouver l'assistance de la communauté, poser des questions et interagir avec d'autres utilisateurs sur le site.[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

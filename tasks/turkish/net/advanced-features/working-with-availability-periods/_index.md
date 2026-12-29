@@ -13,10 +13,6 @@ url: /tr/net/advanced-features/working-with-availability-periods/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projeye Kaynak Ekleme ve Aspose.Tasks'te Kullanılabilirliği Ayarlama
 
 ## Giriş
@@ -133,10 +129,3 @@ C5: Evet, geçici lisanslar [buradan](https://purchase.aspose.com/temporary-lice
 **Son Güncelleme:** 2026-04-06  
 **Test Edilen:** Aspose.Tasks for .NET (en son kararlı sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

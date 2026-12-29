@@ -9,10 +9,6 @@ url: /ko/net/advanced-features/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 계산 모드 설정 – Aspose.Tasks 고급 기능
 
 ## 소개
@@ -122,13 +118,6 @@ Aspose.Tasks for .NET를 사용하여 반복 작업을 효율적으로 관리하
 Aspose.Tasks for .NET에서 계산 모드를 효과적으로 관리하여 프로젝트 일정 및 작업 종속성을 간소화하는 방법을 배웁니다.
 ### [Aspose.Tasks에서 계산 유형](./calculation-type/)
 Aspose.Tasks 라이브러리에서 계산 유형을 사용하여 .NET 프로젝트의 값 계산을 맞춤 설정하는 방법을 배웁니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 자주 묻는 질문
 

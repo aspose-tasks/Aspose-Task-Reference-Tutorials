@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/view-wbs-code-configuration/wbs-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中定義 WBS 代碼定義
 
 ## 介紹
@@ -85,9 +81,3 @@ Aspose.Tasks提供了可擴充性，您可以根據專案的複雜性定義相�
  Aspose.Tasks 論壇（連結到[支援](https://forum.aspose.com/c/tasks/15)）是尋求幫助和解決問題的寶貴資源。
 ### 購買 Aspose.Tasks 之前是否有試用版？
 是的，您可以透過造訪來探索 Aspose.Tasks 的特性和功能[免費試用](https://releases.aspose.com/)版本。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /ru/net/tasks-project-management/gantt-bar-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка стилей диаграммы Ганта с помощью Aspose.Tasks
 
 ## Введение
@@ -74,9 +70,3 @@ Console.WriteLine("Style1.RightField: {0}", style1.RightField);
 О: Да, вы можете создавать новые пользовательские стили панелей и настраивать их свойства в соответствии с потребностями вашего проекта, используя API Aspose.Tasks.
 ### Вопрос: Поддерживает ли Aspose.Tasks другие функции управления проектами, помимо диаграмм Ганта?
 О: Да, Aspose.Tasks предоставляет полный набор функций для работы с данными управления проектами, включая планирование задач, управление ресурсами и анализ проекта.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

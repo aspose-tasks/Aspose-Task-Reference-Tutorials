@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/advanced-features/working-with-assignment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中使用分配
 
 ## 介紹
@@ -115,9 +111,3 @@ A4: 是的，如本教學所示範的，您可以根據您的專案要求設定�
 ### Q5：在哪裡可以找到 Aspose.Tasks 相關查詢的支援？
 
 A5：您可以在[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15)專家和社區成員積極參與討論。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

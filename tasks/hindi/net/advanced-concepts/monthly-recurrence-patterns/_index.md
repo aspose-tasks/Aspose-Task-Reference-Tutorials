@@ -9,10 +9,6 @@ url: /hi/net/advanced-concepts/monthly-recurrence-patterns/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks का उपयोग करके मासिक आवर्ती कार्य बनाएं
 
 ## परिचय
@@ -161,10 +157,3 @@ A: लाइब्रेरी तिथियों को UTC में सं
 **अंतिम अपडेट:** 2026-03-08  
 **परीक्षण किया गया:** Aspose.Tasks 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ Also keep shortcodes at top and bottom unchanged.
 
 Proceed.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impor File Proyek – Opsi untuk Memuat di Aspose.Tasks
 
 ## Pendahuluan
@@ -195,10 +191,3 @@ J: Aspose.Tasks menerima pembaruan reguler yang menambah fitur, meningkatkan kin
 **Terakhir Diperbarui:** 2026-03-08  
 **Diuji Dengan:** Aspose.Tasks 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

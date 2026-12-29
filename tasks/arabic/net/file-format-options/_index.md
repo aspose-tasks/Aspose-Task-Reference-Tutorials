@@ -7,12 +7,7 @@ weight: 34
 url: /ar/net/file-format-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خيارات تنسيق ملف Aspose.Tasks
-
 
 ## مقدمة
 
@@ -33,9 +28,3 @@ url: /ar/net/file-format-options/
 تعرف على كيفية تكوين خيارات MS Project XAML في Aspose.Tasks لـ .NET. تعزيز مرونة إدارة المشروع والتخصيص من خلال إرشادات خطوة بخطوة.
 ### [تكوين خيارات XLSX في Aspose.Tasks](./configuring-xlsx-options/)
 تعرف على كيفية تكوين خيارات MS Project XLSX في Aspose.Tasks لـ .NET. قم بتخصيص الأعمدة والتشفير وغير ذلك الكثير بسهولة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 28
 url: /hi/net/rate-recurring-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.कार्य दर प्रबंधन और आवर्ती कार्य
-
 
 ## परिचय
 
@@ -73,9 +68,3 @@ url: /hi/net/rate-recurring-tasks/
 .NET के लिए Aspose.Tasks के साथ MS प्रोजेक्ट स्प्लिट पार्ट्स को कुशलतापूर्वक संभालना सीखें। अपने प्रोजेक्ट प्रबंधन वर्कफ़्लो को बढ़ाएँ।
 ### [Aspose.Tasks में स्प्लिट पार्ट्स का MS प्रोजेक्ट एकत्रित करें](./split-part-collection/)
 .NET के लिए Aspose.Tasks का उपयोग करके MS प्रोजेक्ट में विभाजित भागों को एकत्रित करना सीखें। यह व्यापक ट्यूटोरियल चरण-दर-चरण प्रक्रिया में आपका मार्गदर्शन करता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

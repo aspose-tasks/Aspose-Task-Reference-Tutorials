@@ -7,10 +7,6 @@ weight: 26
 url: /hi/net/calendar-scheduling/daily-work-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में दैनिक कार्य दोहराव
 
 ## परिचय
@@ -104,9 +100,3 @@ A4: बिल्कुल, Aspose.Tasks पीडीएफ, HTML, XML और अ
 ### Q5: क्या Aspose.Tasks तकनीकी सहायता प्रदान करता है?
 
 A5: हाँ, Aspose.Tasks अपने फ़ोरम के माध्यम से व्यापक तकनीकी सहायता प्रदान करता है, जहाँ आप सहायता प्राप्त कर सकते हैं, अनुभव साझा कर सकते हैं और साथी उपयोगकर्ताओं के साथ जुड़ सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

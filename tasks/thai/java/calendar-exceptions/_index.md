@@ -70,10 +70,6 @@ url: /th/java/calendar-exceptions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างข้อยกเว้นปฏิทินด้วย Aspose.Tasks สำหรับ Java
 
 ## บทนำ
@@ -170,10 +166,3 @@ A: ฟีเจอร์ทั้งหมดพร้อมใช้งาน�
 **อัปเดตล่าสุด:** 2026-11-06  
 **ทดสอบด้วย:** Aspose.Tasks for Java 24.11  
 **ผู้เขียน:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

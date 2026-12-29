@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/tasks-project-management/working-with-extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile MS Project Genişletilmiş Niteliklerini Yönetin
 
 ## giriiş
@@ -78,9 +74,3 @@ Evet, Aspose.Tasks for .NET'in ticari kullanımı için bir lisans satın alman�
 Evet, Aspose.Tasks for .NET, projenizin özel ihtiyaçlarına uyacak şekilde genişletilmiş özellikleri özelleştirmek için kapsamlı yetenekler sağlar.
 ### Aspose.Tasks for .NET'i kullanırken herhangi bir sorunla karşılaşırsam nereden destek alabilirim?
  Aspose.Tasks topluluk forumundan destek alabilirsiniz[Burada](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

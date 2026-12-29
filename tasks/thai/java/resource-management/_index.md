@@ -59,10 +59,6 @@ url: /th/java/resource-management/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างทรัพยากรใน MS Project ด้วย Aspose.Tasks สำหรับ Java
 
 ## บทนำ
@@ -220,15 +216,8 @@ Duplicate link for completeness.
 **ทดสอบด้วย:** Aspose.Tasks for Java (latest 2026 release)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [จัดการค่าใช้จ่ายทรัพยากร MS Project ด้วย Aspose.Tasks สำหรับ Java](/tasks/java/resource-management/resource-cost/)
 - [วิธีคำนวณส่วนต่างค่าใช้จ่ายและจัดการค่าใช้จ่ายการมอบหมายด้วย Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [วิธีเพิ่มทรัพยากรลงในโปรเจกต์และจัดการคุณสมบัติการหน่วงเวลา Leveling ใน Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

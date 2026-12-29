@@ -7,10 +7,6 @@ weight: 28
 url: /vi/net/tasks-project-management/group-criterion-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý tiêu chí nhóm dự án MS với Aspose.Tasks
 
 ## Giới thiệu
@@ -132,9 +128,3 @@ Trả lời: Có, Aspose.Tasks hỗ trợ các tệp Microsoft Project thuộc n
 ### Câu hỏi 5: Làm cách nào tôi có thể nhận được hỗ trợ nếu gặp bất kỳ vấn đề nào?
 
  Trả lời: Nếu bạn có bất kỳ câu hỏi nào hoặc gặp phải bất kỳ vấn đề nào, bạn có thể tìm kiếm sự hỗ trợ từ diễn đàn Aspose.Tasks[đây](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

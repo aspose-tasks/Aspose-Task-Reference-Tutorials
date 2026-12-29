@@ -79,10 +79,6 @@ url: /cs/java/formulas/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání syntaxe MS Project vzorců s Aspose.Tasks pro Java
 
 V tomto komplexním průvodci **vytvoříte MS Project vzorce** pomocí Aspose.Tasks pro Java, což vám umožní **manipulovat soubory MS Project** a **vypočítávat hodnoty úkolů** programově. Ať už jste projektový manažer automatizující výpočty nákladů nebo vývojář rozšiřující možnosti MS Project, projdete si reálné scénáře, které můžete aplikovat ještě dnes.
@@ -188,11 +184,3 @@ A: Zpracovávejte úkoly po dávkách, znovu použijte jedinou instanci `Formula
 - [Vypočítat dny mezi daty pomocí Aspose.Tasks Java API](/tasks/java/formulas/work-with-formulas/)
 - [Jak vytvořit prázdný soubor projektu v Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Vytvořit MPP projekt v Javě – změnit postup úkolu pomocí Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

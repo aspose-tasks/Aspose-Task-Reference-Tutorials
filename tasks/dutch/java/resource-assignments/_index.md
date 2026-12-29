@@ -38,10 +38,6 @@ url: /nl/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resource-toewijzingen
 
 ## Introductie
@@ -141,8 +137,6 @@ A: Nee – één Aspose.Tasks‑licentie dekt alle ondersteunde Java‑versies (
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorials voor resource‑toewijzingen
 ### [Beheersen van MS Project-manipulatie met Aspose.Tasks voor Java](./add-extended-attributes/)
 Leer hoe je efficiënt MS Project‑informatie kunt schrijven met Aspose.Tasks voor Java. Stapsgewijze gids voor Java‑ontwikkelaars.  
@@ -178,8 +172,3 @@ Leer hoe je tijdgebaseerde gegevens genereert voor resource‑toewijzingen met A
 - [Hoe kostenvariatie te berekenen en toewijzingskosten te beheren met Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Beheer toewijzingsbudget Java met Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [resourcepercentage berekenen java met Aspose.Tasks](/tasks/java/resource-management/percentage-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -61,10 +61,6 @@ url: /zh-hant/java/task-baselines/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 任務基線
 
 ## 簡介
@@ -181,11 +177,3 @@ Aspose.Tasks 可為每個任務儲存多達十個獨立的基線（Baseline 1�
 - [專案管理基線 – 任務排程與 Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [如何在 Aspose.Tasks for Java 中設定基線持續時間](/tasks/java/task-baselines/task-baseline-duration/)
 - [建立 MPP 專案 Java – 使用 Aspose.Tasks 變更任務進度](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

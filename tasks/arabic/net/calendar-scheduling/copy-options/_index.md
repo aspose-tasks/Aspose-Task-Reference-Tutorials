@@ -58,10 +58,6 @@ url: /ar/net/calendar-scheduling/copy-options/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ بيانات المشروع باستخدام خيارات النسخ في Aspose.Tasks
 
 ## مقدمة
@@ -213,15 +209,8 @@ copyToOptions.CopyViewData = false;
 project.CopyTo(mppProject, copyToOptions);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إتقان بيانات المشروع مع Aspose.Tasks](/tasks/net/project-management-integration/project-data/)
 - [إتقان خيارات حفظ MS Project لـ Aspose.Tasks](/tasks/net/saving-options/general-save-options/)
 - [تقويم وتجدول Aspose.Tasks](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

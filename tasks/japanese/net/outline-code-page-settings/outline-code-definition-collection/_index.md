@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/outline-code-page-settings/outline-code-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks .NET のアウトライン コード定義のコレクション
 
 ## 導入
@@ -89,9 +85,3 @@ A: アウトライン コード定義が読み取り専用の場合、それを�
 A: Aspose.Tasks for .NET では、プロジェクトに追加できるアウトライン コード定義の数に特別な制限はありません。ただし、多数の定義を操作する場合は、パフォーマンスへの影響を考慮してください。
 ### Q: アウトライン コード定義を使用して、カスタム基準に基づいてタスクをグループ化できますか?
 A: はい、アウトライン コード定義を使用すると、カスタム基準に基づいてタスクを分類できるため、プロジェクト データを柔軟に編成できます。## 完全なソース コード
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /zh-hant/net/outline-code-page-settings/page-legend/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中配置 MS 專案圖例
 
 ## 介紹
@@ -91,9 +87,3 @@ project.Save(DataDir + "WorkWithPageLegend_out.mpp", SaveFileFormat.Mpp);
 答：當然，Aspose.Tasks for .NET 提供了廣泛的自訂選項，可讓您根據特定的項目要求自訂頁面圖例。
 ### Q：在哪裡可以找到 Aspose.Tasks for .NET 的支援或社群論壇？
 答：您可以透過以下方式尋求支持並與社群互動：[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15)，您可以在這裡找到問題的答案並與其他開發人員互動。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

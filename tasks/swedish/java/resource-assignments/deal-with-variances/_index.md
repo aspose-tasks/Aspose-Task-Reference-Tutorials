@@ -56,10 +56,6 @@ url: /sv/java/resource-assignments/deal-with-variances/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man hanterar projektavvikelser med Aspose.Tasks för Java
 
 ## Introduktion
@@ -167,15 +163,8 @@ A: Ja, du kan få en gratis provversion av Aspose.Tasks från [here](https://rel
 **Testat med:** Aspose.Tasks 24.12 för Java  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Projektkostnadsövervakning med Aspose.Tasks - Övertid & Arbete](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Hantera MS Project-resurskostnader med Aspose.Tasks för Java](/tasks/java/resource-management/resource-cost/)
 - [Ställ in projektets startdatum i MS Project med Aspose.Tasks för Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

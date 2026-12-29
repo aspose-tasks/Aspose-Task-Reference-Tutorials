@@ -68,10 +68,6 @@ url: /ko/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 비용 발생 유형으로 프로젝트 예산 추적
 
 ## 소개
@@ -172,15 +168,8 @@ A: 아니요, 현재 라이브러리는 네 가지 내장 유형만 지원합니
 **테스트 환경:** Aspose.Tasks 24.8 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Tasks 캘린더 및 일정 관리](/tasks/net/calendar-scheduling/)
 - [Aspose.Tasks for .NET을 사용한 MS Project 요금 처리](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [Aspose.Tasks로 MS Project 리소스를 손쉽게 관리](/tasks/net/resource-risk-analysis/managing-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

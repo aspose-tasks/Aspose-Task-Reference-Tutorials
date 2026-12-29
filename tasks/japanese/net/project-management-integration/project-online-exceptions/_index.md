@@ -7,10 +7,6 @@ weight: 21
 url: /ja/net/project-management-integration/project-online-exceptions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での MS Project オンライン例外の管理
 
 ## 導入
@@ -80,9 +76,3 @@ A: はい、Aspose.Tasks は、Microsoft Project、Primavera などを含むさ�
 A: Aspose.Tasks コミュニティ フォーラムからサポートを受けることができます。[ここ](https://forum.aspose.com/c/tasks/15).
 ### Q: Aspose.Tasks のライセンスを購入するにはどうすればよいですか?
  A: Aspose.Tasks のライセンスは、[購入ページ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

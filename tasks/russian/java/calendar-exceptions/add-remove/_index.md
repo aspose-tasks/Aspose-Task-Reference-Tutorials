@@ -53,10 +53,6 @@ url: /ru/java/calendar-exceptions/add-remove/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как удалить исключение в календаре проекта с помощью Aspose.Tasks for Java
 
 ## Введение
@@ -173,10 +169,3 @@ for (CalendarException calExc1 : cal.getExceptions()) {
 - [Создать календарь проекта Aspose – Определить будние дни для календарных исключений](/tasks/java/calendar-exceptions/define-weekdays/)
 - [Получить исключения календаря с Aspose.Tasks – учебник asp tasks java](/tasks/java/calendar-exceptions/retrieve/)
 - [Добавить календарь в проект с Aspose.Tasks for Java](/tasks/java/calendars/create/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /hu/java/task-links/define-link-type/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a hivatkozástípusokat az Aspose.Tasks for Java-ban
 
 ## Bevezetés
@@ -157,11 +153,3 @@ A: Igen. Használja a `new Project("file.mpp")` kódot MPP fájlok betöltéséh
 - [Keresztprojekt feladatkapcsolat létrehozása az Aspose.Tasks-ben](/tasks/java/task-links/create-cross-project-task-link/)
 - [Projekt kezdő dátum beállítása és szülő-gyermek feladatok kezelése az Aspose.Tasks-ben](/tasks/java/task-properties/parent-child-tasks/)
 - [MPP fájl betöltése Java-ban – Projekt tulajdonságok kezelése az Aspose.Tasks segítségével](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

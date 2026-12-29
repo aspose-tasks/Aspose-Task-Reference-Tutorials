@@ -29,9 +29,7 @@ Now produce final content with all translations.
 
 Make sure to keep shortcodes unchanged.
 
-Let's craft final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final answer.
 
 # Chế độ Tính toán – Tính năng nâng cao của Aspose.Tasks
 
@@ -142,13 +140,6 @@ Khám phá sức mạnh của Aspose.Tasks cho .NET trong việc quản lý các
 Tìm hiểu cách quản lý các chế độ tính toán một cách hiệu quả trong Aspose.Tasks cho .NET để tối ưu hoá lịch trình dự án và các phụ thuộc công việc.
 ### [Loại Tính toán trong Aspose.Tasks](./calculation-type/)
 Tìm hiểu cách tùy chỉnh các phép tính giá trị trong dự án .NET bằng Loại Tính toán trong thư viện Aspose.Tasks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Câu hỏi thường gặp
 

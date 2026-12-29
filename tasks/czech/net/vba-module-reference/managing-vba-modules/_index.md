@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/vba-module-reference/managing-vba-modules/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa modulů VBA v Aspose.Tasks
 
 ## Úvod
@@ -80,9 +76,3 @@ Absolutně! Aspose.Tasks poskytuje metody nejen číst, ale také aktualizovat z
 Ano, máte přístup k bezplatné zkušební verzi[tady](https://releases.aspose.com/).
 ### Jak mohu získat podporu nebo vyhledat pomoc pro jakékoli problémy související s Aspose.Tasks?
 Neváhejte a navštivte[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) za podporu komunity.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

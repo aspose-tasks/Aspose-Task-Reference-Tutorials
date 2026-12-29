@@ -7,10 +7,6 @@ weight: 14
 url: /ja/net/view-wbs-code-configuration/wbs-code-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks .NET での段階的な WBS コード構成
 
 ## 導入
@@ -97,9 +93,3 @@ project.Save(DataDir + @"AddWBSCodes_out.xml", SaveFileFormat.Xml);
 はい、包括的なドキュメントが利用可能です[ここ](https://reference.aspose.com/tasks/net/).
 ### Aspose.Tasks はどこで購入できますか?
  Aspose.Task を購入する[ここ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

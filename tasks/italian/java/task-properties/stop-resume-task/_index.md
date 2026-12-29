@@ -14,10 +14,6 @@ weight: 30
 
 Proceed.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come riprendere un'attività e fermare un'attività in Aspose.Tasks
 
 ## Introduzione
@@ -139,10 +135,3 @@ In questa guida abbiamo coperto **come riprendere un'attività** e **come fermar
 **Ultimo aggiornamento:** 2026-02-26  
 **Testato con:** Aspose.Tasks per Java 24.11  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

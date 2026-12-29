@@ -7,10 +7,6 @@ weight: 18
 url: /cs/net/time-recurrence-configuration/yearly-recurrence-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládněte roční vzory opakování v Aspose.Tasks pro .NET
 
 ## Úvod
@@ -75,9 +71,3 @@ tomto tutoriálu jsme prozkoumali proces konfigurace vzorů ročního opakován�
  Navštivte[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) za podporu a pomoc komunity.
 ### Mohu si Aspose.Tasks před nákupem zdarma vyzkoušet?
  Ano, můžete vyzkoušet bezplatnou zkušební verzi[tady](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /hi/net/resource-risk-analysis/resource-view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में MS प्रोजेक्ट रिसोर्स व्यू कॉलम को कस्टमाइज़ करें
 
 ## परिचय
@@ -100,9 +96,3 @@ project.Save("Output_PDF_File_Path.pdf", options);
 हां, जब भी अंतर्निहित प्रोजेक्ट डेटा बदलता है तो आप कस्टम व्यू को अपडेट और पुन: उत्पन्न कर सकते हैं।
 ### क्या Aspose.Tasks क्रॉस-प्लेटफ़ॉर्म विकास का समर्थन करता है?
 .NET के लिए Aspose.Tasks मुख्य रूप से .NET प्लेटफ़ॉर्म को लक्षित करता है, लेकिन जावा और अन्य प्लेटफ़ॉर्म के लिए भी संस्करण उपलब्ध हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /tr/java/resource-assignments/add-extended-attributes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java ile MS Project Manipülasyonunda Ustalık
 
 ## Giriş
@@ -171,15 +167,8 @@ project.save(dataDir + "project3.xml", SaveFileFormat.Xml);
 **Test Edilen:** Aspose.Tasks for Java 24.12 (yazım zamanındaki en son)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Tasks'te Kaynak Atamalarına Not Ekleme](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Aspose.Tasks'te Kaynak Atamaları için Oran Ölçeğini Okuma ve Yazma](/tasks/java/resource-assignments/read-write-rate-scale/)
 - [Aspose.Tasks'te Projeye Kaynak Ekleme ve Dengeleme Gecikme Özelliklerini Yönetme](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

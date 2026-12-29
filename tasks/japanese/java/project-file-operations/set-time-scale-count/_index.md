@@ -9,10 +9,6 @@ url: /ja/java/project-file-operations/set-time-scale-count/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プロジェクト PDF を作成 – ガントチャートの時間スケールをカスタマイズ
 
 ## はじめに
@@ -151,10 +147,3 @@ A: `java.awt.Color` をインポートした後、`view.getGanttChartProperties(
 **最終更新日:** 2026-03-29  
 **テスト環境:** Aspose.Tasks for Java (latest)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

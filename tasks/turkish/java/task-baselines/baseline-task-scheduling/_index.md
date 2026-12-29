@@ -51,10 +51,6 @@ url: /tr/java/task-baselines/baseline-task-scheduling/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile temel çizgiyi okuma ve görevleri zamanlama
 
 Bu rehberde Aspose.Tasks for Java kullanarak **temel çizgiyi okuma** bilgisini ve görevleri programlı olarak zamanlamayı keşfedeceksiniz. Eğitim sonunda, orijinal proje planını yakalayabilecek, gerçek ilerlemeyle karşılaştırabilecek ve sapma raporları oluşturabileceksiniz — Microsoft Project yüklü olmadan.
@@ -155,13 +151,6 @@ C: Kesinlikle. `task.getBaselines().get(index)` ile her temel çizgiyi alın ve 
 **Test Edilen:** Aspose.Tasks for Java 24.12  
 **Yazar:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 System.out.println("Baseline Finish: " + baseline.getFinish());
 ```
@@ -171,11 +160,3 @@ System.out.println("Baseline Finish: " + baseline.getFinish());
 - [Görev Listesi Oluşturma Java – MS Project Temel Çizgisi Aspose.Tasks ile](/tasks/java/task-baselines/create-task-baseline/)
 - [Aspose.Tasks for Java'da Temel Çizgi Süresini Nasıl Ayarlarsınız](/tasks/java/task-baselines/task-baseline-duration/)
 - [MPP Projesi Oluşturma Java – Görev İlerlemesini Aspose.Tasks ile Değiştir](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

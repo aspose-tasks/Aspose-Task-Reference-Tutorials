@@ -42,10 +42,6 @@ url: /id/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelola Anggaran Penugasan Java dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -184,11 +180,3 @@ A: Nilai anggaran disimpan sebagai jumlah numerik; Anda dapat menerapkan konvers
 - [Cara Menghitung Variansi Biaya dan Mengelola Biaya Penugasan dengan Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Pemantauan Biaya Proyek dengan Aspose.Tasks - Lembur & Pekerjaan](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Kelola Biaya Sumber Daya MS Project dengan Aspose.Tasks untuk Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

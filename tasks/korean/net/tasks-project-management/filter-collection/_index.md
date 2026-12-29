@@ -7,10 +7,6 @@ weight: 17
 url: /ko/net/tasks-project-management/filter-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 MS 프로젝트 필터를 효율적으로 관리
 
 ## 소개
@@ -108,9 +104,3 @@ A: 예, Aspose.Tasks는 다양한 MS 프로젝트 파일 형식을 지원하여 
 A: 예, Aspose.Tasks는 프로젝트 구현의 모든 단계에서 개발자를 지원하기 위해 광범위한 문서, 튜토리얼 및 전용 지원 포럼을 제공합니다.
 ### Q: Aspose.Tasks에 사용할 수 있는 평가판이 있나요?
 A: 예, 개발자는 Aspose.Tasks의 무료 평가판에 액세스하여 구매 결정을 내리기 전에 기능을 살펴볼 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

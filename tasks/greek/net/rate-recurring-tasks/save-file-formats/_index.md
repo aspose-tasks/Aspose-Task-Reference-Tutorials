@@ -7,10 +7,6 @@ weight: 17
 url: /el/net/rate-recurring-tasks/save-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση αρχείων έργου MS σε διάφορες μορφές στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -61,9 +57,3 @@ project.Save(DataDir + "SaveProjectAsXLSX_out.xlsx", SaveFileFormat.XLSX);
  Α: Ναι, διατίθενται προσωρινές άδειες για σκοπούς αξιολόγησης. Μπορείτε να αποκτήσετε ένα[εδώ](https://purchase.aspose.com/temporary-license/).
 ### Ε: Ποια είναι η τιμολόγηση για το Aspose.Tasks;
  Α: Πληροφορίες τιμολόγησης μπορείτε να βρείτε στη σελίδα αγοράς Aspose.Tasks[εδώ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

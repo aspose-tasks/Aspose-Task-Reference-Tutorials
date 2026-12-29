@@ -55,10 +55,6 @@ url: /ru/java/calendars/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Календари
 
 ## Введение
@@ -204,10 +200,3 @@ A: Все последние версии (20.10 и новее) поддержи
 - [Добавить календарь в проект с Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Определить рабочие дни и часы с Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [Создать пользовательские исключения календаря с Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

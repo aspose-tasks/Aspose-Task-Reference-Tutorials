@@ -74,10 +74,6 @@ url: /ru/java/formulas/work-with-formulas/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать тестовый проект и вычислить количество дней между датами
 
 В этом руководстве вы **создадите тестовый проект** и **вычислите количество дней между датами**, добавив пользовательское поле, определив расширенный атрибут и применив формулу Microsoft Project через библиотеку Aspose.Tasks для Java. Независимо от того, нужно ли вам генерировать расписания, вычислять сроки или автоматизировать отчётность, Aspose.Tasks позволяет программно работать с данными Project без установки настольного приложения, поддерживая более 50 форматов ввода‑вывода и обрабатывая файлы в сотни страниц в режиме экономии памяти.
@@ -195,11 +191,3 @@ A: Временная лицензия доступна для краткоср�
 - [Как создать файл MPP – создать и сохранить пустой проект в формате MPP с помощью Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Установить дату начала проекта в MS Project с помощью Aspose.Tasks для Java](/tasks/java/project-properties/write-project-info/)
 - [Как создать расширенный атрибут в Java с Aspose.Tasks](/tasks/java/resource-management/extended-resource-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/vba-module-reference/vba-module-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握Aspose.Tasks中的VBA模組屬性
 
 ## 介紹
@@ -69,9 +65,3 @@ foreach (var attribute in module.Attributes)
 答：是的，您可以免費試用[這裡](https://releases.aspose.com/).
 ### Q：在哪裡可以尋求 Aspose.Tasks for .NET 支援？
 答：訪問[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15)為了支持。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

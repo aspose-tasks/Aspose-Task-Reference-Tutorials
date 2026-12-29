@@ -61,10 +61,6 @@ url: /hi/java/project-properties/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # परियोजना गुण
 
 ## परिचय
@@ -159,10 +155,3 @@ A: प्रॉपर्टीज़ तक पहुँचने से पह�
 - [Microsoft Project से प्रोजेक्ट जानकारी पढ़ने का तरीका Aspose.Tasks for Java के साथ](/tasks/java/project-properties/read-project-info/)
 - [MPP फ़ाइल लोड करें Java - Aspose.Tasks के साथ प्रोजेक्ट प्रॉपर्टीज़ प्रबंधित करें](/tasks/java/project-management/default-properties/)
 - [MS Project में प्रोजेक्ट स्टार्ट डेट सेट करें Aspose.Tasks for Java का उपयोग करके](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

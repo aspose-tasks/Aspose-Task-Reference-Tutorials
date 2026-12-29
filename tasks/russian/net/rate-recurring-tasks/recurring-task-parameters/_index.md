@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/rate-recurring-tasks/recurring-task-parameters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка параметров повторяющихся задач в Aspose.Tasks
 
 ## Введение
@@ -85,9 +81,3 @@ project.RootTask.Children.Add(parameters);
 Да, вы можете посетить форум Aspose.Tasks для получения помощи от сообщества или обратиться в службу поддержки для получения прямой помощи.
 ### Как я могу получить временную лицензию для Aspose.Tasks?
  Вы можете получить временную лицензию в[Веб-сайт](https://purchase.aspose.com/temporary-license/) в целях тестирования.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ url: /zh-hant/java/resource-assignments/hyperlink-properties/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 中設定指派的超連結屬性
 
 ## 簡介
@@ -139,14 +135,6 @@ A: 將 URL 集中於專案檔內，可建立可搜尋的「Java 專案超連結�
 - [在 Aspose.Tasks 中建立資源指派](/tasks/java/resource-assignments/create-resource-assignments/)
 - [如何在 Aspose.Tasks 中為資源指派加入備註](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [使用 Aspose.Tasks 管理指派預算（Java）](/tasks/java/resource-assignments/assignment-budget/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.tasks.Asn;

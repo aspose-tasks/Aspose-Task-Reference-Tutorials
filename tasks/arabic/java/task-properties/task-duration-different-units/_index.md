@@ -11,10 +11,6 @@ weight: 32
 
 .
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على المدة بوحدات مختلفة باستخدام Aspose.Tasks
 
 ## المقدمة
@@ -144,10 +140,3 @@ double months = task.get(Tsk.DURATION).convert(TimeUnitType.Month).toDouble();
 **آخر تحديث:** 2026-02-28  
 **تم الاختبار مع:** Aspose.Tasks for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -82,10 +82,6 @@ url: /tr/java/project-data-reading/read-group-definition/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java'da grup tanımı verilerini okuma
 
 ## Giriş
@@ -220,11 +216,3 @@ Bu öğreticide, Aspose.Tasks for Java kullanarak bir Microsoft Project dosyası
 - [Microsoft Project'ten Proje Bilgilerini Aspose.Tasks for Java ile Okuma](/tasks/java/project-properties/read-project-info/)
 - [Aspose.Tasks'te tablo alanlarını alma ve tablo verilerini okuma](/tasks/java/project-data-reading/read-table-data/)
 - [read gantt chart java – Belirli Gantt Verilerini Çıkarma](/tasks/java/project-data-reading/read-specific-gantt-chart-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

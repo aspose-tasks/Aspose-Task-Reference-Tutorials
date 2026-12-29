@@ -7,10 +7,6 @@ weight: 17
 url: /ar/java/task-properties/handle-priorities/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعامل مع أولويات المهام في Aspose.Tasks
 
 ## مقدمة
@@ -62,9 +58,3 @@ for (Task tsk : collector.getTasks()) {
  نعم يمكنك الحصول على تراخيص مؤقتة[هنا](https://purchase.aspose.com/temporary-license/).
 ### س: أين يمكنني العثور على وثائق مفصلة؟
  الرجوع إلى الوثائق[هنا](https://reference.aspose.com/tasks/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

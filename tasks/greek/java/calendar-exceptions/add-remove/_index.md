@@ -55,10 +55,6 @@ url: /el/java/calendar-exceptions/add-remove/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αφαιρέσετε εξαίρεση σε ημερολόγιο έργου χρησιμοποιώντας το Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -185,10 +181,3 @@ for (CalendarException calExc1 : cal.getExceptions()) {
 - [Δημιουργία ημερολογίου έργου Aspose – Ορισμός ημερών εβδομάδας για εξαιρέσεις ημερολογίου](/tasks/java/calendar-exceptions/define-weekdays/)
 - [Ανάκτηση εξαιρέσεων ημερολογίου με Aspose.Tasks – tutorial asp tasks java](/tasks/java/calendar-exceptions/retrieve/)
 - [Προσθήκη ημερολογίου στο έργο με Aspose.Tasks for Java](/tasks/java/calendars/create/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

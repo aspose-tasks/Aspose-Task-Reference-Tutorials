@@ -7,10 +7,6 @@ weight: 17
 url: /ja/net/rate-recurring-tasks/save-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS プロジェクト ファイルをさまざまな形式で Aspose.Tasks に保存する
 
 ## 導入
@@ -61,9 +57,3 @@ A: Aspose.Tasks コミュニティ フォーラムからサポートを受ける
  A: はい、一時ライセンスは評価目的で利用できます。 1つ入手できます[ここ](https://purchase.aspose.com/temporary-license/).
 ### Q: Aspose.Tasks の価格はいくらですか?
  A: 価格情報は、Aspose.Tasks 購入ページで確認できます。[ここ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

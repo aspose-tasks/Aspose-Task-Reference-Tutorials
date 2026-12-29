@@ -80,10 +80,6 @@ url: /ar/java/project-configuration/configure-gantt-chart/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء نشاط وتعيين دليل البيانات باستخدام Aspose.Tasks للغة Java
 
 ## المقدمة
@@ -227,11 +223,3 @@ project.save("saved.mpp", SaveFileFormat.Mpp);
 - [كيفية إنشاء ملف مشروع فارغ في Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [كيفية إنشاء ملف MPP – إنشاء وحفظ مشروع فارغ بصيغة MPP باستخدام Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [كيفية إنشاء مشروع Aspose.Tasks – تعيين سمات مهمة جديدة](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

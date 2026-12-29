@@ -10,10 +10,6 @@ url: /fr/java/task-properties/manage-task-cost/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calculer la variance des coûts du projet avec Aspose.Tasks
 
 ## Introduction
@@ -133,10 +129,3 @@ R : Visitez le forum de support **[here](https://forum.aspose.com/c/tasks/15)*
 **Dernière mise à jour :** 2026-02-20  
 **Testé avec :** Aspose.Tasks for Java 24.12 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 30
 url: /id/net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teks Aspose.Tasks dan Konfigurasi Tampilan
 
 ## Perkenalan
@@ -59,9 +55,3 @@ Jelajahi pengumpulan data bertahap di Aspose.Tasks untuk .NET. Panduan langkah d
 Jelajahi Aspose.Tasks untuk .NET untuk mengonfigurasi tingkat skala waktu dalam tampilan Gantt Chart Anda untuk visualisasi garis waktu proyek yang tepat.
 ### [Mengonfigurasi Tampilan Penggunaan di Aspose.Tasks](./usage-views/)
 Pelajari cara mengonfigurasi tampilan penggunaan tugas di Aspose.Tasks untuk .NET. Tingkatkan visualisasi proyek dengan langkah-langkah mendetail. Unduh perpustakaannya sekarang!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

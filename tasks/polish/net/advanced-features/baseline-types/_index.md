@@ -15,10 +15,6 @@ url: /pl/net/advanced-features/baseline-types/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Różne typy linii bazowych w Aspose.Tasks
 
 ## Wprowadzenie
@@ -108,10 +104,3 @@ Po ustawieniu linii bazowej możesz pracować z różnymi polami linii bazowych 
 **Ostatnia aktualizacja:** 2026-04-30  
 **Testowano z:** Aspose.Tasks for .NET (latest stable release)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

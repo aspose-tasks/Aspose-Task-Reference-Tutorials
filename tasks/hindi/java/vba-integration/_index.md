@@ -10,10 +10,6 @@ url: /hi/java/vba-integration/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBA मैक्रो जावा बनाएं – VBA इंटीग्रेशन
 
 ## परिचय
@@ -84,12 +80,6 @@ A: नहीं। VBA डेस्कटॉप संस्करण के Mic
 ## VBA इंटीग्रेशन ट्यूटोरियल्स
 ### [Aspose.Tasks में VBA इंटीग्रेशन के साथ काम करें](./work-with-vba/)
 Aspose.Tasks for Java के साथ प्रोजेक्ट मैनेजमेंट को बेहतर बनाएं - सुव्यवस्थित वर्कफ़्लो के लिए VBA इंटीग्रेशन को उजागर करें। अभी अन्वेषण करें कुशल टास्क ट्रैकिंग के लिए!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

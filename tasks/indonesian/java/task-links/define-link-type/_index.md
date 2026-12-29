@@ -46,10 +46,6 @@ url: /id/java/task-links/define-link-type/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur jenis tautan di Aspose.Tasks untuk Java
 
 ## Pendahuluan
@@ -155,11 +151,3 @@ A: Ya. Gunakan `new Project("file.mpp")` untuk memuat file MPP dan bekerja denga
 - [Buat Tautan Tugas Lintas Proyek di Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
 - [Atur Tanggal Mulai Proyek dan Kelola Tugas Induk serta Anak di Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Muat File MPP Java - Kelola Properti Proyek dengan Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

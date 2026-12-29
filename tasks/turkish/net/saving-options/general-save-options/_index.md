@@ -7,10 +7,6 @@ weight: 17
 url: /tr/net/saving-options/general-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks için MS Project Kaydetme Seçeneklerinde Uzmanlaşma
 
 ## giriiş
@@ -74,9 +70,3 @@ C: Evet, Aspose.Tasks, MS Project dosyalarının çeşitli sürümlerini destekl
  C: Değerlendirme amacıyla geçici lisanslar mevcuttur[Burada](https://purchase.aspose.com/temporary-license/).
 ### S: Aspose.Tasks ile ilgili sorgular için nereden destek alabilirim?
  C: Aspose.Tasks topluluk forumuna katılabilirsiniz[Burada](https://forum.aspose.com/c/tasks/15)uzmanlardan ve diğer geliştiricilerden yardım almak.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

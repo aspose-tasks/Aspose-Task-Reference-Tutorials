@@ -10,10 +10,6 @@ url: /ru/java/task-properties/task-notes/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание задач проекта Java – Заметки задач с Aspose.Tasks
 
 ## Введение
@@ -104,10 +100,3 @@ A: Да, при условии, что строка RTF правильно за�
 **Последнее обновление:** 2026-03-03  
 **Тестировано с:** Aspose.Tasks for Java 24.11 (latest)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

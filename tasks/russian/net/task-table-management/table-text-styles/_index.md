@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/task-table-management/table-text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по настройке стилей текста таблицы в Aspose.Tasks
 
 ## Введение
@@ -83,9 +79,3 @@ catch (NotSupportedException ex)
 Да, Aspose.Tasks предлагает различные функции визуализации для удовлетворения различных потребностей управления проектами.
 ### Могу ли я настроить стили для определенных типов задач?
 Конечно, вы можете расширить настройку на различные типы задач, соответствующим образом настроив параметры поля и шрифта.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

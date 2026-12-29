@@ -80,10 +80,6 @@ url: /ru/java/currency-properties/set-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить символ валюты в Aspose.Tasks – руководство для Java
 
 ## Введение
@@ -178,13 +174,6 @@ Aspose.Tasks предоставляет **полное покрытие API бо
 **Тестировано с:** Aspose.Tasks for Java 24.11  
 **Автор:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.CurrencySymbolPositionType;
 import com.aspose.tasks.Prj;
@@ -220,11 +209,3 @@ System.out.println("Process completed Successfully");
 - [Свойства проекта Java – Извлечение символа валюты из MPP с помощью Aspose.Tasks для Java](/tasks/java/currency/currency-symbols/)
 - [Чтение свойств валюты Java с проектами Aspose.Tasks](/tasks/java/currency-properties/read-properties/)
 - [Управление кодами валют Java с Aspose.Tasks](/tasks/java/currency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

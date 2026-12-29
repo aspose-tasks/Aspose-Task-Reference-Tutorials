@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/rate-recurring-tasks/rate-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kuasai Tarif Proyek MS dengan Aspose.Tasks
 
 ## Perkenalan
@@ -116,9 +112,3 @@ J: Tentu saja, Aspose.Tasks untuk .NET mendukung bekerja dengan file MS Project 
 J: Ya, Anda dapat memanfaatkan uji coba gratis Aspose.Tasks untuk .NET untuk mengevaluasi fitur dan kompatibilitasnya dengan kebutuhan Anda.
 ### T: Bagaimana cara membeli lisensi Aspose.Tasks untuk .NET?
  J: Anda dapat membeli lisensi Aspose.Tasks untuk .NET dari[situs web](https://purchase.aspose.com/temporary-license/)yang memberikan opsi lisensi fleksibel sesuai kebutuhan Anda.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

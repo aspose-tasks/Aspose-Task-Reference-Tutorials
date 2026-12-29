@@ -15,10 +15,6 @@ url: /fr/net/advanced-features/working-with-baseline-collection/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer toutes les lignes de base avec la collection Baseline d'Aspose.Tasks
 
 ## Introduction
@@ -146,10 +142,3 @@ Dans ce guide, nous avons démontré comment **supprimer toutes les lignes de ba
 **Dernière mise à jour:** 2026-04-06  
 **Testé avec:** Aspose.Tasks 24.12 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

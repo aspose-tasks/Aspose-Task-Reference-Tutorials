@@ -7,10 +7,6 @@ weight: 23
 url: /sv/net/resource-risk-analysis/managing-risk-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera MS Project Risk Patterns i Aspose.Tasks
 
 ## Introduktion
@@ -126,9 +122,3 @@ S: Absolut, Aspose.Tasks tillåter omfattande anpassning av riskmönster för at
 ### F5: Finns det en testversion tillgänglig för Aspose.Tasks?
 
  S: Ja, du kan få tillgång till en gratis testversion av Aspose.Tasks från[hemsida](https://releases.aspose.com/) att utforska dess funktioner innan du gör ett köp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

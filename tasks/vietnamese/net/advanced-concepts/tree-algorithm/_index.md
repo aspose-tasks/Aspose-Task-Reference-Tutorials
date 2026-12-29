@@ -10,10 +10,6 @@ url: /vi/net/advanced-concepts/tree-algorithm/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm tài nguyên vào dự án với thuật toán cây trong Aspose.Tasks
 
 ## Giới thiệu
@@ -162,10 +158,3 @@ A: Thêm mỗi tài nguyên bằng `project.ResourceAssignments.Add(task, resour
 **Cập nhật lần cuối:** 2026-03-19  
 **Đã kiểm tra với:** Aspose.Tasks 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

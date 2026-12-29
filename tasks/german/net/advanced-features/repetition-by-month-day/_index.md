@@ -7,10 +7,6 @@ weight: 25
 url: /de/net/advanced-features/repetition-by-month-day/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wiederholung nach Monatstag in Aspose.Tasks
 
 ## Einführung
@@ -111,9 +107,3 @@ A3: Absolut, Aspose.Tasks bietet eine breite Palette von Funktionen für das Pro
 ### F5: Wo kann ich Hilfe suchen, wenn ich auf Probleme stoße oder Fragen habe?
 
  A5: Sie können die besuchen[Aspose.Tasks-Forum](https://forum.aspose.com/c/tasks/15) um Unterstützung von der Community oder dem Aspose-Team zu suchen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /it/net/advanced-concepts/monthly-recurrence-patterns/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea attività ricorrente mensile usando Aspose.Tasks
 
 ## Introduzione
@@ -166,10 +162,3 @@ R: La libreria memorizza le date in UTC; puoi convertire in ora locale usando i 
 **Ultimo aggiornamento:** 2026-03-08  
 **Testato con:** Aspose.Tasks 24.11 per .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

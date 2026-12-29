@@ -64,10 +64,6 @@ url: /id/net/calendar-scheduling/custom-field-types/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Tipe Field Kustom di Aspose.Tasks
 
 ## Pendahuluan
@@ -165,15 +161,8 @@ A: Ya, Anda dapat mengunjungi [Aspose.Tasks forum](https://forum.aspose.com/c/ta
 **Diuji Dengan:** Aspose.Tasks 24.12 for .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Menguasai Definisi Atribut Ekstensi MS Project di Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-definition-collection/)
 - [Memanipulasi Atribut Ekstensi MS Project dengan Aspose.Tasks](/tasks/net/tasks-project-management/working-with-extended-attributes/)
 - [Field Helper Integrasi MS Project di Aspose.Tasks](/tasks/net/tasks-project-management/field-helper/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

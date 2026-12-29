@@ -7,10 +7,6 @@ weight: 18
 url: /zh-hant/net/resource-risk-analysis/risk-analysis-results/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 進行高效風險分析
 
 ## 介紹
@@ -95,9 +91,3 @@ using (var stream = new FileStream(OutDir + "AnalysisResult_out1.pdf", FileMode.
 答：當然，Aspose.Tasks 允許對風險分析設定進行廣泛的定制，以適應不同的專案場景。
 ### Q：Aspose.Tasks 用戶可以獲得技術支援嗎？
 答：是的，用戶可以透過[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

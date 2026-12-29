@@ -46,10 +46,6 @@ url: /ru/java/task-links/define-link-type/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как задать типы связей в Aspose.Tasks для Java
 
 ## Введение
@@ -156,11 +152,3 @@ for (TaskLink tskLink : allLinks) {
 - [Создать перекрестную связь задач в Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
 - [Установить дату начала проекта и управлять родительскими и дочерними задачами в Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Загрузить MPP‑файл Java — управлять свойствами проекта с помощью Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

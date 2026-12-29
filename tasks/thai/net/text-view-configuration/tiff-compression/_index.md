@@ -7,10 +7,6 @@ weight: 12
 url: /th/net/text-view-configuration/tiff-compression/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คู่มือการบีบอัด Tiff ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -62,9 +58,3 @@ Aspose.Tasks มุ่งเน้นไปที่การรวม .NET เ�
  หากมีข้อสงสัยหรือการสนทนา โปรดไปที่[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 ### ฉันจะขอรับใบอนุญาตชั่วคราวสำหรับ Aspose.Tasks ได้อย่างไร
  หากต้องการรับใบอนุญาตชั่วคราว โปรดไปที่[หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

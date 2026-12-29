@@ -42,10 +42,6 @@ url: /nl/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer Toewijzingsbudget Java met Aspose.Tasks
 
 ## Introductie
@@ -189,11 +185,3 @@ A: Budgetwaarden worden opgeslagen als numerieke bedragen; u kunt valutaconversi
 - [How to Calculate Cost Variance and Manage Assignment Costs with Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Project Cost Monitoring with Aspose.Tasks - Overtime & Work](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Manage MS Project Resource Costs with Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-concepts/label-display/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks for .NET 中設定標籤顯示
 
 ## Introduction
@@ -173,10 +169,3 @@ A5: 可以，Aspose.Tasks 提供無縫的整合功能，方便與其他專案管
 **最後更新：** 2026-03-08  
 **測試環境：** Aspose.Tasks 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /ar/java/project-management/critical-path/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # المسار الحرج في MS Project – Aspose.Tasks Java Tutorial
 
 ## مقدمة
@@ -128,10 +124,3 @@ System.out.println("Process completed Successfully");
 **آخر تحديث:** 2026-04-01  
 **تم الاختبار باستخدام:** Aspose.Tasks for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

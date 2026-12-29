@@ -7,10 +7,6 @@ weight: 19
 url: /zh-hant/net/rate-recurring-tasks/split-part-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在Aspose.Tasks中收集分割部分的MS項目
 
 ## 介紹
@@ -72,9 +68,3 @@ Console.WriteLine("Split start: " + split.Start);
 答：臨時許可證可以從[這裡](https://purchase.aspose.com/temporary-license/)供短期使用。
 ### Q：我可以在哪裡尋求有關 Aspose.Tasks 的協助或支援？
 答：您可以造訪Aspose.Tasks論壇[這裡](https://forum.aspose.com/c/tasks/15)向社區或 Aspose 支援團隊尋求協助。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

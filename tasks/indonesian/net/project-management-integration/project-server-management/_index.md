@@ -7,10 +7,6 @@ weight: 23
 url: /id/net/project-management-integration/project-server-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola MS Project Server dengan Aspose.Tasks
 
 ## Perkenalan
@@ -77,9 +73,3 @@ J: Tentu saja, Aspose.Tasks menawarkan dukungan komprehensif untuk penjadwalan p
 J: Ya, Aspose.Tasks memungkinkan Anda mengotomatiskan pembuatan laporan khusus berdasarkan data proyek, memfasilitasi pemantauan dan analisis proyek secara efisien.
 ### T: Dapatkah saya mencoba Aspose.Tasks sebelum membelinya?
  J: Ya, Anda dapat menjelajahi kemampuan Aspose.Tasks dengan mengakses uji coba gratis dari[situs web](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

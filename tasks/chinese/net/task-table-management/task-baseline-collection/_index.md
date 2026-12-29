@@ -7,10 +7,6 @@ weight: 17
 url: /zh/net/task-table-management/task-baseline-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中任务基线的集合
 
 ## 介绍
@@ -74,9 +70,3 @@ for (var i = 0; i < baselines.Count; i++)
 答：当然！打印基线详细信息时，您可以完全控制格式，从而可以根据您的特定要求进行定制。
 ### 问：如果我遇到问题或有其他疑问，可以在哪里寻求帮助？
 答：访问[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15)以获得专门的支持和社区援助。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

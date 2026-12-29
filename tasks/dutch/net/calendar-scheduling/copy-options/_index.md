@@ -58,10 +58,6 @@ url: /nl/net/calendar-scheduling/copy-options/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe projectgegevens te kopiëren met kopieeropties in Aspose.Tasks
 
 ## Inleiding
@@ -212,14 +208,8 @@ copyToOptions.CopyViewData = false;
 project.CopyTo(mppProject, copyToOptions);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Beheersen van projectgegevens met Aspose.Tasks](/tasks/net/project-management-integration/project-data/)
 - [Beheersen van MS Project opslaan opties voor Aspose.Tasks](/tasks/net/saving-options/general-save-options/)
 - [Aspose.Tasks kalender en planning](/tasks/net/calendar-scheduling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -50,10 +50,6 @@ url: /es/java/resource-assignments/stop-resume-assignment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo detener la asignación de recursos Java – Reanudar con Aspose.Tasks
 
 ## Introducción
@@ -169,9 +165,3 @@ Al seguir estos pasos ahora sabes **how to stop resource assignment java**, insp
 - [Crear asignaciones de recursos en Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Cómo calcular la variación de costos y gestionar los costos de asignación con Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Cómo agregar notas a las asignaciones de recursos en Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

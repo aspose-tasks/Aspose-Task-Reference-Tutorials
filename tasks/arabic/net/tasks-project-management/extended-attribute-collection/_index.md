@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/tasks-project-management/extended-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة مجموعة سمات مشروع MS في Aspose.Tasks
 
 ## مقدمة
@@ -111,9 +107,3 @@ foreach (var attribute in attributes)
 ج: نعم، يدعم Aspose.Tasks for .NET تنسيقات ملفات MS Project عبر إصدارات مختلفة.
 ### س: هل هناك إصدار تجريبي متاح لـ Aspose.Tasks لـ .NET؟
  ج: نعم، يمكنك تنزيل نسخة تجريبية مجانية من[هنا](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

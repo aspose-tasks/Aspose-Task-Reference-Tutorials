@@ -60,10 +60,6 @@ url: /ar/java/project-configuration/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملفات MPP باستخدام واجهة برمجة تطبيقات إدارة المشاريع Aspose.Tasks
 
 ## مقدمة
@@ -110,25 +106,25 @@ weight: 26
 
 **GanttChartView** هو الصنف الذي يتحكم في مظهر مخطط جانت في مشروع Aspose.Tasks. تعلم فن تكوين عروض مخطط جانت في Aspose.Tasks باستخدام Java. في هذا الدرس، سنرشدك إلى تخصيص تمثيل المشروع البصري، بما في ذلك ألوان الأشرطة، الخطوط، وإعدادات مقياس الوقت، حتى تنقل مخططات جانت المعلومات التي تحتاجها بدقة.
 
-هل أنت مستعد للخطوة الأولى؟ [دليل تكوين عرض مخطط جانت]({{< relref "configure-gantt-chart" >}})
+هل أنت مستعد للخطوة الأولى؟ [دليل تكوين عرض مخطط جانت](configure-gantt-chart/)
 
 ## كيفية إنشاء ملف MS Project فارغ في Aspose.Tasks
 
 `Project` هو الصنف الأساسي الذي يمثل ملف Microsoft Project في Aspose.Tasks. ابدأ رحلتك للتعامل بفعالية مع ملفات Microsoft Project في Java. يقدم هذا الدرس خطوات بسيطة لإنشاء ملفات MS Project فارغة (MPP) باستخدام Aspose.Tasks، مما يضع الأساس لأي حل لإدارة المشاريع.
 
-هل أنت مستعد لإنشاء ملف مشروعك الفارغ؟ [دليل إنشاء ملف MS Project فارغ]({{< relref "create-empty-project-file" >}})
+هل أنت مستعد لإنشاء ملف مشروعك الفارغ؟ [دليل إنشاء ملف MS Project فارغ](create-empty-project-file/)
 
 ## كيفية إنشاء وحفظ مشروع فارغ بتنسيق MPP باستخدام Aspose.Tasks
 
 بسط مهام إدارة المشاريع باستخدام Aspose.Tasks for Java. تعلم كيفية **إنشاء وحفظ ملف MS Project فارغ بتنسيق MPP** بسهولة. يرشدك دليلنا خلال الخطوات، لضمان تجربة سلسة أثناء استكشاف قدرات Aspose.Tasks.
 
-هل أنت مستعد لتبسيط إدارة المشاريع؟ [دليل إنشاء وحفظ مشروع فارغ]({{< relref "create-save-mpp" >}})
+هل أنت مستعد لتبسيط إدارة المشاريع؟ [دليل إنشاء وحفظ مشروع فارغ](create-save-mpp/)
 
 ## كيفية إنشاء وحفظ مشروع فارغ إلى تدفق في Aspose.Tasks
 
 `MemoryStream` (أو `ByteArrayOutputStream` في Java) هو تدفق في الذاكرة يحتفظ بالبيانات الثنائية دون كتابة إلى القرص. بسط مهام إدارة المشاريع بسهولة من خلال تعلم كيفية حفظ مشروع إلى تدفق في Java باستخدام Aspose.Tasks. يقدم هذا الدرس خطوات واضحة، لضمان قدرتك على إتمام العملية بسهولة ثم تصدير المشروع إلى أنظمة أخرى.
 
-هل أنت مستعد لتبسيط مهامك؟ [دليل إنشاء وحفظ إلى تدفق]({{< relref "create-save-stream" >}})
+هل أنت مستعد لتبسيط مهامك؟ [دليل إنشاء وحفظ إلى تدفق](create-save-stream/)
 
 ## تصدير المشروع إلى PDF وHTML وXML
 
@@ -149,16 +145,16 @@ weight: 26
 تذكر أن تقوم بتحرير التدفق بشكل صحيح لتجنب تسرب الذاكرة، خاصةً في الخدمات ذات الإنتاجية العالية.
 
 ## دروس تكوين المشروع
-### [تكوين عرض مخطط جانت في مشاريع Aspose.Tasks]({{< relref "configure-gantt-chart" >}})
+### [تكوين عرض مخطط جانت في مشاريع Aspose.Tasks](configure-gantt-chart/)
 تعلم كيفية تكوين عرض مخطط جانت في Aspose.Tasks باستخدام Java. خصص المشروع وتصورها في مخطط جانت خطوة بخطوة.
 
-### [إنشاء ملف MS Project فارغ في Aspose.Tasks]({{< relref "create-empty-project-file" >}})
+### [إنشاء ملف MS Project فارغ في Aspose.Tasks](create-empty-project-file/)
 تعلم كيفية إنشاء ملفات Microsoft Project فارغة في Java باستخدام Aspose.Tasks. خطوات سهلة للتكامل السلس.
 
-### [إنشاء وحفظ مشروع فارغ بتنسيق MPP باستخدام Aspose.Tasks]({{< relref "create-save-mpp" >}})
+### [إنشاء وحفظ مشروع فارغ بتنسيق MPP باستخدام Aspose.Tasks](create-save-mpp/)
 تعلم كيفية إنشاء وحفظ ملف MS Project فارغ (MPP) باستخدام Aspose.Tasks for Java. بسط مهام إدارة المشاريع بسهولة.
 
-### [إنشاء وحفظ مشروع فارغ إلى تدفق في Aspose.Tasks]({{< relref "create-save-stream" >}})
+### [إنشاء وحفظ مشروع فارغ إلى تدفق في Aspose.Tasks](create-save-stream/)
 تعلم إنشاء وحفظ ملفات MS Project فارغة إلى تدفق في Java باستخدام Aspose.Tasks، بسط مهام إدارة المشاريع بسهولة.
 
 ## مثال على الكود: إنشاء وحفظ ملف MPP
@@ -193,12 +189,6 @@ weight: 26
 **Tested With:** Aspose.Tasks for Java أحدث إصدار  
 **Author:** Aspose  
 
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 
@@ -221,11 +211,3 @@ public class CreateMpp {
 - [كيفية إنشاء ملف مشروع فارغ في Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [إنشاء نشاط جديد وتعيين دليل البيانات باستخدام Aspose.Tasks for Java](/tasks/java/project-configuration/configure-gantt-chart/)
 - [تعيين تاريخ بدء المشروع في MS Project باستخدام Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

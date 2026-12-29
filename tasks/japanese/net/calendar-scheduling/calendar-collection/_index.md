@@ -14,10 +14,6 @@ url: /ja/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks カレンダー コレクションで作業時間を設定する
 
 このチュートリアルでは、**set working hours** を設定し、Aspose.Tasks for .NET を使用してカレンダー コレクションを管理する方法を学びます。カレンダーは作業日、休日、例外を定義するため、これらをマスターするとプロジェクト スケジュールを正確に制御できます。また、Microsoft Project からカレンダーをインポートし、プロジェクトからカレンダーを削除し、名前でカレンダーを取得する方法も示します。
@@ -208,10 +204,3 @@ A: はい — カレンダーにリンクされたタスクは、プロジェク
 **最終更新日:** 2026-04-13  
 **テスト環境:** Aspose.Tasks 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

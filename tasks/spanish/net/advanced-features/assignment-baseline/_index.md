@@ -11,10 +11,6 @@ url: /es/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer la línea base del proyecto – Gestión de la línea base de asignaciones en Aspose.Tasks
 
 ## Introducción
@@ -137,13 +133,6 @@ R: Sí, los desarrolladores pueden acceder a documentación completa, tutoriales
 
 **P: ¿Existe una versión de prueba disponible para Aspose.Tasks para .NET?**  
 R: Sí, los desarrolladores pueden obtener una versión de prueba gratuita de Aspose.Tasks para .NET [aquí](https://releases.aspose.com/), lo que les permite evaluar sus características y capacidades antes de decidir una compra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

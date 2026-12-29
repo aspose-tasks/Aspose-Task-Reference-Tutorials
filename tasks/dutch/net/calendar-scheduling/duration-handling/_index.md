@@ -7,10 +7,6 @@ weight: 30
 url: /nl/net/calendar-scheduling/duration-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duurafhandeling in Aspose.Tasks
 
 ## Invoering
@@ -162,9 +158,3 @@ A4: Ja, Aspose.Tasks ondersteunt het lezen en schrijven van Microsoft Project-be
 ### V5: Is er een proefversie beschikbaar voor Aspose.Tasks voor .NET?
 
 A5: Ja, u kunt een gratis proefversie van Aspose.Tasks voor .NET krijgen van[hier](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

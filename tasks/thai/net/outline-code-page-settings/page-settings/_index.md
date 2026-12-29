@@ -7,10 +7,6 @@ weight: 20
 url: /th/net/outline-code-page-settings/page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดการตั้งค่าหน้าโครงการ MS ด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -83,9 +79,3 @@ project.Save(dataDir + "TestCanWritePageSettings.mpp", options);
 ตอบ: แน่นอน คุณสามารถรวมฟังก์ชันนี้เข้ากับขั้นตอนการทำงานของแอปพลิเคชันของคุณเพื่อทำให้การกำหนดค่าการตั้งค่าเพจเป็นแบบอัตโนมัติได้
 ### ถาม: Aspose.Tasks รองรับไฟล์รูปแบบต่างๆ นอกเหนือจาก .mpp หรือไม่
 ตอบ: ใช่ Aspose.Tasks รองรับไฟล์รูปแบบต่างๆ เช่น XML, MPT และ HTML และอื่นๆ อีกมากมาย
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

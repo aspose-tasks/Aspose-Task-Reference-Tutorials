@@ -9,10 +9,6 @@ url: /th/java/task-properties/wbs-associated-with-task/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการทำใหม่หมายเลข WBS ใน Aspose.Tasks สำหรับ Java
 
 ## บทนำ
@@ -150,10 +146,3 @@ for (Task task : tasks) {
 **อัปเดตล่าสุด:** 2026-03-03  
 **ทดสอบกับ:** Aspose.Tasks สำหรับ Java 24.12 (ล่าสุด)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

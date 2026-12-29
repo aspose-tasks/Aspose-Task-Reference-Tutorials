@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/saving-options/pdf-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में सरल एमएस प्रोजेक्ट से पीडीएफ रूपांतरण
 
 ## परिचय
@@ -77,9 +73,3 @@ project.Save("Output_PDF_File_Path.pdf", options);
 उ: हां, पीडीएफ के अलावा, आप माइक्रोसॉफ्ट प्रोजेक्ट फाइलों को एक्सएलएसएक्स, एचटीएमएल और छवियों सहित विभिन्न प्रारूपों में परिवर्तित कर सकते हैं।
 ### प्रश्न: क्या .NET के लिए Aspose.Tasks के लिए तकनीकी सहायता उपलब्ध है?
  उत्तर: हां, आप Aspose.Tasks फोरम से तकनीकी सहायता प्राप्त कर सकते हैं[यहाँ](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

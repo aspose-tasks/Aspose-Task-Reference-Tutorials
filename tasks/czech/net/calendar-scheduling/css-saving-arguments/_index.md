@@ -32,10 +32,6 @@ url: /cs/net/calendar-scheduling/css-saving-arguments/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přizpůsobit CSS při ukládání projektů pomocí Aspose.Tasks
 
 V tomto průvodci se dozvíte **jak přizpůsobit CSS** během exportu HTML souboru Microsoft Project pomocí Aspose.Tasks pro .NET. Úpravou argumentů pro ukládání CSS získáte plnou kontrolu nad vizuálním stylem generovaných HTML stránek, což umožní, aby výstup odpovídal vaší firemní identitě nebo standardům reportování.
@@ -201,11 +197,3 @@ A: Ano, nastavte `HtmlSaveOptions.EmbeddedCss = true` pro vložení stylopisu p�
 - [Uložit MS Project jako HTML s Aspose.Tasks](/tasks/net/saving-options/html-save-options/)
 - [Implementace zpětného volání pro ukládání stránek v Aspose.Tasks](/tasks/net/advanced-concepts/page-saving-callback/)
 - [Zpracování ukládání obrázků v Aspose.Tasks](/tasks/net/advanced-concepts/image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

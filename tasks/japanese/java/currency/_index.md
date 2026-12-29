@@ -48,10 +48,6 @@ url: /ja/java/currency/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで通貨記号を変更する方法（Aspose.Tasks）
 
 ## はじめに  
@@ -166,11 +162,3 @@ A: For very large .mpp files, consider batching updates and calling `Project.sav
 - [Aspose.Tasks で Java の通貨コードを管理する](/tasks/java/currency/)
 - [Aspose.Tasks で MS Project から通貨を取得する方法](/tasks/java/currency/currency-codes/)
 - [Aspose.Tasks を使用して MS Project から通貨を取得する方法](/tasks/java/currency/currency-digits/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

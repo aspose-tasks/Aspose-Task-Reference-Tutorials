@@ -7,10 +7,6 @@ weight: 21
 url: /ru/net/saving-options/xps-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование параметров MSP в XPS с помощью Aspose.Tasks
 
 ## Введение
@@ -66,9 +62,3 @@ project.Save(DataDir + "UseSvgOptions_out.xps", options);
 О: Конечно, Aspose.Tasks для .NET предоставляет широкие возможности для настройки параметров рендеринга в соответствии с вашими требованиями.
 ### Вопрос: Где я могу найти дополнительную поддержку или помощь по Aspose.Tasks для .NET?
  О: Вы можете посетить[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15) для любых вопросов или помощи относительно Aspose.Tasks для .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

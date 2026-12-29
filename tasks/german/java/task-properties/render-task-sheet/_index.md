@@ -12,9 +12,7 @@ weight: 27
 
 .
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Projekt als PDF speichern – Task Sheet in Aspose.Tasks rendern
 
@@ -115,10 +113,3 @@ Durch das Befolgen dieser Schritte haben Sie gelernt, wie man **save project as 
 **Last Updated:** 2026-02-26  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

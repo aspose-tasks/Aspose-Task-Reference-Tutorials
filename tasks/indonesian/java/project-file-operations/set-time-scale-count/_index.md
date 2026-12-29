@@ -10,10 +10,6 @@ url: /id/java/project-file-operations/set-time-scale-count/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF Proyek – Sesuaikan Skala Waktu Gantt Chart
 
 ## Pendahuluan
@@ -153,10 +149,3 @@ Dengan mengikuti langkah‑langkah ini Anda telah belajar cara **membuat PDF pro
 **Terakhir Diperbarui:** 2026-03-29  
 **Diuji Dengan:** Aspose.Tasks for Java (latest)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

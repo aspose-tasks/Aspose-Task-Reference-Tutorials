@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/resource-risk-analysis/resource-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Soorten bronnen in Aspose.Tasks
 
 ## Invoering
@@ -66,9 +62,3 @@ A: Ja, Aspose.Tasks ondersteunt verschillende formaten, waaronder Microsoft Proj
  A: Ja, u kunt een tijdelijke licentie aanschaffen[hier](https://purchase.aspose.com/temporary-license/).
 ### Vraag: Biedt Aspose.Tasks voor .NET documentatie ter referentie?
  A: Ja, u kunt de documentatie vinden[hier](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

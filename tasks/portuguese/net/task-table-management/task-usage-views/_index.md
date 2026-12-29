@@ -7,10 +7,6 @@ weight: 24
 url: /pt/net/task-table-management/task-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando as visualizações de uso de tarefas em Aspose.Tasks para .NET
 
 ## Introdução
@@ -81,9 +77,3 @@ Sim, Aspose.Tasks oferece suporte a formatos de arquivo de projeto populares, co
 Com certeza, você pode personalizar as configurações de escala de tempo para tarefas individuais em seu projeto.
 ### Como posso obter suporte ou assistência para Aspose.Tasks?
  Visite a[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) para apoio e orientação da comunidade.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

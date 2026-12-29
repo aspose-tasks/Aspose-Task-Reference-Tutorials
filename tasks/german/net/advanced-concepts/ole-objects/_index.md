@@ -12,9 +12,7 @@ weight: 22
 
 Make sure to keep code block placeholders unchanged.
 
-Now produce final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final answer.
 
 # Wie man OLE-Objekte in Aspose.Tasks für .NET entfernt
 
@@ -183,13 +181,6 @@ A: Sehen Sie sich die offizielle Aspose.Tasks-Dokumentation und die API-Referenz
 ## Fazit
 
 Wir haben alles behandelt, was Sie benötigen, um **OLE-Objekte zu entfernen** und OLE‑Inhalte in Aspose.Tasks für .NET zu verwalten. Durch die Schritt‑für‑Schritt‑Beispiele können Sie OLE‑Objekte inspizieren, löschen und deren visuelle Platzierung anpassen, sodass Ihre Projektdateien schlank und fokussiert bleiben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

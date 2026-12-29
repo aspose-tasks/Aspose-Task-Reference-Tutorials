@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/vba-module-reference/vba-module-collections/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Tasks 中的 VBA 模組集合
 
 ## 介紹
@@ -78,9 +74,3 @@ Aspose.Tasks 主要支援 .NET 語言，例如 C#。但是，有一些 Java 版�
 是的，您可以獲得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
 ### 在哪裡可以找到 Aspose.Tasks 的詳細文件？
 探索文件[這裡](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

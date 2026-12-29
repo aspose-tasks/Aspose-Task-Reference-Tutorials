@@ -9,10 +9,6 @@ url: /pl/net/advanced-features/advanced-and-operation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaawansowana operacja AND w Aspose.Tasks
 
 ## Wprowadzenie
@@ -153,10 +149,3 @@ Postępując zgodnie z powyższymi krokami, teraz wiesz **jak łączyć wiele wa
 **Ostatnia aktualizacja:** 2026-03-16  
 **Testowano z:** Aspose.Tasks for .NET (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

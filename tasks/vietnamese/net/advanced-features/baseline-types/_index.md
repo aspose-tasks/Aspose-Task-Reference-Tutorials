@@ -15,10 +15,6 @@ url: /vi/net/advanced-features/baseline-types/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các loại baseline khác nhau trong Aspose.Tasks
 
 ## Giới thiệu
@@ -108,10 +104,3 @@ A: Có, bạn có thể khám phá Aspose.Tasks qua bản dùng thử miễn ph�
 **Cập nhật lần cuối:** 2026-04-30  
 **Kiểm tra với:** Aspose.Tasks cho .NET (phiên bản ổn định mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

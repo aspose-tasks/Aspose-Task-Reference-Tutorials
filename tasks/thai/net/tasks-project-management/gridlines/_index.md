@@ -7,10 +7,6 @@ weight: 23
 url: /th/net/tasks-project-management/gridlines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับแต่งเส้นตารางใน MS Project สำหรับ Aspose.Tasks
 
 ## การแนะนำ
@@ -119,9 +115,3 @@ project.Save(DataDir + "PrintProjectPagesToSeparateFiles_out.png", options);
 ### คำถามที่ 5: Aspose.Tasks สำหรับ .NET มีเวอร์ชันทดลองใช้งานหรือไม่
 
  ตอบ: ได้ คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้ฟรีได้[Aspose.Tasks สำหรับ .NET จาก](https://forum.aspose.com/c/tasks/15). เพื่อสำรวจคุณสมบัติต่างๆ ก่อนตัดสินใจซื้อ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

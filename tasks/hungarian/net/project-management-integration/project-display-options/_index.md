@@ -7,10 +7,6 @@ weight: 17
 url: /hu/net/project-management-integration/project-display-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az MS Project megjelenítési beállításainak konfigurálása az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -91,9 +87,3 @@ V: Nem, egyes beállítások az MS Project bizonyos verzióira vonatkozhatnak. A
 V: Igen, az Aspose.Tasks API segítségével visszaállíthatja a megjelenítési beállításokat az alapértelmezett értékekre.
 ### K: Vannak korlátai a megjelenítési beállítások programozott testreszabásának?
 V: Míg az Aspose.Tasks kiterjedt testreszabási lehetőségeket biztosít, előfordulhat, hogy bizonyos megjelenítési lehetőségek nem érhetők el programozottan az MS Project fájlformátumának korlátai miatt.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

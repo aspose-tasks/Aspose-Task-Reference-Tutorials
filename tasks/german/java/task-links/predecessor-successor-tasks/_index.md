@@ -68,10 +68,6 @@ url: /de/java/task-links/predecessor-successor-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektaufgabenabhängigkeiten verwalten mit Aspose.Tasks für Java
 
 ## Einleitung
@@ -171,11 +167,3 @@ A: Ja, laden Sie eine kostenlose Testversion von der [Aspose free trial page](ht
 - [Projektmanagement‑Task‑Abhängigkeiten in Aspose.Tasks erstellen](/tasks/java/task-links/create-task-link/)
 - [Projektstartdatum festlegen und Eltern‑ und Kind‑Aufgaben in Aspose.Tasks verwalten](/tasks/java/task-properties/parent-child-tasks/)
 - [Task‑Prioritäten mit Aspose.Tasks für Java lesen und festlegen](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

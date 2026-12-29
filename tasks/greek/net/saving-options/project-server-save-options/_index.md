@@ -7,10 +7,6 @@ weight: 16
 url: /el/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση διακομιστή Επιλογές έργου MS για Aspose.Tasks
 
 ## Εισαγωγή
@@ -77,9 +73,3 @@ manager.CreateNewProject(project, options);
 Α: Ναι, μπορείτε να προσαρμόσετε τις επιλογές αποθήκευσης όπως το όνομα του έργου, το χρονικό όριο λήξης και το διάστημα ψηφοφορίας ανάλογα με τις απαιτήσεις σας.
 ### Ε: Πού μπορώ να βρω υποστήριξη για το Aspose.Tasks;
  Α: Μπορείτε να βρείτε υποστήριξη και βοήθεια στο[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

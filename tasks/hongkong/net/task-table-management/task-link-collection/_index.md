@@ -7,10 +7,6 @@ weight: 19
 url: /zh-hant/net/task-table-management/task-link-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 處理 Aspose.Tasks 中的任務鏈接
 
 ## 介紹
@@ -91,9 +87,3 @@ foreach (var link in taskLinks)
 Aspose.Tasks 可以有效地處理大型專案文件，同時對效能的影響最小。
 ### 是否有 Aspose.Tasks 支援的社群論壇？
 是的，您可以在以下位置找到支持並與社區互動[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 25
 url: /tr/net/tasks-project-management/grouping-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Verimli MS Project Görev Gruplaması
 
 ## giriiş
@@ -90,9 +86,3 @@ Evet, Aspose.Tasks, MS Project dosyalarının çeşitli sürümlerini destekleye
 Kesinlikle Aspose.Tasks, hücre renkleri, yazı tipleri ve stiller dahil olmak üzere gruplandırılmış görevlerin görünümünü özelleştirmek için seçenekler sunar.
 ### Aspose.Tasks for .NET desteğini nerede bulabilirim?
  Aspose.Tasks for .NET için destek ve yardımı şurada bulabilirsiniz:[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /nl/net/outline-code-page-settings/page-legend/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project-legenda's configureren in Aspose.Tasks
 
 ## Invoering
@@ -91,9 +87,3 @@ A: Tijdelijke licenties bieden volledige toegang tot Aspose.Tasks voor .NET-func
 A: Absoluut, Aspose.Tasks voor .NET biedt uitgebreide aanpassingsopties, waardoor u paginalegenda's kunt aanpassen aan uw specifieke projectvereisten.
 ### Vraag: Waar kan ik ondersteuning of communityforums vinden voor Aspose.Tasks voor .NET?
  A: U kunt ondersteuning zoeken en betrokken raken bij de gemeenschap van de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15), waar u antwoorden op vragen kunt vinden en kunt communiceren met collega-ontwikkelaars.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

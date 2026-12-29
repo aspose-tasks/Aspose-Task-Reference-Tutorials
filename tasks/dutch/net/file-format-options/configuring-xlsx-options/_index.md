@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/file-format-options/configuring-xlsx-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configureer MS Project XLSX-opties in Aspose.Tasks voor .NET
 
 ## Invoering
@@ -96,9 +92,3 @@ A: Aspose.Tasks voor .NET is voornamelijk ontworpen voor Windows-platforms, maar
 ### Vraag: Zijn er tijdelijke licentieopties beschikbaar voor testdoeleinden?
 
  A: Ja, u kunt een tijdelijke licentie verkrijgen bij de[Aspose.Tasks tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

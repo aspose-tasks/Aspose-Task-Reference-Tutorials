@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s kalendářem v Aspose.Tasks
 
 ## Úvod
@@ -503,9 +499,3 @@ A4: Ano, můžete vytvořit vlastní kalendáře, jako jsou kalendáře noční 
 ### Q5: Mohu načíst informace o výjimkách kalendáře ze souborů projektu?
 
 A5: Ano, můžete snadno získat informace o výjimkách kalendáře ze souborů projektu pomocí Aspose.Tasks for .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

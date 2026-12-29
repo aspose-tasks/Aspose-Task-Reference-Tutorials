@@ -14,10 +14,6 @@ url: /es/net/advanced-features/repetition-by-year-day/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programación de Tareas de Gestión de Proyectos con Repetición por Día del Año en Aspose.Tasks
 
 ## Introducción
@@ -136,10 +132,3 @@ A: En efecto, Aspose.Tasks está diseñado para atender las necesidades de los d
 **Última actualización:** 2026-04-03  
 **Probado con:** Aspose.Tasks 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

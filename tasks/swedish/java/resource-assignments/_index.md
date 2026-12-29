@@ -38,10 +38,6 @@ url: /sv/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resursuppdrag
 
 ## Introduktion
@@ -141,8 +137,6 @@ A: Nej – en enda Aspose.Tasks‑licens täcker alla stödjade Java‑versioner
 **Testat med:** Aspose.Tasks for Java 24.12  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Handledningar för resursuppdrag
 
 ### [Bemästra MS Project-manipulation med Aspose.Tasks för Java](./add-extended-attributes/)
@@ -179,7 +173,3 @@ Lär dig hur du genererar tidsfasdata för resursuppdrag med Aspose.Tasks för J
 - [Hur man beräknar kostnadsvarians och hanterar uppdragskostnader med Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Hantera uppdragsbudget Java med Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [beräkna resursprocent java med Aspose.Tasks](/tasks/java/resource-management/percentage-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

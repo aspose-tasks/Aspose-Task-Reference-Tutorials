@@ -9,10 +9,6 @@ url: /ko/java/task-properties/manage-task-cost/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용한 프로젝트 비용 편차 계산
 
 ## Introduction
@@ -133,10 +129,3 @@ A: 지원 포럼은 **[here](https://forum.aspose.com/c/tasks/15)**에서 이용
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

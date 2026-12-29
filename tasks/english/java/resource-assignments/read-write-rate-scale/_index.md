@@ -40,10 +40,6 @@ schemas:
       forum [here](https://forum.aspose.com/c/tasks/15).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Read Rate Scale and Write Rate Scale for Resource Assignments in Aspose.Tasks
 
 In this tutorial you'll discover **how to read rate** scale settings and adjust them for resource assignments using Aspose.Tasks for Java. Whether you're building a scheduler, a reporting tool, or simply need to automate project updates, mastering rate scale manipulation gives you fine‑grained control over material and work resources.
@@ -191,11 +187,3 @@ A: Yes, you can find support and interact with other users on the Aspose.Tasks f
 - [Create Resource Assignments in Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [How to Modify Assignments – Read Shared Resources with Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [How to Add Notes to Resource Assignments in Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

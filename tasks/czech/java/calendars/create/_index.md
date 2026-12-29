@@ -78,10 +78,6 @@ url: /cs/java/calendars/create/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat kalendář do MS Project pomocí Aspose.Tasks pro Java
 
 ## Úvod
@@ -191,17 +187,8 @@ A: Fórum komunity Aspose.Tasks je vynikajícím zdrojem: [Aspose.Tasks forum](h
 **Testováno s:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
 
-
-
 ## Související tutoriály
 
 - [Jak definovat pracovní dny v kalendářích MS Project – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Jak nastavit kalendář projektu v Javě s Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Vytvořit vlastní výjimky kalendáře s Aspose.Tasks pro Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

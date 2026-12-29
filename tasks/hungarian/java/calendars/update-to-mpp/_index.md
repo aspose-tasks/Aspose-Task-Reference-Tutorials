@@ -83,10 +83,6 @@ url: /hu/java/calendars/update-to-mpp/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ünnepnapok hozzáadása a naptárhoz és mentés MPP formátumban az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -233,15 +229,8 @@ A: Ideiglenes licenceket a Aspose weboldalon kérhet: [Aspose temporary license 
 **Tesztelve a következővel:** Aspose.Tasks for Java 24.12  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó bemutatók
 
 - [Naptár hozzáadása projekthez az Aspose.Tasks for Java segítségével](/tasks/java/calendars/create/)
 - [Hogyan definiáljunk hétköznapokat MS Project naptárakban – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Egyéni naptárkivétel létrehozása az Aspose.Tasks for Java segítségével](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

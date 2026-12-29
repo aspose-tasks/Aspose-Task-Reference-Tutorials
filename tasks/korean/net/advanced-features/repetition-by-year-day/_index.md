@@ -13,10 +13,6 @@ url: /ko/net/advanced-features/repetition-by-year-day/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 연도 일 반복을 사용한 프로젝트 관리 작업 일정
 
 ## 소개
@@ -135,10 +131,3 @@ A: 네, Aspose.Tasks는 개별 작업부터 대규모 엔터프라이즈 프로�
 **마지막 업데이트:** 2026-04-03  
 **테스트 환경:** Aspose.Tasks 24.12 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 29
 url: /nl/net/task-table-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Taakbeheer en tabelopmaak
 
 ## Invoering
@@ -97,9 +93,3 @@ Verken Aspose.Tasks voor .NET om moeiteloos de startdatumtypen van taken te conf
 Ontdek Aspose.Tasks voor .NET om projectgegevens moeiteloos te beheren en te visualiseren. Duik in de weergavevelden voor taakgebruik voor verbeterde projectinzichten.
 ### [Verzameling van weergavevelden voor taakgebruik in Aspose.Tasks](./task-usage-view-fields/)
 Verken Aspose.Tasks voor .NET en leer hoe u taakgebruiksweergaven configureert. Pas de tijdschaalinstellingen aan en verbeter de visuals van uw projectmanagement.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

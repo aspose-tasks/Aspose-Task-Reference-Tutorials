@@ -15,10 +15,6 @@ url: /el/java/project-management/read-primavera/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαβάστε το MS Project από Primavera με Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -142,10 +138,3 @@ for (Task task : project.enumerateAllChildTasks()) {
 **Τελευταία ενημέρωση:** 2026-04-24  
 **Δοκιμάστηκε με:** Aspose.Tasks for Java 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

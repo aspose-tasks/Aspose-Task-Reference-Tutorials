@@ -54,10 +54,6 @@ url: /cs/java/project-data-reading/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Připojte se k Project Online a čtěte soubory MS Project v Javě
 
 ## Úvod
@@ -179,11 +175,3 @@ A: Získejte objekt `Table` a poté iterujte přes jeho kolekci `Rows`. Pro velk
 - [Jak získat pole tabulky a číst data tabulky v Aspose.Tasks](/tasks/java/project-data-reading/read-table-data/)
 - [Jak číst data definice skupiny v Aspose.Tasks](/tasks/java/project-data-reading/read-group-definition/)
 - [Jak číst soubory MPP v Javě – tutoriál Aspose Tasks](/tasks/java/project-data-reading/read-password-protected/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

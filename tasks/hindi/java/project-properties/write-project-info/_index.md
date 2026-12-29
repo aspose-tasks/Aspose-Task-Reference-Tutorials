@@ -48,10 +48,6 @@ url: /hi/java/project-properties/write-project-info/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project में Aspose.Tasks for Java का उपयोग करके प्रोजेक्ट प्रारंभ तिथि सेट करें
 
 ## परिचय
@@ -154,8 +150,3 @@ project.save(dataDir + "project3.xml", SaveFileFormat.Xml);
 - [Aspose.Tasks for Java के साथ प्रोजेक्ट कैलेंडर कैसे सेट करें](/tasks/java/calendars/properties/)
 - [Aspose.Tasks for Java के साथ Microsoft Project से प्रोजेक्ट जानकारी कैसे पढ़ें](/tasks/java/project-properties/read-project-info/)
 - [Java में MPP फ़ाइल लोड करें - Aspose.Tasks के साथ प्रोजेक्ट प्रॉपर्टीज़ प्रबंधित करें](/tasks/java/project-management/default-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

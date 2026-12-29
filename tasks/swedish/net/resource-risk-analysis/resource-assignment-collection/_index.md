@@ -7,10 +7,6 @@ weight: 12
 url: /sv/net/resource-risk-analysis/resource-assignment-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samling av resurstilldelningar i Aspose.Tasks
 
 ## Introduktion
@@ -100,9 +96,3 @@ S: Ja, Aspose.Tasks för .NET stöder olika versioner av Microsoft Project-filer
  S: Ja, tillfälliga licenser är tillgängliga för utvärderingssyften. Du kan få en från[här](https://purchase.aspose.com/temporary-license/).
 ### F: Var kan jag köpa en fullständig licens för Aspose.Tasks för .NET?
  S: Du kan köpa en fullständig licens från Asposes onlinebutik[här](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

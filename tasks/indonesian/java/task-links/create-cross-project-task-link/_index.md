@@ -80,10 +80,6 @@ url: /id/java/task-links/create-cross-project-task-link/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menautkan Tugas Antara Proyek Menggunakan Aspose.Tasks untuk Java
 
 ## Pendahuluan
@@ -241,11 +237,3 @@ System.out.println("Process completed Successfully");
 - [Buat Tautan Tugas di Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Buat Tugas Aspose Java – Properti Tugas](/tasks/java/task-properties/)
 - [Buat File MS Project Kosong di Aspose.Tasks](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

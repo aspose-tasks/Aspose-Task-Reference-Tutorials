@@ -27,10 +27,6 @@ Translate: "V následujících sekcích uvidíte, jak nastavit projekt, definova
 
 Now produce final markdown.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření měsíčního opakujícího se úkolu pomocí Aspose.Tasks
 
 ## Úvod
@@ -184,10 +180,3 @@ A: Knihovna ukládá data v UTC; pokud je potřeba, můžete je převést na mí
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

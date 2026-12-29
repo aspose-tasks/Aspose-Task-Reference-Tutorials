@@ -7,10 +7,6 @@ weight: 10
 url: /fr/net/rate-recurring-tasks/handling-rates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des tarifs MS Project avec Aspose.Tasks pour .NET
 
 ## Introduction
@@ -83,9 +79,3 @@ R : Absolument ! Aspose.Tasks vous permet de modifier les tarifs existants, d'aj
 R : Oui, vous pouvez mettre en œuvre des calculs de taux personnalisés à l'aide d'Aspose.Tasks pour répondre aux exigences spécifiques du projet.
 ### Q : Existe-t-il un forum communautaire ou une assistance disponible pour les utilisateurs d'Aspose.Tasks ?
  R : Oui, vous pouvez visiter le[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15)pour demander de l’aide et interagir avec d’autres utilisateurs.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/tasks-project-management/earned-value-method-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการทำโครงการ MS มูลค่าหลักที่ได้รับด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -59,9 +55,3 @@ project.Set(Prj.DefaultTaskEVMethod, EarnedValueMethodType.PercentComplete);
  ตอบ: ใช่ มีใบอนุญาตชั่วคราวสำหรับ Aspose.Tasks สำหรับ .NET คุณสามารถรับได้จาก:[ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 ### ถาม: ฉันจะซื้อ Aspose.Tasks สำหรับ .NET ได้ที่ไหน
  ตอบ: คุณสามารถซื้อ Aspose.Tasks สำหรับ .NET ได้จากเว็บไซต์:[ซื้อ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

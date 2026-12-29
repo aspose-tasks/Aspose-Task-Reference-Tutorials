@@ -76,10 +76,6 @@ url: /vi/java/calendars/make-standard/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm lịch mặc định aspose.tasks trong Java
 
 ## Giới thiệu
@@ -196,10 +192,3 @@ A: Có, bạn có thể khám phá phiên bản dùng thử miễn phí có trê
 - [Thêm lịch vào dự án với Aspose.Tasks cho Java](/tasks/java/calendars/create/)
 - [Cách thiết lập lịch dự án Java với Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Tạo ngoại lệ lịch tùy chỉnh với Aspose.Tasks cho Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

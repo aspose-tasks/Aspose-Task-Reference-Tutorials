@@ -7,10 +7,6 @@ weight: 11
 url: /sv/net/text-view-configuration/text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra textstilsanpassning i Aspose.Tasks
 
 ## Introduktion
@@ -71,9 +67,3 @@ Visst kan du antingen utelämna anpassningskoden eller uttryckligen ställa till
 Ja, Aspose.Tasks stöder olika utdataformat, såsom XLSX, PNG och HTML. Justera sparalternativen därefter.
 ### Finns det en community där jag kan söka hjälp eller dela erfarenheter relaterade till Aspose.Tasks?
  Absolut, besök[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) för samhällsstöd och diskussioner.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

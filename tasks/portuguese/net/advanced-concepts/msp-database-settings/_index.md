@@ -10,10 +10,6 @@ url: /pt/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurações para Banco de Dados do Microsoft Project no Aspose.Tasks
 
 ## Introdução
@@ -130,10 +126,3 @@ A: Aumente o valor de `ConnectTimeout` na string de conexão e considere carrega
 **Última atualização:** 2026-03-14  
 **Testado com:** Aspose.Tasks 24.12 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

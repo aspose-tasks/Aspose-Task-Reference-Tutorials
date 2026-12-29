@@ -7,10 +7,6 @@ weight: 12
 url: /ru/net/task-table-management/table-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка полей таблицы в Aspose.Tasks
 
 ## Введение
@@ -78,9 +74,3 @@ Aspose.Tasks поддерживает различные форматы файл
 Обновления для Aspose.Tasks выпускаются регулярно для обеспечения совместимости и внедрения новых функций.
 ### Есть ли форум сообщества для поддержки Aspose.Tasks?
  Да, вы можете найти помощь и обсуждения на[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

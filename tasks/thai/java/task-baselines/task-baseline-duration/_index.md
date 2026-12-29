@@ -66,10 +66,6 @@ url: /th/java/task-baselines/task-baseline-duration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งระยะเวลา baseline เพื่อการติดตามความคืบหน้าโครงการ
 
 ## บทนำ
@@ -203,11 +199,3 @@ A: Aspose.Tasks ทำงานกับไฟล์ .mpp โครงการ�
 - [สร้างรายการงาน Java – Baseline ของ MS Project ด้วย Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
 - [สร้างโครงการ MPP Java – เปลี่ยนความคืบหน้าของงานด้วย Aspose.Tasks](/tasks/java/task-properties/change-progress/)
 - [Baseline การจัดการโครงการ – การกำหนดตารางงานด้วย Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

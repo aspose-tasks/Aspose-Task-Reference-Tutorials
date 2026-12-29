@@ -13,10 +13,6 @@ url: /tr/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Takvim İstisnasını Sil
 
 ## Giriş
@@ -193,10 +189,3 @@ C: Evet. Bir istisna oluşturduktan sonra, o günün başlangıç ve bitiş zama
 **Son Güncelleme:** 2026-04-13  
 **Test Edilen:** Aspose.Tasks for .NET (en son sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

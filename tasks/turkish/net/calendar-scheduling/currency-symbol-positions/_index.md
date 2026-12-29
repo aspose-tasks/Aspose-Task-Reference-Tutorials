@@ -61,10 +61,6 @@ url: /tr/net/calendar-scheduling/currency-symbol-positions/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te Miktardan Sonra Para Birimi Sembolünü Nasıl Yerleştirirsiniz
 
 ## Giriş
@@ -168,10 +164,3 @@ C: Aspose.Tasks for .NET lisansını [buradan](https://purchase.aspose.com/buy) 
 - [Aspose.Tasks'te Takvim Koleksiyonunu Yönetme](/tasks/net/calendar-scheduling/calendar-collection/)
 - [Aspose.Tasks'te Takvim İstisnaları Koleksiyonu](/tasks/net/calendar-scheduling/calendar-exception-collection/)
 - [Aspose.Tasks for .NET ile MS Project Ücretlerini Yönetme](/tasks/net/rate-recurring-tasks/handling-rates/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

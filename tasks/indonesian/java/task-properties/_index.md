@@ -72,10 +72,6 @@ url: /id/java/task-properties/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Properti Tugas
 
 ## Pendahuluan
@@ -298,10 +294,3 @@ A: Semua versi Aspose.Tasks yang dirilis setelah 2022 sepenuhnya mendukung Javaâ
 - [Cara Membuat Proyek aspose.tasks â€“ Atur Atribut Tugas Baru](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Buat Ketergantungan Tugas Manajemen Proyek di Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Baca dan Atur Prioritas Tugas dengan Aspose.Tasks untuk Java](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/tasks-project-management/earned-value-method-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용한 마스터 획득 가치 MS 프로젝트 방법
 
 ## 소개
@@ -59,9 +55,3 @@ A: 예, 다음 웹사이트에서 Aspose.Tasks for .NET의 무료 평가판을 �
  A: 예, Aspose.Tasks for .NET에 대한 임시 라이선스를 사용할 수 있습니다. 다음에서 얻을 수 있습니다.[임시면허](https://purchase.aspose.com/temporary-license/)
 ### Q: .NET용 Aspose.Tasks는 어디서 구매할 수 있나요?
  A: 다음 웹사이트에서 .NET용 Aspose.Tasks를 구입할 수 있습니다.[구입](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

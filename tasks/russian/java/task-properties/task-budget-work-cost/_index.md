@@ -10,10 +10,6 @@ url: /ru/java/task-properties/task-budget-work-cost/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как управлять бюджетом, работой и стоимостью в Aspose.Tasks Java
 
 Управление финансами проекта — ключевая обязанность любого менеджера проекта. В этом руководстве вы узнаете, **как управлять бюджетом** задач, работ и ресурсов с помощью Aspose.Tasks Java API, а также увидите, **как рассчитать стоимость задачи**, когда требуется точная финансовая отчетность. К концу руководства вы сможете читать, отображать и изменять поля, связанные с бюджетом, напрямую из файлов Microsoft Project.
@@ -117,10 +113,3 @@ for (ResourceAssignment assn : projSummary.getAssignments()) {
 **Last Updated:** 2026-02-28  
 **Tested With:** Aspose.Tasks for Java 24.10  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ url: /pl/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odczytać skalę stawek i zapisać skalę stawek dla przydziałów zasobów w Aspose.Tasks
 
 W tym samouczku odkryjesz **jak odczytać skalę stawek** i dostosować ją dla przydziałów zasobów przy użyciu Aspose.Tasks dla Javy. Niezależnie od tego, czy tworzysz harmonogram, narzędzie raportujące, czy po prostu potrzebujesz automatyzować aktualizacje projektu, opanowanie manipulacji skalą stawek daje Ci precyzyjną kontrolę nad zasobami materialnymi i roboczymi.
@@ -193,11 +189,3 @@ A: Tak, możesz znaleźć wsparcie i interakcję z innymi użytkownikami na foru
 - [Create Resource Assignments in Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [How to Modify Assignments – Read Shared Resources with Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [How to Add Notes to Resource Assignments in Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/rate-recurring-tasks/handling-rates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعامل مع معدلات مشروع MS باستخدام Aspose.Tasks لـ .NET
 
 ## مقدمة
@@ -83,9 +79,3 @@ rate2.CostPerUse = 2m;
 ج: نعم، يمكنك تنفيذ حسابات الأسعار المخصصة باستخدام Aspose.Tasks لتلبية متطلبات المشروع المحددة.
 ### س: هل هناك منتدى مجتمعي أو دعم متاح لمستخدمي Aspose.Tasks؟
  ج: نعم، يمكنك زيارة[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15)لطلب المساعدة والتفاعل مع المستخدمين الآخرين.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/saving-options/mpp-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könnyedén mentheti az MS Project Options for Aspose.Tasks
 
 ## Bevezetés
@@ -73,9 +69,3 @@ Technikai segítségért keresse fel az Aspose.Tasks fórumot[itt](https://forum
  Az ideiglenes licenc lehetővé teszi az Aspose.Tasks .NET-hez korlátozás nélküli értékelését. Ideiglenes jogosítványt szerezhet be[itt](https://purchase.aspose.com/temporary-license/).
 ### Hol vásárolhatom meg az Aspose.Tasks licencelt verzióját .NET-hez?
  Az Aspose.Tasks for .NET licencelt verzióját a következő webhelyről vásárolhatja meg[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

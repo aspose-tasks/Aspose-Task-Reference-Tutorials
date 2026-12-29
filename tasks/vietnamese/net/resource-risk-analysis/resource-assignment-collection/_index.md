@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/resource-risk-analysis/resource-assignment-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bộ sưu tập các bài tập tài nguyên trong Aspose.Tasks
 
 ## Giới thiệu
@@ -100,9 +96,3 @@ Trả lời: Có, Aspose.Tasks for .NET hỗ trợ nhiều phiên bản khác nh
  Đáp: Có, giấy phép tạm thời được cấp cho mục đích đánh giá. Bạn có thể lấy một cái từ[đây](https://purchase.aspose.com/temporary-license/).
 ### Câu hỏi: Tôi có thể mua giấy phép đầy đủ cho Aspose.Tasks cho .NET ở đâu?
  Trả lời: Bạn có thể mua giấy phép đầy đủ từ cửa hàng trực tuyến Aspose[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

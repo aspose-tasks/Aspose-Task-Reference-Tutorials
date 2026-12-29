@@ -7,10 +7,6 @@ weight: 12
 url: /sv/net/tasks-project-management/extended-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera MS Project Attributes Collection i Aspose.Tasks
 
 ## Introduktion
@@ -111,9 +107,3 @@ A: Absolut! Aspose.Tasks för .NET låter dig definiera anpassade utökade attri
 S: Ja, Aspose.Tasks för .NET stöder MS Project-filformat i olika versioner.
 ### F: Finns det en testversion tillgänglig för Aspose.Tasks för .NET?
  S: Ja, du kan ladda ner en gratis testversion från[här](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

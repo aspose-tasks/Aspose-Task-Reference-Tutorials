@@ -49,10 +49,6 @@ url: /ko/java/task-baselines/baseline-task-scheduling/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 기준선 및 작업 일정 읽는 방법
 
 이 가이드에서는 Aspose.Tasks for Java를 사용하여 **기준선을 읽는 방법**과 작업을 프로그래밍 방식으로 일정에 배정하는 방법을 알아봅니다. 튜토리얼이 끝날 때쯤 원래 프로젝트 계획을 캡처하고 실제 진행 상황과 비교하며 변동 보고서를 생성할 수 있게 됩니다—Microsoft Project를 설치할 필요 없이.
@@ -155,13 +151,6 @@ A: 물론입니다. `task.getBaselines().get(index)`를 통해 각 기준선을 
 **테스트 대상:** Aspose.Tasks for Java 24.12  
 **작성자:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 System.out.println("Baseline Finish: " + baseline.getFinish());
 ```
@@ -171,11 +160,3 @@ System.out.println("Baseline Finish: " + baseline.getFinish());
 - [Aspose.Tasks를 사용한 Java 작업 목록 생성 – MS Project 기준선](/tasks/java/task-baselines/create-task-baseline/)
 - [Aspose.Tasks for Java에서 기준선 기간 설정 방법](/tasks/java/task-baselines/task-baseline-duration/)
 - [Java MPP 프로젝트 생성 – Aspose.Tasks로 작업 진행률 변경](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

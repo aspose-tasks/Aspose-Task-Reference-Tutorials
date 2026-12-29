@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/project-management-integration/presentation-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中格式化 MS 项目演示文稿
 
 ## 介绍
@@ -96,9 +92,3 @@ project.Save(DataDir + "ResourceSheetView_out.pdf", options);
 
 ### Q5：我需要临时许可证才能进行测试吗？
 答：如果您需要临时许可证用于测试或评估目的，您可以从[临时许可证页面](https://purchase.aspose.com/temporary-license/)在 Aspose 网站上。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

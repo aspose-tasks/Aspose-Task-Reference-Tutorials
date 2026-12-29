@@ -12,9 +12,7 @@ weight: 26
 
  and placeholders.
 
-Let's assemble.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's assemble.
 
 # Görev Oluşturma Aspose Java – Görev Özelliklerinde Uzmanlaşma
 
@@ -149,10 +147,3 @@ Bu öğreticide, **Aspose Java ile görev oluşturma** projelerini, genel özell
 **Last Updated:** 2026-02-26  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

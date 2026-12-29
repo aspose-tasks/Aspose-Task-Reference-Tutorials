@@ -54,10 +54,6 @@ url: /cs/java/resource-assignments/assignment-cost/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypočítat odchylku a spravovat náklady přiřazení s Aspose.Tasks
 
 ## Úvod
@@ -179,15 +175,8 @@ A: Knihovna ukládá surové číselné hodnoty; jakoukoli potřebnou konverzi m
 **Testováno s:** Aspose.Tasks for Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Spravovat rozpočet přiřazení v Javě pomocí Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Spravovat náklady zdrojů v MS Project s Aspose.Tasks pro Java](/tasks/java/resource-management/resource-cost/)
 - [Vytvořit přiřazení zdrojů v Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

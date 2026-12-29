@@ -68,10 +68,6 @@ url: /el/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε ημερολόγιο αργιών και να καθορίσετε εργάσιμες ημέρες
 
 Η διαχείριση των ημερολογίων έργου αποτελεί βασικό μέρος της επιτυχημένης προγραμματισμού έργου. Σε αυτό το tutorial θα **προσθέσετε ημερολόγιο αργιών**, **καθορίσετε εργάσιμες ημέρες** για οποιαδήποτε εργασία, και **εξάγετε ώρες εργασίας** από ένα ημερολόγιο MS Project χρησιμοποιώντας το Aspose.Tasks for Java. Στο τέλος του οδηγού θα μπορείτε να **υπολογίσετε τη διάρκεια της εργασίας**, να προσαρμόσετε τις ώρες εργασίας, και αξιόπιστα **φορτώσετε ένα αρχείο MPP** για να ανακτήσετε τα δεδομένα που χρειάζεστε — χωρίς την εγκατάσταση του Microsoft Project.
@@ -221,10 +217,3 @@ System.out.println();
 - [Προσθήκη ημερολογίου στο έργο με Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Προσθήκη αργιών στο ημερολόγιο και αποθήκευση ως MPP με Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
 - [Δημιουργία προσαρμοσμένων εξαιρέσεων ημερολογίου με Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

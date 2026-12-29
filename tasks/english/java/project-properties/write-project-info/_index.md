@@ -46,10 +46,6 @@ schemas:
       one from [here](https://purchase.aspose.com/temporary-license/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Project Start Date in MS Project using Aspose.Tasks for Java
 
 ## Introduction
@@ -154,9 +150,3 @@ You’ve now learned how to **set project start date**, write essential project 
 - [How to Set Project Calendar with Aspose.Tasks for Java](/tasks/java/calendars/properties/)
 - [How to Read Project Information from Microsoft Project with Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [Load MPP File Java - Manage Project Properties with Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

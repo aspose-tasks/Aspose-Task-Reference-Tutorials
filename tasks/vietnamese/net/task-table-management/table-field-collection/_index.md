@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ các bộ sưu tập trường bảng trong Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -117,9 +113,3 @@ Tuyệt đối! Như được hiển thị trong hướng dẫn, bạn có thể
  Tham quan[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15)để được hỗ trợ, đặt câu hỏi và cộng tác với cộng đồng.
 ### Có bản dùng thử miễn phí dành cho Aspose.Tasks cho .NET không?
  Có, bạn có thể khám phá các tính năng của Aspose.Tasks for .NET bằng bản dùng thử miễn phí. Tải xuống[đây](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/outline-code-page-settings/outline-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý mã phác thảo dự án trong Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -77,9 +73,3 @@ Trả lời: Có, cần có giấy phép hợp lệ để sử dụng Aspose.Tas
 Trả lời: Có, bạn có thể tải xuống phiên bản dùng thử miễn phí của Aspose.Tasks từ trang web để đánh giá các tính năng và khả năng của nó.
 ### Câu hỏi: Tôi có thể nhận hỗ trợ cho Aspose.Tasks ở đâu?
  Trả lời: Bạn có thể nhận hỗ trợ cho Aspose.Tasks bằng cách truy cập diễn đàn tại[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15).## Mã nguồn hoàn chỉnh
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

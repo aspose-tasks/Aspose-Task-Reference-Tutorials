@@ -63,10 +63,6 @@ url: /sv/java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beräkna övertidsarbete för resurser med Aspose.Tasks
 
 ## Introduktion
@@ -173,10 +169,3 @@ A: Alla senaste versioner (2022‑2025) stödjer de övertidsfält som används 
 - [Lägg till resurs i projekt med Aspose.Tasks för Java](/tasks/java/resource-management/create-resources/)
 - [Projektkostnadsövervakning med Aspose.Tasks – Övertid & Arbete](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Hantera MS Project-resurskostnader med Aspose.Tasks för Java](/tasks/java/resource-management/resource-cost/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ url: /fr/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment lire l'échelle de taux et écrire l'échelle de taux pour les affectations de ressources dans Aspose.Tasks
 
 Dans ce tutoriel, vous découvrirez **comment lire les paramètres** d'échelle de taux et les ajuster pour les affectations de ressources à l'aide d'Aspose.Tasks pour Java. Que vous construisiez un planificateur, un outil de reporting ou que vous ayez simplement besoin d'automatiser les mises à jour de projet, maîtriser la manipulation de l'échelle de taux vous donne un contrôle granulaire sur les ressources matérielles et de travail.
@@ -191,11 +187,3 @@ R : Oui, vous pouvez trouver du support et interagir avec d'autres utilisateur
 - [Créer des affectations de ressources dans Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Comment modifier les affectations – Lire les ressources partagées avec Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Comment ajouter des notes aux affectations de ressources dans Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

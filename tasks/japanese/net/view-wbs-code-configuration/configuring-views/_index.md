@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/view-wbs-code-configuration/configuring-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用して Microsoft Project ビューをマスターする
 
 ## 導入
@@ -84,9 +80,3 @@ Aspose.Tasks は主に Microsoft Project 用に設計されており、シーム
 ぜひ、Aspose.Tasks ドキュメントを詳しく調べてください。[ここ](https://reference.aspose.com/tasks/net/)高度なカスタマイズ オプションについては、
 ### Aspose.Tasks for .NET はどこで購入できますか?
 図書館を購入できます[ここ](https://purchase.aspose.com/buy)シームレスなプロジェクト管理エクスペリエンスを実現します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /zh/net/saving-options/mpp-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轻松保存 Aspose.Tasks 的 MS 项目选项
 
 ## 介绍
@@ -73,9 +69,3 @@ project.Save(stream, options);
 临时许可证允许您不受任何限制地评估 Aspose.Tasks for .NET。您可以从以下位置获取临时许可证[这里](https://purchase.aspose.com/temporary-license/).
 ### 在哪里可以购买 Aspose.Tasks for .NET 的许可版本？
 您可以从以下位置购买 Aspose.Tasks for .NET 的许可版本：[这里](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

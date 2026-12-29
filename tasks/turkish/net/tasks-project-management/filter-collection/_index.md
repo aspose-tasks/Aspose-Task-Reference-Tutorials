@@ -7,10 +7,6 @@ weight: 17
 url: /tr/net/tasks-project-management/filter-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile MS Proje Filtrelerini Verimli Bir Şekilde Yönetin
 
 ## giriiş
@@ -108,9 +104,3 @@ C: Kesinlikle! Aspose.Tasks, geliştiricilerin benzersiz proje ihtiyaçlarına g
 C: Evet, Aspose.Tasks, geliştiricilere proje uygulamalarının her adımında yardımcı olmak için kapsamlı belgeler, eğitimler ve özel bir destek forumu sunuyor.
 ### S: Aspose.Tasks'ın deneme sürümü mevcut mu?
 C: Evet, geliştiriciler, satın alma kararı vermeden önce Aspose.Tasks'ın ücretsiz deneme sürümüne erişebilir ve özelliklerini keşfedebilirler.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

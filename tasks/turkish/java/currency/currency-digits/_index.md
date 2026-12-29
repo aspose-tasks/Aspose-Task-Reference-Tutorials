@@ -65,10 +65,6 @@ url: /tr/java/currency/currency-digits/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ms project para birimini Aspose.Tasks kullanarak nasıl alabilirsiniz
 
 ## Giriş
@@ -158,10 +154,3 @@ A: [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) üzerinden destek b
 - [java proje özellikleri – Aspose.Tasks for Java kullanarak MPP'den para birimi simgesi çıkarma](/tasks/java/currency/currency-symbols/)
 - [Aspose.Tasks ile MS Project'ten Para Birimini Nasıl Alırsınız](/tasks/java/currency/currency-codes/)
 - [Project Özellikleri Java – Aspose.Tasks ile Metaveri Okuma](/tasks/java/project-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

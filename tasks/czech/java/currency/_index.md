@@ -48,10 +48,6 @@ url: /cs/java/currency/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit symbol měny v Javě s Aspose.Tasks
 
 ## Úvod  
@@ -164,10 +160,3 @@ A: U velmi velkých .mpp souborů zvažte dávkové aktualizace a volání `Proj
 - [Správa kódů měn Java s Aspose.Tasks](/tasks/java/currency/)
 - [Jak získat měnu z MS Project pomocí Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Jak získat měnu z MS Project pomocí Aspose.Tasks](/tasks/java/currency/currency-digits/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

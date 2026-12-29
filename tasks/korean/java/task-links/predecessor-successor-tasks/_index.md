@@ -68,10 +68,6 @@ url: /ko/java/task-links/predecessor-successor-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java를 사용한 프로젝트 작업 종속성 관리
 
 ## 소개
@@ -171,11 +167,3 @@ A: Yes, download a free trial from the [Aspose free trial page](https://releases
 - [Aspose.Tasks에서 프로젝트 관리 작업 종속성 만들기](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks에서 프로젝트 시작 날짜 설정 및 상위/하위 작업 관리](/tasks/java/task-properties/parent-child-tasks/)
 - [Aspose.Tasks for Java로 작업 우선순위 읽기 및 설정](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

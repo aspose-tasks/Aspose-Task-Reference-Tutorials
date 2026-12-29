@@ -10,10 +10,6 @@ url: /vi/java/vba-integration/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo VBA Macros Java – Tích hợp VBA
 
 ## Giới thiệu
@@ -84,12 +80,6 @@ Sẵn sàng khai thác toàn bộ tiềm năng của Aspose.Tasks for Java với
 ## Hướng dẫn Tích hợp VBA
 ### [Làm việc với Tích hợp VBA trong Aspose.Tasks](./work-with-vba/)
 Nâng cao quản lý dự án với Aspose.Tasks for Java - Khai thác tích hợp VBA để quy trình làm việc trở nên trơn tru. Khám phá ngay để theo dõi nhiệm vụ hiệu quả!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

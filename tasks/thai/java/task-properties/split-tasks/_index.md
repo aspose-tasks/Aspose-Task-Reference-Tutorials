@@ -21,9 +21,7 @@ Make sure to keep markdown formatting: headings, bold, lists, links.
 
 Also keep code block placeholders unchanged.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # วิธีแยกงานใน Aspose.Tasks
 
@@ -152,10 +150,3 @@ Aspose.Tasks for Java มีเวอร์ชันทดลองฟรี, �
 **อัปเดตล่าสุด:** 2026-02-26  
 **ทดสอบด้วย:** Aspose.Tasks for Java 24.11  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

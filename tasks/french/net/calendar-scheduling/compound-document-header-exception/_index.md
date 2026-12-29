@@ -14,10 +14,6 @@ url: /fr/net/calendar-scheduling/compound-document-header-exception/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger un fichier Microsoft Project et gérer l'exception CompoundDocumentHeaderException dans Aspose.Tasks
 
 ## Introduction
@@ -117,10 +113,3 @@ R : La bibliothèque reçoit des mises à jour régulières et des correctifs 
 **Dernière mise à jour :** 2026-04-30  
 **Testé avec :** Aspose.Tasks 24.11 for .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

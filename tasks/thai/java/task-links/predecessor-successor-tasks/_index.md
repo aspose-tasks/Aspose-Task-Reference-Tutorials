@@ -68,10 +68,6 @@ url: /th/java/task-links/predecessor-successor-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการการขึ้นต่อกันของงานโครงการผ่าน Aspose.Tasks สำหรับ Java
 
 ## บทนำ
@@ -171,10 +167,3 @@ A: ใช่ ดาวน์โหลดรุ่นทดลองฟรีจ�
 - [สร้างการขึ้นต่อกันของงานการจัดการโครงการใน Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [ตั้งค่าวันเริ่มต้นของโครงการและจัดการงานพาเรนท์และชิลด์ใน Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [อ่านและตั้งค่าลำดับความสำคัญของงานด้วย Aspose.Tasks สำหรับ Java](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

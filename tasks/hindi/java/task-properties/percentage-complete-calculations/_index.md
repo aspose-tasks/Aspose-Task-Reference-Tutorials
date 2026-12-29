@@ -10,10 +10,6 @@ url: /hi/java/task-properties/percentage-complete-calculations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोजेक्ट मैनेजमेंट जावा: Aspose.Tasks के साथ टास्क प्रतिशत पूर्णता की गणना
 
 ## परिचय
@@ -129,10 +125,3 @@ A: हाँ, आप Project Online से एक्सपोर्ट की �
 **Last Updated:** 2026-02-23  
 **Tested With:** Aspose.Tasks for Java 24.11 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

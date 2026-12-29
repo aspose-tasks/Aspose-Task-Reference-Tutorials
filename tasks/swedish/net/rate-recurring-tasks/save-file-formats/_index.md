@@ -7,10 +7,6 @@ weight: 17
 url: /sv/net/rate-recurring-tasks/save-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara MS Project-filer i olika format i Aspose.Tasks
 
 ## Introduktion
@@ -61,9 +57,3 @@ S: Du kan få stöd från Aspose.Tasks communityforum[här](https://forum.aspose
  S: Ja, tillfälliga licenser är tillgängliga för utvärderingssyften. Du kan få en[här](https://purchase.aspose.com/temporary-license/).
 ### F: Vad är priset för Aspose.Tasks?
  S: Prisinformation finns på köpsidan för Aspose.Tasks[här](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

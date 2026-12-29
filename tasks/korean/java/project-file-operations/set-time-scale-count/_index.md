@@ -9,10 +9,6 @@ url: /ko/java/project-file-operations/set-time-scale-count/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로젝트 PDF 만들기 – 간트 차트 시간 눈금 사용자 정의
 
 ## 소개
@@ -152,10 +148,3 @@ A: `java.awt.Color`를 가져온 후 `view.getGanttChartProperties().setBackgrou
 **마지막 업데이트:** 2026-03-29  
 **테스트 환경:** Aspose.Tasks for Java (latest)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

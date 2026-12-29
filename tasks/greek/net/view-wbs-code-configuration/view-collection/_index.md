@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/view-wbs-code-configuration/view-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εύκολη διαχείριση προβολών έργου MS με Aspose.Tasks .NET
 
 ## Εισαγωγή
@@ -101,9 +97,3 @@ foreach (var v in array)
  Αλληλεπιδράστε με την κοινότητα Aspose.Tasks στο[δικαστήριο](https://forum.aspose.com/c/tasks/15) για οποιαδήποτε απορία ή βοήθεια.
 ### Διατίθενται προσωρινές άδειες για το Aspose.Tasks;
  Ναι, εξερευνήστε τις προσωρινές άδειες[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

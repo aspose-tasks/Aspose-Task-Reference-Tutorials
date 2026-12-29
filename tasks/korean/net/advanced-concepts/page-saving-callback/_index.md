@@ -9,10 +9,6 @@ url: /ko/net/advanced-concepts/page-saving-callback/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 페이지 저장 콜백 구현하기
 
 ## 소개
@@ -144,10 +140,3 @@ A: [Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15)에서 도움을 �
 **마지막 업데이트:** 2026-03-16  
 **테스트 환경:** Aspose.Tasks 24.12 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

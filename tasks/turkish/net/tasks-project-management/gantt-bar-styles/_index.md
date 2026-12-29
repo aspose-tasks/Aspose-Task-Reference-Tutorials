@@ -7,10 +7,6 @@ weight: 20
 url: /tr/net/tasks-project-management/gantt-bar-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Gantt Bar Stillerini Özelleştirme
 
 ## giriiş
@@ -74,9 +70,3 @@ C: Aspose.Tasks, Microsoft Project'in çeşitli sürümleriyle uyumluluk sunarak
 C: Evet, Aspose.Tasks API'lerini kullanarak yeni özel çubuk stilleri oluşturabilir ve özelliklerini proje ihtiyaçlarınıza göre özelleştirebilirsiniz.
 ### S: Aspose.Tasks, Gantt şemalarının yanı sıra diğer proje yönetimi işlevlerini de destekliyor mu?
 C: Evet, Aspose.Tasks, görev planlama, kaynak yönetimi ve proje analizi de dahil olmak üzere proje yönetimi verileriyle çalışmak için kapsamlı bir dizi özellik sunar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /th/java/calendar-exceptions/add-remove/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลบข้อยกเว้นในปฏิทินโครงการโดยใช้ Aspose.Tasks for Java
 
 ## บทนำ
@@ -183,10 +179,3 @@ for (CalendarException calExc1 : cal.getExceptions()) {
 - [สร้างปฏิทินโครงการด้วย Aspose – กำหนดวันทำงานสำหรับข้อยกเว้นปฏิทิน](/tasks/java/calendar-exceptions/define-weekdays/)
 - [ดึงข้อยกเว้นปฏิทินด้วย Aspose.Tasks – บทแนะนำ asp tasks java](/tasks/java/calendar-exceptions/retrieve/)
 - [เพิ่มปฏิทินลงในโครงการด้วย Aspose.Tasks for Java](/tasks/java/calendars/create/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

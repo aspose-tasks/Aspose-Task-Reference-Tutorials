@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/resource-risk-analysis/resource-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Resource Usage Views konfigurálása az Aspose.Tasks programban
 
 ## Bevezetés
@@ -64,9 +60,3 @@ V: Igen, az Aspose.Tasks számos kimeneti formátumot támogat, beleértve az XL
  V: Igen, meglátogathatja a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) bármilyen kérdés, megbeszélés vagy támogatási igény esetén.
 ### K: Kipróbálhatom az Aspose.Tasks-t vásárlás előtt?
  V: Természetesen az Aspose.Tasks szolgáltatást ingyenes próbaverzióval fedezheti fel[itt](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 25
 url: /tr/net/task-table-management/task-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Görev Kullanımı Görünümü Alanları Açıklanıyor
 
 ## giriiş
@@ -70,9 +66,3 @@ Aspose.Tasks öncelikli olarak .NET uygulamalarına odaklanır. Ancak verileri d
  Evet, geçici lisanslar alabilirsiniz[Burada](https://purchase.aspose.com/temporary-license/) kısa süreli kullanım için.
 ### Proje belgeleri için hangi dosya formatları desteklenir?
 Aspose.Tasks for .NET, MPP, XML ve CSV dahil olmak üzere çeşitli formatları destekler.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,9 +11,7 @@ weight: 20
 
 Also ensure markdown formatting preserved.
 
-Now craft final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now craft final answer.
 
 # Aspose.Tasks에서 작업 필터 NOT 연산
 
@@ -154,10 +152,3 @@ A: [Aspose.Tasks 문서 페이지](https://reference.aspose.com/tasks/net/)에�
 **Last Updated:** 2026-03-14  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

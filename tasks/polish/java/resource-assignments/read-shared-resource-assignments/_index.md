@@ -35,10 +35,6 @@ url: /pl/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przeczytaj przydziały współdzielonych zasobów w Aspose.Tasks
 
 ## Wprowadzenie
@@ -134,15 +130,8 @@ Teraz wiesz **jak odczytać przydziały** ze współdzielonych zasobów przy uż
 **Testowano z:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak modyfikować przydziały – odczyt współdzielonych zasobów z Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Tworzenie przydziałów zasobów w Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Jak dodać notatki do przydziałów zasobów w Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

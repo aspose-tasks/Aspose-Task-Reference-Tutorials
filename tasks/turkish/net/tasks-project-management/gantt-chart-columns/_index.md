@@ -7,10 +7,6 @@ weight: 21
 url: /tr/net/tasks-project-management/gantt-chart-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Gantt Grafiği Sütunlarını Özelleştirin
 
 ## giriiş
@@ -105,9 +101,3 @@ C: Aspose.Tasks for .NET, karmaşık proje yapılarını yönetmek için esnekli
 C: Aspose.Tasks for .NET, kapsamlı özelleştirme seçenekleri sunarak, Gantt grafiklerine sınırlama olmaksızın önemli sayıda sütun eklemenizi sağlar.
 ### S: Aspose.Tasks for .NET için ek destek ve kaynakları nerede bulabilirim?
 C: Kapsamlı kaynaklara ve yardıma erişmek için Aspose.Tasks for .NET tarafından sağlanan belgeleri, topluluk forumlarını ve destek kanallarını keşfedebilirsiniz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

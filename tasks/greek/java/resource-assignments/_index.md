@@ -39,10 +39,6 @@ url: /el/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναθέσεις Πόρων
 
 ## Εισαγωγή
@@ -160,8 +156,6 @@ A: Όχι – μια άδεια Aspose.Tasks καλύπτει όλες τις υ
 **Δοκιμή Με:** Aspose.Tasks for Java 24.12  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Μαθήματα Αναθέσεων Πόρων
 
 ### [Εξοικείωση με τη Διαχείριση του MS Project με το Aspose.Tasks για Java](./add-extended-attributes/)
@@ -211,7 +205,3 @@ A: Όχι – μια άδεια Aspose.Tasks καλύπτει όλες τις υ
 - [Πώς να Υπολογίσετε την Απόκλιση Κόστους και να Διαχειριστείτε τα Κόστη Ανάθεσης με το Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Διαχείριση Προϋπολογισμού Ανάθεσης Java χρησιμοποιώντας το Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [υπολογισμός ποσοστού πόρων java χρησιμοποιώντας το Aspose.Tasks](/tasks/java/resource-management/percentage-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

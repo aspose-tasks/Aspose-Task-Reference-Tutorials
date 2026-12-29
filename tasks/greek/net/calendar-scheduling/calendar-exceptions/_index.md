@@ -14,10 +14,6 @@ url: /el/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή Εξαίρεσης Ημερολογίου με Aspose.Tasks
 
 ## Εισαγωγή
@@ -194,10 +190,3 @@ A: Ναι. Μετά τη δημιουργία μιας εξαίρεσης, γε�
 **Τελευταία Ενημέρωση:** 2026-04-13  
 **Δοκιμή Με:** Aspose.Tasks for .NET (latest release)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

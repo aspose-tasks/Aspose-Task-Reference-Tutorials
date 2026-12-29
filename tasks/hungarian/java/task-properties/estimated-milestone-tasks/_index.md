@@ -70,10 +70,6 @@ url: /hu/java/task-properties/estimated-milestone-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Azonosítsa a kritikus feladatokat Java-ban az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -183,11 +179,3 @@ Az Aspose.Tasks for Java-ban a becsült és mérföldkő feladatok kezelésének
 - [Kritikus út MS Project – Aspose.Tasks Java oktatóanyag](/tasks/java/project-management/critical-path/)
 - [Projektmenedzsment Java: Feladat % kész az Aspose.Tasks használatával](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Hogyan kezeljük a projekteltéréseket az Aspose.Tasks for Java segítségével](/tasks/java/resource-assignments/deal-with-variances/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -79,10 +79,6 @@ url: /id/java/formulas/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan sintaks formula ms project dengan Aspose.Tasks untuk Java
 
 Dalam panduan komprehensif ini Anda akan **membuat formula MS Project** menggunakan Aspose.Tasks untuk Java, memungkinkan Anda **memanipulasi file MS Project** dan **menghitung nilai tugas** secara programatis. Baik Anda seorang manajer proyek yang mengotomatisasi perhitungan biaya atau pengembang yang memperluas kemampuan MS Project, Anda akan melewati skenario dunia nyata yang dapat Anda terapkan hari ini.
@@ -190,10 +186,3 @@ A: Proses tugas secara batch, gunakan kembali satu instance `FormulaEvaluator`, 
 - [Hitung Hari Antara Tanggal Menggunakan Aspose.Tasks Java API](/tasks/java/formulas/work-with-formulas/)
 - [Cara Membuat File Proyek Kosong di Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Buat Proyek MPP Java – Ubah Progres Tugas dengan Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

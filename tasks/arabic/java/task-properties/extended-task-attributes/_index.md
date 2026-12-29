@@ -9,10 +9,6 @@ url: /ar/java/task-properties/extended-task-attributes/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة سمات المهمة الموسعة باستخدام Aspose.Tasks للـ Java
 
 ## المقدمة
@@ -124,10 +120,3 @@ switch (ea.getAttributeDefinition().getCfType()) {
 **آخر تحديث:** 2026-01-28  
 **تم الاختبار مع:** Aspose.Tasks Java API (أحدث إصدار ثابت)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

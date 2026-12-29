@@ -9,10 +9,6 @@ url: /ko/java/task-properties/extended-task-attributes/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java를 사용하여 확장 작업 속성 읽기
 
 ## 소개
@@ -124,10 +120,3 @@ switch (ea.getAttributeDefinition().getCfType()) {
 **마지막 업데이트:** 2026-01-28  
 **테스트 환경:** Aspose.Tasks Java API (최신 안정 버전)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

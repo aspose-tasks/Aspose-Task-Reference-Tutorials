@@ -53,10 +53,6 @@ url: /hi/java/calendar-exceptions/add-remove/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java का उपयोग करके प्रोजेक्ट कैलेंडर में अपवाद को कैसे हटाएँ
 
 ## परिचय
@@ -183,10 +179,3 @@ for (CalendarException calExc1 : cal.getExceptions()) {
 - [प्रोजेक्ट कैलेंडर बनाएं Aspose – कैलेंडर अपवादों के लिए सप्ताह के दिन निर्धारित करें](/tasks/java/calendar-exceptions/define-weekdays/)
 - [Aspose.Tasks के साथ कैलेंडर अपवाद प्राप्त करें – asp tasks java ट्यूटोरियल](/tasks/java/calendar-exceptions/retrieve/)
 - [Aspose.Tasks for Java के साथ प्रोजेक्ट में कैलेंडर जोड़ें](/tasks/java/calendars/create/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

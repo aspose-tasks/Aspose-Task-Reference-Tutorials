@@ -9,10 +9,6 @@ url: /ar/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدارة الوقت الإضافي في المهام باستخدام Aspose.Tasks
 
 ## Introduction
@@ -110,10 +106,3 @@ for (Task tsk : project.getRootTask().getChildren()) {
 **آخر تحديث:** 2026-02-23  
 **تم الاختبار مع:** Aspose.Tasks for Java (الإصدار الأخير)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

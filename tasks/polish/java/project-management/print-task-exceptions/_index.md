@@ -14,10 +14,6 @@ url: /pl/java/project-management/print-task-exceptions/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportowanie projektu do PDF i obsługa wyjątku zapisu zadania w Aspose.Tasks
 
 ## Wprowadzenie
@@ -126,10 +122,3 @@ A: API jest bezpieczne wątkowo dla operacji tylko do odczytu; przy zapisie nale
 **Ostatnia aktualizacja:** 2026-04-24  
 **Testowano z:** Aspose.Tasks Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /pt/java/calendar-exceptions/add-remove/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como remover exceção em um calendário de projeto usando Aspose.Tasks for Java
 
 ## Introdução
@@ -182,10 +178,3 @@ Gerenciar exceções de calendário é essencial para cronogramas de projeto rea
 - [Criar Calendário de Projeto Aspose – Definir Dias da Semana para Exceções de Calendário](/tasks/java/calendar-exceptions/define-weekdays/)
 - [Recuperar Exceções de Calendário com Aspose.Tasks – tutorial asp tasks java](/tasks/java/calendar-exceptions/retrieve/)
 - [Adicionar calendário ao projeto com Aspose.Tasks for Java](/tasks/java/calendars/create/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

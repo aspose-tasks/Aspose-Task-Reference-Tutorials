@@ -7,10 +7,6 @@ weight: 18
 url: /hi/net/task-table-management/task-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में कार्य संग्रह प्रबंधित करना
 
 ## परिचय
@@ -101,9 +97,3 @@ foreach (var task in tasks)
  हां, आप यहां समर्थन पा सकते हैं और समुदाय के साथ जुड़ सकते हैं[Aspose.कार्य फोरम](https://forum.aspose.com/c/tasks/15).
 ### क्या मैं Aspose.Tasks के लिए अस्थायी लाइसेंस प्राप्त कर सकता हूँ?
  हाँ, आप अस्थायी लाइसेंस प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

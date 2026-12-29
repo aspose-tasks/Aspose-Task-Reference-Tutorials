@@ -7,10 +7,6 @@ weight: 17
 url: /net/resource-risk-analysis/resource-view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Customize MS Project Resource View Columns in Aspose.Tasks
 
 ## Introduction
@@ -100,9 +96,3 @@ Absolutely, Aspose.Tasks provides extensive formatting options to enhance the ap
 Yes, you can update and regenerate the custom view whenever the underlying project data changes.
 ### Does Aspose.Tasks support cross-platform development?
 Aspose.Tasks for .NET primarily targets .NET platforms, but there are also versions available for Java and other platforms.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

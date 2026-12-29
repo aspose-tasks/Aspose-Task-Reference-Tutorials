@@ -10,10 +10,6 @@ url: /pl/net/advanced-concepts/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementacja wywołania zwrotnego zapisu strony w Aspose.Tasks
 
 ## Wprowadzenie
@@ -114,12 +110,6 @@ Dowiedz się, jak efektywnie obsługiwać nullable bool w Aspose.Tasks dla .NET 
 Dowiedz się, jak efektywnie pracować z obiektami OLE w aplikacjach .NET przy użyciu Aspose.Tasks, zwiększając możliwości zarządzania projektami.
 ### [Kolekcja obiektów OLE w Aspose.Tasks](./ole-object-collection/)
 Dowiedz się, jak zarządzać obiektami OLE w Aspose.Tasks dla .NET dzięki temu kompleksowemu samouczkowi. Opanuj obsługę osadzonych plików w dokumentach projektowych bez wysiłku.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Najczęściej zadawane pytania
 

@@ -53,10 +53,6 @@ url: /ko/java/resource-assignments/assignment-cost/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용한 분산 계산 및 할당 비용 관리 방법
 
 ## 소개
@@ -176,15 +172,8 @@ A: 라이브러리는 원시 숫자 값을 저장하므로, 표시 전에 필요
 **테스트 환경:** Aspose.Tasks for Java 24.11  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Tasks를 사용한 Java 할당 예산 관리](/tasks/java/resource-assignments/assignment-budget/)
 - [Aspose.Tasks for Java로 MS Project 리소스 비용 관리](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks에서 리소스 할당 생성](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -49,10 +49,6 @@ url: /ar/java/task-baselines/create-task-baseline/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة مهمة إلى المشروع في Java وتعيين خط أساس
 
 ## مقدمة
@@ -162,11 +158,3 @@ project.setBaseline(BaselineType.Baseline);
 - [كيفية إنشاء مشروع aspose.tasks – تعيين سمات مهمة جديدة](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [كيفية تعيين مدة خط الأساس في Aspose.Tasks for Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [إنشاء مهام Aspose Java – خصائص المهمة](/tasks/java/task-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

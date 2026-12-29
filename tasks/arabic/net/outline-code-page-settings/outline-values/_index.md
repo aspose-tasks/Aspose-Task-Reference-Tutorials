@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/outline-code-page-settings/outline-values/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان القيم التفصيلية لمشروع MS باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -82,9 +78,3 @@ outline2.Values.Add(value2);
 ج: نعم، يمكنك شراء ترخيص مؤقت لـ Aspose.Tasks من[هنا](https://purchase.aspose.com/temporary-license/).
 ### س: أين يمكنني العثور على الوثائق التفصيلية الخاصة بـ Aspose.Tasks؟
  ج: يمكنك الرجوع إلى الوثائق الشاملة المتاحة[هنا](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-features/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定計算模式 – Aspose.Tasks 進階功能
 
 ## 介紹
@@ -134,13 +130,6 @@ Aspose.Tasks 讓開發人員在不需安裝 Microsoft Project 的情況下，對
 學習如何在 Aspose.Tasks for .NET 中有效管理計算模式，以簡化專案排程與任務相依性。  
 ### [Aspose.Tasks 中的計算類型](./calculation-type/)
 學習如何在 .NET 專案中使用 Aspose.Tasks 函式庫的 Calculation Type 來自訂數值計算。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 常見問題
 

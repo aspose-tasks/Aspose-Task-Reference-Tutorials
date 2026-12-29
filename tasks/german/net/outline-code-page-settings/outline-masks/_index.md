@@ -7,10 +7,6 @@ weight: 14
 url: /de/net/outline-code-page-settings/outline-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beherrschen von Microsoft Project-Gliederungsmasken in Aspose.Tasks
 
 ## Einführung
@@ -82,9 +78,3 @@ A: Tatsächlich können Sie die besuchen[Aspose.Tasks-Forum](https://forum.aspos
  A: Natürlich! Sie können auf eine kostenlose Testversion von Aspose.Tasks zugreifen[Hier](https://releases.aspose.com/).
 ### F: Wo kann ich eine temporäre Lizenz für Aspose.Tasks erhalten?
  A: Wenn Sie zu Evaluierungs- oder Testzwecken eine temporäre Lizenz benötigen, können Sie eine erwerben[Hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

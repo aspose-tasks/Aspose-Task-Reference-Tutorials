@@ -7,10 +7,6 @@ weight: 23
 url: /ja/net/resource-risk-analysis/managing-risk-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での MS プロジェクトのリスク パターンの管理
 
 ## 導入
@@ -126,9 +122,3 @@ A: もちろん、Aspose.Tasks を使用すると、各プロジェクトの固�
 ### Q5: Aspose.Tasks の試用版はありますか?
 
  A: はい、Aspose.Tasks の無料トライアルにアクセスできます。[Webサイト](https://releases.aspose.com/)購入する前にその機能を調べてください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

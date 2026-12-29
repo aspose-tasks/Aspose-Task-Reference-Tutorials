@@ -32,10 +32,6 @@ url: /th/net/calendar-scheduling/css-saving-arguments/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับแต่ง CSS เมื่อบันทึกโครงการด้วย Aspose.Tasks
 
 ในคู่มือนี้คุณจะได้ค้นพบ **วิธีปรับแต่ง CSS** ระหว่างการส่งออก HTML ของไฟล์ Microsoft Project ด้วย Aspose.Tasks สำหรับ .NET โดยการปรับแต่งอาร์กิวเมนต์การบันทึก CSS คุณจะได้ควบคุมสไตล์การแสดงผลของหน้า HTML ที่สร้างขึ้นอย่างเต็มที่ ทำให้ผลลัพธ์ตรงกับแบรนด์หรือมาตรฐานการรายงานของคุณ
@@ -197,12 +193,3 @@ A: ใช่, ตั้งค่า `HtmlSaveOptions.EmbeddedCss = true` เพ�
 - [บันทึก MS Project เป็น HTML ด้วย Aspose.Tasks](/tasks/net/saving-options/html-save-options/)
 - [Implementing Page Saving Callback in Aspose.Tasks](/tasks/net/advanced-concepts/page-saving-callback/)
 - [Handling Image Saving in Aspose.Tasks](/tasks/net/advanced-concepts/image-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

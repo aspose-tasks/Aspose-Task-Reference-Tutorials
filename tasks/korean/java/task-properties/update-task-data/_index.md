@@ -9,10 +9,6 @@ url: /ko/java/task-properties/update-task-data/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 작업 데이터를 MPP 형식으로 업데이트하기
 
 ## Introduction
@@ -149,13 +145,6 @@ A: Visit the support forum [here](https://forum.aspose.com/c/tasks/15).
 
 ### Q: Do you offer temporary licenses for testing purposes?
 A: Yes, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

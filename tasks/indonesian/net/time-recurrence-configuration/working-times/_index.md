@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/time-recurrence-configuration/working-times/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonfigurasi Waktu Kerja di Aspose.Tasks
 
 ## Perkenalan
@@ -90,9 +86,3 @@ Ya, Aspose.Tasks memfasilitasi integrasi dengan berbagai alat manajemen proyek, 
 Aspose.Tasks mendukung berbagai format file, memungkinkan operasi impor/ekspor yang lancar untuk data proyek.
 ### Seberapa sering pembaruan Aspose.Tasks dirilis?
 Pembaruan dirilis secara berkala untuk memastikan kompatibilitas dengan teknologi terbaru dan menanggapi masukan pengguna.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

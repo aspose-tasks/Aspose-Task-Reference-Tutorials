@@ -7,10 +7,6 @@ weight: 22
 url: /pl/net/project-management-integration/project-server-credentials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie poświadczeniami serwera MS Project w Aspose.Tasks
 
 ## Wstęp
@@ -89,9 +85,3 @@ Odpowiedź: Oczywiście, Aspose.Tasks dla .NET oferuje kompleksowe wsparcie w za
 O: Tak, Aspose.Tasks dla .NET oferuje elastyczne opcje licencjonowania, w tym licencje tymczasowe do celów próbnych i licencje pełne do użytku komercyjnego.
 ### P: Gdzie mogę szukać pomocy lub wsparcia dla Aspose.Tasks dla .NET?
  Odp.: W przypadku jakichkolwiek pytań lub pomocy dotyczącej Aspose.Tasks dla .NET możesz odwiedzić forum pomocy technicznej pod adresem[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).## Kompletny kod źródłowy
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

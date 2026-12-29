@@ -66,10 +66,6 @@ url: /cs/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak sledovat přesčasy a náklady na práci s Aspose.Tasks
 
 V tomto tutoriálu se naučíte **jak sledovat přesčasy** a náklady na práci pomocí Aspose.Tasks pro Java. Provedeme vás načtením souboru MPP, procházením přiřazení zdrojů a získáváním dat o přesčasech, zbývající práci a nákladech, abyste mohli udržet projekty v termínu a v rozpočtu.
@@ -197,15 +193,8 @@ Sledování přesčasů, zbývajících nákladů a práce je základním kamene
 **Testováno s:** Aspose.Tasks pro Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Spravovat náklady na zdroje v MS Project s Aspose.Tasks pro Java](/tasks/java/resource-management/resource-cost/)
 - [Jak vypočítat odchylku nákladů a spravovat náklady přiřazení s Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Přidat zdroj do projektu s Aspose.Tasks pro Java](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

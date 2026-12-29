@@ -60,10 +60,6 @@ url: /ko/net/calendar-scheduling/currency-symbol-positions/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 금액 뒤에 통화 기호 표시하는 방법
 
 ## 소개
@@ -167,10 +163,3 @@ A: [여기](https://purchase.aspose.com/buy)에서 Aspose.Tasks for .NET 라이�
 - [Aspose.Tasks에서 캘린더 컬렉션 관리](/tasks/net/calendar-scheduling/calendar-collection/)
 - [Aspose.Tasks에서 캘린더 예외 컬렉션](/tasks/net/calendar-scheduling/calendar-exception-collection/)
 - [Aspose.Tasks for .NET에서 MS Project 요금 처리](/tasks/net/rate-recurring-tasks/handling-rates/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

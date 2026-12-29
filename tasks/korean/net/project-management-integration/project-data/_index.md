@@ -7,10 +7,6 @@ weight: 16
 url: /ko/net/project-management-integration/project-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks로 프로젝트 데이터 마스터링
 
 ## 소개
@@ -98,9 +94,3 @@ A: 물론 Aspose.Tasks는 다른 .NET 라이브러리와 원활하게 통합되�
 A: 예, Aspose.Tasks에는 프로젝트 타임라인과 리소스 활용도를 최적화하는 데 도움이 되는 고급 일정 알고리즘이 포함되어 있습니다.
 ### Q: Aspose.Tasks 사용자를 위한 커뮤니티 포럼이 있나요?
  A: 예, 유용한 리소스를 찾고 다른 Aspose.Tasks 사용자와 교류할 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

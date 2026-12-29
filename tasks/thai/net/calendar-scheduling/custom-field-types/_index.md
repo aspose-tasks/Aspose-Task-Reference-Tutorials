@@ -64,10 +64,6 @@ url: /th/net/calendar-scheduling/custom-field-types/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มประเภทฟิลด์แบบกำหนดเองใน Aspose.Tasks
 
 ## บทนำ
@@ -166,15 +162,8 @@ A: ใช่, คุณสามารถเยี่ยมชม [Aspose.Tasks 
 **ทดสอบกับ:** Aspose.Tasks 24.12 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [ทำความเข้าใจการกำหนด Extended Attribute ใน MS Project ด้วย Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-definition-collection/)
 - [จัดการ Extended Attributes ของ MS Project ด้วย Aspose.Tasks](/tasks/net/tasks-project-management/working-with-extended-attributes/)
 - [Field Helper การบูรณาการ MS Project ใน Aspose.Tasks](/tasks/net/tasks-project-management/field-helper/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

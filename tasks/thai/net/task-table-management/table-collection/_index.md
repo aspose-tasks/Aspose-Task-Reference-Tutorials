@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/task-table-management/table-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คู่มือการรวบรวมตารางการเรียนรู้ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -101,9 +97,3 @@ foreach (var table in list)
 ตอบ: ได้ คุณสามารถใช้ project.Undo() เพื่อคืนค่าการเปลี่ยนแปลงที่ทำระหว่างเซสชันได้
 ### ถาม: มีข้อควรพิจารณาด้านประสิทธิภาพเมื่อทำงานกับโครงการขนาดใหญ่หรือไม่
 ตอบ: เพื่อประสิทธิภาพสูงสุด ให้พิจารณาการดำเนินการเป็นชุดและหลีกเลี่ยงการทำซ้ำโดยไม่จำเป็น
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

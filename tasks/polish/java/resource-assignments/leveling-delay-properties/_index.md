@@ -38,10 +38,6 @@ url: /pl/java/resource-assignments/leveling-delay-properties/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przydział zasobów za pomocą Aspose.Tasks dla Javy
 
 W tym kompleksowym przewodniku nauczysz się **how to create resource assignment aspotasks** przy użyciu biblioteki Aspose.Tasks dla Javy. Niezależnie od tego, czy budujesz własny silnik harmonogramowania, automatyzujesz masowe aktualizacje projektów, czy po prostu potrzebujesz manipulować plikami Microsoft Project bez aplikacji desktopowej, opanowanie tych kroków pozwoli Ci utrzymać dane projektu dokładne i w pełni kontrolowane.
@@ -174,10 +170,3 @@ A: Poproś o tymczasową licencję na [temporary license page](https://purchase.
 - [Create Resource Assignments in Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Manage Assignment Budget Java using Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [How to Stop Assignment and Resume Resource Assignments in Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

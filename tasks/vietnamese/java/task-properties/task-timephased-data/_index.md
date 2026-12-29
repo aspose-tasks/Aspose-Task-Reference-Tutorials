@@ -9,10 +9,6 @@ url: /vi/java/task-properties/task-timephased-data/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose.Tasks cho Dữ liệu thời gian công việc của Task
 
 ## Introduction
@@ -155,10 +151,3 @@ A: Bạn có thể mua Aspose.Tasks for Java [tại đây](https://purchase.aspo
 **Cập nhật lần cuối:** 2026-02-28  
 **Đã kiểm tra với:** Aspose.Tasks for Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

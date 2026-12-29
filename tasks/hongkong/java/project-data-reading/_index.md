@@ -50,10 +50,6 @@ url: /zh-hant/java/project-data-reading/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 連接至 Project Online 並在 Java 中讀取 MS Project 檔案
 
 ## 介紹
@@ -175,11 +171,3 @@ A: 取得 `Table` 物件，然後遍歷其 `Rows` 集合。對於龐大資料集
 - [如何取得表格欄位並在 Aspose.Tasks 中讀取表格資料](/tasks/java/project-data-reading/read-table-data/)
 - [如何在 Aspose.Tasks 中讀取群組定義資料](/tasks/java/project-data-reading/read-group-definition/)
 - [如何在 Java 中讀取 MPP 檔案 – Aspose Tasks 教學](/tasks/java/project-data-reading/read-password-protected/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

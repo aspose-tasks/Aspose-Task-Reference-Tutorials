@@ -7,10 +7,6 @@ weight: 25
 url: /th/net/task-table-management/task-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปิดเผยฟิลด์มุมมองการใช้งานใน Aspose.Tasks
 
 ## การแนะนำ
@@ -70,9 +66,3 @@ Aspose.Tasks มุ่งเน้นไปที่แอปพลิเคช�
  ใช่ คุณสามารถรับใบอนุญาตชั่วคราวได้[ที่นี่](https://purchase.aspose.com/temporary-license/) สำหรับการใช้งานระยะสั้น
 ### เอกสารโครงการรองรับรูปแบบไฟล์ใดบ้าง
 Aspose.Tasks สำหรับ .NET รองรับรูปแบบต่างๆ รวมถึง MPP, XML และ CSV
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

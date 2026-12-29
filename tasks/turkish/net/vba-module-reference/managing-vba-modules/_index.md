@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/vba-module-reference/managing-vba-modules/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta VBA Modüllerini Yönetme
 
 ## giriiş
@@ -80,9 +76,3 @@ Kesinlikle! Aspose.Tasks, VBA modüllerinin kaynak kodunu yalnızca okumak için
 Evet, ücretsiz deneme sürümüne erişebilirsiniz[Burada](https://releases.aspose.com/).
 ### Aspose.Tasks ile ilgili herhangi bir konuda nasıl destek alabilirim veya yardım isteyebilirim?
 Ziyaret etmekten çekinmeyin[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) topluluk desteği için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

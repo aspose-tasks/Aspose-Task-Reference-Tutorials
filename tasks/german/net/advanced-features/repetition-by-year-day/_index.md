@@ -14,10 +14,6 @@ url: /de/net/advanced-features/repetition-by-year-day/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektmanagement-Aufgabenplanung mit Jahres‑Tag‑Wiederholung in Aspose.Tasks
 
 ## Einleitung
@@ -136,10 +132,3 @@ A: In der Tat, Aspose.Tasks ist darauf ausgelegt, den Bedürfnissen von Entwickl
 **Zuletzt aktualisiert:** 2026-04-03  
 **Getestet mit:** Aspose.Tasks 24.12 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

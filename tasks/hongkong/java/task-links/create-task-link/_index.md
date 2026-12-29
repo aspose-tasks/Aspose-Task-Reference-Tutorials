@@ -61,10 +61,6 @@ url: /zh-hant/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 建立專案管理任務相依性
 
 ## 介紹
@@ -173,9 +169,3 @@ System.out.println("Task Link Creation Process Completed Successfully");
 - [Create Tasks Aspose Java – Task Properties](/tasks/java/task-properties/)
 - [Project Management Baseline – Task Scheduling with Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [How to Create Resources – Resource Management with Aspose.Tasks for Java](/tasks/java/resource-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

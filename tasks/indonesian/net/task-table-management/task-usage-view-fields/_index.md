@@ -7,10 +7,6 @@ weight: 25
 url: /id/net/task-table-management/task-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengungkap Bidang Tampilan Penggunaan Tugas di Aspose.Tasks
 
 ## Perkenalan
@@ -70,9 +66,3 @@ Aspose.Tasks terutama berfokus pada aplikasi .NET. Namun, Anda dapat mengekspor 
  Ya, Anda dapat memperoleh lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/) untuk penggunaan jangka pendek.
 ### Format file apa yang didukung untuk dokumen proyek?
 Aspose.Tasks untuk .NET mendukung berbagai format, termasuk MPP, XML, dan CSV.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

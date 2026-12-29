@@ -7,10 +7,6 @@ weight: 17
 url: /zh-hant/net/rate-recurring-tasks/save-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中以各種格式儲存 MS 專案文件
 
 ## 介紹
@@ -61,9 +57,3 @@ project.Save(DataDir + "SaveProjectAsXLSX_out.xlsx", SaveFileFormat.XLSX);
 答：是的，臨時許可證可用於評估目的。您可以獲得一個[這裡](https://purchase.aspose.com/temporary-license/).
 ### Q：Aspose.Tasks 的定價是多少？
 答：定價資訊可以在 Aspose.Tasks 購買頁面找到[這裡](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

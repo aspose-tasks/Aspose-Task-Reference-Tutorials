@@ -78,10 +78,6 @@ url: /ru/java/calendars/create/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить календарь в MS Project с помощью Aspose.Tasks для Java
 
 ## Введение
@@ -197,10 +193,3 @@ A: Сообщество форума Aspose.Tasks — отличный ресу�
 - [Как определить будние дни в календарях MS Project – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Как установить календарь проекта в Java с Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Создать пользовательские исключения календаря с Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /vi/net/advanced-features/working-with-availability-periods/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm tài nguyên vào dự án và đặt khả dụng trong Aspose.Tasks
 
 ## Giới thiệu
@@ -134,10 +130,3 @@ A5: Có, giấy phép tạm thời có sẵn [here](https://purchase.aspose.com/
 **Last Updated:** 2026-04-06  
 **Tested With:** Đã kiểm tra với: Aspose.Tasks cho .NET (phiên bản ổn định mới nhất)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

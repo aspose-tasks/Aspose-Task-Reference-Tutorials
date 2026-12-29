@@ -9,10 +9,6 @@ url: /cs/net/advanced-concepts/loading-options/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Import souboru projektu – Možnosti načítání v Aspose.Tasks
 
 ## Introduction
@@ -184,10 +180,3 @@ A: Aspose.Tasks dostává pravidelné aktualizace, které přidávají funkce, z
 **Poslední aktualizace:** 2026-03-08  
 **Testováno s:** Aspose.Tasks 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

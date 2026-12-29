@@ -7,10 +7,6 @@ weight: 16
 url: /sv/net/resource-risk-analysis/resource-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samling av fält för resursanvändning i Aspose.Tasks
 
 ## Introduktion
@@ -73,9 +69,3 @@ A: Absolut! Aspose.Tasks för .NET tillhandahåller omfattande funktionalitet f�
  S: Ja, du kan få tillgång till en gratis testversion från[hemsida](https://releases.aspose.com/).
 ### F: Hur kan jag få en tillfällig licens för Aspose.Tasks för .NET?
  S: Du kan skaffa en tillfällig licens från[köpsidan](https://purchase.aspose.com/temporary-license/) i utvärderingssyfte.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 21
 url: /ru/net/project-management-integration/project-online-exceptions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление исключениями MS Project Online в Aspose.Tasks
 
 ## Введение
@@ -80,9 +76,3 @@ manager.CreateNewProject(project);
 О: Вы можете получить поддержку на форуме сообщества Aspose.Tasks.[здесь](https://forum.aspose.com/c/tasks/15).
 ### Вопрос: Как приобрести лицензию на Aspose.Tasks?
  О: Вы можете приобрести лицензию на Aspose.Tasks на сайте[страница покупки](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

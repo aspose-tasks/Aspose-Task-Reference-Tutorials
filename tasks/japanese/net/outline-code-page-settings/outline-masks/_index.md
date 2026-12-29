@@ -7,10 +7,6 @@ weight: 14
 url: /ja/net/outline-code-page-settings/outline-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks で Microsoft Project アウトライン マスクをマスターする
 
 ## 導入
@@ -82,9 +78,3 @@ A: 確かに、次のサイトにアクセスできます。[Aspose.Task フォ�
  A: もちろんです！ Aspose.Tasks の無料トライアルにアクセスできます。[ここ](https://releases.aspose.com/).
 ### Q: Aspose.Tasks の一時ライセンスはどこで取得できますか?
  A: 評価またはテストの目的で一時ライセンスが必要な場合は、取得できます。[ここ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

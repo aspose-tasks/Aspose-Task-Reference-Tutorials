@@ -78,10 +78,6 @@ url: /sv/java/calendars/create/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till kalender i MS Project med Aspose.Tasks för Java
 
 ## Introduktion
@@ -197,10 +193,3 @@ A: Aspose.Tasks‑community‑forumet är en utmärkt resurs: [Aspose.Tasks foru
 - [Hur man definierar veckodagar i MS Project‑kalendrar – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Hur man ställer in projektkalender i Java med Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Skapa anpassade kalenderundantag med Aspose.Tasks för Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

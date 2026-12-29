@@ -7,10 +7,6 @@ weight: 16
 url: /fr/net/text-view-configuration/timescale-tiers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuration des niveaux d'échelle de temps du diagramme de Gantt dans Aspose.Tasks
 
 ## Introduction
@@ -92,9 +88,3 @@ Absolument, Aspose.Tasks fournit des options de personnalisation étendues pour 
 Certes, vous pouvez explorer différents formats et styles de représentation d'échelle de temps afin de mieux s'adapter au contexte de votre projet.
 ### Existe-t-il un forum communautaire pour le support d'Aspose.Tasks ?
  Oui, visitez le[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) pour le soutien et les discussions de la communauté.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

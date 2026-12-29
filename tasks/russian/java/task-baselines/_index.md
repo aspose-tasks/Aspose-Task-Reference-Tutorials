@@ -64,10 +64,6 @@ url: /ru/java/task-baselines/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Базовые линии задач
 
 ## Введение
@@ -187,10 +183,3 @@ Aspose.Tasks может хранить до десяти отдельных ба
 - [Базовый план управления проектом – Планирование задач с Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Как установить длительность базовой линии в Aspose.Tasks for Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Создание MPP проекта Java – Изменение прогресса задачи с Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /id/net/rate-recurring-tasks/split-part-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kumpulkan Proyek MS Bagian Terpisah di Aspose.Tasks
 
 ## Perkenalan
@@ -72,9 +68,3 @@ J: Aspose.Tasks mendukung berbagai versi file MS Project, memastikan kompatibili
  J: Lisensi sementara dapat diperoleh dari[Di Sini](https://purchase.aspose.com/temporary-license/) untuk penggunaan jangka pendek.
 ### T: Di mana saya dapat mencari bantuan atau dukungan mengenai Aspose.Tasks?
  J: Anda dapat mengunjungi forum Aspose.Tasks[Di Sini](https://forum.aspose.com/c/tasks/15)untuk mencari bantuan dari komunitas atau tim dukungan Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

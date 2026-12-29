@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/time-recurrence-configuration/weekday-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 평일 마스터하기
 
 ## 소개
@@ -101,9 +97,3 @@ A: Aspose.Tasks는 주로 .NET 언어를 지원하지만 Java용 버전도 제�
  답: 다음을 참조하세요.[.NET 문서용 Aspose.Tasks](https://reference.aspose.com/tasks/net/) 자세한 정보를 보려면.
 ### Q: .NET용 Aspose.Tasks의 임시 라이선스를 어떻게 얻나요?
  A: 임시 라이센스는 다음 사이트에서 취득할 수 있습니다.[임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

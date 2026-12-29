@@ -58,10 +58,6 @@ url: /zh/net/calendar-scheduling/copy-options/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks 中的复制选项复制项目数据
 
 ## 简介
@@ -213,14 +209,8 @@ copyToOptions.CopyViewData = false;
 project.CopyTo(mppProject, copyToOptions);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [精通 Aspose.Tasks 项目数据](/tasks/net/project-management-integration/project-data/)
 - [精通 Aspose.Tasks 的 MS Project 保存选项](/tasks/net/saving-options/general-save-options/)
 - [Aspose.Tasks 日历与调度](/tasks/net/calendar-scheduling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

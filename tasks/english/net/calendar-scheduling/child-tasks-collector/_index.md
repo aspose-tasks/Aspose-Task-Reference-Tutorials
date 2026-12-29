@@ -14,10 +14,6 @@ keywords:
 - Aspose.Tasks API
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Child Tasks Collector in Aspose.Tasks
 
 ## Introduction
@@ -130,10 +126,3 @@ A: Certainly! A free trial is available from the [release page](https://releases
 **Last Updated:** 2026-04-13  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

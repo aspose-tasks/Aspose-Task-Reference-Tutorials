@@ -14,10 +14,6 @@ url: /ja/net/calendar-scheduling/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks カスタム フィールド タイプ – カレンダーとスケジューリング
 
 ## はじめに
@@ -228,10 +224,3 @@ Aspose.Tasks for .NET で期間を効果的に処理する方法を、ステッ�
 **最終更新日:** 2026-04-06  
 **テスト環境:** Aspose.Tasks 24.12 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

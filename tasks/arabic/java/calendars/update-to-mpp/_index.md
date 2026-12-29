@@ -79,10 +79,6 @@ url: /ar/java/calendars/update-to-mpp/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة أيام العطلة إلى التقويم وحفظه كملف MPP باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -229,15 +225,8 @@ System.out.println("Process completed Successfully");
 **تم الاختبار مع:** Aspose.Tasks for Java 24.12  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إضافة تقويم إلى المشروع باستخدام Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [كيفية تعريف أيام الأسبوع في تقاويم MS Project – Aspose.Tasks Java](/tasks/java/calendars/)
 - [إنشاء استثناءات تقويم مخصصة باستخدام Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

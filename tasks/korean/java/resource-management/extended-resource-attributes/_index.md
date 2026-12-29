@@ -61,10 +61,6 @@ url: /ko/java/resource-management/extended-resource-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.Tasks를 사용하여 확장 속성 만들기
 
 ## 소개
@@ -205,8 +201,3 @@ A: `resource.getExtendedAttributes()`를 호출하고 컬렉션을 순회하면�
 - [리소스 생성 방법 – Aspose.Tasks for Java를 사용한 리소스 관리](/tasks/java/resource-management/)
 - [사용자 정의 필드 만들기 Aspose - 확장 속성 처리](/tasks/java/project-management/extended-attributes/)
 - [프로젝트 생성 방법 – Aspose.Tasks를 사용한 새 작업 속성 설정](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

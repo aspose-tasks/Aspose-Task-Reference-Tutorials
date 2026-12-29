@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/time-recurrence-configuration/weekday-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Tasks 中的工作日
 
 ## 介紹
@@ -101,9 +97,3 @@ foreach (var weekDay in weekDaysArray)
 答：請參閱[.NET 文件的 Aspose.Tasks](https://reference.aspose.com/tasks/net/)獲取詳細資訊。
 ### Q：如何取得 Aspose.Tasks for .NET 的臨時授權？
 答：您可以從以下機構獲得臨時許可證：[臨時許可證頁面](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

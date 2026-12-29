@@ -62,10 +62,6 @@ url: /es/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear dependencias de tareas de gestión de proyectos en Aspose.Tasks
 
 ## Introducción
@@ -176,9 +172,3 @@ La enumeración `TaskLinkType` define el tipo de relación, como `FinishToStart`
 - [Crear tareas Aspose Java – Propiedades de la tarea](/tasks/java/task-properties/)
 - [Línea base de gestión de proyectos – Programación de tareas con Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Cómo crear recursos – Gestión de recursos con Aspose.Tasks para Java](/tasks/java/resource-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

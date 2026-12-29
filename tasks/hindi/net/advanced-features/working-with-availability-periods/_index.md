@@ -13,10 +13,6 @@ url: /hi/net/advanced-features/working-with-availability-periods/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोजेक्ट में रिसोर्स जोड़ें और Aspose.Tasks में उपलब्धता सेट करें
 
 ## परिचय
@@ -133,10 +129,3 @@ A5: हाँ, टेम्पररी लाइसेंस [यहाँ](htt
 **अंतिम अपडेट:** 2026-04-06  
 **परीक्षित संस्करण:** Aspose.Tasks for .NET (latest stable release)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

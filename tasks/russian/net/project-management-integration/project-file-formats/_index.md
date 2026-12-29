@@ -7,10 +7,6 @@ weight: 18
 url: /ru/net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение обработки файлов MS Project с помощью Aspose.Tasks
 
 ## Введение
@@ -58,9 +54,3 @@ Console.WriteLine("ProjectFileFormat: " + info.ProjectFileFormat);
 О: Да, вы можете работать с настраиваемыми полями проекта с помощью Aspose.Tasks и выполнять такие операции, как добавление, обновление или удаление настраиваемых полей.
 ### Вопрос: Могу ли я создавать отчеты по проекту с помощью Aspose.Tasks?
 О: Да, Aspose.Tasks позволяет программно создавать различные типы отчетов по проектам.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /pl/net/advanced-features/repetition-by-year-week-day/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Powtarzanie według roku, tygodnia, dnia w Aspose.Tasks
 
 ## Wprowadzenie
@@ -150,10 +146,3 @@ Opanowując **how to use Aspose.Tasks** w scenariuszu **Repetition by Year Week 
 **Ostatnia aktualizacja:** 2026-04-03  
 **Testowane z:** Aspose.Tasks 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

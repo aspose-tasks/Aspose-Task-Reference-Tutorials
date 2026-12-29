@@ -9,10 +9,6 @@ url: /ko/java/project-file-operations/replace-calendar/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 캘린더 교체 – MS Project 캘린더 추가
 
 ## 소개
@@ -143,10 +139,3 @@ A: 커뮤니티의 지원과 안내를 받으려면 Aspose.Tasks 포럼 [here](h
 **마지막 업데이트:** 2026-03-27  
 **테스트 환경:** Aspose.Tasks for Java 24.10  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

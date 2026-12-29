@@ -13,10 +13,6 @@ url: /hu/net/calendar-scheduling/calendar-exception-collection/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Állítsa be a szabványos naptárat és kezelje a kivételeket az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -171,10 +167,3 @@ Először a **szabványos naptár** beállításával, majd egyedi kivételek ho
 **Utoljára frissítve:** 2026-04-09  
 **Tesztelve:** Aspose.Tasks 24.12 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

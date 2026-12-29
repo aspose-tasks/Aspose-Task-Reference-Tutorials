@@ -7,10 +7,6 @@ weight: 16
 url: /zh/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 的服务器保存 MS 项目选项
 
 ## 介绍
@@ -77,9 +73,3 @@ manager.CreateNewProject(project, options);
 答：是的，您可以定制项目名称、超时和轮询间隔等保存选项来满足您的要求。
 ### 问：在哪里可以找到对 Aspose.Tasks 的支持？
 答：您可以在以下网站上找到支持和帮助：[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/project-management-integration/primavera-xml-reader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng MS Project Primavera XML Reader trong Aspose.Tasks
 
 ## Giới thiệu
@@ -64,9 +60,3 @@ Trả lời: Có, Aspose.Tasks cung cấp các tính năng mạnh mẽ để x�
  Đáp: Có, giấy phép tạm thời có sẵn để mua[đây](https://purchase.aspose.com/temporary-license/).
 ### Câu hỏi: Tôi có thể tìm tài liệu toàn diện về Aspose.Tasks ở đâu?
  A: Bạn có thể tham khảo tài liệu chi tiết[đây](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

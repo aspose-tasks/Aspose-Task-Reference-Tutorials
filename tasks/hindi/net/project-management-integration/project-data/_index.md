@@ -7,10 +7,6 @@ weight: 16
 url: /hi/net/project-management-integration/project-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ प्रोजेक्ट डेटा में महारत हासिल करना
 
 ## परिचय
@@ -98,9 +94,3 @@ project.Save(DataDir + "ProjectCreation_out.xml", SaveFileFormat.Xml);
 उत्तर: हां, Aspose.Tasks में आपको प्रोजेक्ट टाइमलाइन और संसाधन उपयोग को अनुकूलित करने में मदद करने के लिए उन्नत शेड्यूलिंग एल्गोरिदम शामिल हैं।
 ### प्रश्न: क्या Aspose.Tasks उपयोगकर्ताओं के लिए कोई सामुदायिक मंच है?
  उत्तर: हाँ, आप सहायक संसाधन पा सकते हैं और अन्य Aspose.Tasks उपयोगकर्ताओं के साथ जुड़ सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

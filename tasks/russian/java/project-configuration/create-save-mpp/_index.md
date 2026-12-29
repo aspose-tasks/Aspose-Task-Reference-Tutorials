@@ -71,10 +71,6 @@ url: /ru/java/project-configuration/create-save-mpp/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать mpp, создать пустой проект с Aspose.Tasks
 
 ## Введение
@@ -219,11 +215,3 @@ A: Aspose предлагает лицензии для разработчико�
 - [Как использовать Aspose.Tasks: создать и сохранить пустой проект в поток](/tasks/java/project-configuration/create-save-stream/)
 - [Как сохранить проект как PDF с Aspose.Tasks – Руководство по экспорту](/tasks/java/project-file-operations/save-as-pdf/)
 - [Установить дату начала проекта в MS Project с помощью Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

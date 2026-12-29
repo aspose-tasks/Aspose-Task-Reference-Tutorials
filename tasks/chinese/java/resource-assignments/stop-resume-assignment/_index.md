@@ -48,10 +48,6 @@ url: /zh/java/resource-assignments/stop-resume-assignment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何停止资源分配 Java – 使用 Aspose.Tasks 恢复
 
 ## 介绍
@@ -165,9 +161,3 @@ A: 当然。`Asn` 枚举为所有分配字段提供常量，例如 `Asn.START`�
 - [在 Aspose.Tasks 中创建资源分配](/tasks/java/resource-assignments/create-resource-assignments/)
 - [如何计算成本差异并使用 Aspose.Tasks 管理分配成本](/tasks/java/resource-assignments/assignment-cost/)
 - [如何向 Aspose.Tasks 中的资源分配添加备注](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

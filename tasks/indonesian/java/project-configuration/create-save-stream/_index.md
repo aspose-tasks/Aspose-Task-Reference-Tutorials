@@ -59,10 +59,6 @@ url: /id/java/project-configuration/create-save-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan aspose: membuat dan menyimpan proyek kosong ke stream
 
 ## Pendahuluan
@@ -188,11 +184,3 @@ A: Pustaka secara otomatis memvalidasi output terhadap skema resmi saat menyimpa
 - [Atur Tanggal Mulai Proyek di MS Project menggunakan Aspose.Tasks untuk Java](/tasks/java/project-properties/write-project-info/)
 - [Cara Menyimpan Proyek sebagai PDF dengan Aspose.Tasks – Panduan Ekspor](/tasks/java/project-file-operations/save-as-pdf/)
 - [Cara Membuat Proyek aspose.tasks – Atur Atribut Tugas Baru](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /ar/net/task-table-management/task-baseline-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مجموعة من الخطوط الأساسية للمهام في Aspose.Tasks
 
 ## مقدمة
@@ -74,9 +70,3 @@ for (var i = 0; i < baselines.Count; i++)
 ج: بالتأكيد! لديك سيطرة كاملة على التنسيق عند طباعة التفاصيل الأساسية، مما يسمح لك بتخصيصها وفقًا لمتطلباتك المحددة.
 ### س: أين يمكنني طلب المساعدة إذا واجهت مشكلات أو كانت لدي أسئلة إضافية؟
  ج: قم بزيارة[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15) للحصول على الدعم المخصص والمساعدة المجتمعية.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

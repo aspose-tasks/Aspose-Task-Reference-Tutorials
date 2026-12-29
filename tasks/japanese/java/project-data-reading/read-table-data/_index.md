@@ -38,10 +38,6 @@ url: /ja/java/project-data-reading/read-table-data/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks でテーブルフィールドを取得し、テーブルデータを読み取る方法
 
 ## はじめに
@@ -156,8 +152,3 @@ A: 各 `TableField` の `getVisible()` メソッド（新しいリリースで�
 - [Aspose.Tasks for Java を使用して Microsoft Project からプロジェクト情報を読み取る方法](/tasks/java/project-properties/read-project-info/)
 - [Aspose.Tasks for Java で Microsoft Project データベースを読み取る](/tasks/java/project-data-reading/read-project-database/)
 - [Java で Access データベースを読み取り: Aspose.Tasks を使用したプロジェクトデータの読み取り](/tasks/java/project-data-reading/read-access-database/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

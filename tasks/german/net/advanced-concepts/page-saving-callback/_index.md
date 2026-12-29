@@ -14,9 +14,7 @@ Also need to translate "## Quick Answers" etc.
 
 Now produce final content with all shortcodes and markdown.
 
-Let's craft final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final answer.
 
 # Implementieren des Page‑Saving‑Callbacks in Aspose.Tasks
 
@@ -149,10 +147,3 @@ A: Sie können das [Aspose.Tasks‑Forum](https://forum.aspose.com/c/tasks/15) f
 **Letzte Aktualisierung:** 2026-03-16  
 **Getestet mit:** Aspose.Tasks 24.12 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

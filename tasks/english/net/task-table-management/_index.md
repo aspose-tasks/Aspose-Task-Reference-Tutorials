@@ -7,10 +7,6 @@ weight: 29
 url: /net/task-table-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Task Management and Table Formatting
 
 ## Introduction
@@ -97,10 +93,3 @@ Explore Aspose.Tasks for .NET to effortlessly configure task start date types. O
 Explore Aspose.Tasks for .NET to effortlessly manage and visualize project data. Dive into Task Usage View Fields for enhanced project insights.
 ### [Collection of Task Usage View Fields in Aspose.Tasks](./task-usage-view-fields/)
 Explore Aspose.Tasks for .NET and learn how to configure task usage views. Customize timescale settings and enhance your project management visuals.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

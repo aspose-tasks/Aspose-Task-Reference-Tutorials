@@ -14,10 +14,6 @@ url: /th/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าชั่วโมงทำงานในคอลเลกชันปฏิทินของ Aspose.Tasks
 
 ในบทแนะนำนี้ คุณจะได้เรียนรู้วิธี **ตั้งค่าชั่วโมงทำงาน** และจัดการคอลเลกชันปฏิทินโดยใช้ Aspose.Tasks สำหรับ .NET ปฏิทินกำหนดวันทำงาน, วันหยุด, และข้อยกเว้น ดังนั้นการเชี่ยวชาญจึงทำให้คุณควบคุมกำหนดการของโครงการได้อย่างแม่นยำ เราจะยังแสดงวิธีนำเข้าปฏิทินจาก Microsoft Project, ลบปฏิทินจากโครงการ, และดึงปฏิทินตามชื่อ
@@ -205,10 +201,3 @@ A: ใช่—งานที่เชื่อมโยงกับปฏิ�
 **อัปเดตล่าสุด:** 2026-04-13  
 **ทดสอบด้วย:** Aspose.Tasks 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

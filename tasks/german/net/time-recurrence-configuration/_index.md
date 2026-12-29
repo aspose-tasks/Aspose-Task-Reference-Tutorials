@@ -7,10 +7,6 @@ weight: 33
 url: /de/net/time-recurrence-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Zeitkonfiguration und Wiederholungsmuster
 
 ## Einführung
@@ -64,9 +60,3 @@ Erfahren Sie, wie Sie Arbeitswochen mühelos in Aspose.Tasks für .NET konfiguri
 Erfahren Sie, wie Sie Arbeitswochen in Aspose.Tasks für .NET anpassen. Schritt-für-Schritt-Anleitung zum Erstellen personalisierter Projektkalender. Jetzt downloaden!
 ### [Konfigurieren jährlicher Wiederholungsmuster in Aspose.Tasks](./yearly-recurrence-patterns/)
 Erfahren Sie, wie Sie jährliche Wiederholungsmuster in Aspose.Tasks für .NET konfigurieren. Verbessern Sie Ihre Projektmanagementfähigkeiten mit dieser Schritt-für-Schritt-Anleitung.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

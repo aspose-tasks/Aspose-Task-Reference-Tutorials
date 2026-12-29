@@ -7,12 +7,7 @@ weight: 34
 url: /vi/net/file-format-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chọn định dạng tệp Aspose.Tasks
-
 
 ## Giới thiệu
 
@@ -33,9 +28,3 @@ Tóm lại, hướng dẫn tùy chọn định dạng tệp Aspose.Tasks của c
 Tìm hiểu cách định cấu hình các tùy chọn MS Project XAML trong Aspose.Tasks cho .NET. Nâng cao tính linh hoạt và tùy chỉnh trong quản lý dự án với hướng dẫn từng bước.
 ### [Định cấu hình tùy chọn XLSX trong Aspose.Tasks](./configuring-xlsx-options/)
 Tìm hiểu cách định cấu hình các tùy chọn MS Project XLSX trong Aspose.Tasks cho .NET. Tùy chỉnh các cột, mã hóa và dễ dàng hơn.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

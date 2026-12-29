@@ -65,10 +65,6 @@ url: /hi/java/task-baselines/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टास्क बेसलाइन
 
 ## परिचय
@@ -185,11 +181,3 @@ Aspose.Tasks for Java का उपयोग करके MS Project में �
 - [प्रोजेक्ट मैनेजमेंट बेसलाइन – टास्क शेड्यूलिंग Aspose.Tasks के साथ](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Aspose.Tasks for Java में बेसलाइन अवधि कैसे सेट करें](/tasks/java/task-baselines/task-baseline-duration/)
 - [MPP प्रोजेक्ट जावा बनाएं – Aspose.Tasks के साथ टास्क प्रोग्रेस बदलें](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /el/net/outline-code-page-settings/outline-values/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Project Outline Values με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -82,9 +78,3 @@ outline2.Values.Add(value2);
 Α: Ναι, μπορείτε να αγοράσετε μια προσωρινή άδεια χρήσης για το Aspose.Tasks από[εδώ](https://purchase.aspose.com/temporary-license/).
 ### Ε: Πού μπορώ να βρω λεπτομερή τεκμηρίωση για το Aspose.Tasks;
  Α: Μπορείτε να ανατρέξετε στην ολοκληρωμένη διαθέσιμη τεκμηρίωση[εδώ](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

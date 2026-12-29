@@ -69,10 +69,6 @@ url: /id/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lacak Anggaran Proyek dengan Jenis Akumulasi Biaya di Aspose.Tasks
 
 ## Pendahuluan
@@ -173,14 +169,8 @@ A: Tidak, perpustakaan saat ini hanya mendukung empat jenis bawaan; logika khusu
 **Diuji Dengan:** Aspose.Tasks 24.8 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Kalender dan Penjadwalan Aspose.Tasks](/tasks/net/calendar-scheduling/)
 - [Menangani Tarif MS Project dengan Aspose.Tasks untuk .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [Kelola Sumber Daya MS Project dengan Mudah menggunakan Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

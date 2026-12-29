@@ -7,10 +7,6 @@ weight: 23
 url: /nl/net/tasks-project-management/gridlines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pas rasterlijnen aan in MS Project voor Aspose.Tasks
 
 ## Invoering
@@ -119,9 +115,3 @@ A: Ja, Aspose.Tasks voor .NET biedt uitgebreide documentatie en ondersteuning vo
 ### V5: Is er een proefversie beschikbaar voor Aspose.Tasks voor .NET?
 
  A: Ja, u kunt een gratis proefversie downloaden van[Aspose.Tasks voor .NET van](https://forum.aspose.com/c/tasks/15). om de functies ervan te verkennen voordat u een aankoop doet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

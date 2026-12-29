@@ -14,9 +14,7 @@ weight: 13
 
 Now produce final content with all shortcodes and placeholders.
 
-Let's assemble.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's assemble.
 
 # aspose tasks java: Bezproblemowe odczytywanie danych MS Project Online
 
@@ -125,10 +123,3 @@ for (ProjectInfo p : reader.getProjectList()) {
 **Ostatnia aktualizacja:** 2026-02-18  
 **Testowano z:** Aspose.Tasks for Java 24.11 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

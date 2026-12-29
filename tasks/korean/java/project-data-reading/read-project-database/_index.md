@@ -70,10 +70,6 @@ url: /ko/java/project-data-reading/read-project-database/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로젝트를 PDF로 저장하고 Aspose.Tasks for Java로 Microsoft Project 데이터베이스 읽기
 
 ## 소개
@@ -203,11 +199,3 @@ A: 추가 도움이 필요하면 Aspose.Tasks 포럼을 방문하거나 웹사�
 - [Aspose.Tasks로 프로젝트를 PDF로 저장 – 내보내기 가이드](/tasks/java/project-file-operations/save-as-pdf/)
 - [Aspose.Tasks for Java로 작업 시트 렌더링 – 프로젝트를 PDF로 저장](/tasks/java/task-properties/render-task-sheet/)
 - [Aspose.Tasks에서 프로젝트를 PDF로 내보내고 작업 목록과 바닥글 사이 간격 줄이기](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/resource-risk-analysis/managing-resource-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση συλλογής πόρων έργου στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -105,9 +101,3 @@ foreach (var rsc in list)
 ### Ε: Είναι διαθέσιμη τεχνική υποστήριξη για τους χρήστες του Aspose.Tasks;
 
  Α: Ναι, οι χρήστες του Aspose.Tasks μπορούν να έχουν πρόσβαση σε τεχνική υποστήριξη μέσω του φόρουμ[εδώ](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 23
 url: /tr/net/resource-risk-analysis/managing-risk-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Project Risk Modellerini Yönetme
 
 ## giriiş
@@ -126,9 +122,3 @@ C: Kesinlikle, Aspose.Tasks, her projenin kendine özgü ihtiyaçlarına uyacak 
 ### S5: Aspose.Tasks'ın deneme sürümü mevcut mu?
 
  C: Evet, Aspose.Tasks'ın ücretsiz deneme sürümüne şu adresten erişebilirsiniz:[İnternet sitesi](https://releases.aspose.com/) Bir satın alma işlemi yapmadan önce özelliklerini keşfetmek için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

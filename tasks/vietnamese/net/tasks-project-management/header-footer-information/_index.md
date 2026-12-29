@@ -7,10 +7,6 @@ weight: 29
 url: /vi/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất thông tin đầu trang và chân trang bằng Aspose.Tasks
 
 ## Giới thiệu
@@ -76,9 +72,3 @@ Có, Aspose.Tasks hỗ trợ nhiều định dạng tệp dự án khác nhau, b
  Bạn có thể tìm tài liệu về Aspose.Tasks[đây](https://reference.aspose.com/tasks/net/).
 ### Làm cách nào tôi có thể nhận được hỗ trợ cho Aspose.Tasks?
  Bạn có thể nhận hỗ trợ cho Aspose.Tasks bằng cách truy cập[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

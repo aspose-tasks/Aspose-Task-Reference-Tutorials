@@ -66,10 +66,6 @@ url: /ko/java/calendars/read-work-weeks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 MS 캘린더에서 작업 주 읽는 방법
 
 ## 소개
@@ -180,16 +176,8 @@ A: Aspose 커뮤니티 포럼이 가장 좋은 곳입니다: [Aspose.Tasks forum
 **테스트 환경:** Aspose.Tasks for Java 24.12 (작성 시 최신)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Tasks for Java를 사용하여 프로젝트에 캘린더 추가](/tasks/java/calendars/create/)
 - [Aspose.Tasks를 사용한 캘린더 예외 가져오기 – Java 튜토리얼](/tasks/java/calendar-exceptions/retrieve/)
 - [MS Project에서 Aspose.Tasks로 캘린더 설정 및 요일 정의 방법](/tasks/java/calendars/define-weekdays/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

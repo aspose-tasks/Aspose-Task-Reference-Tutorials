@@ -64,10 +64,6 @@ url: /vi/java/resource-management/set-resource-properties/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm tài nguyên ms project và đặt tỷ lệ trong Aspose.Tasks
 
 ## Giới thiệu
@@ -169,11 +165,3 @@ A: Mua giấy phép đầy đủ từ [purchase page](https://purchase.aspose.co
 - [Cách tạo tài nguyên – Quản lý tài nguyên với Aspose.Tasks cho Java](/tasks/java/resource-management/)
 - [Thêm tài nguyên vào dự án với Aspose.Tasks cho Java](/tasks/java/resource-management/create-resources/)
 - [Cách thêm tài nguyên vào dự án và xử lý thuộc tính độ trễ cân bằng trong Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

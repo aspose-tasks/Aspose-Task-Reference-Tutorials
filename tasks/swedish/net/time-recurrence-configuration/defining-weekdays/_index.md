@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/time-recurrence-configuration/defining-weekdays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra veckodagar i Aspose.Tasks för .NET
 
 ## Introduktion
@@ -122,9 +118,3 @@ Använd lämpliga metoder från Aspose.Tasks-biblioteket för att ta bort veckod
 Ja, eventuella ändringar av veckodagar återspeglas i projektfilen när de sparas.
 ### Kan jag använda Aspose.Tasks med andra programmeringsspråk?
 Aspose.Tasks stöder olika programmeringsspråk, men exemplen här är specifikt för .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

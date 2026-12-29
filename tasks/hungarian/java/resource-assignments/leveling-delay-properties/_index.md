@@ -39,10 +39,6 @@ url: /hu/java/resource-assignments/leveling-delay-properties/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erőforrás-hozzárendelés létrehozása az Aspose.Tasks for Java segítségével
 
 Ebben az átfogó útmutatóban megtanulja, **hogyan hozhat létre erőforrás-hozzárendelést aspotasks** az Aspose.Tasks könyvtár Java-hoz használatával. Akár egy egyedi ütemező motoron dolgozik, tömeges projektfrissítéseket automatizál, vagy egyszerűen csak Microsoft Project fájlokat kell manipulálnia asztali alkalmazás nélkül, ezen lépések elsajátítása lehetővé teszi, hogy projektadatai pontosak és teljesen irányíthatóak legyenek.
@@ -174,10 +170,3 @@ A: Kérjen ideiglenes licencet a [ideiglenes licenc oldalról](https://purchase.
 - [Erőforrás-hozzárendelések létrehozása az Aspose.Tasks-ben](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Erőforrás-hozzárendelés költségvetés kezelése Java-ban az Aspose.Tasks használatával](/tasks/java/resource-assignments/assignment-budget/)
 - [Hogyan állítsuk le a hozzárendelést és folytassuk az erőforrás-hozzárendeléseket az Aspose.Tasks-ben](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ja/java/project-file-operations/weekday-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks の平日プロパティで月ごとの日数を変更する
 
 ## はじめに
@@ -122,10 +118,3 @@ A: はい、購入前に機能を試すために、公式[ウェブサイト](ht
 **最終更新日:** 2026-03-29  
 **テスト環境:** Aspose.Tasks for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ar/net/advanced-features/assignment-view-column/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة أعمدة مخصصة متعددة إلى عرض التعيينات في Aspose.Tasks
 
 ## المقدمة
@@ -143,10 +139,3 @@ project.Save(OutDir + "UsingSpreadsheet2003SaveOptions_out.xml", options);
 **آخر تحديث:** 2026-03-19  
 **تم الاختبار مع:** Aspose.Tasks 24.12 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

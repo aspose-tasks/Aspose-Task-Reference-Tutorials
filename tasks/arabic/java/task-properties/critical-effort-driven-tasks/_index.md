@@ -51,10 +51,6 @@ url: /ar/java/task-properties/critical-effort-driven-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة المهام الحرجة والمستندة إلى الجهد في Java باستخدام Aspose.Tasks
 
 ## إجابات سريعة
@@ -177,11 +173,3 @@ for (Task tsk : collector.getTasks()) {
 - [المسار الحرج MS Project – Aspose.Tasks Java Tutorial](/tasks/java/project-management/critical-path/)
 - [إنشاء تبعيات مهام إدارة المشروع في Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [إدارة المشروع Java: نسبة إكمال المهمة باستخدام Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

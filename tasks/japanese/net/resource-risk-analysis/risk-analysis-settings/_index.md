@@ -7,10 +7,6 @@ weight: 19
 url: /ja/net/resource-risk-analysis/risk-analysis-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での MS プロジェクトのリスク分析の構成
 
 ## 導入
@@ -118,9 +114,3 @@ A: もちろん、Aspose.Tasks は他の .NET アプリケーションとシー�
 A: はい、Aspose.Tasks は、ユーザーがその機能を効果的に活用し、発生した問題を解決できるように、包括的なドキュメント、チュートリアル、専用のサポート フォーラムを提供しています。
 ### Q: Aspose.Tasks の試用版はありますか?
 A: はい、ユーザーは、Aspose.Tasks の無料試用版を利用して、購入する前にその機能を調べ、プロジェクト要件への適合性を判断できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 28
 url: /el/net/rate-recurring-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Rate Management και Recurring Tasks
-
 
 ## Εισαγωγή
 
@@ -73,9 +68,3 @@ url: /el/net/rate-recurring-tasks/
 Μάθετε πώς να χειρίζεστε αποτελεσματικά τα διαχωρισμένα εξαρτήματα του MS Project με το Aspose.Tasks για .NET. Βελτιώστε τη ροή εργασιών διαχείρισης του έργου σας.
 ### [Συλλέξτε το MS Project of Split Parts στο Aspose.Tasks](./split-part-collection/)
 Μάθετε πώς να συλλέγετε διαχωρισμένα μέρη στο MS Project χρησιμοποιώντας το Aspose.Tasks για .NET. Αυτό το περιεκτικό σεμινάριο σας καθοδηγεί βήμα προς βήμα στη διαδικασία.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

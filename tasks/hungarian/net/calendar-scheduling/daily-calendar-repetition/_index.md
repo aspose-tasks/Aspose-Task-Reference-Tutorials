@@ -7,10 +7,6 @@ weight: 25
 url: /hu/net/calendar-scheduling/daily-calendar-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Napi naptári ismétlés az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -123,9 +119,3 @@ V1: Igen, az egyes ismétlések időtartamát igénye szerint módosíthatja a k
 ### 5. kérdés: Elérhető az Aspose.Tasks próbaverziója?
 
  5. válasz: Igen, igénybe veheti az Aspose.Tasks ingyenes próbaverzióját[itt](https://releases.aspose.com/) hogy vásárlás előtt ismerkedjen meg funkcióival.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

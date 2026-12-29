@@ -7,10 +7,6 @@ weight: 23
 url: /id/net/tasks-project-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Manajemen dan Kustomisasi Proyek
 
 ## Perkenalan
@@ -136,9 +132,3 @@ Jelajahi cara memanipulasi file MS Project secara terprogram di .NET menggunakan
 Pelajari cara mengelola kumpulan Proyek MS Kriteria Grup menggunakan Aspose.Tasks untuk .NET. Panduan langkah demi langkah untuk pengembang.
 ### [Ekstrak Informasi Header dan Footer dengan Aspose.Tasks](./header-footer-information/)
 Pelajari cara mengekstrak info header & footer dari file MS Project menggunakan Aspose.Tasks untuk .NET. Solusi yang mudah, efisien, dan ramah pengembang.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

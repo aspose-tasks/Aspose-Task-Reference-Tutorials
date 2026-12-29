@@ -68,10 +68,6 @@ url: /sv/java/task-links/predecessor-successor-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera projektuppgiftsberoenden via Aspose.Tasks för Java
 
 ## Introduktion
@@ -171,11 +167,3 @@ A: Ja, ladda ner en gratis provversion från [Aspose free trial page](https://re
 - [Skapa projektledningsuppgiftsberoenden i Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Ställ in projektets startdatum och hantera föräldra- och barnuppgifter i Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Läs och ange uppgiftsprioriteringar med Aspose.Tasks för Java](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

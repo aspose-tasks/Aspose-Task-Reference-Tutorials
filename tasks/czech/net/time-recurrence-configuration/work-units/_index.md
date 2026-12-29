@@ -7,10 +7,6 @@ weight: 15
 url: /cs/net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí práce s pracovními jednotkami v Aspose.Tasks
 
 ## Úvod
@@ -63,9 +59,3 @@ Závěrem lze říci, že Aspose.Tasks for .NET umožňuje vývojářům bezprob
  Získejte dočasnou licenci pro Aspose.Tasks návštěvou[dočasná licenční stránka](https://purchase.aspose.com/temporary-license/).
 ### Jaké výhody nabízí Aspose.Tasks pro manipulaci s pracovními jednotkami?
 Aspose.Tasks poskytuje robustní sadu funkcí pro práci s pracovními jednotkami a umožňuje přesnou kontrolu nad časovými osami projektů, alokací zdrojů a celkovou správou projektu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

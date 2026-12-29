@@ -13,9 +13,7 @@ weight: 19
 
 Make sure bold formatting preserved.
 
-Let's craft final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final answer.
 
 # Microsoft Project 데이터베이스에 대한 Aspose.Tasks 설정
 
@@ -133,10 +131,3 @@ A: 연결 문자열에서 `ConnectTimeout` 값을 늘리고 필요에 따라 프
 **마지막 업데이트:** 2026-03-14  
 **테스트 환경:** Aspose.Tasks 24.12 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

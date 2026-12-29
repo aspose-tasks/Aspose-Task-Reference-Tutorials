@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/outline-code-page-settings/outline-values/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az MS Project Outline értékek elsajátítása az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -82,9 +78,3 @@ V: Igen, az Aspose.Tasks kompatibilis a különböző .NET-keretrendszerekkel, r
 V: Igen, vásárolhat ideiglenes licencet az Aspose.Tasks számára a következőtől:[itt](https://purchase.aspose.com/temporary-license/).
 ### K: Hol találom az Aspose.Tasks részletes dokumentációját?
  V: Tekintse meg a rendelkezésre álló átfogó dokumentációt[itt](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

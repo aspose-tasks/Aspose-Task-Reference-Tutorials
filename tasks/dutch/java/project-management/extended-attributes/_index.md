@@ -7,10 +7,6 @@ weight: 13
 url: /nl/java/project-management/extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwerk uitgebreide attributen in Aspose.Tasks-projecten
 
 ## Invoering
@@ -92,9 +88,3 @@ A: Absoluut, met Aspose.Tasks kunt u aangepaste uitgebreide attribuuttypen defin
  A: U kunt uitgebreide documentatie vinden op de Aspose.Tasks-website[documentatie](https://reference.aspose.com/tasks/java/).
 ### Vraag: Is er technische ondersteuning beschikbaar voor Aspose.Tasks-gebruikers?
  A: Ja, u kunt toegang krijgen tot technische ondersteuning via het Aspose.Tasks-forum[website](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

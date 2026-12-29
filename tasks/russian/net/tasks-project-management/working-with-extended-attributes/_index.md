@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/tasks-project-management/working-with-extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управляйте расширенными атрибутами MS Project с помощью Aspose.Tasks
 
 ## Введение
@@ -78,9 +74,3 @@ foreach (var task in project.RootTask.Children)
 Да, Aspose.Tasks для .NET предоставляет широкие возможности для настройки расширенных атрибутов в соответствии с конкретными потребностями вашего проекта.
 ### Где я могу получить поддержку, если у меня возникнут какие-либо проблемы при использовании Aspose.Tasks для .NET?
  Вы можете получить поддержку на форуме сообщества Aspose.Tasks.[здесь](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /zh-hant/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 的伺服器保存 MS 項目選項
 
 ## 介紹
@@ -77,9 +73,3 @@ manager.CreateNewProject(project, options);
 答：是的，您可以自訂專案名稱、逾時和輪詢間隔等儲存選項來滿足您的要求。
 ### Q：在哪裡可以找到對 Aspose.Tasks 的支援？
 答：您可以在以下網站上找到支援和協助：[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

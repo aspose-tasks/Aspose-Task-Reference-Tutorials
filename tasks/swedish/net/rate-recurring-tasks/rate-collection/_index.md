@@ -7,10 +7,6 @@ weight: 11
 url: /sv/net/rate-recurring-tasks/rate-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master MS Project Rates med Aspose.Tasks
 
 ## Introduktion
@@ -116,9 +112,3 @@ S: Absolut, Aspose.Tasks för .NET stöder att arbeta med MS Project-filer av ol
 S: Ja, du kan använda en gratis testversion av Aspose.Tasks för .NET för att utvärdera dess funktioner och kompatibilitet med dina krav.
 ### F: Hur kan jag köpa en licens för Aspose.Tasks för .NET?
  S: Du kan köpa en licens för Aspose.Tasks för .NET från[hemsida](https://purchase.aspose.com/temporary-license/)som ger flexibla licensalternativ för att passa dina behov.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

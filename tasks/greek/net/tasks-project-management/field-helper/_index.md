@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/tasks-project-management/field-helper/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Field Helper MS Project Integration στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -80,9 +76,3 @@ Console.WriteLine("Title for Tsk.PercentWorkComplete: " + FieldHelper.GetDefault
 ### Ε5: Πού μπορώ να αγοράσω άδεια χρήσης για το Aspose.Tasks για .NET;
 
  Α: Μπορείτε να αγοράσετε μια άδεια χρήσης για το Aspose.Tasks για .NET από τον ιστότοπο Aspose[εδώ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

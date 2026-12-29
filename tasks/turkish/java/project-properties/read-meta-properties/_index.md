@@ -14,10 +14,6 @@ url: /tr/java/project-properties/read-meta-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.Tasks Kullanarak Proje Özelliklerini Okuma
 
 ## Giriş
@@ -129,10 +125,3 @@ for (BuiltInProjectProperty property : project.getBuiltInProps()) {
 **Son Güncelleme:** 2026-04-24  
 **Test Edilen:** Aspose.Tasks for Java (latest release)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

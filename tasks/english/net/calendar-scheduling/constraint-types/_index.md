@@ -46,10 +46,6 @@ schemas:
     answer: You can get support by visiting their [forum](https://forum.aspose.com/c/tasks/15).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Constraint Type C# with Aspose.Tasks
 
 When you need to **set constraint type C#** in a project schedule, Aspose.Tasks for .NET gives you a clean, programmatic way to control task dates. In this tutorial we’ll walk through the exact steps—loading a project, applying a constraint, and saving the result—so you can manage both simple and complex schedules with confidence.
@@ -150,8 +146,6 @@ A: You can get support by visiting their [forum](https://forum.aspose.com/c/task
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -164,8 +158,3 @@ using Aspose.Tasks.Visualization;
 - [Aspose.Tasks Calendar and Scheduling](/tasks/net/calendar-scheduling/)
 - [Configuring Task Start Date Types in Aspose.Tasks](/tasks/net/task-table-management/task-start-date-types/)
 - [Retrieve MS Project File Information in Aspose.Tasks](/tasks/net/project-management-integration/project-file-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

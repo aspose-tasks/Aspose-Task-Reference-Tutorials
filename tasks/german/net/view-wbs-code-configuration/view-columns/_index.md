@@ -7,10 +7,6 @@ weight: 12
 url: /de/net/view-wbs-code-configuration/view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beherrschen von MS Project-Ansichtsspalten mit Aspose.Tasks für .NET
 
 ## Einführung
@@ -86,9 +82,3 @@ A: Aspose.Tasks konzentriert sich hauptsächlich auf Microsoft Project-Dateien. 
  A: Die`MyTextStyleCallback` Der Kurs zeigt, wie Textstile für eine verbesserte visuelle Darstellung in bestimmten Ansichten angepasst werden.
 ### F: Wo finde ich zusätzliche Ressourcen und Dokumentation für Aspose.Tasks?
  A: Siehe[Aspose.Tasks-Dokumentation](https://reference.aspose.com/tasks/net/) für ausführliche Anleitung und Ressourcen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

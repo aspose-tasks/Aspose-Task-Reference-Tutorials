@@ -8,10 +8,6 @@ url: /net/advanced-concepts/msp-database-settings/
 date: 2026-03-14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Settings for Microsoft Project Database in Aspose.Tasks
 
 ## Introduction
@@ -128,10 +124,3 @@ A: Increase the `ConnectTimeout` value in the connection string and consider loa
 **Last Updated:** 2026-03-14  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

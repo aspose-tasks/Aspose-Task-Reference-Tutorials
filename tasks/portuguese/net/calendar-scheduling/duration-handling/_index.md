@@ -7,10 +7,6 @@ weight: 30
 url: /pt/net/calendar-scheduling/duration-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tratamento de duração em Aspose.Tasks
 
 ## Introdução
@@ -162,9 +158,3 @@ A4: Sim, Aspose.Tasks oferece suporte à leitura e gravação de arquivos do Mic
 ### Q5: Existe uma versão de teste disponível para Aspose.Tasks for .NET?
 
 A5: Sim, você pode obter uma avaliação gratuita do Aspose.Tasks for .NET em[aqui](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

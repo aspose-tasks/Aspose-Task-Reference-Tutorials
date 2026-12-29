@@ -57,10 +57,6 @@ url: /tr/java/project-file-operations/save-data-to-excel/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java ile MPP'yi Excel'e Nasıl Dışa Aktarılır
 
 ## Giriş
@@ -162,9 +158,3 @@ Bu rehberde, Aspose.Tasks for Java kullanarak **MPP'yi Excel'e nasıl dışa akt
 - [MPP Dosyası Nasıl Oluşturulur – Aspose.Tasks ile Boş Proje Oluşturma ve MPP Formatında Kaydetme](/tasks/java/project-configuration/create-save-mpp/)
 - [Projeyi Şablon, CSV ve Metin Olarak Kaydet – Aspose.Tasks for Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [MS Project'te Proje Başlangıç Tarihini Aspose.Tasks for Java ile Ayarlama](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

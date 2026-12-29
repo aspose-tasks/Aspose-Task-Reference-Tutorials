@@ -7,10 +7,6 @@ weight: 25
 url: /ar/net/tasks-project-management/grouping-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تجميع مهام مشروع MS بكفاءة باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -90,9 +86,3 @@ foreach (var criterion in group.GroupCriteria)
 بالتأكيد، يوفر Aspose.Tasks خيارات لتخصيص مظهر المهام المجمعة، بما في ذلك ألوان الخلايا والخطوط والأنماط.
 ### أين يمكنني العثور على دعم لـ Aspose.Tasks لـ .NET؟
  يمكنك العثور على الدعم والمساعدة لـ Aspose.Tasks لـ .NET في[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

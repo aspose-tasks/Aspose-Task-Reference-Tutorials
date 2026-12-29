@@ -61,10 +61,6 @@ url: /id/java/resource-assignments/add-extended-attributes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Manipulasi MS Project dengan Aspose.Tasks untuk Java
 
 ## Pendahuluan
@@ -173,15 +169,8 @@ A: Ya, lisensi sementara tersedia untuk penggunaan jangka pendek. Anda dapat men
 **Diuji Dengan:** Aspose.Tasks untuk Java 24.12 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Menambahkan Catatan ke Penugasan Sumber Daya di Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Cara Membaca Skala Tarif dan Menulis Skala Tarif untuk Penugasan Sumber Daya di Aspose.Tasks](/tasks/java/resource-assignments/read-write-rate-scale/)
 - [Cara Menambahkan Sumber Daya ke Proyek dan Menangani Properti Penundaan Leveling di Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

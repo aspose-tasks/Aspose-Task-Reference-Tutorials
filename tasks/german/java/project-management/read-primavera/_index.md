@@ -15,10 +15,6 @@ url: /de/java/project-management/read-primavera/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project von Primavera mit Aspose.Tasks für Java lesen
 
 ## Einführung
@@ -142,10 +138,3 @@ Sie haben nun gelernt, **wie man Primavera‑XML**‑Dateien liest und detaillie
 **Zuletzt aktualisiert:** 2026-04-24  
 **Getestet mit:** Aspose.Tasks for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

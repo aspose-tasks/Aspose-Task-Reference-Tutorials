@@ -14,10 +14,6 @@ url: /el/net/advanced-features/repetition-by-month-week-day/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε επανάληψη στο Aspose.Tasks (Μήνας, Εβδομάδα, Ημέρα)
 
 ## Εισαγωγή
@@ -151,10 +147,3 @@ project.Save(DataDir + "CanAddRecurringTask_Months_WeekDay_EndByRecurrenceRange_
 **Τελευταία ενημέρωση:** 2026-04-01  
 **Δοκιμάστηκε με:** Aspose.Tasks 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

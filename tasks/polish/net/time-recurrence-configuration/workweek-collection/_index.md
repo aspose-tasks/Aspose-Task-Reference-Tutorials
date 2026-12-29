@@ -7,10 +7,6 @@ weight: 17
 url: /pl/net/time-recurrence-configuration/workweek-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosuj tygodnie pracy w Aspose.Tasks
 
 ## Wstęp
@@ -88,9 +84,3 @@ Tak, Aspose.Tasks obsługuje .NET Core.
 Absolutnie Aspose.Tasks umożliwia zapisanie projektu w różnych formatach, w tym Microsoft Project.
 ### Gdzie mogę szukać pomocy w przypadku zapytań związanych z Aspose.Tasks?
  Odwiedzić[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) za jakiekolwiek wsparcie lub pomoc.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

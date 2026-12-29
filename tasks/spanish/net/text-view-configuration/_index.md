@@ -7,10 +7,6 @@ weight: 30
 url: /es/net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración de vista y texto de Aspose.Tasks
 
 ## Introducción
@@ -59,9 +55,3 @@ Explore la recopilación de datos en fases temporales en Aspose.Tasks para .NET.
 Explore Aspose.Tasks para .NET para configurar niveles de escala de tiempo en su vista de diagrama de Gantt para una visualización precisa de la línea de tiempo del proyecto.
 ### [Configurar vistas de uso en Aspose.Tasks](./usage-views/)
 Aprenda a configurar vistas de uso de tareas en Aspose.Tasks para .NET. Mejore la visualización del proyecto con pasos detallados. ¡Descarga la biblioteca ahora!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

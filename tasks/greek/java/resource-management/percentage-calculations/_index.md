@@ -36,10 +36,6 @@ url: /el/java/resource-management/percentage-calculations/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # υπολογισμός ποσοστού πόρων java με Aspose.Tasks
 
 ## Εισαγωγή
@@ -157,12 +153,3 @@ if (res.get(Rsc.NAME) != null) {
 - [Προσθήκη πόρου στο έργο με Aspose.Tasks για Java](/tasks/java/resource-management/create-resources/)
 - [Διαχείριση Κόστους Πόρων MS Project με Aspose.Tasks για Java](/tasks/java/resource-management/resource-cost/)
 - [Υπολογισμοί Ποσοστού Ολοκλήρωσης για Εργασίες στο Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -15,9 +15,7 @@ Also "## Frequently Asked Questions" we also translate to "## Veelgestelde Vrage
 
 Make sure to keep markdown formatting.
 
-Now produce final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final answer.
 
 # Maak Maandelijkse Terugkerende Taak Met Aspose.Tasks
 
@@ -168,10 +166,3 @@ A: De bibliotheek slaat datums op in UTC; je kunt ze indien nodig omzetten naar 
 **Laatst bijgewerkt:** 2026-03-08  
 **Getest met:** Aspose.Tasks 24.11 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

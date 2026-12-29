@@ -7,10 +7,6 @@ weight: 10
 url: /de/net/outline-code-page-settings/outline-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwalten Sie Projektgliederungscodes in Aspose.Tasks für .NET
 
 ## Einführung
@@ -77,9 +73,3 @@ A: Ja, für die kommerzielle Nutzung von Aspose.Tasks ist eine gültige Lizenz e
 A: Ja, Sie können eine kostenlose Testversion von Aspose.Tasks von der Website herunterladen, um die Funktionen und Fähigkeiten zu testen.
 ### F: Wo kann ich Unterstützung für Aspose.Tasks erhalten?
  A: Sie können Unterstützung für Aspose.Tasks erhalten, indem Sie das Forum unter besuchen[Aspose.Tasks-Forum](https://forum.aspose.com/c/tasks/15).## Vollständiger Quellcode
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

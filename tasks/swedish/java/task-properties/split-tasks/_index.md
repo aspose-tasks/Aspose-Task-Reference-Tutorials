@@ -11,9 +11,7 @@ weight: 29
 
  lines.
 
-Let's craft final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final answer.
 
 # Så delar du upp uppgifter i Aspose.Tasks
 
@@ -140,10 +138,3 @@ Du kan skaffa en tillfällig licens via [this link](https://purchase.aspose.com/
 **Senast uppdaterad:** 2026-02-26  
 **Testad med:** Aspose.Tasks for Java 24.11  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

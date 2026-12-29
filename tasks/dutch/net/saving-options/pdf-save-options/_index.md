@@ -7,10 +7,6 @@ weight: 13
 url: /nl/net/saving-options/pdf-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Moeiteloze conversie van MS Project naar PDF in Aspose.Tasks
 
 ## Invoering
@@ -77,9 +73,3 @@ A: Absoluut, u kunt het proces van het converteren van meerdere projectbestanden
 A: Ja, naast PDF kunt u Microsoft Project-bestanden converteren naar verschillende formaten, waaronder XLSX, HTML en afbeeldingen.
 ### Vraag: Is er technische ondersteuning beschikbaar voor Aspose.Tasks voor .NET?
  A: Ja, u kunt technische ondersteuning krijgen via het Aspose.Tasks-forum[hier](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

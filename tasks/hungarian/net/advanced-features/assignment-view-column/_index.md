@@ -10,10 +10,6 @@ url: /hu/net/advanced-features/assignment-view-column/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több egyéni oszlop hozzáadása a hozzárendelés nézethez az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -144,10 +140,3 @@ Az `AssignmentViewColumn` konstruktor második paramétere szabályozza az oszlo
 **Utoljára frissítve:** 2026-03-19  
 **Tesztelve:** Aspose.Tasks 24.12 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

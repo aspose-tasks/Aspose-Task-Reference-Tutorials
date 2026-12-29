@@ -7,10 +7,6 @@ weight: 23
 url: /pt/net/resource-risk-analysis/managing-risk-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciando padrões de risco do MS Project em Aspose.Tasks
 
 ## Introdução
@@ -126,9 +122,3 @@ R: Com certeza, o Aspose.Tasks permite ampla personalização de padrões de ris
 ### Q5: Existe uma versão de teste disponível para Aspose.Tasks?
 
  R: Sim, você pode acessar uma avaliação gratuita do Aspose.Tasks no[local na rede Internet](https://releases.aspose.com/) para explorar seus recursos antes de fazer uma compra.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

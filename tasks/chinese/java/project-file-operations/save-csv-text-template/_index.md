@@ -47,10 +47,6 @@ url: /zh/java/project-file-operations/save-csv-text-template/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for Java 将 MPP 导出为 CSV、文本和模板
 
 ## 介绍
@@ -174,8 +170,3 @@ A: 它是完全跨平台的，可在 Windows、macOS 和 Linux 上运行，支�
 - [如何创建 MPP 文件 – 使用 Aspose.Tasks 创建并保存空项目为 MPP 格式](/tasks/java/project-configuration/create-save-mpp/)
 - [加载 MPP 文件 Java - 使用 Aspose.Tasks 管理项目属性](/tasks/java/project-management/default-properties/)
 - [如何使用 Aspose.Tasks for Java 将 MPP 导出为 Excel](/tasks/java/project-file-operations/save-data-to-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

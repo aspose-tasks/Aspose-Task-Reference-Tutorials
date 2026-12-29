@@ -52,10 +52,6 @@ url: /pl/java/formulas/evaluation-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać rozszerzony atrybut w formułach Aspose.Tasks
 
 ## Wprowadzenie
@@ -165,10 +161,3 @@ Postępując zgodnie z tymi krokami, nauczyłeś się, jak **create project obje
 - [Niestandardowe kolumny i rozszerzone atrybuty w zarządzaniu projektami Java](/tasks/java/project-management/extended-attributes/)
 - [Odczyt rozszerzonych atrybutów zadań za pomocą Aspose.Tasks for Java](/tasks/java/task-properties/extended-task-attributes/)
 - [Jak używać Aspose.Tasks for Java – Dodaj rozszerzone atrybuty do przydziałów zasobów](/tasks/java/resource-assignments/add-extended-attributes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

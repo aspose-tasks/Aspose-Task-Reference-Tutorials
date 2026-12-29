@@ -69,10 +69,6 @@ url: /sv/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Gantt-diagram i Java med Aspose.Tasks för Java guide
 
 I den här omfattande guiden kommer du att lära dig hur du **skapa gantt chart java** och även hur du hanterar projektkalendrar med Aspose.Tasks för Java. Oavsett om du bygger en helt ny projektledningslösning eller utökar en befintlig applikation, låter API:et dig definiera arbetsdagar, helgdagar, undantag och visuella Gantt-diagraminställningar programatiskt. Du avslutar tutorialen med ett fullt funktionellt Gantt-diagram som kan renderas eller exporteras på några sekunder.
@@ -225,10 +221,3 @@ A: Den officiella dokumentationen finns på Asposes webbplats under avsnittet As
 - [Hur man använder Aspose.Tasks för att hämta MS Project-kalenderinformation](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Ersätt kalender i Aspose.Tasks – Lägg till kalender MS Project](/tasks/java/project-file-operations/replace-calendar/)
 - [Skapa ny aktivitet och ange datakatalog med Aspose.Tasks för Java](/tasks/java/project-configuration/configure-gantt-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ url: /hu/java/resource-assignments/hyperlink-properties/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a hiperhivatkozás tulajdonságait a hozzárendelésekhez az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -141,13 +137,6 @@ A lépések követésével most már tudja, **hogyan állítsa be a hiperhivatko
 - [Erőforrás hozzárendelések létrehozása az Aspose.Tasks-ben](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Hogyan adjunk megjegyzéseket az erőforrás hozzárendelésekhez az Aspose.Tasks-ben](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Erőforrás hozzárendelés költségvetés kezelése Java-ban az Aspose.Tasks használatával](/tasks/java/resource-assignments/assignment-budget/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.tasks.Asn;

@@ -10,10 +10,6 @@ url: /it/java/project-file-operations/set-attributes-new-tasks/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un progetto aspose.tasks – Impostare i nuovi attributi delle attività
 
 ## Introduzione
@@ -123,10 +119,3 @@ Ora sai **come creare project aspose.tasks**, impostare le date di inizio predef
 **Ultimo aggiornamento:** 2026-03-29  
 **Testato con:** Aspose.Tasks per Java 24.12 (ultima versione al momento della stesura)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

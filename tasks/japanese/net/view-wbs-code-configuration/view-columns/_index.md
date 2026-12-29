@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/view-wbs-code-configuration/view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET を使用した MS Project ビュー列のマスタリング
 
 ## 導入
@@ -86,9 +82,3 @@ A: Aspose.Tasks は主に Microsoft Project ファイルに焦点を当ててい
  A:`MyTextStyleCallback`このクラスは、特定のビューでの視覚表現を改善するためにテキスト スタイルをカスタマイズする方法を示します。
 ### Q: Aspose.Tasks の追加リソースとドキュメントはどこで入手できますか?
  A: を参照してください。[Aspose.Tasks ドキュメント](https://reference.aspose.com/tasks/net/)詳細なガイダンスとリソースが必要です。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

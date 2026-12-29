@@ -7,10 +7,6 @@ weight: 19
 url: /hu/net/tasks-project-management/font-saving-arguments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus-manipuláció az MS Project for Aspose.Tasks-ban
 
 ## Bevezetés
@@ -78,9 +74,3 @@ Igen, az Aspose.Tasks for .NET funkciók széles skáláját kínálja az MS Pro
 Igen, az Aspose.Tasks for .NET használható a .NET keretrendszerrel fejlesztett asztali és webes alkalmazásokban is.
 ### Hol találok további támogatást és forrásokat az Aspose.Tasks for .NET-hez?
  Meglátogathatja a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) támogatásért tekintse meg a dokumentációt a[dokumentációs oldal](https://reference.aspose.com/tasks/net/), és fedezze fel az Aspose.Tasks webhelyen található oktatóanyagokat és példákat.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

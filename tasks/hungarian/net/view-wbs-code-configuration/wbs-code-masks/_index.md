@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/view-wbs-code-configuration/wbs-code-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lépésről lépésre WBS-kód konfigurálása az Aspose.Tasks .NET-ben
 
 ## Bevezetés
@@ -97,9 +93,3 @@ Ebben az oktatóanyagban a WBS kódmaszkok Aspose.Tasks for .NET használatával
  Igen, a teljes dokumentáció rendelkezésre áll[itt](https://reference.aspose.com/tasks/net/).
 ### Hol vásárolhatom meg az Aspose.Tasks-t?
  Vásárolja meg az Aspose.Tasks-t[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

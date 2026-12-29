@@ -7,10 +7,6 @@ weight: 13
 url: /tr/java/project-management/extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Projelerinde Genişletilmiş Nitelikleri Yönetme
 
 ## giriiş
@@ -92,9 +88,3 @@ C: Kesinlikle Aspose.Tasks, proje ihtiyaçlarınıza göre uyarlanmış özel ge
  C: Aspose.Tasks web sitesinde kapsamlı belgeler bulabilirsiniz.[dokümantasyon](https://reference.aspose.com/tasks/java/).
 ### S: Aspose.Tasks kullanıcıları için teknik destek mevcut mu?
  C: Evet, Aspose.Tasks forumu aracılığıyla teknik desteğe ulaşabilirsiniz.[İnternet sitesi](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

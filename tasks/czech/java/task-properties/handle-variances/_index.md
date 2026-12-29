@@ -16,9 +16,7 @@ weight: 19
 
 We must keep markdown formatting, shortcodes, links unchanged.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Nastavení počátečního data projektu a zpracování odchylek úkolů Aspose.Tasks
 
@@ -122,13 +120,6 @@ Pro podporu a diskuse navštivte fórum Aspose.Tasks **[zde](https://forum.aspos
 
 ### Mohu stáhnout Aspose.Tasks pro Java?
 Ano, stáhněte nejnovější verzi Aspose.Tasks pro Java **[zde](https://releases.aspose.com/tasks/java/)**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

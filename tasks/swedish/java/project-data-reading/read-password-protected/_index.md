@@ -7,10 +7,6 @@ weight: 14
 url: /sv/java/project-data-reading/read-password-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs lösenordsskyddade filer i Aspose.Tasks
 
 ## Introduktion
@@ -55,9 +51,3 @@ S: Du kan hitta detaljerad dokumentation om Aspose.Tasks för Java[här](https:/
  S: Ja, du kan ladda ner en gratis testversion[här](https://releases.aspose.com/).
 ### F: Behöver jag en tillfällig licens för att använda Aspose.Tasks för Java?
  S: Du kan kräva en tillfällig licens för vissa funktioner eller under utvärderingsperioden. Förstår[här](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

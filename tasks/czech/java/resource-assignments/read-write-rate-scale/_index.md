@@ -42,10 +42,6 @@ url: /cs/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst a zapisovat měřítko sazby pro přiřazení zdrojů v Aspose.Tasks
 
 ## Rychlé odpovědi
@@ -190,11 +186,3 @@ Ano, podporu a komunikaci s ostatními uživateli najdete na fóru Aspose.Tasks 
 - [Vytvořit přiřazení zdrojů v Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Jak upravit přiřazení – číst sdílené zdroje s Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Jak přidat poznámky k přiřazením zdrojů v Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

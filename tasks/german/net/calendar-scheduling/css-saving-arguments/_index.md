@@ -33,10 +33,6 @@ url: /de/net/calendar-scheduling/css-saving-arguments/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So passen Sie CSS beim Speichern von Projekten mit Aspose.Tasks an
 
 In diesem Leitfaden erfahren Sie **wie Sie CSS** während des HTML-Exports einer Microsoft Project-Datei mit Aspose.Tasks für .NET anpassen können. Durch Anpassen der CSS‑Speicherargumente erhalten Sie die volle Kontrolle über das visuelle Erscheinungsbild der erzeugten HTML‑Seiten, sodass die Ausgabe Ihrem Branding oder Reporting‑Standard entspricht.
@@ -203,12 +199,3 @@ A: Ja, setzen Sie `HtmlSaveOptions.EmbeddedCss = true`, um das Stylesheet inline
 - [MS Project als HTML mit Aspose.Tasks speichern](/tasks/net/saving-options/html-save-options/)
 - [Implementierung des Page‑Saving‑Callback in Aspose.Tasks](/tasks/net/advanced-concepts/page-saving-callback/)
 - [Verarbeitung des Image‑Saving in Aspose.Tasks](/tasks/net/advanced-concepts/image-saving/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

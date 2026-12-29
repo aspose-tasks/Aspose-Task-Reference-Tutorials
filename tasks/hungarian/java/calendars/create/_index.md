@@ -80,10 +80,6 @@ url: /hu/java/calendars/create/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá naptárat az MS Projecthez az Aspose.Tasks for Java segítségével
 
 ## Bevezetés
@@ -198,10 +194,3 @@ A: Az Aspose.Tasks közösségi fórum kiváló forrás: [Aspose.Tasks fórum](h
 - [Hogyan definiáljon hétköznapokat az MS Project naptárakban – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Hogyan állítson be projekt‑naptárat Java‑ban az Aspose.Tasks‑el](/tasks/java/calendars/properties/)
 - [Egyéni naptárkivétel létrehozása az Aspose.Tasks for Java‑val](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

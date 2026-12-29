@@ -8,10 +8,6 @@ url: /zh/java/project-file-operations/write-mpp-project-summary/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 MPP 项目摘要中使用 Aspose.Tasks 设置关键字
 
 ## 介绍
@@ -134,10 +130,3 @@ A: 您可以在 Aspose.Tasks 社区论坛 [here](https://forum.aspose.com/c/task
 **最后更新：** 2026-03-29  
 **测试环境：** Aspose.Tasks for Java 24.11（撰写时的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

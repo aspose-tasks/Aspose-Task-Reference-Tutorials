@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع التقويم في Aspose.Tasks
 
 ## مقدمة
@@ -503,9 +499,3 @@ public void GetWorkingTimes()
 ### س5: هل يمكنني استرداد معلومات حول استثناءات التقويم من ملفات المشروع؟
 
 ج5: نعم، يمكنك بسهولة استرداد معلومات حول استثناءات التقويم من ملفات المشروع باستخدام Aspose.Tasks لـ .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

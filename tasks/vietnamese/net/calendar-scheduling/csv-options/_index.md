@@ -51,10 +51,6 @@ url: /vi/net/calendar-scheduling/csv-options/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất tài nguyên sang CSV với Aspose.Tasks
 
 ## Giới thiệu
@@ -184,8 +180,6 @@ A: Bạn có thể truy cập [diễn đàn Aspose.Tasks](https://forum.aspose.c
 **Tested With:** Aspose.Tasks 24.10 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 ```
@@ -195,8 +189,3 @@ project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 - [Quản lý tài nguyên MS Project một cách dễ dàng với Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
 - [Thành thạo dữ liệu dự án với Aspose.Tasks](/tasks/net/project-management-integration/project-data/)
 - [Các tùy chọn định dạng tệp Aspose.Tasks](/tasks/net/file-format-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

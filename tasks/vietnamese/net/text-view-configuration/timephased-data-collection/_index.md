@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/text-view-configuration/timephased-data-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững việc thu thập dữ liệu theo pha thời gian trong Aspose.Tasks
 
 ## Giới thiệu
@@ -127,9 +123,3 @@ Aspose.Tasks xử lý các dự án có quy mô khác nhau và không có giới
  Có, bạn có thể khám phá các tính năng của Aspose.Tasks for .NET bằng cách truy cập[dùng thử miễn phí](https://releases.aspose.com/).
 ### Tôi có thể mua giấy phép Aspose.Tasks cho .NET ở đâu?
 Bạn có thể mua giấy phép Aspose.Tasks cho .NET[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

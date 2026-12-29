@@ -69,10 +69,6 @@ url: /cs/java/resource-management/create-resources/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání zdroje ms project pomocí Aspose.Tasks pro Java
 
 ## Úvod
@@ -157,11 +153,3 @@ A: Ukázka funguje se všemi aktuálními verzemi; testovali jsme ji s Aspose.Ta
 - [Jak vytvořit zdroje – Správa zdrojů s Aspose.Tasks pro Java](/tasks/java/resource-management/)
 - [Správa nákladů na zdroje v MS Project s Aspose.Tasks pro Java](/tasks/java/resource-management/resource-cost/)
 - [Jak přidat zdroj do projektu a spravovat vlastnosti zpoždění vyrovnání v Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

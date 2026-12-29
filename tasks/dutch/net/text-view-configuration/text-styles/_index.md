@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/text-view-configuration/text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheersing van tekststijlaanpassing in Aspose.Tasks
 
 ## Invoering
@@ -71,9 +67,3 @@ U kunt de aanpassingscode uiteraard weglaten of stijlen expliciet terugzetten op
 Ja, Aspose.Tasks ondersteunt verschillende uitvoerformaten, zoals XLSX, PNG en HTML. Pas de opslagopties dienovereenkomstig aan.
 ### Is er een community waar ik hulp kan zoeken of ervaringen kan delen met betrekking tot Aspose.Tasks?
  Absoluut, bezoek de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) voor gemeenschapsondersteuning en discussies.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

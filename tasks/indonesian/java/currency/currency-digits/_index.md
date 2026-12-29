@@ -65,10 +65,6 @@ url: /id/java/currency/currency-digits/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mendapatkan mata uang proyek ms menggunakan Aspose.Tasks
 
 ## Pendahuluan
@@ -160,10 +156,3 @@ A: Anda dapat menemukan dukungan di [Aspose.Tasks forum](https://forum.aspose.co
 - [java project properties – Ekstrak simbol mata uang dari MPP menggunakan Aspose.Tasks untuk Java](/tasks/java/currency/currency-symbols/)
 - [Cara Mengambil Mata Uang dari MS Project dengan Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Properti Project Java – Baca Metadata dengan Aspose.Tasks](/tasks/java/project-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

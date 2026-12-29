@@ -70,10 +70,6 @@ url: /hu/java/formulas/write-read-formulas/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre egyedi mezőt az Aspose segítségével és mentsük a projektfájlt
 
 ## Bevezetés
@@ -188,11 +184,3 @@ Ebben a **custom field formula example**-ben bemutattuk, hogyan **save project f
 - [Hogyan hozzunk létre MPP fájlt – Üres projekt létrehozása és mentése MPP formátumban az Aspose.Tasks segítségével](/tasks/java/project-configuration/create-save-mpp/)
 - [Hogyan hozzunk létre projektet aspose.tasks – Új feladat attribútumainak beállítása](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Kiterjesztett feladat attribútumok olvasása Aspose.Tasks for Java segítségével](/tasks/java/task-properties/extended-task-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

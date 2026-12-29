@@ -68,10 +68,6 @@ url: /tr/java/task-links/predecessor-successor-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projelerde görev bağımlılıklarını Aspose.Tasks for Java ile yönetin
 
 ## Giriş
@@ -171,10 +167,3 @@ Bu adımları, belirli proje gereksinimleriniz doğrultusunda gerektiği kadar t
 - [Aspose.Tasks'te Proje Yönetimi Görev Bağımlılıkları Oluşturma](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks'te Proje Başlangıç Tarihini Ayarlama ve Üst-Alt Görevleri Yönetme](/tasks/java/task-properties/parent-child-tasks/)
 - [Aspose.Tasks for Java ile Görev Önceliklerini Okuma ve Ayarlama](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

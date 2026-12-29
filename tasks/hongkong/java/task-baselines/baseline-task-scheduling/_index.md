@@ -47,10 +47,6 @@ url: /zh-hant/java/task-baselines/baseline-task-scheduling/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks 讀取基準並排程工作
 
 在本指南中，您將了解 **如何讀取基準** 資訊並以程式方式使用 Aspose.Tasks for Java 排程工作。完成本教學後，您將能夠捕捉原始專案計畫、與實際進度比較，並產生差異報告——全部不需要安裝 Microsoft Project。
@@ -165,8 +161,3 @@ System.out.println("Baseline Finish: " + baseline.getFinish());
 - [使用 Aspose.Tasks 建立 Java 任務清單 – MS Project 基準](/tasks/java/task-baselines/create-task-baseline/)
 - [如何在 Aspose.Tasks for Java 中設定基準持續時間](/tasks/java/task-baselines/task-baseline-duration/)
 - [建立 MPP 專案 Java – 使用 Aspose.Tasks 變更工作進度](/tasks/java/task-properties/change-progress/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

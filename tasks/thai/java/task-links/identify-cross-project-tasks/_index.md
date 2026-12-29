@@ -43,10 +43,6 @@ url: /th/java/task-links/identify-cross-project-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ระบุงานข้ามโครงการใน Aspose.Tasks
 
 ## บทนำ
@@ -145,11 +141,3 @@ A: เยี่ยมชมฟอรั่มสนับสนุน Aspose.Tas
 - [สร้างการเชื่อมโยงงานการจัดการโครงการใน Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [ตั้งค่าวันเริ่มต้นโครงการและจัดการงานพาเรนท์และชิลด์ใน Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [สร้างโครงการ MPP ด้วย Java – เปลี่ยนความคืบหน้าของงานด้วย Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

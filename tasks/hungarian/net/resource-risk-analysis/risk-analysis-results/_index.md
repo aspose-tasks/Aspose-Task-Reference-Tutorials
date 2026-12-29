@@ -7,10 +7,6 @@ weight: 18
 url: /hu/net/resource-risk-analysis/risk-analysis-results/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hatékony kockázatelemzés az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -95,9 +91,3 @@ V: Igen, az Aspose.Tasks különféle valószínűségi eloszlásokat támogat, 
 V: Az Aspose.Tasks természetesen lehetővé teszi a kockázatelemzési beállítások széles körű testreszabását, hogy megfeleljenek a különböző projektforgatókönyveknek.
 ### K: Elérhető technikai támogatás az Aspose.Tasks felhasználók számára?
  V: Igen, a felhasználók átfogó technikai támogatást érhetnek el a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

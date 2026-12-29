@@ -7,10 +7,6 @@ weight: 21
 url: /el/net/tasks-project-management/gantt-chart-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμόστε τις στήλες γραφήματος Gantt με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -105,9 +101,3 @@ project.Save(DataDir + "WorkWithGanttChartColumn_out.csv", options);
 Α: Το Aspose.Tasks για .NET προσφέρει εκτενείς επιλογές προσαρμογής, επιτρέποντάς σας να προσθέσετε σημαντικό αριθμό στηλών στα γραφήματα Gantt χωρίς περιορισμούς.
 ### Ε: Πού μπορώ να βρω πρόσθετη υποστήριξη και πόρους για το Aspose.Tasks για .NET;
 Α: Μπορείτε να εξερευνήσετε την τεκμηρίωση, τα φόρουμ κοινότητας και τα κανάλια υποστήριξης που παρέχονται από το Aspose.Tasks για το .NET για πρόσβαση σε ολοκληρωμένους πόρους και βοήθεια.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

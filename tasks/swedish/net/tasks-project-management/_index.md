@@ -7,10 +7,6 @@ weight: 23
 url: /sv/net/tasks-project-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Projektledning och anpassning
 
 ## Introduktion
@@ -136,9 +132,3 @@ Utforska hur du manipulerar MS Project-filer programmatiskt i .NET med Aspose.Ta
 Lär dig hur du hanterar Group Criterion MS Project-insamling med Aspose.Tasks för .NET. Steg-för-steg-guide för utvecklare.
 ### [Extrahera sidhuvuds- och sidfotsinformation med Aspose.Tasks](./header-footer-information/)
 Lär dig att extrahera sidhuvuds- och sidfotsinformation från MS Project-filer med Aspose.Tasks för .NET. Enkel, effektiv och utvecklarvänlig lösning.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/tasks-project-management/earned-value-method-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kuasai Metode Proyek MS Nilai yang Diperoleh dengan Aspose.Tasks
 
 ## Perkenalan
@@ -59,9 +55,3 @@ J: Ya, Anda dapat memanfaatkan uji coba gratis Aspose.Tasks untuk .NET dari situ
  J: Ya, lisensi sementara tersedia untuk Aspose.Tasks untuk .NET. Anda dapat memperolehnya dari:[Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 ### T: Di mana saya dapat membeli Aspose.Tasks untuk .NET?
  J: Anda dapat membeli Aspose.Tasks untuk .NET dari situs web:[Pembelian](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

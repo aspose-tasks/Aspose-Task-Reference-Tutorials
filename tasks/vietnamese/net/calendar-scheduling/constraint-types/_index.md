@@ -47,10 +47,6 @@ url: /vi/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Kiểu Ràng Buộc C# với Aspose.Tasks
 
 Khi bạn cần **set constraint type C#** trong lịch trình dự án, Aspose.Tasks cho .NET cung cấp cho bạn một cách sạch sẽ, lập trình để kiểm soát ngày tháng của nhiệm vụ. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn chi tiết các bước—tải dự án, áp dụng ràng buộc và lưu kết quả—để bạn có thể quản lý cả lịch trình đơn giản và phức tạp một cách tự tin.
@@ -151,8 +147,6 @@ A: Bạn có thể nhận hỗ trợ bằng cách truy cập [forum](https://for
 **Kiểm tra với:** Aspose.Tasks 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -165,8 +159,3 @@ using Aspose.Tasks.Visualization;
 - [Lịch và Lập lịch Aspose.Tasks](/tasks/net/calendar-scheduling/)
 - [Cấu hình Kiểu Ngày Bắt đầu Nhiệm vụ trong Aspose.Tasks](/tasks/net/task-table-management/task-start-date-types/)
 - [Truy xuất Thông tin Tệp MS Project trong Aspose.Tasks](/tasks/net/project-management-integration/project-file-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 35
 url: /tr/net/pdf-security-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks PDF Güvenlik Yapılandırması
 
 ## giriiş
@@ -42,9 +38,3 @@ Veri güvenliğinin tartışılamaz olduğu bir dünyada, Aspose.Tasks for .NET 
 Aspose.Tasks for .NET'i kullanarak Microsoft Project PDF dijital imza ayrıntılarını nasıl yapılandıracağınızı öğrenin. Proje dosyalarınızın güvenliğini ve orijinalliğini sağlayın.
 ### [Aspose.Tasks'ta MS Project PDF Şifreleme Ayrıntılarını Yapılandırma](./pdf-encryption-details/)
 Aspose.Tasks for .NET'te MS Project PDF şifreleme ayrıntılarını nasıl yapılandıracağınızı öğrenin. Proje dosyalarınızı kullanıcı ve sahip şifreleriyle koruyun.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

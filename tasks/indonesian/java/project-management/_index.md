@@ -16,10 +16,6 @@ url: /id/java/project-management/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manajemen Proyek
 
 ## Pendahuluan
@@ -118,10 +114,3 @@ J: Rilis stabil terbaru (misalnya Aspose.Tasks 24.12) direkomendasikan untuk men
 **Terakhir Diperbarui:** 2026-04-01  
 **Diuji Dengan:** Aspose.Tasks untuk Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

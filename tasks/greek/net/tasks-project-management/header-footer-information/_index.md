@@ -7,10 +7,6 @@ weight: 29
 url: /el/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή πληροφοριών κεφαλίδας και υποσέλιδου με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -76,9 +72,3 @@ Console.WriteLine("Footer right image size: {0} ", info.Footer.RightImageSize);
  Μπορείτε να βρείτε την τεκμηρίωση για το Aspose.Tasks[εδώ](https://reference.aspose.com/tasks/net/).
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Tasks;
  Μπορείτε να λάβετε υποστήριξη για το Aspose.Tasks μεταβαίνοντας στο[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

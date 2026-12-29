@@ -10,10 +10,6 @@ url: /ar/java/project-file-operations/set-time-scale-count/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF للمشروع – تخصيص مقياس الوقت لمخطط جانت
 
 ## مقدمة
@@ -153,10 +149,3 @@ project.save(dataDir + "temp.pdf", SaveFileFormat.Pdf);
 **آخر تحديث:** 2026-03-29  
 **تم الاختبار مع:** Aspose.Tasks for Java (latest)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

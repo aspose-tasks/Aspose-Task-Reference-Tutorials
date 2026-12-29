@@ -58,10 +58,6 @@ url: /cs/java/project-configuration/create-save-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít aspose: vytvořit a uložit prázdný projekt do proudu
 
 ## Úvod
@@ -187,11 +183,3 @@ A: Knihovna automaticky validuje výstup proti oficiálnímu schématu při ukl�
 - [Nastavit datum zahájení projektu v MS Project pomocí Aspose.Tasks pro Java](/tasks/java/project-properties/write-project-info/)
 - [Jak uložit projekt jako PDF s Aspose.Tasks – Exportní průvodce](/tasks/java/project-file-operations/save-as-pdf/)
 - [Jak vytvořit projekt aspose.tasks – Nastavit nové atributy úkolu](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

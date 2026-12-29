@@ -10,10 +10,6 @@ url: /ru/java/project-file-operations/render-data-format-24bppRgb/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Повышение качества изображения – Сохранение изображения проекта (24bppRgb) с Aspose.Tasks
 
 ## Введение
@@ -117,10 +113,3 @@ project.save(dataDir + "resFile.tif", options);
 **Последнее обновление:** 2026-03-21  
 **Тестировано с:** Aspose.Tasks for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

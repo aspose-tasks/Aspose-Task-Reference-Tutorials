@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/view-wbs-code-configuration/configuring-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 掌握 Microsoft Project 視圖
 
 ## 介紹
@@ -84,9 +80,3 @@ Aspose.Tasks 主要是為 Microsoft Project 設計的，確保無縫整合和操
 當然，深入研究 Aspose.Tasks 文檔[這裡](https://reference.aspose.com/tasks/net/)用於高級自訂選項。
 ### 在哪裡可以購買 Aspose.Tasks for .NET？
 你可以購買圖書館[這裡](https://purchase.aspose.com/buy)獲得無縫的專案管理體驗。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /zh/net/tasks-project-management/font-saving-arguments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project 中 Aspose.Tasks 的字体操作
 
 ## 介绍
@@ -78,9 +74,3 @@ Aspose.Tasks for .NET 从 2003 年起支持 Microsoft Project 文件格式，包
 是的，Aspose.Tasks for .NET 可以在使用 .NET 框架开发的桌面和 Web 应用程序中使用。
 ### 在哪里可以找到 Aspose.Tasks for .NET 的其他支持和资源？
 您可以访问[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15)如需支持，请访问以下文档：[文档页](https://reference.aspose.com/tasks/net/)，并探索 Aspose.Tasks 网站上的教程和示例。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

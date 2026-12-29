@@ -7,10 +7,6 @@ weight: 16
 url: /zh/net/view-wbs-code-configuration/wbs-sequences/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for .NET 掌握 WBS 序列
 
 ## 介绍
@@ -80,9 +76,3 @@ project.Save(DataDir + @"AddWBSCodes_out.xml", SaveFileFormat.Xml);
 参观[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15)与社区联系并寻求帮助。
 ### 可以使用临时许可证吗？
 是的，您可以获得[临时执照](https://purchase.aspose.com/temporary-license/)用于测试目的。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

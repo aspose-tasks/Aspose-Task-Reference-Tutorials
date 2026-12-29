@@ -48,10 +48,6 @@ url: /zh-hant/java/currency-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 讀取貨幣屬性（Java）與 Aspose.Tasks
 
 ## 介紹
@@ -164,10 +160,3 @@ A: 完全可以。相同的 API 同時支援 *.mpp* 與 *.xml* 格式。
 - [java 專案屬性 – 使用 Aspose.Tasks for Java 從 MPP 提取貨幣符號](/tasks/java/currency/currency-symbols/)
 - [如何使用 Aspose.Tasks 從 MS Project 取得貨幣](/tasks/java/currency/currency-codes/)
 - [Project 屬性 Java – 使用 Aspose.Tasks 讀取中繼資料](/tasks/java/project-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

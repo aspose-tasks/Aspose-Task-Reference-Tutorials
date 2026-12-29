@@ -47,10 +47,6 @@ url: /ar/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين نوع القيد C# باستخدام Aspose.Tasks
 
 عندما تحتاج إلى **تعيين نوع القيد C#** في جدول مشروع، توفر لك Aspose.Tasks لـ .NET طريقة نظيفة برمجية للتحكم في تواريخ المهام. في هذا البرنامج التعليمي سنستعرض الخطوات الدقيقة — تحميل مشروع، تطبيق قيد، وحفظ النتيجة — حتى تتمكن من إدارة الجداول البسيطة والمعقدة بثقة.
@@ -147,8 +143,6 @@ project.Save("PathToSavePDF", options);
 **تم الاختبار مع:** Aspose.Tasks 24.11 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -161,8 +155,3 @@ using Aspose.Tasks.Visualization;
 - [تقويم وجدولة Aspose.Tasks](/tasks/net/calendar-scheduling/)
 - [تكوين أنواع تاريخ بدء المهمة في Aspose.Tasks](/tasks/net/task-table-management/task-start-date-types/)
 - [استخراج معلومات ملف MS Project في Aspose.Tasks](/tasks/net/project-management-integration/project-file-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

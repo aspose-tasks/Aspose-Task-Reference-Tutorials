@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/view-wbs-code-configuration/view-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks .NET के साथ सहज एमएस प्रोजेक्ट व्यू प्रबंधन
 
 ## परिचय
@@ -101,9 +97,3 @@ Aspose.Tasks को विभिन्न .NET फ्रेमवर्क स�
  Aspose.Tasks समुदाय के साथ जुड़ें[मंच](https://forum.aspose.com/c/tasks/15) किसी भी प्रश्न या सहायता के लिए।
 ### क्या Aspose.Tasks के लिए अस्थायी लाइसेंस उपलब्ध हैं?
  हाँ, अस्थायी लाइसेंस खोजें[यहाँ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

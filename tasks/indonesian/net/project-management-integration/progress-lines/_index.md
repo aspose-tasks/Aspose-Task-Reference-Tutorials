@@ -7,10 +7,6 @@ weight: 15
 url: /id/net/project-management-integration/progress-lines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menangani Jalur Kemajuan Proyek MS dengan Aspose.Tasks
 
 ## Perkenalan
@@ -102,9 +98,3 @@ J: Tentu saja, Aspose.Tasks dirancang untuk berintegrasi secara mulus dengan pus
  J: Ya, Anda dapat menemukan sumber daya yang bermanfaat dan mencari bantuan di forum Aspose.Tasks[Di Sini](https://forum.aspose.com/c/tasks/15).
 ### T: Apakah Aspose.Tasks menawarkan lisensi sementara untuk tujuan evaluasi?
  A: Ya, Anda bisa mendapatkan lisensi sementara untuk evaluasi dari[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

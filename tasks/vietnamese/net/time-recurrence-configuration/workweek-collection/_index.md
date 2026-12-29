@@ -7,10 +7,6 @@ weight: 17
 url: /vi/net/time-recurrence-configuration/workweek-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh tuần làm việc trong Aspose.Tasks
 
 ## Giới thiệu
@@ -88,9 +84,3 @@ Có, Aspose.Tasks hỗ trợ .NET Core.
 Hoàn toàn có thể, Aspose.Tasks cho phép bạn lưu dự án của mình ở nhiều định dạng khác nhau, bao gồm cả Microsoft Project.
 ### Tôi có thể tìm kiếm hỗ trợ cho các truy vấn liên quan đến Aspose.Tasks ở đâu?
  Tham quan[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) cho bất kỳ hỗ trợ hoặc trợ giúp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

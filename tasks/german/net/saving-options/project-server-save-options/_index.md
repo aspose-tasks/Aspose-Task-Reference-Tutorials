@@ -7,10 +7,6 @@ weight: 16
 url: /de/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optionen zum Speichern von MS Project auf dem Server für Aspose.Tasks
 
 ## Einführung
@@ -77,9 +73,3 @@ A: Ja, Aspose.Tasks ist threadsicher und ermöglicht den gleichzeitigen Zugriff 
 A: Ja, Sie können Speicheroptionen wie Projektname, Timeout und Abfrageintervall an Ihre Anforderungen anpassen.
 ### F: Wo finde ich Unterstützung für Aspose.Tasks?
  A: Unterstützung und Hilfe finden Sie auf der[Aspose.Tasks-Forum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

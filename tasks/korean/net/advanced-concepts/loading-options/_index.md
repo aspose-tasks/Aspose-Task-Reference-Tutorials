@@ -9,10 +9,6 @@ url: /ko/net/advanced-concepts/loading-options/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로젝트 파일 가져오기 – Aspose.Tasks 로드 옵션
 
 ## 소개
@@ -184,10 +180,3 @@ A: Aspose.Tasks는 정기적으로 업데이트되어 기능을 추가하고 성
 **마지막 업데이트:** 2026-03-08  
 **테스트 환경:** Aspose.Tasks 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

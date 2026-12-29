@@ -7,10 +7,6 @@ weight: 24
 url: /ja/net/tasks-project-management/gridlines-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET を使用してプロジェクト グリッドラインをカスタマイズする
 
 ## 導入
@@ -75,9 +71,3 @@ A: もちろんです。 Aspose.Tasks には、線の太さ、スタイルなど
 A: 確かに。 Aspose.Tasks を使用すると、プロジェクト データまたはユーザー定義の基準に基づいてグリッドライン設定を動的に調整するロジックを組み込むことができます。
 ### Q: Aspose.Tasks for .NET のその他のリソースとサポートはどこで入手できますか?
  A: を探索できます。[ドキュメンテーション](https://reference.aspose.com/tasks/net/)包括的なガイドについては、次のサイトをご覧ください。[サポートフォーラム](https://forum.aspose.com/c/tasks/15)支援を求めるか、[仮免許](https://purchase.aspose.com/temporary-license/)拡張評価用。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

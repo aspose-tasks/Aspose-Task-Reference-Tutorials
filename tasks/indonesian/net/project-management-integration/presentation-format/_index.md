@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/project-management-integration/presentation-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Presentasi Proyek MS di Aspose.Tasks
 
 ## Perkenalan
@@ -96,9 +92,3 @@ J: Tentu saja, Aspose.Tasks terus diperbarui untuk memastikan kompatibilitas den
 
 ### Q5: Apakah saya memerlukan lisensi sementara untuk tujuan pengujian?
  J: Jika Anda memerlukan lisensi sementara untuk tujuan pengujian atau evaluasi, Anda dapat memperolehnya dari[halaman lisensi sementara](https://purchase.aspose.com/temporary-license/) di situs web Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

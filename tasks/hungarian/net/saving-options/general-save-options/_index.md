@@ -7,10 +7,6 @@ weight: 17
 url: /hu/net/saving-options/general-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Aspose.Tasks MS Project mentési opcióinak elsajátítása
 
 ## Bevezetés
@@ -74,9 +70,3 @@ V: Igen, az Aspose.Tasks támogatja az MS Project fájlok különféle verzióit
  V: Ideiglenes licencek állnak rendelkezésre értékelési célokra[itt](https://purchase.aspose.com/temporary-license/).
 ### K: Hol kérhetek támogatást az Aspose.Tasks-hoz kapcsolódó lekérdezésekhez?
  V: Csatlakozhat az Aspose.Tasks közösségi fórumhoz[itt](https://forum.aspose.com/c/tasks/15)szakértőktől és fejlesztőtársaktól kérhet segítséget.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

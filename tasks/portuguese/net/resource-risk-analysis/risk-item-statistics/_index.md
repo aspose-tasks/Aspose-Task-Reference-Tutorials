@@ -7,10 +7,6 @@ weight: 21
 url: /pt/net/resource-risk-analysis/risk-item-statistics/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estatísticas para itens de risco em Aspose.Tasks
 
 ## Introdução
@@ -96,9 +92,3 @@ Nós nos esforçamos para melhorar continuamente o Aspose.Tasks, lançando atual
 Certamente! Nossa equipe de suporte dedicada está prontamente disponível no[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) para ajudá-lo com quaisquer dúvidas ou desafios que você possa encontrar durante sua jornada de implementação.
 ### Vocês oferecem licenças temporárias para projetos de curto prazo?
  Sim, se você precisar do Aspose.Tasks para um projeto de curto prazo, você pode aproveitar nosso conveniente[licença temporária](https://purchase.aspose.com/temporary-license/) opção para atender às suas necessidades de licenciamento sem quaisquer compromissos de longo prazo.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

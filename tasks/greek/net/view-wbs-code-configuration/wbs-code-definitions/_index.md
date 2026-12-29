@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/view-wbs-code-configuration/wbs-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός ορισμών κώδικα WBS στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -85,9 +81,3 @@ project.Save(DataDir + @"AddWBSCodes_out.xml", SaveFileFormat.Xml);
  Το φόρουμ Aspose.Tasks (σύνδεσμος προς[υποστήριξη](https://forum.aspose.com/c/tasks/15)) είναι μια πολύτιμη πηγή για την αναζήτηση βοήθειας και την αντιμετώπιση προβλημάτων.
 ### Υπάρχει διαθέσιμη δοκιμαστική έκδοση πριν από την αγορά του Aspose.Tasks;
  Ναι, μπορείτε να εξερευνήσετε τις δυνατότητες και τις δυνατότητες του Aspose.Tasks μεταβαίνοντας στο[δωρεάν δοκιμή](https://releases.aspose.com/) εκδοχή.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

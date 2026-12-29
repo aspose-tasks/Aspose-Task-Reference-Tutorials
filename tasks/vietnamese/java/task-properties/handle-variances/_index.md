@@ -10,10 +10,6 @@ url: /vi/java/task-properties/handle-variances/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt ngày bắt đầu dự án & xử lý biến thể công việc Aspose.Tasks
 
 ## Giới thiệu
@@ -116,13 +112,6 @@ Có, bạn có thể nhận giấy phép tạm thời cho Aspose.Tasks **[tại 
 
 ### Tôi có thể tải Aspose.Tasks cho Java không?
 Có, tải phiên bản mới nhất của Aspose.Tasks cho Java **[tại đây](https://releases.aspose.com/tasks/java/)**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

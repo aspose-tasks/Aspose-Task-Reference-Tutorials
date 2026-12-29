@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/resource-risk-analysis/managing-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile MS Project Kaynaklarını Zahmetsizce Yönetin
 
 ## giriiş
@@ -68,9 +64,3 @@ C: Kesinlikle, Aspose.Tasks for .NET, kullanılabilirlik, maliyet ve daha fazlas
 C: Evet, Aspose.Tasks for .NET, proje verilerinin MPP, PDF, XLSX ve HTML gibi çeşitli formatlara aktarılmasını destekler.
 ### S: Aspose.Tasks for .NET için nereden daha fazla yardım veya destek bulabilirim?
  C: Daha fazla yardım veya destek için şu adresi ziyaret edebilirsiniz:[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) veya şuraya bakın:[dokümantasyon](https://reference.aspose.com/tasks/net/) Aspose tarafından sağlanmıştır.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

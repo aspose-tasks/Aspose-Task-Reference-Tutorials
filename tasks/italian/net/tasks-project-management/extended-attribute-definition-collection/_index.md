@@ -7,10 +7,6 @@ weight: 14
 url: /it/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definizioni degli attributi estesi principali Progetto MS in Aspose.Tasks
 
 ## introduzione
@@ -98,9 +94,3 @@ R: Assolutamente, gli attributi estesi possono essere utilizzati per calcolare c
 R: Aspose.Tasks è compatibile con vari framework .NET, garantendo flessibilità e facilità di integrazione.
 ### D: Dove posso trovare ulteriori risorse e supporto per Aspose.Tasks?
  R: Puoi visitare il[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) per supporto ed esplorare la documentazione[Qui](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

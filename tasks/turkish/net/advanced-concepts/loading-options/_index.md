@@ -10,10 +10,6 @@ url: /tr/net/advanced-concepts/loading-options/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proje Dosyasını İçe Aktarma – Aspose.Tasks'te Yükleme Seçenekleri
 
 ## Giriş
@@ -185,10 +181,3 @@ C: Aspose.Tasks, yeni özellikler ekleyen, performansı artıran ve en son Micro
 **Son Güncelleme:** 2026-03-08  
 **Test Edilen Versiyon:** Aspose.Tasks 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

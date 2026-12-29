@@ -47,10 +47,6 @@ url: /nl/java/project-properties/write-project-info/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel project startdatum in MS Project in met Aspose.Tasks voor Java
 
 ## Introductie
@@ -151,9 +147,3 @@ Je hebt nu geleerd hoe je **project startdatum** instelt, essentiële projectinf
 - [Hoe stel je de projectkalender in met Aspose.Tasks voor Java](/tasks/java/calendars/properties/)
 - [Hoe projectinformatie lezen uit Microsoft Project met Aspose.Tasks voor Java](/tasks/java/project-properties/read-project-info/)
 - [MPP‑bestand laden in Java – Projecteigenschappen beheren met Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

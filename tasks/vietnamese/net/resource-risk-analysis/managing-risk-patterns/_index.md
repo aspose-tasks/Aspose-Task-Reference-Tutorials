@@ -7,10 +7,6 @@ weight: 23
 url: /vi/net/resource-risk-analysis/managing-risk-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý các mẫu rủi ro dự án MS trong Aspose.Tasks
 
 ## Giới thiệu
@@ -126,9 +122,3 @@ Trả lời: Hoàn toàn có thể, Aspose.Tasks cho phép tùy chỉnh rộng r
 ### Câu hỏi 5: Có phiên bản dùng thử cho Aspose.Tasks không?
 
  Trả lời: Có, bạn có thể truy cập bản dùng thử miễn phí của Aspose.Tasks từ[trang mạng](https://releases.aspose.com/) để khám phá các tính năng của nó trước khi mua hàng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

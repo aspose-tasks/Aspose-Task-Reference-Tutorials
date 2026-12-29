@@ -7,10 +7,6 @@ weight: 12
 url: /el/net/view-wbs-code-configuration/view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατακτήστε τις στήλες MS Project View με το Aspose.Tasks για .NET
 
 ## Εισαγωγή
@@ -86,9 +82,3 @@ project.Save(OutDir + "WorkWithViewColumn_out.pdf", options);
  Α: Το`MyTextStyleCallback` Η τάξη δείχνει πώς να προσαρμόσετε τα στυλ κειμένου για βελτιωμένη οπτική αναπαράσταση σε συγκεκριμένες προβολές.
 ### Ε: Πού μπορώ να βρω πρόσθετους πόρους και τεκμηρίωση για το Aspose.Tasks;
  Α: Ανατρέξτε στο[Τεκμηρίωση Aspose.Tasks](https://reference.aspose.com/tasks/net/) για εις βάθος καθοδήγηση και πόρους.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /id/net/advanced-features/built-in-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koleksi Properti Proyek Bawaan di Aspose.Tasks
 
 ## Pendahuluan
@@ -133,10 +129,3 @@ A7: Panggil `project.Save("UpdatedProject.mpp")` dengan format yang diinginkan; 
 **Terakhir Diperbarui:** 2026-03-21  
 **Diuji Dengan:** Aspose.Tasks 24.12 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

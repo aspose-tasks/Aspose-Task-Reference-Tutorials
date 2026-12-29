@@ -7,10 +7,6 @@ weight: 25
 url: /tr/net/outline-code-page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Anahat Kodu ve Sayfa Ayarları
 
 ## giriiş
@@ -77,9 +73,3 @@ Aspose.Tasks for .NET'i kullanarak Microsoft Project dosyalarındaki sayfa kenar
 Aspose.Tasks for .NET'i kullanarak MS Project sayfa ayarlarını nasıl yapılandıracağınızı öğrenin. Yönü, boyutu ve daha fazlasını basit adımlarla özelleştirin.
 ### [Aspose.Tasks'ta MS Project Sayfa Görünümü Ayarlarını Özelleştirin](./page-view-settings/)
 Microsoft Project belgelerinizin yazdırma formatını uyarlamak için Aspose.Tasks for .NET'te sayfa görüntüleme ayarlarını nasıl yapılandıracağınızı öğrenin.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

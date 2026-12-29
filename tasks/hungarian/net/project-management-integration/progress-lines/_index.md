@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/project-management-integration/progress-lines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Progress Lines kezelése Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -102,9 +98,3 @@ V: Természetesen az Aspose.Tasks úgy lett kialakítva, hogy zökkenőmentesen 
  V: Igen, az Aspose.Tasks fórumon hasznos forrásokat találhat, és segítséget kérhet[itt](https://forum.aspose.com/c/tasks/15).
 ### K: Az Aspose.Tasks kínál ideiglenes licenceket értékelési célokra?
  V: Igen, ideiglenes engedélyt szerezhet az értékeléshez[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

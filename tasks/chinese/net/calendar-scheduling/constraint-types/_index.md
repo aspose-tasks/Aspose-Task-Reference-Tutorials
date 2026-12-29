@@ -46,10 +46,6 @@ url: /zh/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 设置约束类型 C#
 
 当您需要在项目进度中**设置约束类型 C#**时，Aspose.Tasks for .NET 为您提供了一种简洁的编程方式来控制任务日期。在本教程中，我们将逐步演示具体操作——加载项目、应用约束并保存结果——帮助您自信地管理简单和复杂的进度。
@@ -151,8 +147,6 @@ A: 您可以访问他们的 [forum](https://forum.aspose.com/c/tasks/15) 获取�
 **测试环境：** Aspose.Tasks 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -165,7 +159,3 @@ using Aspose.Tasks.Visualization;
 - [Aspose.Tasks 日历与调度](/tasks/net/calendar-scheduling/)
 - [在 Aspose.Tasks 中配置任务开始日期类型](/tasks/net/task-table-management/task-start-date-types/)
 - [在 Aspose.Tasks 中检索 MS Project 文件信息](/tasks/net/project-management-integration/project-file-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

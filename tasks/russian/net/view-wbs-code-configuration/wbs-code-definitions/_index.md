@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/view-wbs-code-configuration/wbs-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определение определений кода WBS в Aspose.Tasks
 
 ## Введение
@@ -85,9 +81,3 @@ Aspose.Tasks предлагает масштабируемость, и вы мо
  Форум Aspose.Tasks (ссылка на[поддерживать](https://forum.aspose.com/c/tasks/15)) — ценный ресурс для поиска помощи и устранения неполадок.
 ### Доступна ли пробная версия перед покупкой Aspose.Tasks?
  Да, вы можете изучить функции и возможности Aspose.Tasks, открыв[бесплатная пробная версия](https://releases.aspose.com/) версия.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

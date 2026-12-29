@@ -7,10 +7,6 @@ weight: 21
 url: /ar/net/tasks-project-management/gantt-chart-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص أعمدة مخطط جانت باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -105,9 +101,3 @@ project.Save(DataDir + "WorkWithGanttChartColumn_out.csv", options);
 ج: يوفر Aspose.Tasks for .NET خيارات تخصيص واسعة النطاق، مما يسمح لك بإضافة عدد كبير من الأعمدة إلى مخططات جانت دون قيود.
 ### س: أين يمكنني العثور على دعم وموارد إضافية لـ Aspose.Tasks لـ .NET؟
 ج: يمكنك استكشاف الوثائق ومنتديات المجتمع وقنوات الدعم التي يوفرها Aspose.Tasks لـ .NET للوصول إلى الموارد والمساعدة الشاملة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

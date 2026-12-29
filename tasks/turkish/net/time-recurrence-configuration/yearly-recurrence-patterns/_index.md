@@ -7,10 +7,6 @@ weight: 18
 url: /tr/net/time-recurrence-configuration/yearly-recurrence-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET'te Yıllık Yinelenme Modellerinde Ustalaşın
 
 ## giriiş
@@ -75,9 +71,3 @@ Bu eğitimde Aspose.Tasks for .NET'te yıllık yinelenme modellerini yapılandı
  Ziyaret edin[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) Toplumsal destek ve yardım için.
 ### Satın almadan önce Aspose.Tasks'ı ücretsiz deneyebilir miyim?
  Evet, ücretsiz deneme sürümünü keşfedebilirsiniz[Burada](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /zh/net/outline-code-page-settings/outline-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 掌握 MS 项目大纲掩模
 
 ## 介绍
@@ -115,9 +111,3 @@ foreach (var maskToAdd in masks)
 答：是的，Aspose.Tasks for .NET 通过其网站和[论坛](https://forum.aspose.com/c/tasks/15).
 ### Q5：Aspose.Tasks for .NET 有免费试用版吗？
 答：是的，您可以从他们的网站访问 Aspose.Tasks for .NET 的免费试用版[网站](https://releases.aspose.com/tasks/net/)。在购买之前探索其特性和功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

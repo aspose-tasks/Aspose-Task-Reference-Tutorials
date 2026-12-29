@@ -15,10 +15,6 @@ url: /vi/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt giờ làm việc trong Bộ sưu tập Lịch Aspose.Tasks
 
 Trong hướng dẫn này, bạn sẽ học cách **đặt giờ làm việc** và quản lý bộ sưu tập lịch bằng Aspose.Tasks cho .NET. Lịch xác định các ngày làm việc, ngày nghỉ và các ngoại lệ, vì vậy việc nắm vững chúng cho phép bạn kiểm soát lịch trình dự án một cách chính xác. Chúng tôi cũng sẽ chỉ cho bạn cách nhập lịch từ Microsoft Project, xóa một lịch khỏi dự án và lấy một lịch theo tên.
@@ -206,10 +202,3 @@ A: Có—các nhiệm vụ liên kết với lịch sẽ phản ánh thời gian
 **Last Updated:** 2026-04-13  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

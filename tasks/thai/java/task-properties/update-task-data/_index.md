@@ -8,10 +8,6 @@ url: /th/java/task-properties/update-task-data/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัปเดตข้อมูลงานเป็นรูปแบบ MPP ใน Aspose.Tasks
 
 ## คำแนะนำ
@@ -148,13 +144,6 @@ project.save(dataDir + "WritingUpdatedTaskDataToMpp.mpp", SaveFileFormat.Mpp);
 
 ### ถาม: คุณมีไลเซนส์ชั่วคราวสำหรับการทดสอบหรือไม่?
 ตอบ: มี, คุณสามารถรับไลเซนส์ชั่วคราวได้ [ที่นี่](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,10 +7,6 @@ weight: 13
 url: /zh/net/time-recurrence-configuration/working-times/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中配置工作时间
 
 ## 介绍
@@ -90,9 +86,3 @@ foreach (var day in weekDays)
 Aspose.Tasks支持多种文件格式，实现项目数据的无缝导入/导出操作。
 ### Aspose.Tasks 更新发布的频率是多少？
 定期发布更新以确保与最新技术的兼容性并解决用户反馈。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

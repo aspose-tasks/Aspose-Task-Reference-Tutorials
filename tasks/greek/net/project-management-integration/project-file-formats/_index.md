@@ -7,10 +7,6 @@ weight: 18
 url: /el/net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξοικείωση με το χειρισμό αρχείων MS Project με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -58,9 +54,3 @@ Console.WriteLine("ProjectFileFormat: " + info.ProjectFileFormat);
 Α: Ναι, μπορείτε να εργαστείτε με προσαρμοσμένα πεδία έργου χρησιμοποιώντας το Aspose.Tasks και να εκτελέσετε λειτουργίες όπως η προσθήκη, η ενημέρωση ή η αφαίρεση προσαρμοσμένων πεδίων.
 ### Ε: Μπορώ να δημιουργήσω αναφορές έργου χρησιμοποιώντας το Aspose.Tasks;
 Α: Ναι, το Aspose.Tasks σάς δίνει τη δυνατότητα να δημιουργήσετε διάφορους τύπους αναφορών έργων μέσω προγραμματισμού.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

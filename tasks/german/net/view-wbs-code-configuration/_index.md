@@ -7,12 +7,7 @@ weight: 32
 url: /de/net/view-wbs-code-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks-Ansicht und WBS-Codekonfiguration
-
 
 ## Einführung
 
@@ -62,9 +57,3 @@ Entdecken Sie die Schritt-für-Schritt-Konfiguration von WBS-Codemasken in .NET-
 Verbessern Sie das Projektmanagement mit Aspose.Tasks für .NET. Erfahren Sie in diesem umfassenden Tutorial, wie Sie WBS-Codemasken mühelos erstellen, verwalten und übertragen.
 ### [Definieren von PSP-Sequenzen in Aspose.Tasks](./wbs-sequences/)
 Stärken Sie Ihr Projektmanagement mit Aspose.Tasks für .NET – definieren Sie WBS-Sequenzen nahtlos und steigern Sie mühelos die Effizienz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

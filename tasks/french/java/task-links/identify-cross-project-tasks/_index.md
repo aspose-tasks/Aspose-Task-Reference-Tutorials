@@ -45,10 +45,6 @@ url: /fr/java/task-links/identify-cross-project-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifier les tâches inter‑projets dans Aspose.Tasks
 
 ## Introduction
@@ -149,11 +145,3 @@ R : Visitez le forum de support Aspose.Tasks **[ici](https://forum.aspose.com/
 - [Créer des dépendances de tâches de gestion de projet dans Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Définir la date de début du projet et gérer les tâches parentes et enfants dans Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Créer un projet MPP Java – Modifier la progression des tâches avec Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

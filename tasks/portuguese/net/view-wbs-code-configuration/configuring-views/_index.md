@@ -7,10 +7,6 @@ weight: 10
 url: /pt/net/view-wbs-code-configuration/configuring-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando as visualizações do Microsoft Project com Aspose.Tasks
 
 ## Introdução
@@ -84,9 +80,3 @@ Aspose.Tasks foi projetado principalmente para Microsoft Project, garantindo int
  Com certeza, mergulhe na documentação do Aspose.Tasks[aqui](https://reference.aspose.com/tasks/net/) para opções de personalização avançadas.
 ### Onde posso comprar o Aspose.Tasks para .NET?
  Você pode comprar a biblioteca[aqui](https://purchase.aspose.com/buy) para uma experiência perfeita de gerenciamento de projetos.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

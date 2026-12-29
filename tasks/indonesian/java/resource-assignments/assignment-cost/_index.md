@@ -54,10 +54,6 @@ url: /id/java/resource-assignments/assignment-cost/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghitung Varians dan Mengelola Biaya Penugasan dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -179,15 +175,8 @@ A: Perpustakaan menyimpan nilai numerik mentah; Anda harus menerapkan logika kon
 **Diuji Dengan:** Aspose.Tasks for Java 24.11  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Kelola Anggaran Penugasan Java menggunakan Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Kelola Biaya Sumber Daya MS Project dengan Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [Buat Penugasan Sumber Daya di Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

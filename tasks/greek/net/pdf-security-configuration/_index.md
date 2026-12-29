@@ -7,10 +7,6 @@ weight: 35
 url: /el/net/pdf-security-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Διαμόρφωση ασφαλείας PDF
 
 ## Εισαγωγή
@@ -42,9 +38,3 @@ url: /el/net/pdf-security-configuration/
 Μάθετε πώς να ρυθμίζετε τις παραμέτρους των λεπτομερειών ψηφιακής υπογραφής PDF του Microsoft Project χρησιμοποιώντας το Aspose.Tasks για .NET. Διασφαλίστε την ασφάλεια και την αυθεντικότητα των αρχείων του έργου σας.
 ### [Διαμορφώστε τις λεπτομέρειες κρυπτογράφησης PDF του MS Project στο Aspose.Tasks](./pdf-encryption-details/)
 Μάθετε πώς να διαμορφώνετε λεπτομέρειες κρυπτογράφησης PDF του MS Project στο Aspose.Tasks για .NET. Ασφαλίστε τα αρχεία του έργου σας με κωδικούς πρόσβασης χρήστη και κατόχου.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

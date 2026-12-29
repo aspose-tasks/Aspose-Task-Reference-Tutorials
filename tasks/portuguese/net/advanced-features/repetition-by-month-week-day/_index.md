@@ -13,10 +13,6 @@ url: /pt/net/advanced-features/repetition-by-month-week-day/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Definir Recorrência no Aspose.Tasks (Mês, Semana, Dia)
 
 ## Introdução
@@ -152,10 +148,3 @@ A5: Você pode consultar a detalhada [documentation](https://reference.aspose.co
 **Última atualização:** 2026-04-01  
 **Testado com:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

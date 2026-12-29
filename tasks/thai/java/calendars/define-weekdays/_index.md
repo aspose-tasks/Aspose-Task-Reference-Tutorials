@@ -74,10 +74,6 @@ url: /th/java/calendars/define-weekdays/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งปฏิทิน ms project และกำหนดวันทำงาน
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้ **วิธีตั้งปฏิทิน** ในไฟล์ MS Project อย่างโปรแกรมเมติก, กำหนดวันทำงาน, และกำหนดวันทำงานแบบกำหนดเองโดยใช้ไลบรารี Aspose.Tasks สำหรับ Java ไม่ว่าคุณจะกำลังสร้างเครื่องมือกำหนดเวลา, ผสานรวมกับระบบ ERP, หรือจำเป็นต้องสร้างแผนโครงการโดยไม่เปิด Microsoft Project, ขั้นตอนต่อไปนี้จะแสดงวิธีสร้างปฏิทิน, ตั้งชั่วโมงทำงานต่อวัน, และเพิ่มวันทำงานในวันหยุดสุดสัปดาห์ด้วยเพียงไม่กี่บรรทัดของโค้ด.
@@ -208,10 +204,3 @@ A: ใช่, คุณสามารถสร้างและแก้ไข
 - [เพิ่มปฏิทินลงในโครงการด้วย Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [กำหนดวันทำงานและชั่วโมงทำงานด้วย Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [เพิ่มวันหยุดลงในปฏิทินและบันทึกเป็น MPP ด้วย Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

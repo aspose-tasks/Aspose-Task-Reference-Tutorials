@@ -51,10 +51,6 @@ url: /ru/java/task-baselines/baseline-task-scheduling/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать базовую линию и планировать задачи с Aspose.Tasks
 
 В этом руководстве вы узнаете **как читать информацию о базовой линии** и программно планировать задачи с помощью Aspose.Tasks для Java. К концу урока вы сможете зафиксировать исходный план проекта, сравнить его с фактическим прогрессом и создать отчёты о отклонениях — без необходимости установки Microsoft Project.
@@ -160,13 +156,6 @@ System.out.println("Baseline Start: " + baseline.getStart());
 **Тестировано с:** Aspose.Tasks for Java 24.12  
 **Автор:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 System.out.println("Baseline Finish: " + baseline.getFinish());
 ```
@@ -176,11 +165,3 @@ System.out.println("Baseline Finish: " + baseline.getFinish());
 - [Создать список задач Java – базовая линия MS Project с использованием Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
 - [Как установить продолжительность базовой линии в Aspose.Tasks для Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Создать MPP проект Java – изменить прогресс задачи с Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

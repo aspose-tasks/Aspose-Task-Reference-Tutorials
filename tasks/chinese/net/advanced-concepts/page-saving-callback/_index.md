@@ -8,10 +8,6 @@ url: /zh/net/advanced-concepts/page-saving-callback/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中实现页面保存回调
 
 ## 介绍
@@ -145,10 +141,3 @@ A: 您可以访问 [Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15) �
 **最后更新：** 2026-03-16  
 **测试环境：** Aspose.Tasks 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/resource-risk-analysis/resource-assignments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Project Kaynak Atamalarını Yönetme
 
 ## giriiş
@@ -79,9 +75,3 @@ Kesinlikle Aspose.Tasks, belirli proje ihtiyaçlarını karşılamak amacıyla k
 Evet, Aspose.Tasks, proje verilerinin diğerlerinin yanı sıra XML, PDF ve HTML gibi çeşitli formatlara aktarılmasına olanak tanır.
 ### Aspose.Tasks kullanıcıları için teknik destek mevcut mu?
 Evet, Aspose, kullanıcılara herhangi bir soru veya sorunla ilgili yardımcı olmak için forumu ve diğer kanalları aracılığıyla özel teknik destek sağlamaktadır.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

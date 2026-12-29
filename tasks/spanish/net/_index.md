@@ -9,10 +9,6 @@ url: /es/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar proyecto como PDF con Aspose.Tasks para .NET – Tutoriales completos
 
 ## Introducción
@@ -78,13 +74,6 @@ Explora las opciones de formato de archivo de Aspose.Tasks y domina la configura
 Descubre cómo mejorar la seguridad de tus PDFs de Microsoft Project usando Aspose.Tasks para .NET. Aprende técnicas de firma digital y cifrado.
 ### [Gestión de licencias de Aspose.Tasks](./license-management/)
 Desbloquea el poder de Aspose.Tasks para .NET con nuestros tutoriales completos. Gestiona licencias y optimiza el uso de MS Project para una gestión de proyectos eficiente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

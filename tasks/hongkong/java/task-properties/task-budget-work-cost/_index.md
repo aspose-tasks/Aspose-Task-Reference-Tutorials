@@ -8,10 +8,6 @@ url: /zh-hant/java/task-properties/task-budget-work-cost/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks Java 中管理預算、工作與成本
 
 管理專案的財務是任何專案經理的核心職責。在本教學中，您將學習如何使用 Aspose.Tasks Java API **管理預算**（包括工作、任務與資源），以及在需要精確財務報告時 **計算任務成本**。完成本指南後，您將能直接從 Microsoft Project 檔案中讀取、顯示和操作與預算相關的欄位。
@@ -115,10 +111,3 @@ for (ResourceAssignment assn : projSummary.getAssignments()) {
 **最後更新：** 2026-02-28  
 **測試環境：** Aspose.Tasks for Java 24.10  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

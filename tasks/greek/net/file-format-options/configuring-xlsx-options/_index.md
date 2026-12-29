@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/file-format-options/configuring-xlsx-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση επιλογών MS Project XLSX στο Aspose.Tasks για .NET
 
 ## Εισαγωγή
@@ -96,9 +92,3 @@ project.Save("OutputFile.xlsx", options);
 ### Ε: Υπάρχουν διαθέσιμες προσωρινές επιλογές άδειας για δοκιμαστικούς σκοπούς;
 
  Α: Ναι, μπορείτε να αποκτήσετε προσωρινή άδεια από το[Σελίδα προσωρινής άδειας Aspose.Tasks](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

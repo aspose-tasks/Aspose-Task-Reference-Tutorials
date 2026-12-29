@@ -13,10 +13,6 @@ url: /ja/java/project-management/critical-path/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # クリティカルパス MS Project – Aspose.Tasks Java チュートリアル
 
 ## はじめに
@@ -127,10 +123,3 @@ A: もちろんです。`Tsk.IS_CRITICAL` フラグを設定するか、API を�
 **最終更新日:** 2026-04-01  
 **テスト環境:** Aspose.Tasks for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

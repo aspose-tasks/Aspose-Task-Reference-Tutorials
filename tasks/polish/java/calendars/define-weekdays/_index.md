@@ -76,10 +76,6 @@ url: /pl/java/calendars/define-weekdays/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić kalendarz w MS Project i zdefiniować dni robocze
 
 W tym samouczku dowiesz się **jak ustawić kalendarz** w pliku MS Project programowo, zdefiniować dni robocze oraz skonfigurować niestandardowe dni pracy przy użyciu biblioteki Aspose.Tasks dla Java. Niezależnie od tego, czy tworzysz silnik planowania, integrujesz się z systemami ERP, czy potrzebujesz wygenerować plan projektu bez otwierania Microsoft Project, poniższe kroki pokażą, jak utworzyć kalendarz, ustawić dzienne godziny pracy i dodać weekendowe dni pracy w kilku linijkach kodu.
@@ -210,10 +206,3 @@ Teraz wiesz **jak ustawić kalendarz** w MS Project, definiować dni robocze, do
 - [Dodaj kalendarz do projektu przy użyciu Aspose.Tasks dla Java](/tasks/java/calendars/create/)
 - [Określ dni robocze i godziny pracy przy użyciu Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [Dodaj święta do kalendarza i zapisz jako MPP przy użyciu Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

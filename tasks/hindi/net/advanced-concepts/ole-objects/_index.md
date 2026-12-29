@@ -10,10 +10,6 @@ url: /hi/net/advanced-concepts/ole-objects/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET में OLE ऑब्जेक्ट्स को कैसे हटाएँ
 
 ## परिचय
@@ -181,13 +177,6 @@ else
 ## निष्कर्ष
 
 हमने Aspose.Tasks for .NET में **OLE ऑब्जेक्ट्स को हटाने** और OLE सामग्री को प्रबंधित करने के सभी आवश्यक पहलुओं को कवर किया। चरण‑दर‑चरण उदाहरणों का पालन करके, आप OLE ऑब्जेक्ट्स की जाँच, सफ़ाई, और विज़ुअल प्लेसमेंट को समायोजित कर सकते हैं, जिससे आपके प्रोजेक्ट फ़ाइलें हल्की और केंद्रित रहें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

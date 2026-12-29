@@ -7,10 +7,6 @@ weight: 13
 url: /nl/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer van tabelveldverzamelingen in Aspose.Tasks voor .NET
 
 ## Invoering
@@ -117,9 +113,3 @@ Absoluut! Zoals u in de zelfstudie ziet, kunt u indien nodig tabelvelden dynamis
  Bezoek de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15)om ondersteuning te krijgen, vragen te stellen en samen te werken met de gemeenschap.
 ### Is er een gratis proefversie beschikbaar voor Aspose.Tasks voor .NET?
  Ja, u kunt de functies van Aspose.Tasks voor .NET verkennen met een gratis proefperiode. Download het[hier](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

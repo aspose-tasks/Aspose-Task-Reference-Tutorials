@@ -7,10 +7,6 @@ weight: 16
 url: /it/net/project-management-integration/project-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare i dati del progetto con Aspose.Tasks
 
 ## introduzione
@@ -98,9 +94,3 @@ R: Assolutamente, Aspose.Tasks si integra perfettamente con altre librerie .NET,
 R: Sì, Aspose.Tasks include algoritmi di pianificazione avanzati per aiutarti a ottimizzare le tempistiche del progetto e l'utilizzo delle risorse.
 ### D: Esiste un forum della community per gli utenti di Aspose.Tasks?
  R: Sì, puoi trovare risorse utili e interagire con altri utenti Aspose.Tasks su[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

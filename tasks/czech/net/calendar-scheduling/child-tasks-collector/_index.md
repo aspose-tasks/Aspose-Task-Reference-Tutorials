@@ -15,10 +15,6 @@ url: /cs/net/calendar-scheduling/child-tasks-collector/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření sběrače podřízených úkolů v Aspose.Tasks
 
 ## Úvod
@@ -131,10 +127,3 @@ A: Samozřejmě! Bezplatná zkušební verze je k dispozici na [release page](ht
 **Poslední aktualizace:** 2026-04-13  
 **Testováno s:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

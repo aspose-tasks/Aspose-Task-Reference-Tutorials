@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/resource-risk-analysis/managing-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý dễ dàng tài nguyên dự án MS với Aspose.Tasks
 
 ## Giới thiệu
@@ -68,9 +64,3 @@ Trả lời: Hoàn toàn có thể, Aspose.Tasks for .NET cung cấp chức năn
 Trả lời: Có, Aspose.Tasks for .NET hỗ trợ xuất dữ liệu dự án sang nhiều định dạng khác nhau, bao gồm MPP, PDF, XLSX và HTML, cùng nhiều định dạng khác.
 ### Câu hỏi: Tôi có thể tìm thêm trợ giúp hoặc hỗ trợ cho Aspose.Tasks cho .NET ở đâu?
  Đáp: Để được trợ giúp hoặc hỗ trợ thêm, bạn có thể truy cập[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) hoặc tham khảo[tài liệu](https://reference.aspose.com/tasks/net/) được cung cấp bởi Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

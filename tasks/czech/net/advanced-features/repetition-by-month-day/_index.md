@@ -7,10 +7,6 @@ weight: 25
 url: /cs/net/advanced-features/repetition-by-month-day/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opakování po měsíčním dni v Aspose.Tasks
 
 ## Úvod
@@ -111,9 +107,3 @@ Odpověď 3: Aspose.Tasks rozhodně nabízí širokou škálu funkcí pro správ
 ### Otázka 5: Kde mohu požádat o pomoc, pokud narazím na problémy nebo mám dotazy?
 
  A5: Můžete navštívit[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) hledat podporu od komunity nebo týmu Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

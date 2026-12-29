@@ -8,10 +8,6 @@ url: /zh-hant/java/task-properties/task-timephased-data/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks 進行任務時間相位資料管理
 
 ## 介紹
@@ -152,10 +148,3 @@ A: 您可於[此處](https://purchase.aspose.com/buy)購買 Aspose.Tasks for Jav
 **最後更新：** 2026-02-28  
 **測試環境：** Aspose.Tasks for Java 24.12（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

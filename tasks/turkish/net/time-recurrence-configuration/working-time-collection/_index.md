@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/time-recurrence-configuration/working-time-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Çalışma Sürelerinde Uzmanlaşmak
 
 ## giriiş
@@ -120,9 +116,3 @@ Kesinlikle! Aspose.Tasks, diğer .NET kitaplıklarıyla sorunsuz bir şekilde b�
  Evet, Aspose.Tasks'ı ziyaret ederek ücretsiz deneme sürümüyle keşfedebilirsiniz.[bu bağlantı](https://releases.aspose.com/).
 ### Aspose.Tasks için nereden destek alabilirim?
  Sorularınız veya yardım için şu adresi ziyaret edin:[Aspose.Tasks destek forumu](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

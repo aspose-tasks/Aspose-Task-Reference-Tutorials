@@ -15,10 +15,6 @@ url: /ar/net/calendar-scheduling/child-tasks-collector/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جامع مهام فرعية في Aspose.Tasks
 
 ## مقدمة
@@ -129,10 +125,3 @@ foreach (var task in collector.Tasks)
 **آخر تحديث:** 2026-04-13  
 **تم الاختبار مع:** Aspose.Tasks 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

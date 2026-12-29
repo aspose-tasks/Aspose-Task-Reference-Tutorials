@@ -7,10 +7,6 @@ weight: 30
 url: /nl/net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Tekst- en weergaveconfiguratie
 
 ## Invoering
@@ -59,9 +55,3 @@ Ontdek tijdgebonden gegevensverzameling in Aspose.Tasks voor .NET. Stapsgewijze 
 Verken Aspose.Tasks voor .NET om tijdschaallagen in uw Gantt-diagramweergave te configureren voor nauwkeurige visualisatie van de projecttijdlijn.
 ### [Gebruiksweergaven configureren in Aspose.Tasks](./usage-views/)
 Leer hoe u taakgebruiksweergaven configureert in Aspose.Tasks voor .NET. Verbeter de projectvisualisatie met gedetailleerde stappen. Download de bibliotheek nu!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /zh/java/calendar-exceptions/add-remove/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks for Java 删除项目日历中的例外
 
 ## 介绍
@@ -180,10 +176,3 @@ for (CalendarException calExc1 : cal.getExceptions()) {
 - [创建项目日历 Aspose – 为日历例外定义工作日](/tasks/java/calendar-exceptions/define-weekdays/)
 - [使用 Aspose.Tasks 检索日历例外 – asp tasks java 教程](/tasks/java/calendar-exceptions/retrieve/)
 - [使用 Aspose.Tasks for Java 将日历添加到项目](/tasks/java/calendars/create/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

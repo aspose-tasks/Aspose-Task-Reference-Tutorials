@@ -14,10 +14,6 @@ keywords:
 - manage project baselines
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Different Types of Baselines in Aspose.Tasks
 
 ## Introduction
@@ -107,10 +103,3 @@ A: Yes, you can explore Aspose.Tasks through a free trial available on the websi
 **Last Updated:** 2026-04-30  
 **Tested With:** Aspose.Tasks for .NET (latest stable release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

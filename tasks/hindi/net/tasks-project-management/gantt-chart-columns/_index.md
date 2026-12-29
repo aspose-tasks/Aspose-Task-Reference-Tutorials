@@ -7,10 +7,6 @@ weight: 21
 url: /hi/net/tasks-project-management/gantt-chart-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ गैंट चार्ट कॉलम को अनुकूलित करें
 
 ## परिचय
@@ -105,9 +101,3 @@ project.Save(DataDir + "WorkWithGanttChartColumn_out.csv", options);
 उ: .NET के लिए Aspose.Tasks व्यापक अनुकूलन विकल्प प्रदान करता है, जिससे आप बिना किसी सीमा के गैंट चार्ट में महत्वपूर्ण संख्या में कॉलम जोड़ सकते हैं।
 ### प्रश्न: मुझे .NET के लिए Aspose.Tasks के लिए अतिरिक्त समर्थन और संसाधन कहां मिल सकते हैं?
 उत्तर: आप व्यापक संसाधनों और सहायता तक पहुंचने के लिए .NET के लिए Aspose.Tasks द्वारा प्रदान किए गए दस्तावेज़, सामुदायिक मंच और समर्थन चैनलों का पता लगा सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

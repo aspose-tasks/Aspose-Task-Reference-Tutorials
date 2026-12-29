@@ -9,10 +9,6 @@ url: /sv/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man hanterar övertid i uppgifter med Aspose.Tasks
 
 ## Introduction
@@ -110,10 +106,3 @@ Aspose.Tasks för Java förenklar **hur man hanterar övertid** i projektuppgift
 **Senast uppdaterad:** 2026-02-23  
 **Testad med:** Aspose.Tasks för Java (senaste versionen)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

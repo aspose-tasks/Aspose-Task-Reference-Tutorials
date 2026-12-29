@@ -15,10 +15,6 @@ url: /es/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer horas de trabajo en la colección de calendarios de Aspose.Tasks
 
 En este tutorial, aprenderá cómo **establecer horas de trabajo** y gestionar colecciones de calendarios usando Aspose.Tasks para .NET. Los calendarios definen días laborables, festivos y excepciones, por lo que dominarlos le permite controlar los cronogramas del proyecto con precisión. También le mostraremos cómo importar calendarios de Microsoft Project, eliminar un calendario de un proyecto y obtener un calendario por nombre.
@@ -211,10 +207,3 @@ R: Sí—las tareas vinculadas a un calendario reflejan los horarios de trabajo 
 **Última actualización:** 2026-04-13  
 **Probado con:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

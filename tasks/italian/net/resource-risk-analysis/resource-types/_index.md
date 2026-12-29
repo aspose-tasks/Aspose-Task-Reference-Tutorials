@@ -7,10 +7,6 @@ weight: 14
 url: /it/net/resource-risk-analysis/resource-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tipi di risorse in Aspose.Tasks
 
 ## introduzione
@@ -66,9 +62,3 @@ R: Sì, Aspose.Tasks supporta vari formati, tra cui Microsoft Project (MPP), Pri
  R: Sì, puoi acquistare una licenza temporanea[Qui](https://purchase.aspose.com/temporary-license/).
 ### D: Aspose.Tasks per .NET fornisce documentazione di riferimento?
  R: Sì, puoi trovare la documentazione[Qui](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

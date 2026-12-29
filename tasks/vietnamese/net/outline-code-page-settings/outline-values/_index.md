@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/outline-code-page-settings/outline-values/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững các giá trị phác thảo của dự án MS với Aspose.Tasks
 
 ## Giới thiệu
@@ -82,9 +78,3 @@ Trả lời: Có, Aspose.Tasks tương thích với nhiều khung .NET khác nha
 Đáp: Có, bạn có thể mua giấy phép tạm thời cho Aspose.Tasks từ[đây](https://purchase.aspose.com/temporary-license/).
 ### Câu hỏi: Tôi có thể tìm tài liệu chi tiết về Aspose.Tasks ở đâu?
  A: Bạn có thể tham khảo tài liệu đầy đủ có sẵn[đây](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

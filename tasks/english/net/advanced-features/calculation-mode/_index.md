@@ -8,10 +8,6 @@ url: /net/advanced-features/calculation-mode/
 date: 2026-03-24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set Calculation Mode in Aspose.Tasks for .NET
 
 ## Introduction
@@ -173,10 +169,3 @@ A5: Yes, you can visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks
 **Last Updated:** 2026-03-24  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

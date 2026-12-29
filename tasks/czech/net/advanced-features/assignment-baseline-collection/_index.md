@@ -9,10 +9,6 @@ url: /cs/net/advanced-features/assignment-baseline-collection/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Základní linie projektového řízení pomocí Aspose.Tasks
 
 ## Úvod
@@ -152,10 +148,3 @@ A: Ano, můžete programově porovnávat data baseline se skutečnými daty a ge
 **Poslední aktualizace:** 2026-03-19  
 **Testováno s:** Aspose.Tasks for .NET (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

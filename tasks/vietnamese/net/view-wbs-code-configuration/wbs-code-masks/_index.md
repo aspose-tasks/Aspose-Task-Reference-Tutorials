@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/view-wbs-code-configuration/wbs-code-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình mã WBS từng bước trong Aspose.Tasks .NET
 
 ## Giới thiệu
@@ -97,9 +93,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá quy trình từng bước
  Có, tài liệu đầy đủ có sẵn[đây](https://reference.aspose.com/tasks/net/).
 ### Tôi có thể mua Aspose.Tasks ở đâu?
  Mua Aspose.Tasks[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

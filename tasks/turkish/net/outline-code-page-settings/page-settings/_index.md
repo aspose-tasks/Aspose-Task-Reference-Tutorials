@@ -7,10 +7,6 @@ weight: 20
 url: /tr/net/outline-code-page-settings/page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile MS Project Sayfası Ayarlarını Yapılandırma
 
 ## giriiş
@@ -83,9 +79,3 @@ C: Aspose.Tasks, standart ve özel boyutlar da dahil olmak üzere çok çeşitli
 C: Elbette, sayfa ayarları yapılandırmasını otomatikleştirmek için bu işlevselliği uygulamanızın iş akışına entegre edebilirsiniz.
 ### S: Aspose.Tasks .mpp'nin yanı sıra farklı dosya formatlarını da destekliyor mu?
 C: Evet, Aspose.Tasks diğerlerinin yanı sıra XML, MPT ve HTML gibi çeşitli dosya formatlarını destekler.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

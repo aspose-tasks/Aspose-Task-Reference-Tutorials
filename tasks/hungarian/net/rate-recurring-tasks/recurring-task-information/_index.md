@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/rate-recurring-tasks/recurring-task-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ismétlődő feladatok információinak kinyerése az Aspose.Tasks programból
 
 ## Bevezetés
@@ -68,9 +64,3 @@ V: Igen, az Aspose.Tasks különféle projektfájlformátumokat támogat, mint p
  V: Megtalálhatja a dokumentációt[itt](https://reference.aspose.com/tasks/net/).
 ### K: Hogyan kaphatok technikai támogatást az Aspose.Tasks for .NET-hez?
  V: Technikai támogatást az Aspose.Tasks fórumon kaphat[itt](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

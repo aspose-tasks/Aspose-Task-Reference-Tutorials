@@ -9,10 +9,6 @@ url: /vi/java/project-file-operations/retrieve-calendar-info/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Aspose.Tasks Để Lấy Thông Tin Lịch Trình MS Project
 
 ## Giới thiệu
@@ -157,10 +153,3 @@ Bằng cách thực hiện các bước trên, **bây giờ bạn đã biết c�
 **Cập nhật lần cuối:** 2026-03-27  
 **Đã kiểm tra với:** Aspose.Tasks for Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /zh-hant/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何新增假期行事曆並確定工作天數
 
 管理專案行事曆是成功專案規劃的核心部分。在本教學中，您將 **新增假期行事曆**、**確定工作天數**（適用於任何任務），以及使用 Aspose.Tasks for Java 從 MS Project 行事曆 **擷取工作時數**。完成本指南後，您將能夠 **計算任務工期**、自訂工作時段，並可靠地 **載入 MPP 檔案** 以取得所需資料——全部不需安裝 Microsoft Project。
@@ -213,11 +209,3 @@ A: 有，您可從 [Aspose releases page](https://releases.aspose.com/) 取得 A
 - [使用 Aspose.Tasks for Java 為專案新增行事曆](/tasks/java/calendars/create/)
 - [將假期加入行事曆並儲存為 MPP](/tasks/java/calendars/update-to-mpp/)
 - [使用 Aspose.Tasks for Java 建立自訂行事曆例外](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

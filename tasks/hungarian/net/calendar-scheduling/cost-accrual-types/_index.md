@@ -69,10 +69,6 @@ url: /hu/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt költségvetés nyomon követése költség felhalmozási típusokkal az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -167,15 +163,8 @@ A: Nem, a könyvtár jelenleg csak a négy beépített típust támogatja; egyed
 **Tesztelve a következővel:** Aspose.Tasks 24.8 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Aspose.Tasks naptár és ütemezés](/tasks/net/calendar-scheduling/)
 - [MS Project díjak kezelése az Aspose.Tasks for .NET segítségével](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [MS Project erőforrások könnyed kezelése az Aspose.Tasks segítségével](/tasks/net/resource-risk-analysis/managing-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

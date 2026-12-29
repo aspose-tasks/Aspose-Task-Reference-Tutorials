@@ -7,10 +7,6 @@ weight: 15
 url: /sv/net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra arbetsenhetshantering i Aspose.Tasks
 
 ## Introduktion
@@ -63,9 +59,3 @@ Sammanfattningsvis ger Aspose.Tasks för .NET utvecklare möjlighet att sömlös
  Skaffa en tillfällig licens för Aspose.Tasks genom att besöka[sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
 ### Vilka fördelar erbjuder Aspose.Tasks för hantering av arbetsenheter?
 Aspose.Tasks tillhandahåller en robust uppsättning funktioner för att arbeta med arbetsenheter, vilket möjliggör exakt kontroll över projektets tidslinjer, resursallokering och övergripande projektledning.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

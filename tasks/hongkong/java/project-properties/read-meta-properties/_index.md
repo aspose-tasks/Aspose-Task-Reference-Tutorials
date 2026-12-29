@@ -12,10 +12,6 @@ url: /zh-hant/java/project-properties/read-meta-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 讀取 Aspose.Tasks 的 Java 專案屬性
 
 ## 介紹
@@ -127,10 +123,3 @@ for (BuiltInProjectProperty property : project.getBuiltInProps()) {
 **最後更新：** 2026-04-24  
 **測試環境：** Aspose.Tasks for Java（最新發行版）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

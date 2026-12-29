@@ -62,10 +62,6 @@ url: /fr/java/resource-management/extended-resource-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un attribut étendu en Java avec Aspose.Tasks
 
 ## Introduction
@@ -206,9 +202,3 @@ A : Appelez `resource.getExtendedAttributes()` et parcourez la collection ; 
 - [Comment créer des ressources – Gestion des ressources avec Aspose.Tasks pour Java](/tasks/java/resource-management/)
 - [Créer un champ personnalisé Aspose - Gérer les attributs étendus](/tasks/java/project-management/extended-attributes/)
 - [Comment créer un projet – Définir de nouveaux attributs de tâche avec Aspose.Tasks](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

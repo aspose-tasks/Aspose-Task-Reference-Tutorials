@@ -39,10 +39,6 @@ url: /zh/java/project-file-operations/custom-views/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks 向项目添加视图
 
 ## 介绍
@@ -193,10 +189,3 @@ A: 有，您可以在 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 
 - [如何创建 MPP 文件 – 使用 Aspose.Tasks 创建并保存空项目（MPP 格式）](/tasks/java/project-configuration/create-save-mpp/)
 - [在 Aspose.Tasks 中为甘特图视图设置数据目录](/tasks/java/project-configuration/configure-gantt-chart/)
 - [加载 MPP 文件（Java） - 使用 Aspose.Tasks 管理项目属性](/tasks/java/project-management/default-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

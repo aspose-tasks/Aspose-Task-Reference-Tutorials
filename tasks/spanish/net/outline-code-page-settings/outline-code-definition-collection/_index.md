@@ -7,10 +7,6 @@ weight: 13
 url: /es/net/outline-code-page-settings/outline-code-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Colección de definiciones de código de esquema en Aspose.Tasks .NET
 
 ## Introducción
@@ -89,9 +85,3 @@ R: Si la definición de un código de esquema es de solo lectura, no podrá modi
 R: Aspose.Tasks para .NET no impone ninguna limitación específica en la cantidad de definiciones de código de esquema que puede agregar a un proyecto. Sin embargo, tenga en cuenta las implicaciones para el rendimiento cuando trabaje con una gran cantidad de definiciones.
 ### P: ¿Puedo utilizar definiciones de código de esquema para agrupar tareas según criterios personalizados?
 R: Sí, las definiciones del código de esquema le permiten categorizar tareas según criterios personalizados, lo que brinda flexibilidad en la organización de los datos del proyecto.## Código fuente completo
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

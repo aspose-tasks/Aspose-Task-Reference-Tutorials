@@ -7,10 +7,6 @@ weight: 28
 url: /zh-hant/net/calendar-scheduling/day-type-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中管理日期類型集合
 
 ## 介紹
@@ -147,9 +143,3 @@ A2：是的，Aspose.Tasks for .NET 同時支援 .NET Core 和 .NET Framework。
 ### Q5：我可以購買 Aspose.Tasks for .NET 的臨時授權嗎？
 
  A5：是的，臨時許可證可以從[阿斯普斯網站](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

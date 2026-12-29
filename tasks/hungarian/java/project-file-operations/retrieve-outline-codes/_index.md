@@ -9,10 +9,6 @@ url: /hu/java/project-file-operations/retrieve-outline-codes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project vázkódok lekérése az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -143,10 +139,3 @@ Ebben az útmutatóban megtanultuk, hogyan kell lekérni a **MS Project vázkód
 **Last Updated:** 2026-03-27  
 **Tested With:** Aspose.Tasks for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

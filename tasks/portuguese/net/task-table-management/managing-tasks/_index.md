@@ -7,10 +7,6 @@ weight: 15
 url: /pt/net/task-table-management/managing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciando tarefas em Aspose.Tasks
 
 ## Introdução
@@ -150,9 +146,3 @@ R: Sim, Aspose.Tasks oferece suporte a vários frameworks .NET, garantindo compa
 R: Absolutamente! Aspose.Tasks oferece amplas opções de personalização para propriedades de tarefas. Verifique a documentação para mais detalhes.
 ### P: Como obtenho suporte para Aspose.Tasks?
  R: Visite o[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) para apoio e discussões da comunidade.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

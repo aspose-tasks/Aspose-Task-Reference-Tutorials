@@ -7,10 +7,6 @@ weight: 15
 url: /th/net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้การจัดการหน่วยงานใน Aspose.Tasks
 
 ## การแนะนำ
@@ -63,9 +59,3 @@ Console.WriteLine("Working hours: " + workUnit.WorkingHours);
  รับใบอนุญาตชั่วคราวสำหรับ Aspose.Tasks โดยไปที่[หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Tasks มีประโยชน์อะไรบ้างในการจัดการหน่วยงาน?
 Aspose.Tasks มอบชุดฟังก์ชันที่มีประสิทธิภาพสำหรับการทำงานกับหน่วยงาน ช่วยให้สามารถควบคุมไทม์ไลน์ของโครงการ การจัดสรรทรัพยากร และการจัดการโครงการโดยรวมได้อย่างแม่นยำ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

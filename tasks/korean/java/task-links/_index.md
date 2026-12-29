@@ -38,10 +38,6 @@ url: /ko/java/task-links/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java에서 작업 연결하는 방법
 
 ## 소개
@@ -121,15 +117,8 @@ A: 예, 프로젝트를 PDF 또는 HTML로 내보내면 링크가 화살표 형�
 **테스트 환경:** Aspose.Tasks for Java 24.10  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Tasks에서 작업 링크 만들기](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks for Java에서 링크 유형 설정 방법](/tasks/java/task-links/define-link-type/)
 - [Aspose.Tasks에서 교차 프로젝트 작업 링크 만들기](/tasks/java/task-links/create-cross-project-task-link/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

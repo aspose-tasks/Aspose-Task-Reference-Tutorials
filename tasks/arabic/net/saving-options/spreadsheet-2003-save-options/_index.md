@@ -7,10 +7,6 @@ weight: 19
 url: /ar/net/saving-options/spreadsheet-2003-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مشروع MS مع خيارات جدول البيانات 2003 لـ Aspose.Tasks
 
 ## مقدمة
@@ -71,9 +67,3 @@ project.Save(DataDir + "UsingSpreadsheet2003SaveOptions_out.xml", options);
  ج: بالتأكيد! يمكنك العثور على دعم وموارد شاملة في منتدى Aspose.Tasks على[https://forum.aspose.com/c/tasks/15](https://forum.aspose.com/c/tasks/15)، حيث يتوفر الخبراء وأعضاء المجتمع للمساعدة في حل أي استفسارات أو تحديات قد تواجهها.
 ### س: كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Tasks لـ .NET؟
  ج: يمكنك الحصول على ترخيص مؤقت لـ Aspose.Tasks لـ .NET من[صفحة الشراء](https://purchase.aspose.com/temporary-license/)مما يتيح لك تقييم الإمكانات الكاملة للمكتبة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

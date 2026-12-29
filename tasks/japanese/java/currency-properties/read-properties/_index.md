@@ -74,10 +74,6 @@ url: /ja/java/currency-properties/read-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用した Java で通貨記号を取得する方法
 
 ## はじめに
@@ -200,10 +196,3 @@ A: Aspose.Tasks はインプロセスで動作し、標準的な .mpp ファイ�
 - [currency code java – Aspose.Tasks プロジェクトで設定する方法](/tasks/java/currency-properties/set-properties/)
 - [java project properties – Aspose.Tasks for Java を使用して MPP から通貨記号を抽出する](/tasks/java/currency/currency-symbols/)
 - [Aspose.Tasks で Java の通貨コードを管理する](/tasks/java/currency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

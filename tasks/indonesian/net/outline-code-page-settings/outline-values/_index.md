@@ -7,10 +7,6 @@ weight: 16
 url: /id/net/outline-code-page-settings/outline-values/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Nilai Garis Besar Proyek MS dengan Aspose.Tasks
 
 ## Perkenalan
@@ -82,9 +78,3 @@ J: Ya, Aspose.Tasks kompatibel dengan berbagai kerangka .NET, memastikan fleksib
 J: Ya, Anda dapat membeli lisensi sementara untuk Aspose.Tasks dari[Di Sini](https://purchase.aspose.com/temporary-license/).
 ### T: Di mana saya dapat menemukan dokumentasi terperinci untuk Aspose.Tasks?
  J: Anda dapat merujuk pada dokumentasi lengkap yang tersedia[Di Sini](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

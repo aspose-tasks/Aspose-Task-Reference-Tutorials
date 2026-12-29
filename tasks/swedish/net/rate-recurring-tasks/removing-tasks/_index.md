@@ -7,10 +7,6 @@ weight: 15
 url: /sv/net/rate-recurring-tasks/removing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort MS Project Tasks med Aspose.Tasks
 
 ## Introduktion
@@ -81,9 +77,3 @@ S: Aspose.Tasks tillhandahåller robust funktionalitet för att ångra operation
 S: Absolut, Aspose.Tasks erbjuder omfattande stöd för komplexa projektstrukturer, så att du enkelt kan manipulera uppgifter, resurser och andra projektelement.
 ### F: Finns det en testversion tillgänglig för Aspose.Tasks?
  S: Ja, du kan ladda ner en gratis testversion av Aspose.Tasks från[här](https://releases.aspose.com/tasks/net/) att utforska dess funktioner innan du gör ett köp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

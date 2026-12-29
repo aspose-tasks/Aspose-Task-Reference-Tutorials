@@ -12,9 +12,7 @@ weight: 24
 
 Make sure to keep blank lines as needed.
 
-Now produce final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final output.
 
 # Aspose.Tasks でプロジェクト開始日を設定し、親子タスクを管理する
 
@@ -159,10 +157,3 @@ A: 2022‑2026 のすべての最新バージョンで MPP 保存がサポート
 **最終更新日:** 2026-02-23  
 **テスト環境:** Aspose.Tasks for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

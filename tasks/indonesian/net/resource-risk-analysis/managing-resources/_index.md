@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/resource-risk-analysis/managing-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelola Sumber Daya Proyek MS dengan mudah dengan Aspose.Tasks
 
 ## Perkenalan
@@ -68,9 +64,3 @@ J: Tentu saja, Aspose.Tasks untuk .NET menawarkan fungsionalitas ekstensif untuk
 J: Ya, Aspose.Tasks untuk .NET mendukung ekspor data proyek ke berbagai format, antara lain MPP, PDF, XLSX, dan HTML.
 ### T: Di mana saya dapat menemukan bantuan atau dukungan lebih lanjut untuk Aspose.Tasks untuk .NET?
  A: Untuk bantuan atau dukungan lebih lanjut, Anda dapat mengunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) atau rujuk ke[dokumentasi](https://reference.aspose.com/tasks/net/) disediakan oleh Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

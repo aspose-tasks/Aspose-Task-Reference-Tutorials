@@ -40,10 +40,6 @@ url: /nl/java/project-file-operations/custom-views/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een weergave toe te voegen aan een project met Aspose.Tasks
 
 ## Inleiding
@@ -196,11 +192,3 @@ A: Ja, je kunt hulp krijgen van andere ontwikkelaars en Aspose‑medewerkers in 
 - [Hoe een MPP‑bestand te maken – Leeg project maken & opslaan in MPP‑formaat met Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Gegevensdirectory instellen voor Gantt‑diagramweergave in Aspose.Tasks](/tasks/java/project-configuration/configure-gantt-chart/)
 - [MPP‑bestand laden Java - Projecteigenschappen beheren met Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

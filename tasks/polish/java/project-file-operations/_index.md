@@ -41,10 +41,6 @@ url: /pl/java/project-file-operations/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizacja harmonogramu MS Project – Operacje na plikach projektu
 
 ## Wprowadzenie
@@ -207,14 +203,8 @@ A: Wywołaj `project.reschedule()` po zaktualizowaniu przydziałów; silnik auto
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak wyeksportować MPP do Excela przy użyciu Aspose.Tasks for Java](/tasks/java/project-file-operations/save-data-to-excel/)
 - [Jak wyeksportować PDF w Aspose.Tasks – Zapisz jako PDF](/tasks/java/project-file-operations/save-as-pdf/)
 - [Ustaw datę rozpoczęcia projektu w MS Project przy użyciu Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /el/java/project-file-operations/save-as-svg/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε MPP σε SVG σε Java
 
 ## Εξαγωγή MPP σε SVG – Εισαγωγή
@@ -119,10 +115,3 @@ project.save(dataDir + "project5.svg", SaveFileFormat.Svg);
 **Τελευταία Ενημέρωση:** 2026-03-27  
 **Δοκιμή με:** Aspose.Tasks for Java 24.10  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

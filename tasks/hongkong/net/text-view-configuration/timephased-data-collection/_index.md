@@ -7,10 +7,6 @@ weight: 15
 url: /zh-hant/net/text-view-configuration/timephased-data-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Tasks 中的時間分段資料收集
 
 ## 介紹
@@ -127,9 +123,3 @@ Aspose.Tasks可以處理不同規模的項目，並且對資源和任務的數�
 是的，您可以透過造訪 Aspose.Tasks for .NET 來探索 Aspose.Tasks for .NET 的功能[免費試用](https://releases.aspose.com/).
 ### 在哪裡可以購買 Aspose.Tasks for .NET 的授權？
 您可以購買 Aspose.Tasks for .NET 的許可證[這裡](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

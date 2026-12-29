@@ -7,10 +7,6 @@ weight: 21
 url: /id/net/resource-risk-analysis/risk-item-statistics/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Statistik untuk Item Risiko di Aspose.Tasks
 
 ## Perkenalan
@@ -96,9 +92,3 @@ Kami berusaha untuk terus meningkatkan Aspose.Tasks dengan merilis pembaruan dan
 Tentu! Tim dukungan kami yang berdedikasi tersedia di[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) untuk membantu Anda dengan pertanyaan atau tantangan apa pun yang mungkin Anda temui selama perjalanan penerapan Anda.
 ### Apakah Anda menawarkan lisensi sementara untuk proyek jangka pendek?
  Ya, jika Anda memerlukan Aspose.Tasks untuk proyek jangka pendek, Anda dapat memanfaatkan kemudahan kami[izin sementara](https://purchase.aspose.com/temporary-license/) pilihan untuk memenuhi kebutuhan lisensi Anda tanpa komitmen jangka panjang.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

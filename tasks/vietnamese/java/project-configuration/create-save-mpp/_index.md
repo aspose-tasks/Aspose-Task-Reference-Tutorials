@@ -71,10 +71,6 @@ url: /vi/java/project-configuration/create-save-mpp/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất mpp, tạo dự án trống với Aspose.Tasks
 
 ## Giới thiệu
@@ -217,11 +213,3 @@ Bằng cách thực hiện các bước trên, bạn đã biết **cách xuất 
 - [Cách sử dụng Aspose.Tasks: Tạo và lưu dự án trống vào Stream](/tasks/java/project-configuration/create-save-stream/)
 - [Cách lưu dự án dưới dạng PDF với Aspose.Tasks – Hướng dẫn xuất](/tasks/java/project-file-operations/save-as-pdf/)
 - [Đặt ngày bắt đầu dự án trong MS Project bằng Aspose.Tasks cho Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

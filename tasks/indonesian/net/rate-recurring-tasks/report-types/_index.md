@@ -7,10 +7,6 @@ weight: 16
 url: /id/net/rate-recurring-tasks/report-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kuasai Pelaporan Proyek MS dengan Aspose.Tasks
 
 ## Perkenalan
@@ -61,9 +57,3 @@ J: Ya, Anda dapat menggunakan Aspose.Tasks untuk .NET dalam proyek komersial, na
  A: Anda bisa mendapatkan dukungan dari komunitas[Di Sini](https://forum.aspose.com/c/tasks/15).
 ### Q5: Bagaimana cara mengunduh Aspose.Tasks untuk .NET?
  J: Anda dapat mengunduh Aspose.Tasks untuk .NET dari[Di Sini](https://releases.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /ru/net/task-table-management/task-link-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка ссылок на задачи в Aspose.Tasks
 
 ## Введение
@@ -91,9 +87,3 @@ foreach (var link in taskLinks)
 Aspose.Tasks может эффективно обрабатывать большие файлы проектов с минимальным влиянием на производительность.
 ### Есть ли форум сообщества для поддержки Aspose.Tasks?
  Да, вы можете найти поддержку и пообщаться с сообществом на[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

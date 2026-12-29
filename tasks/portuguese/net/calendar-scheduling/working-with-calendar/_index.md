@@ -7,10 +7,6 @@ weight: 10
 url: /pt/net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabalhando com calendário em Aspose.Tasks
 
 ## Introdução
@@ -503,9 +499,3 @@ A4: Sim, você pode criar calendários personalizados, como calendários do turn
 ### P5: Posso recuperar informações sobre exceções de calendário de arquivos de projeto?
 
 A5: Sim, você pode recuperar facilmente informações sobre exceções de calendário de arquivos de projeto usando Aspose.Tasks for .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

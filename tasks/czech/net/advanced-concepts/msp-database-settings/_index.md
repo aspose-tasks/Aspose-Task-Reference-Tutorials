@@ -11,9 +11,7 @@ weight: 19
 
 ychlé odpovědi". Good.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Nastavení databáze Microsoft Project v Aspose.Tasks
 
@@ -131,10 +129,3 @@ A: Zvyšte hodnotu `ConnectTimeout` v connection stringu a v případě potřeby
 **Poslední aktualizace:** 2026-03-14  
 **Testováno s:** Aspose.Tasks 24.12 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

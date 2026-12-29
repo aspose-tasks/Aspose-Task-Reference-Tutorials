@@ -68,10 +68,6 @@ url: /java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to add holidays calendar and determine working days
 
 Managing project calendars is a core part of successful project planning. In this tutorial you’ll **add holidays calendar**, **determine working days** for any task, and **extract working hours** from an MS Project calendar using Aspose.Tasks for Java. By the end of the guide you’ll be able to **calculate task duration**, customize working hours, and reliably **load an MPP file** to retrieve the data you need—all without installing Microsoft Project.
@@ -221,11 +217,3 @@ In this guide we demonstrated how to **add holidays calendar**, **determine work
 - [Add calendar to project with Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Add Holidays to Calendar and Save as MPP with Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
 - [Create Custom Calendar Exceptions with Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

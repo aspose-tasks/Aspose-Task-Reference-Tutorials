@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/tasks-project-management/field-helper/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में फील्ड हेल्पर एमएस प्रोजेक्ट इंटीग्रेशन
 
 ## परिचय
@@ -80,9 +76,3 @@ Console.WriteLine("Title for Tsk.PercentWorkComplete: " + FieldHelper.GetDefault
 ### Q5: मैं .NET के लिए Aspose.Tasks का लाइसेंस कहां से खरीद सकता हूं?
 
  उ: आप Aspose वेबसाइट से .NET के लिए Aspose.Tasks का लाइसेंस खरीद सकते हैं[यहाँ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

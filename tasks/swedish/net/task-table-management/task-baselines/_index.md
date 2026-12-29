@@ -7,10 +7,6 @@ weight: 16
 url: /sv/net/task-table-management/task-baselines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra Task Baselines i Aspose.Tasks för .NET
 
 ## Introduktion
@@ -78,9 +74,3 @@ S: Aspose.Tasks är kompatibelt med flera .NET-ramverk, vilket ger flexibilitet 
  S: Utforska[dokumentation](https://reference.aspose.com/tasks/net/) för ett brett utbud av tutorials om Aspose.Tasks-funktioner.
 ### F: Var kan jag köpa Aspose.Tasks för .NET?
  S: Du kan enkelt köpa Aspose.Tasks[här](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

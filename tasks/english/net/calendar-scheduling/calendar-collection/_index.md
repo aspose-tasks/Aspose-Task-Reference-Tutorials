@@ -13,10 +13,6 @@ keywords:
 - get calendar by name
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Working Hours in Aspose.Tasks Calendar Collection
 
 In this tutorial, you'll learn how to **set working hours** and manage calendar collections using Aspose.Tasks for .NET. Calendars define workdays, holidays, and exceptions, so mastering them lets you control project schedules precisely. We'll also show you how to import calendars Microsoft Project, remove a calendar from a project, and get a calendar by name.
@@ -209,10 +205,3 @@ A: Yes—tasks linked to a calendar reflect the updated working times after you 
 **Last Updated:** 2026-04-13  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

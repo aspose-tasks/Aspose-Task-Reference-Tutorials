@@ -7,10 +7,6 @@ weight: 25
 url: /id/net/outline-code-page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kode Garis Besar Aspose.Tugas dan Pengaturan Halaman
 
 ## Perkenalan
@@ -77,9 +73,3 @@ Pelajari cara menyesuaikan margin halaman di file Microsoft Project menggunakan 
 Pelajari cara mengonfigurasi pengaturan halaman MS Project menggunakan Aspose.Tasks untuk .NET. Sesuaikan orientasi, ukuran, dan lainnya dengan langkah sederhana.
 ### [Sesuaikan Pengaturan Tampilan Halaman Proyek MS di Aspose.Tasks](./page-view-settings/)
 Pelajari cara mengonfigurasi pengaturan tampilan halaman di Aspose.Tasks untuk .NET untuk menyesuaikan format pencetakan dokumen Microsoft Project Anda.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

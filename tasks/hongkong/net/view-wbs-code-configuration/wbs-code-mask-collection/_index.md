@@ -7,10 +7,6 @@ weight: 15
 url: /zh-hant/net/view-wbs-code-configuration/wbs-code-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for .NET 掌握 WBS 程式碼遮罩
 
 ## 介紹
@@ -145,9 +141,3 @@ foreach (var childTask in otherChildTasks)
 答：WBS 代碼有助於分層組織和建置專案任務，為專案規劃提供系統方法。
 ### Q：我可以在 Aspose.Tasks for .NET 中自訂 WBS 程式碼的格式嗎？
 答：當然，您可以使用 Aspose.Tasks for .NET 來完全控制 WBS 程式碼的格式和結構。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

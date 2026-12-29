@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/time-recurrence-configuration/weekday-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Weekdays στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -101,9 +97,3 @@ foreach (var weekDay in weekDaysArray)
  Α: Ανατρέξτε στο[Aspose.Tasks για τεκμηρίωση .NET](https://reference.aspose.com/tasks/net/) για αναλυτικές πληροφορίες.
 ### Ε: Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.Tasks για .NET;
  Α: Μπορείτε να αποκτήσετε μια προσωρινή άδεια από το[σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

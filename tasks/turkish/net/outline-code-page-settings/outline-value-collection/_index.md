@@ -7,10 +7,6 @@ weight: 17
 url: /tr/net/outline-code-page-settings/outline-value-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile MS Project Outline Değerlerini Yönetin
 
 ## giriiş
@@ -114,9 +110,3 @@ C: İstisnaları düzgün bir şekilde yönetmek için try-catch blokları gibi 
 C: Evet, Aspose.Tasks, anahat değerlerinin görünümünü ve davranışını gereksinimlerinize göre özelleştirmeniz için kapsamlı API'ler sağlar.
 ### S: Aspose.Tasks için ek kaynakları ve desteği nerede bulabilirim?
  C: Ziyaret edebilirsiniz[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) topluluk desteği için ve keşfetmek için[dokümantasyon](https://reference.aspose.com/tasks/net/) API'ler ve özellikler hakkında ayrıntılı bilgi için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

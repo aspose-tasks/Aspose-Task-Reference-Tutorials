@@ -13,10 +13,6 @@ url: /nl/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kalenderuitzondering verwijderen met Aspose.Tasks
 
 ## Inleiding
@@ -193,10 +189,3 @@ We hebben de volledige levenscyclus van **delete calendar exception**-operaties 
 **Laatst bijgewerkt:** 2026-04-13  
 **Getest met:** Aspose.Tasks for .NET (latest release)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

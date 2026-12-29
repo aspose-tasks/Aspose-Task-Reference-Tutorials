@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/text-view-configuration/tiff-compression/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Panduan Kompresi Tiff di Aspose.Tasks
 
 ## Perkenalan
@@ -62,9 +58,3 @@ Aspose.Tasks terutama berfokus pada integrasi .NET. Namun, Anda dapat menjelajah
  Untuk pertanyaan atau diskusi apa pun, kunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15).
 ### Bagaimana saya bisa mendapatkan lisensi sementara untuk Aspose.Tasks?
  Untuk mendapatkan lisensi sementara, kunjungi[halaman lisensi sementara](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

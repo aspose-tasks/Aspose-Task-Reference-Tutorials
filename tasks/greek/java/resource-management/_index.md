@@ -59,10 +59,6 @@ url: /el/java/resource-management/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε πόρους στο MS Project με Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -220,14 +216,8 @@ A: Απόλυτα. Μπορείτε να ορίσετε προσαρμοσμέν
 **Δοκιμή με:** Aspose.Tasks for Java (τελευταία έκδοση 2026)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Διαχείριση κόστους πόρων MS Project με Aspose.Tasks για Java](/tasks/java/resource-management/resource-cost/)
 - [Πώς να υπολογίσετε τη διαφορά κόστους και να διαχειριστείτε τα κόστη ανάθεσης με Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Πώς να προσθέσετε πόρο στο έργο και να διαχειριστείτε τις ιδιότητες καθυστέρησης εξισορρόπησης στο Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

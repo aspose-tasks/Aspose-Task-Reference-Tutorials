@@ -10,10 +10,6 @@ url: /nl/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projectbaseline instellen – Toewijzingsbaseline beheren in Aspose.Tasks
 
 ## Inleiding
@@ -136,13 +132,6 @@ A: Ja, ontwikkelaars hebben toegang tot uitgebreide documentatie, tutorials en f
 
 **Q: Is er een proefversie beschikbaar voor Aspose.Tasks voor .NET?**  
 A: Ja, ontwikkelaars kunnen een gratis proefversie van Aspose.Tasks voor .NET verkrijgen via [hier](https://releases.aspose.com/), zodat ze de functies en mogelijkheden kunnen evalueren voordat ze een aankoopbeslissing nemen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

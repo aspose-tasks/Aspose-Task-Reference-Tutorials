@@ -68,10 +68,6 @@ url: /zh-hant/java/task-properties/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 工作屬性
 
 ## 介紹
@@ -296,10 +292,3 @@ A: 任何 2022 年之後發布的 Aspose.Tasks 版本皆完整支援 Java 11 �
 - [如何建立專案 aspose.tasks – 設定新工作屬性](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [在 Aspose.Tasks 中建立專案管理工作相依性](/tasks/java/task-links/create-task-link/)
 - [使用 Aspose.Tasks for Java 讀取與設定工作優先順序](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

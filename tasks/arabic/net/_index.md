@@ -8,10 +8,6 @@ url: /ar/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احفظ المشروع كملف PDF باستخدام Aspose.Tasks لـ .NET – دروس شاملة
 
 ## المقدمة
@@ -93,13 +89,6 @@ weight: 10
 
 ### [إدارة ترخيص Aspose.Tasks](./license-management/)
 اكتشف قوة Aspose.Tasks لـ .NET من خلال دروسنا الشاملة. إدارة التراخيص وتحسين استخدام MS Project لإدارة مشاريع فعّالة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

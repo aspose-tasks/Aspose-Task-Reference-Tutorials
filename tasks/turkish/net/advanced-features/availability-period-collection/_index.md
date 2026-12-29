@@ -12,10 +12,6 @@ url: /tr/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proje Kaynak Kullanılabilirliği: Aspose.Tasks'te Kullanılabilirlik Dönemlerinin Koleksiyonu
 
 **Proje kaynak kullanılabilirliğini** yönetmek, başarılı proje planlamasının temel bir parçasıdır. Bu öğreticide, Aspose.Tasks for .NET API'sini kullanarak kaynakların kullanılabilirliğini adım adım nasıl yöneteceğinizi öğreneceksiniz; bir projeyi yüklemekten kaynaklar arasında dönemleri kopyalamaya kadar.
@@ -172,10 +168,3 @@ Bu rehberde, Aspose.Tasks for .NET ile **proje kaynak kullanılabilirliğini** y
 **Son Güncelleme:** 2026-03-21  
 **Test Edilen Versiyon:** Aspose.Tasks for .NET (en son sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

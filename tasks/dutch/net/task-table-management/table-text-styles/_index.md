@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/task-table-management/table-text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gids voor tabeltekststijlen aanpassen in Aspose.Tasks
 
 ## Invoering
@@ -83,9 +79,3 @@ Het aanpassen van tabeltekststijlen in Aspose.Tasks voor .NET biedt een flexibel
 Ja, Aspose.Tasks biedt verschillende visualisatiefuncties om aan verschillende projectmanagementbehoeften te voldoen.
 ### Kan ik stijlen aanpassen voor specifieke taaktypen?
 Absoluut, u kunt de aanpassing uitbreiden naar verschillende taaktypen door de veld- en lettertype-instellingen dienovereenkomstig aan te passen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

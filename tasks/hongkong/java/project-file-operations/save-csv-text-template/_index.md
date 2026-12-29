@@ -47,10 +47,6 @@ url: /zh-hant/java/project-file-operations/save-csv-text-template/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 MPP 為 CSV、文字與範本（使用 Aspose.Tasks for Java）
 
 ## 介紹
@@ -174,9 +170,3 @@ A: 它是完全跨平台的，能在 Windows、macOS 與 Linux 上執行，支�
 - [如何建立 MPP 檔案 – 使用 Aspose.Tasks 建立與儲存空白 MPP 專案](/tasks/java/project-configuration/create-save-mpp/)
 - [載入 MPP 檔案（Java）- 使用 Aspose.Tasks 管理專案屬性](/tasks/java/project-management/default-properties/)
 - [如何使用 Aspose.Tasks for Java 匯出 MPP 為 Excel](/tasks/java/project-file-operations/save-data-to-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

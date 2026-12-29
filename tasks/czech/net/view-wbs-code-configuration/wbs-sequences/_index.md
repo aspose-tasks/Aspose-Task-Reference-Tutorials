@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/view-wbs-code-configuration/wbs-sequences/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí sekvencí WBS pomocí Aspose.Tasks pro .NET
 
 ## Úvod
@@ -80,9 +76,3 @@ Absolutně! Aspose.Tasks poskytuje flexibilitu při definování kódů WBS podl
  Navštivte[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) spojit se s komunitou a vyhledat pomoc.
 ### Jsou dostupné dočasné licence?
  Ano, můžete získat a[dočasná licence](https://purchase.aspose.com/temporary-license/) pro testovací účely.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

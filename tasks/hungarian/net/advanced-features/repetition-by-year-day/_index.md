@@ -14,10 +14,6 @@ url: /hu/net/advanced-features/repetition-by-year-day/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektmenedzsment feladatütemezés év nap ismétléssel az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -136,10 +132,3 @@ A: Igen, az Aspose.Tasks úgy lett tervezve, hogy kielégítse a fejlesztők ig�
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

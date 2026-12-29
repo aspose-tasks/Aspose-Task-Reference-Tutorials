@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/project-management-integration/primavera-database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Project Primavera Veritabanını Yapılandırma
 
 ## giriiş
@@ -79,9 +75,3 @@ C: Aspose.Tasks for .NET öncelikle şirket içi proje yönetimi çözümlerine 
 C: Kesinlikle! Aspose.Tasks for .NET, proje verilerini çeşitli formatlarda okumak, yazmak ve değiştirmek için zengin bir API seti sağlar.
 ### S: Aspose.Tasks for .NET kullanıcılarına yönelik bir topluluk forumu veya destek kanalı var mı?
  C: Evet, ziyaret edebilirsiniz[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15)topluluk desteği ve karşılaşabileceğiniz sorunlar veya sorularınız için yardım için.## Kaynak Kodunu Tamamlayın
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

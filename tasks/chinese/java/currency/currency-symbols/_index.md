@@ -63,10 +63,6 @@ url: /zh/java/currency/currency-symbols/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取货币符号 mpp 使用 Aspose.Tasks for Java
 
 ## 介绍
@@ -163,11 +159,3 @@ A: 临时许可证可在 [Aspose 临时许可证页面](https://purchase.aspose.
 - [Java 项目属性 – 使用 Aspose.Tasks 读取元数据](/tasks/java/project-properties/)
 - [使用 Aspose.Tasks 从 MS Project 检索货币](/tasks/java/currency/currency-codes/)
 - [使用 Aspose.Tasks for Java 设置 MS Project 项目开始日期](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

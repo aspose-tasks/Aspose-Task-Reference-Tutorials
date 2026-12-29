@@ -14,9 +14,7 @@ weight: 21
 
 Make sure to keep all markdown formatting, code block placeholders.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Como usar Booleanos anuláveis no Aspose.Tasks
 
@@ -178,10 +176,3 @@ R: Você pode encontrar documentação detalhada [aqui](https://reference.aspose
 **Última atualização:** 2026-03-14  
 **Testado com:** Aspose.Tasks for .NET (última versão)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

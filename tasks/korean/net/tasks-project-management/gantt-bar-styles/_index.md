@@ -7,10 +7,6 @@ weight: 20
 url: /ko/net/tasks-project-management/gantt-bar-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 Gantt 막대 스타일 사용자 정의
 
 ## 소개
@@ -74,9 +70,3 @@ A: Aspose.Tasks는 다양한 버전의 Microsoft Project와의 호환성을 제�
 A: 예, Aspose.Tasks API를 사용하여 프로젝트 요구 사항에 따라 새로운 사용자 정의 막대 스타일을 만들고 해당 속성을 사용자 정의할 수 있습니다.
 ### Q: Aspose.Tasks는 간트 차트 외에 다른 프로젝트 관리 기능을 지원합니까?
 A: 예, Aspose.Tasks는 작업 일정 관리, 자원 관리 및 프로젝트 분석을 포함하여 프로젝트 관리 데이터 작업을 위한 포괄적인 기능 세트를 제공합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

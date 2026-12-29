@@ -10,10 +10,6 @@ url: /id/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Project Baseline – Mengelola Assignment Baseline di Aspose.Tasks
 
 ## Introduction
@@ -136,13 +132,6 @@ A: Ya, pengembang dapat mengakses dokumentasi lengkap, tutorial, dan forum di si
 
 **Q: Is there a trial version available for Aspose.Tasks for .NET?**  
 A: Ya, pengembang dapat memperoleh versi trial gratis Aspose.Tasks untuk .NET dari [here](https://releases.aspose.com/), memungkinkan mereka mengevaluasi fitur dan kemampuan sebelum membuat keputusan pembelian.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

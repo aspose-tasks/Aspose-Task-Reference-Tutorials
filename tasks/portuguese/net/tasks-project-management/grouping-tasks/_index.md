@@ -7,10 +7,6 @@ weight: 25
 url: /pt/net/tasks-project-management/grouping-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agrupamento eficiente de tarefas do MS Project com Aspose.Tasks
 
 ## Introdução
@@ -90,9 +86,3 @@ Sim, Aspose.Tasks suporta várias versões de arquivos do MS Project, garantindo
 Com certeza, Aspose.Tasks oferece opções para personalizar a aparência de tarefas agrupadas, incluindo cores de células, fontes e estilos.
 ### Onde posso encontrar suporte para Aspose.Tasks for .NET?
  Você pode encontrar suporte e assistência para Aspose.Tasks for .NET no[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

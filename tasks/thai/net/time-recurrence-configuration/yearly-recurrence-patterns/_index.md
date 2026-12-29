@@ -7,10 +7,6 @@ weight: 18
 url: /th/net/time-recurrence-configuration/yearly-recurrence-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ต้นแบบรูปแบบการเกิดซ้ำรายปีใน Aspose.Tasks สำหรับ .NET
 
 ## การแนะนำ
@@ -75,9 +71,3 @@ project.Save("Your Document Directory" + "WorkWithYearlyRecurrencePattern_out.mp
  เยี่ยมชม[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15) สำหรับการสนับสนุนและช่วยเหลือชุมชน
 ### ฉันสามารถทดลองใช้ Aspose.Tasks ฟรีก่อนซื้อได้หรือไม่
  ใช่ คุณสามารถทดลองใช้งานฟรีได้[ที่นี่](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

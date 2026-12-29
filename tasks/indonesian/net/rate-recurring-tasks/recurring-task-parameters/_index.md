@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/rate-recurring-tasks/recurring-task-parameters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Parameter Tugas Berulang di Aspose.Tasks
 
 ## Perkenalan
@@ -85,9 +81,3 @@ Ya, Aspose.Tasks mendukung berbagai format file proyek termasuk MPP, XML, XLSX, 
 Ya, Anda dapat mengunjungi forum Aspose.Tasks untuk mendapatkan bantuan dari komunitas atau menghubungi dukungan untuk bantuan langsung.
 ### Bagaimana saya bisa mendapatkan lisensi sementara untuk Aspose.Tasks?
  Anda dapat memperoleh lisensi sementara dari[situs web](https://purchase.aspose.com/temporary-license/) untuk tujuan pengujian.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

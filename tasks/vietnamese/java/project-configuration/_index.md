@@ -60,10 +60,6 @@ url: /vi/java/project-configuration/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tệp MPP với API quản lý dự án Aspose.Tasks
 
 ## Giới thiệu
@@ -105,25 +101,25 @@ API có thể **xuất cùng một dự án sang PDF, HTML, XML, hoặc một m�
 
 **GanttChartView** là lớp điều khiển giao diện của biểu đồ Gantt trong dự án Aspose.Tasks. Học cách cấu hình chế độ xem biểu đồ Gantt trong Aspose.Tasks bằng Java. Trong tutorial này, chúng tôi sẽ hướng dẫn bạn tùy chỉnh biểu diễn trực quan của dự án, bao gồm màu thanh, phông chữ và cài đặt thang thời gian, để biểu đồ Gantt của bạn truyền đạt chính xác thông tin cần thiết.
 
-Sẵn sàng thực hiện bước đầu tiên? [Hướng dẫn cấu hình chế độ xem biểu đồ Gantt]({{< relref "configure-gantt-chart" >}})
+Sẵn sàng thực hiện bước đầu tiên? [Hướng dẫn cấu hình chế độ xem biểu đồ Gantt](configure-gantt-chart/)
 
 ## Cách tạo tệp MS Project trống trong Aspose.Tasks
 
 `Project` là lớp cốt lõi đại diện cho tệp Microsoft Project trong Aspose.Tasks. Bắt đầu hành trình của bạn để xử lý hiệu quả các tệp Microsoft Project trong Java. Tutorial này cung cấp các bước đơn giản để tạo tệp MS Project trống (MPP) bằng Aspose.Tasks, đặt nền tảng cho bất kỳ giải pháp quản lý dự án nào.
 
-Sẵn sàng tạo tệp dự án trống của bạn? [Hướng dẫn tạo tệp MS Project trống]({{< relref "create-empty-project-file" >}})
+Sẵn sàng tạo tệp dự án trống của bạn? [Hướng dẫn tạo tệp MS Project trống](create-empty-project-file/)
 
 ## Cách tạo và lưu dự án trống ở định dạng MPP với Aspose.Tasks
 
 Đơn giản hoá các nhiệm vụ quản lý dự án của bạn với Aspose.Tasks cho Java. Học cách **tạo và lưu một tệp MS Project trống ở định dạng MPP** một cách dễ dàng. Tutorial của chúng tôi hướng dẫn các bước, đảm bảo trải nghiệm mượt mà khi bạn khám phá khả năng của Aspose.Tasks.
 
-Sẵn sàng đơn giản hoá quản lý dự án? [Hướng dẫn tạo và lưu dự án trống]({{< relref "create-save-mpp" >}})
+Sẵn sàng đơn giản hoá quản lý dự án? [Hướng dẫn tạo và lưu dự án trống](create-save-mpp/)
 
 ## Cách tạo và lưu dự án trống vào luồng trong Aspose.Tasks
 
 `MemoryStream` (hoặc `ByteArrayOutputStream` trong Java) là một luồng trong bộ nhớ giữ dữ liệu nhị phân mà không ghi ra đĩa. Đơn giản hoá các nhiệm vụ quản lý dự án của bạn bằng cách học cách lưu dự án vào một luồng trong Java với Aspose.Tasks. Tutorial này cung cấp các bước rõ ràng, đảm bảo bạn có thể thực hiện quy trình một cách dễ dàng và sau đó xuất dự án sang các hệ thống khác.
 
-Sẵn sàng tối ưu hoá các nhiệm vụ của bạn? [Hướng dẫn tạo và lưu vào luồng]({{< relref "create-save-stream" >}})
+Sẵn sàng tối ưu hoá các nhiệm vụ của bạn? [Hướng dẫn tạo và lưu vào luồng](create-save-stream/)
 
 ## Xuất dự án sang PDF, HTML và XML
 
@@ -144,16 +140,16 @@ Khi bạn **lưu dự án vào luồng**, bạn có được tính linh hoạt �
 Nhớ giải phóng luồng đúng cách để tránh rò rỉ bộ nhớ, đặc biệt trong các dịch vụ có lưu lượng cao.
 
 ## Các tutorial cấu hình dự án
-### [Cấu hình chế độ xem biểu đồ Gantt trong dự án Aspose.Tasks]({{< relref "configure-gantt-chart" >}})
+### [Cấu hình chế độ xem biểu đồ Gantt trong dự án Aspose.Tasks](configure-gantt-chart/)
 Tìm hiểu cách cấu hình chế độ xem biểu đồ Gantt của MS Project trong Aspose.Tasks bằng Java. Tùy chỉnh dự án và hiển thị chúng trong biểu đồ Gantt theo từng bước.
 
-### [Tạo tệp MS Project trống trong Aspose.Tasks]({{< relref "create-empty-project-file" >}})
+### [Tạo tệp MS Project trống trong Aspose.Tasks](create-empty-project-file/)
 Tìm hiểu cách tạo các tệp Microsoft Project trống trong Java bằng Aspose.Tasks. Các bước đơn giản để tích hợp liền mạch.
 
-### [Tạo và lưu dự án trống ở định dạng MPP với Aspose.Tasks]({{< relref "create-save-mpp" >}})
+### [Tạo và lưu dự án trống ở định dạng MPP với Aspose.Tasks](create-save-mpp/)
 Tìm hiểu cách tạo và lưu một tệp MS Project trống (MPP) bằng Aspose.Tasks cho Java. Đơn giản hoá các nhiệm vụ quản lý dự án một cách dễ dàng.
 
-### [Tạo và lưu dự án trống vào luồng trong Aspose.Tasks]({{< relref "create-save-stream" >}})
+### [Tạo và lưu dự án trống vào luồng trong Aspose.Tasks](create-save-stream/)
 Học cách tạo và lưu các tệp MS Project trống vào một luồng trong Java với Aspose.Tasks, đơn giản hoá các nhiệm vụ quản lý dự án một cách dễ dàng.
 
 ## Mã mẫu: tạo và lưu tệp MPP
@@ -181,12 +177,6 @@ A: Giấy phép Aspose.Tasks tiêu chuẩn bao gồm tất cả các chức năn
 **Kiểm tra với:** Aspose.Tasks for Java phiên bản mới nhất  
 **Tác giả:** Aspose  
 
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 
@@ -209,11 +199,3 @@ public class CreateMpp {
 - [Cách tạo tệp dự án trống trong Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Tạo hoạt động mới và thiết lập thư mục dữ liệu bằng Aspose.Tasks cho Java](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Đặt ngày bắt đầu dự án trong MS Project bằng Aspose.Tasks cho Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /fr/java/project-file-operations/write-mpp-project-summary/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir des mots‑clés dans le résumé du projet MPP avec Aspose.Tasks
 
 ## Introduction
@@ -136,10 +132,3 @@ R : Vous pouvez obtenir de l'aide sur le forum communautaire Aspose.Tasks [her
 **Dernière mise à jour :** 2026-03-29  
 **Testé avec :** Aspose.Tasks for Java 24.11 (latest at time of writing)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/tasks-project-management/working-with-extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulujte s rozšířenými atributy MS Project pomocí Aspose.Tasks
 
 ## Úvod
@@ -78,9 +74,3 @@ Ano, pro komerční použití Aspose.Tasks for .NET je nutné zakoupit licenci. 
 Ano, Aspose.Tasks for .NET poskytuje rozsáhlé možnosti přizpůsobení rozšířených atributů tak, aby vyhovovaly specifickým potřebám vašeho projektu.
 ### Kde mohu získat podporu, pokud při používání Aspose.Tasks pro .NET narazím na nějaké problémy?
  Podporu můžete získat na fóru komunity Aspose.Tasks[tady](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

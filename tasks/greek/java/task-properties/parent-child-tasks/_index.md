@@ -11,10 +11,6 @@ url: /el/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Ημερομηνίας Έναρξης Έργου και Διαχείριση Γονικών και Πατρικών Εργασιών στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -160,10 +156,3 @@ A: Όλες οι πρόσφατες εκδόσεις (2022‑2026) υποστη�
 **Τελευταία Ενημέρωση:** 2026-02-23  
 **Δοκιμάστηκε Με:** Aspose.Tasks for Java 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

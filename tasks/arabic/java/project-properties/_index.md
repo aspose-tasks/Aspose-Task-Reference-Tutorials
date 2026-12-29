@@ -60,10 +60,6 @@ url: /ar/java/project-properties/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خصائص المشروع
 
 ## مقدمة
@@ -156,10 +152,3 @@ Aspose.Tasks يدعم **أكثر من 50 تنسيقًا للإدخال والإ�
 - [كيفية قراءة معلومات المشروع من Microsoft Project باستخدام Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [تحميل ملف MPP Java - إدارة خصائص المشروع مع Aspose.Tasks](/tasks/java/project-management/default-properties/)
 - [تعيين تاريخ بدء المشروع في MS Project باستخدام Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

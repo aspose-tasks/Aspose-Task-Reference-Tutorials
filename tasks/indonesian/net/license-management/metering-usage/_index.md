@@ -7,10 +7,6 @@ weight: 17
 url: /id/net/license-management/metering-usage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengukur Penggunaan Proyek MS dengan Aspose.Tasks untuk .NET
 
 ## Perkenalan
@@ -83,9 +79,3 @@ J: Ya, koneksi internet diperlukan untuk berkomunikasi dengan server Aspose untu
 J: Ya, Anda dapat melacak penggunaan secara real-time dengan memeriksa secara berkala kredit yang dibelanjakan dan byte yang dikonsumsi.
 ### T: Apakah pengukuran penggunaan MS Project tersedia dalam versi uji coba?
 J: Ya, pengukuran penggunaan MS Project tersedia dalam versi uji coba dan berlisensi Aspose.Tasks untuk .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

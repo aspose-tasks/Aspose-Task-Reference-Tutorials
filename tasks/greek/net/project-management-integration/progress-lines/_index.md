@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/project-management-integration/progress-lines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός Γραμμών Προόδου Έργου MS με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -102,9 +98,3 @@ project.Save(DataDir + "WorkWithProgressLines_out.mpp", SaveFileFormat.Mpp);
  Α: Ναι, μπορείτε να βρείτε χρήσιμους πόρους και να αναζητήσετε βοήθεια στο φόρουμ Aspose.Tasks[εδώ](https://forum.aspose.com/c/tasks/15).
 ### Ε: Το Aspose.Tasks προσφέρει προσωρινές άδειες για σκοπούς αξιολόγησης;
  Α: Ναι, μπορείτε να λάβετε προσωρινή άδεια για αξιολόγηση από[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

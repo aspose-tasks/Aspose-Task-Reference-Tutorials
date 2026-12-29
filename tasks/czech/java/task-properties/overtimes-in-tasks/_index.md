@@ -9,10 +9,6 @@ url: /cs/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spravovat přesčasy v úkolech pomocí Aspose.Tasks
 
 ## Úvod
@@ -110,10 +106,3 @@ Aspose.Tasks pro Java zjednodušuje **jak spravovat přesčasy** v projektových
 **Poslední aktualizace:** 2026-02-23  
 **Testováno s:** Aspose.Tasks pro Java (nejnovější verze)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

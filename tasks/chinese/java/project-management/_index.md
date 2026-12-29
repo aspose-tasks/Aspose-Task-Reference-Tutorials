@@ -15,10 +15,6 @@ url: /zh/java/project-management/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 项目管理
 
 ## 介绍
@@ -115,10 +111,3 @@ A: 推荐使用最新的稳定版本（例如 Aspose.Tasks 24.12），以获得�
 **最后更新：** 2026-04-01  
 **测试环境：** Aspose.Tasks for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

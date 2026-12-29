@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/outline-code-page-settings/outline-code-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks .NET'te Anahat Kod Tanımlarının Toplanması
 
 ## giriiş
@@ -89,9 +85,3 @@ C: Anahat kodu tanımı salt okunursa onu doğrudan değiştiremezsiniz. Herhang
 C: Aspose.Tasks for .NET, bir projeye ekleyebileceğiniz taslak kod tanımlarının sayısına herhangi bir özel sınırlama getirmez. Ancak çok sayıda tanımla çalışırken performans sonuçlarını göz önünde bulundurun.
 ### S: Görevleri özel ölçütlere göre gruplandırmak için anahat kodu tanımlarını kullanabilir miyim?
 C: Evet, anahat kodu tanımları, görevleri özel kriterlere göre kategorilere ayırmanıza olanak tanıyarak proje verilerinin düzenlenmesinde esneklik sağlar.## Kaynak Kodunu Tamamlayın
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

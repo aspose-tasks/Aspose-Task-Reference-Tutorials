@@ -72,10 +72,6 @@ url: /de/java/calendar-exceptions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Kalenderausnahmen mit Aspose.Tasks für Java erstellt
 
 ## Einführung
@@ -172,10 +168,3 @@ A: Alle Funktionen sind in der aktuellen stabilen Version von Aspose.Tasks für 
 **Zuletzt aktualisiert:** 2026-11-06  
 **Getestet mit:** Aspose.Tasks für Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

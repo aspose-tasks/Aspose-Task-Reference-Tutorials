@@ -10,10 +10,6 @@ url: /tr/java/task-properties/task-budget-work-cost/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Java'da Bütçe, İş ve Maliyet Yönetimi
 
 Bir projenin finansmanını yönetmek, her proje yöneticisinin temel sorumluluğudur. Bu öğreticide **görevler, işler ve kaynaklar için bütçeyi nasıl yöneteceğinizi** Aspose.Tasks Java API'si ile keşfedecek ve aynı zamanda **görev maliyetini nasıl hesaplayacağınızı** göreceksiniz. Kılavuzun sonunda, Microsoft Project dosyalarınızdan bütçe ile ilgili alanları okuyabilecek, görüntüleyebilecek ve manipüle edebileceksiniz.
@@ -117,10 +113,3 @@ C: Derinlemesine bilgi ve örnekler için dokümantasyonu **[burada](https://ref
 **Son Güncelleme:** 2026-02-28  
 **Test Edilen Sürüm:** Aspose.Tasks for Java 24.10  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

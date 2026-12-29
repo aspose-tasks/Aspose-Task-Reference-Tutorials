@@ -15,10 +15,6 @@ url: /ru/net/advanced-features/baseline-types/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Различные типы базовых планов в Aspose.Tasks
 
 ## Введение
@@ -108,10 +104,3 @@ A: Да, вы можете ознакомиться с Aspose.Tasks через �
 **Последнее обновление:** 2026-04-30  
 **Тестировано с:** Aspose.Tasks for .NET (latest stable release)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

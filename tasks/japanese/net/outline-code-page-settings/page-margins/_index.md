@@ -7,10 +7,6 @@ weight: 19
 url: /ja/net/outline-code-page-settings/page-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用して MS プロジェクトのページ余白を簡単に設定
 
 ## 導入
@@ -79,9 +75,3 @@ A: Aspose.Tasks ではマージン値を柔軟に設定できるため、要件�
 A: はい。Aspose.Tasks は、タスクのスケジュール設定、リソースの割り当て、レポート作成など、プロジェクト管理のための包括的な機能スイートを提供します。
 ### Q: Aspose.Tasks を Web アプリケーションに統合できますか?
 A: もちろんです！ Aspose.Tasks for .NET は Web アプリケーションにシームレスに統合して、プロジェクト管理機能を強化できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

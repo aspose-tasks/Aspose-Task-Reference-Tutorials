@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/resource-risk-analysis/resource-assignment-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kumpulan Penugasan Sumber Daya di Aspose.Tasks
 
 ## Perkenalan
@@ -100,9 +96,3 @@ J: Ya, Aspose.Tasks untuk .NET mendukung berbagai versi file Microsoft Project, 
  J: Ya, lisensi sementara tersedia untuk tujuan evaluasi. Anda bisa mendapatkannya dari[Di Sini](https://purchase.aspose.com/temporary-license/).
 ### T: Di mana saya dapat membeli lisensi penuh Aspose.Tasks untuk .NET?
  J: Anda dapat membeli lisensi penuh dari toko online Aspose[Di Sini](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

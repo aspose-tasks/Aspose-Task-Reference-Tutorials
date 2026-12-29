@@ -13,10 +13,6 @@ url: /ar/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف استثناء التقويم باستخدام Aspose.Tasks
 
 ## المقدمة
@@ -193,10 +189,3 @@ public void DefineCalendarExceptions()
 **آخر تحديث:** 2026-04-13  
 **تم الاختبار مع:** Aspose.Tasks for .NET (أحدث إصدار)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

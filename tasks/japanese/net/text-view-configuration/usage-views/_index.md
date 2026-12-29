@@ -7,10 +7,6 @@ weight: 17
 url: /ja/net/text-view-configuration/usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での使用状況ビューの構成
 
 ## 導入
@@ -78,9 +74,3 @@ Aspose.Tasks を購入できます[ここ](https://purchase.aspose.com/buy).
 はい、無料トライアルを試してみましょう[ここ](https://releases.aspose.com/).
 ### Q: サポートが必要ですか? 質問がありますか?
 サポートフォーラムにアクセスしてください[ここ](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

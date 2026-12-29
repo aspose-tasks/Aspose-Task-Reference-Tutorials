@@ -7,10 +7,6 @@ weight: 19
 url: /pt/net/task-table-management/task-link-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tratamento de links de tarefas em Aspose.Tasks
 
 ## Introdução
@@ -91,9 +87,3 @@ Atualmente, Aspose.Tasks oferece suporte a tipos de link de tarefa padrão e tip
 Aspose.Tasks pode lidar com grandes arquivos de projeto de forma eficiente com impacto mínimo no desempenho.
 ### Existe um fórum da comunidade para suporte do Aspose.Tasks?
  Sim, você pode encontrar apoio e interagir com a comunidade no[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

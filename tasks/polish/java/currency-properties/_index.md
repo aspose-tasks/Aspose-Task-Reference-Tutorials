@@ -51,10 +51,6 @@ url: /pl/java/currency-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczyt właściwości waluty w Javie z Aspose.Tasks
 
 ## Wprowadzenie
@@ -165,9 +161,3 @@ Dowiedz się, jak ustawiać właściwości waluty w projektach Aspose.Tasks przy
 - [właściwości projektu java – wyodrębnij symbol waluty z MPP przy użyciu Aspose.Tasks for Java](/tasks/java/currency/currency-symbols/)
 - [Jak pobrać walutę z MS Project przy użyciu Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Właściwości projektu Java – odczytaj metadane przy użyciu Aspose.Tasks](/tasks/java/project-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

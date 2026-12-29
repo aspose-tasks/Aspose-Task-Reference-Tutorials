@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/outline-code-page-settings/outline-code-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συλλογή ορισμών κώδικα περίγραμμα στο Aspose.Tasks .NET
 
 ## Εισαγωγή
@@ -89,9 +85,3 @@ project.Save(DataDir + "ModifiedOutlineCodes.mpp", SaveFileFormat.MPP);
 Α: Το Aspose.Tasks για το .NET δεν επιβάλλει συγκεκριμένους περιορισμούς στον αριθμό των ορισμών κώδικα περίγραμμα που μπορείτε να προσθέσετε σε ένα έργο. Ωστόσο, λάβετε υπόψη τις επιπτώσεις της απόδοσης όταν εργάζεστε με μεγάλο αριθμό ορισμών.
 ### Ε: Μπορώ να χρησιμοποιήσω ορισμούς κώδικα περιγράμματος για να ομαδοποιήσω εργασίες με βάση προσαρμοσμένα κριτήρια;
 Α: Ναι, οι ορισμοί του περίγραμμα κώδικα σάς επιτρέπουν να κατηγοριοποιείτε εργασίες με βάση προσαρμοσμένα κριτήρια, παρέχοντας ευελιξία στην οργάνωση των δεδομένων έργου.## Πλήρης Πηγαίος Κώδικας
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

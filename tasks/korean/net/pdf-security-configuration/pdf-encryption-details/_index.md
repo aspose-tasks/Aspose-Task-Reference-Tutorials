@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 MS 프로젝트 PDF 암호화 세부 정보 구성
 
 ## 소개
@@ -74,9 +70,3 @@ A: 아니요. PDF가 암호화되어 저장되면 암호화 세부정보를 변�
 A: Aspose.Tasks에는 특별한 제한이 없지만 보안 강화를 위해 강력한 비밀번호를 사용하는 것이 좋습니다.
 ### Q: 암호화된 PDF를 프로그래밍 방식으로 해독할 수 있습니까?
 A: Aspose.Tasks는 암호화된 PDF로 작업할 수 있는 API를 제공하여 적절한 자격 증명을 사용하여 암호를 해독할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

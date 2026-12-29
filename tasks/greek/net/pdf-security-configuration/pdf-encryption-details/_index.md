@@ -7,10 +7,6 @@ weight: 11
 url: /el/net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμορφώστε τις λεπτομέρειες κρυπτογράφησης PDF του MS Project στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -74,9 +70,3 @@ project.Save(DataDir + "EncryptedProject.pdf", options);
 Α: Αν και δεν υπάρχουν συγκεκριμένοι περιορισμοί που επιβάλλονται από το Aspose.Tasks, συνιστάται η χρήση ισχυρών κωδικών πρόσβασης για βελτιωμένη ασφάλεια.
 ### Ε: Μπορούν τα κρυπτογραφημένα PDF να αποκρυπτογραφηθούν μέσω προγραμματισμού;
 Α: Το Aspose.Tasks παρέχει API που λειτουργούν με κρυπτογραφημένα αρχεία PDF, επιτρέποντας την αποκρυπτογράφηση με χρήση κατάλληλων διαπιστευτηρίων.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

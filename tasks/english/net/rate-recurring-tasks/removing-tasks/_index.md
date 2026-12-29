@@ -7,10 +7,6 @@ weight: 15
 url: /net/rate-recurring-tasks/removing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Removing MS Project Tasks with Aspose.Tasks
 
 ## Introduction
@@ -81,10 +77,3 @@ A: Aspose.Tasks provides robust functionality for undoing operations. You can im
 A: Absolutely, Aspose.Tasks offers comprehensive support for complex project structures, allowing you to manipulate tasks, resources, and other project elements with ease.
 ### Q: Is there a trial version available for Aspose.Tasks?
 A: Yes, you can download a free trial version of Aspose.Tasks from [here](https://releases.aspose.com/tasks/net/) to explore its features before making a purchase.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /th/java/project-file-operations/set-attributes-new-tasks/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Project aspose.tasks – ตั้งค่าแอตทริบิวต์ของงานใหม่
 
 ## บทนำ
@@ -120,10 +116,3 @@ A: แน่นอน – คุณสมบัติเช่น `NEW_TASK_DURA
 **Last Updated:** 2026-03-29  
 **Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

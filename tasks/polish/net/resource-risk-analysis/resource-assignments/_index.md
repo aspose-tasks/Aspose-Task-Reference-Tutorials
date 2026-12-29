@@ -7,10 +7,6 @@ weight: 11
 url: /pl/net/resource-risk-analysis/resource-assignments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa przypisań zasobów projektu MS w Aspose.Tasks
 
 ## Wstęp
@@ -79,9 +75,3 @@ Absolutnie Aspose.Tasks oferuje szerokie opcje dostosowywania przydziału zasob�
 Tak, Aspose.Tasks umożliwia eksport danych projektu do różnych formatów, takich jak między innymi XML, PDF i HTML.
 ### Czy dostępna jest pomoc techniczna dla użytkowników Aspose.Tasks?
 Tak, Aspose zapewnia dedykowane wsparcie techniczne za pośrednictwem swojego forum i innych kanałów, aby pomóc użytkownikom w przypadku jakichkolwiek pytań lub problemów.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

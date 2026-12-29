@@ -7,10 +7,6 @@ weight: 15
 url: /zh-hant/net/project-management-integration/progress-lines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 處理 MS 專案進度線
 
 ## 介紹
@@ -102,9 +98,3 @@ project.Save(DataDir + "WorkWithProgressLines_out.mpp", SaveFileFormat.Mpp);
 答：是的，您可以在 Aspose.Tasks 論壇上找到有用的資源並尋求協助[這裡](https://forum.aspose.com/c/tasks/15).
 ### Q：Aspose.Tasks 是否提供用於評估目的的臨時許可證？
 答：是的，您可以從以下位置取得臨時評估許可證：[這裡](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

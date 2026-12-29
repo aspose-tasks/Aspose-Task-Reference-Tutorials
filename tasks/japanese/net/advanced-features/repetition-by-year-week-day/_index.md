@@ -12,10 +12,6 @@ url: /ja/net/advanced-features/repetition-by-year-week-day/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks における年・週・日の繰り返し
 
 ## はじめに
@@ -147,10 +143,3 @@ A: `new Project("Existing.mpp")` で既存プロジェクトをロードし、`R
 **最終更新日:** 2026-04-03  
 **テスト環境:** Aspose.Tasks 24.12 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

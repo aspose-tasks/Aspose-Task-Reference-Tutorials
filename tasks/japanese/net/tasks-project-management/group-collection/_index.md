@@ -7,10 +7,6 @@ weight: 26
 url: /ja/net/tasks-project-management/group-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks でのプロジェクト コレクションの管理
 
 ## 導入
@@ -114,9 +110,3 @@ Aspose.Tasks for .NET は主に .NET Framework をターゲットとしていま
  Aspose.Tasks for .NET のサポートは、[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15).
 ### Aspose.Tasks for .NET の試用版はありますか?
 はい、Aspose.Tasks for .NET の無料試用版を次のサイトからダウンロードできます。[Webサイト](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

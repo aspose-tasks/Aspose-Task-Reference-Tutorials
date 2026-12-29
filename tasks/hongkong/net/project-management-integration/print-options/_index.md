@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/project-management-integration/print-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中配置 MS Project 列印選項
 
 ## 介紹
@@ -67,9 +63,3 @@ if (project.GetPageCount(Timescale.ThirdsOfMonths) <= 280)
 答：是的，用戶可以透過[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15)，他們可以在那裡尋求專家的幫助和指導。
 ### Q：我可以在購買之前評估 Aspose.Tasks for .NET 嗎？
 答：當然！您可以從以下位置免費試用 Aspose.Tasks for .NET[這裡](https://releases.aspose.com/)在做出承諾之前探索其特性和功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

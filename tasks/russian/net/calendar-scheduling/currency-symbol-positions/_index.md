@@ -61,10 +61,6 @@ url: /ru/net/calendar-scheduling/currency-symbol-positions/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как разместить символ валюты после суммы в Aspose.Tasks
 
 ## Введение
@@ -175,11 +171,3 @@ project.Set(Prj.CurrencySymbolPosition, CurrencySymbolPositionType.Before);
 - [Управление коллекцией календарей в Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-collection/)
 - [Коллекция исключений календаря в Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-exception-collection/)
 - [Работа с тарифами MS Project в Aspose.Tasks для .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/resource-risk-analysis/managing-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # يمكنك إدارة موارد مشروع MS بسهولة باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -68,9 +64,3 @@ project.Save(DataDir + "CreateResources_out.xml", SaveFileFormat.Xml);
 ج: نعم، يدعم Aspose.Tasks for .NET تصدير بيانات المشروع إلى مجموعة متنوعة من التنسيقات، بما في ذلك MPP وPDF وXLSX وHTML وغيرها.
 ### س: أين يمكنني العثور على مزيد من المساعدة أو الدعم فيما يتعلق بـ Aspose.Tasks لـ .NET؟
  ج: لمزيد من المساعدة أو الدعم، يمكنك زيارة[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15) أو الرجوع إلى[توثيق](https://reference.aspose.com/tasks/net/) المقدمة من Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

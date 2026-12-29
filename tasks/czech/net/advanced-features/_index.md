@@ -18,10 +18,6 @@ There are no code blocks except inline code.
 
 Now produce final content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení režimu výpočtu – Pokročilé funkce Aspose.Tasks
 
 ## Úvod
@@ -141,13 +137,6 @@ Prozkoumejte sílu Aspose.Tasks pro .NET při efektivní správě opakujících 
 Naučte se efektivně spravovat režimy výpočtu v Aspose.Tasks pro .NET a zjednodušit plánování projektu a závislosti úkolů.
 ### [Typ výpočtu v Aspose.Tasks](./calculation-type/)
 Naučte se přizpůsobit výpočty hodnot v .NET projektech pomocí typu výpočtu v knihovně Aspose.Tasks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Často kladené otázky
 

@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/project-management-integration/primavera-database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดค่าฐานข้อมูล MS Project Primavera ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -79,9 +75,3 @@ Console.WriteLine("Project UID to read: " + settings.ProjectId);
 ตอบ: แน่นอน! Aspose.Tasks สำหรับ .NET มีชุด API มากมายสำหรับการอ่าน เขียน และจัดการข้อมูลโครงการในรูปแบบต่างๆ
 ### ถาม: มีฟอรัมชุมชนหรือช่องทางการสนับสนุนสำหรับผู้ใช้ Aspose.Tasks สำหรับผู้ใช้ .NET หรือไม่
  ตอบ: ได้ คุณสามารถเยี่ยมชมได้[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15)สำหรับการสนับสนุนและความช่วยเหลือจากชุมชนในประเด็นหรือข้อสงสัยใด ๆ ที่คุณอาจมี ## ซอร์สโค้ดที่สมบูรณ์
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

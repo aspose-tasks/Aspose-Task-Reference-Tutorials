@@ -7,10 +7,6 @@ weight: 24
 url: /pl/net/task-table-management/task-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie widoków użycia zadań w Aspose.Tasks dla .NET
 
 ## Wstęp
@@ -81,9 +77,3 @@ Tak, Aspose.Tasks obsługuje popularne formaty plików projektów, takie jak MPP
 Oczywiście możesz dostosować ustawienia skali czasu dla poszczególnych zadań w ramach swojego projektu.
 ### Jak mogę uzyskać wsparcie lub szukać pomocy dla Aspose.Tasks?
  Odwiedzić[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) o wsparcie i wskazówki społeczności.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

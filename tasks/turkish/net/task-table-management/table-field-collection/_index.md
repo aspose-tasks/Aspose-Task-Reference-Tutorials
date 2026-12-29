@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET'te Tablo Alanı Koleksiyonlarında Uzmanlaşma
 
 ## giriiş
@@ -117,9 +113,3 @@ Kesinlikle! Öğreticide gösterildiği gibi tablo alanlarını dinamik olarak g
  Ziyaret edin[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15)destek almak, sorular sormak ve toplulukla işbirliği yapmak için.
 ### Aspose.Tasks for .NET'in ücretsiz deneme sürümü mevcut mu?
  Evet, Aspose.Tasks for .NET'in özelliklerini ücretsiz deneme sürümüyle keşfedebilirsiniz. İndir[Burada](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

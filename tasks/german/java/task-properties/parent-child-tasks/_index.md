@@ -11,10 +11,6 @@ url: /de/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektstartdatum festlegen und Eltern‑ und Kindaufgaben in Aspose.Tasks verwalten
 
 ## Einführung
@@ -160,10 +156,3 @@ A: Alle aktuellen Versionen (2022‑2026) unterstützen das Speichern als MPP; p
 **Zuletzt aktualisiert:** 2026-02-23  
 **Getestet mit:** Aspose.Tasks für Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

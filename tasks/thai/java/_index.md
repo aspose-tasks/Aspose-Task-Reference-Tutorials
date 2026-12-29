@@ -68,10 +68,6 @@ url: /th/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนภูมิแกนท์ใน Java ด้วย Aspose.Tasks for Java คู่มือ
 
 ในคู่มือที่ครอบคลุมนี้ คุณจะได้เรียนรู้วิธี **สร้างแผนภูมิแกนท์ใน Java** และวิธีจัดการปฏิทินโครงการโดยใช้ Aspose.Tasks for Java ไม่ว่าคุณจะกำลังสร้างโซลูชันการจัดการโครงการใหม่ทั้งหมดหรือขยายแอปพลิเคชันที่มีอยู่แล้ว API จะช่วยให้คุณกำหนดวันทำงาน, วันหยุด, ข้อยกเว้น และการตั้งค่าแผนภูมิแกนท์แบบภาพได้โดยโปรแกรม คุณจะจบบทเรียนด้วยแผนภูมิแกนท์ที่ทำงานเต็มรูปแบบซึ่งสามารถเรนเดอร์หรือส่งออกได้ในไม่กี่วินาที
@@ -222,10 +218,3 @@ A: เอกสารอย่างเป็นทางการโฮสต�
 - [วิธีใช้ Aspose.Tasks เพื่อดึงข้อมูลปฏิทิน MS Project](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [แทนที่ปฏิทินใน Aspose.Tasks – เพิ่มปฏิทิน MS Project](/tasks/java/project-file-operations/replace-calendar/)
 - [สร้างกิจกรรมใหม่และตั้งค่าไดเรกทอรีข้อมูลโดยใช้ Aspose.Tasks for Java](/tasks/java/project-configuration/configure-gantt-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

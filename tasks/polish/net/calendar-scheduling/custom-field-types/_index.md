@@ -64,10 +64,6 @@ url: /pl/net/calendar-scheduling/custom-field-types/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać własne typy pól w Aspose.Tasks
 
 ## Wprowadzenie
@@ -167,15 +163,8 @@ A: Tak, możesz odwiedzić [forum Aspose.Tasks](https://forum.aspose.com/c/tasks
 **Testowano z:** Aspose.Tasks 24.12 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Mistrzowskie definicje rozszerzonych atrybutów MS Project w Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-definition-collection/)
 - [Manipulowanie rozszerzonymi atrybutami MS Project przy użyciu Aspose.Tasks](/tasks/net/tasks-project-management/working-with-extended-attributes/)
 - [Integracja Field Helper MS Project w Aspose.Tasks](/tasks/net/tasks-project-management/field-helper/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

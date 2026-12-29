@@ -41,10 +41,6 @@ url: /nl/java/resource-assignments/timephased-data-generation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de Contour te Wijzigen in Aspose.Tasks voor Tijdgebaseerde Gegevens
 
 ## Introductie
@@ -224,15 +220,8 @@ A: Ja, je kunt het [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) bez
 **Getest met:** Aspose.Tasks voor Java (laatste release)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde Tutorials
 
 - [Resource‑toewijzingen maken in Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Tijdgebaseerde Gegevens Lezen voor Resources in Aspose.Tasks](/tasks/java/resource-management/read-timephased-data/)
 - [Hoe Toewijzing te Stoppen en Resource‑toewijzingen te Hervatten in Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

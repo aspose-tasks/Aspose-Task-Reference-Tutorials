@@ -9,10 +9,6 @@ url: /th/java/task-properties/task-timephased-data/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose.Tasks สำหรับข้อมูลแบบ Timephased ของงาน
 
 ## Introduction
@@ -155,10 +151,3 @@ A: คุณสามารถซื้อ Aspose.Tasks for Java ได้ [here
 **อัปเดตล่าสุด:** 2026-02-28  
 **ทดสอบด้วย:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /pl/java/project-properties/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Właściwości projektu
 
 ## Wprowadzenie
@@ -157,11 +153,3 @@ A: Open the file with the appropriate password using `new Project(filePath, new 
 - [Jak odczytać informacje o projekcie z Microsoft Project przy użyciu Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [Ładowanie pliku MPP w Javie – zarządzanie właściwościami projektu z Aspose.Tasks](/tasks/java/project-management/default-properties/)
 - [Ustaw datę rozpoczęcia projektu w MS Project przy użyciu Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

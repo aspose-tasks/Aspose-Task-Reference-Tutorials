@@ -54,10 +54,6 @@ url: /id/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor proyek ke PDF dengan tutorial Aspose.Tasks
 
 Mengekspor proyek ke PDF adalah salah satu cara paling umum untuk berbagi tampilan read‑only jadwal Microsoft Project Anda dengan pemangku kepentingan. Dalam panduan ini Anda akan menemukan cara **export project to PDF with Aspose.Tasks** menggunakan satu panggilan API, mengapa fitur ini penting untuk pelaporan perusahaan, dan di mana Anda dapat menemukan tutorial yang lebih mendalam, khusus bahasa, untuk .NET, Java, C++, dan lainnya. Kami juga akan membahas tugas terkait seperti **add VBA module**, **set task recurrence**, dan **manage project licenses** sehingga Anda mendapatkan gambaran lengkap tentang kemampuan produk.
@@ -84,9 +80,8 @@ Aspose.Tasks memungkinkan Anda menghasilkan jadwal read‑only tanpa menginstal 
 Di bawah ini Anda akan menemukan koleksi tutorial yang disusun yang memandu Anda melalui segala hal mulai dari pembuatan file dasar hingga skenario ekspor PDF lanjutan.
 
 ### Tutorial Aspose.Tasks untuk .NET
-{{% alert color="primary" %}}
-Mulailah perjalanan menguasai manajemen proyek dengan Aspose.Tasks untuk .NET. Dalam rangkaian tutorial komprehensif ini, kami menyelami seluk‑beluk alat yang kuat ini, mencakup spektrum topik mulai dari opsi penyimpanan dasar hingga fitur lanjutan, kalender dan penjadwalan tugas, teknik manajemen proyek, dan lainnya. Baik Anda profesional berpengalaman atau baru memulai, panduan langkah‑demi‑langkah ini akan memberdayakan Anda untuk menavigasi kompleksitas Aspose.Tasks untuk .NET, meningkatkan keterampilan dan efisiensi Anda dalam manajemen proyek. Mari kita buka potensi penuh Aspose.Tasks bersama!
-{{% /alert %}}
+> [!NOTE]
+> Mulailah perjalanan menguasai manajemen proyek dengan Aspose.Tasks untuk .NET. Dalam rangkaian tutorial komprehensif ini, kami menyelami seluk‑beluk alat yang kuat ini, mencakup spektrum topik mulai dari opsi penyimpanan dasar hingga fitur lanjutan, kalender dan penjadwalan tugas, teknik manajemen proyek, dan lainnya. Baik Anda profesional berpengalaman atau baru memulai, panduan langkah‑demi‑langkah ini akan memberdayakan Anda untuk menavigasi kompleksitas Aspose.Tasks untuk .NET, meningkatkan keterampilan dan efisiensi Anda dalam manajemen proyek. Mari kita buka potensi penuh Aspose.Tasks bersama!
 
 These are links to some useful resources:
  
@@ -108,9 +103,8 @@ These are links to some useful resources:
 - [Aspose.Tasks License Management](./net/license-management/)
 
 ### Tutorial Aspose.Tasks untuk Java
-{{% alert color="primary" %}}
-Selamat datang di gerbang manajemen proyek Java yang ditingkatkan! Mulailah perjalanan dengan Aspose.Tasks untuk Java, di mana tutorial dan contoh komprehensif kami mendefinisikan ulang cara Anda menangani alur kerja proyek. Dari menguasai pengecualian kalender hingga integrasi VBA yang mulus, kami telah mengumpulkan banyak sumber daya untuk memberdayakan pengembang di semua tingkat. Bergabunglah dengan kami saat kami menyelami seluk‑beluk manajemen proyek, menawarkan panduan langkah‑demi‑langkah dan membuka potensi penuh Aspose.Tasks untuk Java. Bersiaplah mengoptimalkan proyek Anda, menyederhanakan alur kerja, dan meningkatkan keterampilan pengembangan Java Anda!
-{{% /alert %}}
+> [!NOTE]
+> Selamat datang di gerbang manajemen proyek Java yang ditingkatkan! Mulailah perjalanan dengan Aspose.Tasks untuk Java, di mana tutorial dan contoh komprehensif kami mendefinisikan ulang cara Anda menangani alur kerja proyek. Dari menguasai pengecualian kalender hingga integrasi VBA yang mulus, kami telah mengumpulkan banyak sumber daya untuk memberdayakan pengembang di semua tingkat. Bergabunglah dengan kami saat kami menyelami seluk‑beluk manajemen proyek, menawarkan panduan langkah‑demi‑langkah dan membuka potensi penuh Aspose.Tasks untuk Java. Bersiaplah mengoptimalkan proyek Anda, menyederhanakan alur kerja, dan meningkatkan keterampilan pengembangan Java Anda!
 
 These are links to some useful resources:
 
@@ -195,10 +189,3 @@ A: Aktifkan tampilan “Risk Analysis” dalam opsi PDF; API akan menampilkan ta
 **Terakhir diperbarui:** 2026-11-06  
 **Diuji dengan:** Aspose.Tasks 24.11 (semua platform yang didukung)  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

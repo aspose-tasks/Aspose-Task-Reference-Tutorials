@@ -47,10 +47,6 @@ url: /zh/java/task-baselines/baseline-task-scheduling/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何读取基准并使用 Aspose.Tasks 安排任务
 
 在本指南中，您将了解 **如何读取基准** 信息并使用 Aspose.Tasks for Java 以编程方式安排任务。教程结束时，您将能够捕获原始项目计划，将其与实际进度进行比较，并生成差异报告——无需安装 Microsoft Project。
@@ -179,10 +175,3 @@ System.out.println("Baseline Finish: " + baseline.getFinish());
 - [使用 Aspose.Tasks 创建任务列表 Java – MS Project 基准](/tasks/java/task-baselines/create-task-baseline/)
 - [如何在 Aspose.Tasks for Java 中设置基准持续时间](/tasks/java/task-baselines/task-baseline-duration/)
 - [创建 MPP 项目 Java – 使用 Aspose.Tasks 更改任务进度](/tasks/java/task-properties/change-progress/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

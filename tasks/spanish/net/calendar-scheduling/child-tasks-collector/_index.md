@@ -15,10 +15,6 @@ url: /es/net/calendar-scheduling/child-tasks-collector/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear recopilador de tareas secundarias en Aspose.Tasks
 
 ## Introducción
@@ -129,10 +125,3 @@ R: ¡Claro! Hay una prueba gratuita disponible en la [release page](https://rele
 **Última actualización:** 2026-04-13  
 **Probado con:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

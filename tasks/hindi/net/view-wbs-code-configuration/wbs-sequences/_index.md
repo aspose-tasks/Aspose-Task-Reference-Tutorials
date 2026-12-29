@@ -7,10 +7,6 @@ weight: 16
 url: /hi/net/view-wbs-code-configuration/wbs-sequences/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Tasks के साथ WBS अनुक्रमों में महारत हासिल करना
 
 ## परिचय
@@ -80,9 +76,3 @@ project.Save(DataDir + @"AddWBSCodes_out.xml", SaveFileFormat.Xml);
  दौरा करना[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15) समुदाय से जुड़ने और सहायता प्राप्त करने के लिए।
 ### क्या अस्थायी लाइसेंस उपलब्ध हैं?
  हाँ, आप प्राप्त कर सकते हैं[अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) परीक्षण प्रयोजनों के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

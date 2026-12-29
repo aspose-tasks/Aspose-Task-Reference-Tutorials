@@ -68,10 +68,6 @@ url: /ko/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java를 사용한 gantt 차트 생성 가이드
 
 이 포괄적인 가이드에서는 **gantt 차트 java**를 만드는 방법과 Aspose.Tasks for Java를 사용해 프로젝트 캘린더를 관리하는 방법을 배웁니다. 새로운 프로젝트 관리 솔루션을 구축하든 기존 애플리케이션을 확장하든, API를 통해 작업일, 휴일, 예외 및 시각적 Gantt 차트 설정을 프로그래밍 방식으로 정의할 수 있습니다. 튜토리얼을 마치면 몇 초 만에 렌더링하거나 내보낼 수 있는 완전한 기능의 Gantt 차트를 얻을 수 있습니다.
@@ -226,10 +222,3 @@ A: 공식 문서는 Aspose 웹사이트의 Aspose.Tasks for Java 섹션에 호�
 - [How to Use Aspose.Tasks to Retrieve MS Project Calendar Info](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Replace Calendar in Aspose.Tasks – Add Calendar MS Project](/tasks/java/project-file-operations/replace-calendar/)
 - [Create New Activity and Set Data Directory Using Aspose.Tasks for Java](/tasks/java/project-configuration/configure-gantt-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

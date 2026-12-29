@@ -9,10 +9,6 @@ url: /sv/java/task-properties/task-duration-different-units/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så får du varaktighet i olika enheter med Aspose.Tasks
 
 ## Introduktion
@@ -142,10 +138,3 @@ A: Ja, du kan utforska en [free trial](https://releases.aspose.com/) för att ut
 **Senast uppdaterad:** 2026-02-28  
 **Testad med:** Aspose.Tasks for Java 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

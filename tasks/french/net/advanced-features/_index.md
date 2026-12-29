@@ -30,10 +30,6 @@ Now produce final content with all translations.
 
 Let's craft.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le mode de calcul – Fonctionnalités avancées d'Aspose.Tasks
 
 ## Introduction
@@ -153,13 +149,6 @@ Explorez la puissance d’Aspose.Tasks pour .NET dans la gestion efficace des t�
 Apprenez à gérer les modes de calcul de façon efficace dans Aspose.Tasks pour .NET afin de rationaliser la planification du projet et les dépendances des tâches.
 ### [Type de calcul dans Aspose.Tasks](./calculation-type/)
 Apprenez à personnaliser les calculs de valeurs dans les projets .NET avec le Type de calcul dans la bibliothèque Aspose.Tasks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Questions fréquentes
 

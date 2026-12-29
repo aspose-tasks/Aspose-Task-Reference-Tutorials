@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/text-view-configuration/text-item-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中的文本项类型自定义指南
 
 ## 介绍
@@ -80,9 +76,3 @@ A：访问Aspose.Tasks[论坛](https://forum.aspose.com/c/tasks/15)寻求专家�
 答：在 Aspose.Tasks 文档中探索更多教程。
 ### 问：在哪里可以购买 Aspose.Tasks for .NET？
  A：购买图书馆[这里](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

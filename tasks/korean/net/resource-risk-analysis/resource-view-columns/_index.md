@@ -7,10 +7,6 @@ weight: 17
 url: /ko/net/resource-risk-analysis/resource-view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 MS 프로젝트 리소스 보기 열 사용자 정의
 
 ## 소개
@@ -100,9 +96,3 @@ MS 프로젝트 리소스 보기 열을 사용자 정의하는 것은 프로젝�
 예, 기본 프로젝트 데이터가 변경될 때마다 사용자 정의 보기를 업데이트하고 다시 생성할 수 있습니다.
 ### Aspose.Tasks는 크로스 플랫폼 개발을 지원합니까?
 .NET용 Aspose.Tasks는 주로 .NET 플랫폼을 대상으로 하지만 Java 및 기타 플랫폼에서 사용할 수 있는 버전도 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

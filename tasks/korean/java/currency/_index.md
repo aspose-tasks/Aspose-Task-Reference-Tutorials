@@ -48,10 +48,6 @@ url: /ko/java/currency/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.Tasks로 통화 기호 변경 방법
 
 ## 소개  
@@ -165,10 +161,3 @@ A: 매우 큰 .mpp 파일의 경우, 업데이트를 배치 처리하고 모든 
 - [Aspose.Tasks와 함께 Java 통화 코드 관리](/tasks/java/currency/)
 - [Aspose.Tasks로 MS Project에서 통화 가져오기](/tasks/java/currency/currency-codes/)
 - [Aspose.Tasks를 사용하여 MS Project에서 통화 가져오기](/tasks/java/currency/currency-digits/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

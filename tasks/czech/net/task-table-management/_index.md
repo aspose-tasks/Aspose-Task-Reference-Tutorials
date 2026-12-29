@@ -7,10 +7,6 @@ weight: 29
 url: /cs/net/task-table-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Správa úloh a formátování tabulek
 
 ## Úvod
@@ -97,9 +93,3 @@ Prozkoumejte Aspose.Tasks for .NET a snadno nakonfigurujte typy dat zahájení �
 Prozkoumejte Aspose.Tasks for .NET, abyste mohli bez námahy spravovat a vizualizovat data projektu. Ponořte se do polí zobrazení využití úkolů pro lepší přehled o projektu.
 ### [Kolekce polí zobrazení využití úkolů v Aspose.Tasks](./task-usage-view-fields/)
 Prozkoumejte Aspose.Tasks for .NET a zjistěte, jak nakonfigurovat zobrazení využití úloh. Přizpůsobte nastavení časové osy a vylepšete vizuály řízení projektů.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

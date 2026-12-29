@@ -76,10 +76,6 @@ url: /sv/java/calendars/define-weekdays/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in kalender i MS Project och definierar veckodagar
 
 I den här handledningen lär du dig **hur man ställer in kalender** i en MS Project-fil programatiskt, definiera veckodagar och konfigurera anpassade arbetsdagar med Aspose.Tasks-biblioteket för Java. Oavsett om du bygger en schemaläggningsmotor, integrerar med ERP-system eller behöver generera en projektplan utan att öppna Microsoft Project, visar stegen nedan hur du skapar en kalender, ställer in dagliga arbetstimmar och lägger till helgdagar som arbetsdagar med bara några rader kod.
@@ -211,10 +207,3 @@ Du vet nu **hur man ställer in kalender** i MS Project, definiera veckodagar, l
 - [Lägg till kalender i projekt med Aspose.Tasks för Java](/tasks/java/calendars/create/)
 - [Bestäm arbetsdagar och arbetstimmar med Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [Lägg till helgdagar i kalender och spara som MPP med Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

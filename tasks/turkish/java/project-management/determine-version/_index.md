@@ -52,10 +52,6 @@ url: /tr/java/project-management/determine-version/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proje Sürümünü Nasıl Alırsınız – Aspose Tasks Java Öğreticisi
 
 Bu **Aspose Tasks Java öğreticisinde** Microsoft Project dosyasının **proje sürümünü nasıl alacağınızı** ve ayrıca **son kaydedilen tarihi** Aspose.Tasks Java kütüphanesini kullanarak öğreneceksiniz. Dosya sürümünü ve kaydetme zaman damgasını bilmek, uyumluluk sorunlarından kaçınmanıza, geçiş politikalarını uygulamanıza ve doğru denetim kayıtları tutmanıza yardımcı olur. Ortam kurulumundan sürüm ve tarih çıktısına kadar her adımı adım adım göstereceğiz—bu kontrolü herhangi bir Java uygulamasına güvenle entegre edebilirsiniz.
@@ -172,15 +168,8 @@ Artık Aspose.Tasks for Java kullanarak MS Project dosyalarından **proje sürü
 **Test Edilen Versiyon:** Aspose.Tasks for Java 24.11  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Tasks for Java kullanarak MS Project'te Proje Başlangıç Tarihini Ayarlama](/tasks/java/project-properties/write-project-info/)
 - [Aspose.Tasks for Java ile Microsoft Project veritabanını okuma](/tasks/java/project-data-reading/read-project-database/)
 - [Aspose.Tasks for Java ile Projeyi Şablon, CSV ve Metin olarak kaydetme](/tasks/java/project-file-operations/save-csv-text-template/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

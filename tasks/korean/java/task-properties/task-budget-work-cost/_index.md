@@ -9,10 +9,6 @@ url: /ko/java/task-properties/task-budget-work-cost/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Java에서 예산, 작업 및 비용 관리 방법
 
 프로젝트의 재무를 관리하는 것은 모든 프로젝트 매니저의 핵심 책임입니다. 이 튜토리얼에서는 Aspose.Tasks Java API를 사용하여 작업, 작업량 및 리소스에 대한 **예산 관리 방법**을 배우고, 정확한 재무 보고가 필요할 때 **작업 비용을 계산하는 방법**도 확인할 수 있습니다. 가이드를 끝까지 읽으면 Microsoft Project 파일에서 예산 관련 필드를 직접 읽고, 표시하고, 조작할 수 있게 됩니다.
@@ -115,10 +111,3 @@ A: 자세한 정보와 예제를 위해 문서를 **[here](https://reference.asp
 **마지막 업데이트:** 2026-02-28  
 **테스트 환경:** Aspose.Tasks for Java 24.10  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /tr/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java ile gantt şeması oluşturma rehberi
 
 Bu kapsamlı rehberde **create gantt chart java** nasıl oluşturulacağını ve Aspose.Tasks for Java kullanarak proje takvimlerinin nasıl yönetileceğini öğreneceksiniz. Yeni bir proje‑yönetim çözümü geliştiriyor ya da mevcut bir uygulamayı genişletiyor olun, API çalışma günlerini, tatilleri, istisnaları ve görsel Gantt‑şema ayarlarını programlı olarak tanımlamanıza olanak tanır. Eğitimi, saniyeler içinde render edilebilen veya dışa aktarılabilen tam işlevsel bir Gantt şemasıyla tamamlayacaksınız.
@@ -224,10 +220,3 @@ C: Resmi dokümantasyon, Aspose web sitesinde Aspose.Tasks for Java bölümünde
 - [Aspose.Tasks ile MS Project Takvim Bilgilerini Almak için Nasıl Kullanılır](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Aspose.Tasks – Takvim Değiştirme – MS Project’e Takvim Ekle](/tasks/java/project-file-operations/replace-calendar/)
 - [Yeni Aktivite Oluşturma ve Veri Dizinini Aspose.Tasks for Java ile Ayarlama](/tasks/java/project-configuration/configure-gantt-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

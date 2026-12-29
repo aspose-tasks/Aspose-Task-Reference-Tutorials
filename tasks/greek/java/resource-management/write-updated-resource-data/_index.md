@@ -50,10 +50,6 @@ url: /el/java/resource-management/write-updated-resource-data/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση Πολλαπλών Πόρων στο Aspise.Tasks για Java
 
 ## Εισαγωγή
@@ -180,15 +176,8 @@ A: Ορίστε την ιδιότητα `Resource.Group` σε κάθε αντι�
 **Δοκιμή με:** Aspose.Tasks for Java 24.12  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικές Οδηγίες
 
 - [Προσθήκη πόρου στο έργο με Aspose.Tasks για Java](/tasks/java/resource-management/create-resources/)
 - [Διαχείριση Κόστους Πόρων MS Project με Aspose.Tasks για Java](/tasks/java/resource-management/resource-cost/)
 - [Πώς να Εξάγετε MPP σε Excel με Aspose.Tasks για Java](/tasks/java/project-file-operations/save-data-to-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

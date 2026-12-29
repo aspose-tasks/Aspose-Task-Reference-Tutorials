@@ -10,10 +10,6 @@ weight: 14
 
  craft translation.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks for .NET 中设置标签显示
 
 ## 介绍
@@ -175,10 +171,3 @@ A5: 支持，Aspose.Tasks 提供无缝的集成能力，便于与其他项目管
 **最后更新:** 2026-03-08  
 **测试版本:** Aspose.Tasks 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

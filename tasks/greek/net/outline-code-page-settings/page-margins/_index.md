@@ -7,10 +7,6 @@ weight: 19
 url: /el/net/outline-code-page-settings/page-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορίστε χωρίς κόπο τα περιθώρια σελίδας του έργου MS με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -79,9 +75,3 @@ project.Save(DataDir + "WorkWithPageMargins_out.mpp", SaveFileFormat.Mpp);
 Α: Ναι, το Aspose.Tasks προσφέρει μια ολοκληρωμένη σειρά δυνατοτήτων για τη διαχείριση έργου, συμπεριλαμβανομένου του προγραμματισμού εργασιών, της κατανομής πόρων και της αναφοράς.
 ### Ε: Μπορώ να ενσωματώσω το Aspose.Tasks σε εφαρμογές web;
 Α: Απολύτως! Το Aspose.Tasks για .NET μπορεί να ενσωματωθεί απρόσκοπτα σε εφαρμογές web για να βελτιώσει τις δυνατότητες διαχείρισης έργου.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

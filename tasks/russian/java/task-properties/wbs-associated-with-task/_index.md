@@ -9,10 +9,6 @@ url: /ru/java/task-properties/wbs-associated-with-task/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как перенумеровать WBS в Aspose.Tasks для Java
 
 ## Введение
@@ -150,10 +146,3 @@ for (Task task : tasks) {
 **Последнее обновление:** 2026-03-03  
 **Тестировано с:** Aspose.Tasks для Java 24.12 (latest)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

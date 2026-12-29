@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/text-view-configuration/timephased-data-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az időfázisú adatgyűjtés elsajátítása az Aspose.Tasks programban
 
 ## Bevezetés
@@ -127,9 +123,3 @@ Az Aspose.Tasks különböző méretű projekteket kezel, és nincs szigorú kor
  Igen, felfedezheti az Aspose.Tasks for .NET szolgáltatásait, ha eléri a[ingyenes próbaverzió](https://releases.aspose.com/).
 ### Hol vásárolhatok licencet az Aspose.Tasks for .NET-hez?
 Vásárolhat licencet az Aspose.Tasks for .NET számára[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

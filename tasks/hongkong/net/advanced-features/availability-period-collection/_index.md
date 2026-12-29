@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 項目資源可用性：Aspose.Tasks 中可用期間的集合
 
 管理 **項目資源可用性** 是成功專案規劃的核心部分。在本教學中，您將學習如何使用 Aspose.Tasks for .NET API 逐步 **管理資源的可用性**，從載入專案到在資源之間複製期間。
@@ -168,10 +164,3 @@ A: 沒有硬性上限，但極大量的集合可能影響效能，建議盡可�
 **最後更新：** 2026-03-21  
 **測試環境：** Aspose.Tasks for .NET（最新發行版）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

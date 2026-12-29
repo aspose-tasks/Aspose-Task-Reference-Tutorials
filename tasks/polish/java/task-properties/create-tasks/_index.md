@@ -73,10 +73,6 @@ url: /pl/java/task-properties/create-tasks/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć harmonogram projektu przy użyciu Aspose.Tasks dla Javy
 
 ## Wprowadzenie
@@ -199,10 +195,3 @@ Task subtask = task.getChildren().add("Subtask1");
 - [Ustaw datę rozpoczęcia projektu w MS Project przy użyciu Aspose.Tasks dla Javy](/tasks/java/project-properties/write-project-info/)
 - [Utwórz zależności zadań zarządzania projektem w Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Jak dodać zasób do projektu i utworzyć przydziały zasobów w Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

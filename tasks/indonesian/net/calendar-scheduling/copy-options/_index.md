@@ -59,10 +59,6 @@ url: /id/net/calendar-scheduling/copy-options/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyalin Data Proyek dengan Opsi Salin di Aspose.Tasks
 
 ## Pendahuluan
@@ -216,15 +212,8 @@ copyToOptions.CopyViewData = false;
 project.CopyTo(mppProject, copyToOptions);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Menguasai Data Proyek dengan Aspose.Tasks](/tasks/net/project-management-integration/project-data/)
 - [Menguasai Opsi Penyimpanan MS Project untuk Aspose.Tasks](/tasks/net/saving-options/general-save-options/)
 - [Kalender dan Penjadwalan Aspose.Tasks](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

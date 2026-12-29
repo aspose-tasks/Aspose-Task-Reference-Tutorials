@@ -9,10 +9,6 @@ url: /hu/java/vba-integration/work-with-vba/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk a VBA-t az Aspose.Tasks for Java segítségével
 
 ## Bevezetés
@@ -154,10 +150,3 @@ Igen, egy ideiglenes licencet [itt](https://purchase.aspose.com/temporary-licens
 **Utoljára frissítve:** 2026-03-14  
 **Tesztelve:** Aspose.Tasks for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

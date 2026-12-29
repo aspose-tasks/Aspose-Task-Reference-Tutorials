@@ -56,10 +56,6 @@ url: /es/java/resource-assignments/deal-with-variances/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo manejar las variaciones del proyecto con Aspose.Tasks para Java
 
 ## Introducción
@@ -167,15 +163,8 @@ System.out.println(ra.get(Asn.FINISH_VARIANCE));
 **Probado con:** Aspose.Tasks 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Monitoreo de costos del proyecto con Aspose.Tasks - Horas extra y trabajo](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Gestionar costos de recursos de MS Project con Aspose.Tasks para Java](/tasks/java/resource-management/resource-cost/)
 - [Establecer fecha de inicio del proyecto en MS Project usando Aspose.Tasks para Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

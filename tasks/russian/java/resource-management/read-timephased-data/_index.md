@@ -41,10 +41,6 @@ url: /ru/java/resource-management/read-timephased-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение данных с разбивкой по времени для ресурсов в Aspose.Tasks
 
 ## Введение
@@ -168,10 +164,3 @@ A: Вы можете посетить [форум Aspose.Tasks](https://forum.as
 - [Добавить ресурс в проект с Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [Управление стоимостью ресурсов MS Project с Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [Чтение рабочих недель Java из календаря MS Project Aspose.Tasks](/tasks/java/calendars/read-work-weeks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

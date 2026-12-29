@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/pdf-security-configuration/pdf-digital-signature-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ एमएस प्रोजेक्ट पीडीएफ डिजिटल हस्ताक्षर कॉन्फ़िगर करें
 
 ## परिचय
@@ -90,9 +86,3 @@ project.Save(DataDir + "WorkWithPdfEncryptionDetails_out.pdf", options);
 उत्तर: नहीं, एक बार पीडीएफ पर डिजिटल हस्ताक्षर लागू हो जाने के बाद, इसे हटाया या अपडेट नहीं किया जा सकता है। हालाँकि, यदि आवश्यक हो तो आप अतिरिक्त हस्ताक्षर जोड़ सकते हैं।
 ### प्रश्न: क्या Microsoft प्रोजेक्ट फ़ाइल के आकार या जटिलता पर कोई सीमाएँ हैं?
 उत्तर: Aspose.Tasks बिना किसी सीमा के विभिन्न आकारों और जटिलताओं की Microsoft प्रोजेक्ट फ़ाइलों को संभाल सकता है। हालाँकि, उपलब्ध हार्डवेयर और संसाधनों के आधार पर प्रदर्शन भिन्न हो सकता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

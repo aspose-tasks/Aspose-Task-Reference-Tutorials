@@ -7,10 +7,6 @@ weight: 18
 url: /zh/net/outline-code-page-settings/page-legend/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中配置 MS 项目图例
 
 ## 介绍
@@ -91,9 +87,3 @@ project.Save(DataDir + "WorkWithPageLegend_out.mpp", SaveFileFormat.Mpp);
 答：当然，Aspose.Tasks for .NET 提供了广泛的自定义选项，允许您根据特定的项目要求定制页面图例。
 ### 问：在哪里可以找到 Aspose.Tasks for .NET 的支持或社区论坛？
 答：您可以通过以下方式寻求支持并与社区互动：[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15)，您可以在这里找到问题的答案并与其他开发人员互动。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

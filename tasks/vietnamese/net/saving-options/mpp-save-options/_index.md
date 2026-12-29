@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/saving-options/mpp-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dễ dàng lưu các tùy chọn dự án MS cho Aspose.Tasks
 
 ## Giới thiệu
@@ -73,9 +69,3 @@ Có, Aspose.Tasks for .NET hỗ trợ nhiều phiên bản khác nhau của tệ
  Giấy phép tạm thời cho phép bạn đánh giá Aspose.Tasks cho .NET mà không có bất kỳ giới hạn nào. Bạn có thể có được giấy phép tạm thời từ[đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể mua phiên bản Aspose.Tasks được cấp phép cho .NET ở đâu?
  Bạn có thể mua phiên bản Aspose.Tasks được cấp phép cho .NET từ[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

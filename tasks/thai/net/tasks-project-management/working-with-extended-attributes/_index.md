@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/tasks-project-management/working-with-extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการแอตทริบิวต์เพิ่มเติมของโครงการ MS ด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -78,9 +74,3 @@ foreach (var task in project.RootTask.Children)
 ใช่ Aspose.Tasks สำหรับ .NET มีความสามารถที่ครอบคลุมในการปรับแต่งแอตทริบิวต์เพิ่มเติมให้เหมาะกับความต้องการเฉพาะของโครงการของคุณ
 ### ฉันจะรับการสนับสนุนได้ที่ไหน หากฉันพบปัญหาใดๆ ในขณะที่ใช้ Aspose.Tasks สำหรับ .NET
  คุณสามารถรับการสนับสนุนจากฟอรัมชุมชน Aspose.Tasks[ที่นี่](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

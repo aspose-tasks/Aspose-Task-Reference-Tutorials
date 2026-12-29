@@ -66,10 +66,6 @@ url: /zh-hant/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for Java 建立 Gantt 圖表 Java 指南
 
 在本完整指南中，您將學習如何 **create gantt chart java**，以及如何使用 Aspose.Tasks for Java 管理專案行事曆。無論您是建立全新的專案管理解決方案，或是擴充現有應用程式，API 都允許您以程式方式定義工作日、假日、例外以及視覺 Gantt 圖表設定。完成本教學後，您將擁有一個可在數秒內渲染或匯出的完整功能 Gantt 圖表。
@@ -220,10 +216,3 @@ A: 官方文件託管於 Aspose 網站的 Aspose.Tasks for Java 版塊。
 - [如何使用 Aspose.Tasks 取得 MS Project 行事曆資訊](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [在 Aspose.Tasks 中取代行事曆 – 新增 MS Project 行事曆](/tasks/java/project-file-operations/replace-calendar/)
 - [使用 Aspose.Tasks for Java 建立新活動並設定資料目錄](/tasks/java/project-configuration/configure-gantt-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /pl/net/advanced-features/built-in-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zbiór wbudowanych właściwości projektu w Aspose.Tasks
 
 ## Wprowadzenie
@@ -133,10 +129,3 @@ A7: Wywołaj `project.Save("UpdatedProject.mpp")`, podając żądany format; bib
 **Ostatnia aktualizacja:** 2026-03-21  
 **Testowano z:** Aspose.Tasks 24.12 dla .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

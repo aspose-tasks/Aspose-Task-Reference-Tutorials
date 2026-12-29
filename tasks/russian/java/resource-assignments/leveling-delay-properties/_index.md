@@ -39,10 +39,6 @@ url: /ru/java/resource-assignments/leveling-delay-properties/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание назначения ресурсов с Aspose.Tasks для Java
 
 В этом полном руководстве вы узнаете **how to create resource assignment aspotasks** с использованием библиотеки Aspose.Tasks для Java. Независимо от того, создаёте ли вы собственный движок планирования, автоматизируете массовые обновления проектов или просто хотите работать с файлами Microsoft Project без настольного приложения, освоив эти шаги, вы сможете поддерживать данные проекта точными и полностью управляемыми.
@@ -174,11 +170,3 @@ A: Запросите временную лицензию на [странице
 - [Создать назначения ресурсов в Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Управление бюджетом назначения Java с использованием Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Как остановить назначение и возобновить назначения ресурсов в Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

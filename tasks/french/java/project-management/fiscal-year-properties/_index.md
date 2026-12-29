@@ -13,10 +13,6 @@ url: /fr/java/project-management/fiscal-year-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer XML et gérer l'exercice fiscal dans Aspose.Tasks
 
 ## Introduction
@@ -130,10 +126,3 @@ La gestion des propriétés de l'exercice fiscal dans Aspose.Tasks pour Java est
 **Dernière mise à jour :** 2026-04-01  
 **Testé avec :** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

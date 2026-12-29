@@ -10,10 +10,6 @@ url: /sv/java/task-properties/manage-durations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till uppgift i projekt och hantera varaktigheter med Aspose.Tasks
 
 ## Introduktion
@@ -138,10 +134,3 @@ Ja, du kan komma åt den gratis provperioden [here](https://releases.aspose.com/
 **Senast uppdaterad:** 2026-02-20  
 **Testat med:** Aspose.Tasks för Java (senaste)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

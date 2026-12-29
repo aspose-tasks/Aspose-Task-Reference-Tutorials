@@ -62,10 +62,6 @@ url: /nl/java/resource-management/extended-resource-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een uitgebreid attribuut in Java maken met Aspose.Tasks
 
 ## Introductie
@@ -206,9 +202,3 @@ A: Roep `resource.getExtendedAttributes()` aan en doorloop de collectie; haal de
 - [Hoe resources maken – Resourcebeheer met Aspose.Tasks voor Java](/tasks/java/resource-management/)
 - [Aangepast veld maken Aspose - Uitgebreide attributen verwerken](/tasks/java/project-management/extended-attributes/)
 - [Hoe een project maken – Nieuwe taak‑attributen instellen met Aspose.Tasks](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

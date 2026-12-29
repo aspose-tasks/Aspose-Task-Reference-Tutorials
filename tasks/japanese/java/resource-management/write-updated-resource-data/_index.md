@@ -49,10 +49,6 @@ url: /ja/java/resource-management/write-updated-resource-data/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java で複数リソースを更新する
 
 ## はじめに
@@ -170,13 +166,7 @@ A: プロジェクトを保存する前に、各 `Resource` オブジェクト�
 **テスト環境:** Aspose.Tasks for Java 24.12  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 - [Aspose.Tasks for Java でプロジェクトにリソースを追加](/tasks/java/resource-management/create-resources/)
 - [Aspose.Tasks for Java で MS Project のリソース コストを管理](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks for Java で MPP を Excel にエクスポートする方法](/tasks/java/project-file-operations/save-data-to-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

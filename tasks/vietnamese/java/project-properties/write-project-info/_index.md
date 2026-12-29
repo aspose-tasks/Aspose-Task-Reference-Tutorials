@@ -47,10 +47,6 @@ url: /vi/java/project-properties/write-project-info/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt ngày bắt đầu dự án trong MS Project bằng Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -155,9 +151,3 @@ Bạn đã học cách **set project start date**, ghi thông tin dự án thi�
 - [Cách đặt lịch dự án với Aspose.Tasks cho Java](/tasks/java/calendars/properties/)
 - [Cách đọc thông tin dự án từ Microsoft Project với Aspose.Tasks cho Java](/tasks/java/project-properties/read-project-info/)
 - [Tải tệp MPP Java - Quản lý thuộc tính dự án với Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

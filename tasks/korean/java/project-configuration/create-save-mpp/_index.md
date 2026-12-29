@@ -70,10 +70,6 @@ url: /ko/java/project-configuration/create-save-mpp/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MPP를 내보내고 Aspose.Tasks로 빈 프로젝트 만들기
 
 ## 소개
@@ -218,11 +214,3 @@ A: Aspose는 개발자, 사이트 및 OEM 라이선스를 제공하며, 자세�
 - [Aspose.Tasks 사용 방법: 빈 프로젝트를 스트림에 생성 및 저장](/tasks/java/project-configuration/create-save-stream/)
 - [Aspose.Tasks로 프로젝트를 PDF로 저장 – 내보내기 가이드](/tasks/java/project-file-operations/save-as-pdf/)
 - [Aspose.Tasks for Java를 사용하여 MS Project에서 프로젝트 시작 날짜 설정](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

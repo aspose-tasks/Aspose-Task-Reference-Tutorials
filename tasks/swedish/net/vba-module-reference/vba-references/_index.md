@@ -7,10 +7,6 @@ weight: 15
 url: /sv/net/vba-module-reference/vba-references/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra VBA-referenshantering - en steg-för-steg-guide
 
 ## Introduktion
@@ -85,9 +81,3 @@ S: Aspose.Tasks stöder i första hand .NET-språk, men det finns andra Aspose-p
  S: Dokumentationen finns tillgänglig[här](https://reference.aspose.com/tasks/net/).
 ### F: Kan jag köpa Aspose.Tasks?
  A: Ja, du kan köpa den[här](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

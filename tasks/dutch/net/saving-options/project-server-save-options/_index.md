@@ -7,10 +7,6 @@ weight: 16
 url: /nl/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Server Bewaar MS-projectopties voor Aspose.Tasks
 
 ## Invoering
@@ -77,9 +73,3 @@ A: Ja, Aspose.Tasks is ontworpen om thread-safe te zijn, waardoor gelijktijdige 
 A: Ja, u kunt opslagopties zoals projectnaam, time-out en polling-interval aanpassen aan uw vereisten.
 ### Vraag: Waar kan ik ondersteuning vinden voor Aspose.Tasks?
  A: U kunt ondersteuning en hulp vinden op de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

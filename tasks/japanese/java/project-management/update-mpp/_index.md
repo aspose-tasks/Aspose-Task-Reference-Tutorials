@@ -52,10 +52,6 @@ url: /ja/java/project-management/update-mpp/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasksでタスクを追加しMPPファイルを更新する方法
 
 ## はじめに
@@ -173,11 +169,3 @@ A: はい—`project.save("output.pdf", SaveFileFormat.Pdf);` や `SaveFileForma
 - [MPP ファイルの作成方法 – Aspose.Tasks で空のプロジェクトを作成・保存 (MPP 形式)](/tasks/java/project-configuration/create-save-mpp/)
 - [プロジェクトの作成方法 – Aspose.Tasks で新しいタスク属性を設定](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Java でタスクリスト作成 – Aspose.Tasks を使用した MS Project ベースライン](/tasks/java/task-baselines/create-task-baseline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -68,10 +68,6 @@ url: /zh/java/task-properties/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 任务属性
 
 ## 介绍
@@ -319,10 +315,3 @@ A: 2022 年之后发布的任何 Aspose.Tasks 版本都完整支持 Java 11 �
 - [如何创建项目 aspose.tasks – 设置新任务属性](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [在 Aspose.Tasks 中创建项目管理任务依赖](/tasks/java/task-links/create-task-link/)
 - [使用 Aspose.Tasks for Java 读取和设置任务优先级](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

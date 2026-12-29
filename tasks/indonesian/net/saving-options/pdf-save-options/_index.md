@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/saving-options/pdf-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Proyek MS ke PDF yang Mudah di Aspose.Tasks
 
 ## Perkenalan
@@ -77,9 +73,3 @@ J: Tentu saja, Anda dapat mengotomatiskan proses konversi beberapa file proyek k
 A: Ya, selain PDF, Anda dapat mengonversi file Microsoft Project ke berbagai format termasuk XLSX, HTML, dan gambar.
 ### T: Apakah dukungan teknis tersedia untuk Aspose.Tasks untuk .NET?
  A: Ya, Anda bisa mendapatkan dukungan teknis dari forum Aspose.Tasks[Di Sini](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

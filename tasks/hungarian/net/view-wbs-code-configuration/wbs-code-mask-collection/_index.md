@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/view-wbs-code-configuration/wbs-code-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A WBS kódmaszkok elsajátítása az Aspose.Tasks segítségével .NET-hez
 
 ## Bevezetés
@@ -145,9 +141,3 @@ V: Az Aspose.Tasks elsősorban a .NET nyelveket támogatja, de felfedezheti a m�
 V: A WBS kódok segítenek a projektfeladatok hierarchikus megszervezésében és felépítésében, szisztematikus megközelítést biztosítva a projekttervezéshez.
 ### K: Testreszabhatom a WBS-kódok formátumát az Aspose.Tasks for .NET-ben?
 V: Az Aspose.Tasks for .NET használatával teljes mértékben Ön szabályozhatja a WBS-kódok formátumát és szerkezetét.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

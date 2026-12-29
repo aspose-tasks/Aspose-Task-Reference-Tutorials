@@ -7,10 +7,6 @@ weight: 13
 url: /pl/net/rate-recurring-tasks/recurring-task-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie informacji o powtarzających się zadaniach w Aspose.Tasks
 
 ## Wstęp
@@ -68,9 +64,3 @@ O: Tak, Aspose.Tasks obsługuje różne formaty plików projektów, takie jak MP
  Odp.: Można znaleźć dokumentację[Tutaj](https://reference.aspose.com/tasks/net/).
 ### P: Jak mogę uzyskać pomoc techniczną dla Aspose.Tasks dla .NET?
  Odp.: Możesz uzyskać pomoc techniczną na forum Aspose.Tasks[Tutaj](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

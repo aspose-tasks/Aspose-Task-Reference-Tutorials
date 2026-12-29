@@ -16,9 +16,7 @@ Check for any leftover English: "how to read vba" we translated to "jak odczyta�
 
 Also ensure we didn't translate code block placeholders.
 
-Now produce final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final answer.
 
 # Jak odczytać VBA przy użyciu Aspose.Tasks dla Javy
 
@@ -161,10 +159,3 @@ Tak, tymczasową licencję możesz uzyskać [tutaj](https://purchase.aspose.com/
 **Ostatnia aktualizacja:** 2026-03-14  
 **Testowano z:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

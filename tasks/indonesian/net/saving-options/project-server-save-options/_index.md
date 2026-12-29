@@ -7,10 +7,6 @@ weight: 16
 url: /id/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Server Simpan Opsi Proyek MS untuk Aspose.Tasks
 
 ## Perkenalan
@@ -77,9 +73,3 @@ J: Ya, Aspose.Tasks dirancang agar aman untuk thread, memungkinkan akses bersama
 J: Ya, Anda dapat menyesuaikan opsi penyimpanan seperti nama proyek, batas waktu, dan interval polling agar sesuai dengan kebutuhan Anda.
 ### T: Di mana saya dapat menemukan dukungan untuk Aspose.Tasks?
  J: Anda dapat menemukan dukungan dan bantuan di[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

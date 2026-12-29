@@ -7,10 +7,6 @@ weight: 23
 url: /ar/net/project-management-integration/project-server-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة خادم MS Project باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -77,9 +73,3 @@ manager.CreateNewProject(project, options);
 ج: نعم، يمكّنك Aspose.Tasks من أتمتة إنشاء التقارير المخصصة بناءً على بيانات المشروع، مما يسهل مراقبة المشروع وتحليله بكفاءة.
 ### س: هل يمكنني تجربة Aspose.Tasks قبل شرائه؟
  ج: نعم، يمكنك استكشاف إمكانيات Aspose.Tasks عن طريق الوصول إلى النسخة التجريبية المجانية من[موقع إلكتروني](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

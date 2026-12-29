@@ -7,10 +7,6 @@ weight: 15
 url: /ru/net/outline-code-page-settings/outline-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освойте маски контуров проекта MS с помощью Aspose.Tasks
 
 ## Введение
@@ -115,9 +111,3 @@ foreach (var maskToAdd in masks)
 О: Да, Aspose.Tasks для .NET предлагает исчерпывающую документацию и специальную поддержку через свой веб-сайт и[форумы](https://forum.aspose.com/c/tasks/15).
 ### Вопрос 5: Существует ли бесплатная пробная версия Aspose.Tasks для .NET?
  О: Да, вы можете получить доступ к бесплатной пробной версии Aspose.Tasks для .NET на их сайте.[Веб-сайт](https://releases.aspose.com/tasks/net/). чтобы изучить его возможности и возможности перед совершением покупки.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

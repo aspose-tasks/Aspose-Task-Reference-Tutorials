@@ -13,9 +13,7 @@ weight: 23
 
 Check for any missed items: Quick Answers list items bold phrase keep English, description translated. Ensure we keep markdown formatting.
 
-Now craft final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now craft final answer.
 
 # ดึงไฟล์ที่ฝังอยู่จากวัตถุ OLE ใน Aspose.Tasks
 
@@ -133,10 +131,3 @@ A: คุณสามารถขอรับการสนับสนุน�
 **อัปเดตล่าสุด:** 2026-03-14  
 **ทดสอบด้วย:** Aspose.Tasks 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

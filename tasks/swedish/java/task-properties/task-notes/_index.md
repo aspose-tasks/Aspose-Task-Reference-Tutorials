@@ -10,10 +10,6 @@ url: /sv/java/task-properties/task-notes/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa projektuppgift Java – Uppgiftsanteckningar med Aspose.Tasks
 
 ## Introduktion
@@ -104,10 +100,3 @@ Att hantera uppgiftsanteckningar i Aspose.Tasks for Java är en enkel process n�
 **Last Updated:** 2026-03-03  
 **Tested With:** Aspose.Tasks for Java 24.11 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

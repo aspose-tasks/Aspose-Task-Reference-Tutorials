@@ -61,10 +61,6 @@ url: /it/java/resource-assignments/add-extended-attributes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare la manipolazione di MS Project con Aspose.Tasks per Java
 
 ## Introduzione
@@ -173,15 +169,8 @@ R: Sì, le licenze temporanee sono disponibili per utilizzi a breve termine. Puo
 **Testato con:** Aspose.Tasks per Java 24.12 (ultima versione al momento della scrittura)  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come aggiungere note alle assegnazioni di risorsa in Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Come leggere e scrivere Rate Scale per le assegnazioni di risorsa in Aspose.Tasks](/tasks/java/resource-assignments/read-write-rate-scale/)
 - [Come aggiungere una risorsa al progetto e gestire le proprietà di ritardo di livellamento in Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

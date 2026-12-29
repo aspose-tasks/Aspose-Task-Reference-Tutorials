@@ -7,10 +7,6 @@ weight: 13
 url: /zh/java/project-management/extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 处理 Aspose.Tasks 项目中的扩展属性
 
 ## 介绍
@@ -92,9 +88,3 @@ prj.save(dataDir + "project5.xml", SaveFileFormat.Xml);
 答：您可以在 Aspose.Tasks 网站上找到全面的文档[文档](https://reference.aspose.com/tasks/java/).
 ### 问：Aspose.Tasks 用户可以获得技术支持吗？
 答：是的，您可以通过 Aspose.Tasks 论坛获得技术支持[网站](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

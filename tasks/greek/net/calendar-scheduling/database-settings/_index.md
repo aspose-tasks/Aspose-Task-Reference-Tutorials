@@ -7,10 +7,6 @@ weight: 29
 url: /el/net/calendar-scheduling/database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρυθμίσεις βάσης δεδομένων στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -106,9 +102,3 @@ A1: Ναι, μπορείτε να εισάγετε έργα από διάφορ�
 ### Ε5: Χρειάζομαι μια προσωρινή άδεια χρήσης για να χρησιμοποιήσω το Aspose.Tasks για .NET;
 
  A5: Εάν θέλετε να αξιολογήσετε την πλήρη λειτουργικότητα της βιβλιοθήκης, μπορείτε να αποκτήσετε μια προσωρινή άδεια από[εδώ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

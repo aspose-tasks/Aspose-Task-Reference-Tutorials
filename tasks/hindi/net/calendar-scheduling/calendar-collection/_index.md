@@ -15,10 +15,6 @@ url: /hi/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks कैलेंडर संग्रह में कार्य घंटे सेट करें
 
 इस ट्यूटोरियल में, आप सीखेंगे कि **कार्य घंटे कैसे सेट करें** और Aspose.Tasks for .NET का उपयोग करके कैलेंडर संग्रह को कैसे प्रबंधित करें। कैलेंडर कार्यदिवस, छुट्टियों और अपवादों को परिभाषित करते हैं, इसलिए इन्हें समझने से आप प्रोजेक्ट शेड्यूल को सटीक रूप से नियंत्रित कर सकते हैं। हम आपको यह भी दिखाएंगे कि Microsoft Project से कैलेंडर कैसे आयात करें, प्रोजेक्ट से कैलेंडर कैसे हटाएँ, और नाम द्वारा कैलेंडर कैसे प्राप्त करें।
@@ -206,10 +202,3 @@ A5: निश्चित रूप से, आप कैलेंडर मे�
 **अंतिम अपडेट:** 2026-04-13  
 **परीक्षण किया गया:** Aspose.Tasks 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

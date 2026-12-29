@@ -12,10 +12,6 @@ keywords:
 - check exception date
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete Calendar Exception with Aspose.Tasks
 
 ## Introduction
@@ -192,10 +188,3 @@ We've walked through the complete lifecycle of **delete calendar exception** ope
 **Last Updated:** 2026-04-13  
 **Tested With:** Aspose.Tasks for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

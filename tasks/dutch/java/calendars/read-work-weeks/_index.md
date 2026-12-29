@@ -67,10 +67,6 @@ url: /nl/java/calendars/read-work-weeks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe werkweken lezen uit MS‑agenda met Aspose.Tasks
 
 ## Introductie
@@ -183,16 +179,8 @@ A: Het Aspose‑communityforum is de beste plek: [Aspose.Tasks forum](https://fo
 **Getest met:** Aspose.Tasks for Java 24.12 (latest op het moment van schrijven)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Agenda toevoegen aan project met Aspose.Tasks voor Java](/tasks/java/calendars/create/)
 - [Agenda‑uitzonderingen ophalen met Aspose.Tasks – asp tasks java tutorial](/tasks/java/calendar-exceptions/retrieve/)
 - [Hoe agenda instellen en weekdagen definiëren in MS Project met Aspose.Tasks](/tasks/java/calendars/define-weekdays/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /el/net/project-management-integration/print-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση επιλογών εκτύπωσης MS Project στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -67,9 +63,3 @@ if (project.GetPageCount(Timescale.ThirdsOfMonths) <= 280)
  Α: Ναι, οι χρήστες μπορούν να έχουν πρόσβαση σε ολοκληρωμένη τεχνική υποστήριξη μέσω του[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15), όπου μπορούν να αναζητήσουν βοήθεια και καθοδήγηση από ειδικούς.
 ### Ε: Μπορώ να αξιολογήσω το Aspose.Tasks για .NET πριν κάνω μια αγορά;
  Α: Απολύτως! Μπορείτε να επωφεληθείτε από μια δωρεάν δοκιμή του Aspose.Tasks για .NET από[εδώ](https://releases.aspose.com/) να εξερευνήσετε τα χαρακτηριστικά και τις λειτουργίες του πριν αναλάβετε δέσμευση.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

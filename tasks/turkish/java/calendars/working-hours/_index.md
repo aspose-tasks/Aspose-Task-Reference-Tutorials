@@ -66,10 +66,6 @@ url: /tr/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tatiller takvimini ekleme ve çalışma günlerini belirleme
 
 Proje takvimlerini yönetmek, başarılı proje planlamasının temel bir parçasıdır. Bu öğreticide **tatiller takvimini ekleyecek**, herhangi bir görev için **çalışma günlerini belirleyecek** ve Aspose.Tasks for Java kullanarak bir MS Project takviminden **çalışma saatlerini çıkaracaksınız**. Kılavuzun sonunda **görev süresini hesaplayabilecek**, çalışma saatlerini özelleştirebilecek ve ihtiyacınız olan verileri almak için **MPP dosyasını güvenilir bir şekilde yükleyebileceksiniz** — Microsoft Project kurmadan.
@@ -219,10 +215,3 @@ Bu kılavuzda, Aspose.Tasks for Java kullanarak bir MS Project takviminden **tat
 - [Aspose.Tasks for Java ile projeye takvim ekleme](/tasks/java/calendars/create/)
 - [Takvime tatiller ekleyin ve Aspose.Tasks ile MPP olarak kaydedin](/tasks/java/calendars/update-to-mpp/)
 - [Aspose.Tasks for Java ile Özel Takvim İstisnaları Oluşturma](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

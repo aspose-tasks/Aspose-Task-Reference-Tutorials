@@ -7,10 +7,6 @@ weight: 11
 url: /fr/net/task-table-management/table-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guide de maîtrise des collections de tables dans Aspose.Tasks
 
 ## Introduction
@@ -101,9 +97,3 @@ R : Depuis la dernière version, il n’existe aucune limitation prédéfinie s
 R : Oui, vous pouvez utiliser project.Undo() pour annuler les modifications apportées au cours de la session.
 ### Q : Y a-t-il des considérations en matière de performances lorsque l'on travaille sur de grands projets ?
 R : Pour des performances optimales, envisagez les opérations par lots et évitez les itérations inutiles.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

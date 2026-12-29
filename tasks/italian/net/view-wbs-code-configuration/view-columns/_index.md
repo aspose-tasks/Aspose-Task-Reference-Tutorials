@@ -7,10 +7,6 @@ weight: 12
 url: /it/net/view-wbs-code-configuration/view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare le colonne di visualizzazione di MS Project con Aspose.Tasks per .NET
 
 ## introduzione
@@ -86,9 +82,3 @@ R: Aspose.Tasks si concentra principalmente sui file Microsoft Project; tuttavia
  R: Il`MyTextStyleCallback` La classe dimostra come personalizzare gli stili di testo per una migliore rappresentazione visiva in viste specifiche.
 ### D: Dove posso trovare risorse e documentazione aggiuntive per Aspose.Tasks?
  R: Fare riferimento a[Documentazione Aspose.Tasks](https://reference.aspose.com/tasks/net/) per indicazioni e risorse approfondite.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

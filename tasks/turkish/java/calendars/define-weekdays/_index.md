@@ -76,10 +76,6 @@ url: /tr/java/calendars/define-weekdays/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project'te takvim nasıl ayarlanır ve hafta içi günleri nasıl tanımlanır
 
 In this tutorial you’ll learn **how to set calendar** in an MS Project file programmatically, define weekdays, and configure custom working days using the Aspose.Tasks library for Java. Whether you’re building a scheduling engine, integrating with ERP systems, or need to generate a project plan without opening Microsoft Project, the steps below show you how to create a calendar, set daily working hours, and add weekend working days in just a few lines of code.
@@ -210,10 +206,3 @@ You now know **how to set calendar** in MS Project, define weekdays, add weekend
 - [Aspose.Tasks for Java ile projeye takvim ekleme](/tasks/java/calendars/create/)
 - [Aspose.Tasks ile Çalışma Günleri ve Çalışma Saatlerini Belirleme](/tasks/java/calendars/working-hours/)
 - [Aspose.Tasks ile Takvime Tatil Ekleyin ve MPP Olarak Kaydedin](/tasks/java/calendars/update-to-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

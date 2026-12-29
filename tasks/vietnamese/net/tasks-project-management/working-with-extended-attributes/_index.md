@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/tasks-project-management/working-with-extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác các thuộc tính mở rộng của MS Project với Aspose.Tasks
 
 ## Giới thiệu
@@ -78,9 +74,3 @@ Có, bạn cần mua giấy phép sử dụng thương mại Aspose.Tasks cho .N
 Có, Aspose.Tasks for .NET cung cấp các khả năng mở rộng để tùy chỉnh các thuộc tính mở rộng cho phù hợp với nhu cầu cụ thể của dự án của bạn.
 ### Tôi có thể nhận hỗ trợ ở đâu nếu gặp bất kỳ sự cố nào khi sử dụng Aspose.Tasks cho .NET?
  Bạn có thể nhận hỗ trợ từ diễn đàn cộng đồng Aspose.Tasks[đây](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

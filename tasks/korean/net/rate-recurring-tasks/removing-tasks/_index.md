@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/rate-recurring-tasks/removing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 MS 프로젝트 작업 제거
 
 ## 소개
@@ -81,9 +77,3 @@ A: Aspose.Tasks는 작업 실행 취소를 위한 강력한 기능을 제공합�
 A: 물론 Aspose.Tasks는 복잡한 프로젝트 구조에 대한 포괄적인 지원을 제공하므로 작업, 리소스 및 기타 프로젝트 요소를 쉽게 조작할 수 있습니다.
 ### Q: Aspose.Tasks에 사용할 수 있는 평가판이 있나요?
  A: 예, Aspose.Tasks의 무료 평가판을 다운로드할 수 있습니다.[여기](https://releases.aspose.com/tasks/net/) 구매하기 전에 기능을 살펴보세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /ko/net/outline-code-page-settings/outline-value-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 MS 프로젝트 개요 값 관리
 
 ## 소개
@@ -114,9 +110,3 @@ A: try-catch 블록과 같은 오류 처리 메커니즘을 구현하여 예외�
 A: 예, Aspose.Tasks는 요구 사항에 따라 개요 값의 모양과 동작을 사용자 정의할 수 있는 광범위한 API를 제공합니다.
 ### Q: Aspose.Tasks에 대한 추가 리소스와 지원은 어디서 찾을 수 있나요?
  A: 다음을 방문하실 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15) 지역사회 지원을 위해[선적 서류 비치](https://reference.aspose.com/tasks/net/) API 및 기능에 대한 자세한 내용은
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

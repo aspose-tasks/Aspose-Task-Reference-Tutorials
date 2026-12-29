@@ -9,10 +9,6 @@ url: /cs/net/advanced-concepts/nullable-booleans/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat nullable Booleany v Aspose.Tasks
 
 V tomto tutoriálu vám ukážeme **jak používat nullable** booleany při práci s Aspose.Tasks .NET API. Nullable booleany vám poskytují tři možné stavy — `true`, `false` nebo *undefined* — což je zvláště užitečné pro nastavení na úrovni projektu, která nemusí být explicitně zadána. Uvidíte, jak vytvářet, převádět a **nastavovat nullable boolean** hodnoty a proč správná manipulace s nullable booleany může zabránit neočekávanému chování ve vašich plánovacích aplikacích.
@@ -175,10 +171,3 @@ A: Podrobnou dokumentaci najdete [zde](https://reference.aspose.com/tasks/net/).
 **Poslední aktualizace:** 2026-03-14  
 **Testováno s:** Aspose.Tasks pro .NET (nejnovější verze)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

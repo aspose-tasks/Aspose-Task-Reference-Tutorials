@@ -9,10 +9,6 @@ url: /ko/java/task-properties/handle-variances/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로젝트 시작 날짜 설정 및 작업 변동성 처리 Aspose.Tasks
 
 ## Introduction
@@ -115,13 +111,6 @@ Aspose.Tasks는 다양한 프로젝트 관리 요구에 적합한 다목적 도�
 
 ### Can I download Aspose.Tasks for Java?
 예, 최신 Aspose.Tasks for Java 버전을 **[here](https://releases.aspose.com/tasks/java/)**에서 다운로드하십시오.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -50,10 +50,6 @@ url: /vi/java/currency/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi ký hiệu tiền tệ trong Java với Aspose.Tasks
 
 ## Giới thiệu  
@@ -168,11 +164,3 @@ A: Đối với các tệp .mpp rất lớn, hãy cân nhắc thực hiện cậ
 - [Manage Currency Codes Java with Aspose.Tasks](/tasks/java/currency/)
 - [How to Retrieve Currency from MS Project with Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [How to Get Currency from MS Project using Aspose.Tasks](/tasks/java/currency/currency-digits/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

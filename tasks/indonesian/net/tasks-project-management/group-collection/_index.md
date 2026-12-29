@@ -7,10 +7,6 @@ weight: 26
 url: /id/net/tasks-project-management/group-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Koleksi Proyek di Aspose.Tasks
 
 ## Perkenalan
@@ -114,9 +110,3 @@ Aspose.Tasks untuk .NET terutama menargetkan kerangka .NET, tetapi dapat digunak
  Anda bisa mendapatkan dukungan untuk Aspose.Tasks untuk .NET melalui[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15).
 ### Apakah ada versi uji coba yang tersedia untuk Aspose.Tasks untuk .NET?
  Ya, Anda dapat mengunduh Aspose.Tasks versi uji coba gratis untuk .NET dari[situs web](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

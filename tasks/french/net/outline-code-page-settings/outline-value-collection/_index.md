@@ -7,10 +7,6 @@ weight: 17
 url: /fr/net/outline-code-page-settings/outline-value-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gérer les valeurs de plan MS Project avec Aspose.Tasks
 
 ## Introduction
@@ -114,9 +110,3 @@ R : Vous pouvez implémenter des mécanismes de gestion des erreurs tels que de
 R : Oui, Aspose.Tasks fournit des API complètes pour personnaliser l'apparence et le comportement des valeurs de plan en fonction de vos besoins.
 ### Q : Où puis-je trouver des ressources supplémentaires et une assistance pour Aspose.Tasks ?
  R : Vous pouvez visiter le[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) pour obtenir le soutien de la communauté et explorer les[Documentation](https://reference.aspose.com/tasks/net/) pour des informations détaillées sur les API et les fonctionnalités.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

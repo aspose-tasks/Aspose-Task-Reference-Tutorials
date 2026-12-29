@@ -7,10 +7,6 @@ weight: 24
 url: /cs/net/project-management-integration/project-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobení zobrazení MS Project v Aspose.Tasks
 
 ## Úvod
@@ -66,9 +62,3 @@ Můžete integrovat přizpůsobená zobrazení projektu začleněním Aspose.Tas
  Ano, Aspose.Tasks for .NET poskytuje komplexní dokumentaci a podporu prostřednictvím svého[Fórum](https://forum.aspose.com/c/tasks/15) a[dokumentační portál](https://reference.aspose.com/tasks/net/).
 ### 5. Mohu vyzkoušet Aspose.Tasks pro .NET před nákupem?
  Ano, můžete využít a[zkušební verze zdarma](https://releases.aspose.com/) z Aspose.Tasks for .NET k vyhodnocení jeho funkcí a schopností před rozhodnutím o nákupu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /ja/java/project-file-operations/retrieve-outline-codes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TasksでMS Projectアウトラインコードを取得する
 
 ## Introduction
@@ -142,10 +138,3 @@ A: 詳細な情報は [documentation](https://reference.aspose.com/tasks/java/) 
 **Last Updated:** 2026-03-27  
 **Tested With:** Aspose.Tasks for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/task-table-management/task-baselines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение базовых показателей задач в Aspose.Tasks для .NET
 
 ## Введение
@@ -78,9 +74,3 @@ foreach (var data in baseline.TimephasedData)
  А: Исследуйте[документация](https://reference.aspose.com/tasks/net/) для широкого спектра учебных пособий по функциям Aspose.Tasks.
 ### Вопрос: Где я могу приобрести Aspose.Tasks для .NET?
  О: Вы можете удобно приобрести Aspose.Tasks.[здесь](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

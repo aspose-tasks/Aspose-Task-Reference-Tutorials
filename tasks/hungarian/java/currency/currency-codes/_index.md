@@ -76,10 +76,6 @@ url: /hu/java/currency/currency-codes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Projectből valuta kód lekérése java-val az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -184,11 +180,3 @@ A: Ideiglenes licencek elérhetők a [website](https://purchase.aspose.com/tempo
 - [Project Properties Java – Metaadatok olvasása az Aspose.Tasks segítségével](/tasks/java/project-properties/)
 - [Hogyan olvassuk a projekt információkat a Microsoft Projectből az Aspose.Tasks for Java segítségével](/tasks/java/project-properties/read-project-info/)
 - [MS Project Outline kódok lekérése az Aspose.Tasks-ben](/tasks/java/project-file-operations/retrieve-outline-codes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

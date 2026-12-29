@@ -46,10 +46,6 @@ url: /el/java/task-links/define-link-type/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε τύπους συνδέσεων στο Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -156,11 +152,3 @@ A: Ναι. Χρησιμοποιήστε `new Project("file.mpp")` για να φ
 - [Δημιουργία Σύνδεσης Εργασίας Δια-Έργου στο Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
 - [Ορισμός Ημερομηνίας Έναρξης Έργου και Διαχείριση Γονικών και Πατρικών Εργασιών στο Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Φόρτωση Αρχείου MPP Java - Διαχείριση Ιδιοτήτων Έργου με Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

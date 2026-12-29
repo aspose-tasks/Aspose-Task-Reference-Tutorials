@@ -7,10 +7,6 @@ weight: 15
 url: /de/net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beherrschen der Handhabung von Arbeitseinheiten in Aspose.Tasks
 
 ## Einführung
@@ -63,9 +59,3 @@ Zusammenfassend lässt sich sagen, dass Aspose.Tasks für .NET Entwickler in die
  Erwerben Sie eine temporäre Lizenz für Aspose.Tasks, indem Sie die besuchen[temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/).
 ### Welche Vorteile bietet Aspose.Tasks für die Bearbeitung von Arbeitseinheiten?
 Aspose.Tasks bietet eine Reihe robuster Funktionen für die Arbeit mit Arbeitseinheiten und ermöglicht eine präzise Kontrolle über Projektzeitpläne, Ressourcenzuweisung und das gesamte Projektmanagement.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

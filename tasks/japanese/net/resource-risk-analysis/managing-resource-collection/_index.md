@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/resource-risk-analysis/managing-resource-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks でのプロジェクト リソース コレクションの管理
 
 ## 導入
@@ -105,9 +101,3 @@ A: はい、Aspose.Tasks はマルチスレッドをサポートしており、�
 ### Q: Aspose.Tasks ユーザーはテクニカル サポートを利用できますか?
 
  A: はい、Aspose.Tasks ユーザーはフォーラムを通じてテクニカル サポートにアクセスできます。[ここ](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

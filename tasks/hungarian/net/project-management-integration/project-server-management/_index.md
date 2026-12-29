@@ -7,10 +7,6 @@ weight: 23
 url: /hu/net/project-management-integration/project-server-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Server kezelése Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -77,9 +73,3 @@ V: Természetesen az Aspose.Tasks átfogó támogatást nyújt a projektütemez�
 V: Igen, az Aspose.Tasks lehetővé teszi, hogy automatizálja a projektadatokon alapuló egyéni jelentések előállítását, megkönnyítve a projektek hatékony nyomon követését és elemzését.
 ### K: Kipróbálhatom az Aspose.Tasks-t a vásárlás előtt?
  V: Igen, felfedezheti az Aspose.Tasks képességeit, ha ingyenes próbaverziót ér el a[weboldal](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

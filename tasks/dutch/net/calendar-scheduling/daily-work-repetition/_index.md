@@ -7,10 +7,6 @@ weight: 26
 url: /nl/net/calendar-scheduling/daily-work-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dagelijkse werkherhaling in Aspose.Tasks
 
 ## Invoering
@@ -104,9 +100,3 @@ A4: Absoluut, Aspose.Tasks biedt ondersteuning voor het exporteren van projecten
 ### V5: Biedt Aspose.Tasks technische ondersteuning?
 
 A5: Ja, Aspose.Tasks biedt uitgebreide technische ondersteuning via het forum, waar u hulp kunt zoeken, ervaringen kunt delen en met medegebruikers kunt communiceren.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 28
 url: /id/net/rate-recurring-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Manajemen Tingkat dan Tugas Berulang
-
 
 ## Perkenalan
 
@@ -73,9 +68,3 @@ Pelajari cara menyimpan file MS Project dalam berbagai format menggunakan Aspose
 Pelajari cara menangani bagian terpisah MS Project secara efisien dengan Aspose.Tasks untuk .NET. Tingkatkan alur kerja manajemen proyek Anda.
 ### [Kumpulkan Proyek MS Bagian Terpisah di Aspose.Tasks](./split-part-collection/)
 Pelajari cara mengumpulkan bagian terpisah di MS Project menggunakan Aspose.Tasks untuk .NET. Tutorial komprehensif ini memandu Anda melalui proses langkah demi langkah.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

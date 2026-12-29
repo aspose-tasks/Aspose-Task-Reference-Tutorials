@@ -9,10 +9,6 @@ url: /id/net/advanced-concepts/nullable-booleans/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Boolean Nullable di Aspose.Tasks
 
 Dalam tutorial ini kami akan menunjukkan **cara menggunakan nullable** boolean saat bekerja dengan API Aspose.Tasks .NET. Boolean nullable memberi Anda tiga kemungkinan keadaan—`true`, `false`, atau *undefined*—yang sangat berguna untuk pengaturan tingkat proyek yang mungkin tidak ditentukan secara eksplisit. Anda akan melihat cara membuat, mengonversi, dan **menetapkan boolean nullable**, serta mengapa penanganan boolean nullable dengan benar dapat mencegah perilaku tak terduga dalam aplikasi penjadwalan Anda.
@@ -175,10 +171,3 @@ J: Anda dapat menemukan dokumentasi detail [di sini](https://reference.aspose.co
 **Terakhir Diperbarui:** 2026-03-14  
 **Diuji Dengan:** Aspose.Tasks for .NET (rilis terbaru)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

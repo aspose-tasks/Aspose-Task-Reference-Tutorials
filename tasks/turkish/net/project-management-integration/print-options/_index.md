@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/project-management-integration/print-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Project Yazdırma Seçeneklerini Yapılandırma
 
 ## giriiş
@@ -67,9 +63,3 @@ C: Evet, Aspose.Tasks for .NET, çoklu iş parçacıklarını destekleyecek şek
  C: Evet, kullanıcılar kapsamlı teknik desteğe şu adresten erişebilirler:[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15)uzmanlardan yardım ve rehberlik isteyebilecekleri yer.
 ### S: Satın almadan önce Aspose.Tasks for .NET'i değerlendirebilir miyim?
  C: Kesinlikle! Aspose.Tasks for .NET'in ücretsiz deneme sürümünden şu adresten yararlanabilirsiniz:[Burada](https://releases.aspose.com/) bir taahhütte bulunmadan önce özelliklerini ve işlevlerini keşfetmek.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

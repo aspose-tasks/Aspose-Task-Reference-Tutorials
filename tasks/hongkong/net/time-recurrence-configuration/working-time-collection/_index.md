@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/time-recurrence-configuration/working-time-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Tasks 的工作時間
 
 ## 介紹
@@ -120,9 +116,3 @@ foreach (var day in calendar.WeekDays)
 是的，您可以透過造訪免費試用來探索 Aspose.Tasks[這個連結](https://releases.aspose.com/).
 ### 我可以在哪裡尋求 Aspose.Tasks 的支援？
 如有任何疑問或幫助，請訪問[Aspose.Tasks 支援論壇](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

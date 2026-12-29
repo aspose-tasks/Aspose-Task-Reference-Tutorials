@@ -9,10 +9,6 @@ url: /id/net/advanced-features/calculation-mode/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Mode Perhitungan di Aspose.Tasks untuk .NET
 
 ## Pendahuluan
@@ -174,10 +170,3 @@ A5: Ya, Anda dapat mengunjungi [forum Aspose.Tasks](https://forum.aspose.com/c/t
 **Terakhir Diperbarui:** 2026-03-24  
 **Diuji Dengan:** Aspose.Tasks 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

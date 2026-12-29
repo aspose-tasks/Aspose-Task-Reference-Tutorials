@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/text-view-configuration/timephased-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان التعامل مع البيانات الموزعة على الوقت باستخدام Aspose.Tasks لـ .NET
 
 ## مقدمة
@@ -96,9 +92,3 @@ foreach (var assignment in project.ResourceAssignments)
  تعرف على التراخيص المؤقتة[هنا](https://purchase.aspose.com/temporary-license/).
 ### أين يمكنني العثور على الوثائق الخاصة بـ Aspose.Tasks لـ .NET؟
  الرجوع إلى الشامل[توثيق](https://reference.aspose.com/tasks/net/) للحصول على معلومات مفصلة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

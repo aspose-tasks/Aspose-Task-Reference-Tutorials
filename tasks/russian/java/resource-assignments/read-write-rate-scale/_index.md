@@ -42,10 +42,6 @@ url: /ru/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать шкалу ставок и записывать шкалу ставок для назначений ресурсов в Aspose.Tasks
 
 В этом руководстве вы узнаете **как читать шкалу ставок** и настраивать её для назначений ресурсов с помощью Aspose.Tasks для Java. Независимо от того, создаёте ли вы планировщик, инструмент отчётности или просто хотите автоматизировать обновления проекта, освоение управления шкалой ставок даёт вам точный контроль над материалами и рабочими ресурсами.
@@ -192,11 +188,3 @@ A: Да, вы можете получить поддержку и пообщат
 - [Create Resource Assignments in Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [How to Modify Assignments – Read Shared Resources with Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [How to Add Notes to Resource Assignments in Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

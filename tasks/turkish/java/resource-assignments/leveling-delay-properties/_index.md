@@ -38,10 +38,6 @@ url: /tr/java/resource-assignments/leveling-delay-properties/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java ile Kaynak Ataması Oluşturma
 
 Bu kapsamlı rehberde Aspose.Tasks kütüphanesini Java için kullanarak **aspotasks kaynak ataması nasıl oluşturulur** öğreneceksiniz. İster özel bir zamanlama motoru oluşturuyor, toplu proje güncellemelerini otomatikleştiriyor, ister sadece masaüstü uygulaması olmadan Microsoft Project dosyalarını manipüle etmeniz gerekse, bu adımları öğrenmek proje verilerinizi doğru ve tamamen kontrol edilebilir tutmanızı sağlar.
@@ -173,11 +169,3 @@ C: Kütüphaneyi değerlendirme kısıtlamaları olmadan çalıştırmak için [
 - [Aspose.Tasks'te Kaynak Atamaları Oluşturma](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks kullanarak Atama Bütçesini Java'da Yönetme](/tasks/java/resource-assignments/assignment-budget/)
 - [Aspose.Tasks'te Atamayı Durdurma ve Kaynak Atamalarını Yeniden Başlatma](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

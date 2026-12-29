@@ -7,10 +7,6 @@ weight: 19
 url: /hi/net/task-table-management/task-link-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में कार्य लिंक को संभालना
 
 ## परिचय
@@ -91,9 +87,3 @@ foreach (var link in taskLinks)
 Aspose.Tasks न्यूनतम प्रदर्शन प्रभाव के साथ बड़ी परियोजना फ़ाइलों को कुशलतापूर्वक संभाल सकता है।
 ### क्या Aspose.Tasks समर्थन के लिए कोई सामुदायिक मंच है?
  हां, आप समर्थन पा सकते हैं और समुदाय के साथ जुड़ सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

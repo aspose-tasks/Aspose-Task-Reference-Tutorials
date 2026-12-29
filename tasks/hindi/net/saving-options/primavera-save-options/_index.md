@@ -7,10 +7,6 @@ weight: 14
 url: /hi/net/saving-options/primavera-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ MS प्रोजेक्ट विकल्प प्राइमेरा सहेजें
 
 ## परिचय
@@ -65,9 +61,3 @@ project.Save(DataDir + "WorkWithPrimaveraSaveOptions_out.xer", options);
  उत्तर: हां, आप Aspose.Tasks का निःशुल्क परीक्षण यहां से डाउनलोड कर सकते हैं[यहाँ](https://releases.aspose.com/) इसकी विशेषताओं और क्षमताओं का पता लगाने के लिए।
 ### प्रश्न: यदि Aspose.Tasks का उपयोग करते समय मुझे कोई समस्या आती है या मेरे कोई प्रश्न हैं तो मुझे सहायता कहाँ से मिल सकती है?
  उत्तर: आप Aspose.Tasks समुदाय और सहायता टीम से सहायता ले सकते हैं[मंच](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /pl/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wykres Gantta w Javie z przewodnikiem Aspose.Tasks dla Javy
 
 W tym kompleksowym przewodniku nauczysz się, jak **create gantt chart java** oraz jak zarządzać kalendarzami projektów przy użyciu Aspose.Tasks for Java. Niezależnie od tego, czy tworzysz zupełnie nowe rozwiązanie do zarządzania projektami, czy rozszerzasz istniejącą aplikację, API pozwala programowo definiować dni robocze, święta, wyjątki oraz ustawienia wizualne wykresu Gantta. Zakończysz samouczek w pełni funkcjonalnym wykresem Gantta, który można renderować lub eksportować w ciągu kilku sekund.
@@ -241,10 +237,3 @@ O: Oficjalna dokumentacja jest dostępna na stronie Aspose w sekcji Aspose.Tasks
 - [Jak używać Aspose.Tasks do pobierania informacji o kalendarzu MS Project](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Zamiana kalendarza w Aspose.Tasks – Dodaj kalendarz MS Project](/tasks/java/project-file-operations/replace-calendar/)
 - [Utwórz nową aktywność i ustaw katalog danych przy użyciu Aspose.Tasks for Java](/tasks/java/project-configuration/configure-gantt-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

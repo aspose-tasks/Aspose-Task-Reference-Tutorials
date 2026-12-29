@@ -7,10 +7,6 @@ weight: 17
 url: /th/net/project-management-integration/project-display-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดค่าตัวเลือกการแสดงโครงการ MS ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -91,9 +87,3 @@ project.Save(DataDir + "ModifiedProjectFile.mpp", SaveFileFormat.Mpp);
 ตอบ: ได้ คุณสามารถรีเซ็ตตัวเลือกการแสดงผลเป็นค่าเริ่มต้นได้โดยใช้ Aspose.Tasks API
 ### ถาม: มีข้อจำกัดในการปรับแต่งตัวเลือกการแสดงผลโดยทางโปรแกรมหรือไม่
 ตอบ: แม้ว่า Aspose.Tasks จะมีความสามารถในการปรับแต่งที่กว้างขวาง แต่ตัวเลือกการแสดงผลบางอย่างอาจไม่สามารถเข้าถึงได้โดยทางโปรแกรมเนื่องจากข้อจำกัดในรูปแบบไฟล์ MS Project
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

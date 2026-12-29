@@ -39,10 +39,6 @@ url: /tr/java/task-links/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java ile Görevleri Bağlama
 
 ## Giriş
@@ -122,15 +118,8 @@ Gecikme süresi ve kısıtlama ayarları dahil olmak üzere öncelik‑sonraki i
 **Test Edilen:** Aspose.Tasks for Java 24.10  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Tasks'te Görev Bağlantısı Oluştur](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks for Java'da Bağlantı Türlerini Ayarlama](/tasks/java/task-links/define-link-type/)
 - [Aspose.Tasks'te Çapraz‑Proje Görev Bağlantısı Oluştur](/tasks/java/task-links/create-cross-project-task-link/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

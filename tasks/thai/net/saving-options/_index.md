@@ -7,12 +7,7 @@ weight: 20
 url: /th/net/saving-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ตัวเลือกการบันทึก
-
 
 ## การแนะนำ
 
@@ -59,9 +54,3 @@ Master Spreadsheet 2003 บันทึกตัวเลือกโครง�
 เรียนรู้วิธีใช้ Aspose.Tasks สำหรับ .NET เพื่อสร้างการแสดงภาพ SVG ของไฟล์ Microsoft Project ได้อย่างง่ายดายเพื่อการแสดงภาพโครงการที่ได้รับการปรับปรุง
 ### [แปลง MSP เป็นตัวเลือก XPS ด้วย Aspose.Tasks](./xps-options/)
 เรียนรู้วิธีแปลงไฟล์ Microsoft Project เป็นรูปแบบ XPS โดยใช้ Aspose.Tasks สำหรับ .NET บูรณาการได้ง่าย มีฟังก์ชันการทำงานที่แข็งแกร่ง
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

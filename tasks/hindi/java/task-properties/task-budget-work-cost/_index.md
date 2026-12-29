@@ -10,10 +10,6 @@ url: /hi/java/task-properties/task-budget-work-cost/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Java में बजट, कार्य, और लागत कैसे प्रबंधित करें
 
 किसी भी प्रोजेक्ट मैनेजर के लिए प्रोजेक्ट की वित्तीय स्थिति को प्रबंधित करना एक मुख्य जिम्मेदारी है। इस ट्यूटोरियल में आप Aspose.Tasks Java API का उपयोग करके कार्यों, कार्यभार, और संसाधनों के लिए **बजट कैसे प्रबंधित करें** सीखेंगे, और साथ ही जब आपको सटीक वित्तीय रिपोर्टिंग की आवश्यकता हो तो **टास्क लागत कैसे गणना करें** देखेंगे। गाइड के अंत तक आप अपने Microsoft Project फ़ाइलों से सीधे बजट‑संबंधित फ़ील्ड को पढ़, प्रदर्शित, और संशोधित करने में सक्षम होंगे।
@@ -117,10 +113,3 @@ A: विस्तृत जानकारी और उदाहरणों �
 **अंतिम अपडेट:** 2026-02-28  
 **परीक्षित संस्करण:** Aspose.Tasks for Java 24.10  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

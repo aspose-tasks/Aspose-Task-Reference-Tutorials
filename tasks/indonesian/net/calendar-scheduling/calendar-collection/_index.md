@@ -15,10 +15,6 @@ url: /id/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Jam Kerja dalam Koleksi Kalender Aspose.Tasks
 
 Dalam tutorial ini, Anda akan belajar cara **mengatur jam kerja** dan mengelola koleksi kalender menggunakan Aspose.Tasks untuk .NET. Kalender mendefinisikan hari kerja, hari libur, dan pengecualian, sehingga menguasainya memungkinkan Anda mengontrol jadwal proyek secara tepat. Kami juga akan menunjukkan cara mengimpor kalender Microsoft Project, menghapus kalender dari sebuah proyek, dan mendapatkan kalender berdasarkan nama.
@@ -211,10 +207,3 @@ A: Ya—tugas yang terhubung ke kalender akan mencerminkan jam kerja yang diperb
 **Terakhir Diperbarui:** 2026-04-13  
 **Diuji Dengan:** Aspose.Tasks 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

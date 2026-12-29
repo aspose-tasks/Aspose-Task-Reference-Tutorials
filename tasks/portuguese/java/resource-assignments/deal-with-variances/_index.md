@@ -57,10 +57,6 @@ url: /pt/java/resource-assignments/deal-with-variances/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como lidar com variações de projeto com Aspose.Tasks para Java
 
 ## Introdução
@@ -168,15 +164,8 @@ A: Sim, você pode obter uma avaliação gratuita do Aspose.Tasks [aqui](https:/
 **Testado com:** Aspose.Tasks 24.12 para Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Monitoramento de Custos de Projeto com Aspose.Tasks - Horas Extras e Trabalho](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Gerenciar Custos de Recursos do MS Project com Aspose.Tasks para Java](/tasks/java/resource-management/resource-cost/)
 - [Definir Data de Início do Projeto no MS Project usando Aspose.Tasks para Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

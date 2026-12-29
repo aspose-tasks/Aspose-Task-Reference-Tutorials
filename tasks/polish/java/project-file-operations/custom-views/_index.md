@@ -40,10 +40,6 @@ url: /pl/java/project-file-operations/custom-views/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać widok do projektu przy użyciu Aspose.Tasks
 
 ## Wprowadzenie
@@ -194,11 +190,3 @@ System.out.println("Parent Project of the view: " + view.getParentProject().get(
 - [Jak utworzyć plik MPP – Utwórz i zapisz pusty projekt w formacie MPP przy użyciu Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Ustaw katalog danych dla widoku wykresu Gantta w Aspose.Tasks](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Wczytaj plik MPP w Javie – Zarządzaj właściwościami projektu przy użyciu Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

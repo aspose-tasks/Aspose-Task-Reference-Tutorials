@@ -7,10 +7,6 @@ weight: 26
 url: /tr/net/calendar-scheduling/daily-work-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Günlük İş Tekrarı
 
 ## giriiş
@@ -104,9 +100,3 @@ Cevap4: Kesinlikle Aspose.Tasks, projeleri PDF, HTML, XML ve daha fazlasını i�
 ### S5: Aspose.Tasks teknik destek sunuyor mu?
 
 C5: Evet, Aspose.Tasks, yardım arayabileceğiniz, deneyimlerinizi paylaşabileceğiniz ve diğer kullanıcılarla iletişim kurabileceğiniz forum aracılığıyla kapsamlı teknik destek sağlar.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

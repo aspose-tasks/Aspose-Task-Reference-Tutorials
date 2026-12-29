@@ -7,10 +7,6 @@ weight: 17
 url: /id/net/text-view-configuration/usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonfigurasi Tampilan Penggunaan di Aspose.Tasks
 
 ## Perkenalan
@@ -78,9 +74,3 @@ Selamat! Anda telah berhasil mengonfigurasi tampilan penggunaan di Aspose.Tasks.
  Ya, jelajahi uji coba gratis[Di Sini](https://releases.aspose.com/).
 ### T: Butuh dukungan atau ada pertanyaan?
  Kunjungi forum dukungan[Di Sini](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

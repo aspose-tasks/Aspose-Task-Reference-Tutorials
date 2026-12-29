@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/rate-recurring-tasks/removing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile MS Project Görevlerini Kaldırma
 
 ## giriiş
@@ -81,9 +77,3 @@ C: Aspose.Tasks, geri alınan işlemler için güçlü işlevsellik sağlar. Ger
 C: Kesinlikle, Aspose.Tasks karmaşık proje yapıları için kapsamlı destek sunarak görevleri, kaynakları ve diğer proje öğelerini kolaylıkla yönetmenize olanak tanır.
 ### S: Aspose.Tasks'ın deneme sürümü mevcut mu?
  C: Evet, Aspose.Tasks'ın ücretsiz deneme sürümünü şu adresten indirebilirsiniz:[Burada](https://releases.aspose.com/tasks/net/) Bir satın alma işlemi yapmadan önce özelliklerini keşfetmek için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

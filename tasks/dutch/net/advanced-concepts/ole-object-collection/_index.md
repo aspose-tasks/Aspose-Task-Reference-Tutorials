@@ -10,10 +10,6 @@ url: /nl/net/advanced-concepts/ole-object-collection/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embedded bestanden extraheren uit OLE‑objecten in Aspose.Tasks
 
 ## Introductie
@@ -130,10 +126,3 @@ A: Je kunt ondersteuning zoeken en vragen stellen op het Aspose.Tasks‑forum [h
 **Laatst bijgewerkt:** 2026-03-14  
 **Getest met:** Aspose.Tasks 24.11 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

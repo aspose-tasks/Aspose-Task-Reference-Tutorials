@@ -7,10 +7,6 @@ weight: 17
 url: /hu/net/text-view-configuration/usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Használati nézetek konfigurálása az Aspose.Tasks programban
 
 ## Bevezetés
@@ -78,9 +74,3 @@ Gratulálunk! Sikeresen konfigurálta a használati nézeteket az Aspose.Tasks a
  Igen, fedezze fel az ingyenes próbaverziót[itt](https://releases.aspose.com/).
 ### K: Támogatásra van szüksége, vagy kérdései vannak?
  Látogassa meg a támogatási fórumot[itt](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 달력 작업
 
 ## 소개
@@ -503,9 +499,3 @@ A4: 예, .NET API용 Aspose.Tasks를 사용하여 야간 근무 달력과 같은
 ### Q5: 프로젝트 파일에서 달력 예외에 대한 정보를 검색할 수 있습니까?
 
 A5: 예, Aspose.Tasks for .NET을 사용하면 프로젝트 파일에서 달력 예외에 대한 정보를 쉽게 검색할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

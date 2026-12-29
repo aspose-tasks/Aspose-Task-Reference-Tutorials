@@ -51,10 +51,6 @@ url: /id/java/task-properties/add-extended-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat atribut tugas yang diperluas dengan Aspose.Tasks Java
 
 ## Pendahuluan
@@ -192,11 +188,3 @@ project.save(dataDir + "PlainTextExtendedAttribute_out.mpp", SaveFileFormat.Mpp)
 - [Kolom khusus dan atribut yang diperluas dalam manajemen proyek Java](/tasks/java/project-management/extended-attributes/)
 - [Baca Atribut Tugas yang Diperluas dengan Aspose.Tasks untuk Java](/tasks/java/task-properties/extended-task-attributes/)
 - [Cara Membuat Proyek aspose.tasks – Atur Atribut Tugas Baru](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

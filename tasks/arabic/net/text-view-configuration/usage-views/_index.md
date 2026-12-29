@@ -7,10 +7,6 @@ weight: 17
 url: /ar/net/text-view-configuration/usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين طرق عرض الاستخدام في Aspose.Tasks
 
 ## مقدمة
@@ -78,9 +74,3 @@ project.Save(DataDir + "task_usage2_out.pdf", SaveFileFormat.Pdf);
  نعم، استكشف النسخة التجريبية المجانية[هنا](https://releases.aspose.com/).
 ### س: هل تحتاج إلى دعم أو لديك أسئلة؟
  قم بزيارة منتدى الدعم[هنا](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

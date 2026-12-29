@@ -10,10 +10,6 @@ url: /vi/java/task-properties/task-notes/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Nhiệm Vụ Dự Án Java – Ghi Chú Nhiệm Vụ với Aspose.Tasks
 
 ## Giới thiệu
@@ -104,10 +100,3 @@ Quản lý ghi chú nhiệm vụ trong Aspose.Tasks for Java là một quy trìn
 **Cập nhật lần cuối:** 2026-03-03  
 **Kiểm tra với:** Aspose.Tasks for Java 24.11 (latest)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

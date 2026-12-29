@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/task-table-management/table-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中處理表格字段
 
 ## 介紹
@@ -78,9 +74,3 @@ Aspose.Tasks 支援各種 Microsoft Project 檔案格式，包括 MPP、XML 和 
 Aspose.Tasks 的更新會定期發布，以確保相容性並引入新功能。
 ### 是否有 Aspose.Tasks 支援的社群論壇？
 是的，您可以找到有關的協助和討論[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

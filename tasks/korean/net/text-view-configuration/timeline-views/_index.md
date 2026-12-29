@@ -7,10 +7,6 @@ weight: 13
 url: /ko/net/text-view-configuration/timeline-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 프로젝트 타임라인 뷰 마스터하기
 
 ## 소개
@@ -82,9 +78,3 @@ project.Save("Your Document Directory/SetTimeScaleCount_out.pdf", SaveFileFormat
  예, 무료 평가판을 사용해 볼 수 있습니다[여기](https://releases.aspose.com/).
 ### Aspose.Tasks에 대한 임시 라이선스는 어떻게 얻나요?
  임시 라이센스 취득[여기](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

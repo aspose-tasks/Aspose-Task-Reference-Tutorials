@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/vba-module-reference/vba-module-collections/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering συλλογών μονάδων VBA στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -78,9 +74,3 @@ foreach (var unused in modules)
  Ναι, μπορείτε να αποκτήσετε προσωρινή άδεια[εδώ](https://purchase.aspose.com/temporary-license/).
 ### Πού μπορώ να βρω αναλυτική τεκμηρίωση για το Aspose.Tasks;
  Εξερευνήστε την τεκμηρίωση[εδώ](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

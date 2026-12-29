@@ -9,10 +9,6 @@ url: /sv/net/advanced-features/calculation-mode/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in beräkningsläge i Aspose.Tasks för .NET
 
 ## Introduktion
@@ -171,10 +167,3 @@ A5: Ja, du kan besöka [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15)
 **Senast uppdaterad:** 2026-03-24  
 **Testad med:** Aspose.Tasks 24.11 for .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /sv/net/advanced-features/baseline-types/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Olika typer av baslinjer i Aspose.Tasks
 
 ## Introduktion
@@ -106,10 +102,3 @@ A: Ja, du kan utforska Aspose.Tasks genom en gratis provversion som finns på we
 **Last Updated:** 2026-04-30  
 **Tested With:** Aspose.Tasks for .NET (latest stable release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

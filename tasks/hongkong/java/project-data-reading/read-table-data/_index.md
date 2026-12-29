@@ -37,10 +37,6 @@ url: /zh-hant/java/project-data-reading/read-table-data/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何取得表格欄位並讀取 Aspose.Tasks 中的表格資料
 
 ## 介紹
@@ -157,9 +153,3 @@ A: 檢查每個 `TableField` 的 `getVisible()` 方法（在較新版本中提�
 - [如何使用 Aspose.Tasks for Java 讀取 Microsoft Project 的專案資訊](/tasks/java/project-properties/read-project-info/)
 - [使用 Aspose.Tasks for Java 讀取 Microsoft Project 資料庫](/tasks/java/project-data-reading/read-project-database/)
 - [java 讀取 Access 資料庫：使用 Aspose.Tasks 讀取專案資料](/tasks/java/project-data-reading/read-access-database/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

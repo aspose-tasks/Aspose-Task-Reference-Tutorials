@@ -9,10 +9,6 @@ url: /vi/java/task-properties/render-task-sheet/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Dự Án dưới dạng PDF – Render Bảng Công Việc trong Aspose.Tasks
 
 ## Introduction
@@ -112,10 +108,3 @@ Bằng cách làm theo các bước này, bạn đã học cách **lưu dự án
 **Last Updated:** 2026-02-26  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

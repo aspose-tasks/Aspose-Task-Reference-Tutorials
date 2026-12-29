@@ -7,10 +7,6 @@ weight: 15
 url: /cs/net/saving-options/primavera-xml-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit MS Project v Primavera XML pro Aspose.Tasks
 
 ## Úvod
@@ -62,9 +58,3 @@ Odpověď: Ano, Aspose.Tasks for .NET podporuje integraci s různými nástroji 
  A: Pro Aspose.Tasks pro .NET jsou k dispozici různé možnosti licencování, včetně dočasných licencí. Prozkoumejte podrobnosti o licencích[tady](https://purchase.aspose.com/buy).
 ### Otázka: Mohu přizpůsobit možnosti ukládání pro formát XML Primavera?
 Odpověď: Ano, Aspose.Tasks for .NET poskytuje flexibilitu v konfiguraci možností ukládání a umožňuje přizpůsobení podle konkrétních požadavků projektu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

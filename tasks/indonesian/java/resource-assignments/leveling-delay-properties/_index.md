@@ -38,10 +38,6 @@ url: /id/java/resource-assignments/leveling-delay-properties/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Penugasan Sumber Daya dengan Aspose.Tasks untuk Java
 
 Dalam panduan komprehensif ini Anda akan belajar **cara membuat penugasan sumber daya aspotasks** menggunakan pustaka Aspose.Tasks untuk Java. Baik Anda membangun mesin penjadwalan khusus, mengotomatisasi pembaruan proyek massal, atau sekadar perlu memanipulasi file Microsoft Project tanpa aplikasi desktop, menguasai langkah‑langkah ini memungkinkan Anda menjaga data proyek tetap akurat dan sepenuhnya dapat dikontrol.
@@ -174,11 +170,3 @@ A: Minta lisensi sementara dari [halaman lisensi sementara](https://purchase.asp
 - [Buat Penugasan Sumber Daya di Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Kelola Anggaran Penugasan Java menggunakan Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Cara Menghentikan Penugasan dan Melanjutkan Penugasan Sumber Daya di Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 25
 url: /vi/net/outline-code-page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Mã phác thảo và cài đặt trang
 
 ## Giới thiệu
@@ -77,9 +73,3 @@ Tìm hiểu cách điều chỉnh lề trang trong tệp Microsoft Project bằn
 Tìm hiểu cách định cấu hình cài đặt trang MS Project bằng Aspose.Tasks cho .NET. Tùy chỉnh hướng, kích thước và hơn thế nữa bằng các bước đơn giản.
 ### [Tùy chỉnh cài đặt chế độ xem trang dự án MS trong Aspose.Tasks](./page-view-settings/)
 Tìm hiểu cách định cấu hình cài đặt chế độ xem trang trong Aspose.Tasks cho .NET để điều chỉnh định dạng in của tài liệu Microsoft Project của bạn.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

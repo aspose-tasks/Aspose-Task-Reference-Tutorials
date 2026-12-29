@@ -70,10 +70,6 @@ url: /cs/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření gantt diagramu v Javě s Aspose.Tasks pro Java průvodce
 
 V tomto komplexním průvodci se naučíte, jak **create gantt chart java** a také jak spravovat kalendáře projektů pomocí Aspose.Tasks pro Java. Ať už vytváříte zcela nové řešení pro řízení projektů nebo rozšiřujete existující aplikaci, API vám umožňuje programově definovat pracovní dny, svátky, výjimky a vizuální nastavení Gantt‑diagramu. Kurz dokončíte s plně funkčním Gantt diagramem, který lze během několika sekund vykreslit nebo exportovat.
@@ -242,10 +238,3 @@ A: Oficiální dokumentace je hostována na webu Aspose v sekci Aspose.Tasks pro
 - [Jak použít Aspose.Tasks k získání informací o kalendáři MS Project](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Nahradit kalendář v Aspose.Tasks – Přidat kalendář MS Project](/tasks/java/project-file-operations/replace-calendar/)
 - [Vytvořit novou aktivitu a nastavit datový adresář pomocí Aspose.Tasks pro Java](/tasks/java/project-configuration/configure-gantt-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

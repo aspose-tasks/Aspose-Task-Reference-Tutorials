@@ -65,10 +65,6 @@ url: /ru/java/resource-management/render-resource-usage-sheet-view/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать MPP в PDF и отобразить представление использования ресурсов – Aspose.Tasks
 
 В этом руководстве вы узнаете **как конвертировать mpp в pdf**, одновременно отображая представления использования ресурсов и листа файла Microsoft Project. Использование Aspose.Tasks для Java устраняет необходимость в Microsoft Project на сервере, предоставляя быстрый и надёжный способ создания PDF‑отчётов из файлов MPP. Мы также покажем вам **как установить масштаб времени**, чтобы вывод соответствовал вашим требованиям к отчетности.
@@ -182,9 +178,3 @@ A: Поддержка доступна через [форум Aspose.Tasks](http
 - [Отрисовать представление использования ресурсов и лист в Aspose.Tasks](/tasks/java/resource-management/render-resource-usage-sheet-view/)
 - [Как экспортировать PDF в Aspose.Tasks – Save As PDF](/tasks/java/project-file-operations/save-as-pdf/)
 - [Как создать файлы MPP с помощью Aspose.Tasks для Java](/tasks/java/project-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -70,10 +70,6 @@ url: /hi/java/calendar-exceptions/handle-occurrences/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैलेंडर अपवाद जावा बनाएं
 
 ## परिचय
@@ -179,11 +175,3 @@ A: हाँ, आप पूरी तरह कार्यात्मक ट�
 - [जावा के लिए Aspose कैलेंडर अपवाद बनाएं](/tasks/java/calendar-exceptions/add-remove/)
 - [Aspose.Tasks के साथ कैलेंडर अपवाद पुनः प्राप्त करें – asp tasks java tutorial](/tasks/java/calendar-exceptions/retrieve/)
 - [Aspose.Tasks for Java के साथ कस्टम कैलेंडर अपवाद बनाएं](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

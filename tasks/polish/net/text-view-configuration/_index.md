@@ -7,10 +7,6 @@ weight: 30
 url: /pl/net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Tekst i konfiguracja widoku
 
 ## Wstęp
@@ -59,9 +55,3 @@ Przeglądaj okresowe gromadzenie danych w Aspose.Tasks dla .NET. Przewodnik krok
 Przeglądaj Aspose.Tasks dla .NET, aby skonfigurować poziomy skali czasu w widoku Wykresu Gantta w celu precyzyjnej wizualizacji osi czasu projektu.
 ### [Konfigurowanie widoków użytkowania w Aspose.Tasks](./usage-views/)
 Dowiedz się, jak skonfigurować widoki użycia zadań w Aspose.Tasks dla .NET. Ulepsz wizualizację projektu dzięki szczegółowym krokom. Pobierz bibliotekę teraz!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

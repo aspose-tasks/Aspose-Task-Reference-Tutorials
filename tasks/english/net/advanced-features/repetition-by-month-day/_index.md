@@ -8,10 +8,6 @@ url: /net/advanced-features/repetition-by-month-day/
 date: 2026-03-24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manage Recurring Tasks: Repetition by Month Day
 
 ## Introduction
@@ -129,13 +125,6 @@ A: Yes, you can avail of a free trial from the **Aspose free trial page** to exp
 **Q: Where can I seek assistance if I encounter issues or have queries?**  
 A: You can visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) to seek support from the community or the Aspose team.
 
-
-
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-03-24  
@@ -143,10 +132,3 @@ A: You can visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) t
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

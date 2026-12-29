@@ -10,10 +10,6 @@ url: /hu/java/task-properties/update-task-data/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feladatadatok frissítése MPP formátumba az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -150,13 +146,6 @@ Látogassa meg a támogatási fórumot [itt](https://forum.aspose.com/c/tasks/15
 
 ### Q: Kínálnak ideiglenes licenceket tesztelési célokra?
 Igen, ideiglenes licencet [itt](https://purchase.aspose.com/temporary-license/) szerezhet be.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,10 +7,6 @@ weight: 12
 url: /cs/net/tasks-project-management/extended-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa kolekce atributů MS Project v Aspose.Tasks
 
 ## Úvod
@@ -111,9 +107,3 @@ A: Rozhodně! Aspose.Tasks for .NET vám umožňuje definovat vlastní pole roz�
 Odpověď: Ano, Aspose.Tasks for .NET podporuje formáty souborů MS Project napříč různými verzemi.
 ### Otázka: Je k dispozici zkušební verze pro Aspose.Tasks pro .NET?
  Odpověď: Ano, můžete si stáhnout bezplatnou zkušební verzi z[tady](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

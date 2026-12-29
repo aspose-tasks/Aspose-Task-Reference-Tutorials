@@ -49,10 +49,6 @@ url: /ja/java/resource-assignments/stop-resume-assignment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでリソース割り当てを停止する方法 – Aspose.Tasksで再開
 
 ## はじめに
@@ -165,8 +161,3 @@ A: はい。`Asn` 列挙体は `Asn.START`、`Asn.FINISH` など、すべての�
 - [Aspose.Tasks でリソース割り当てを作成する](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks でコスト差異を計算し、割り当てコストを管理する方法](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks でリソース割り当てにノートを追加する方法](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -14,10 +14,6 @@ url: /vi/net/calendar-scheduling/check-circuit/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Kiểm Tra Mạch trong Aspose.Tasks
 
 ## Giới thiệu
@@ -116,10 +112,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được **how to c
 **Cập nhật lần cuối:** 2026-04-09  
 **Kiểm tra với:** Aspose.Tasks for .NET (phiên bản mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

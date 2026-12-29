@@ -7,10 +7,6 @@ weight: 18
 url: /de/net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beherrschen Sie den Umgang mit MS Project-Dateien mit Aspose.Tasks
 
 ## Einführung
@@ -58,9 +54,3 @@ A: Absolut, Aspose.Tasks bietet umfangreiche Funktionen zum Bearbeiten von Proje
 A: Ja, Sie können mit Aspose.Tasks mit benutzerdefinierten Projektfeldern arbeiten und Vorgänge wie das Hinzufügen, Aktualisieren oder Entfernen benutzerdefinierter Felder ausführen.
 ### F: Kann ich mit Aspose.Tasks Projektberichte erstellen?
 A: Ja, mit Aspose.Tasks können Sie verschiedene Arten von Projektberichten programmgesteuert erstellen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

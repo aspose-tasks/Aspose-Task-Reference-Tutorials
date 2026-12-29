@@ -69,10 +69,6 @@ url: /nl/java/task-properties/estimated-milestone-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identificeer kritieke taken in Java met Aspose.Tasks
 
 ## Inleiding
@@ -182,11 +178,3 @@ Het beheersen van geschatte en mijlpaaltaakjes in Aspose.Tasks voor Java ontgren
 - [Kritiek pad MS Project – Aspose.Tasks Java tutorial](/tasks/java/project-management/critical-path/)
 - [Projectmanagement Java: Taak % voltooid met Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Hoe projectvariaties te behandelen met Aspose.Tasks voor Java](/tasks/java/resource-assignments/deal-with-variances/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

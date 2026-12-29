@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/vba-module-reference/vba-module-collections/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での VBA モジュール コレクションのマスタリング
 
 ## 導入
@@ -78,9 +74,3 @@ Aspose.Tasks は主に C# などの .NET 言語をサポートします。ただ
 はい、一時ライセンスを取得できます[ここ](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Tasks の詳細なドキュメントはどこで見つけられますか?
 ドキュメントを調べる[ここ](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

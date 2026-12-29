@@ -73,10 +73,6 @@ url: /ko/java/calendar-exceptions/define-weekdays/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 비근무일 일정 – Aspose 프로젝트 캘린더 만들기
 
 ### 소개
@@ -205,10 +201,3 @@ A: 예, 무료 체험판을 [Aspose.Tasks Java 다운로드 페이지](https://r
 - [Aspose.Tasks for Java로 프로젝트에 캘린더 추가](/tasks/java/calendars/create/)
 - [Aspose for Java에서 캘린더 예외 만들기](/tasks/java/calendar-exceptions/add-remove/)
 - [Aspose.Tasks를 사용하여 MS Project에서 캘린더 설정 및 평일 정의 방법](/tasks/java/calendars/define-weekdays/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

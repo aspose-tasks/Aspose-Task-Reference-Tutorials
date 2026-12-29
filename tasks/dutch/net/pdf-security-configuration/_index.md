@@ -7,10 +7,6 @@ weight: 35
 url: /nl/net/pdf-security-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks PDF-beveiligingsconfiguratie
 
 ## Invoering
@@ -42,9 +38,3 @@ In een wereld waar over gegevensbeveiliging niet kan worden onderhandeld, is het
 Leer hoe u de details van de digitale handtekening van Microsoft Project PDF kunt configureren met Aspose.Tasks voor .NET. Garandeer de veiligheid en authenticiteit van uw projectbestanden.
 ### [Configureer MS Project PDF-coderingsdetails in Aspose.Tasks](./pdf-encryption-details/)
 Leer hoe u MS Project PDF-coderingsdetails configureert in Aspose.Tasks voor .NET. Beveilig uw projectbestanden met gebruikers- en eigenaarwachtwoorden.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

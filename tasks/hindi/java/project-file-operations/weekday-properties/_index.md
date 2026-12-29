@@ -10,10 +10,6 @@ url: /hi/java/project-file-operations/weekday-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # महीने में दिनों की संख्या बदलें Aspose.Tasks सप्ताह के दिन गुणों के साथ
 
 ## परिचय
@@ -128,10 +124,3 @@ System.out.println("Process completed Successfully");
 **अंतिम अपडेट:** 2026-03-29  
 **परीक्षित संस्करण:** Aspose.Tasks for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/java/project-file-operations/retrieve-calendar-info/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks 取得 MS Project 行事曆資訊
 
 ## Introduction
@@ -179,10 +175,3 @@ A: 您可參考文件，網址在 [here](https://reference.aspose.com/tasks/java
 **最後更新：** 2026-03-27  
 **測試環境：** Aspose.Tasks for Java 24.12（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

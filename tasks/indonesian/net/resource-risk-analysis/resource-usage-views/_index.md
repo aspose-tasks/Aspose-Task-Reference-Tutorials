@@ -7,10 +7,6 @@ weight: 15
 url: /id/net/resource-risk-analysis/resource-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonfigurasi Tampilan Penggunaan Sumber Daya Proyek MS di Aspose.Tasks
 
 ## Perkenalan
@@ -64,9 +60,3 @@ J: Ya, Aspose.Tasks mendukung berbagai format output termasuk XLSX, MPP, XML, HT
  A: Ya, Anda dapat mengunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) untuk pertanyaan, diskusi, atau kebutuhan dukungan apa pun.
 ### T: Dapatkah saya mencoba Aspose.Tasks sebelum membeli?
  J: Tentu saja, Anda dapat menjelajahi Aspose.Tasks dengan tersedia uji coba gratis[Di Sini](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

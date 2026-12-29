@@ -7,10 +7,6 @@ weight: 12
 url: /cs/net/view-wbs-code-configuration/view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí sloupců zobrazení MS Project pomocí Aspose.Tasks pro .NET
 
 ## Úvod
@@ -86,9 +82,3 @@ A: Aspose.Tasks se primárně zaměřuje na soubory Microsoft Project; můžete 
  A:`MyTextStyleCallback` třída ukazuje, jak přizpůsobit styly textu pro lepší vizuální reprezentaci v konkrétních pohledech.
 ### Otázka: Kde najdu další zdroje a dokumentaci pro Aspose.Tasks?
  A: Viz[Dokumentace Aspose.Tasks](https://reference.aspose.com/tasks/net/) za hloubkové vedení a zdroje.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

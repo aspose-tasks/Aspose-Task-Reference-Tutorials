@@ -9,10 +9,6 @@ url: /ar/net/advanced-concepts/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ رد نداء حفظ الصفحة في Aspose.Tasks
 
 ## مقدمة
@@ -113,12 +109,6 @@ weight: 24
 تعلم كيفية العمل بفعالية مع كائنات OLE في تطبيقات .NET باستخدام Aspose.Tasks، مع تعزيز قدرات إدارة المشروع.
 ### [مجموعة كائنات OLE في Aspose.Tasks](./ole-object-collection/)
 تعلم كيفية إدارة كائنات OLE في Aspose.Tasks لـ .NET من خلال هذا الدرس الشامل. أتقن التعامل مع الملفات المدمجة داخل مستندات المشروع بسهولة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## الأسئلة المتكررة
 

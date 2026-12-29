@@ -7,10 +7,6 @@ weight: 15
 url: /ja/net/resource-risk-analysis/resource-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での MS Project のリソース使用状況ビューの構成
 
 ## 導入
@@ -64,9 +60,3 @@ A: はい、Aspose.Tasks は、XLSX、MPP、XML、HTML などを含むさまざ�
  A: はい、次のサイトにアクセスできます。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)ご質問、ディスカッション、サポートのニーズにお応えします。
 ### Q: 購入する前に Aspose.Tasks を試すことはできますか?
  A: もちろん、無料トライアルを利用して Aspose.Tasks を試すことができます。[ここ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

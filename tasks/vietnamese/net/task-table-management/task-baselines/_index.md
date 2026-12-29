@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/task-table-management/task-baselines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững các đường cơ sở của nhiệm vụ trong Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -78,9 +74,3 @@ Trả lời: Aspose.Tasks tương thích với nhiều khung .NET, mang lại s�
  A: Khám phá[tài liệu](https://reference.aspose.com/tasks/net/) để biết nhiều hướng dẫn về các tính năng của Aspose.Tasks.
 ### Câu hỏi: Tôi có thể mua Aspose.Tasks cho .NET ở đâu?
  Trả lời: Bạn có thể mua Aspose.Tasks một cách thuận tiện[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

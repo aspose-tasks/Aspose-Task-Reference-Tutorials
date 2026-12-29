@@ -12,10 +12,6 @@ url: /zh-hant/java/project-management/fiscal-year-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何儲存 XML 及管理 Aspose.Tasks 中的財政年度
 
 ## 簡介
@@ -129,10 +125,3 @@ A: 您可從 [here](https://purchase.aspose.com/buy) 購買 Aspose.Tasks for Jav
 **最後更新：** 2026-04-01  
 **測試環境：** Aspose.Tasks for Java 24.12（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

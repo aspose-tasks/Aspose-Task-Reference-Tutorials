@@ -7,10 +7,6 @@ weight: 17
 url: /hu/net/tasks-project-management/filter-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hatékonyan kezelheti az MS projektszűrőket az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -108,9 +104,3 @@ V: Abszolút! Az Aspose.Tasks lehetővé teszi a fejlesztők számára, hogy egy
 V: Igen, az Aspose.Tasks kiterjedt dokumentációt, oktatóanyagokat és egy dedikált támogatási fórumot kínál a fejlesztőknek a projekt megvalósításának minden lépésében.
 ### K: Elérhető az Aspose.Tasks próbaverziója?
 V: Igen, a fejlesztők hozzáférhetnek az Aspose.Tasks ingyenes próbaverziójához, hogy a vásárlási döntés meghozatala előtt felfedezzék annak funkcióit.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /net/advanced-concepts/invalid-password-exception/
 date: 2026-03-08
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to handle invalid password exception in Aspose.Tasks
 
 In this guide, you'll learn **how to handle invalid password exception** when working with Aspose.Tasks for .NET. Exceptions are a normal part of development, but handling them correctly keeps your application stable and your users happy. When a project file is protected with a password, Aspose.Tasks throws an `InvalidPasswordException`. We'll walk through the exact steps you need to catch and manage this situation gracefully.
@@ -133,10 +129,3 @@ A: Yes, the same `try/catch` pattern works across all supported .NET runtimes.
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

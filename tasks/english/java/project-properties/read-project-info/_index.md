@@ -12,10 +12,6 @@ keywords:
 - read project properties
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Read Project Information from Microsoft Project with Aspose.Tasks for Java
 
 ## Introduction
@@ -123,10 +119,3 @@ By following this guide you now know **how to read project** information such as
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Tasks for Java 24.10  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /fr/java/formulas/work-with-formulas/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un projet de test et calculer les jours entre les dates
 
 Dans ce tutoriel, vous **créerez un projet de test** et **calculerez les jours entre les dates** en ajoutant un champ personnalisé, en définissant un attribut étendu et en appliquant une formule Microsoft Project via la bibliothèque Aspose.Tasks pour Java. Que vous ayez besoin de générer des plannings, de calculer des échéances ou d’automatiser des rapports, Aspose.Tasks vous permet de manipuler les données de Project de manière programmatique sans installation de bureau, prenant en charge plus de 50 formats d’entrée et de sortie et gérant des fichiers de plusieurs centaines de pages en mode mémoire efficace.
@@ -195,11 +191,3 @@ A: Une licence temporaire est disponible pour des tests à court terme ; vous 
 - [Comment créer un fichier MPP – Créer et enregistrer un projet vide au format MPP avec Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Définir la date de début du projet dans MS Project en utilisant Aspose.Tasks pour Java](/tasks/java/project-properties/write-project-info/)
 - [Comment créer un attribut étendu en Java avec Aspose.Tasks](/tasks/java/resource-management/extended-resource-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

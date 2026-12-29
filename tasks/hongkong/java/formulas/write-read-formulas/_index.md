@@ -68,10 +68,6 @@ url: /zh-hant/java/formulas/write-read-formulas/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 建立自訂欄位並儲存專案檔案
 
 ## 介紹
@@ -184,11 +180,3 @@ A: 前往 [Aspose.Tasks community forum](https://forum.aspose.com/c/tasks/15) �
 - [如何建立 MPP 檔案 – 使用 Aspose.Tasks 建立並儲存空白 MPP 專案](/tasks/java/project-configuration/create-save-mpp/)
 - [如何使用 Aspose.Tasks 建立專案 – 設定新工作屬性](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [使用 Aspose.Tasks for Java 讀取擴充工作屬性](/tasks/java/task-properties/extended-task-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /pt/net/advanced-features/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir Modo de Cálculo – Recursos Avançados do Aspose.Tasks
 
 ## Introdução
@@ -133,13 +129,6 @@ Explore o poder do Aspose.Tasks para .NET no gerenciamento de tarefas recorrente
 Aprenda a gerenciar modos de cálculo de forma eficaz no Aspose.Tasks para .NET para otimizar o agendamento de projetos e dependências de tarefas.
 ### [Tipo de cálculo no Aspose.Tasks](./calculation-type/)
 Aprenda a personalizar cálculos de valores em projetos .NET com Tipo de Cálculo na biblioteca Aspose.Tasks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Perguntas Frequentes
 

@@ -7,10 +7,6 @@ weight: 17
 url: /it/net/saving-options/general-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare le opzioni di salvataggio di MS Project per Aspose.Tasks
 
 ## introduzione
@@ -74,9 +70,3 @@ R: Sì, Aspose.Tasks supporta varie versioni dei file MS Project, garantendo la 
  R: Le licenze temporanee sono disponibili a scopo di valutazione[Qui](https://purchase.aspose.com/temporary-license/).
 ### D: Dove posso chiedere supporto per le query relative ad Aspose.Tasks?
  R: Puoi iscriverti al forum della community Aspose.Tasks[Qui](https://forum.aspose.com/c/tasks/15)per ottenere assistenza da esperti e colleghi sviluppatori.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

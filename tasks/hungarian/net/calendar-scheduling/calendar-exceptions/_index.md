@@ -13,10 +13,6 @@ url: /hu/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Naptárkivétel törlése az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -193,10 +189,3 @@ A: Igen. Kivétel létrehozása után töltse fel a `WorkingTimes` gyűjtemény�
 **Utoljára frissítve:** 2026-04-13  
 **Tesztelve ezzel:** Aspose.Tasks for .NET (latest release)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

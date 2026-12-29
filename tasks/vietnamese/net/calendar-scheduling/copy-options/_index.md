@@ -58,10 +58,6 @@ url: /vi/net/calendar-scheduling/copy-options/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép dữ liệu dự án với tùy chọn sao chép trong Aspose.Tasks
 
 ## Giới thiệu
@@ -211,15 +207,8 @@ copyToOptions.CopyViewData = false;
 project.CopyTo(mppProject, copyToOptions);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Làm chủ dữ liệu dự án với Aspose.Tasks](/tasks/net/project-management-integration/project-data/)
 - [Làm chủ tùy chọn lưu của MS Project cho Aspose.Tasks](/tasks/net/saving-options/general-save-options/)
 - [Lịch và lập kế hoạch Aspose.Tasks](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /cs/java/task-properties/extended-task-attributes/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení rozšířených atributů úkolů pomocí Aspose.Tasks pro Java
 
 ## Úvod
@@ -123,10 +119,3 @@ Plnou verzi můžete zakoupit [zde](https://purchase.aspose.com/buy).
 **Poslední aktualizace:** 2026-01-28  
 **Testováno s:** Aspose.Tasks Java API (nejnovější stabilní verze)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

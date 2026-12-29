@@ -7,10 +7,6 @@ weight: 19
 url: /cs/net/rate-recurring-tasks/split-part-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sbírejte MS Project of Split Parts v Aspose.Tasks
 
 ## Úvod
@@ -72,9 +68,3 @@ Odpověď: Aspose.Tasks podporuje různé verze souborů MS Project a zajišťuj
  Odpověď: Dočasné licence lze získat od[tady](https://purchase.aspose.com/temporary-license/) pro krátkodobé použití.
 ### Otázka: Kde mohu hledat pomoc nebo podporu ohledně Aspose.Tasks?
  Odpověď: Můžete navštívit fórum Aspose.Tasks[tady](https://forum.aspose.com/c/tasks/15)požádat o pomoc komunitu nebo tým podpory Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /ru/net/advanced-concepts/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализация обратного вызова сохранения страницы в Aspose.Tasks
 
 ## Введение
@@ -76,13 +72,6 @@ weight: 24
 
 ## Коллекция OLE‑объектов в Aspose.Tasks
 Управляйте OLE‑объектами в Aspose.Tasks для .NET с помощью этого подробного учебника. Приобретайте навыки работы с вложенными файлами в документах проекта, обеспечивая бесшовную интеграцию OLE‑объектов в ваши проекты. [Read more](./ole-object-collection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Часто задаваемые вопросы
 

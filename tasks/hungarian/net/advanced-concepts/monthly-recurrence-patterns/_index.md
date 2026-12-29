@@ -9,10 +9,6 @@ url: /hu/net/advanced-concepts/monthly-recurrence-patterns/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Havi Ismétlődő Feladat Létrehozása az Aspose.Tasks Segítségével
 
 ## Introduction
@@ -164,10 +160,3 @@ A: A könyvtár UTC‑ben tárolja a dátumokat; szükség esetén a szabványos
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

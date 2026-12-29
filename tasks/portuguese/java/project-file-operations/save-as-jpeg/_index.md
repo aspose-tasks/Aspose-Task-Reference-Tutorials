@@ -36,10 +36,6 @@ url: /pt/java/project-file-operations/save-as-jpeg/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Captura de Projeto JPEG – Ajustar Qualidade com Aspose.Tasks
 
 ## Introdução
@@ -137,14 +133,8 @@ Percorremos como **criar arquivos JPEG de captura de projeto** e ajustar a quali
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Como Criar Arquivo MPP – Criar e Salvar Projeto Vazio no Formato MPP com Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Salvar Projeto como Modelo, CSV e Texto com Aspose.Tasks para Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Criar Arquivo MS Project Vazio no Aspose.Tasks](/tasks/java/project-configuration/create-empty-project-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

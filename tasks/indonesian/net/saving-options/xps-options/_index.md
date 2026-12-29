@@ -7,10 +7,6 @@ weight: 21
 url: /id/net/saving-options/xps-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Opsi MSP ke XPS dengan Aspose.Tasks
 
 ## Perkenalan
@@ -66,9 +62,3 @@ J: Ya, Aspose.Tasks untuk .NET mendukung berbagai format keluaran seperti PDF, H
 J: Tentu saja, Aspose.Tasks untuk .NET menyediakan opsi luas untuk menyesuaikan parameter rendering sesuai dengan kebutuhan Anda.
 ### T: Di mana saya dapat menemukan dukungan atau bantuan tambahan untuk Aspose.Tasks untuk .NET?
  A: Anda dapat mengunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) untuk pertanyaan atau bantuan apa pun mengenai Aspose.Tasks untuk .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

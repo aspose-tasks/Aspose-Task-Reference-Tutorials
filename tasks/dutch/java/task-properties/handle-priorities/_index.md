@@ -7,10 +7,6 @@ weight: 17
 url: /nl/java/task-properties/handle-priorities/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behandel taakprioriteiten in Aspose.Tasks
 
 ## Invoering
@@ -62,9 +58,3 @@ Ja, Aspose.Tasks voor Java is geschikt voor zowel desktop- als webapplicaties.
  Ja, u kunt tijdelijke licenties verkrijgen[hier](https://purchase.aspose.com/temporary-license/).
 ### Vraag: Waar kan ik gedetailleerde documentatie vinden?
  Raadpleeg de documentatie[hier](https://reference.aspose.com/tasks/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

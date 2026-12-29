@@ -12,10 +12,6 @@ keywords:
 - manage project baselines
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete All Baselines with Aspose.Tasks Baseline Collection
 
 ## Introduction
@@ -143,10 +139,3 @@ In this guide we demonstrated how to **delete all baselines** from a resource us
 **Last Updated:** 2026-04-06  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

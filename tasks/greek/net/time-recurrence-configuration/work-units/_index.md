@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Work Unit Handling στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -63,9 +59,3 @@ Console.WriteLine("Working hours: " + workUnit.WorkingHours);
  Αποκτήστε μια προσωρινή άδεια για το Aspose.Tasks μεταβαίνοντας στο[σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/).
 ### Ποια οφέλη προσφέρει το Aspose.Tasks για το χειρισμό των μονάδων εργασίας;
 Το Aspose.Tasks παρέχει ένα ισχυρό σύνολο λειτουργιών για εργασία με μονάδες εργασίας, επιτρέποντας τον ακριβή έλεγχο των χρονοδιαγραμμάτων του έργου, την κατανομή πόρων και τη συνολική διαχείριση του έργου.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

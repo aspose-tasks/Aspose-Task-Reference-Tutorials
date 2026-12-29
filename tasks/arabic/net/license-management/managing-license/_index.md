@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/license-management/managing-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة ترخيص مشروع MS في Aspose.Tasks .NET
 
 ## مقدمة
@@ -104,9 +100,3 @@ public void ApplyLicenseUsingStream()
 ### س: هل يمكنني استخدام نفس ملف الترخيص لتطبيقات متعددة؟
 
 ج: نعم، يمكنك استخدام نفس ملف الترخيص عبر تطبيقات متعددة تم تطويرها بواسطة نفس المرخص له. ومع ذلك، تأكد من أن ترخيصك يتوافق مع شروط الاستخدام المحددة بواسطة Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

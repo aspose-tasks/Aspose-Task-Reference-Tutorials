@@ -7,10 +7,6 @@ weight: 12
 url: /vi/net/project-management-integration/primavera-data-reading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc dữ liệu MS Project Primavera với Aspose.Tasks
 
 ## Giới thiệu
@@ -73,9 +69,3 @@ Trả lời: Có, Aspose.Tasks hỗ trợ các định dạng quản lý dự á
  Đáp: Có, bạn có thể dùng thử miễn phí Aspose.Tasks từ[đây](https://releases.aspose.com/)để khám phá các tính năng và khả năng của nó trước khi mua hàng.
 ### Câu hỏi: Tôi có thể nhận hỗ trợ cho Aspose.Tasks ở đâu?
  Trả lời: Đối với bất kỳ thắc mắc hoặc hỗ trợ nào liên quan đến Aspose.Tasks, bạn có thể truy cập[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) nơi bạn có thể nhận trợ giúp từ cộng đồng hoặc nhân viên hỗ trợ Aspose.## Mã nguồn hoàn chỉnh
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

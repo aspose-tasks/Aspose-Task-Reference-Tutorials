@@ -13,10 +13,6 @@ url: /vi/java/project-management/fiscal-year-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu XML & Quản lý năm tài chính trong Aspose.Tasks
 
 ## Giới thiệu
@@ -129,10 +125,3 @@ Quản lý các thuộc tính năm tài chính trong Aspose.Tasks for Java rất
 **Last Updated:** 2026-04-01  
 **Tested With:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

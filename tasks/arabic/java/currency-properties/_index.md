@@ -49,10 +49,6 @@ url: /ar/java/currency-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة خصائص العملة Java مع Aspose.Tasks
 
 ## مقدمة
@@ -165,9 +161,3 @@ A: بالتأكيد. نفس الـ API يعمل مع تنسيقي *.mpp* و *.xm
 - [خصائص مشروع java – استخراج رمز العملة من MPP باستخدام Aspose.Tasks for Java](/tasks/java/currency/currency-symbols/)
 - [كيفية استرجاع العملة من MS Project باستخدام Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [خصائص المشروع Java – قراءة البيانات الوصفية باستخدام Aspose.Tasks](/tasks/java/project-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

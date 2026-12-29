@@ -7,10 +7,6 @@ weight: 22
 url: /zh/net/tasks-project-management/gantt-chart-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Tasks 中的甘特图视图
 
 ## 介绍
@@ -115,9 +111,3 @@ project.Save(DataDir + "WorkWithGanttChartViews_out.pdf", SaveFileFormat.Pdf);
 答：是的，Aspose.Tasks 提供了先进的调度算法来有效地处理复杂的项目调度。
 ### 问：是否有社区论坛可供我寻求帮助或分享我使用 Aspose.Tasks 的经验？
 答： 是的，您可以访问[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15)与其他用户互动、提出问题并找到问题的解决方案。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

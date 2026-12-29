@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/project-management-integration/primavera-database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में MS प्रोजेक्ट प्रिमावेरा डेटाबेस कॉन्फ़िगर करें
 
 ## परिचय
@@ -79,9 +75,3 @@ Console.WriteLine("Project UID to read: " + settings.ProjectId);
 उत्तर: बिल्कुल! .NET के लिए Aspose.Tasks विभिन्न प्रारूपों में प्रोजेक्ट डेटा को पढ़ने, लिखने और हेरफेर करने के लिए एपीआई का एक समृद्ध सेट प्रदान करता है।
 ### प्रश्न: क्या .NET उपयोगकर्ताओं के लिए Aspose.Tasks के लिए कोई सामुदायिक मंच या सहायता चैनल उपलब्ध है?
  उत्तर: हां, आप यहां जा सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15)आपके किसी भी मुद्दे या प्रश्न के लिए सामुदायिक समर्थन और सहायता के लिए।## संपूर्ण स्रोत कोड
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

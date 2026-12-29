@@ -7,10 +7,6 @@ weight: 21
 url: /pl/net/tasks-project-management/gantt-chart-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosuj kolumny wykresu Gantta za pomocą Aspose.Tasks
 
 ## Wstęp
@@ -105,9 +101,3 @@ Odp.: Aspose.Tasks dla .NET zapewnia kompleksowe interfejsy API i funkcje do zar
 Odp.: Aspose.Tasks dla .NET oferuje szerokie opcje dostosowywania, umożliwiając dodawanie znacznej liczby kolumn do wykresów Gantta bez ograniczeń.
 ### P: Gdzie mogę znaleźć dodatkowe wsparcie i zasoby dla Aspose.Tasks dla .NET?
 Odp.: Możesz przeglądać dokumentację, fora społeczności i kanały wsparcia udostępniane przez Aspose.Tasks dla .NET, aby uzyskać dostęp do kompleksowych zasobów i pomocy.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -82,10 +82,6 @@ url: /ru/java/project-data-reading/read-group-definition/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение данных определения группы в Aspose.Tasks для Java
 
 ## Введение
@@ -222,11 +218,3 @@ System.out.println("Ascending/Descending: " + criterion.getAscending());
 - [Как прочитать информацию о проекте из Microsoft Project с помощью Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [Как получить поля таблицы и прочитать данные таблицы в Aspose.Tasks](/tasks/java/project-data-reading/read-table-data/)
 - [Чтение диаграммы Ганта Java – извлечение конкретных данных Ганта](/tasks/java/project-data-reading/read-specific-gantt-chart-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

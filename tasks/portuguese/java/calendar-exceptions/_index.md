@@ -72,10 +72,6 @@ url: /pt/java/calendar-exceptions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar exceções de calendário com Aspose.Tasks para Java
 
 ## Introdução
@@ -173,10 +169,3 @@ Aprenda como recuperar exceções de calendário do MS Project usando Aspose.Tas
 **Última atualização:** 2026-11-06  
 **Testado com:** Aspose.Tasks for Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

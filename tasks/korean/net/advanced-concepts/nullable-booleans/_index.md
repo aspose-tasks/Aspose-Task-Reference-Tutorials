@@ -9,10 +9,6 @@ url: /ko/net/advanced-concepts/nullable-booleans/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 Nullable Boolean 사용 방법
 
 이 튜토리얼에서는 Aspose.Tasks .NET API를 사용할 때 **nullable** Boolean을 사용하는 방법을 보여줍니다. Nullable Boolean은 `true`, `false`, 또는 *undefined*의 세 가지 상태를 가질 수 있어, 명시적으로 지정되지 않을 수 있는 프로젝트 수준 설정에 특히 유용합니다. Nullable Boolean 값을 생성, 변환 및 **설정**하는 방법과, 이를 올바르게 처리하면 일정 관리 애플리케이션에서 예상치 못한 동작을 방지할 수 있는 이유를 확인하게 됩니다.
@@ -175,10 +171,3 @@ A: 자세한 문서는 [여기](https://reference.aspose.com/tasks/net/)에서 �
 **Last Updated:** 2026-03-14  
 **Tested With:** Aspose.Tasks for .NET (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

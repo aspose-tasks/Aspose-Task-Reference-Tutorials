@@ -63,10 +63,6 @@ url: /ko/net/calendar-scheduling/custom-field-types/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 사용자 정의 필드 유형 추가 방법
 
 ## 소개
@@ -164,15 +160,8 @@ A: 예, 다른 사용자와 소통하고 Aspose 팀의 지원을 받을 수 있�
 **테스트 환경:** Aspose.Tasks 24.12 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Tasks에서 MS Project 확장 속성 정의 마스터하기](/tasks/net/tasks-project-management/extended-attribute-definition-collection/)
 - [Aspose.Tasks로 MS Project 확장 속성 조작하기](/tasks/net/tasks-project-management/working-with-extended-attributes/)
 - [Aspose.Tasks에서 필드 헬퍼 MS Project 통합](/tasks/net/tasks-project-management/field-helper/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

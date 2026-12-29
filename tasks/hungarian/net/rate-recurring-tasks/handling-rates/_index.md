@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/rate-recurring-tasks/handling-rates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Rates kezelése Aspose.Tasks segítségével .NET-hez
 
 ## Bevezetés
@@ -83,9 +79,3 @@ V: Abszolút! Az Aspose.Tasks lehetővé teszi a meglévő díjak módosításá
 V: Igen, az Aspose.Tasks segítségével egyéni díjszámításokat hajthat végre, hogy megfeleljen a konkrét projektkövetelményeknek.
 ### K: Elérhető közösségi fórum vagy támogatás az Aspose.Tasks felhasználók számára?
  V: Igen, meglátogathatja a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15)segítséget kérni és kapcsolatba lépni más felhasználókkal.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

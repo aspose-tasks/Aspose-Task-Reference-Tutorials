@@ -7,10 +7,6 @@ weight: 24
 url: /hu/net/resource-risk-analysis/risk-pattern-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kockázati minták kezelése az MS Projectben az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -112,9 +108,3 @@ V: Természetesen az Aspose.Tasks zökkenőmentesen integrálható más .NET-ker
  V: Igen, elérheti az Aspose.Tasks ingyenes próbaverzióját innen[itt](https://releases.aspose.com/)amely lehetővé teszi, hogy vásárlás előtt felfedezze szolgáltatásait.
 ### K: Hol találok támogatást az Aspose.Tasks számára?
  V: Az Aspose.Tasks fórumon átfogó támogatást és segítséget találhat[itt](https://forum.aspose.com/c/tasks/15), ahol szakértőkkel és más felhasználókkal léphet kapcsolatba a kérdések és problémák megoldása érdekében.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

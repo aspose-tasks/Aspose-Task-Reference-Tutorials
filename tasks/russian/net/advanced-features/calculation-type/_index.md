@@ -9,10 +9,6 @@ url: /ru/net/advanced-features/calculation-type/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить тип расчёта в Aspose.Tasks
 
 ## Введение
@@ -132,10 +128,3 @@ project.ExtendedAttributes.Add(lookup);
 **Последнее обновление:** 2026-03-24  
 **Тестировано с:** Aspose.Tasks for .NET (последний релиз)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

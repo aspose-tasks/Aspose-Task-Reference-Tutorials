@@ -63,10 +63,6 @@ url: /pl/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie zależności zadań zarządzania projektami w Aspose.Tasks
 
 ## Wprowadzenie
@@ -171,9 +167,3 @@ A: Zdobądź swoją kopię, odwiedzając [stronę zakupu](https://purchase.aspos
 - [Utwórz zadania Aspose Java – Właściwości zadania](/tasks/java/task-properties/)
 - [Podstawy zarządzania projektem – Harmonogramowanie zadań przy użyciu Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Jak tworzyć zasoby – Zarządzanie zasobami z Aspose.Tasks dla Javy](/tasks/java/resource-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

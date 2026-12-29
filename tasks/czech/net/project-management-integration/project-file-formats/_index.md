@@ -7,10 +7,6 @@ weight: 18
 url: /cs/net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí práce se soubory MS Project pomocí Aspose.Tasks
 
 ## Úvod
@@ -58,9 +54,3 @@ Odpověď: Aspose.Tasks rozhodně poskytuje rozsáhlé funkce pro manipulaci s d
 Odpověď: Ano, můžete pracovat s vlastními poli projektu pomocí Aspose.Tasks a provádět operace, jako je přidávání, aktualizace nebo odstraňování vlastních polí.
 ### Otázka: Mohu generovat zprávy o projektech pomocí Aspose.Tasks?
 Odpověď: Ano, Aspose.Tasks vám umožňuje programově generovat různé typy zpráv o projektech.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

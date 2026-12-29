@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/task-table-management/managing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση εργασιών στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -150,9 +146,3 @@ Console.WriteLine("Number of tasks: " + project.RootTask.Children.Count);
 Α: Απολύτως! Το Aspose.Tasks παρέχει εκτενείς επιλογές προσαρμογής για ιδιότητες εργασιών. Ελέγξτε την τεκμηρίωση για περισσότερες λεπτομέρειες.
 ### Ε: Πώς μπορώ να λάβω υποστήριξη για το Aspose.Tasks;
  Α: Επισκεφθείτε το[Aspose.Tasks Forum](https://forum.aspose.com/c/tasks/15) για κοινοτική υποστήριξη και συζητήσεις.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

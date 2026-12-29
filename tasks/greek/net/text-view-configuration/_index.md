@@ -7,10 +7,6 @@ weight: 30
 url: /el/net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Διαμόρφωση κειμένου και προβολής
 
 ## Εισαγωγή
@@ -59,9 +55,3 @@ Master Aspose.Tasks για .NET στην προσαρμογή των προβο�
 Εξερευνήστε το Aspose.Tasks για .NET για να διαμορφώσετε τα επίπεδα χρονικής κλίμακας στην προβολή γραφήματος Gantt για ακριβή απεικόνιση του χρονοδιαγράμματος του έργου.
 ### [Διαμόρφωση προβολών χρήσης στο Aspose.Tasks](./usage-views/)
 Μάθετε να διαμορφώνετε τις προβολές χρήσης εργασιών στο Aspose.Tasks για .NET. Βελτιώστε την οπτικοποίηση του έργου με λεπτομερή βήματα. Κατεβάστε τη βιβλιοθήκη τώρα!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

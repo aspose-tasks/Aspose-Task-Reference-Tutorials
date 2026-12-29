@@ -7,12 +7,7 @@ weight: 32
 url: /it/net/view-wbs-code-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualizzazione Aspose.Tasks e configurazione del codice WBS
-
 
 ## introduzione
 
@@ -62,9 +57,3 @@ Esplora la configurazione dettagliata delle maschere codice WBS nei progetti .NE
 Migliora la gestione dei progetti con Aspose.Tasks per .NET. Impara a creare, gestire e trasferire facilmente le maschere codice WBS in questo tutorial completo.
 ### [Definizione delle sequenze WBS in Aspose.Tasks](./wbs-sequences/)
 Potenzia la gestione dei tuoi progetti con Aspose.Tasks per .NET: definisci perfettamente le sequenze WBS e migliora l'efficienza senza sforzo.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

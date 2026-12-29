@@ -14,10 +14,6 @@ weight: 20
 
 Let's assemble final content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # filtrera uppgifter utan operation i Aspose.Tasks
 
 ## Introduction
@@ -155,10 +151,3 @@ Genom att behärska **filtrering av uppgifter utan operation** och lära dig **h
 **Senast uppdaterad:** 2026-03-14  
 **Testad med:** Aspose.Tasks 24.11 for .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

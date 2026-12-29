@@ -7,10 +7,6 @@ weight: 14
 url: /ko/net/time-recurrence-configuration/working-time-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 작업 시간 마스터하기
 
 ## 소개
@@ -120,9 +116,3 @@ Aspose.Tasks에서 작업 시간 모음을 마스터하면 프로젝트 달력�
  예, 다음 사이트를 방문하여 무료 평가판으로 Aspose.Tasks를 탐색할 수 있습니다.[이 링크](https://releases.aspose.com/).
 ### Aspose.Tasks에 대한 지원은 어디서 구할 수 있나요?
  질문이나 도움이 필요하면 다음을 방문하세요.[Aspose.Tasks 지원 포럼](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /el/java/project-data-reading/read-table-data/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να λάβετε τα πεδία πίνακα και να διαβάσετε τα δεδομένα πίνακα στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -160,9 +156,3 @@ A: Ελέγξτε τη μέθοδο `getVisible()` του κάθε `TableField` 
 - [Πώς να διαβάσετε πληροφορίες έργου από το Microsoft Project με το Aspose.Tasks για Java](/tasks/java/project-properties/read-project-info/)
 - [Διαβάστε τη βάση δεδομένων του Microsoft Project με το Aspose.Tasks για Java](/tasks/java/project-data-reading/read-project-database/)
 - [java read access database: Διαβάστε δεδομένα έργου με το Aspose.Tasks](/tasks/java/project-data-reading/read-access-database/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

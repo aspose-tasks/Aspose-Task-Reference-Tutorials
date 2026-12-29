@@ -79,10 +79,6 @@ url: /ko/java/task-links/create-cross-project-task-link/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로젝트 간 작업 연결하기 Aspose.Tasks for Java 사용
 
 ## 소개
@@ -240,11 +236,3 @@ System.out.println("Process completed Successfully");
 - [Aspose.Tasks에서 작업 링크 만들기](/tasks/java/task-links/create-task-link/)
 - [Aspose Java에서 작업 생성 – 작업 속성](/tasks/java/task-properties/)
 - [Aspose.Tasks에서 빈 MS Project 파일 만들기](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

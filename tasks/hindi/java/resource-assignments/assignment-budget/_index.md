@@ -41,10 +41,6 @@ url: /hi/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manage Assignment Budget Java with Aspose.Tasks
 
 ## परिचय
@@ -182,11 +178,3 @@ A: बजट मान संख्यात्मक राशियों क�
 - [Aspose.Tasks के साथ लागत विचलन की गणना और असाइनमेंट लागत प्रबंधन कैसे करें](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks के साथ प्रोजेक्ट लागत मॉनिटरिंग - ओवरटाइम और कार्य](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Aspose.Tasks for Java के साथ MS प्रोजेक्ट संसाधन लागत प्रबंधन](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

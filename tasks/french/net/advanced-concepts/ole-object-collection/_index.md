@@ -18,9 +18,7 @@ Ok produce final content.
 
 Need to ensure no extra spaces that break formatting.
 
-Let's craft final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final answer.
 
 # Extraire les fichiers intégrés des objets OLE dans Aspose.Tasks
 
@@ -138,10 +136,3 @@ R : Vous pouvez demander de l’aide et poser des questions sur le forum Aspos
 **Dernière mise à jour :** 2026-03-14  
 **Testé avec :** Aspose.Tasks 24.11 for .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

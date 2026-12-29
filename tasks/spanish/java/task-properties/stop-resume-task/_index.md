@@ -9,10 +9,6 @@ url: /es/java/task-properties/stop-resume-task/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo reanudar una tarea y detener una tarea en Aspose.Tasks
 
 ## Introducción
@@ -134,10 +130,3 @@ En esta guía cubrimos **cómo reanudar una tarea** y **cómo detener una tarea*
 **Última actualización:** 2026-02-26  
 **Probado con:** Aspose.Tasks for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

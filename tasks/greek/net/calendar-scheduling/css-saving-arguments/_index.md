@@ -33,10 +33,6 @@ url: /el/net/calendar-scheduling/css-saving-arguments/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσαρμόσετε το CSS κατά την αποθήκευση έργων με Aspose.Tasks
 
 Σε αυτόν τον οδηγό θα ανακαλύψετε **πώς να προσαρμόσετε το CSS** κατά την εξαγωγή HTML ενός αρχείου Microsoft Project χρησιμοποιώντας το Aspose.Tasks για .NET. Με την τροποποίηση των παραμέτρων αποθήκευσης CSS αποκτάτε πλήρη έλεγχο του οπτικού στυλ των παραγόμενων σελίδων HTML, κάνοντας το αποτέλεσμα να ταιριάζει με το branding ή τα πρότυπα αναφοράς σας.
@@ -197,11 +193,3 @@ project.Save("document_out.html", options);
 - [Αποθήκευση MS Project ως HTML με Aspose.Tasks](/tasks/net/saving-options/html-save-options/)
 - [Υλοποίηση Callback Αποθήκευσης Σελίδας στο Aspose.Tasks](/tasks/net/advanced-concepts/page-saving-callback/)
 - [Διαχείριση Αποθήκευσης Εικόνας στο Aspose.Tasks](/tasks/net/advanced-concepts/image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

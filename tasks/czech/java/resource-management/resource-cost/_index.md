@@ -55,10 +55,6 @@ url: /cs/java/resource-management/resource-cost/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak řídit náklady v MS Project pomocí Aspose.Tasks pro Java
 
 ## Úvod
@@ -168,9 +164,3 @@ A: Můžete si stáhnout 30‑denní evaluační licenci z webu Aspose a vyzkou�
 - [Jak vypočítat odchylku nákladů a spravovat náklady přiřazení s Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Rozpočet, práce a řízení nákladů pro úkoly v Aspose.Tasks](/tasks/java/task-properties/task-budget-work-cost/)
 - [Přidat zdroj do projektu pomocí Aspose.Tasks pro Java](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

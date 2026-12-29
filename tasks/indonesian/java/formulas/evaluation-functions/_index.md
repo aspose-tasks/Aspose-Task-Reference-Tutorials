@@ -52,10 +52,6 @@ url: /id/java/formulas/evaluation-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan atribut ekstensi dalam formula Aspose.Tasks
 
 ## Pendahuluan
@@ -165,11 +161,3 @@ Dengan mengikuti langkah-langkah ini Anda telah belajar cara **create project ob
 - [Kolom khusus dan atribut ekstensi dalam manajemen proyek Java](/tasks/java/project-management/extended-attributes/)
 - [Baca Atribut Tugas Ekstensi dengan Aspose.Tasks for Java](/tasks/java/task-properties/extended-task-attributes/)
 - [Cara Menggunakan Aspose.Tasks for Java – Tambahkan Atribut Ekstensi ke Penugasan Sumber Daya](/tasks/java/resource-assignments/add-extended-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

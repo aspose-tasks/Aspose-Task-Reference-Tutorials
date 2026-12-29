@@ -7,10 +7,6 @@ weight: 16
 url: /th/net/time-recurrence-configuration/configuring-workweeks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้การกำหนดค่าสัปดาห์ทำงานอย่างเชี่ยวชาญใน Aspose.Tasks
 
 ## การแนะนำ
@@ -96,9 +92,3 @@ foreach (var workWeek in calendar.WorkWeeks)
 ในเวอร์ชันปัจจุบัน ไม่มีการจำกัดจำนวนสัปดาห์ทำงานที่กำหนดไว้ล่วงหน้าที่คุณสามารถกำหนดค่าในโปรเจ็กต์ได้
 ### มีเทมเพลตในตัวสำหรับสัปดาห์ทำงานทั่วไปหรือไม่
 ใช่ Aspose.Tasks มีเทมเพลตปฏิทินมาตรฐานที่คุณสามารถใช้เป็นจุดเริ่มต้นสำหรับโปรเจ็กต์ของคุณได้
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

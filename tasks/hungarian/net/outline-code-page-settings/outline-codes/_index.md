@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/outline-code-page-settings/outline-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # projektvázlat kódjainak kezelése az Aspose.Tasks for .NET-ben
 
 ## Bevezetés
@@ -77,9 +73,3 @@ V: Igen, az Aspose.Tasks kereskedelmi használatához érvényes licenc szüksé
 V: Igen, letöltheti az Aspose.Tasks ingyenes próbaverzióját a webhelyről, hogy értékelje szolgáltatásait és képességeit.
 ### K: Hol kaphatok támogatást az Aspose.Tasks-hoz?
  V: Támogatást kaphat az Aspose.Tasks-hoz, ha felkeresi a fórumot a címen[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15).## Teljes forráskód
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

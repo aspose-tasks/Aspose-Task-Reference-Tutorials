@@ -10,10 +10,6 @@ url: /hu/java/vba-integration/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBA makrók létrehozása Java‑ban – VBA integráció
 
 ## Bevezetés
@@ -83,13 +79,6 @@ Készen állsz, hogy kiaknázd az Aspose.Tasks for Java VBA integrációjának t
 ## VBA integrációs tutorialok
 ### [VBA integráció használata az Aspose.Tasks‑ben](./work-with-vba/)
 Fejleszd a projektmenedzsmentet az Aspose.Tasks for Java‑val – Engedd szabadjára a VBA integrációt az egyszerűbb munkafolyamatokért. Fedezd fel most a hatékony feladatkövetésért!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

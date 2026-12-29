@@ -7,10 +7,6 @@ weight: 30
 url: /vi/net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình văn bản và chế độ xem Aspose.Tasks
 
 ## Giới thiệu
@@ -59,9 +55,3 @@ Khám phá việc thu thập dữ liệu theo pha thời gian trong Aspose.Tasks
 Khám phá Aspose.Tasks for .NET để định cấu hình các bậc thời gian trong chế độ xem Biểu đồ Gantt của bạn để trực quan hóa dòng thời gian dự án chính xác.
 ### [Định cấu hình Chế độ xem sử dụng trong Aspose.Tasks](./usage-views/)
 Tìm hiểu cách định cấu hình chế độ xem sử dụng tác vụ trong Aspose.Tasks cho .NET. Tăng cường trực quan hóa dự án với các bước chi tiết. Tải thư viện ngay bây giờ!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

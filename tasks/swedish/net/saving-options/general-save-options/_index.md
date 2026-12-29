@@ -7,10 +7,6 @@ weight: 17
 url: /sv/net/saving-options/general-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra MS Project Spara alternativ för Aspose.Tasks
 
 ## Introduktion
@@ -74,9 +70,3 @@ S: Ja, Aspose.Tasks stöder olika versioner av MS Project-filer, vilket säkerst
  S: Tillfälliga licenser är tillgängliga för utvärderingssyften[här](https://purchase.aspose.com/temporary-license/).
 ### F: Var kan jag söka stöd för Aspose.Tasks-relaterade frågor?
  S: Du kan gå med i Aspose.Tasks communityforum[här](https://forum.aspose.com/c/tasks/15)för att få hjälp av experter och andra utvecklare.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

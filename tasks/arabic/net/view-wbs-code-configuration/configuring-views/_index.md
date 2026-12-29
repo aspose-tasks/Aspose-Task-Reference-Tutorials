@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/view-wbs-code-configuration/configuring-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان طرق عرض مشروع Microsoft باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -84,9 +80,3 @@ Console.WriteLine("Parent Project of the view: " + view.ParentProject.Get(Prj.Na
  بالتأكيد، قم بالتعمق في وثائق Aspose.Tasks[هنا](https://reference.aspose.com/tasks/net/) لخيارات التخصيص المتقدمة.
 ### أين يمكنني شراء Aspose.Tasks لـ .NET؟
  يمكنك شراء المكتبة[هنا](https://purchase.aspose.com/buy) للحصول على تجربة سلسة لإدارة المشاريع.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

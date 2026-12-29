@@ -7,10 +7,6 @@ weight: 13
 url: /ko/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Tasks에서 테이블 필드 컬렉션 마스터링
 
 ## 소개
@@ -117,9 +113,3 @@ else
  방문하다[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15)지원을 받고, 질문하고, 커뮤니티와 협력할 수 있습니다.
 ### .NET용 Aspose.Tasks에 대한 무료 평가판이 있습니까?
  예, 무료 평가판을 통해 Aspose.Tasks for .NET의 기능을 탐색할 수 있습니다. 다운로드 해[여기](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

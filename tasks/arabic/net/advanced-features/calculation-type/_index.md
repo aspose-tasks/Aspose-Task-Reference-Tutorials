@@ -9,10 +9,6 @@ url: /ar/net/advanced-features/calculation-type/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين نوع الحساب في Aspose.Tasks
 
 ## المقدمة
@@ -132,10 +128,3 @@ project.ExtendedAttributes.Add(lookup);
 **آخر تحديث:** 2026-03-24  
 **تم الاختبار مع:** Aspose.Tasks for .NET (أحدث إصدار)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

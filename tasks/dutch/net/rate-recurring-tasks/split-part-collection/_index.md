@@ -7,10 +7,6 @@ weight: 19
 url: /nl/net/rate-recurring-tasks/split-part-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verzamel MS-project van gesplitste onderdelen in Aspose.Tasks
 
 ## Invoering
@@ -72,9 +68,3 @@ A: Aspose.Tasks ondersteunt verschillende versies van MS Project-bestanden, waar
  A: Tijdelijke licenties kunnen worden verkregen via[hier](https://purchase.aspose.com/temporary-license/) voor kortdurend gebruik.
 ### Vraag: Waar kan ik hulp of ondersteuning zoeken met betrekking tot Aspose.Tasks?
  A: U kunt het Aspose.Tasks-forum bezoeken[hier](https://forum.aspose.com/c/tasks/15)om hulp te zoeken bij de gemeenschap of het Aspose-ondersteuningsteam.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

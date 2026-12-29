@@ -10,10 +10,6 @@ url: /cs/java/project-file-operations/set-attributes-new-tasks/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit projekt aspose.tasks – nastavit atributy nových úkolů
 
 ## Úvod
@@ -123,10 +119,3 @@ Nyní jste se naučili **how to create project aspose.tasks**, nastavit výchoz�
 **Poslední aktualizace:** 2026-03-29  
 **Testováno s:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

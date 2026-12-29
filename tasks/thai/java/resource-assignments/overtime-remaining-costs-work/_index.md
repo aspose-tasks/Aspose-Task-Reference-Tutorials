@@ -64,10 +64,6 @@ url: /th/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการตรวจสอบค่าโอเวอร์ไทม์และค่าใช้จ่ายการทำงานด้วย Aspose.Tasks
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้ **วิธีการตรวจสอบค่าโอเวอร์ไทม์** และค่าใช้จ่ายการทำงานโดยใช้ Aspose.Tasks สำหรับ Java เราจะอธิบายขั้นตอนการโหลดไฟล์ MPP, การวนลูปผ่านการมอบหมายทรัพยากร, และการดึงข้อมูลค่าโอเวอร์ไทม์, งานที่เหลืออยู่, และค่าใช้จ่าย เพื่อให้คุณสามารถรักษาโครงการให้เป็นไปตามกำหนดเวลาและอยู่ในงบประมาณ
@@ -195,15 +191,8 @@ A: คุณสามารถซื้อใบอนุญาตได้จ�
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [จัดการค่าใช้จ่ายทรัพยากร MS Project ด้วย Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [วิธีคำนวณความแปรผันของค่าใช้จ่ายและจัดการค่าใช้จ่ายการมอบหมายด้วย Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [เพิ่มทรัพยากรลงในโครงการด้วย Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

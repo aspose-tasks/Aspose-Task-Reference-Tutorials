@@ -69,10 +69,6 @@ url: /tr/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te Maliyet Tahakkuk Türleriyle Proje Bütçesini Takip Etme
 
 ## Giriş
@@ -170,15 +166,8 @@ A: Hayır, kütüphane şu anda yalnızca dört yerleşik türü desteklemektedi
 **Tested With:** Aspose.Tasks 24.8 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Tasks Takvim ve Zamanlama](/tasks/net/calendar-scheduling/)
 - [Aspose.Tasks for .NET ile MS Project Ücretlerini Yönetme](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [Aspose.Tasks ile MS Project Kaynaklarını Kolayca Yönetme](/tasks/net/resource-risk-analysis/managing-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /net/outline-code-page-settings/outline-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Outline Code Handling Definitions in Aspose.Tasks
 
 ## Introduction
@@ -97,10 +93,3 @@ A: Yes, Aspose.Tasks for .NET provides extensive features for manipulating resou
 A: Absolutely, Aspose.Tasks for .NET supports reading and writing custom fields, including outline codes, from MS Project files.
 ### Q5: Is there a community forum for Aspose.Tasks for .NET?
 A: Yes, you can join the community forum for Aspose.Tasks for .NET [here](https://forum.aspose.com/c/tasks/15) to ask questions, share knowledge, and collaborate with other developers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

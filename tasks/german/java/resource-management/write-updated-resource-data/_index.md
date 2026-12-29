@@ -50,10 +50,6 @@ url: /de/java/resource-management/write-updated-resource-data/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mehrere Ressourcen in Aspise.Tasks für Java aktualisieren
 
 ## Einführung
@@ -182,14 +178,8 @@ A: Setzen Sie die Eigenschaft `Resource.Group` bei jedem `Resource`‑Objekt, be
 **Getestet mit:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Ressource zum Projekt hinzufügen mit Aspose.Tasks für Java](/tasks/java/resource-management/create-resources/)
 - [MS Project Ressourcenkosten mit Aspose.Tasks für Java verwalten](/tasks/java/resource-management/resource-cost/)
 - [Wie man MPP nach Excel mit Aspose.Tasks für Java exportiert](/tasks/java/project-file-operations/save-data-to-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

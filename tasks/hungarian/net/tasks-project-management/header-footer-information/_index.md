@@ -7,10 +7,6 @@ weight: 29
 url: /hu/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A fejléc- és láblécinformációk kibontása az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -76,9 +72,3 @@ Igen, az Aspose.Tasks különféle projektfájlformátumokat támogat, beleértv
  Az Aspose.Tasks dokumentációját megtalálja[itt](https://reference.aspose.com/tasks/net/).
 ### Hogyan kaphatok támogatást az Aspose.Tasks programhoz?
  Támogatást kaphat az Aspose.Tasks-hoz, ha felkeresi a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

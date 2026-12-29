@@ -13,9 +13,7 @@ top-button >}}
 
 Make sure to keep all formatting.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Aspose.Tasks'te Gelişmiş AND İşlemi
 
@@ -157,10 +155,3 @@ Yukarıdaki adımları izleyerek artık Aspose.Tasks for .NET'te **gelişmiş AN
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Tasks for .NET (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

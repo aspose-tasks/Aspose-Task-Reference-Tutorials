@@ -52,10 +52,6 @@ url: /ja/java/project-management/determine-version/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プロジェクト バージョンの取得方法 – Aspose Tasks Java チュートリアル
 
 この **Aspose Tasks Java tutorial** では、Microsoft Project ファイルの **プロジェクト バージョンの取得方法** と、Aspose.Tasks ライブラリ for Java を使用して **最終保存日時の取得方法** を学びます。ファイルのバージョンと保存タイムスタンプを把握することで、互換性の問題を回避し、移行ポリシーを強制し、正確な監査ログを保持できます。環境設定からバージョンと日時の出力まで、すべての手順を順を追って説明するので、任意の Java アプリケーションに自信を持ってこのチェックを組み込むことができます。
@@ -170,15 +166,8 @@ You’ve now mastered **how to get project version** and **retrieve last saved d
 **テスト環境:** Aspose.Tasks for Java 24.11  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Tasks for Java を使用して MS Project のプロジェクト開始日を設定する](/tasks/java/project-properties/write-project-info/)
 - [Aspose.Tasks for Java で Microsoft Project データベースを読み取る](/tasks/java/project-data-reading/read-project-database/)
 - [Aspose.Tasks for Java でプロジェクトをテンプレート、CSV、テキストとして保存する](/tasks/java/project-file-operations/save-csv-text-template/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

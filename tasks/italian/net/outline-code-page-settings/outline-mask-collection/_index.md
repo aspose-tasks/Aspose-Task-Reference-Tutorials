@@ -7,10 +7,6 @@ weight: 15
 url: /it/net/outline-code-page-settings/outline-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master Maschere di struttura del progetto MS con Aspose.Tasks
 
 ## introduzione
@@ -115,9 +111,3 @@ R: Assolutamente! Puoi personalizzare le maschere di contorno regolandone la lun
 R: Sì, Aspose.Tasks per .NET offre documentazione completa e supporto dedicato attraverso il proprio sito Web e[forum](https://forum.aspose.com/c/tasks/15).
 ### Q5: È disponibile una prova gratuita per Aspose.Tasks per .NET?
  R: Sì, puoi accedere a una prova gratuita di Aspose.Tasks per .NET dal loro[sito web](https://releases.aspose.com/tasks/net/). per esplorarne caratteristiche e funzionalità prima di effettuare un acquisto.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

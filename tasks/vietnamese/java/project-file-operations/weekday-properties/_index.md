@@ -10,10 +10,6 @@ url: /vi/java/project-file-operations/weekday-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay Đổi Số Ngày Mỗi Tháng Với Thuộc Tính Ngày Trong Tuần Của Aspose.Tasks
 
 ## Giới thiệu
@@ -125,10 +121,3 @@ A: Có, bạn có thể tải xuống phiên bản dùng thử miễn phí của
 **Cập nhật lần cuối:** 2026-03-29  
 **Kiểm tra với:** Aspose.Tasks for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

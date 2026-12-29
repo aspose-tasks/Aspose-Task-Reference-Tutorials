@@ -7,10 +7,6 @@ weight: 17
 url: /hi/net/license-management/metering-usage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Tasks के साथ मीटरिंग MS प्रोजेक्ट उपयोग
 
 ## परिचय
@@ -83,9 +79,3 @@ metered.ResetMeteredKey();
 उत्तर: हां, आप समय-समय पर खर्च किए गए क्रेडिट और उपभोग किए गए बाइट्स की जांच करके वास्तविक समय में उपयोग को ट्रैक कर सकते हैं।
 ### प्रश्न: क्या मीटरिंग एमएस प्रोजेक्ट का उपयोग परीक्षण संस्करण में उपलब्ध है?
 उत्तर: हां, मीटरिंग एमएस प्रोजेक्ट का उपयोग .NET के लिए Aspose.Tasks के परीक्षण और लाइसेंस प्राप्त दोनों संस्करणों में उपलब्ध है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

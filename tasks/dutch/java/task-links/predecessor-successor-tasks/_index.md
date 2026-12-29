@@ -68,10 +68,6 @@ url: /nl/java/task-links/predecessor-successor-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer projecttaakafhankelijkheden via Aspose.Tasks voor Java
 
 ## Inleiding
@@ -173,11 +169,3 @@ A: Ja, download een gratis proefversie via de [Aspose free trial page](https://r
 - [Maak projectmanagementtaakafhankelijkheden in Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Stel projectstartdatum in en beheer boven‑ en onderliggende taken in Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Lees en stel taakprioriteiten in met Aspose.Tasks voor Java](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /zh/net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 掌握 MS 项目文件处理
 
 ## 介绍
@@ -58,9 +54,3 @@ Console.WriteLine("ProjectFileFormat: " + info.ProjectFileFormat);
 答：是的，您可以使用 Aspose.Tasks 处理自定义项目字段并执行添加、更新或删除自定义字段等操作。
 ### 问：我可以使用 Aspose.Tasks 生成项目报告吗？
 答：是的，Aspose.Tasks 使您能够以编程方式生成各种类型的项目报告。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

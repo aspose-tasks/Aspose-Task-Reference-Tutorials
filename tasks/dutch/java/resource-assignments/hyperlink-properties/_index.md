@@ -40,10 +40,6 @@ url: /nl/java/resource-assignments/hyperlink-properties/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Hyperlink-eigenschappen voor Toewijzingen in Aspose.Tasks Instellen
 
 ## Inleiding
@@ -140,13 +136,6 @@ Door deze stappen te volgen weet je nu **how to set hyperlink** eigenschappen vo
 - [Resource‑toewijzingen maken in Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Hoe Notities toe te voegen aan Resource‑toewijzingen in Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Beheer Toewijzingsbudget Java met Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.tasks.Asn;

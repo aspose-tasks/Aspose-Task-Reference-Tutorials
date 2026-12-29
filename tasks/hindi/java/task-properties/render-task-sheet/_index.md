@@ -11,10 +11,6 @@ url: /hi/java/task-properties/render-task-sheet/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोजेक्ट को PDF के रूप में सहेजें – Aspose.Tasks में टास्क शीट रेंडर करें
 
 ## परिचय
@@ -114,10 +110,3 @@ project.save(dataDir + "taskSheet.pdf", options);
 **अंतिम अपडेट:** 2026-02-26  
 **टेस्टेड विथ:** Aspose.Tasks for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

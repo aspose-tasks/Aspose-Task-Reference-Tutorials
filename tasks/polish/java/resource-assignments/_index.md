@@ -38,10 +38,6 @@ url: /pl/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przypisania zasobów
 
 ## Wprowadzenie
@@ -158,8 +154,6 @@ A: Nie – pojedyncza licencja Aspose.Tasks obejmuje wszystkie obsługiwane wers
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Samouczki dotyczące przypisań zasobów
 ### [Opanowanie manipulacji MS Project przy użyciu Aspose.Tasks dla Javy](./add-extended-attributes/)
 Learn how to efficiently write MS Project information using Aspose.Tasks for Java. Step-by-step guide for Java developers.  
@@ -195,8 +189,3 @@ Learn how to generate timephased data for resource assignments using Aspose.Task
 - [Jak obliczyć wariancję kosztów i zarządzać kosztami przypisań przy użyciu Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Zarządzanie budżetem przypisań w Javie przy użyciu Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Obliczanie procentu zasobów w Javie przy użyciu Aspose.Tasks](/tasks/java/resource-management/percentage-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

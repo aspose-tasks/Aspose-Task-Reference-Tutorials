@@ -7,10 +7,6 @@ weight: 14
 url: /el/net/task-table-management/table-text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγός προσαρμογής στυλ κειμένου πίνακα στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -83,9 +79,3 @@ catch (NotSupportedException ex)
 Ναι, το Aspose.Tasks προσφέρει διάφορες δυνατότητες οπτικοποίησης για την κάλυψη διαφορετικών αναγκών διαχείρισης έργου.
 ### Μπορώ να προσαρμόσω στυλ για συγκεκριμένους τύπους εργασιών;
 Οπωσδήποτε, μπορείτε να επεκτείνετε την προσαρμογή σε διαφορετικούς τύπους εργασιών προσαρμόζοντας ανάλογα το πεδίο και τις ρυθμίσεις γραμματοσειράς.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

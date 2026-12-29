@@ -7,12 +7,7 @@ weight: 27
 url: /zh-hant/net/project-management-integration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 專案管理與集成
-
 
 ## 介紹
 
@@ -68,9 +63,3 @@ url: /zh-hant/net/project-management-integration/
 使用 Aspose.Tasks for .NET 解鎖無縫 MS Project Server 管理。輕鬆自動化專案任務。
 ### [在 Aspose.Tasks 中自訂 MS 專案視圖](./project-views/)
 了解如何使用 Aspose.Tasks for .NET 自訂 MS Project 視圖。請遵循我們的逐步指南，實現高效的專案管理視覺化。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

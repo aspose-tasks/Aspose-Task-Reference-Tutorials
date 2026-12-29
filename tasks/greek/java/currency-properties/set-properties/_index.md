@@ -80,10 +80,6 @@ url: /el/java/currency-properties/set-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αλλάξετε το σύμβολο νομίσματος στο Aspose.Tasks – Οδηγός Java
 
 ## Εισαγωγή
@@ -178,13 +174,6 @@ weight: 11
 **Δοκιμή με:** Aspose.Tasks for Java 24.11  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.CurrencySymbolPositionType;
 import com.aspose.tasks.Prj;
@@ -220,11 +209,3 @@ System.out.println("Process completed Successfully");
 - [ιδιότητες έργου java – Εξαγωγή συμβόλου νομίσματος από MPP χρησιμοποιώντας Aspose.Tasks for Java](/tasks/java/currency/currency-symbols/)
 - [Ανάγνωση ιδιοτήτων νομίσματος Java με Aspose.Tasks Projects](/tasks/java/currency-properties/read-properties/)
 - [Διαχείριση κωδικών νομισμάτων Java με Aspose.Tasks](/tasks/java/currency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /it/net/time-recurrence-configuration/yearly-recurrence-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggia i modelli di ricorrenza annuale in Aspose.Tasks per .NET
 
 ## introduzione
@@ -75,9 +71,3 @@ In questo tutorial, abbiamo esplorato il processo di configurazione dei modelli 
  Visitare il[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) per il sostegno e l'assistenza della comunità.
 ### Posso provare Aspose.Tasks gratuitamente prima dell'acquisto?
  Sì, puoi esplorare una prova gratuita[Qui](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

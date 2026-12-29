@@ -9,10 +9,6 @@ url: /nl/java/task-properties/task-budget-work-cost/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe budget, werk en kosten te beheren in Aspose.Tasks Java
 
 Het beheren van de financiën van een project is een kernverantwoordelijkheid voor elke projectmanager. In deze tutorial ontdek je **hoe je budget** kunt beheren voor taken, werk en resources met behulp van de Aspose.Tasks Java API, en zie je ook hoe je **taakkosten kunt berekenen** wanneer je nauwkeurige financiële rapportage nodig hebt. Aan het einde van de gids kun je budgetgerelateerde velden rechtstreeks uit je Microsoft Project‑bestanden lezen, weergeven en manipuleren.
@@ -115,10 +111,3 @@ A: Raadpleeg de documentatie **[hier](https://reference.aspose.com/tasks/java/)*
 **Laatst bijgewerkt:** 2026-02-28  
 **Getest met:** Aspose.Tasks for Java 24.10  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

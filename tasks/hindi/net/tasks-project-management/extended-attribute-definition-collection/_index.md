@@ -7,10 +7,6 @@ weight: 14
 url: /hi/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में मास्टर विस्तारित विशेषता परिभाषाएँ MS प्रोजेक्ट
 
 ## परिचय
@@ -98,9 +94,3 @@ project.ExtendedAttributes.RemoveAt(0);
 उत्तर: Aspose.Tasks विभिन्न .NET फ्रेमवर्क के साथ संगत है, जो लचीलापन और एकीकरण में आसानी सुनिश्चित करता है।
 ### प्रश्न: Aspose.Tasks के लिए मुझे अधिक संसाधन और समर्थन कहां मिल सकता है?
  उत्तर: आप यहां जा सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15) समर्थन के लिए और दस्तावेज़ीकरण का अन्वेषण करें[यहाँ](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /java/task-properties/handle-priorities/
 date: 2026-02-20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read and Set Task Priorities with Aspose.Tasks for Java
 
 ## Introduction
@@ -104,10 +100,3 @@ Absolutely – the library works with .mpp files from Project 2010 through Proje
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Tasks for Java (latest release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

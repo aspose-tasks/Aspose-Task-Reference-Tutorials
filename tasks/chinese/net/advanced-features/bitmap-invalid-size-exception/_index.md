@@ -9,10 +9,6 @@ url: /zh/net/advanced-features/bitmap-invalid-size-exception/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何导出图像 – 处理 Aspose.Tasks 中 BitmapInvalidSizeException 异常
 
 在本教程中，你将学习 **如何从 Microsoft Project 文件导出图像**，使用 Aspose.Tasks for .NET，并且更重要的是，学习如何捕获在此过程中可能出现的 `BitmapInvalidSizeException`。将项目导出为图像是报表仪表盘、文档或仅仅共享计划视觉快照的常见需求。阅读完本指南后，你将能够 **可靠地将项目保存为图像**，甚至 **将项目导出为 PNG** 格式而不会出现意外崩溃。
@@ -125,11 +121,6 @@ catch (BitmapInvalidSizeException ex)
 
 ## 结论
 通过上述步骤，你现在已经掌握了 **如何从 Project 文件导出图像**、**如何将项目保存为图像**，以及如何优雅地处理 `BitmapInvalidSizeException`。这些技巧能够让你的报表流程更健壮，确保在不同项目规模和时间尺度下，视觉导出能够可靠运行。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 **最后更新：** 2026-03-21  

@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان تعريفات السمات الموسعة لمشروع MS في Aspose.Tasks
 
 ## مقدمة
@@ -98,9 +94,3 @@ project.ExtendedAttributes.RemoveAt(0);
 ج: يتوافق Aspose.Tasks مع أطر عمل .NET المختلفة، مما يضمن المرونة وسهولة التكامل.
 ### س: أين يمكنني العثور على المزيد من الموارد والدعم لـ Aspose.Tasks؟
  ج: يمكنك زيارة[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15) للحصول على الدعم واستكشاف الوثائق[هنا](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

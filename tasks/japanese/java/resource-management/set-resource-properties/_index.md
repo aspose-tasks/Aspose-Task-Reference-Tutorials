@@ -60,10 +60,6 @@ url: /ja/java/resource-management/set-resource-properties/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasksでリソース ms プロジェクトを追加し、レートを設定
 
 ## はじめに
@@ -165,10 +161,3 @@ A: [purchase page](https://purchase.aspose.com/buy) からフルライセンス�
 - [リソースの作成方法 – Aspose.Tasks for Java によるリソース管理](/tasks/java/resource-management/)
 - [Aspose.Tasks for Java でプロジェクトにリソースを追加する](/tasks/java/resource-management/create-resources/)
 - [プロジェクトにリソースを追加し、Aspose.Tasks でレベリング遅延プロパティを処理する方法](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

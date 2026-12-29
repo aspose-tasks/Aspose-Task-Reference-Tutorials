@@ -9,10 +9,6 @@ url: /th/java/project-file-operations/write-mpp-project-summary/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งคีย์เวิร์ดในสรุปโครงการ MPP ด้วย Aspose.Tasks
 
 ## บทนำ
@@ -135,10 +131,3 @@ A: คุณสามารถรับการสนับสนุนจา�
 **อัปเดตล่าสุด:** 2026-03-29  
 **ทดสอบด้วย:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

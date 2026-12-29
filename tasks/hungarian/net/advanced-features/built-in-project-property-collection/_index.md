@@ -10,10 +10,6 @@ url: /hu/net/advanced-features/built-in-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beépített projekt tulajdonsággyűjtemény az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -134,10 +130,3 @@ A7: Hívd meg a `project.Save("UpdatedProject.mpp")` metódust a kívánt formá
 **Utolsó frissítés:** 2026-03-21  
 **Tesztelve:** Aspose.Tasks 24.12 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

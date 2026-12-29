@@ -59,10 +59,6 @@ url: /vi/java/resource-management/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài nguyên trong MS Project với Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -220,15 +216,8 @@ Việc nắm vững Aspose.Tasks cho Java thông qua các hướng dẫn này s�
 **Tested With:** Aspose.Tasks for Java (latest 2026 release)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Quản lý chi phí tài nguyên MS Project với Aspose.Tasks cho Java](/tasks/java/resource-management/resource-cost/)
 - [Cách tính chênh lệch chi phí và quản lý chi phí gán công việc với Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Cách thêm tài nguyên vào dự án và xử lý thuộc tính độ trễ cân bằng trong Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

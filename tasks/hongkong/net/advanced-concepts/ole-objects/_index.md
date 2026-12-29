@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-concepts/ole-objects/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks for .NET 中移除 OLE 物件
 
 ## Introduction
@@ -199,13 +195,6 @@ A: 請參閱官方 Aspose.Tasks 文件與 `OleObject`、`VisualObjectsPlacements
 結論
 
 我們已說明在 Aspose.Tasks for .NET 中**移除 OLE 物件**與管理 OLE 內容的全部要點。透過逐步範例，您可以檢查、清除並調整 OLE 物件的視覺放置，讓專案檔案保持精簡且聚焦。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

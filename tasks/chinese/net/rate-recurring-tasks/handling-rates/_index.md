@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/rate-recurring-tasks/handling-rates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for .NET 处理 MS 项目费率
 
 ## 介绍
@@ -83,9 +79,3 @@ rate2.CostPerUse = 2m;
 答：是的，您可以使用 Aspose.Tasks 实现自定义费率计算，以满足特定的项目要求。
 ### 问：Aspose.Tasks 用户是否有社区论坛或支持？
 答： 是的，您可以访问[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15)寻求帮助并与其他用户互动。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

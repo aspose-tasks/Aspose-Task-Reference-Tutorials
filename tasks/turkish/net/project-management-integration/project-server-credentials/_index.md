@@ -7,10 +7,6 @@ weight: 22
 url: /tr/net/project-management-integration/project-server-credentials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Project Server Kimlik Bilgilerini Yönetme
 
 ## giriiş
@@ -89,9 +85,3 @@ C: Kesinlikle, Aspose.Tasks for .NET, proje kaynaklarına erişim ve bunları y�
 C: Evet, Aspose.Tasks for .NET, deneme amaçlı geçici lisanslar ve ticari kullanım için tam lisanslar dahil olmak üzere esnek lisanslama seçenekleri sunar.
 ### S: Aspose.Tasks for .NET için nereden yardım veya destek alabilirim?
  C: Aspose.Tasks for .NET ile ilgili sorularınız veya yardım için şu adresteki destek forumunu ziyaret edebilirsiniz:[Aspose.Tasks Forumu](https://forum.aspose.com/c/tasks/15).## Kaynak Kodunu Tamamlayın
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

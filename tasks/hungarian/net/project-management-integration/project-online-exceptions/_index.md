@@ -7,10 +7,6 @@ weight: 21
 url: /hu/net/project-management-integration/project-online-exceptions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Online kivételek kezelése az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -80,9 +76,3 @@ V: Igen, az Aspose.Tasks széleskörű támogatást nyújt a különféle projek
 V: Támogatást kaphat az Aspose.Tasks közösségi fórumon[itt](https://forum.aspose.com/c/tasks/15).
 ### K: Hogyan vásárolhatok licencet az Aspose.Tasks számára?
  V: Az Aspose.Tasks licencet a webhelyről vásárolhatja meg[vásárlási oldal](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

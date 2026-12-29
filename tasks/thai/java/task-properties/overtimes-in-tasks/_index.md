@@ -11,9 +11,7 @@ weight: 23
 
 .
 
-Let's assemble final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's assemble final content.
 
 # วิธีจัดการเวลาทำงานล่วงเวลาในงานด้วย Aspose.Tasks
 
@@ -112,10 +110,3 @@ Aspose.Tasks for Java ทำให้ **วิธีจัดการเวล�
 **อัปเดตล่าสุด:** 2026-02-23  
 **ทดสอบด้วย:** Aspose.Tasks for Java (latest version)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

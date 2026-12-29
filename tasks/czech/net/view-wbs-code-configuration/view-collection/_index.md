@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/view-wbs-code-configuration/view-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Snadná správa zobrazení MS Project s Aspose.Tasks .NET
 
 ## Úvod
@@ -101,9 +97,3 @@ Ano, máte přístup k bezplatné zkušební verzi[tady](https://releases.aspose
  Zapojte se do komunity Aspose.Tasks na[Fórum](https://forum.aspose.com/c/tasks/15) pro jakékoli dotazy nebo pomoc.
 ### Jsou pro Aspose.Tasks dostupné dočasné licence?
  Ano, prozkoumat dočasné licence[tady](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

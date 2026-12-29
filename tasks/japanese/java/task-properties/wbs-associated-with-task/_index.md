@@ -8,10 +8,6 @@ url: /ja/java/task-properties/wbs-associated-with-task/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java で WBS を再番号付けする方法
 
 ## Introduction
@@ -149,10 +145,3 @@ A: No. The method only updates the WBS string; task links and constraints remain
 **Last Updated:** 2026-03-03  
 **Tested With:** Aspose.Tasks for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

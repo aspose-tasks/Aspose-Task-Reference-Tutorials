@@ -7,10 +7,6 @@ weight: 14
 url: /sv/net/resource-risk-analysis/resource-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Typer av resurser i Aspose.Tasks
 
 ## Introduktion
@@ -66,9 +62,3 @@ S: Ja, Aspose.Tasks stöder olika format, inklusive Microsoft Project (MPP), Pri
  S: Ja, du kan köpa en tillfällig licens[här](https://purchase.aspose.com/temporary-license/).
 ### F: Tillhandahåller Aspose.Tasks för .NET dokumentation som referens?
  S: Ja, du kan hitta dokumentationen[här](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

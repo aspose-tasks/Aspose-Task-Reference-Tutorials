@@ -10,10 +10,6 @@ url: /id/java/task-properties/task-budget-work-cost/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengelola Anggaran, Pekerjaan, dan Biaya dalam Aspose.Tasks Java
 
 Mengelola keuangan proyek merupakan tanggung jawab utama bagi setiap manajer proyek. Dalam tutorial ini Anda akan menemukan **cara mengelola anggaran** untuk tugas, pekerjaan, dan sumber daya menggunakan Aspose.Tasks Java API, serta melihat cara **menghitung biaya tugas** ketika Anda memerlukan pelaporan keuangan yang tepat. Pada akhir panduan, Anda akan dapat membaca, menampilkan, dan memanipulasi bidang terkait anggaran langsung dari file Microsoft Project Anda.
@@ -116,10 +112,3 @@ A: Lihat dokumentasi **[di sini](https://reference.aspose.com/tasks/java/)** unt
 **Terakhir Diperbarui:** 2026-02-28  
 **Diuji Dengan:** Aspose.Tasks for Java 24.10  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

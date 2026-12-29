@@ -74,10 +74,6 @@ url: /zh/java/calendars/define-weekdays/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 MS Project 中设置日历并定义工作日
 
 在本教程中，您将学习**如何设置日历**，以编程方式在 MS Project 文件中定义工作日，并使用 Aspose.Tasks for Java 库配置自定义工作日。无论您是构建调度引擎、与 ERP 系统集成，还是需要在不打开 Microsoft Project 的情况下生成项目计划，下面的步骤都展示了如何创建日历、设置每日工作时间以及仅用几行代码添加周末工作日。
@@ -208,10 +204,3 @@ A: 能，您可以使用 `RecurringTask` 类创建和编辑循环任务。
 - [Add calendar to project with Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Determine Working Days & Working Hours with Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [Add Holidays to Calendar and Save as MPP with Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

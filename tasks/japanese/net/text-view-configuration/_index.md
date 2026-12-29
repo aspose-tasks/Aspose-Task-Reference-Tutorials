@@ -7,10 +7,6 @@ weight: 30
 url: /ja/net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のテキストとビューの構成
 
 ## 導入
@@ -59,9 +55,3 @@ Aspose.Tasks for .NET でタイムスケール データの収集を探索しま
 Aspose.Tasks for .NET を探索して、ガント チャート ビューでタイムスケール層を構成し、プロジェクトのタイムラインを正確に視覚化します。
 ### [Aspose.Tasks での使用状況ビューの構成](./usage-views/)
 Aspose.Tasks for .NET でタスク使用状況ビューを構成する方法を学習します。詳細な手順でプロジェクトの視覚化を強化します。今すぐライブラリをダウンロードしてください!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

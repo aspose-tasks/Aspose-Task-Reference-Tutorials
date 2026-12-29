@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/outline-code-page-settings/outline-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer projectoverzichtcodes in Aspose.Tasks voor .NET
 
 ## Invoering
@@ -77,9 +73,3 @@ A: Ja, voor commercieel gebruik van Aspose.Tasks is een geldige licentie vereist
 A: Ja, u kunt een gratis proefversie van Aspose.Tasks downloaden van de website om de functies en mogelijkheden ervan te evalueren.
 ### Vraag: Waar kan ik ondersteuning krijgen voor Aspose.Tasks?
  A: U kunt ondersteuning krijgen voor Aspose.Tasks door het forum te bezoeken op[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15).## Volledige broncode
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

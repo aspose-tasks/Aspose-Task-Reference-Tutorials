@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/resource-risk-analysis/resource-assignments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý các bài tập tài nguyên dự án MS trong Aspose.Tasks
 
 ## Giới thiệu
@@ -79,9 +75,3 @@ Hoàn toàn có thể, Aspose.Tasks cung cấp các tùy chọn tùy chỉnh m�
 Có, Aspose.Tasks cho phép xuất dữ liệu dự án sang nhiều định dạng khác nhau như XML, PDF và HTML, cùng nhiều định dạng khác.
 ### Người dùng Aspose.Tasks có được hỗ trợ kỹ thuật không?
 Có, Aspose cung cấp hỗ trợ kỹ thuật chuyên dụng thông qua diễn đàn và các kênh khác để hỗ trợ người dùng nếu có bất kỳ thắc mắc hoặc vấn đề nào.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

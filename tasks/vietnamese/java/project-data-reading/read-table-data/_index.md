@@ -38,10 +38,6 @@ url: /vi/java/project-data-reading/read-table-data/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy các trường bảng và đọc dữ liệu bảng trong Aspose.Tasks
 
 ## Giới thiệu
@@ -158,9 +154,3 @@ Bằng cách thực hiện các bước trên, bạn đã biết cách **lấy c
 - [Cách Đọc Thông Tin Dự Án từ Microsoft Project bằng Aspose.Tasks cho Java](/tasks/java/project-properties/read-project-info/)
 - [Đọc cơ sở dữ liệu Microsoft Project bằng Aspose.Tasks cho Java](/tasks/java/project-data-reading/read-project-database/)
 - [java đọc cơ sở dữ liệu Access: Đọc Dữ liệu Dự Án với Aspose.Tasks](/tasks/java/project-data-reading/read-access-database/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 24
 url: /zh/net/task-table-management/task-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Tasks for .NET 中的任务使用视图
 
 ## 介绍
@@ -81,9 +77,3 @@ Aspose.Tasks 支持各种演示格式，包括甘特图、ResourceUsage 等。
 当然，您可以为项目中的各个任务自定义时间刻度设置。
 ### 我如何获得 Aspose.Tasks 的支持或寻求帮助？
 参观[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15)以获得社区的支持和指导。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

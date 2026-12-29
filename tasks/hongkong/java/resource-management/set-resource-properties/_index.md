@@ -60,10 +60,6 @@ url: /zh-hant/java/resource-management/set-resource-properties/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中新增資源 ms project 並設定費率
 
 ## 介紹
@@ -165,11 +161,3 @@ A: 請從 [購買頁面](https://purchase.aspose.com/buy) 購買完整授權。
 - [如何建立資源 – 使用 Aspose.Tasks for Java 進行資源管理](/tasks/java/resource-management/)
 - [使用 Aspose.Tasks for Java 將資源加入專案](/tasks/java/resource-management/create-resources/)
 - [如何在 Aspose.Tasks 中新增資源至專案並處理平衡延遲屬性](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

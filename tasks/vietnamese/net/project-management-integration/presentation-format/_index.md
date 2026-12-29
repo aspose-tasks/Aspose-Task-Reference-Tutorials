@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/project-management-integration/presentation-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng bản trình bày dự án MS trong Aspose.Tasks
 
 ## Giới thiệu
@@ -96,9 +92,3 @@ Trả lời: Hoàn toàn có thể, Aspose.Tasks luôn được cập nhật đ�
 
 ### Câu hỏi 5: Tôi có cần giấy phép tạm thời cho mục đích thử nghiệm không?
  Đáp: Nếu bạn yêu cầu giấy phép tạm thời cho mục đích thử nghiệm hoặc đánh giá, bạn có thể lấy giấy phép từ[trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trên trang web Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

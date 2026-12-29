@@ -7,10 +7,6 @@ weight: 12
 url: /de/net/tasks-project-management/extended-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwalten Sie die MS Project-Attributsammlung in Aspose.Tasks
 
 ## Einführung
@@ -111,9 +107,3 @@ A: Auf jeden Fall! Mit Aspose.Tasks für .NET können Sie benutzerdefinierte erw
 A: Ja, Aspose.Tasks für .NET unterstützt MS Project-Dateiformate in verschiedenen Versionen.
 ### F: Gibt es eine Testversion für Aspose.Tasks für .NET?
  A: Ja, Sie können eine kostenlose Testversion herunterladen[Hier](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

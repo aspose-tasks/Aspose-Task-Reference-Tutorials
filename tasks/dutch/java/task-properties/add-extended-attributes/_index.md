@@ -51,10 +51,6 @@ url: /nl/java/task-properties/add-extended-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een taak‑uitgebreid attribuut met Aspose.Tasks Java
 
 ## Inleiding
@@ -193,11 +189,3 @@ project.save(dataDir + "PlainTextExtendedAttribute_out.mpp", SaveFileFormat.Mpp)
 - [Aangepaste kolommen en uitgebreide attributen in Java projectmanagement](/tasks/java/project-management/extended-attributes/)
 - [Uitgebreide taak‑attributen lezen met Aspose.Tasks voor Java](/tasks/java/task-properties/extended-task-attributes/)
 - [Hoe een project maken met aspose.tasks – Nieuwe taak‑attributen instellen](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

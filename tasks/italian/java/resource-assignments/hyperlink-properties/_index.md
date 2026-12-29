@@ -40,10 +40,6 @@ url: /it/java/resource-assignments/hyperlink-properties/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare le proprietà del collegamento ipertestuale per le assegnazioni in Aspose.Tasks
 
 ## Introduzione
@@ -140,13 +136,6 @@ Seguendo questi passaggi ora sai **come impostare il collegamento ipertestuale**
 - [Creare assegnazioni di risorse in Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Come aggiungere note alle assegnazioni di risorse in Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Gestire il budget delle assegnazioni Java usando Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.tasks.Asn;

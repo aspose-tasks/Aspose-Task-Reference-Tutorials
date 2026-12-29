@@ -7,10 +7,6 @@ weight: 29
 url: /hu/net/task-table-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Feladatkezelés és táblázatformázás
 
 ## Bevezetés
@@ -97,9 +93,3 @@ Fedezze fel az Aspose.Tasks for .NET-et a feladatok kezdő dátumának egyszerű
 Fedezze fel az Aspose.Tasks for .NET alkalmazást, amellyel könnyedén kezelheti és megjelenítheti a projektadatokat. Merüljön el a Task Usage View Fieldsben a jobb projektbetekintés érdekében.
 ### [Feladathasználati nézetmezők gyűjteménye az Aspose.Tasks-ban](./task-usage-view-fields/)
 Fedezze fel az Aspose.Tasks for .NET webhelyet, és tanulja meg, hogyan konfigurálhatja a feladathasználati nézeteket. Testreszabhatja az időbeosztás beállításait, és javíthatja projektmenedzsment látványvilágát.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

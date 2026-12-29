@@ -72,10 +72,6 @@ url: /ja/java/formulas/work-with-formulas/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テストプロジェクトを作成し、日付間の日数を計算する
 
 このチュートリアルでは、カスタム フィールドを追加し、拡張属性を定義し、Aspose.Tasks for Java ライブラリを介して Microsoft Project の数式を適用することで、**テストプロジェクトを作成**し、**日付間の日数を計算**します。スケジュールの生成、期限の計算、レポートの自動化が必要な場合でも、Aspose.Tasks を使用すればデスクトップ インストールなしでプログラムから Project データを操作でき、50 以上の入力・出力フォーマットに対応し、メモリ効率の高いモードで数百ページのファイルを処理できます。
@@ -193,11 +189,3 @@ A: 短期テスト用の一時ライセンスが利用可能です。[一時ラ�
 - [MPP ファイルの作成方法 – Aspose.Tasks で空のプロジェクトを作成・保存 (MPP フォーマット)](/tasks/java/project-configuration/create-save-mpp/)
 - [Aspose.Tasks for Java を使用して MS Project のプロジェクト開始日を設定する](/tasks/java/project-properties/write-project-info/)
 - [Aspose.Tasks を使用した Java での拡張属性の作成方法](/tasks/java/resource-management/extended-resource-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

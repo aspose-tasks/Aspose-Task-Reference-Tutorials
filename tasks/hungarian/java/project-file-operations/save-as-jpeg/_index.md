@@ -37,10 +37,6 @@ url: /hu/java/project-file-operations/save-as-jpeg/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektpillanatkép JPEG létrehozása – Minőség beállítása az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -137,15 +133,8 @@ A JPEG minőség beállításával szabályozhatja a kép élessége és a fájl
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan hozzunk létre MPP fájlt – Üres projekt létrehozása és mentése MPP formátumban az Aspose.Tasks segítségével](/tasks/java/project-configuration/create-save-mpp/)
 - [Projekt mentése sablonként, CSV‑ként és szövegként az Aspose.Tasks for Java segítségével](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Üres MS Project fájl létrehozása az Aspose.Tasks-ben](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -16,10 +16,6 @@ url: /el/net/calendar-scheduling/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Τύποι Προσαρμοσμένων Πεδίων – Ημερολόγιο και Προγραμματισμός
 
 ## Εισαγωγή
@@ -209,10 +205,3 @@ weight: 22
 **Τελευταία Ενημέρωση:** 2026-04-06  
 **Δοκιμή με:** Aspose.Tasks 24.12 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

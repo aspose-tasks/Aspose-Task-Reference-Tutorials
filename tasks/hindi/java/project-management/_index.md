@@ -16,10 +16,6 @@ url: /hi/java/project-management/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोजेक्ट प्रबंधन
 
 ## परिचय
@@ -118,10 +114,3 @@ A: नवीनतम स्थिर रिलीज़ (जैसे, Aspose.T
 **अंतिम अपडेट:** 2026-04-01  
 **परीक्षण किया गया:** Aspose.Tasks for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ url: /tr/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te Kaynak Atamaları İçin Oran Ölçeğini Okuma ve Yazma
 
 Bu öğreticide, Aspose.Tasks for Java kullanarak **oran ölçeği** ayarlarını nasıl okuyacağınızı ve kaynak atamaları için nasıl ayarlayacağınızı keşfedeceksiniz. Bir zamanlayıcı, raporlama aracı oluşturuyor ya da sadece proje güncellemelerini otomatikleştirmeniz gerekiyorsa, oran ölçeği manipülasyonunu ustalaşmak, malzeme ve iş kaynakları üzerinde ayrıntılı kontrol sağlar.
@@ -189,11 +185,3 @@ C: Evet, Aspose.Tasks forumunda [burada](https://forum.aspose.com/c/tasks/15) de
 - [Aspose.Tasks'te Kaynak Atamaları Oluşturma](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Atamaları Değiştirme – Aspose ile Paylaşılan Kaynakları Okuma](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Aspose.Tasks'te Kaynak Atamalarına Not Ekleme](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

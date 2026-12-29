@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/license-management/managing-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý giấy phép dự án MS trong Aspose.Tasks .NET
 
 ## Giới thiệu
@@ -104,9 +100,3 @@ Trả lời: Nếu không có giấy phép hợp lệ, Aspose.Tasks hoạt độ
 ### Hỏi: Tôi có thể sử dụng cùng một tệp giấy phép cho nhiều ứng dụng không?
 
 Đáp: Có, bạn có thể sử dụng cùng một tệp giấy phép trên nhiều ứng dụng do cùng một người được cấp phép phát triển. Tuy nhiên, hãy đảm bảo rằng giấy phép của bạn tuân thủ các điều khoản sử dụng do Aspose chỉ định.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

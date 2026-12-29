@@ -7,10 +7,6 @@ weight: 10
 url: /es/net/task-table-management/configuring-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración de la tabla maestra en Aspose.Tasks para .NET
 
 ## Introducción
@@ -74,9 +70,3 @@ project.Save(DataDir + "WorkWithTable_out.mpp", SaveFileFormat.Mpp);
  R: Sí, puedes explorar la versión de prueba gratuita.[aquí](https://releases.aspose.com/).
 ### P: ¿Dónde puedo comprar Aspose.Tasks?
  R: Puedes comprar la licencia completa.[aquí](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

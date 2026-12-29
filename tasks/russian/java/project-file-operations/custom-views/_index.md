@@ -40,10 +40,6 @@ url: /ru/java/project-file-operations/custom-views/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить представление в проект с Aspose.Tasks
 
 ## Введение
@@ -196,11 +192,3 @@ A: Да, вы можете получить помощь от других ра�
 - [Как создать файл MPP — создать и сохранить пустой проект в формате MPP с Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Установить каталог данных для представления диаграммы Ганта в Aspose.Tasks](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Загрузка файла MPP Java — управление свойствами проекта с Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

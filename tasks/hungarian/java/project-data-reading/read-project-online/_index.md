@@ -28,9 +28,7 @@ Also backtop button shortcode unchanged.
 
 Now produce final content with same markdown.
 
-Let's craft final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final answer.
 
 # aspose tasks java: Gondtalan MS Project Online adatok olvasása
 
@@ -141,10 +139,3 @@ for (ProjectInfo p : reader.getProjectList()) {
 **Utolsó frissítés:** 2026-02-18  
 **Tesztelve:** Aspose.Tasks for Java 24.11 (a legújabb a kiírás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

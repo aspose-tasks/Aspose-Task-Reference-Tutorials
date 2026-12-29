@@ -10,10 +10,6 @@ url: /ru/java/project-file-operations/set-attributes-new-tasks/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать проект aspose.tasks – установить атрибуты новых задач
 
 ## Введение
@@ -123,10 +119,3 @@ System.out.println("Project file generated Successfully");
 **Последнее обновление:** 2026-03-29  
 **Тестировано с:** Aspose.Tasks for Java 24.12 (последняя на момент написания)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

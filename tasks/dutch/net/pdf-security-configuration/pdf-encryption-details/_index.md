@@ -7,10 +7,6 @@ weight: 11
 url: /nl/net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configureer MS Project PDF-coderingsdetails in Aspose.Tasks
 
 ## Invoering
@@ -74,9 +70,3 @@ A: Nee, zodra de PDF is gecodeerd en opgeslagen, kunnen de coderingsgegevens nie
 A: Hoewel er geen specifieke beperkingen zijn opgelegd door Aspose.Tasks, wordt het aanbevolen om sterke wachtwoorden te gebruiken voor een betere beveiliging.
 ### Vraag: Kunnen gecodeerde PDF's programmatisch worden gedecodeerd?
 A: Aspose.Tasks biedt API's om met gecodeerde PDF's te werken, waardoor decodering met de juiste inloggegevens mogelijk is.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

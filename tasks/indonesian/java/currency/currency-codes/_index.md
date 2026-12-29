@@ -76,10 +76,6 @@ url: /id/java/currency/currency-codes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengambil kode mata uang java dari MS Project dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -184,10 +180,3 @@ A: Lisensi sementara tersedia di [situs web](https://purchase.aspose.com/tempora
 - [Properti Proyek Java – Baca Metadata dengan Aspose.Tasks](/tasks/java/project-properties/)
 - [Cara Membaca Informasi Proyek dari Microsoft Project dengan Aspose.Tasks untuk Java](/tasks/java/project-properties/read-project-info/)
 - [Mengambil Kode Outline MS Project di Aspose.Tasks](/tasks/java/project-file-operations/retrieve-outline-codes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 29
 url: /hu/net/calendar-scheduling/database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatbázis-beállítások az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -106,9 +102,3 @@ Ebben az oktatóanyagban megtanultuk, hogyan importálhatunk projekteket egy Pri
 ### 5. kérdés: Szükségem van ideiglenes licencre az Aspose.Tasks for .NET használatához?
 
  5. válasz: Ha szeretné értékelni a könyvtár teljes funkcionalitását, szerezzen be egy ideiglenes licencet a webhelyről[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

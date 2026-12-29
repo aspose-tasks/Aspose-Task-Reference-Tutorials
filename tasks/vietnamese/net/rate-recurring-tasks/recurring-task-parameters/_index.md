@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/rate-recurring-tasks/recurring-task-parameters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt tham số tác vụ định kỳ trong Aspose.Tasks
 
 ## Giới thiệu
@@ -85,9 +81,3 @@ Có, Aspose.Tasks hỗ trợ nhiều định dạng tệp dự án khác nhau ba
 Có, bạn có thể truy cập diễn đàn Aspose.Tasks để được cộng đồng hỗ trợ hoặc liên hệ với bộ phận hỗ trợ để được trợ giúp trực tiếp.
 ### Làm cách nào tôi có thể nhận được giấy phép tạm thời cho Aspose.Tasks?
  Bạn có thể xin giấy phép tạm thời từ[trang mạng](https://purchase.aspose.com/temporary-license/) cho mục đích thử nghiệm.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

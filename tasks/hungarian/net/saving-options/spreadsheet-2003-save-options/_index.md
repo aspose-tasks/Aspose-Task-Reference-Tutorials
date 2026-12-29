@@ -7,10 +7,6 @@ weight: 19
 url: /hu/net/saving-options/spreadsheet-2003-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project with Spreadsheet 2003 Options for Aspose.Tasks
 
 ## Bevezetés
@@ -71,9 +67,3 @@ V: Az Aspose.Tasks for .NET kiterjedt testreszabási lehetőségeket kínál a n
  V: Abszolút! Átfogó támogatást és forrásokat találhat az Aspose.Tasks fórumon a címen[https://forum.aspose.com/c/tasks/15](https://forum.aspose.com/c/tasks/15), ahol szakértők és közösségtagok állnak rendelkezésre, hogy segítsenek megoldani az esetleges kérdéseket vagy kihívásokat.
 ### K: Hogyan szerezhetek ideiglenes licencet az Aspose.Tasks for .NET számára?
  V: Ideiglenes licencet szerezhet be az Aspose.Tasks for .NET webhelyhez[vásárlási oldal](https://purchase.aspose.com/temporary-license/), amely lehetővé teszi a könyvtár teljes képességének értékelését.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

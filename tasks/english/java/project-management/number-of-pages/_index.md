@@ -13,10 +13,6 @@ keywords:
 - get page count java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Count Pages in Java with Aspose.Tasks
 
 ## Introduction
@@ -129,10 +125,3 @@ By mastering the **how to count pages** workflow, you can programmatically deter
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Tasks 24.12 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

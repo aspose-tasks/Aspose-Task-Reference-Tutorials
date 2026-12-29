@@ -7,10 +7,6 @@ weight: 22
 url: /id/net/resource-risk-analysis/risk-item-statistics-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kumpulkan Statistik Item Risiko Proyek MS di Aspose.Tasks
 
 ## Perkenalan
@@ -94,9 +90,3 @@ J: Tentu saja, Aspose.Tasks dirancang untuk memenuhi tuntutan aplikasi manajemen
 J: Ya, Aspose.Tasks menawarkan fleksibilitas dalam mengonfigurasi pengaturan analisis risiko agar sesuai dengan kebutuhan dan skenario proyek spesifik Anda.
 ### T: Apakah dukungan teknis tersedia untuk pengguna Aspose.Tasks?
  J: Ya, pengguna Aspose.Tasks dapat mengakses dukungan teknis melalui Aspose[forum](https://forum.aspose.com/c/tasks/15), tempat mereka dapat mengajukan pertanyaan, melaporkan masalah, dan berinteraksi dengan komunitas.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

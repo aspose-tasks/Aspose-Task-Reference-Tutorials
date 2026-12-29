@@ -9,10 +9,6 @@ url: /cs/java/project-file-operations/write-mpp-project-summary/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit klíčová slova v souhrnu projektu MPP pomocí Aspose.Tasks
 
 ## Úvod
@@ -135,10 +131,3 @@ A: Podporu můžete získat na komunitním fóru Aspose.Tasks [zde](https://foru
 **Poslední aktualizace:** 2026-03-29  
 **Testováno s:** Aspose.Tasks pro Java 24.11 (nejnovější v době psaní)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

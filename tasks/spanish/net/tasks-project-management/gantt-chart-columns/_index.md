@@ -7,10 +7,6 @@ weight: 21
 url: /es/net/tasks-project-management/gantt-chart-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalice las columnas del diagrama de Gantt con Aspose.Tasks
 
 ## Introducción
@@ -105,9 +101,3 @@ R: Aspose.Tasks para .NET proporciona API y funciones integrales para administra
 R: Aspose.Tasks para .NET ofrece amplias opciones de personalización, lo que le permite agregar una cantidad significativa de columnas a los diagramas de Gantt sin limitaciones.
 ### P: ¿Dónde puedo encontrar soporte y recursos adicionales para Aspose.Tasks para .NET?
 R: Puede explorar la documentación, los foros comunitarios y los canales de soporte proporcionados por Aspose.Tasks para .NET para acceder a recursos y asistencia integrales.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

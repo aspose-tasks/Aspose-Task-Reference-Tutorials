@@ -7,10 +7,6 @@ weight: 25
 url: /hi/net/task-table-management/task-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में कार्य उपयोग दृश्य फ़ील्ड का अनावरण
 
 ## परिचय
@@ -70,9 +66,3 @@ Aspose.Tasks मुख्य रूप से .NET अनुप्रयोग�
  हाँ, आप अस्थायी लाइसेंस प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/) अल्पकालिक उपयोग के लिए.
 ### प्रोजेक्ट दस्तावेज़ों के लिए कौन से फ़ाइल स्वरूप समर्थित हैं?
 .NET के लिए Aspose.Tasks MPP, XML और CSV सहित विभिन्न प्रारूपों का समर्थन करता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

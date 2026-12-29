@@ -7,10 +7,6 @@ weight: 13
 url: /net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Table Field Collections in Aspose.Tasks for .NET
 
 ## Introduction
@@ -117,10 +113,3 @@ Yes, you need a valid license to use Aspose.Tasks for .NET in a commercial proje
 Visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) to get support, ask questions, and collaborate with the community.
 ### Is there a free trial available for Aspose.Tasks for .NET?
 Yes, you can explore the features of Aspose.Tasks for .NET with a free trial. Download it [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

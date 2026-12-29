@@ -7,10 +7,6 @@ weight: 10
 url: /es/net/license-management/managing-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administrar la licencia de MS Project en Aspose.Tasks .NET
 
 ## Introducción
@@ -104,9 +100,3 @@ R: Sin una licencia válida, Aspose.Tasks opera en modo de evaluación, lo que i
 ### P: ¿Puedo utilizar el mismo archivo de licencia para varias aplicaciones?
 
 R: Sí, puede utilizar el mismo archivo de licencia en varias aplicaciones desarrolladas por el mismo licenciatario. Sin embargo, asegúrese de que su licencia cumpla con los términos de uso especificados por Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

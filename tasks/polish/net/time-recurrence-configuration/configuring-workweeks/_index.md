@@ -7,10 +7,6 @@ weight: 16
 url: /pl/net/time-recurrence-configuration/configuring-workweeks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie konfiguracji tygodnia pracy w Aspose.Tasks
 
 ## Wstęp
@@ -96,9 +92,3 @@ Chociaż Aspose.Tasks zapewnia solidne możliwości importu/eksportu, tygodnie p
 Od aktualnej wersji nie ma z góry określonego limitu liczby tygodni roboczych, które można skonfigurować w projekcie.
 ### Czy są jakieś wbudowane szablony typowych tygodni pracy?
 Tak, Aspose.Tasks zawiera standardowy szablon kalendarza, którego możesz użyć jako punktu wyjścia dla swojego projektu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

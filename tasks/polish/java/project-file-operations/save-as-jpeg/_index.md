@@ -37,10 +37,6 @@ url: /pl/java/project-file-operations/save-as-jpeg/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz migawkę projektu w formacie JPEG – Dostosuj jakość przy użyciu Aspose.Tasks
 
 ## Wprowadzenie
@@ -138,15 +134,8 @@ Przeprowadziliśmy Cię przez proces **tworzenia migawkowych plików projektu w 
 **Testowano z:** Aspose.Tasks for Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak utworzyć plik MPP – Utwórz i zapisz pusty projekt w formacie MPP przy użyciu Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Zapisz projekt jako szablon, CSV i tekst przy użyciu Aspose.Tasks dla Javy](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Utwórz pusty plik MS Project w Aspose.Tasks](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

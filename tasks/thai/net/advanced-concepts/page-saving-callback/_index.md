@@ -8,10 +8,6 @@ url: /th/net/advanced-concepts/page-saving-callback/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดำเนินการ page saving callback ใน Aspose.Tasks
 
 ## บทนำ
@@ -143,10 +139,3 @@ A: คุณสามารถเยี่ยมชม [Aspose.Tasks forum](http
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

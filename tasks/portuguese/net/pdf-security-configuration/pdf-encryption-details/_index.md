@@ -7,10 +7,6 @@ weight: 11
 url: /pt/net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar detalhes de criptografia de PDF do MS Project em Aspose.Tasks
 
 ## Introdução
@@ -74,9 +70,3 @@ R: Não, depois que o PDF for criptografado e salvo, os detalhes da criptografia
 R: Embora não haja limitações específicas impostas pelo Aspose.Tasks, é recomendado o uso de senhas fortes para maior segurança.
 ### P: Os PDFs criptografados podem ser descriptografados programaticamente?
 R: Aspose.Tasks fornece APIs para trabalhar com PDFs criptografados, permitindo a descriptografia usando credenciais apropriadas.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /hu/net/calendar-scheduling/csv-options/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erőforrások exportálása CSV-be az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -185,8 +181,6 @@ V: Látogasd meg az [Aspose.Tasks fórumot](https://forum.aspose.com/c/tasks/15)
 **Tesztelve:** Aspose.Tasks 24.10 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 ```
@@ -196,8 +190,3 @@ project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 - [Erőfeszítés nélkül kezelje a MS Project erőforrásokat az Aspose.Tasks segítségével](/tasks/net/resource-risk-analysis/managing-resources/)
 - [A projektadatok mesteri kezelése az Aspose.Tasks segítségével](/tasks/net/project-management-integration/project-data/)
 - [Aspose.Tasks fájlformátum beállítások](/tasks/net/file-format-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

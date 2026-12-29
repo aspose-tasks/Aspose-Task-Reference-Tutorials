@@ -7,10 +7,6 @@ weight: 25
 url: /nl/net/tasks-project-management/grouping-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efficiënte MS-projecttaakgroepering met Aspose.Tasks
 
 ## Invoering
@@ -90,9 +86,3 @@ Ja, Aspose.Tasks ondersteunt verschillende versies van MS Project-bestanden, waa
 Absoluut, Aspose.Tasks biedt opties om het uiterlijk van gegroepeerde taken aan te passen, inclusief celkleuren, lettertypen en stijlen.
 ### Waar kan ik ondersteuning vinden voor Aspose.Tasks voor .NET?
  Ondersteuning en assistentie voor Aspose.Tasks voor .NET vindt u in de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

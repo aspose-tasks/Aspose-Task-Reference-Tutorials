@@ -7,10 +7,6 @@ weight: 13
 url: /it/net/text-view-configuration/timeline-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare le visualizzazioni delle sequenze temporali del progetto in Aspose.Tasks
 
 ## introduzione
@@ -82,9 +78,3 @@ Assolutamente! Aspose.Tasks offre flessibilità per personalizzare l'aspetto di 
  Sì, puoi esplorare una prova gratuita[Qui](https://releases.aspose.com/).
 ### Come posso ottenere una licenza temporanea per Aspose.Tasks?
  Ottieni una licenza temporanea[Qui](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

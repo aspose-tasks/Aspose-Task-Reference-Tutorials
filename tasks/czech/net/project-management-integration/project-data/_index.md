@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/project-management-integration/project-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí projektových dat pomocí Aspose.Tasks
 
 ## Úvod
@@ -98,9 +94,3 @@ Odpověď: Aspose.Tasks se bez problémů integruje s ostatními knihovnami .NET
 Odpověď: Ano, Aspose.Tasks obsahuje pokročilé plánovací algoritmy, které vám pomohou optimalizovat časové osy projektů a využití zdrojů.
 ### Otázka: Existuje komunitní fórum pro uživatele Aspose.Tasks?
  Odpověď: Ano, můžete najít užitečné zdroje a komunikovat s ostatními uživateli Aspose.Tasks na[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

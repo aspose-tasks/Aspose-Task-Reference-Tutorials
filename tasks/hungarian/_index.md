@@ -54,10 +54,6 @@ url: /hu/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt exportálása PDF-be az Aspose.Tasks segítségével – útmutató
 
 A projekt PDF-be exportálása az egyik leggyakoribb módja annak, hogy a Microsoft Project ütemterved csak‑olvasásra szánt nézetét megosszák az érintettekkel. Ebben az útmutatóban megtudja, hogyan **export project to PDF with Aspose.Tasks** egyetlen API hívással, miért fontos ez a funkció vállalati jelentéskészítéshez, és hol találhat mélyebb, nyelvspecifikus oktatóanyagokat .NET, Java, C++ és egyebek számára. Emellett érintünk kapcsolódó feladatokat, mint a **add VBA module**, **set task recurrence**, és **manage project licenses**, hogy teljes képet kapjon a termék képességeiről.
@@ -84,9 +80,8 @@ Az Aspose.Tasks lehetővé teszi, hogy csak‑olvasásra szánt ütemterveket ge
 Alább megtalálja a gondosan összeállított oktatóanyag-gyűjteményeket, amelyek minden lépésen végigvezetik Önt az alapvető fájl létrehozástól a fejlett PDF‑export szcenáriókig.
 
 ### Aspose.Tasks .NET‑hez oktatóanyagok
-{{% alert color="primary" %}}
-Induljon el a projektmenedzsment mesterségének útján az Aspose.Tasks for .NET segítségével. Ebben az átfogó oktatósorozatban elmélyülünk ennek a hatékony eszköznek a részleteiben, lefedve a témák széles skáláját az alapvető mentési lehetőségektől a fejlett funkciókig, a naptár- és ütemezési feladatokig, a projektmenedzsment technikákig és azon túl. Akár tapasztalt szakember, akár újonc, ezek a lépésről‑lépésre útmutatók felhatalmazzák Önt, hogy eligazodjon az Aspose.Tasks for .NET összetettségeiben, és növelje készségeit és hatékonyságát a projektmenedzsmentben. Fedezzük fel együtt az Aspose.Tasks teljes potenciálját!
-{{% /alert %}}
+> [!NOTE]
+> Induljon el a projektmenedzsment mesterségének útján az Aspose.Tasks for .NET segítségével. Ebben az átfogó oktatósorozatban elmélyülünk ennek a hatékony eszköznek a részleteiben, lefedve a témák széles skáláját az alapvető mentési lehetőségektől a fejlett funkciókig, a naptár- és ütemezési feladatokig, a projektmenedzsment technikákig és azon túl. Akár tapasztalt szakember, akár újonc, ezek a lépésről‑lépésre útmutatók felhatalmazzák Önt, hogy eligazodjon az Aspose.Tasks for .NET összetettségeiben, és növelje készségeit és hatékonyságát a projektmenedzsmentben. Fedezzük fel együtt az Aspose.Tasks teljes potenciálját!
 
 Az alábbiakban néhány hasznos forrásra mutató hivatkozás található:
  
@@ -108,9 +103,8 @@ Az alábbiakban néhány hasznos forrásra mutató hivatkozás található:
 - [Aspose.Tasks licenckezelés](./net/license-management/)
 
 ### Aspose.Tasks Java‑hoz oktatóanyagok
-{{% alert color="primary" %}}
-Üdvözöljük a fejlett Java projektmenedzsment kapujában! Induljon el egy úton az Aspose.Tasks for Java segítségével, ahol átfogó oktatóanyagaink és példáink újradefiniálják a projektfolyamatok kezelését. A naptárkivételektől a zökkenőmentes VBA integrációig számos erőforrást állítottunk össze, hogy minden szintű fejlesztőt felhatalmazzunk. Csatlakozzon hozzánk, miközben elmélyülünk a projektmenedzsment részleteiben, lépésről‑lépésre útmutatást nyújtunk, és felszabadítjuk az Aspose.Tasks for Java teljes potenciálját. Készüljön fel projektjei optimalizálására, munkafolyamatok egyszerűsítésére, és Java fejlesztői készségei fejlesztésére!
-{{% /alert %}}
+> [!NOTE]
+> Üdvözöljük a fejlett Java projektmenedzsment kapujában! Induljon el egy úton az Aspose.Tasks for Java segítségével, ahol átfogó oktatóanyagaink és példáink újradefiniálják a projektfolyamatok kezelését. A naptárkivételektől a zökkenőmentes VBA integrációig számos erőforrást állítottunk össze, hogy minden szintű fejlesztőt felhatalmazzunk. Csatlakozzon hozzánk, miközben elmélyülünk a projektmenedzsment részleteiben, lépésről‑lépésre útmutatást nyújtunk, és felszabadítjuk az Aspose.Tasks for Java teljes potenciálját. Készüljön fel projektjei optimalizálására, munkafolyamatok egyszerűsítésére, és Java fejlesztői készségei fejlesztésére!
 
 Az alábbiakban néhány hasznos forrásra mutató hivatkozás található:
 
@@ -195,10 +189,3 @@ V: Engedélyezze a “Risk Analysis” nézetet a PDF beállításokban; az API 
 **Utoljára frissítve:** 2026-11-06  
 **Tesztelve:** Aspose.Tasks 24.11 (összes támogatott platform)  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

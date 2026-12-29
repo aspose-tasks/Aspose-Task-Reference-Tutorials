@@ -41,10 +41,6 @@ url: /de/java/resource-management/read-timephased-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeitphasenbezogene Daten für Ressourcen in Aspose.Tasks
 
 ## Einführung
@@ -168,11 +164,3 @@ In diesem Tutorial haben wir gelernt, wie man **get resource by id** verwendet u
 - [Ressource zum Projekt hinzufügen mit Aspose.Tasks für Java](/tasks/java/resource-management/create-resources/)
 - [MS Project‑Ressourcenkosten mit Aspose.Tasks für Java verwalten](/tasks/java/resource-management/resource-cost/)
 - [Arbeitswochen in Java aus dem MS Project‑Kalender mit Aspose.Tasks lesen](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

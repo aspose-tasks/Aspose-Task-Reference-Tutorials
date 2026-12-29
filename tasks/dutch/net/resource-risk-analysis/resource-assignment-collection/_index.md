@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/resource-risk-analysis/resource-assignment-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verzameling van resourcetoewijzingen in Aspose.Tasks
 
 ## Invoering
@@ -100,9 +96,3 @@ A: Ja, Aspose.Tasks voor .NET ondersteunt verschillende versies van Microsoft Pr
  A: Ja, er zijn tijdelijke licenties beschikbaar voor evaluatiedoeleinden. Je kunt er een krijgen van[hier](https://purchase.aspose.com/temporary-license/).
 ### Vraag: Waar kan ik een volledige licentie kopen voor Aspose.Tasks voor .NET?
  A: U kunt een volledige licentie kopen in de Aspose online winkel[hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

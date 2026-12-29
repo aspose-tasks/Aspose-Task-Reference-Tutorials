@@ -58,10 +58,6 @@ url: /ko/java/project-configuration/create-save-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose 사용 방법: 빈 프로젝트를 생성하고 스트림에 저장하기
 
 ## 소개
@@ -188,11 +184,3 @@ A: `Xml` 형식으로 저장할 때 라이브러리가 공식 스키마에 대�
 - [Aspose.Tasks for Java를 사용하여 MS Project에서 프로젝트 시작 날짜 설정](/tasks/java/project-properties/write-project-info/)
 - [Aspose.Tasks로 프로젝트를 PDF로 저장하는 방법 – 내보내기 가이드](/tasks/java/project-file-operations/save-as-pdf/)
 - [Aspose.Tasks로 프로젝트 생성 – 새 작업 속성 설정](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

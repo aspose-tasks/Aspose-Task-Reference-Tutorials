@@ -7,10 +7,6 @@ weight: 24
 url: /hu/net/project-management-integration/project-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Views testreszabása az Aspose.Tasks programban
 
 ## Bevezetés
@@ -66,9 +62,3 @@ A testreszabott projektnézeteket integrálhatja az Aspose.Tasks for .NET-nek a 
  Igen, az Aspose.Tasks for .NET átfogó dokumentációt és támogatást nyújt rajta keresztül[fórum](https://forum.aspose.com/c/tasks/15) és[dokumentációs portál](https://reference.aspose.com/tasks/net/).
 ### 5. Vásárlás előtt kipróbálhatom az Aspose.Tasks for .NET programot?
  Igen, igénybe veheti a[ingyenes próbaverzió](https://releases.aspose.com/) Az Aspose.Tasks for .NET számára, hogy a vásárlási döntés meghozatala előtt értékelje szolgáltatásait és képességeit.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

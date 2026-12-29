@@ -7,10 +7,6 @@ weight: 28
 url: /zh/net/tasks-project-management/group-criterion-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 管理 MS 项目组标准
 
 ## 介绍
@@ -132,9 +128,3 @@ foreach (var criterion in criteria)
 ### Q5：如果我遇到任何问题，如何获得支持？
 
 答：如果您有任何疑问或遇到任何问题，您可以从 Aspose.Tasks 论坛寻求支持[这里](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

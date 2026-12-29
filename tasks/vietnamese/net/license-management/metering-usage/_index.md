@@ -7,10 +7,6 @@ weight: 17
 url: /vi/net/license-management/metering-usage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đo mức sử dụng dự án MS với Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -83,9 +79,3 @@ Trả lời: Có, cần có kết nối Internet để liên lạc với máy ch
 Đáp: Có, bạn có thể theo dõi việc sử dụng trong thời gian thực bằng cách kiểm tra định kỳ số tiền đã chi tiêu và số byte đã tiêu thụ.
 ### Câu hỏi: Tính năng đo mức sử dụng MS Project có sẵn trong phiên bản dùng thử không?
 Trả lời: Có, tính năng đo mức sử dụng MS Project có sẵn ở cả phiên bản dùng thử và phiên bản được cấp phép của Aspose.Tasks cho .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

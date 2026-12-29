@@ -7,10 +7,6 @@ weight: 22
 url: /id/net/project-management-integration/project-server-credentials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Kredensial MS Project Server di Aspose.Tasks
 
 ## Perkenalan
@@ -89,9 +85,3 @@ J: Tentu saja, Aspose.Tasks untuk .NET menawarkan dukungan komprehensif untuk me
 J: Ya, Aspose.Tasks untuk .NET menawarkan opsi lisensi yang fleksibel, termasuk lisensi sementara untuk tujuan uji coba dan lisensi penuh untuk penggunaan komersial.
 ### T: Di mana saya dapat mencari bantuan atau dukungan untuk Aspose.Tasks untuk .NET?
  J: Untuk pertanyaan atau bantuan apa pun mengenai Aspose.Tasks untuk .NET, Anda dapat mengunjungi forum dukungan di[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15).## Kode Sumber Lengkap
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

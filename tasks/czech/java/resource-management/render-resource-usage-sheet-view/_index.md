@@ -65,10 +65,6 @@ url: /cs/java/resource-management/render-resource-usage-sheet-view/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod MPP na PDF a vykreslení zobrazení využití zdrojů – Aspose.Tasks
 
 V tomto tutoriálu se naučíte **jak převést mpp na pdf** při vykreslování zobrazení Využití zdrojů a Listu souboru Microsoft Project. Použití Aspose.Tasks pro Java odstraňuje potřebu Microsoft Project na serveru a poskytuje rychlý, spolehlivý způsob, jak vytvářet PDF zprávy z MPP souborů. Také vám ukážeme **jak nastavit časovou osu**, aby výstup odpovídal vašim požadavkům na reportování.
@@ -182,9 +178,3 @@ A: Podpora je k dispozici prostřednictvím [fóra Aspose.Tasks](https://forum.a
 - [Vykreslení zobrazení Využití zdrojů a Listu v Aspose.Tasks](/tasks/java/resource-management/render-resource-usage-sheet-view/)
 - [Jak exportovat PDF v Aspose.Tasks – Uložit jako PDF](/tasks/java/project-file-operations/save-as-pdf/)
 - [Jak vytvořit MPP soubory pomocí Aspose.Tasks pro Java](/tasks/java/project-configuration/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

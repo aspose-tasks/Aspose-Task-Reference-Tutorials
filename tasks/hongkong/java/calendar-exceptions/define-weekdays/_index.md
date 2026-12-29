@@ -71,10 +71,6 @@ url: /zh-hant/java/calendar-exceptions/define-weekdays/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 排程非工作日 – 建立專案行事曆 Aspose
 
 ### 簡介
@@ -203,10 +199,3 @@ A: 有，您可從 [Aspose.Tasks Java 下載頁面](https://releases.aspose.com/
 - [將行事曆加入專案（使用 Aspose.Tasks for Java）](/tasks/java/calendars/create/)
 - [建立行事曆例外（Aspose for Java）](/tasks/java/calendar-exceptions/add-remove/)
 - [如何在 MS Project 中設定行事曆與定義工作日（使用 Aspose.Tasks）](/tasks/java/calendars/define-weekdays/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /zh/java/project-management/determine-version/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何获取项目版本 – Aspose Tasks Java 教程
 
 在本 **Aspose Tasks Java tutorial** 中，您将学习 **如何获取项目版本**（Microsoft Project 文件）以及 **检索最后保存日期**，使用 Aspose.Tasks for Java 库。了解文件版本和保存时间戳有助于避免兼容性问题、执行迁移策略并保持准确的审计日志。我们将逐步演示——从环境设置到打印版本和日期——让您能够自信地将此检查嵌入任何 Java 应用程序。
@@ -166,14 +162,8 @@ A: 加载旧文件后，使用 `project.save("newfile.mpp", SaveFileFormat.MPP);
 **测试环境:** Aspose.Tasks for Java 24.11  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Tasks for Java 设置 MS Project 项目开始日期](/tasks/java/project-properties/write-project-info/)
 - [使用 Aspose.Tasks for Java 读取 Microsoft Project 数据库](/tasks/java/project-data-reading/read-project-database/)
 - [使用 Aspose.Tasks for Java 将项目保存为模板、CSV 和文本](/tasks/java/project-file-operations/save-csv-text-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

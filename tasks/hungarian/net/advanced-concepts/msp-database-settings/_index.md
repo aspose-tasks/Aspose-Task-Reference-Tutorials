@@ -9,10 +9,6 @@ url: /hu/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beállítások a Microsoft Project adatbázishoz az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -129,10 +125,3 @@ A: Növelje a `ConnectTimeout` értékét a kapcsolati karakterláncban, és sz�
 **Utoljára frissítve:** 2026-03-14  
 **Tesztelve:** Aspose.Tasks 24.12 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

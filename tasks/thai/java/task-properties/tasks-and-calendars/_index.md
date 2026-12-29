@@ -9,10 +9,6 @@ url: /th/java/task-properties/tasks-and-calendars/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มงานลงในโครงการและจัดการปฏิทินด้วย Aspose.Tasks สำหรับ Java
 
 ## Introduction
@@ -112,10 +108,3 @@ Congratulations! You’ve successfully learned how to **add task to project**, c
 **อัปเดตล่าสุด:** 2026-02-28  
 **ทดสอบกับ:** Aspose.Tasks for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /tr/net/rate-recurring-tasks/split-part-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Bölünmüş Parçaların MS Projesini Toplayın
 
 ## giriiş
@@ -72,9 +68,3 @@ C: Aspose.Tasks, MS Project dosyalarının çeşitli sürümlerini destekleyerek
  C: Geçici lisanslar şuradan alınabilir:[Burada](https://purchase.aspose.com/temporary-license/) kısa süreli kullanım için.
 ### S: Aspose.Tasks ile ilgili nereden yardım veya destek alabilirim?
  C: Aspose.Tasks forumunu ziyaret edebilirsiniz.[Burada](https://forum.aspose.com/c/tasks/15)topluluktan veya Aspose destek ekibinden yardım istemek için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

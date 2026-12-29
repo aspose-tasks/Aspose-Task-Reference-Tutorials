@@ -33,10 +33,6 @@ url: /ja/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks で共有リソース割り当てを読み取る
 
 ## はじめに
@@ -132,15 +128,8 @@ A: はい、Aspose.Tasks フォーラム [here](https://forum.aspose.com/c/tasks
 **テスト環境:** Aspose.Tasks for Java 24.12  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [割り当ての変更方法 – Aspose で共有リソースを読み取る](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Aspose.Tasks でリソース割り当てを作成する](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks でリソース割り当てにメモを追加する](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /hu/net/saving-options/svg-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könnyű SVG-generálás az Aspose.Tasks-hoz
 
 ## Bevezetés
@@ -72,9 +68,3 @@ V: Igen, az Aspose.Tasks kiterjedt testreszabási lehetőségeket kínál az SVG
 
 ### K: Elérhető technikai támogatás az Aspose.Tasks felhasználók számára?
 V: Igen, a felhasználók hozzáférhetnek a technikai támogatáshoz az Aspose.Tasks fórumon keresztül, vagy közvetlenül a támogatási csapattal fordulhatnak segítségért bármilyen kérdéssel vagy problémával kapcsolatban.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

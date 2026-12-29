@@ -7,10 +7,6 @@ weight: 16
 url: /id/net/task-table-management/task-baselines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Dasar Tugas di Aspose.Tasks untuk .NET
 
 ## Perkenalan
@@ -78,9 +74,3 @@ J: Aspose.Tasks kompatibel dengan beberapa kerangka .NET, memberikan fleksibilit
  J: Jelajahi[dokumentasi](https://reference.aspose.com/tasks/net/) untuk berbagai tutorial tentang fitur Aspose.Tasks.
 ### T: Di mana saya dapat membeli Aspose.Tasks untuk .NET?
  J: Anda dapat dengan mudah membeli Aspose.Tasks[Di Sini](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

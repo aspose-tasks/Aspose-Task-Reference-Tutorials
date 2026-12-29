@@ -41,10 +41,6 @@ url: /zh-hant/java/task-links/identify-cross-project-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 識別 Aspose.Tasks 中的跨專案任務
 
 ## 介紹
@@ -143,11 +139,3 @@ A: 請造訪 Aspose.Tasks 支援論壇 **[此處](https://forum.aspose.com/c/tas
 - [在 Aspose.Tasks 中建立專案管理任務相依性](/tasks/java/task-links/create-task-link/)
 - [在 Aspose.Tasks 中設定專案開始日期與管理父子任務](/tasks/java/task-properties/parent-child-tasks/)
 - [建立 MPP 專案 Java – 使用 Aspose.Tasks 變更任務進度](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/resource-risk-analysis/managing-resource-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý bộ sưu tập tài nguyên dự án trong Aspose.Tasks
 
 ## Giới thiệu
@@ -105,9 +101,3 @@ Trả lời: Có, Aspose.Tasks hỗ trợ đa luồng, cho phép thực hiện c
 ### Câu hỏi: Người dùng Aspose.Tasks có được hỗ trợ kỹ thuật không?
 
  Trả lời: Có, người dùng Aspose.Tasks có thể truy cập hỗ trợ kỹ thuật thông qua diễn đàn[đây](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

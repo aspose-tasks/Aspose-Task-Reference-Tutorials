@@ -12,10 +12,6 @@ weight: 19
 
 Let's produce final translation.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中的 Microsoft Project 数据库设置
 
 ## 介绍
@@ -132,10 +128,3 @@ A5：请访问 [here](https://reference.aspose.com/tasks/net/) 查看完整文�
 **最后更新：** 2026-03-14  
 **测试环境：** Aspose.Tasks 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

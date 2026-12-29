@@ -7,10 +7,6 @@ weight: 10
 url: /es/net/saving-options/html-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guarde MS Project como HTML con Aspose.Tasks
 
 ## Introducción
@@ -63,9 +59,3 @@ R: Sí, Aspose.Tasks admite una amplia gama de versiones de archivos de Microsof
 R: Por supuesto, puedes extraer e incluir páginas o secciones específicas de tu proyecto según tus requisitos.
 ### P: ¿Existe una versión de prueba disponible para Aspose.Tasks?
 R: Sí, puede acceder a una prueba gratuita de Aspose.Tasks para explorar sus funciones antes de realizar una compra.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

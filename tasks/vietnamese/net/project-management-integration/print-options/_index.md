@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/project-management-integration/print-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định cấu hình tùy chọn in dự án MS trong Aspose.Tasks
 
 ## Giới thiệu
@@ -67,9 +63,3 @@ Trả lời: Có, Aspose.Tasks cho .NET được thiết kế để hỗ trợ �
  Đáp: Có, người dùng có thể tiếp cận hỗ trợ kỹ thuật toàn diện thông qua[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15), nơi họ có thể tìm kiếm sự trợ giúp và hướng dẫn từ các chuyên gia.
 ### Câu hỏi: Tôi có thể đánh giá Aspose.Tasks cho .NET trước khi mua hàng không?
  Đ: Chắc chắn rồi! Bạn có thể tận dụng bản dùng thử miễn phí Aspose.Tasks cho .NET từ[đây](https://releases.aspose.com/) để khám phá các tính năng và chức năng của nó trước khi đưa ra cam kết.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

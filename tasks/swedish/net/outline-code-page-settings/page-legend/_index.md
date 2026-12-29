@@ -7,10 +7,6 @@ weight: 18
 url: /sv/net/outline-code-page-settings/page-legend/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera MS Project Legends i Aspose.Tasks
 
 ## Introduktion
@@ -91,9 +87,3 @@ S: Tillfälliga licenser ger full tillgång till Aspose.Tasks för .NET-funktion
 S: Absolut, Aspose.Tasks för .NET erbjuder omfattande anpassningsalternativ, så att du kan skräddarsy sidförklaringar efter dina specifika projektkrav.
 ### F: Var kan jag hitta support- eller communityforum för Aspose.Tasks för .NET?
  S: Du kan söka stöd och engagera dig i samhället på[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15), där du kan hitta svar på frågor och interagera med andra utvecklare.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

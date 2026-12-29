@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/vba-module-reference/vba-projects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 輕鬆掌握 VBA 項目
 
 ## 介紹
@@ -85,9 +81,3 @@ foreach (var reference in project.VbaProject.References)
 答：您可以獲得臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
 ### Q：哪裡可以購買 Aspose.Tasks？
 A：購買Aspose.Tasks[這裡](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

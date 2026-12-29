@@ -49,10 +49,6 @@ url: /ar/java/task-baselines/baseline-task-scheduling/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة الخط الأساسي وجدولة المهام باستخدام Aspose.Tasks
 
 في هذا الدليل ستكتشف **كيفية قراءة الخط الأساسي** ومعلوماته وجدولة المهام برمجيًا باستخدام Aspose.Tasks for Java. بحلول نهاية البرنامج التعليمي، ستكون قادرًا على التقاط خطة المشروع الأصلية، مقارنتها بالتقدم الفعلي، وإنشاء تقارير الفروقات — كل ذلك دون الحاجة إلى تثبيت Microsoft Project.
@@ -168,10 +164,3 @@ System.out.println("Baseline Finish: " + baseline.getFinish());
 - [إنشاء قائمة مهام Java – خط أساسي لمشروع MS باستخدام Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
 - [كيفية تعيين مدة الخط الأساسي في Aspose.Tasks for Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [إنشاء مشروع MPP Java – تغيير تقدم المهمة باستخدام Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

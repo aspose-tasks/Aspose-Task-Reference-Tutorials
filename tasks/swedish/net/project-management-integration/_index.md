@@ -7,12 +7,7 @@ weight: 27
 url: /sv/net/project-management-integration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Projektledning och integration
-
 
 ## Introduktion
 
@@ -68,9 +63,3 @@ Lär dig hur du hanterar MS Project Server-uppgifter sömlöst med Aspose.Tasks 
 Lås upp sömlös MS Project Server-hantering med Aspose.Tasks för .NET. Automatisera projektuppgifter utan ansträngning.
 ### [Anpassa MS Project Views i Aspose.Tasks](./project-views/)
 Lär dig hur du anpassar MS Project-vyer med Aspose.Tasks för .NET. Följ vår steg-för-steg-guide för effektiv visualisering av projektledning.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

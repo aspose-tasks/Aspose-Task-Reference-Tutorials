@@ -39,10 +39,6 @@ url: /tr/java/project-file-operations/custom-views/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Projeye Görünüm Ekleme
 
 ## Giriş
@@ -195,11 +191,3 @@ System.out.println("Parent Project of the view: " + view.getParentProject().get(
 - [MPP Dosyası Oluşturma – Boş Projeyi MPP Formatında Oluşturma ve Kaydetme Aspose.Tasks ile](/tasks/java/project-configuration/create-save-mpp/)
 - [Aspose.Tasks’te Gantt Şeması Görünümü için Veri Dizinini Ayarlama](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Java’da MPP Dosyası Yükleme - Aspose.Tasks ile Proje Özelliklerini Yönetme](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

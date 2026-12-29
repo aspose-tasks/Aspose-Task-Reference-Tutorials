@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/project-management-integration/primavera-xml-reader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση του MS Project Primavera XML Reader στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -64,9 +60,3 @@ foreach (var projectUid in projectUids)
  Α: Ναι, οι προσωρινές άδειες είναι διαθέσιμες για αγορά[εδώ](https://purchase.aspose.com/temporary-license/).
 ### Ε: Πού μπορώ να βρω ολοκληρωμένη τεκμηρίωση για το Aspose.Tasks;
  Α: Μπορείτε να ανατρέξετε στη λεπτομερή τεκμηρίωση[εδώ](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

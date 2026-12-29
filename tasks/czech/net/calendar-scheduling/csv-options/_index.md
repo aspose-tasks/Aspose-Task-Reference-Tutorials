@@ -51,10 +51,6 @@ url: /cs/net/calendar-scheduling/csv-options/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportovat zdroje do CSV pomocí Aspose.Tasks
 
 ## Úvod
@@ -184,8 +180,6 @@ A: Můžete navštívit [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15
 **Testováno s:** Aspose.Tasks 24.10 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 ```
@@ -195,8 +189,3 @@ project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 - [Snadno spravovat zdroje MS Project pomocí Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
 - [Mistrovství v datech projektu s Aspose.Tasks](/tasks/net/project-management-integration/project-data/)
 - [Možnosti formátů souborů Aspose.Tasks](/tasks/net/file-format-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

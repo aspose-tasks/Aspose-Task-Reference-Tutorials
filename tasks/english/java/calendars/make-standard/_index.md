@@ -76,10 +76,6 @@ url: /java/calendars/make-standard/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to add default calendar aspose.tasks in Java
 
 ## Introduction
@@ -196,10 +192,3 @@ A: Yes, you can explore a free trial version available on the [Aspose website](h
 - [Add calendar to project with Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [How to Set Project Calendar Java with Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Create Custom Calendar Exceptions with Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

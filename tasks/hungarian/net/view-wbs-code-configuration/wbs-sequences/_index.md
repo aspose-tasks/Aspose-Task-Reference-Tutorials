@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/view-wbs-code-configuration/wbs-sequences/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WBS szekvenciák elsajátítása az Aspose.Tasks segítségével .NET-hez
 
 ## Bevezetés
@@ -80,9 +76,3 @@ Teljesen! Az Aspose.Tasks rugalmasságot biztosít a WBS-kódok projektkövetelm
  Meglátogatni a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) kapcsolatba lépni a közösséggel és segítséget kérni.
 ### Vannak ideiglenes licencek?
  Igen, megszerezheti a[ideiglenes engedély](https://purchase.aspose.com/temporary-license/) tesztelési célokra.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

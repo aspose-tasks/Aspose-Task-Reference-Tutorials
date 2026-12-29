@@ -7,12 +7,7 @@ weight: 36
 url: /nl/net/license-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Licentiebeheer
-
 
 ## Invoering
 
@@ -41,9 +36,3 @@ Klaar om je Aspose.Tasks-vaardigheden te verbeteren? Duik in onze tutorials en o
 Leer hoe u Aspose.Tasks-licenties in .NET-applicaties naadloos kunt beheren met behulp van op bestanden of streams gebaseerde benaderingen.
 ### [Gebruik meten in Aspose.Tasks](./metering-usage/)
 Leer hoe u uw MS Project-gebruik effectief kunt monitoren en optimaliseren met Aspose.Tasks voor .NET. Stap-voor-stap handleiding voor efficiënt projectmanagement.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

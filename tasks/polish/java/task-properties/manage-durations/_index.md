@@ -10,10 +10,6 @@ url: /pl/java/task-properties/manage-durations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj zadanie do projektu i zarządzaj czasami trwania przy użyciu Aspose.Tasks
 
 ## Wprowadzenie
@@ -138,10 +134,3 @@ O: API wyrzuci `ArgumentOutOfRangeException`. Zawsze waliduj, aby wynikowy czas 
 **Ostatnia aktualizacja:** 2026-02-20  
 **Testowane z:** Aspose.Tasks for Java (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

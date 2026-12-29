@@ -68,10 +68,6 @@ url: /ar/java/project-data-reading/read-specific-gantt-chart-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير مخطط جانت إلى PDF في Java – استخراج بيانات محددة
 
 ## مقدمة
@@ -204,8 +200,6 @@ project.save(dataDir + "ExportedGantt.pdf", options);
 **تم الاختبار مع:** Aspose.Tasks for Java 24.12  
 **المؤلف:** Aspose  
 
-
-
 ```java
 import com.aspose.tasks.DateLabel;
 import com.aspose.tasks.DayType;
@@ -277,11 +271,3 @@ System.out.println("BottomTimescaleTier.Count: " + view.getBottomTimescaleTier()
 - [كيفية حفظ المشروع كملف PDF باستخدام Aspose.Tasks – دليل التصدير](/tasks/java/project-file-operations/save-as-pdf/)
 - [إنشاء PDF للمشروع – تخصيص مقياس الوقت في مخطط جانت](/tasks/java/project-file-operations/set-time-scale-count/)
 - [تصدير المشروع إلى PDF وتقليل الفجوة بين قائمة المهام وتذييل الصفحة في Aspose.Tasks](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

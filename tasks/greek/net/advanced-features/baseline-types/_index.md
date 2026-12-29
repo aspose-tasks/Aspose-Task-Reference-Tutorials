@@ -16,10 +16,6 @@ url: /el/net/advanced-features/baseline-types/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαφορετικοί Τύποι Βάσεων Αναφοράς στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -111,10 +107,3 @@ A: Ναι, μπορείτε να εξερευνήσετε το Aspose.Tasks μέ
 **Τελευταία Ενημέρωση:** 2026-04-30  
 **Δοκιμάστηκε Με:** Aspose.Tasks for .NET (latest stable release)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

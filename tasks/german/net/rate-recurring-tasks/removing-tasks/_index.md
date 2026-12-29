@@ -7,10 +7,6 @@ weight: 15
 url: /de/net/rate-recurring-tasks/removing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entfernen von MS Project-Aufgaben mit Aspose.Tasks
 
 ## Einführung
@@ -81,9 +77,3 @@ A: Aspose.Tasks bietet robuste Funktionalität zum Rückgängigmachen von Vorgä
 A: Absolut, Aspose.Tasks bietet umfassende Unterstützung für komplexe Projektstrukturen und ermöglicht Ihnen die einfache Bearbeitung von Aufgaben, Ressourcen und anderen Projektelementen.
 ### F: Gibt es eine Testversion für Aspose.Tasks?
  A: Ja, Sie können eine kostenlose Testversion von Aspose.Tasks herunterladen[Hier](https://releases.aspose.com/tasks/net/) um die Funktionen zu erkunden, bevor Sie einen Kauf tätigen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

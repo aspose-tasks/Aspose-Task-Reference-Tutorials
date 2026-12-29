@@ -58,10 +58,6 @@ url: /zh-hant/java/resource-assignments/add-extended-attributes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通使用 Aspose.Tasks for Java 操作 MS Project
 
 ## 簡介
@@ -170,14 +166,8 @@ project.save(dataDir + "project3.xml", SaveFileFormat.Xml);
 **測試環境：** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何在 Aspose.Tasks 中為資源指派新增備註](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [如何在 Aspose.Tasks 中讀取與寫入資源指派的費率比例](/tasks/java/resource-assignments/read-write-rate-scale/)
 - [如何在 Aspose.Tasks 中將資源加入專案並處理平衡延遲屬性](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

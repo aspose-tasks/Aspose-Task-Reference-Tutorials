@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/saving-options/primavera-xml-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu dự án MS trong Primavera XML cho Aspose.Tasks
 
 ## Giới thiệu
@@ -62,9 +58,3 @@ Trả lời: Có, Aspose.Tasks for .NET hỗ trợ tích hợp với nhiều cô
  Trả lời: Có nhiều tùy chọn cấp phép khác nhau, bao gồm cả giấy phép tạm thời, cho Aspose.Tasks for .NET. Khám phá chi tiết cấp phép[đây](https://purchase.aspose.com/buy).
 ### Câu hỏi: Tôi có thể tùy chỉnh các tùy chọn lưu cho định dạng Primavera XML không?
 Trả lời: Có, Aspose.Tasks for .NET cung cấp tính linh hoạt trong việc định cấu hình các tùy chọn lưu, cho phép tùy chỉnh theo yêu cầu cụ thể của dự án.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

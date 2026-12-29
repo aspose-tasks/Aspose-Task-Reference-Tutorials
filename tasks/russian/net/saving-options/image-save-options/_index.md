@@ -7,12 +7,7 @@ weight: 11
 url: /ru/net/saving-options/image-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Параметры сохранения изображения MS Project для Aspose.Tasks
-
 
 ## Введение
 В мире разработки программного обеспечения эффективное решение проектных задач имеет решающее значение для успешного управления проектами. Aspose.Tasks for .NET предлагает мощное решение для разработчиков, работающих с файлами Microsoft Project, позволяющее им беспрепятственно манипулировать, конвертировать и управлять задачами проекта в своих .NET-приложениях.
@@ -82,9 +77,3 @@ Aspose.Tasks для .NET упрощает процесс работы с фай�
 О: Да, вы можете настроить параметры сохранения изображений в соответствии с вашими конкретными требованиями, например, отрегулировать размер страницы, разрешение или формат вывода.
 ### Вопрос 5: Где я могу найти поддержку Aspose.Tasks для .NET?
  О: Вы можете найти поддержку и помощь по Aspose.Tasks для .NET на сайте[Форум](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

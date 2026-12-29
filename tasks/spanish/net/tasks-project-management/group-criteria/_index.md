@@ -7,10 +7,6 @@ weight: 27
 url: /es/net/tasks-project-management/group-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulación de los criterios del grupo de proyectos de MS en Aspose.Tasks
 
 ## Introducción
@@ -84,9 +80,3 @@ Por supuesto, Aspose.Tasks proporciona amplias funcionalidades para manipular lo
 Sí, Aspose.Tasks admite múltiples plataformas .NET, incluidas .NET Framework, .NET Core y .NET Standard.
 ### ¿Existe un foro comunitario para Aspose.Tasks donde pueda buscar ayuda?
  Sí, puedes visitar el[Foro Aspose.Tasks](https://forum.aspose.com/c/tasks/15) para hacer preguntas, compartir conocimientos y colaborar con otros usuarios.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

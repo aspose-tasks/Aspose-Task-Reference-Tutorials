@@ -10,10 +10,6 @@ url: /de/java/task-properties/manage-task-cost/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektkostenabweichung mit Aspose.Tasks berechnen
 
 ## Einführung
@@ -134,10 +130,3 @@ A: Besuchen Sie das Support‑Forum **[hier](https://forum.aspose.com/c/tasks/15
 **Zuletzt aktualisiert:** 2026-02-20  
 **Getestet mit:** Aspose.Tasks for Java 24.12 (aktuell zum Zeitpunkt der Erstellung)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

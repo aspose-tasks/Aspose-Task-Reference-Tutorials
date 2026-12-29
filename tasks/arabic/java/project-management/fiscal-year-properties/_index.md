@@ -13,10 +13,6 @@ url: /ar/java/project-management/fiscal-year-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ XML وإدارة السنة المالية في Aspose.Tasks
 
 ## المقدمة
@@ -130,10 +126,3 @@ System.out.println("Process completed Successfully");
 **آخر تحديث:** 2026-04-01  
 **تم الاختبار باستخدام:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

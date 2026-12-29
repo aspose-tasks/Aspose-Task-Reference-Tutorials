@@ -63,10 +63,6 @@ url: /th/java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คำนวณงานล่วงเวลาให้กับทรัพยากรด้วย Aspose.Tasks
 
 ## บทนำ
@@ -175,10 +171,3 @@ A: ทุกเวอร์ชันล่าสุด (2022‑2025) รอง�
 - [เพิ่มทรัพยากรลงในโครงการด้วย Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [การตรวจสอบต้นทุนโครงการด้วย Aspose.Tasks - งานล่วงเวลาและงาน](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [จัดการต้นทุนทรัพยากร MS Project ด้วย Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

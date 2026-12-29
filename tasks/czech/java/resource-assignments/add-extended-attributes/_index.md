@@ -61,10 +61,6 @@ url: /cs/java/resource-assignments/add-extended-attributes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání manipulace s MS Project pomocí Aspose.Tasks pro Java
 
 ## Úvod
@@ -173,15 +169,8 @@ A: Ano, dočasné licence jsou k dispozici pro krátkodobé použití. Získáte
 **Testováno s:** Aspose.Tasks pro Java 24.12 (nejnovější v době psaní)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak přidat poznámky k přiřazením zdrojů v Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Jak číst a zapisovat měřítko sazby pro přiřazení zdrojů v Aspose.Tasks](/tasks/java/resource-assignments/read-write-rate-scale/)
 - [Jak přidat zdroj do projektu a spravovat vlastnosti zpoždění vyrovnání v Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

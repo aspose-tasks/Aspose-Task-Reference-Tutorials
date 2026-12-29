@@ -7,10 +7,6 @@ weight: 17
 url: /pt/net/text-view-configuration/usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurando visualizações de uso em Aspose.Tasks
 
 ## Introdução
@@ -78,9 +74,3 @@ Parabéns! Você configurou com êxito as visualizações de uso em Aspose.Tasks
  Sim, explore a avaliação gratuita[aqui](https://releases.aspose.com/).
 ### P: Precisa de suporte ou tem dúvidas?
  Visite o fórum de suporte[aqui](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

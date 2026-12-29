@@ -7,10 +7,6 @@ weight: 17
 url: /cs/net/resource-risk-analysis/resource-view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobte si sloupce zobrazení zdrojů MS Project v Aspose.Tasks
 
 ## Úvod
@@ -100,9 +96,3 @@ Aspose.Tasks rozhodně poskytuje rozsáhlé možnosti formátování pro vylepš
 Ano, můžete aktualizovat a znovu vytvořit vlastní pohled, kdykoli se změní podkladová data projektu.
 ### Podporuje Aspose.Tasks vývoj napříč platformami?
 Aspose.Tasks for .NET primárně cílí na platformy .NET, ale jsou k dispozici i verze pro Javu a další platformy.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /nl/net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheersing van de afhandeling van werkeenheden in Aspose.Tasks
 
 ## Invoering
@@ -63,9 +59,3 @@ Concluderend stelt Aspose.Tasks voor .NET ontwikkelaars in staat om werkeenheden
  Verkrijg een tijdelijke licentie voor Aspose.Tasks door naar de[tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 ### Welke voordelen biedt Aspose.Tasks voor het omgaan met werkeenheden?
 Aspose.Tasks biedt een robuuste set functionaliteiten voor het werken met werkeenheden, waardoor nauwkeurige controle over projecttijdlijnen, toewijzing van middelen en algemeen projectbeheer mogelijk wordt.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

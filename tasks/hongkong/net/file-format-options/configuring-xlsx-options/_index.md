@@ -7,10 +7,6 @@ weight: 11
 url: /zh-hant/net/file-format-options/configuring-xlsx-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks for .NET 中設定 MS Project XLSX 選項
 
 ## 介紹
@@ -96,9 +92,3 @@ project.Save("OutputFile.xlsx", options);
 ### Q：是否有任何臨時許可證選項可用於測試目的？
 
 答：是的，您可以從以下機構獲得臨時許可證：[Aspose.Tasks 臨時授權頁面](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

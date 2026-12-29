@@ -70,10 +70,6 @@ url: /hi/java/formulas/write-read-formulas/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे बनाएं कस्टम फ़ील्ड Aspose और प्रोजेक्ट फ़ाइल सहेजें
 
 ## परिचय
@@ -186,11 +182,3 @@ A: समुदाय सहायता के लिए [Aspose.Tasks communit
 - [MPP फ़ाइल कैसे बनाएं – Aspose.Tasks के साथ MPP फ़ॉर्मेट में खाली प्रोजेक्ट बनाएं और सहेजें](/tasks/java/project-configuration/create-save-mpp/)
 - [Aspose.Tasks के साथ प्रोजेक्ट कैसे बनाएं – नई टास्क एट्रिब्यूट सेट करें](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Aspose.Tasks for Java के साथ विस्तारित टास्क एट्रिब्यूट पढ़ें](/tasks/java/task-properties/extended-task-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

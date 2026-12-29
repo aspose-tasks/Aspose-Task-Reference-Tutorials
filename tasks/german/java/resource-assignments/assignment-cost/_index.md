@@ -54,10 +54,6 @@ url: /de/java/resource-assignments/assignment-cost/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Varianz berechnet und Zuweisungskosten mit Aspose.Tasks verwaltet
 
 ## Einführung
@@ -179,15 +175,8 @@ A: Die Bibliothek speichert rohe numerische Werte; Sie müssen etwaige erforderl
 **Getestet mit:** Aspose.Tasks für Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Verwalten des Zuweisungsbudgets Java mit Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Verwalten von MS‑Project‑Ressourcenkosten mit Aspose.Tasks für Java](/tasks/java/resource-management/resource-cost/)
 - [Ressourcen‑Zuweisungen in Aspose.Tasks erstellen](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

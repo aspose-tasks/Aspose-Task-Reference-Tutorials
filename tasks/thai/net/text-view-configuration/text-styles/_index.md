@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/text-view-configuration/text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้การปรับแต่งสไตล์ข้อความใน Aspose.Tasks
 
 ## การแนะนำ
@@ -71,9 +67,3 @@ project.Save(DataDir + "CustomizeTextStyle_out.pdf", options);
 ใช่ Aspose.Tasks รองรับรูปแบบเอาต์พุตที่หลากหลาย เช่น XLSX, PNG และ HTML ปรับตัวเลือกการบันทึกให้เหมาะสม
 ### มีชุมชนที่ฉันสามารถขอความช่วยเหลือหรือแบ่งปันประสบการณ์ที่เกี่ยวข้องกับ Aspose.Tasks ได้หรือไม่?
  อย่างแน่นอน เชิญเยี่ยมชม.[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15) สำหรับการสนับสนุนและการอภิปรายของชุมชน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

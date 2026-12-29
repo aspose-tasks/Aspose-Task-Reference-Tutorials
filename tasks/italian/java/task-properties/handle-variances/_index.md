@@ -33,10 +33,6 @@ Also keep code block placeholders unchanged.
 
 Let's craft translation.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta la data di inizio del progetto e gestisci le variazioni delle attività Aspose.Tasks
 
 ## Introduzione
@@ -139,13 +135,6 @@ Per supporto e discussioni, visita il forum di Aspose.Tasks **[qui](https://foru
 
 ### Posso scaricare Aspose.Tasks per Java?
 Sì, scarica l'ultima versione di Aspose.Tasks per Java **[qui](https://releases.aspose.com/tasks/java/)**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

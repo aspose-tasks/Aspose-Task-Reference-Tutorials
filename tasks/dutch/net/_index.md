@@ -9,10 +9,6 @@ url: /nl/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Project opslaan als PDF met Aspose.Tasks voor .NET – Uitgebreide tutorials
 
 ## Introduction
@@ -78,13 +74,6 @@ Verken Aspose.Tasks bestandsformaat‑opties en beheer het configureren van XAML
 Ontdek hoe je de beveiliging van je Microsoft Project‑PDF's kunt verbeteren met Aspose.Tasks voor .NET. Leer digitale handtekening‑ en encryptietechnieken.
 ### [Aspose.Tasks License Management](./license-management/)
 Ontgrendel de kracht van Aspose.Tasks voor .NET met onze uitgebreide tutorials. Beheer licenties en optimaliseer het gebruik van MS Project voor efficiënt projectmanagement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

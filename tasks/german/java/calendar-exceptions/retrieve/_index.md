@@ -69,10 +69,6 @@ url: /de/java/calendar-exceptions/retrieve/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Kalenderausnahmen in Java mit Aspose.Tasks abruft
 
 ## Einführung
@@ -181,13 +177,6 @@ In diesem **asp tasks java tutorial** haben wir gelernt, wie man Kalenderausnahm
 **Getestet mit:** Aspose.Tasks für Java 24.11  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 ```
@@ -215,11 +204,3 @@ for (Calendar cal : project.getCalendars()) {
 - [Benutzerdefinierte Kalenderausnahmen mit Aspose.Tasks für Java erstellen](/tasks/java/calendar-exceptions/)
 - [Wie man Aspose.Tasks verwendet, um MS‑Project‑Kalenderinformationen abzurufen](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Wie man Arbeitswochen in Java aus dem MS‑Project‑Kalender mit Aspose.Tasks liest](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

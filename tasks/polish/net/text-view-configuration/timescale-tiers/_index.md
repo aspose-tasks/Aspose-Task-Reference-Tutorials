@@ -7,10 +7,6 @@ weight: 16
 url: /pl/net/text-view-configuration/timescale-tiers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurowanie warstw skali czasowej wykresu Gantta w Aspose.Tasks
 
 ## Wstęp
@@ -92,9 +88,3 @@ Absolutnie Aspose.Tasks zapewnia szerokie opcje dostosowywania widoku Wykres Gan
 Z pewnością możesz eksplorować różne formaty i style reprezentacji skali czasu, aby najlepiej dopasować je do kontekstu projektu.
 ### Czy istnieje forum społecznościowe dla wsparcia Aspose.Tasks?
  Tak, odwiedź[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) za wsparcie społeczności i dyskusje.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

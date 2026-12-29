@@ -9,10 +9,6 @@ url: /ru/net/advanced-concepts/nullable-booleans/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать nullable‑bool в Aspose.Tasks
 
 В этом руководстве мы покажем **как использовать nullable‑bool** при работе с API Aspose.Tasks для .NET. Nullable‑bool дают три возможных состояния — `true`, `false` или *неопределено* — что особенно удобно для настроек уровня проекта, которые могут быть не явно указаны. Вы увидите, как создавать, преобразовывать и **устанавливать nullable‑bool** значения, а также почему правильная работа с nullable‑bool может предотвратить неожиданное поведение в ваших планировочных приложениях.
@@ -175,10 +171,3 @@ Console.WriteLine("Bool 2: {0} Hash Code 1: {1}", bool2.ToString(), bool2.GetHas
 **Последнее обновление:** 2026-03-14  
 **Тестировано с:** Aspose.Tasks for .NET (последний релиз)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

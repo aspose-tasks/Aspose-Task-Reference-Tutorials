@@ -9,10 +9,6 @@ url: /tr/java/task-properties/extended-task-attributes/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Microsoft Project dosyalarından Aspose.Tasks for Java ile Genişletilmiş Görev Niteliklerini Okuma
 
 ## Giriş
@@ -124,10 +120,3 @@ Tam sürümü **[buradan](https://purchase.aspose.com/buy) ** satın alabilirsin
 **Son Güncelleme:** 2026-01-28  
 **Test Edilen Versiyon:** Aspose.Tasks Java API (en son kararlı sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

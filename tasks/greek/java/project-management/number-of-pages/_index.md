@@ -15,10 +15,6 @@ url: /el/java/project-management/number-of-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετρήσετε τις σελίδες σε Java με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -131,10 +127,3 @@ iPages = project.getPageCount(0, Timescale.ThirdsOfMonths);
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Tasks 24.12 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

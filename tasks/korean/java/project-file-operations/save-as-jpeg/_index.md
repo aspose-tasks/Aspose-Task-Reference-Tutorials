@@ -36,10 +36,6 @@ url: /ko/java/project-file-operations/save-as-jpeg/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로젝트 스냅샷 JPEG 만들기 – Aspose.Tasks로 품질 조정
 
 ## 소개
@@ -137,15 +133,8 @@ A: JPEG 품질을 낮추거나 추가 `ImageSaveOptions` 설정을 통해 이미
 **테스트 환경:** Aspose.Tasks for Java 24.11  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [MPP 파일 만들기 – Aspose.Tasks로 MPP 형식의 빈 프로젝트 생성 및 저장](/tasks/java/project-configuration/create-save-mpp/)
 - [Aspose.Tasks for Java로 프로젝트를 템플릿, CSV, 텍스트로 저장](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Aspose.Tasks에서 빈 MS Project 파일 만들기](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

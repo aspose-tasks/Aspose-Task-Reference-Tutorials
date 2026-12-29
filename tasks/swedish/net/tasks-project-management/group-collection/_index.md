@@ -7,10 +7,6 @@ weight: 26
 url: /sv/net/tasks-project-management/group-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera projektsamlingar i Aspose.Tasks
 
 ## Introduktion
@@ -114,9 +110,3 @@ Aspose.Tasks för .NET riktar sig främst till .NET-ramverket, men det kan anvä
  Du kan få support för Aspose.Tasks för .NET genom[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
 ### Finns det en testversion tillgänglig för Aspose.Tasks för .NET?
  Ja, du kan ladda ner en gratis testversion av Aspose.Tasks för .NET från[hemsida](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

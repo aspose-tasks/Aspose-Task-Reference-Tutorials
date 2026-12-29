@@ -72,10 +72,6 @@ url: /zh/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks for .NET 中添加自定义属性
 
 ## 介绍
@@ -232,10 +228,3 @@ project.CustomProps.Clear();
 - [如何使用 Aspose.Tasks for .NET 读取内置项目属性](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [在 Aspose.Tasks 中管理 MS Project 属性集合](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [Aspose.Tasks 自定义字段类型 – 日历和计划](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

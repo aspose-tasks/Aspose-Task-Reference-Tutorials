@@ -66,10 +66,6 @@ url: /de/java/currency/currency-symbols/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Währungssymbol aus MPP mit Aspose.Tasks für Java
 
 ## Einleitung
@@ -166,11 +162,3 @@ A: Temporäre Lizenzen werden auf der [Aspose temporary‑license page](https://
 - [Projekt‑Eigenschaften Java – Metadaten mit Aspose.Tasks lesen](/tasks/java/project-properties/)
 - [Wie man Währung aus MS Project mit Aspose.Tasks abruft](/tasks/java/currency/currency-codes/)
 - [Projekt‑Startdatum in MS Project mit Aspose.Tasks für Java festlegen](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

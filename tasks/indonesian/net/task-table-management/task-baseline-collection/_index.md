@@ -7,10 +7,6 @@ weight: 17
 url: /id/net/task-table-management/task-baseline-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kumpulan Garis Dasar Tugas di Aspose.Tasks
 
 ## Perkenalan
@@ -74,9 +70,3 @@ J: Aspose.Tasks untuk .NET tidak menerapkan batasan ketat pada jumlah tugas, seh
 J: Tentu saja! Anda memiliki kendali penuh atas pemformatan saat mencetak detail dasar, memungkinkan Anda menyesuaikannya dengan kebutuhan spesifik Anda.
 ### T: Di mana saya dapat mencari bantuan jika saya mengalami masalah atau memiliki pertanyaan tambahan?
  J: Kunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) untuk dukungan khusus dan bantuan komunitas.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

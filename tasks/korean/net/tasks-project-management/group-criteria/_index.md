@@ -7,10 +7,6 @@ weight: 27
 url: /ko/net/tasks-project-management/group-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 MS 프로젝트 그룹 기준 조작
 
 ## 소개
@@ -84,9 +80,3 @@ Aspose.Tasks는 대용량 프로젝트 파일을 효율적으로 처리하도록
 예, Aspose.Tasks는 .NET Framework, .NET Core 및 .NET Standard를 포함한 여러 .NET 플랫폼을 지원합니다.
 ### 도움을 구할 수 있는 Aspose.Tasks 커뮤니티 포럼이 있나요?
  네, 방문하실 수 있습니다[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15) 질문하고, 지식을 공유하고, 다른 사용자와 협력할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

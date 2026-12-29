@@ -61,10 +61,6 @@ url: /id/net/calendar-scheduling/currency-symbol-positions/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menempatkan Simbol Mata Uang Setelah Jumlah di Aspose.Tasks
 
 ## Pendahuluan
@@ -168,11 +164,3 @@ Mengontrol **currency symbol after amount** merupakan bagian penting dari pelapo
 - [Mengelola Koleksi Kalender di Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-collection/)
 - [Koleksi Pengecualian Kalender di Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-exception-collection/)
 - [Menangani Tarif MS Project dengan Aspose.Tasks untuk .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

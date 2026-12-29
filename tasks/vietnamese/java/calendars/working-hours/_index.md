@@ -66,10 +66,6 @@ url: /vi/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm lịch nghỉ lễ và xác định ngày làm việc
 
 Quản lý lịch dự án là một phần cốt lõi của việc lập kế hoạch dự án thành công. Trong hướng dẫn này, bạn sẽ **add holidays calendar**, **determine working days** cho bất kỳ nhiệm vụ nào, và **extract working hours** từ lịch MS Project bằng Aspose.Tasks for Java. Khi kết thúc hướng dẫn, bạn sẽ có thể **calculate task duration**, tùy chỉnh giờ làm việc, và một cách đáng tin cậy **load an MPP file** để lấy dữ liệu cần thiết — tất cả mà không cần cài đặt Microsoft Project.
@@ -219,11 +215,3 @@ Trong hướng dẫn này, chúng tôi đã trình bày cách **add holidays cal
 - [Thêm lịch vào dự án với Aspose.Tasks cho Java](/tasks/java/calendars/create/)
 - [Thêm ngày nghỉ lễ vào lịch và lưu dưới dạng MPP với Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
 - [Tạo ngoại lệ lịch tùy chỉnh với Aspose.Tasks cho Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

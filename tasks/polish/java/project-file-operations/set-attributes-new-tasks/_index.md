@@ -10,10 +10,6 @@ url: /pl/java/project-file-operations/set-attributes-new-tasks/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć projekt aspose.tasks – Ustaw nowe atrybuty zadania
 
 ## Wprowadzenie
@@ -123,10 +119,3 @@ Teraz już wiesz, **jak tworzyć projekt aspose.tasks**, ustawiać domyślne dat
 **Ostatnia aktualizacja:** 2026-03-29  
 **Testowano z:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /cs/net/outline-code-page-settings/outline-value-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spravujte hodnoty osnovy MS Project pomocí Aspose.Tasks
 
 ## Úvod
@@ -114,9 +110,3 @@ Odpověď: Můžete implementovat mechanismy zpracování chyb, jako jsou bloky 
 Odpověď: Ano, Aspose.Tasks poskytuje rozsáhlá rozhraní API pro přizpůsobení vzhledu a chování hodnot osnovy podle vašich požadavků.
 ### Otázka: Kde najdu další zdroje a podporu pro Aspose.Tasks?
  A: Můžete navštívit[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) za podporu komunity a prozkoumejte[dokumentace](https://reference.aspose.com/tasks/net/) pro podrobné informace o API a funkcích.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

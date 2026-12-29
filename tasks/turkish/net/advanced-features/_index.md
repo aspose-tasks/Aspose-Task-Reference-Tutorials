@@ -14,10 +14,6 @@ Now produce final content with same markdown.
 
 Let's assemble.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hesaplama Modunu Ayarlama – Aspose.Tasks Gelişmiş Özellikler
 
 ## Giriş
@@ -137,13 +133,6 @@ Aspose.Tasks for .NET'in yinelenen görevleri verimli bir şekilde yönetmedeki 
 Aspose.Tasks for .NET'te hesaplama modlarını etkili bir şekilde yöneterek proje zamanlamasını ve görev bağımlılıklarını kolaylaştırmayı öğrenin.
 ### [Aspose.Tasks’te Hesaplama Türü](./calculation-type/)
 Aspose.Tasks kütüphanesinde Hesaplama Türü ile .NET projelerinde değer hesaplamalarını nasıl özelleştireceğinizi öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Sıkça Sorulan Sorular
 

@@ -70,10 +70,6 @@ url: /tr/java/formulas/write-read-formulas/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose ile özel alan oluşturma ve proje dosyasını kaydetme
 
 ## Giriş
@@ -186,11 +182,3 @@ Bu **custom field formula example** içinde **save project file**, **add a custo
 - [MPP Dosyası Oluşturma – Aspose.Tasks ile Boş Proje Oluşturma ve MPP Formatında Kaydetme](/tasks/java/project-configuration/create-save-mpp/)
 - [Aspose.Tasks ile Proje Oluşturma – Yeni Görev Özelliklerini Ayarlama](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Aspose.Tasks for Java ile Genişletilmiş Görev Özelliklerini Okuma](/tasks/java/task-properties/extended-task-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

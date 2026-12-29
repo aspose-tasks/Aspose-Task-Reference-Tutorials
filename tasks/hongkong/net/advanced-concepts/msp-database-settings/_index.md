@@ -8,7 +8,6 @@ url: /zh-hant/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
-  
 **Author:** Aspose  
 
 Translate labels.
@@ -29,9 +28,7 @@ Make sure to keep code block placeholders unchanged.
 
 Also ensure markdown formatting preserved.
 
-Proceed to final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Proceed to final answer.
 
 # Aspose.Tasks 中的 Microsoft Project 資料庫設定
 
@@ -147,10 +144,3 @@ A：可在連線字串中提升 `ConnectTimeout` 的數值，必要時考慮分�
 **最後更新：** 2026-03-14  
 **測試環境：** Aspose.Tasks 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /nl/net/advanced-features/assignment-view-column/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg meerdere aangepaste kolommen toe aan de toewijzingsweergave in Aspose.Tasks
 
 ## Introductie
@@ -142,10 +138,3 @@ De tweede parameter van de `AssignmentViewColumn`‑constructor bepaalt de kolom
 **Last Updated:** 2026-03-19  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

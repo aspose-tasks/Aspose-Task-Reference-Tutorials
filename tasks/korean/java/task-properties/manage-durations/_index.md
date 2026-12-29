@@ -9,10 +9,6 @@ url: /ko/java/task-properties/manage-durations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로젝트에 작업 추가 및 기간 관리 (Aspose.Tasks)
 
 ## 소개
@@ -137,10 +133,3 @@ A: API가 `ArgumentOutOfRangeException`을 발생시킵니다. 결과 기간이 
 **마지막 업데이트:** 2026-02-20  
 **테스트 환경:** Aspose.Tasks for Java (latest)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

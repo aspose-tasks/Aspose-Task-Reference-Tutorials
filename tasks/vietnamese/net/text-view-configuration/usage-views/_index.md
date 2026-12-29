@@ -7,10 +7,6 @@ weight: 17
 url: /vi/net/text-view-configuration/usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định cấu hình Chế độ xem sử dụng trong Aspose.Tasks
 
 ## Giới thiệu
@@ -78,9 +74,3 @@ Chúc mừng! Bạn đã định cấu hình thành công chế độ xem sử d
  Có, hãy khám phá bản dùng thử miễn phí[đây](https://releases.aspose.com/).
 ### Hỏi: Cần hỗ trợ hoặc có thắc mắc?
  Truy cập diễn đàn hỗ trợ[đây](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

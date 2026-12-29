@@ -7,10 +7,6 @@ weight: 13
 url: /vi/net/view-wbs-code-configuration/wbs-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định định nghĩa mã WBS trong Aspose.Tasks
 
 ## Giới thiệu
@@ -85,9 +81,3 @@ Aspose.Tasks cung cấp khả năng mở rộng và bạn có thể xác định
  Diễn đàn Aspose.Tasks (liên kết đến[ủng hộ](https://forum.aspose.com/c/tasks/15)) là một nguồn tài nguyên có giá trị để tìm kiếm sự hỗ trợ và khắc phục sự cố.
 ### Có phiên bản dùng thử nào trước khi mua Aspose.Tasks không?
  Có, bạn có thể khám phá các tính năng và khả năng của Aspose.Tasks bằng cách truy cập[dùng thử miễn phí](https://releases.aspose.com/) phiên bản.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

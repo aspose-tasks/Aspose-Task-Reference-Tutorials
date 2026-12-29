@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/time-recurrence-configuration/configuring-workweeks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí konfigurace pracovního týdne v Aspose.Tasks
 
 ## Úvod
@@ -96,9 +92,3 @@ Zatímco Aspose.Tasks poskytuje robustní možnosti importu/exportu, pracovní t
 Od aktuální verze neexistuje žádný předem definovaný limit počtu pracovních týdnů, které můžete v projektu nakonfigurovat.
 ### Existují nějaké vestavěné šablony pro běžné pracovní týdny?
 Ano, Aspose.Tasks obsahuje standardní šablonu kalendáře, kterou můžete použít jako výchozí bod pro svůj projekt.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

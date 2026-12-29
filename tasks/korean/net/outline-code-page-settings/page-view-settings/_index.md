@@ -7,10 +7,6 @@ weight: 21
 url: /ko/net/outline-code-page-settings/page-view-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 MS 프로젝트 페이지 보기 설정 사용자 정의
 
 ## 소개
@@ -82,9 +78,3 @@ A: 예, 작업하는 각 프로젝트 파일에 대해 독립적으로 페이지
 A: Aspose.Tasks는 Microsoft Project 2003 및 이후 버전과의 호환성을 제공합니다.
 ### Q: Aspose.Tasks에 대한 추가 지원은 어디에서 찾을 수 있나요?
  A: 다음을 방문하실 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15) 이용 중 발생한 문의사항이나 문제에 대해
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

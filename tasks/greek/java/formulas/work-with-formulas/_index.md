@@ -75,10 +75,6 @@ url: /el/java/formulas/work-with-formulas/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία δοκιμαστικού έργου και υπολογισμός ημερών μεταξύ ημερομηνιών
 
 Σε αυτό το tutorial θα **δημιουργήσετε δοκιμαστικό έργο** και **υπολογίσετε ημέρες μεταξύ ημερομηνιών** προσθέτοντας ένα προσαρμοσμένο πεδίο, ορίζοντας ένα εκτεταμένο χαρακτηριστικό και εφαρμόζοντας έναν τύπο Microsoft Project μέσω της βιβλιοθήκης Aspose.Tasks για Java. Είτε χρειάζεστε τη δημιουργία χρονοδιαγραμμάτων, τον υπολογισμό προθεσμιών ή την αυτοματοποίηση αναφορών, το Aspose.Tasks σας επιτρέπει να χειρίζεστε δεδομένα Project προγραμματιστικά χωρίς εγκατάσταση επιφάνειας εργασίας, υποστηρίζοντας πάνω από 50 μορφές εισόδου/εξόδου και διαχειριζόμενο αρχεία εκατοντάδων σελίδων με αποδοτική χρήση μνήμης.
@@ -196,11 +192,3 @@ A: Μια προσωρινή άδεια είναι διαθέσιμη για β�
 - [Πώς να δημιουργήσετε αρχείο MPP – Δημιουργία & αποθήκευση κεντρικού έργου σε μορφή MPP με Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Ορισμός ημερομηνίας έναρξης έργου στο MS Project χρησιμοποιώντας Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
 - [Πώς να δημιουργήσετε εκτεταμένο χαρακτηριστικό σε Java με Aspose.Tasks](/tasks/java/resource-management/extended-resource-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

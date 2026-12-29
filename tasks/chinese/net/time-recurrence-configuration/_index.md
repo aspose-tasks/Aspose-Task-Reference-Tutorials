@@ -7,10 +7,6 @@ weight: 33
 url: /zh/net/time-recurrence-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 时间配置和重复模式
 
 ## 介绍
@@ -64,9 +60,3 @@ url: /zh/net/time-recurrence-configuration/
 了解如何在 Aspose.Tasks for .NET 中自定义工作周。创建个性化项目日历的分步指南。现在下载！
 ### [在 Aspose.Tasks 中配置每年重复模式](./yearly-recurrence-patterns/)
 了解在 Aspose.Tasks for .NET 中配置每年重复模式。通过本分步指南提高您的项目管理技能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /hi/java/currency-properties/read-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks का उपयोग करके जावा में मुद्रा प्रतीक कैसे प्राप्त करें
 
 ## परिचय
@@ -197,10 +193,3 @@ A: Aspose.Tasks इन‑प्रोसेस चलाता है और स
 - [currency code java – Aspose.Tasks प्रोजेक्ट्स में सेट कैसे करें](/tasks/java/currency-properties/set-properties/)
 - [java प्रोजेक्ट प्रॉपर्टीज़ – Aspose.Tasks for Java का उपयोग करके MPP से मुद्रा प्रतीक निकालें](/tasks/java/currency/currency-symbols/)
 - [Aspose.Tasks के साथ Java में मुद्रा कोड प्रबंधित करें](/tasks/java/currency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/file-format-options/configuring-xlsx-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Tasks में MS प्रोजेक्ट XLSX विकल्प कॉन्फ़िगर करें
 
 ## परिचय
@@ -96,9 +92,3 @@ project.Save("OutputFile.xlsx", options);
 ### प्रश्न: क्या परीक्षण उद्देश्यों के लिए कोई अस्थायी लाइसेंस विकल्प उपलब्ध हैं?
 
  उत्तर: हां, आप यहां से अस्थायी लाइसेंस प्राप्त कर सकते हैं[Aspose.कार्य अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

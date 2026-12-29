@@ -48,10 +48,6 @@ url: /el/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Τύπου Περιορισμού C# με Aspose.Tasks
 
 Όταν χρειάζεται να **set constraint type C#** σε ένα χρονοδιάγραμμα έργου, Aspose.Tasks for .NET σας παρέχει έναν καθαρό, προγραμματιστικό τρόπο ελέγχου των ημερομηνιών εργασιών. Σε αυτό το tutorial θα περάσουμε από τα ακριβή βήματα—φόρτωση ενός έργου, εφαρμογή περιορισμού και αποθήκευση του αποτελέσματος—ώστε να μπορείτε να διαχειρίζεστε τόσο απλά όσο και σύνθετα χρονοδιαγράμματα με σιγουριά.
@@ -150,8 +146,6 @@ A: Μπορείτε να λάβετε υποστήριξη επισκεπτόμ�
 **Δοκιμή με:** Aspose.Tasks 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -164,7 +158,3 @@ using Aspose.Tasks.Visualization;
 - [Aspose.Tasks Calendar and Scheduling](/tasks/net/calendar-scheduling/)
 - [Configuring Task Start Date Types in Aspose.Tasks](/tasks/net/task-table-management/task-start-date-types/)
 - [Retrieve MS Project File Information in Aspose.Tasks](/tasks/net/project-management-integration/project-file-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

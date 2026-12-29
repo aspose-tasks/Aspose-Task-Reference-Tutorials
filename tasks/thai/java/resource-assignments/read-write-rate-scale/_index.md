@@ -41,10 +41,6 @@ url: /th/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านอัตราสเกลและเขียนอัตราสเกลสำหรับการมอบหมายทรัพยากรใน Aspose.Tasks
 
 ## คำตอบอย่างรวดเร็ว
@@ -185,11 +181,3 @@ A: ใช่, คุณสามารถหาการสนับสนุน
 - [สร้างการมอบหมายทรัพยากรใน Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [วิธีแก้ไขการมอบหมาย – อ่านทรัพยากรที่แชร์ด้วย Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [วิธีเพิ่มบันทึกลงในการมอบหมายทรัพยากรใน Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

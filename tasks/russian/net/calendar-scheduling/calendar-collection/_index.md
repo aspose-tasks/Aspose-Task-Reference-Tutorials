@@ -15,10 +15,6 @@ url: /ru/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить рабочие часы в коллекции календарей Aspose.Tasks
 
 В этом руководстве вы узнаете, как **установить рабочие часы** и управлять коллекциями календарей с помощью Aspose.Tasks для .NET. Календари определяют рабочие дни, праздники и исключения, поэтому их освоение позволяет точно контролировать графики проектов. Мы также покажем, как импортировать календари из Microsoft Project, удалить календарь из проекта и получить календарь по имени.
@@ -203,10 +199,3 @@ A: Да — задачи, связанные с календарём, отраж
 **Последнее обновление:** 2026-04-13  
 **Тестировано с:** Aspose.Tasks 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ keywords:
 - handle extended attributes
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Project Management
 
 ## Introduction
@@ -116,10 +112,3 @@ A: The latest stable release (e.g., Aspose.Tasks 24.12) is recommended to benefi
 **Last Updated:** 2026-04-01  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/java/task-properties/tasks-and-calendars/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks for Java 中新增任務至專案並管理行事曆
 
 ## 介紹
@@ -111,12 +107,5 @@ A: 支援。您可以依需求建立任意數量的 `Calendar` 物件，並將�
 **最後更新：** 2026-02-28  
 **測試環境：** Aspose.Tasks for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---

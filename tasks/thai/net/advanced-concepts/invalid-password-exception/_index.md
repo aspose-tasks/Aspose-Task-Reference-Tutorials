@@ -9,10 +9,6 @@ url: /th/net/advanced-concepts/invalid-password-exception/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจัดการกับข้อยกเว้นรหัสผ่านไม่ถูกต้องใน Aspose.Tasks
 
 ในคู่มือนี้ คุณจะได้เรียนรู้ **วิธีจัดการกับข้อยกเว้นรหัสผ่านไม่ถูกต้อง** เมื่อทำงานกับ Aspose.Tasks สำหรับ .NET ข้อยกเว้นเป็นส่วนปกติของการพัฒนา แต่การจัดการอย่างถูกต้องจะทำให้แอปพลิเคชันของคุณเสถียรและผู้ใช้ของคุณพอใจ เมื่อไฟล์โครงการถูกป้องกันด้วยรหัสผ่าน Aspose.Tasks จะโยน `InvalidPasswordException` เราจะอธิบายขั้นตอนที่ต้องทำเพื่อดักจับและจัดการสถานการณ์นี้อย่างราบรื่น
@@ -129,10 +125,3 @@ A: ใช่, รูปแบบ `try/catch` เดียวกันทำง�
 **อัปเดตล่าสุด:** 2026-03-08  
 **ทดสอบด้วย:** Aspose.Tasks 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

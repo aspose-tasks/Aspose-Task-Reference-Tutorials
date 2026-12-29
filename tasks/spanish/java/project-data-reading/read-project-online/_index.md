@@ -18,9 +18,7 @@ Let's craft.
 
 Also translate "Last Updated", "Tested With", "Author". Keep as Spanish.
 
-Ok produce final.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Ok produce final.
 
 # aspose tasks java: Lectura sin esfuerzo de datos de MS Project Online
 
@@ -131,10 +129,3 @@ for (ProjectInfo p : reader.getProjectList()) {
 **Última actualización:** 2026-02-18  
 **Probado con:** Aspose.Tasks for Java 24.11 (última versión al momento de escribir)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

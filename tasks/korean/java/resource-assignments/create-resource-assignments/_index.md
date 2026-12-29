@@ -59,10 +59,6 @@ url: /ko/java/resource-assignments/create-resource-assignments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로젝트에 리소스 추가 – Aspose.Tasks에서 리소스 할당 만들기
 
 ## 소개
@@ -154,14 +150,8 @@ A: [Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15)에서 기술 지�
 ResourceAssignment assn = project.getResourceAssignments().add(task, rsc);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [리소스 생성 방법 – Aspose.Tasks for Java를 사용한 리소스 관리](/tasks/java/resource-management/)
 - [Aspose.Tasks에서 리소스 할당에 메모 추가하는 방법](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Aspose.Tasks에서 프로젝트에 리소스를 추가하고 레벨링 지연 속성을 처리하는 방법](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

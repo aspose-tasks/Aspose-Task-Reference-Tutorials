@@ -42,10 +42,6 @@ url: /vi/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc Tỷ Lệ và Ghi Tỷ Lệ cho Phân Công Tài Nguyên trong Aspose.Tasks
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách đọc tỷ lệ** cài đặt và điều chỉnh chúng cho các phân công tài nguyên bằng Aspose.Tasks cho Java. Cho dù bạn đang xây dựng một bộ lập lịch, một công cụ báo cáo, hoặc chỉ cần tự động hoá cập nhật dự án, việc thành thạo việc thao tác tỷ lệ cho phép bạn kiểm soát chi tiết tài nguyên vật liệu và công việc.
@@ -189,11 +185,3 @@ A: Có, bạn có thể tìm kiếm hỗ trợ và tương tác với người d
 - [Tạo Phân công Tài nguyên trong Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Cách sửa đổi Phân công – Đọc Tài nguyên Chia sẻ với Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Cách Thêm Ghi chú vào Phân công Tài nguyên trong Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

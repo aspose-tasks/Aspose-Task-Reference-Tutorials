@@ -13,10 +13,6 @@ url: /ko/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks와 함께 캘린더 예외 삭제
 
 ## 소개
@@ -193,10 +189,3 @@ A: 예. 예외를 만든 후 해당 날짜의 시작 및 종료 시간을 정의
 **마지막 업데이트:** 2026-04-13  
 **테스트 환경:** Aspose.Tasks for .NET (latest release)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

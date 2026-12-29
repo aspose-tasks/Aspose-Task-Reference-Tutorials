@@ -7,12 +7,7 @@ weight: 24
 url: /th/net/advanced-concepts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks แนวคิดขั้นสูง
-
 
 ## การแนะนำ
 
@@ -90,9 +85,3 @@ url: /th/net/advanced-concepts/
 เรียนรู้วิธีทำงานอย่างมีประสิทธิภาพกับออบเจ็กต์ OLE ในแอปพลิเคชัน .NET โดยใช้ Aspose.Tasks ซึ่งช่วยเพิ่มความสามารถในการจัดการโครงการ
 ### [คอลเลกชันของวัตถุ OLE ใน Aspose.Tasks](./ole-object-collection/)
 เรียนรู้วิธีจัดการอ็อบเจ็กต์ OLE ใน Aspose.Tasks สำหรับ .NET ด้วยบทช่วยสอนที่ครอบคลุมนี้ เชี่ยวชาญการจัดการไฟล์ที่ฝังอยู่ภายในเอกสารโครงการได้อย่างง่ายดาย
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /nl/net/tasks-project-management/field-helper/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veldhelper MS-projectintegratie in Aspose.Tasks
 
 ## Invoering
@@ -80,9 +76,3 @@ A: Ja, Aspose.Tasks voor .NET is ontworpen om met verschillende versies van Micr
 ### V5: Waar kan ik een licentie kopen voor Aspose.Tasks voor .NET?
 
  A: U kunt een licentie voor Aspose.Tasks voor .NET kopen op de Aspose-website[hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

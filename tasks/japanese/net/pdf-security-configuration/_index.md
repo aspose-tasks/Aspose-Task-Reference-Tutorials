@@ -7,10 +7,6 @@ weight: 35
 url: /ja/net/pdf-security-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks PDF セキュリティ構成
 
 ## 導入
@@ -42,9 +38,3 @@ Aspose.Tasks を使用すると、堅牢な暗号化を通じてプロジェク�
 Aspose.Tasks for .NET を使用して Microsoft Project PDF デジタル署名の詳細を構成する方法を学習します。プロジェクト ファイルのセキュリティと信頼性を確保します。
 ### [Aspose.Tasks で MS Project PDF 暗号化の詳細を構成する](./pdf-encryption-details/)
 Aspose.Tasks for .NET で MS Project PDF 暗号化の詳細を構成する方法を学びます。ユーザーと所有者のパスワードを使用してプロジェクト ファイルを保護します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

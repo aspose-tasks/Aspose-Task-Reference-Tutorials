@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/file-format-options/configuring-xlsx-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройте параметры MS Project XLSX в Aspose.Tasks для .NET
 
 ## Введение
@@ -96,9 +92,3 @@ project.Save("OutputFile.xlsx", options);
 ### Вопрос: Существуют ли какие-либо варианты временной лицензии для целей тестирования?
 
  О: Да, вы можете получить временную лицензию в[Страница временной лицензии Aspose.Tasks](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

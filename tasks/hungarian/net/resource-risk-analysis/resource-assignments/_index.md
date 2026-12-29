@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/resource-risk-analysis/resource-assignments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project erőforrás-hozzárendelések kezelése az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -79,9 +75,3 @@ Természetesen az Aspose.Tasks kiterjedt testreszabási lehetőségeket kínál 
 Igen, az Aspose.Tasks lehetővé teszi a projektadatok exportálását különféle formátumokba, például XML-be, PDF-be és HTML-be.
 ### Elérhető technikai támogatás az Aspose.Tasks felhasználók számára?
 Igen, az Aspose speciális technikai támogatást nyújt fórumán és más csatornákon keresztül, hogy segítséget nyújtson a felhasználóknak bármilyen kérdésben vagy problémában.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

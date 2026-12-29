@@ -38,10 +38,6 @@ url: /ko/java/resource-assignments/leveling-delay-properties/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java를 사용하여 리소스 할당 만들기
 
 이 포괄적인 가이드에서는 Aspose.Tasks for Java 라이브러리를 사용하여 **how to create resource assignment aspotasks**를 배우게 됩니다. 맞춤형 일정 엔진을 구축하거나, 대량 프로젝트 업데이트를 자동화하거나, 데스크톱 애플리케이션 없이 Microsoft Project 파일을 조작해야 할 때, 이 단계들을 숙달하면 프로젝트 데이터를 정확하고 완전히 제어할 수 있습니다.
@@ -172,11 +168,3 @@ A: [temporary license page](https://purchase.aspose.com/temporary-license/)에�
 - [Aspose.Tasks에서 리소스 할당 만들기](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks를 사용한 Java 할당 예산 관리](/tasks/java/resource-assignments/assignment-budget/)
 - [Aspose.Tasks에서 할당 중지 및 리소스 할당 재개 방법](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

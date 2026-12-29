@@ -7,10 +7,6 @@ weight: 16
 url: /ko/net/view-wbs-code-configuration/wbs-sequences/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Tasks로 WBS 시퀀스 마스터하기
 
 ## 소개
@@ -80,9 +76,3 @@ WBS 시퀀스 관리는 효과적인 프로젝트 관리에 매우 중요하며 
  방문하다[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15) 지역사회와 연결하고 도움을 구합니다.
 ### 임시 라이센스를 사용할 수 있나요?
  예, 다음을 얻을 수 있습니다.[임시면허](https://purchase.aspose.com/temporary-license/) 테스트 목적으로.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

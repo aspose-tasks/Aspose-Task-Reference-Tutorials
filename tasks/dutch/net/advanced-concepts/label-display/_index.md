@@ -10,10 +10,6 @@ url: /nl/net/advanced-concepts/label-display/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe labelweergave in te stellen in Aspose.Tasks voor .NET
 
 ## Introductie
@@ -175,10 +171,3 @@ A5: Ja, Aspose.Tasks biedt naadloze integratiemogelijkheden, waardoor interopera
 **Laatst bijgewerkt:** 2026-03-08  
 **Getest met:** Aspose.Tasks 24.11 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

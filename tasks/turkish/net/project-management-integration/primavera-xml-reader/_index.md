@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/project-management-integration/primavera-xml-reader/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Project Primavera XML Reader'ı Kullanma
 
 ## giriiş
@@ -64,9 +60,3 @@ C: Evet, Aspose.Tasks, çeşitli proje yapılarını ve karmaşıklıklarını e
  C: Evet, geçici lisanslar satın alınabilir[Burada](https://purchase.aspose.com/temporary-license/).
 ### S: Aspose.Tasks için kapsamlı belgeleri nerede bulabilirim?
  C: Ayrıntılı belgelere başvurabilirsiniz[Burada](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

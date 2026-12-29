@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/resource-risk-analysis/managing-resource-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt erőforrás-gyűjtemény kezelése az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -105,9 +101,3 @@ V: Igen, az Aspose.Tasks támogatja a többszálú feldolgozást, amely lehetőv
 ### K: Elérhető technikai támogatás az Aspose.Tasks felhasználók számára?
 
  V: Igen, az Aspose.Tasks felhasználói a fórumon keresztül érhetik el a technikai támogatást[itt](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

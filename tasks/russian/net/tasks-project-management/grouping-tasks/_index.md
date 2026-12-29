@@ -7,10 +7,6 @@ weight: 25
 url: /ru/net/tasks-project-management/grouping-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Эффективная группировка задач MS Project с помощью Aspose.Tasks
 
 ## Введение
@@ -90,9 +86,3 @@ foreach (var criterion in group.GroupCriteria)
 Разумеется, Aspose.Tasks предоставляет возможности настройки внешнего вида сгруппированных задач, включая цвета ячеек, шрифты и стили.
 ### Где я могу найти поддержку Aspose.Tasks для .NET?
  Вы можете найти поддержку и помощь по Aspose.Tasks для .NET в[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

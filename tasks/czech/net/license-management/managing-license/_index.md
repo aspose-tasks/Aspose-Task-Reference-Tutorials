@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/license-management/managing-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa licence MS Project v Aspose.Tasks .NET
 
 ## Úvod
@@ -104,9 +100,3 @@ Odpověď: Bez platné licence funguje Aspose.Tasks ve zkušebním režimu, kter
 ### Otázka: Mohu použít stejný licenční soubor pro více aplikací?
 
 Odpověď: Ano, stejný licenční soubor můžete používat ve více aplikacích vyvinutých stejným držitelem licence. Ujistěte se však, že vaše licence je v souladu s podmínkami použití stanovenými Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

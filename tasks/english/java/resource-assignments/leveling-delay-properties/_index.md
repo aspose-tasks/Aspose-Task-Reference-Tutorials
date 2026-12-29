@@ -37,10 +37,6 @@ schemas:
       to run the library without evaluation restrictions.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Resource Assignment with Aspose.Tasks for Java
 
 In this comprehensive guide you’ll learn **how to create resource assignment aspotasks** using the Aspose.Tasks library for Java. Whether you’re building a custom scheduling engine, automating bulk project updates, or simply need to manipulate Microsoft Project files without the desktop application, mastering these steps lets you keep your project data accurate and fully controllable.
@@ -173,10 +169,3 @@ A: Request a temporary license from the [temporary license page](https://purchas
 - [Create Resource Assignments in Aspose.Tasks](../create-resource-assignments/_index.md)
 - [Manage Assignment Budget Java using Aspose.Tasks](../assignment-budget/_index.md)
 - [How to Stop Assignment and Resume Resource Assignments in Aspose.Tasks](../stop-resume-assignment/_index.md)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

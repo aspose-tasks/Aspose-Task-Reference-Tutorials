@@ -7,10 +7,6 @@ weight: 12
 url: /sv/net/text-view-configuration/tiff-compression/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiff Kompressionsguide i Aspose.Tasks
 
 ## Introduktion
@@ -62,9 +58,3 @@ Aspose.Tasks fokuserar främst på .NET-integration. Du kan dock utforska API-fu
  För eventuella frågor eller diskussioner, besök[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
 ### Hur kan jag få en tillfällig licens för Aspose.Tasks?
  För att få en tillfällig licens, besök[sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

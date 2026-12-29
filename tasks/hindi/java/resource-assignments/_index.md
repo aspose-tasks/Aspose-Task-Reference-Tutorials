@@ -38,10 +38,6 @@ url: /hi/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संसाधन असाइनमेंट
 
 ## परिचय
@@ -158,8 +154,6 @@ Aspose.Tasks for Java का उपयोग करके संसाधन अ
 **परीक्षित संस्करण:** Aspose.Tasks for Java 24.12  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संसाधन असाइनमेंट ट्यूटोरियल्स
 ### [Mastering MS Project Manipulation with Aspose.Tasks for Java](./add-extended-attributes/)
 Aspose.Tasks for Java का उपयोग करके MS Project जानकारी को कुशलतापूर्वक लिखना सीखें। Java डेवलपर्स के लिए चरण‑बद्ध गाइड।  
@@ -195,8 +189,3 @@ Aspose.Tasks for Java का उपयोग करके संसाधन अ
 - [How to Calculate Cost Variance and Manage Assignment Costs with Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Manage Assignment Budget Java using Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [calculate resource percentage java using Aspose.Tasks](/tasks/java/resource-management/percentage-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

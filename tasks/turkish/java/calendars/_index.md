@@ -56,10 +56,6 @@ url: /tr/java/calendars/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Takvimler
 
 ## Giriş
@@ -205,10 +201,3 @@ A: Tüm yeni sürümler (20.10 ve sonrası) tam hafta günü API'lerini destekle
 - [Aspose.Tasks for Java ile projeye takvim ekleyin](/tasks/java/calendars/create/)
 - [Aspose.Tasks ile Çalışma Günlerini ve Çalışma Saatlerini Belirleyin](/tasks/java/calendars/working-hours/)
 - [Aspose.Tasks for Java ile Özel Takvim İstisnaları Oluşturun](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

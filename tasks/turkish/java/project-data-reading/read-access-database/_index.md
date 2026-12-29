@@ -70,10 +70,6 @@ url: /tr/java/project-data-reading/read-access-database/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erişimi Okuma: Java Access DB'den XML'ye Aspose.Tasks ile
 
 ## Giriş
@@ -180,11 +176,3 @@ Artık **aspose tasks read access**, **convert access to xml** ve **save project
 - [Projeyi PDF olarak kaydet ve Aspose.Tasks for Java ile Project DB'yi oku](/tasks/java/project-data-reading/read-project-database/)
 - [Aspose.Tasks içinde tablo alanlarını al ve tablo verilerini oku](/tasks/java/project-data-reading/read-table-data/)
 - [Aspose.Tasks for Java ile Microsoft Project'ten Proje Bilgilerini Okuma](/tasks/java/project-properties/read-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

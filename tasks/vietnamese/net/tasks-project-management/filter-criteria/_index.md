@@ -7,10 +7,6 @@ weight: 18
 url: /vi/net/tasks-project-management/filter-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững các tiêu chí lọc của dự án MS với Aspose.Tasks
 
 ## Giới thiệu
@@ -95,9 +91,3 @@ Trả lời: Aspose.Tasks hỗ trợ .NET Framework, .NET Core và .NET Standard
 Đáp: Hoàn toàn có thể, bạn có thể điều chỉnh tiêu chí lọc theo chương trình dựa trên các tham số động, cho phép phân tích dữ liệu dự án thích ứng.
 ### Câu hỏi: Tôi có thể tìm kiếm hỗ trợ ở đâu nếu gặp sự cố với Aspose.Tasks?
  Đáp: Bạn có thể ghé thăm[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) để tìm kiếm sự hỗ trợ từ cộng đồng hoặc liên hệ trực tiếp với bộ phận hỗ trợ của Aspose.Tasks để được hỗ trợ cá nhân hóa.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

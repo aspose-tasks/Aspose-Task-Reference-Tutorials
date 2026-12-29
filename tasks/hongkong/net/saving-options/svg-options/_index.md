@@ -7,10 +7,6 @@ weight: 20
 url: /zh-hant/net/saving-options/svg-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 輕鬆為 Aspose.Tasks 產生 SVG
 
 ## 介紹
@@ -72,9 +68,3 @@ project.Save(DataDir + "UseSvgOptions_out.svg", options);
 
 ### Q：Aspose.Tasks 用戶可以獲得技術支援嗎？
 答：是的，使用者可以透過 Aspose.Tasks 論壇獲得技術支持，或直接聯繫支援團隊以獲得任何疑問或問題的協助。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

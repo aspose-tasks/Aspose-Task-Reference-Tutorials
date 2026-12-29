@@ -7,10 +7,6 @@ weight: 22
 url: /vi/java/project-management/print-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In các trang để tách hình ảnh trong Aspose.Tasks
 
 ## Giới thiệu
@@ -83,9 +79,3 @@ Trả lời: Có, bạn có thể dễ dàng tích hợp Aspose.Tasks cho Java v
 Trả lời: Có, Aspose.Tasks for Java hỗ trợ xuất dữ liệu dự án sang nhiều định dạng khác nhau như PDF, HTML, XLSX, v.v., mang lại sự linh hoạt trong việc hiển thị và báo cáo dữ liệu.
 ### Câu hỏi: Có hỗ trợ cộng đồng nào dành cho Aspose.Tasks dành cho Java không?
  Đáp: Có, bạn có thể tìm sự hỗ trợ của cộng đồng, đặt câu hỏi và tương tác với những người dùng khác trên[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

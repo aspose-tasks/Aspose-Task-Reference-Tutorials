@@ -35,10 +35,6 @@ url: /hi/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में साझा संसाधन असाइनमेंट पढ़ें
 
 ## परिचय
@@ -134,15 +130,8 @@ Double units = resource.get(Rsc.PEAK_UNITS);
 **परीक्षित संस्करण:** Aspose.Tasks for Java 24.12  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [असाइनमेंट संशोधित करें – Aspose के साथ साझा संसाधन पढ़ें](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Aspose.Tasks में संसाधन असाइनमेंट बनाएं](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks में संसाधन असाइनमेंट में नोट्स जोड़ें](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

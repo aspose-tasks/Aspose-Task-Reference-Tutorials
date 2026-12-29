@@ -7,10 +7,6 @@ weight: 21
 url: /nl/net/project-management-integration/project-online-exceptions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Online-uitzonderingen beheren in Aspose.Tasks
 
 ## Invoering
@@ -80,9 +76,3 @@ A: Ja, Aspose.Tasks biedt uitgebreide ondersteuning voor het werken met verschil
 A: U kunt ondersteuning krijgen van het Aspose.Tasks-communityforum[hier](https://forum.aspose.com/c/tasks/15).
 ### Vraag: Hoe koop ik een licentie voor Aspose.Tasks?
  A: U kunt een licentie voor Aspose.Tasks kopen bij de[aankooppagina](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

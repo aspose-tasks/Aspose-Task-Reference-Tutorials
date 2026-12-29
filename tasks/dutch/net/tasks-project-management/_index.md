@@ -7,10 +7,6 @@ weight: 23
 url: /nl/net/tasks-project-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Projectmanagement en maatwerk
 
 ## Invoering
@@ -136,9 +132,3 @@ Ontdek hoe u MS Project-bestanden programmatisch kunt manipuleren in .NET met be
 Leer hoe u de Group Criterion MS Project-verzameling beheert met Aspose.Tasks voor .NET. Stapsgewijze handleiding voor ontwikkelaars.
 ### [Extraheer kop- en voettekstinformatie met Aspose.Tasks](./header-footer-information/)
 Leer kop- en voettekstinformatie uit MS Project-bestanden extraheren met Aspose.Tasks voor .NET. Eenvoudige, efficiënte en ontwikkelaarsvriendelijke oplossing.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

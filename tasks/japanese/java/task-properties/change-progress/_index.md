@@ -69,10 +69,6 @@ url: /ja/java/task-properties/change-progress/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.Tasks を使用した MPP プロジェクトでの進捗設定方法
 
 ## はじめに
@@ -193,11 +189,3 @@ A: `project.save(...)` を呼び出す前に `project.setPassword("yourPassword"
 - [Java プロジェクト管理: Aspose.Tasks を使用したタスク % 完了](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Aspose.Tasks for Java を使用したタスク データの MPP 形式への更新方法](/tasks/java/task-properties/update-task-data/)
 - [Aspose.Tasks for Java でタスクの優先度を読み取り設定する方法](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

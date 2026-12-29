@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/outline-code-page-settings/outline-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET'te Proje Anahat Kodlarını Yönetin
 
 ## giriiş
@@ -77,9 +73,3 @@ C: Evet, Aspose.Tasks'ın ticari kullanımı için geçerli bir lisans gereklidi
 C: Evet, özelliklerini ve yeteneklerini değerlendirmek için Aspose.Tasks'ın ücretsiz deneme sürümünü web sitesinden indirebilirsiniz.
 ### S: Aspose.Tasks için nereden destek alabilirim?
  C: Aspose.Tasks için şu adresteki forumu ziyaret ederek destek alabilirsiniz:[Aspose.Tasks Forumu](https://forum.aspose.com/c/tasks/15).## Kaynak Kodunu Tamamlayın
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

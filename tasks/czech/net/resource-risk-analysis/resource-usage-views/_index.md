@@ -7,10 +7,6 @@ weight: 15
 url: /cs/net/resource-risk-analysis/resource-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace zobrazení využití zdrojů MS Project v Aspose.Tasks
 
 ## Úvod
@@ -64,9 +60,3 @@ Odpověď: Ano, Aspose.Tasks podporuje různé výstupní formáty včetně XLSX
  Odpověď: Ano, můžete navštívit[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) pro jakékoli dotazy, diskuse nebo potřeby podpory.
 ### Otázka: Mohu vyzkoušet Aspose.Tasks před nákupem?
  Odpověď: Aspose.Tasks samozřejmě můžete prozkoumat s bezplatnou zkušební verzí[tady](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

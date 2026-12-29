@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/view-wbs-code-configuration/wbs-code-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ mặt nạ mã WBS với Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -145,9 +141,3 @@ Trả lời: Aspose.Tasks chủ yếu hỗ trợ các ngôn ngữ .NET, nhưng b
 Đáp: Mã WBS giúp tổ chức và cấu trúc các nhiệm vụ dự án theo thứ bậc, cung cấp cách tiếp cận có hệ thống để lập kế hoạch dự án.
 ### Câu hỏi: Tôi có thể tùy chỉnh định dạng của mã WBS trong Aspose.Tasks cho .NET không?
 Trả lời: Hoàn toàn có thể, bạn có toàn quyền kiểm soát định dạng và cấu trúc của mã WBS bằng cách sử dụng Aspose.Tasks for .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

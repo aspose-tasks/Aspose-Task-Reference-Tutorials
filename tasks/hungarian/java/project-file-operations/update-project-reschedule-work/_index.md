@@ -10,10 +10,6 @@ url: /hu/java/project-file-operations/update-project-reschedule-work/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Befejezetlen munka újrasütemezése és MS Project fájlok frissítése az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -123,10 +119,3 @@ A: Természetesen. Használja a `SaveFileFormat.MPP`‑t a natív Microsoft Proj
 **Utoljára frissítve:** 2026-03-29  
 **Tesztelve:** Aspose.Tasks for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

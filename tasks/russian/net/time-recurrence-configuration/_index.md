@@ -7,10 +7,6 @@ weight: 33
 url: /ru/net/time-recurrence-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конфигурация времени и шаблоны повторения Aspose.Tasks
 
 ## Введение
@@ -64,9 +60,3 @@ url: /ru/net/time-recurrence-configuration/
 Узнайте, как настроить рабочие недели в Aspose.Tasks для .NET. Пошаговое руководство по созданию персонализированных календарей проектов. Скачать сейчас!
 ### [Настройка шаблонов ежегодного повторения в Aspose.Tasks](./yearly-recurrence-patterns/)
 Научитесь настраивать шаблоны ежегодного повторения в Aspose.Tasks для .NET. Улучшите свои навыки управления проектами с помощью этого пошагового руководства.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,10 +12,6 @@ url: /vi/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Độ sẵn có tài nguyên dự án: Bộ sưu tập các khoảng thời gian sẵn có trong Aspose.Tasks
 
 Quản lý **độ sẵn có tài nguyên dự án** là một phần cốt lõi của việc lập kế hoạch dự án thành công. Trong hướng dẫn này, bạn sẽ học **cách quản lý độ sẵn có** cho tài nguyên bằng API Aspose.Tasks cho .NET, từng bước một, từ việc tải dự án đến sao chép các khoảng thời gian giữa các tài nguyên.
@@ -172,10 +168,3 @@ Trong hướng dẫn này, chúng ta đã bao quát mọi thứ bạn cần bi�
 **Cập nhật lần cuối:** 2026-03-21  
 **Đã kiểm tra với:** Aspose.Tasks cho .NET (phiên bản mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /zh-hant/net/saving-options/general-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Tasks 的 MS Project 保存選項
 
 ## 介紹
@@ -74,9 +70,3 @@ project.Save("Your Document Directory/UsingSpreadsheet2003SaveOptions_out.xml", 
 答：臨時許可證可用於評估目的[這裡](https://purchase.aspose.com/temporary-license/).
 ### Q：我可以在哪裡尋求 Aspose.Tasks 相關查詢的支援？
 答：您可以加入Aspose.Tasks社群論壇[這裡](https://forum.aspose.com/c/tasks/15)獲得專家和其他開發人員的協助。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

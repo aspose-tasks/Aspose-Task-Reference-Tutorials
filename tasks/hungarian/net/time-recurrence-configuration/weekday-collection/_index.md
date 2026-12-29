@@ -7,10 +7,6 @@ weight: 11
 url: /hu/net/time-recurrence-configuration/weekday-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A hétköznapok elsajátítása az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -101,9 +97,3 @@ V: Az Aspose.Tasks elsősorban a .NET nyelveket támogatja, de Java-verziókat i
  V: Lásd a[Aspose.Tasks .NET dokumentációhoz](https://reference.aspose.com/tasks/net/) részletes információkért.
 ### K: Hogyan szerezhetek ideiglenes licencet az Aspose.Tasks for .NET számára?
  V: Ideiglenes licencet szerezhet be a[ideiglenes licenc oldal](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

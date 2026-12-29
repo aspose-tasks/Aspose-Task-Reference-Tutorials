@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/resource-risk-analysis/resource-assignment-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مجموعة تعيينات الموارد في Aspose.Tasks
 
 ## مقدمة
@@ -100,9 +96,3 @@ foreach (var ra in resourceAssignments)
  ج: نعم، التراخيص المؤقتة متاحة لأغراض التقييم. يمكنك الحصول على واحدة من[هنا](https://purchase.aspose.com/temporary-license/).
 ### س: أين يمكنني شراء ترخيص كامل لـ Aspose.Tasks لـ .NET؟
  ج: يمكنك شراء ترخيص كامل من متجر Aspose عبر الإنترنت[هنا](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

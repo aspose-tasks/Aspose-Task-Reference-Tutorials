@@ -54,10 +54,6 @@ url: /hu/java/task-properties/add-extended-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre feladat kiterjesztett attribútumot az Aspose.Tasks Java-val
 
 ## Bevezetés
@@ -196,11 +192,3 @@ project.save(dataDir + "PlainTextExtendedAttribute_out.mpp", SaveFileFormat.Mpp)
 - [Egyéni oszlopok és kiterjesztett attribútumok Java projektmenedzsmentben](/tasks/java/project-management/extended-attributes/)
 - [Kiterjesztett feladat attribútumok olvasása az Aspose.Tasks for Java-val](/tasks/java/task-properties/extended-task-attributes/)
 - [Hogyan hozzunk létre projektet az Aspose.Tasks‑tel – Új feladat attribútumok beállítása](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

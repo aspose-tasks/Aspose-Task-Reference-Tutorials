@@ -7,10 +7,6 @@ weight: 18
 url: /tr/net/task-table-management/task-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Görev Koleksiyonlarını Yönetme
 
 ## giriiş
@@ -101,9 +97,3 @@ Kesinlikle! Aspose.Tasks, PDF, XLSX ve MPP dahil olmak üzere çok yönlü dış
  Evet, şu adresten destek bulabilir ve toplulukla etkileşime geçebilirsiniz:[Aspose.Tasks Forumu](https://forum.aspose.com/c/tasks/15).
 ### Aspose.Tasks için geçici lisans alabilir miyim?
  Evet, geçici lisans alabilirsiniz[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

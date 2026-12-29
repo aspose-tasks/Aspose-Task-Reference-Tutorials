@@ -7,10 +7,6 @@ weight: 16
 url: /de/net/text-view-configuration/timescale-tiers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurieren von Gantt-Diagramm-Zeitskalenebenen in Aspose.Tasks
 
 ## Einführung
@@ -92,9 +88,3 @@ Aspose.Tasks bietet auf jeden Fall umfangreiche Anpassungsmöglichkeiten für di
 Natürlich können Sie verschiedene Formate und Stile für die Zeitskalendarstellung erkunden, die am besten zum Kontext Ihres Projekts passen.
 ### Gibt es ein Community-Forum für den Aspose.Tasks-Support?
  Ja, besuchen Sie die[Aspose.Tasks-Forum](https://forum.aspose.com/c/tasks/15) für Community-Unterstützung und Diskussionen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

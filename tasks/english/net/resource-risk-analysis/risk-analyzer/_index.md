@@ -7,10 +7,6 @@ weight: 20
 url: /net/resource-risk-analysis/risk-analyzer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analyzing MS Project Risks with Aspose.Tasks
 
 ## Introduction
@@ -104,10 +100,3 @@ A: Yes, you can tailor risk analysis settings according to your project's specif
 A: Aspose.Tasks primarily targets .NET languages, but it also offers support for Java.
 ### Q: Where can I find additional support for Aspose.Tasks?
 A: You can explore the Aspose.Tasks documentation or visit the support [forum]( https://forum.aspose.com/c/tasks/15) for assistance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

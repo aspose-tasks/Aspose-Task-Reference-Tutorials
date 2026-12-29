@@ -66,10 +66,6 @@ url: /pl/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać kalendarz świąt i określić dni robocze
 
 Zarządzanie kalendarzami projektów jest kluczową częścią udanego planowania. W tym samouczku **dodasz kalendarz świąt**, **określisz dni robocze** dla dowolnego zadania oraz **wyodrębnisz godziny pracy** z kalendarza MS Project przy użyciu Aspose.Tasks for Java. Po zakończeniu będziesz w stanie **obliczyć czas trwania zadania**, dostosować godziny pracy i niezawodnie **wczytać plik MPP**, aby uzyskać potrzebne dane — bez instalacji Microsoft Project.
@@ -219,11 +215,3 @@ W tym przewodniku pokazaliśmy, jak **dodać kalendarz świąt**, **określić d
 - [Dodaj kalendarz do projektu przy użyciu Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Dodaj święta do kalendarza i zapisz jako MPP przy użyciu Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
 - [Utwórz niestandardowe wyjątki kalendarza przy użyciu Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

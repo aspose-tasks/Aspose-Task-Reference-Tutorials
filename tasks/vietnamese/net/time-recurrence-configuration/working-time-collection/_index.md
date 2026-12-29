@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/time-recurrence-configuration/working-time-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững thời gian làm việc trong Aspose.Tasks
 
 ## Giới thiệu
@@ -120,9 +116,3 @@ Chắc chắn! Aspose.Tasks tích hợp liền mạch với các thư viện .NE
  Có, bạn có thể khám phá Aspose.Tasks với bản dùng thử miễn phí bằng cách truy cập[liên kết này](https://releases.aspose.com/).
 ### Tôi có thể tìm kiếm sự hỗ trợ cho Aspose.Tasks ở đâu?
  Nếu có bất kỳ thắc mắc hoặc trợ giúp nào, hãy truy cập[Diễn đàn hỗ trợ Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

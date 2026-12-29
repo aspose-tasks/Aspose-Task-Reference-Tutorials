@@ -7,10 +7,6 @@ weight: 24
 url: /th/net/tasks-project-management/gridlines-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับแต่งเส้นตารางโครงการด้วย Aspose.Tasks สำหรับ .NET
 
 ## การแนะนำ
@@ -75,9 +71,3 @@ project.Save(dataDir + "WorkWithGridlines_out.mpp", SaveFileFormat.Mpp);
 ตอบ: แน่นอน ด้วย Aspose.Tasks คุณสามารถรวมตรรกะเพื่อปรับการตั้งค่าเส้นตารางแบบไดนามิกตามข้อมูลโครงการหรือเกณฑ์ที่ผู้ใช้กำหนด
 ### ถาม: ฉันจะหาแหล่งข้อมูลเพิ่มเติมและการสนับสนุนสำหรับ Aspose.Tasks for .NET ได้ที่ไหน
  ตอบ: คุณสามารถสำรวจ[เอกสารประกอบ](https://reference.aspose.com/tasks/net/) สำหรับคำแนะนำที่ครอบคลุม โปรดไปที่[ฟอรั่มการสนับสนุน](https://forum.aspose.com/c/tasks/15) เพื่อขอความช่วยเหลือหรือพิจารณาขอรับก[ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อการประเมินผลแบบขยาย
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

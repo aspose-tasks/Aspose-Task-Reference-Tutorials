@@ -24,9 +24,7 @@ Now produce final content with all translations, preserving markdown.
 
 Be careful to keep shortcodes unchanged.
 
-Let's craft final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final answer.
 
 # ตั้งโหมดการคำนวณ – คุณลักษณะขั้นสูงของ Aspose.Tasks
 
@@ -150,13 +148,6 @@ Aspose.Tasks มอบการควบคุมระดับละเอี�
 เรียนรู้วิธีจัดการโหมดการคำนวณอย่างมีประสิทธิภาพใน Aspose.Tasks สำหรับ .NET เพื่อทำให้การกำหนดตารางเวลาและความขึ้นต่อกันของงานเป็นไปอย่างราบรื่น  
 ### [ประเภทการคำนวณใน Aspose.Tasks](./calculation-type/)
 เรียนรู้วิธีปรับแต่งการคำนวณค่าในโครงการ .NET ด้วย Calculation Type ในไลบรารี Aspose.Tasks  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## คำถามที่พบบ่อย
 

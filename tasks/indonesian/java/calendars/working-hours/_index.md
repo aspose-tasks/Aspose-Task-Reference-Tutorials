@@ -66,10 +66,6 @@ url: /id/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan kalender liburan dan menentukan hari kerja
 
 Mengelola kalender proyek merupakan bagian inti dari perencanaan proyek yang sukses. Dalam tutorial ini Anda akan **menambahkan kalender liburan**, **menentukan hari kerja** untuk tugas apa pun, dan **mengekstrak jam kerja** dari kalender MS Project menggunakan Aspose.Tasks for Java. Pada akhir panduan, Anda akan dapat **menghitung durasi tugas**, menyesuaikan jam kerja, dan dengan andal **memuat file MPP** untuk mengambil data yang Anda butuhkan—semua tanpa menginstal Microsoft Project.
@@ -219,11 +215,3 @@ Dalam panduan ini kami menunjukkan cara **menambahkan kalender liburan**, **mene
 - [Tambahkan kalender ke proyek dengan Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Tambahkan Liburan ke Kalender dan Simpan sebagai MPP dengan Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
 - [Buat Pengecualian Kalender Kustom dengan Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

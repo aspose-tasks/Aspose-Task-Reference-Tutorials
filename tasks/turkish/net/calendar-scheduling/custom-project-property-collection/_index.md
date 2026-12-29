@@ -74,10 +74,6 @@ url: /tr/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET'te özel özellik ekleme
 
 ## Giriş
@@ -233,10 +229,3 @@ C: Herhangi bir sorunuz veya yardıma ihtiyacınız olduğunda Aspose.Tasks foru
 - [Aspose.Tasks for .NET kullanarak yerleşik proje özelliklerini nasıl okuyabilirsiniz](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [Aspose.Tasks içinde MS Project Öznitelik Koleksiyonunu Yönetme](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [Aspose.Tasks Özel Alan Türleri – Takvim ve Zamanlama](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

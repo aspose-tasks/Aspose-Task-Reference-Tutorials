@@ -58,10 +58,6 @@ url: /es/net/calendar-scheduling/copy-options/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo copiar datos del proyecto con opciones de copia en Aspose.Tasks
 
 ## Introducción
@@ -209,14 +205,8 @@ copyToOptions.CopyViewData = false;
 project.CopyTo(mppProject, copyToOptions);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Dominar los datos del proyecto con Aspose.Tasks](/tasks/net/project-management-integration/project-data/)
 - [Dominar las opciones de guardado de MS Project para Aspose.Tasks](/tasks/net/saving-options/general-save-options/)
 - [Calendario y programación de Aspose.Tasks](/tasks/net/calendar-scheduling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

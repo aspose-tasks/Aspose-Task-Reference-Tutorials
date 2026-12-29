@@ -7,10 +7,6 @@ weight: 25
 url: /hu/net/advanced-features/repetition-by-month-day/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ismétlés hónaponként Naponként az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -111,9 +107,3 @@ Ebben az oktatóanyagban megvizsgáltuk, hogyan kezeljük a hónapok szerinti is
 ### 5. kérdés: Hol kérhetek segítséget, ha problémákba ütközöm vagy kérdéseim vannak?
 
  A5: Meglátogathatja a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) hogy támogatást kérjen a közösségtől vagy az Aspose csapatától.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

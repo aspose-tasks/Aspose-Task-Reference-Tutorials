@@ -7,10 +7,6 @@ weight: 29
 url: /tr/net/task-table-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Görev Yönetimi ve Tablo Formatlama
 
 ## giriiş
@@ -97,9 +93,3 @@ Görev başlangıç tarihi türlerini zahmetsizce yapılandırmak için Aspose.T
 Proje verilerini zahmetsizce yönetmek ve görselleştirmek için Aspose.Tasks for .NET'i keşfedin. Gelişmiş proje öngörüleri için Görev Kullanımı Görünümü Alanlarına dalın.
 ### [Aspose.Tasks'ta Görev Kullanımı Görünümü Alanlarının Toplanması](./task-usage-view-fields/)
 Aspose.Tasks for .NET'i keşfedin ve görev kullanım görünümlerini nasıl yapılandıracağınızı öğrenin. Zaman ölçeği ayarlarını özelleştirin ve proje yönetimi görsellerinizi geliştirin.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

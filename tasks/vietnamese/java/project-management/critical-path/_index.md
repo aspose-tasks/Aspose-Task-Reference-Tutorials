@@ -14,10 +14,6 @@ url: /vi/java/project-management/critical-path/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đường dẫn quan trọng MS Project – Hướng dẫn Aspose.Tasks Java
 
 ## Giới thiệu
@@ -128,10 +124,3 @@ A: Chắc chắn. Đặt cờ `Tsk.IS_CRITICAL` hoặc chỉnh sửa định d�
 **Cập nhật lần cuối:** 2026-04-01  
 **Kiểm tra với:** Aspose.Tasks for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /vi/java/task-properties/tasks-and-calendars/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Nhiệm Vụ Vào Dự Án và Quản Lý Lịch Trình với Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -112,10 +108,3 @@ Chúc mừng! Bạn đã học cách **thêm nhiệm vụ vào dự án**, tạo
 **Cập nhật lần cuối:** 2026-02-28  
 **Kiểm tra với:** Aspose.Tasks cho Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /el/net/resource-risk-analysis/resource-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τύποι πόρων στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -66,9 +62,3 @@ cost.Set(Rsc.Cost, 59.99m);
  Α: Ναι, μπορείτε να αγοράσετε μια προσωρινή άδεια[εδώ](https://purchase.aspose.com/temporary-license/).
 ### Ε: Το Aspose.Tasks για .NET παρέχει τεκμηρίωση για αναφορά;
  Α: Ναι, μπορείτε να βρείτε την τεκμηρίωση[εδώ](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

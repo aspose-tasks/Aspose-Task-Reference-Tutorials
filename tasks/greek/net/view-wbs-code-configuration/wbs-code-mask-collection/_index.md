@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/view-wbs-code-configuration/wbs-code-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering WBS Code Masks με Aspose.Tasks για .NET
 
 ## Εισαγωγή
@@ -145,9 +141,3 @@ foreach (var childTask in otherChildTasks)
 Α: Οι κώδικες WBS βοηθούν στην οργάνωση και τη δομή των εργασιών του έργου ιεραρχικά, παρέχοντας μια συστηματική προσέγγιση στο σχεδιασμό του έργου.
 ### Ε: Μπορώ να προσαρμόσω τη μορφή των κωδικών WBS στο Aspose.Tasks για .NET;
 Α: Απολύτως, έχετε τον πλήρη έλεγχο της μορφής και της δομής των κωδικών WBS χρησιμοποιώντας το Aspose.Tasks για .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

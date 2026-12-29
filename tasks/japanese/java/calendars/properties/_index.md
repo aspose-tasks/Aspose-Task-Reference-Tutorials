@@ -52,10 +52,6 @@ url: /ja/java/calendars/properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用した Java のプロジェクト カレンダー設定方法
 
 ## はじめに
@@ -191,11 +187,3 @@ A: はい。Aspose は専用フォーラム、メールサポート、そして�
 - [Create Project Calendar Java – Aspose.Tasks for Java Guide](/tasks/java/)
 - [Load Project Files in Java and Manage Project Properties](/tasks/java/project-management/default-properties/)
 - [Set Project Start Date in MS Project using Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

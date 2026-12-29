@@ -11,10 +11,6 @@ url: /hu/java/project-file-operations/set-time-scale-count/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt PDF létrehozása – Gantt-diagram időskála testreszabása
 
 ## Bevezetés
@@ -154,10 +150,3 @@ A lépések követésével megtanultad, hogyan **hozz létre projekt PDF** fájl
 **Utolsó frissítés:** 2026-03-29  
 **Tesztelve:** Aspose.Tasks for Java (legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

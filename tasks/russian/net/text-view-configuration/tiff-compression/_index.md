@@ -7,10 +7,6 @@ weight: 12
 url: /ru/net/text-view-configuration/tiff-compression/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по сжатию Tiff в Aspose.Tasks
 
 ## Введение
@@ -62,9 +58,3 @@ Aspose.Tasks в первую очередь фокусируется на инт
  По любым вопросам и обсуждениям посетите[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 ### Как я могу получить временную лицензию для Aspose.Tasks?
  Чтобы получить временную лицензию, посетите[страница временной лицензии](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

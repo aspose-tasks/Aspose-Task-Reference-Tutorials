@@ -7,10 +7,6 @@ weight: 16
 url: /hi/net/resource-risk-analysis/resource-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में संसाधन उपयोग दृश्य फ़ील्ड का संग्रह
 
 ## परिचय
@@ -73,9 +69,3 @@ foreach (var field in fields)
  उत्तर: हाँ, आप नि:शुल्क परीक्षण संस्करण तक पहुँच सकते हैं[वेबसाइट](https://releases.aspose.com/).
 ### प्रश्न: मैं .NET के लिए Aspose.Tasks के लिए अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूं?
  उ: आप यहां से अस्थायी लाइसेंस प्राप्त कर सकते हैं[खरीद पृष्ठ](https://purchase.aspose.com/temporary-license/) मूल्यांकन प्रयोजनों के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

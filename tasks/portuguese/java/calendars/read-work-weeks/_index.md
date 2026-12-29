@@ -68,10 +68,6 @@ url: /pt/java/calendars/read-work-weeks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como ler semanas de trabalho do calendário MS com Aspose.Tasks
 
 ## Introdução
@@ -184,16 +180,8 @@ A: O fórum da comunidade Aspose é o melhor lugar: [Aspose.Tasks forum](https:/
 **Testado com:** Aspose.Tasks for Java 24.12 (mais recente no momento da escrita)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Adicionar calendário ao projeto com Aspose.Tasks para Java](/tasks/java/calendars/create/)
 - [Recuperar exceções de calendário com Aspose.Tasks – tutorial java asp tasks](/tasks/java/calendar-exceptions/retrieve/)
 - [Como definir calendário e dias da semana no MS Project com Aspose.Tasks](/tasks/java/calendars/define-weekdays/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

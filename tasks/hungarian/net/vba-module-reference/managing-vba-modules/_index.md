@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/vba-module-reference/managing-vba-modules/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBA-modulok kezelése az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -80,9 +76,3 @@ Teljesen! Az Aspose.Tasks módszereket biztosít a VBA-modulok forráskódjának
 Igen, hozzáférhet az ingyenes próbaverzióhoz[itt](https://releases.aspose.com/).
 ### Hogyan kaphatok támogatást vagy kérhetek segítséget az Aspose.Tasks-szal kapcsolatos problémákhoz?
 Nyugodtan látogassa meg a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) közösségi támogatásért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

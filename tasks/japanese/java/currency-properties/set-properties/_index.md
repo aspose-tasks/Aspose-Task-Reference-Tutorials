@@ -77,10 +77,6 @@ url: /ja/java/currency-properties/set-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasksで通貨記号を変更する方法 – Java ガイド
 
 ## はじめに
@@ -175,13 +171,6 @@ A: [Aspose.Tasks フォーラム](https://forum.aspose.com/c/tasks/15) を訪れ
 **テスト環境:** Aspose.Tasks for Java 24.11  
 **作者:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.CurrencySymbolPositionType;
 import com.aspose.tasks.Prj;
@@ -217,11 +206,3 @@ System.out.println("Process completed Successfully");
 - [java プロジェクト プロパティ – Aspose.Tasks for Java を使用して MPP から通貨記号を抽出](/tasks/java/currency/currency-symbols/)
 - [Aspose.Tasks プロジェクトで Java の通貨プロパティを読む](/tasks/java/currency-properties/read-properties/)
 - [Aspose.Tasks で Java の通貨コードを管理](/tasks/java/currency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

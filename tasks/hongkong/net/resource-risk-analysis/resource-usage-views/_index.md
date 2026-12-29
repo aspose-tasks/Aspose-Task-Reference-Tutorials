@@ -7,10 +7,6 @@ weight: 15
 url: /zh-hant/net/resource-risk-analysis/resource-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中設定 MS Project 資源使用視圖
 
 ## 介紹
@@ -64,9 +60,3 @@ project.Save(DataDir + "ResourceUsage_days_out.pdf", options);
 答： 是的，您可以訪問[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15)如有任何疑問、討論或支援需求。
 ### Q：我可以在購買前試用 Aspose.Tasks 嗎？
 答：當然，您可以透過免費試用版探索 Aspose.Tasks[這裡](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

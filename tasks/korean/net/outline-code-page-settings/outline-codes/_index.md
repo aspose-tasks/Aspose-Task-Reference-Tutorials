@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/outline-code-page-settings/outline-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Tasks에서 프로젝트 개요 코드 관리
 
 ## 소개
@@ -77,9 +73,3 @@ A: 예, Aspose.Tasks를 상업적으로 사용하려면 유효한 라이선스�
 A: 예, 웹사이트에서 Aspose.Tasks의 무료 평가판을 다운로드하여 기능을 평가할 수 있습니다.
 ### Q: Aspose.Tasks에 대한 지원은 어디서 받을 수 있나요?
  A: 다음 포럼을 방문하여 Aspose.Tasks에 대한 지원을 받을 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15).## 완전한 소스 코드
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

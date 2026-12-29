@@ -9,10 +9,6 @@ url: /pt/net/advanced-features/assignment-baseline-collection/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linhas de Base de Gerenciamento de Projetos usando Aspose.Tasks
 
 ## Introdução
@@ -152,10 +148,3 @@ A: Sim, você pode comparar datas de linha de base com datas reais programaticam
 **Last Updated:** 2026-03-19  
 **Tested With:** Aspose.Tasks for .NET (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

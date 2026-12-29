@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/time-recurrence-configuration/working-times/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में कार्य समय को कॉन्फ़िगर करना
 
 ## परिचय
@@ -90,9 +86,3 @@ foreach (var day in weekDays)
 Aspose.Tasks कई फ़ाइल स्वरूपों का समर्थन करता है, जो प्रोजेक्ट डेटा के लिए निर्बाध आयात/निर्यात संचालन को सक्षम बनाता है।
 ### Aspose.Tasks अपडेट कितनी बार जारी किए जाते हैं?
 नवीनतम तकनीकों के साथ अनुकूलता सुनिश्चित करने और उपयोगकर्ता की प्रतिक्रिया को संबोधित करने के लिए अपडेट नियमित रूप से जारी किए जाते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

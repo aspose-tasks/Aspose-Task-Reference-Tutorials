@@ -7,10 +7,6 @@ weight: 17
 url: /el/net/tasks-project-management/filter-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχειριστείτε αποτελεσματικά τα φίλτρα MS Project με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -108,9 +104,3 @@ foreach (var filter in filtersToDelete)
 Α: Ναι, το Aspose.Tasks προσφέρει εκτενή τεκμηρίωση, σεμινάρια και ένα ειδικό φόρουμ υποστήριξης για να βοηθά τους προγραμματιστές σε κάθε βήμα της υλοποίησης του έργου τους.
 ### Ε: Υπάρχει διαθέσιμη δοκιμαστική έκδοση για το Aspose.Tasks;
 Α: Ναι, οι προγραμματιστές μπορούν να έχουν πρόσβαση σε μια δωρεάν δοκιμαστική έκδοση του Aspose.Tasks για να εξερευνήσουν τις δυνατότητές του πριν λάβουν μια απόφαση αγοράς.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /cs/net/advanced-features/repetition-by-month-week-day/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit opakování v Aspose.Tasks (Měsíc, Týden, Den)
 
 ## Úvod
@@ -150,10 +146,3 @@ Projekt je uložen jako nový soubor `.mpp`, který nyní obsahuje automatizovan
 **Poslední aktualizace:** 2026-04-01  
 **Testováno s:** Aspose.Tasks 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

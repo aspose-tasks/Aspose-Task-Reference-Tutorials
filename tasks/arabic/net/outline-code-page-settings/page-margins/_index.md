@@ -7,10 +7,6 @@ weight: 19
 url: /ar/net/outline-code-page-settings/page-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قم بتعيين هوامش صفحة مشروع MS بسهولة باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -79,9 +75,3 @@ project.Save(DataDir + "WorkWithPageMargins_out.mpp", SaveFileFormat.Mpp);
 ج: نعم، يقدم Aspose.Tasks مجموعة شاملة من الميزات لإدارة المشاريع، بما في ذلك جدولة المهام وتخصيص الموارد وإعداد التقارير.
 ### س: هل يمكنني دمج Aspose.Tasks في تطبيقات الويب؟
 ج: بالتأكيد! يمكن دمج Aspose.Tasks for .NET بسلاسة في تطبيقات الويب لتعزيز قدرات إدارة المشروع.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

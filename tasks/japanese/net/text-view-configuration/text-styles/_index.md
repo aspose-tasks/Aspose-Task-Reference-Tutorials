@@ -7,10 +7,6 @@ weight: 11
 url: /ja/net/text-view-configuration/text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks でのテキスト スタイルのカスタマイズをマスターする
 
 ## 導入
@@ -71,9 +67,3 @@ Aspose.Tasks for .NET でテキスト スタイルを構成すると、プロジ
 はい、Aspose.Tasks は、XLSX、PNG、HTML などのさまざまな出力形式をサポートしています。それに応じて保存オプションを調整します。
 ### Aspose.Tasks に関連して助けを求めたり、経験を共有したりできるコミュニティはありますか?
 絶対に行ってください[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)コミュニティのサポートとディスカッションのために。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

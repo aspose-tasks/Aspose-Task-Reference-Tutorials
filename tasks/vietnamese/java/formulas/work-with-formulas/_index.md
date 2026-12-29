@@ -74,10 +74,6 @@ url: /vi/java/formulas/work-with-formulas/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo dự án thử nghiệm và tính số ngày giữa các ngày
 
 Trong hướng dẫn này, bạn sẽ **tạo dự án thử nghiệm** và **tính số ngày giữa các ngày** bằng cách thêm một trường tùy chỉnh, định nghĩa một thuộc tính mở rộng, và áp dụng công thức Microsoft Project thông qua thư viện Aspose.Tasks cho Java. Cho dù bạn cần tạo lịch trình, tính thời hạn, hoặc tự động hoá báo cáo, Aspose.Tasks cho phép bạn thao tác dữ liệu Project một cách lập trình mà không cần cài đặt trên máy tính để bàn, hỗ trợ hơn 50 định dạng nhập và xuất và xử lý các tệp hàng trăm trang trong chế độ tiết kiệm bộ nhớ.
@@ -194,11 +190,3 @@ A: Giấy phép tạm thời có sẵn cho việc thử nghiệm ngắn hạn; b
 - [Cách tạo tệp MPP – Tạo & Lưu dự án trống ở định dạng MPP với Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Đặt ngày bắt đầu dự án trong MS Project bằng Aspose.Tasks cho Java](/tasks/java/project-properties/write-project-info/)
 - [Cách tạo thuộc tính mở rộng trong Java với Aspose.Tasks](/tasks/java/resource-management/extended-resource-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

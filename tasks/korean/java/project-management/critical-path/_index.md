@@ -14,10 +14,6 @@ url: /ko/java/project-management/critical-path/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Critical Path MS Project – Aspose.Tasks Java 튜토리얼
 
 ## 소개
@@ -128,10 +124,3 @@ A: 물론입니다. `Tsk.IS_CRITICAL` 플래그를 설정하거나 API를 통해
 **마지막 업데이트:** 2026-04-01  
 **테스트 환경:** Aspose.Tasks for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

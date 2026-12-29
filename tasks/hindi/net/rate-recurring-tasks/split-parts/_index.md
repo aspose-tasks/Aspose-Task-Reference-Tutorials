@@ -7,12 +7,7 @@ weight: 18
 url: /hi/net/rate-recurring-tasks/split-parts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में MS प्रोजेक्ट स्प्लिट पार्ट्स को संभालना
-
 
 ## परिचय
 .NET के लिए Aspose.Tasks का उपयोग करते समय MS प्रोजेक्ट स्प्लिट पार्ट्स को प्रबंधित करना प्रोजेक्ट प्रबंधन का एक महत्वपूर्ण पहलू हो सकता है। इस ट्यूटोरियल में, हम चरण-दर-चरण मार्गदर्शन का उपयोग करके विभाजित भागों को प्रभावी ढंग से संभालने का तरीका जानेंगे।
@@ -100,9 +95,3 @@ foreach (var splitPart in task.SplitParts)
 उत्तर: बिल्कुल, आप अपनी परियोजना आवश्यकताओं के अनुसार परियोजना कैलेंडर को अनुकूलित कर सकते हैं।
 ### प्रश्न: मुझे .NET के लिए Aspose.Tasks के लिए समर्थन कहां मिल सकता है?
  उत्तर: आप इस पर समर्थन और सहायता पा सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

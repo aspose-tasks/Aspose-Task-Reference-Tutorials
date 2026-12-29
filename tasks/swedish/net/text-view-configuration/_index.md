@@ -7,10 +7,6 @@ weight: 30
 url: /sv/net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks text- och vykonfiguration
 
 ## Introduktion
@@ -59,9 +55,3 @@ Utforska tidsfasad datainsamling i Aspose.Tasks för .NET. Steg-för-steg-guide,
 Utforska Aspose.Tasks för .NET för att konfigurera tidsskalanivåer i din Gantt-diagramvy för exakt projekttidslinjevisualisering.
 ### [Konfigurera användningsvyer i Aspose.Tasks](./usage-views/)
 Lär dig att konfigurera uppgiftsanvändningsvyer i Aspose.Tasks för .NET. Förbättra projektvisualiseringen med detaljerade steg. Ladda ner biblioteket nu!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 23
 url: /ja/net/tasks-project-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks プロジェクト管理とカスタマイズ
 
 ## 導入
@@ -136,9 +132,3 @@ Aspose.Tasks を使用して .NET で MS Project ファイルをプログラム�
 Aspose.Tasks for .NET を使用してグループ基準 MS プロジェクトのコレクションを管理する方法を学びます。開発者向けのステップバイステップのガイド。
 ### [Aspose.Tasks を使用してヘッダーとフッターの情報を抽出する](./header-footer-information/)
 Aspose.Tasks for .NET を使用して MS Project ファイルからヘッダーとフッター情報を抽出する方法を学びます。簡単、効率的、開発者に優しいソリューション。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

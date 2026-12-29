@@ -7,10 +7,6 @@ weight: 12
 url: /el/net/resource-risk-analysis/resource-assignment-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συλλογή εργασιών πόρων στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -100,9 +96,3 @@ foreach (var ra in resourceAssignments)
  Α: Ναι, διατίθενται προσωρινές άδειες για σκοπούς αξιολόγησης. Μπορείτε να πάρετε ένα από[εδώ](https://purchase.aspose.com/temporary-license/).
 ### Ε: Πού μπορώ να αγοράσω μια πλήρη άδεια χρήσης για το Aspose.Tasks για .NET;
  Α: Μπορείτε να αγοράσετε μια πλήρη άδεια χρήσης από το ηλεκτρονικό κατάστημα Aspose[εδώ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /el/net/advanced-features/repetition-by-year-week-day/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επανάληψη ανά Έτος Εβδομάδα Ημέρα στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -148,10 +144,3 @@ A: Φορτώστε το υπάρχον έργο με `new Project("Existing.mpp
 **Τελευταία Ενημέρωση:** 2026-04-03  
 **Δοκιμή Με:** Aspose.Tasks 24.12 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

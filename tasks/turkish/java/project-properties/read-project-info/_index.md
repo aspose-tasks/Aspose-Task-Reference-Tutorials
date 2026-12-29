@@ -14,10 +14,6 @@ url: /tr/java/project-properties/read-project-info/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Microsoft Project'ten Proje Bilgilerini Aspose.Tasks for Java ile Okuma
 
 ## Giriş
@@ -126,10 +122,3 @@ Bu kılavuzu izleyerek artık Aspose.Tasks for Java kullanarak takvim kaynağı,
 **Son Güncelleme:** 2026-04-24  
 **Test Edilen:** Aspose.Tasks for Java 24.10  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /ar/java/calendars/define-weekdays/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين تقويم MS Project وتحديد أيام الأسبوع
 
 في هذا البرنامج التعليمي ستتعلم **كيفية تعيين التقويم** في ملف MS Project برمجياً، وتحديد أيام الأسبوع، وتكوين أيام عمل مخصصة باستخدام مكتبة Aspose.Tasks للغة Java. سواءً كنت تبني محرك جدولة، أو تدمج مع أنظمة ERP، أو تحتاج إلى إنشاء خطة مشروع دون فتح Microsoft Project، فإن الخطوات أدناه توضح لك كيفية إنشاء تقويم، وتعيين ساعات العمل اليومية، وإضافة أيام عمل في عطلة نهاية الأسبوع ببضع أسطر من الشيفرة.
@@ -209,10 +205,3 @@ prj.save(dataDir + "project.xml", SaveFileFormat.Xml);
 - [إضافة تقويم إلى المشروع باستخدام Aspose.Tasks للغة Java](/tasks/java/calendars/create/)
 - [تحديد أيام العمل وساعات العمل باستخدام Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [إضافة عطلات إلى التقويم وحفظه كملف MPP باستخدام Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

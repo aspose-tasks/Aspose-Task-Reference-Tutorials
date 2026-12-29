@@ -11,10 +11,6 @@ url: /it/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostare la baseline del progetto – Gestione della baseline delle assegnazioni in Aspose.Tasks
 
 ## Introduzione
@@ -135,13 +131,6 @@ A: Sì, gli sviluppatori possono accedere a documentazione completa, tutorial e 
 
 **Q: È disponibile una versione di prova per Aspose.Tasks per .NET?**  
 A: Sì, gli sviluppatori possono ottenere una versione di prova gratuita di Aspose.Tasks per .NET da [qui](https://releases.aspose.com/), consentendo loro di valutare le funzionalità e le capacità prima di prendere una decisione d'acquisto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

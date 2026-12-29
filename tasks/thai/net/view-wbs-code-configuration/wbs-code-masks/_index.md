@@ -7,10 +7,6 @@ weight: 14
 url: /th/net/view-wbs-code-configuration/wbs-code-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดค่ารหัส WBS ทีละขั้นตอนใน Aspose.Tasks .NET
 
 ## การแนะนำ
@@ -97,9 +93,3 @@ project.Save(DataDir + @"AddWBSCodes_out.xml", SaveFileFormat.Xml);
  ใช่ มีเอกสารประกอบครบถ้วน[ที่นี่](https://reference.aspose.com/tasks/net/).
 ### ฉันจะซื้อ Aspose.Tasks ได้ที่ไหน
  ซื้อ Aspose.Tasks[ที่นี่](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ url: /vi/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân công tài nguyên
 
 ## Giới thiệu
@@ -159,8 +155,6 @@ A: Không – một giấy phép Aspose.Tasks duy nhất bao phủ tất cả c�
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn phân công tài nguyên
 ### [Thành thạo việc thao tác MS Project với Aspose.Tasks cho Java](./add-extended-attributes/)
 Learn how to efficiently write MS Project information using Aspose.Tasks for Java. Step-by-step guide for Java developers.  
@@ -196,7 +190,3 @@ Learn how to generate timephased data for resource assignments using Aspose.Task
 - [Cách tính chênh lệch chi phí và quản lý chi phí phân công với Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Quản lý ngân sách phân công Java sử dụng Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [tính phần trăm tài nguyên java sử dụng Aspose.Tasks](/tasks/java/resource-management/percentage-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

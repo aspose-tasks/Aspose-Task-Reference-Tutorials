@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان التعامل مع وحدة العمل في Aspose.Tasks
 
 ## مقدمة
@@ -63,9 +59,3 @@ Console.WriteLine("Working hours: " + workUnit.WorkingHours);
  احصل على ترخيص مؤقت لـ Aspose.Tasks من خلال زيارة[صفحة الترخيص المؤقتة](https://purchase.aspose.com/temporary-license/).
 ### ما هي الفوائد التي يقدمها Aspose.Tasks للتعامل مع وحدات العمل؟
 يوفر Aspose.Tasks مجموعة قوية من الوظائف للعمل مع وحدات العمل، مما يتيح التحكم الدقيق في الجداول الزمنية للمشروع، وتخصيص الموارد، وإدارة المشروع بشكل عام.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

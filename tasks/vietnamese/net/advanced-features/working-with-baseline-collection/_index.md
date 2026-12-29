@@ -13,10 +13,6 @@ url: /vi/net/advanced-features/working-with-baseline-collection/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Tất Cả Các Baseline với Bộ Sưu Tập Baseline của Aspose.Tasks
 
 ## Giới thiệu
@@ -142,10 +138,3 @@ Trong hướng dẫn này, chúng tôi đã trình bày cách **delete all basel
 **Cập nhật lần cuối:** 2026-04-06  
 **Kiểm tra với:** Aspose.Tasks 24.12 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

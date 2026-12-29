@@ -38,10 +38,6 @@ url: /cs/java/resource-assignments/leveling-delay-properties/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření přiřazení zdroje pomocí Aspose.Tasks pro Java
 
 V tomto komplexním průvodci se naučíte **jak vytvořit přiřazení zdroje aspotasks** pomocí knihovny Aspose.Tasks pro Java. Ať už vytváříte vlastní plánovací engine, automatizujete hromadné aktualizace projektů, nebo jednoduše potřebujete manipulovat se soubory Microsoft Project bez desktopové aplikace, zvládnutí těchto kroků vám umožní udržet data projektu přesná a plně kontrolovatelná.
@@ -173,11 +169,3 @@ A: Požádejte o dočasnou licenci na [stránce dočasné licence](https://purch
 - [Vytvořit přiřazení zdrojů v Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Spravovat rozpočet přiřazení v Javě pomocí Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Jak zastavit přiřazení a obnovit přiřazení zdrojů v Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /ko/net/project-management-integration/presentation-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 MS 프로젝트 프리젠테이션 형식을 지정하세요.
 
 ## 소개
@@ -96,9 +92,3 @@ A: 물론입니다. Aspose.Tasks는 최신 버전의 MS Project와의 호환성�
 
 ### Q5: 테스트 목적으로 임시 라이센스가 필요합니까?
  A: 테스트 또는 평가 목적으로 임시 라이선스가 필요한 경우 다음에서 얻을 수 있습니다.[임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) Aspose 웹 사이트에서.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

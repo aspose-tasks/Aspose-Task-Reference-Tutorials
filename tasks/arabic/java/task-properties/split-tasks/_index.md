@@ -9,10 +9,6 @@ url: /ar/java/task-properties/split-tasks/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تقسيم المهام في Aspose.Tasks
 
 ## المقدمة
@@ -140,10 +136,3 @@ java.util.Calendar cal2 = java.util.Calendar.getInstance();
 **آخر تحديث:** 2026-02-26  
 **تم الاختبار مع:** Aspose.Tasks for Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

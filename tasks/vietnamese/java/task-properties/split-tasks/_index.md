@@ -14,9 +14,7 @@ weight: 29
 
 Be careful to keep markdown formatting exactly.
 
-Let's craft final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final output.
 
 # Cách Tách Nhiệm Vụ trong Aspose.Tasks
 
@@ -145,10 +143,3 @@ Bạn có thể lấy giấy phép tạm thời từ [this link](https://purchas
 **Cập nhật lần cuối:** 2026-02-26  
 **Kiểm tra với:** Aspose.Tasks for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

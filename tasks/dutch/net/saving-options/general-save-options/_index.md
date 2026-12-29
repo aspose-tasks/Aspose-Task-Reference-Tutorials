@@ -7,10 +7,6 @@ weight: 17
 url: /nl/net/saving-options/general-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheersing van MS Project-opslagopties voor Aspose.Tasks
 
 ## Invoering
@@ -74,9 +70,3 @@ A: Ja, Aspose.Tasks ondersteunt verschillende versies van MS Project-bestanden, 
  A: Er zijn tijdelijke licenties beschikbaar voor evaluatiedoeleinden[hier](https://purchase.aspose.com/temporary-license/).
 ### Vraag: Waar kan ik ondersteuning zoeken voor Aspose.Tasks-gerelateerde vragen?
  A: U kunt lid worden van het Aspose.Tasks-communityforum[hier](https://forum.aspose.com/c/tasks/15)om hulp te krijgen van experts en collega-ontwikkelaars.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

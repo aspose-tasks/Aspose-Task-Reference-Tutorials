@@ -7,10 +7,6 @@ weight: 18
 url: /it/net/saving-options/save-template-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva i file MS Project come modelli con Aspose.Tasks
 
 ## introduzione
@@ -82,9 +78,3 @@ R: Sì, puoi applicare modelli a progetti esistenti caricando il file modello e 
 R: Aspose.Tasks per .NET è progettato principalmente per applicazioni .NET framework in esecuzione su piattaforme Windows.
 ### D: È disponibile il supporto tecnico per Aspose.Tasks per .NET?
  R: Sì, puoi chiedere assistenza tecnica e guida alla community Aspose.Tasks[forum](https://forum.aspose.com/c/tasks/15) contatta direttamente il loro team di supporto.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /hi/net/advanced-features/built-in-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में निर्मित प्रोजेक्ट प्रॉपर्टी संग्रह
 
 ## परिचय
@@ -131,10 +127,3 @@ A7: इच्छित फ़ॉर्मेट निर्दिष्ट क�
 **Last Updated:** 2026-03-21  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

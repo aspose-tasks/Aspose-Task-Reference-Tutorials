@@ -7,12 +7,7 @@ weight: 11
 url: /th/net/saving-options/image-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูปภาพบันทึกตัวเลือกโครงการ MS สำหรับ Aspose.Tasks
-
 
 ## การแนะนำ
 ในโลกของการพัฒนาซอฟต์แวร์ การจัดการงานโครงการอย่างมีประสิทธิภาพเป็นสิ่งสำคัญสำหรับการจัดการโครงการที่ประสบความสำเร็จ Aspose.Tasks for .NET นำเสนอโซลูชันอันทรงพลังสำหรับนักพัฒนาที่ทำงานกับไฟล์ Microsoft Project ช่วยให้พวกเขาสามารถจัดการ แปลง และจัดการงานของโครงการได้อย่างราบรื่นภายในแอปพลิเคชัน .NET ของตน
@@ -82,9 +77,3 @@ Aspose.Tasks สำหรับ .NET ช่วยให้กระบวนก�
 ตอบ: ได้ คุณสามารถปรับแต่งตัวเลือกการบันทึกรูปภาพได้ตามความต้องการเฉพาะของคุณ เช่น การปรับขนาดหน้า ความละเอียด หรือรูปแบบเอาต์พุต
 ### คำถามที่ 5: ฉันจะรับการสนับสนุนสำหรับ Aspose.Tasks สำหรับ .NET ได้ที่ไหน
  ตอบ: คุณสามารถค้นหาการสนับสนุนและความช่วยเหลือสำหรับ Aspose.Tasks สำหรับ .NET ได้จาก[ฟอรั่ม](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

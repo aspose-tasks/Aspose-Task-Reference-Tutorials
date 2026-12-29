@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/view-wbs-code-configuration/view-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý lượt xem dự án MS dễ dàng với Aspose.Tasks .NET
 
 ## Giới thiệu
@@ -101,9 +97,3 @@ Có, bạn có thể truy cập bản dùng thử miễn phí[đây](https://rel
  Tương tác với cộng đồng Aspose.Tasks trên[diễn đàn](https://forum.aspose.com/c/tasks/15) cho bất kỳ thắc mắc hoặc hỗ trợ.
 ### Giấy phép tạm thời có sẵn cho Aspose.Tasks không?
  Có, khám phá giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

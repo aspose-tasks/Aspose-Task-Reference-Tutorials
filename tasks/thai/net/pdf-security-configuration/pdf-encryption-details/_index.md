@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดค่ารายละเอียดการเข้ารหัส MS Project PDF ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -74,9 +70,3 @@ project.Save(DataDir + "EncryptedProject.pdf", options);
 ตอบ: แม้ว่า Aspose.Tasks จะไม่มีข้อจำกัดเฉพาะเจาะจง แต่เราขอแนะนำให้ใช้รหัสผ่านที่รัดกุมเพื่อเพิ่มความปลอดภัย
 ### ถาม: PDF ที่เข้ารหัสสามารถถอดรหัสโดยทางโปรแกรมได้หรือไม่
 ตอบ: Aspose.Tasks มี API เพื่อทำงานกับ PDF ที่เข้ารหัส ทำให้สามารถถอดรหัสโดยใช้ข้อมูลประจำตัวที่เหมาะสม
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /vi/java/resource-management/resource-cost/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách quản lý chi phí trong MS Project với Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -163,9 +159,3 @@ A: Bạn có thể tải về giấy phép đánh giá 30 ngày từ trang web A
 - [Cách tính chênh lệch chi phí và quản lý chi phí giao nhiệm vụ với Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Quản lý ngân sách, công việc và chi phí cho các công việc trong Aspose.Tasks](/tasks/java/task-properties/task-budget-work-cost/)
 - [Thêm nguồn lực vào dự án với Aspose.Tasks cho Java](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -15,10 +15,6 @@ url: /ar/net/calendar-scheduling/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أنواع الحقول المخصصة في Aspose.Tasks – التقويم والجدولة
 
 ## المقدمة
@@ -183,10 +179,3 @@ weight: 22
 **آخر تحديث:** 2026-04-06  
 **تم الاختبار مع:** Aspose.Tasks 24.12 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /ru/net/tasks-project-management/gantt-chart-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение представлений диаграммы Ганта в Aspose.Tasks
 
 ## Введение
@@ -115,9 +111,3 @@ project.Save(DataDir + "WorkWithGanttChartViews_out.pdf", SaveFileFormat.Pdf);
 О: Да, Aspose.Tasks предоставляет расширенные алгоритмы планирования для эффективной обработки сложных графиков проектов.
 ### Вопрос: Существует ли форум сообщества, где я могу обратиться за помощью или поделиться своим опытом использования Aspose.Tasks?
  О: Да, вы можете посетить[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15) взаимодействовать с другими пользователями, задавать вопросы и находить решения ваших запросов.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

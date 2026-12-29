@@ -7,10 +7,6 @@ weight: 29
 url: /net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Header and Footer Information with Aspose.Tasks
 
 ## Introduction
@@ -76,9 +72,3 @@ Yes, you can download a free trial of Aspose.Tasks from [here](https://releases.
 You can find the documentation for Aspose.Tasks [here](https://reference.aspose.com/tasks/net/).
 ### How can I get support for Aspose.Tasks?
 You can get support for Aspose.Tasks by visiting the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

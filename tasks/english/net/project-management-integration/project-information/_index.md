@@ -7,10 +7,6 @@ weight: 20
 url: /net/project-management-integration/project-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract MS Project Information in Aspose.Tasks
 
 ## Introduction
@@ -79,10 +75,3 @@ A: Absolutely! Aspose.Tasks for .NET provides robust functionality to extract no
 A: Yes, you can get technical support for Aspose.Tasks for .NET through the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15), where you can ask questions and seek assistance from experts.
 ### Q5: Can I try Aspose.Tasks for .NET before purchasing it?
 A: Certainly! You can avail yourself of a free trial of Aspose.Tasks for .NET from the [releases page](https://releases.aspose.com/), allowing you to explore its features before making a purchase decision.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /ar/java/project-management/read-primavera/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة MS Project من Primavera باستخدام Aspose.Tasks for Java
 
 ## مقدمة
@@ -141,10 +137,3 @@ for (Task task : project.enumerateAllChildTasks()) {
 **آخر تحديث:** 2026-04-24  
 **تم الاختبار مع:** Aspose.Tasks for Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

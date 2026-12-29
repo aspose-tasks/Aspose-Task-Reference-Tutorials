@@ -11,10 +11,6 @@ url: /tr/java/task-properties/render-task-sheet/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projeyi PDF Olarak Kaydet – Aspose.Tasks ile Görev Sayfası Oluşturma
 
 ## Giriş
@@ -114,10 +110,3 @@ Bu adımları izleyerek **projeyi PDF olarak kaydet** ve özellikle bir görev s
 **Son Güncelleme:** 2026-02-26  
 **Test Edilen Versiyon:** Aspose.Tasks for Java 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /ar/java/project-data-reading/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الاتصال بـ Project Online وقراءة ملفات MS Project في Java
 
 ## مقدمة
@@ -177,10 +173,3 @@ A: استرجع كائن `Table`، ثم تكرار مجموعة `Rows` الخا�
 - [كيفية الحصول على حقول الجدول وقراءة بيانات الجدول في Aspose.Tasks](/tasks/java/project-data-reading/read-table-data/)
 - [كيفية قراءة بيانات تعريف المجموعة في Aspose.Tasks](/tasks/java/project-data-reading/read-group-definition/)
 - [كيفية قراءة ملفات MPP في Java – دليل Aspose Tasks](/tasks/java/project-data-reading/read-password-protected/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

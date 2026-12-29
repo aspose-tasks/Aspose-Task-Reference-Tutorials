@@ -9,10 +9,6 @@ url: /vi/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cài đặt cho Cơ sở dữ liệu Microsoft Project trong Aspose.Tasks
 
 ## Giới thiệu
@@ -129,10 +125,3 @@ A: Tăng giá trị `ConnectTimeout` trong connection string và cân nhắc t�
 **Last Updated:** 2026-03-14  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

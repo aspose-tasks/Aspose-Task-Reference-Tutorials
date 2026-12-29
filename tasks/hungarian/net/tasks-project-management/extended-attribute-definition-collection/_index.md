@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mester kiterjesztett attribútum-definíciók MS Project az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -98,9 +94,3 @@ V: Természetesen a kiterjesztett attribútumok használhatók egyéni mezők ki
 V: Az Aspose.Tasks kompatibilis a különböző .NET-keretrendszerekkel, rugalmasságot és egyszerű integrációt biztosítva.
 ### K: Hol találok további forrásokat és támogatást az Aspose.Tasks számára?
  V: Meglátogathatja a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) támogatásért, és fedezze fel a dokumentációt[itt](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

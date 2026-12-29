@@ -14,9 +14,7 @@ Check for any missed items: In "Quick Answers" bullet list we need to keep code 
 
 Make sure to keep markdown formatting.
 
-Now produce final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final answer.
 
 # Proje Yönetimi Java: Aspose.Tasks ile Görev Yüzdesi Tamamlamasını Hesaplama
 
@@ -135,10 +133,3 @@ A: Evet, .mpp formatında kaydedildikleri sürece Project Online'dan dışa akta
 **Son Güncelleme:** 2026-02-23  
 **Test Edilen:** Aspose.Tasks for Java 24.11 (latest)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

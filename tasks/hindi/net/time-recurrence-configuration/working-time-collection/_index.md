@@ -7,10 +7,6 @@ weight: 14
 url: /hi/net/time-recurrence-configuration/working-time-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में कार्य समय में महारत हासिल करना
 
 ## परिचय
@@ -120,9 +116,3 @@ Aspose.Tasks में कार्य समय के संग्रह म�
  हाँ, आप Aspose.Tasks पर जाकर निःशुल्क परीक्षण के साथ उसका पता लगा सकते हैं[इस लिंक](https://releases.aspose.com/).
 ### मैं Aspose.Tasks के लिए सहायता कहाँ से प्राप्त कर सकता हूँ?
  किसी भी प्रश्न या सहायता के लिए, पर जाएँ[Aspose.Tasks सहायता फ़ोरम](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /zh/java/calendars/create/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks for Java 向 MS Project 添加日历
 
 ## 介绍
@@ -194,10 +190,3 @@ System.out.println("Process completed Successfully");
 - [如何在 MS Project 日历中定义工作日 – Aspose.Tasks Java](/tasks/java/calendars/)
 - [如何使用 Aspose.Tasks 设置项目日历（Java）](/tasks/java/calendars/properties/)
 - [使用 Aspose.Tasks for Java 创建自定义日历例外](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

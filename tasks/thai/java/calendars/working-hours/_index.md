@@ -66,10 +66,6 @@ url: /th/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มปฏิทินวันหยุดและกำหนดวันทำงาน
 
 การจัดการปฏิทินโครงการเป็นส่วนสำคัญของการวางแผนโครงการที่ประสบความสำเร็จ ในบทเรียนนี้คุณจะ **เพิ่มปฏิทินวันหยุด**, **กำหนดวันทำงาน** สำหรับงานใด ๆ, และ **ดึงชั่วโมงทำงาน** จากปฏิทิน MS Project โดยใช้ Aspose.Tasks for Java เมื่อจบคู่มือคุณจะสามารถ **คำนวณระยะเวลางาน**, ปรับแต่งชั่วโมงทำงาน, และโหลด **ไฟล์ MPP** เพื่อดึงข้อมูลที่ต้องการ—ทั้งหมดโดยไม่ต้องติดตั้ง Microsoft Project.
@@ -219,11 +215,3 @@ A: มี, คุณสามารถเข้าถึงเวอร์ชั
 - [เพิ่มปฏิทินในโครงการด้วย Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [เพิ่มวันหยุดในปฏิทินและบันทึกเป็น MPP ด้วย Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
 - [สร้างข้อยกเว้นปฏิทินแบบกำหนดเองด้วย Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

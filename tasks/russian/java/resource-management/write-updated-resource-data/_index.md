@@ -50,10 +50,6 @@ url: /ru/java/resource-management/write-updated-resource-data/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновление нескольких ресурсов в Aspise.Tasks для Java
 
 ## Введение
@@ -182,15 +178,8 @@ A: Установите свойство `Resource.Group` у каждого об
 **Тестировано с:** Aspose.Tasks for Java 24.12  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Добавить ресурс в проект с Aspose.Tasks для Java](/tasks/java/resource-management/create-resources/)
 - [Управление затратами ресурсов MS Project с Aspose.Tasks для Java](/tasks/java/resource-management/resource-cost/)
 - [Как экспортировать MPP в Excel с Aspose.Tasks для Java](/tasks/java/project-file-operations/save-data-to-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

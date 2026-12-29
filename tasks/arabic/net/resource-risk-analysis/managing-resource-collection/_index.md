@@ -7,10 +7,6 @@ weight: 13
 url: /ar/net/resource-risk-analysis/managing-resource-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة مجموعة موارد المشروع في Aspose.Tasks
 
 ## مقدمة
@@ -105,9 +101,3 @@ foreach (var rsc in list)
 ### س: هل يتوفر الدعم الفني لمستخدمي Aspose.Tasks؟
 
  ج: نعم، يمكن لمستخدمي Aspose.Tasks الوصول إلى الدعم الفني من خلال المنتدى[هنا](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

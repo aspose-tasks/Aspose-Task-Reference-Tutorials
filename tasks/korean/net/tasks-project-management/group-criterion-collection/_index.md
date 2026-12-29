@@ -7,10 +7,6 @@ weight: 28
 url: /ko/net/tasks-project-management/group-criterion-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 MS 프로젝트 그룹 기준 관리
 
 ## 소개
@@ -132,9 +128,3 @@ A: 물론, 각 기준을 반복하고 그에 따라 추가하여 그룹에 여�
 ### Q5: 문제가 발생하면 어떻게 지원을 받을 수 있나요?
 
  A: 질문이 있거나 문제가 있는 경우 Aspose.Tasks 포럼에서 지원을 요청할 수 있습니다.[여기](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

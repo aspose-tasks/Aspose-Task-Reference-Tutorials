@@ -7,10 +7,6 @@ weight: 10
 url: /cs/net/saving-options/html-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit MS Project jako HTML pomocí Aspose.Tasks
 
 ## Úvod
@@ -63,9 +59,3 @@ Odpověď: Ano, Aspose.Tasks podporuje širokou škálu verzí souborů Microsof
 Odpověď: Rozhodně můžete extrahovat a zahrnout konkrétní stránky nebo části vašeho projektu na základě vašich požadavků.
 ### Otázka: Je k dispozici zkušební verze pro Aspose.Tasks?
 Odpověď: Ano, máte přístup k bezplatné zkušební verzi Aspose.Tasks a prozkoumejte její funkce před nákupem.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

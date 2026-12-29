@@ -7,10 +7,6 @@ weight: 21
 url: /vi/net/project-management-integration/project-online-exceptions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý ngoại lệ trực tuyến của MS Project trong Aspose.Tasks
 
 ## Giới thiệu
@@ -80,9 +76,3 @@ Trả lời: Có, Aspose.Tasks cung cấp hỗ trợ rộng rãi để làm vi�
 Trả lời: Bạn có thể nhận hỗ trợ từ diễn đàn cộng đồng Aspose.Tasks[đây](https://forum.aspose.com/c/tasks/15).
 ### Câu hỏi: Làm cách nào để mua giấy phép cho Aspose.Tasks?
  Trả lời: Bạn có thể mua giấy phép cho Aspose.Tasks từ[trang mua hàng](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

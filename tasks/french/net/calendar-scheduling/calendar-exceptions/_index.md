@@ -14,10 +14,6 @@ url: /fr/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer une exception de calendrier avec Aspose.Tasks
 
 ## Introduction
@@ -194,10 +190,3 @@ Nous avons parcouru le cycle complet des opérations de **suppression d'exceptio
 **Dernière mise à jour :** 2026-04-13  
 **Testé avec :** Aspose.Tasks pour .NET (dernière version)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

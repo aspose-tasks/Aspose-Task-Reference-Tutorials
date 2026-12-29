@@ -9,10 +9,6 @@ url: /hu/net/advanced-features/and-operator-all-conditions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AND operátor használata minden feltételben az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -139,13 +135,6 @@ A: Igen, a [Aspose.Tasks közösségi fórumát](https://forum.aspose.com/c/task
 ## Összegzés
 
 Összefoglalva, az **AND operátor használata** minden feltételben az Aspose.Tasks for .NET‑el lehetővé teszi, hogy egyszerre több kritérium alapján hatékonyan szűrje a projektfeladatokat. A lépésről‑lépésre bemutatott útmutató követésével könnyedén beépítheti ezt a funkciót a projektmenedzsment munkafolyamatába, növelve a termelékenységet és a szervezettséget.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

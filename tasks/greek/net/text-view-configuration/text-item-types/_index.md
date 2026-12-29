@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/text-view-configuration/text-item-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγός προσαρμογής τύπου στοιχείου κειμένου στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -80,9 +76,3 @@ project.Save(DataDir + "CustomizeTextStyle_out.pdf", options);
 Α: Εξερευνήστε περισσότερα μαθήματα στην τεκμηρίωση του Aspose.Tasks.
 ### Ε: Πού μπορώ να αγοράσω το Aspose.Tasks για .NET;
  Α: Αγοράστε τη βιβλιοθήκη[εδώ](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

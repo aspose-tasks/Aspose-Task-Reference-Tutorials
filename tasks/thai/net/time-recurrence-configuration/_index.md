@@ -7,10 +7,6 @@ weight: 33
 url: /th/net/time-recurrence-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks การกำหนดค่าเวลาและรูปแบบการเกิดซ้ำ
 
 ## การแนะนำ
@@ -64,9 +60,3 @@ url: /th/net/time-recurrence-configuration/
 เรียนรู้วิธีปรับแต่งสัปดาห์ทำงานใน Aspose.Tasks for .NET คำแนะนำทีละขั้นตอนสำหรับการสร้างปฏิทินโครงการส่วนบุคคล ดาวน์โหลดเดี๋ยวนี้!
 ### [การกำหนดค่ารูปแบบการเกิดซ้ำรายปีใน Aspose.Tasks](./yearly-recurrence-patterns/)
 เรียนรู้วิธีกำหนดค่ารูปแบบการเกิดซ้ำรายปีใน Aspose.Tasks สำหรับ .NET พัฒนาทักษะการจัดการโครงการของคุณด้วยคำแนะนำทีละขั้นตอนนี้
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

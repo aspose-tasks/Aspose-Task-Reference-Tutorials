@@ -59,10 +59,6 @@ url: /ko/java/resource-assignments/add-extended-attributes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java를 사용한 MS Project 조작 마스터하기
 
 ## 소개
@@ -169,15 +165,8 @@ project.save(dataDir + "project3.xml", SaveFileFormat.Xml);
 **테스트 환경:** Aspose.Tasks for Java 24.12 (작성 시 최신 버전)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Tasks에서 리소스 할당에 메모 추가하는 방법](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Aspose.Tasks에서 리소스 할당에 대한 비율 스케일 읽기 및 쓰기 방법](/tasks/java/resource-assignments/read-write-rate-scale/)
 - [Aspose.Tasks에서 프로젝트에 리소스를 추가하고 레벨링 지연 속성을 처리하는 방법](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

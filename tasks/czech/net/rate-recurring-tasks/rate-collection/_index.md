@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/rate-recurring-tasks/rate-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master MS Project Sazby s Aspose.Tasks
 
 ## Úvod
@@ -116,9 +112,3 @@ Odpověď: Aspose.Tasks for .NET samozřejmě podporuje práci se soubory MS Pro
 Odpověď: Ano, můžete využít bezplatnou zkušební verzi Aspose.Tasks for .NET a vyhodnotit její funkce a kompatibilitu s vašimi požadavky.
 ### Otázka: Jak si mohu zakoupit licenci pro Aspose.Tasks pro .NET?
  A: Můžete si zakoupit licenci pro Aspose.Tasks pro .NET z[webová stránka](https://purchase.aspose.com/temporary-license/)která poskytuje flexibilní možnosti licencování podle vašich potřeb.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ url: /el/java/resource-management/read-timephased-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαβάστε Δεδομένα Χρονικής Φάσης για Πόρους στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -168,11 +164,3 @@ A: Μπορείτε να επισκεφθείτε το [φόρουμ Aspose.Task
 - [Προσθήκη πόρου στο έργο με Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [Διαχείριση Κόστους Πόρων MS Project με Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [Ανάγνωση Εβδομάδων Εργασίας Java από το Ημερολόγιο MS Project με Aspose.Tasks](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

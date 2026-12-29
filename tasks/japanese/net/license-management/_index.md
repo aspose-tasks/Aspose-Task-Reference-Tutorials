@@ -7,12 +7,7 @@ weight: 36
 url: /ja/net/license-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Task ライセンス管理
-
 
 ## 導入
 
@@ -41,9 +36,3 @@ Aspose.Tasks のスキルを高める準備はできていますか?チュート
 ファイルベースまたはストリームベースのアプローチを使用して、.NET アプリケーションで Aspose.Tasks ライセンスをシームレスに管理する方法を学びます。
 ### [Aspose.Tasks での使用量の計測](./metering-usage/)
 Aspose.Tasks for .NET を使用して MS Project の使用状況を効果的に監視し、最適化する方法を学びます。効率的なプロジェクト管理のためのステップバイステップのガイド。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

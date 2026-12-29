@@ -63,10 +63,6 @@ url: /zh-hant/java/task-baselines/task-baseline-duration/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何設定基準持續時間以追蹤專案進度
 
 ## 介紹
@@ -200,11 +196,3 @@ A: Aspose.Tasks 僅支援單一專案的 .mpp 檔案。若需多專案情境，�
 - [使用 Aspose.Tasks 建立任務清單 Java – MS Project 基準](/tasks/java/task-baselines/create-task-baseline/)
 - [使用 Aspose.Tasks 建立 MPP 專案 Java – 變更任務進度](/tasks/java/task-properties/change-progress/)
 - [專案管理基準 – 使用 Aspose.Tasks 進行任務排程](/tasks/java/task-baselines/baseline-task-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

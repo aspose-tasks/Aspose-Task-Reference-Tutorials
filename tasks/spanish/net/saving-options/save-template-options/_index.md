@@ -7,10 +7,6 @@ weight: 18
 url: /es/net/saving-options/save-template-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guarde archivos de MS Project como plantillas con Aspose.Tasks
 
 ## Introducción
@@ -82,9 +78,3 @@ R: Sí, puede aplicar plantillas a proyectos existentes cargando el archivo de p
 R: Aspose.Tasks para .NET está diseñado principalmente para aplicaciones de .NET framework que se ejecutan en plataformas Windows.
 ### P: ¿Hay soporte técnico disponible para Aspose.Tasks para .NET?
  R: Sí, puede buscar asistencia técnica y orientación de la comunidad Aspose.Tasks[foros](https://forum.aspose.com/c/tasks/15) comuníquese con su equipo de soporte directamente.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

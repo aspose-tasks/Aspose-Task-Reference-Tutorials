@@ -51,10 +51,6 @@ url: /cs/java/currency-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení vlastností měny v Javě s Aspose.Tasks
 
 ## Úvod
@@ -167,9 +163,3 @@ A: Rozhodně. Stejné API funguje jak pro formáty *.mpp*, tak *.xml*.
 - [java projektové vlastnosti – Extrahovat symbol měny z MPP pomocí Aspose.Tasks pro Java](/tasks/java/currency/currency-symbols/)
 - [Jak získat měnu z MS Project pomocí Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Projektové vlastnosti Java – Číst metadata pomocí Aspose.Tasks](/tasks/java/project-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

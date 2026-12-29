@@ -10,10 +10,6 @@ url: /fr/java/task-properties/wbs-associated-with-task/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment renuméroter le WBS dans Aspose.Tasks pour Java
 
 ## Introduction
@@ -151,10 +147,3 @@ A : Non. La méthode ne met à jour que la chaîne WBS ; les liaisons et con
 **Dernière mise à jour :** 2026-03-03  
 **Testé avec :** Aspose.Tasks for Java 24.12 (latest)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

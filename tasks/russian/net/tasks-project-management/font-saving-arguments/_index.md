@@ -7,10 +7,6 @@ weight: 19
 url: /ru/net/tasks-project-management/font-saving-arguments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление шрифтами в MS Project для Aspose.Tasks
 
 ## Введение
@@ -78,9 +74,3 @@ Aspose.Tasks для .NET поддерживает форматы файлов Mi
 Да, Aspose.Tasks для .NET можно использовать как в настольных, так и в веб-приложениях, разработанных с использованием .NET Framework.
 ### Где я могу найти дополнительную поддержку и ресурсы для Aspose.Tasks для .NET?
  Вы можете посетить[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15) для получения поддержки обратитесь к документации на[страница документации](https://reference.aspose.com/tasks/net/)и изучите руководства и примеры на веб-сайте Aspose.Tasks.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

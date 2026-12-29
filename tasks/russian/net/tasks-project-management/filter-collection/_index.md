@@ -7,10 +7,6 @@ weight: 17
 url: /ru/net/tasks-project-management/filter-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Эффективно управляйте фильтрами проектов MS с помощью Aspose.Tasks
 
 ## Введение
@@ -108,9 +104,3 @@ foreach (var filter in filtersToDelete)
 О: Да, Aspose.Tasks предлагает обширную документацию, учебные пособия и специальный форум поддержки, помогающий разработчикам на каждом этапе реализации проекта.
 ### Вопрос: Доступна ли пробная версия для Aspose.Tasks?
 О: Да, разработчики могут получить доступ к бесплатной пробной версии Aspose.Tasks, чтобы изучить ее возможности, прежде чем принимать решение о покупке.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 25
 url: /vi/net/task-table-management/task-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiết lộ các trường xem mức sử dụng nhiệm vụ trong Aspose.Tasks
 
 ## Giới thiệu
@@ -70,9 +66,3 @@ Aspose.Tasks chủ yếu tập trung vào các ứng dụng .NET. Tuy nhiên, b�
  Có, bạn có thể có được giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/) để sử dụng trong thời gian ngắn.
 ### Những định dạng tập tin nào được hỗ trợ cho các tài liệu dự án?
 Aspose.Tasks for .NET hỗ trợ nhiều định dạng khác nhau, bao gồm MPP, XML và CSV.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

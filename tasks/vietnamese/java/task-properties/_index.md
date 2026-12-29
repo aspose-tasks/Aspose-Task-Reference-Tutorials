@@ -72,10 +72,6 @@ url: /vi/java/task-properties/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thuộc tính Nhiệm vụ
 
 ## Giới thiệu
@@ -298,10 +294,3 @@ C: Bất kỳ phiên bản Aspose.Tasks nào được phát hành sau năm 2022 
 - [Cách Tạo Dự án aspose.tasks – Đặt Thuộc tính Nhiệm vụ Mới](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Tạo Phụ thuộc Nhiệm vụ Quản lý Dự án trong Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Đọc và Đặt Ưu tiên Nhiệm vụ với Aspose.Tasks cho Java](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

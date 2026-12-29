@@ -9,10 +9,6 @@ url: /sv/java/task-properties/wbs-associated-with-task/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här numrerar du om WBS i Aspose.Tasks för Java
 
 ## Introduktion
@@ -148,10 +144,3 @@ A: Nej. Metoden uppdaterar bara WBS‑strängen; länkar och begränsningar för
 **Senast uppdaterad:** 2026-03-03  
 **Testad med:** Aspose.Tasks för Java 24.12 (senaste)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

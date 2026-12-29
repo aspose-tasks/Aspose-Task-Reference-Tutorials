@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/task-table-management/table-text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat szövegstílusainak testreszabása az Aspose.Tasks programban
 
 ## Bevezetés
@@ -83,9 +79,3 @@ táblázat szövegstílusainak testreszabása az Aspose.Tasks for .NET-ben rugal
 Igen, az Aspose.Tasks különféle vizualizációs funkciókat kínál a különböző projektmenedzsment igények kielégítésére.
 ### Testreszabhatok stílusokat adott feladattípusokhoz?
 Természetesen a testreszabást kiterjesztheti a különböző feladattípusokra a mező- és betűtípus-beállítások megfelelő módosításával.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /ru/net/tasks-project-management/filter-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение критериев фильтрации проектов MS с помощью Aspose.Tasks
 
 ## Введение
@@ -95,9 +91,3 @@ Console.WriteLine(criteria22.ToString());
 О: Конечно, вы можете программно настроить критерии фильтра на основе динамических параметров, что позволяет проводить адаптивный анализ данных проекта.
 ### Вопрос: Куда я могу обратиться за помощью, если у меня возникнут проблемы с Aspose.Tasks?
  О: Вы можете посетить[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15) чтобы обратиться за поддержкой к сообществу или напрямую обратиться в службу поддержки Aspose.Tasks для получения индивидуальной помощи.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

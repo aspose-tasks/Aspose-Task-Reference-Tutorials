@@ -7,10 +7,6 @@ weight: 17
 url: /ja/net/task-table-management/task-baseline-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のタスク ベースラインのコレクション
 
 ## 導入
@@ -74,9 +70,3 @@ A: Aspose.Tasks for .NET はタスクの数に厳密な制限を設けていな�
 A: もちろんです！ベースラインの詳細を印刷する際の書式設定を完全に制御できるため、特定の要件に合わせて調整できます。
 ### Q: 問題が発生した場合、または追加の質問がある場合、どこに助けを求めればよいですか?
  A: にアクセスしてください。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)献身的なサポートとコミュニティ支援のために。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

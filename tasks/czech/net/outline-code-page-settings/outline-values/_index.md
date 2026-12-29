@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/outline-code-page-settings/outline-values/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí hodnot osnovy MS Project pomocí Aspose.Tasks
 
 ## Úvod
@@ -82,9 +78,3 @@ Odpověď: Ano, Aspose.Tasks je kompatibilní s různými .NET frameworky, což 
 Odpověď: Ano, můžete si zakoupit dočasnou licenci pro Aspose.Tasks od[tady](https://purchase.aspose.com/temporary-license/).
 ### Otázka: Kde najdu podrobnou dokumentaci k Aspose.Tasks?
  Odpověď: Můžete se podívat na kompletní dostupnou dokumentaci[tady](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

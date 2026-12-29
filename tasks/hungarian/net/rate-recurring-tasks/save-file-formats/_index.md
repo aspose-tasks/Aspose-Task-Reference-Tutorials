@@ -7,10 +7,6 @@ weight: 17
 url: /hu/net/rate-recurring-tasks/save-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project fájlok mentése különböző formátumokban az Aspose.Tasks programban
 
 ## Bevezetés
@@ -61,9 +57,3 @@ V: Támogatást kaphat az Aspose.Tasks közösségi fórumon[itt](https://forum.
  V: Igen, ideiglenes licencek állnak rendelkezésre értékelési célokra. Beszerezhetsz egyet[itt](https://purchase.aspose.com/temporary-license/).
 ### K: Mi az Aspose.Tasks ára?
  V: Az árakkal kapcsolatos információk az Aspose.Tasks vásárlási oldalán találhatók[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

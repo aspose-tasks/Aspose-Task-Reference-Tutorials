@@ -62,10 +62,6 @@ url: /hi/java/resource-management/extended-resource-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.Tasks के साथ विस्तारित एट्रिब्यूट कैसे बनाएं
 
 ## परिचय
@@ -208,9 +204,3 @@ System.out.println("Process completed Successfully");
 - [जावा के लिए Aspose.Tasks के साथ संसाधन बनाना – रिसोर्स मैनेजमेंट](/tasks/java/resource-management/)
 - [कस्टम फ़ील्ड बनाएं – विस्तारित एट्रिब्यूट संभालें](/tasks/java/project-management/extended-attributes/)
 - [प्रोजेक्ट बनाना – Aspose.Tasks के साथ नए कार्य एट्रिब्यूट सेट करें](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

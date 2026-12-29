@@ -7,10 +7,6 @@ weight: 14
 url: /ja/net/resource-risk-analysis/resource-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のリソースの種類
 
 ## 導入
@@ -66,9 +62,3 @@ A: はい、Aspose.Tasks は Microsoft Project (MPP)、Primavera P6 などを含
  A: はい、一時ライセンスを購入できます。[ここ](https://purchase.aspose.com/temporary-license/).
 ### Q: Aspose.Tasks for .NET には参照用のドキュメントが提供されていますか?
  A: はい、ドキュメントは見つかります。[ここ](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

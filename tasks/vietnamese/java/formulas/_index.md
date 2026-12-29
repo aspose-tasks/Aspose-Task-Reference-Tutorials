@@ -79,10 +79,6 @@ url: /vi/java/formulas/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng cú pháp công thức MS Project với Aspose.Tasks cho Java
 
 Trong hướng dẫn toàn diện này, bạn sẽ **tạo công thức MS Project** bằng cách sử dụng Aspose.Tasks cho Java, cho phép bạn **thao tác các tệp MS Project** và **tính toán giá trị nhiệm vụ** một cách lập trình. Cho dù bạn là quản lý dự án tự động tính toán chi phí hay là nhà phát triển mở rộng khả năng của MS Project, bạn sẽ trải qua các kịch bản thực tế mà bạn có thể áp dụng ngay hôm nay.
@@ -190,11 +186,3 @@ A: Xử lý các nhiệm vụ theo lô, tái sử dụng một thể hiện `For
 - [Tính số ngày giữa các ngày bằng Aspose.Tasks Java API](/tasks/java/formulas/work-with-formulas/)
 - [Cách tạo tệp dự án trống trong Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Tạo dự án MPP Java – Thay đổi tiến độ nhiệm vụ với Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

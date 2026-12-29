@@ -10,10 +10,6 @@ url: /id/net/advanced-features/layout-builder-out-of-memory/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penanganan Out of Memory dengan Aspose.Tasks Layout Builder
 
 ## Pendahuluan
@@ -152,10 +148,3 @@ J: Ya, `ImageSaveOptions` mendukung JPEG, BMP, dan TIFF selain PNG.
 **Terakhir Diperbarui:** 2026-03-24  
 **Diuji Dengan:** Aspose.Tasks 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

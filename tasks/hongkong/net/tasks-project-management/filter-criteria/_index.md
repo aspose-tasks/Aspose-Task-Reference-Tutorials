@@ -7,10 +7,6 @@ weight: 18
 url: /zh-hant/net/tasks-project-management/filter-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 掌握 MS 項目過濾標準
 
 ## 介紹
@@ -95,9 +91,3 @@ Console.WriteLine(criteria22.ToString());
 答：當然，您可以根據動態參數以程式方式調整篩選條件，從而實現自適應項目資料分析。
 ### Q：如果遇到 Aspose.Tasks 問題，我可以在哪裡尋求協助？
 答：您可以訪問[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15)尋求社群支援或直接聯繫 Aspose.Tasks 支援以獲得個人化協助。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /hu/net/advanced-features/styling-bar/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan változtassuk meg a sávok stílusát az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -178,10 +174,3 @@ A: Nem, a stílusok a mentési művelet során kerülnek alkalmazásra; újrasz�
 **Utoljára frissítve:** 2026-04-06  
 **Tesztelve ezzel:** Aspose.Tasks 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

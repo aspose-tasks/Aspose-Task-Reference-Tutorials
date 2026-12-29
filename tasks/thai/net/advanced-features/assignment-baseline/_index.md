@@ -9,10 +9,6 @@ url: /th/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่า Baseline ของโครงการ – การจัดการ Baseline ของการมอบหมายใน Aspose.Tasks
 
 ## Introduction
@@ -139,13 +135,6 @@ Console.WriteLine("Assignment baseline 2 hashcode: " + assignmentBaseline2.GetHa
 
 **ถาม: มีเวอร์ชันทดลองสำหรับ Aspose.Tasks for .NET หรือไม่?**  
 ตอบ: มี, นักพัฒนาสามารถรับเวอร์ชันทดลองฟรีของ Aspose.Tasks for .NET จาก [ที่นี่](https://releases.aspose.com/), เพื่อประเมินคุณลักษณะและความสามารถก่อนตัดสินใจซื้อ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

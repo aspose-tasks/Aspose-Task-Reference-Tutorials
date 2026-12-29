@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/time-recurrence-configuration/weekday-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Hari Kerja di Aspose.Tugas
 
 ## Perkenalan
@@ -101,9 +97,3 @@ J: Aspose.Tasks terutama mendukung bahasa .NET, namun juga menawarkan versi untu
  J: Lihat[Aspose.Tasks untuk dokumentasi .NET](https://reference.aspose.com/tasks/net/) untuk informasi rinci.
 ### T: Bagaimana cara mendapatkan lisensi sementara Aspose.Tasks untuk .NET?
  J: Anda dapat memperoleh lisensi sementara dari[halaman lisensi sementara](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

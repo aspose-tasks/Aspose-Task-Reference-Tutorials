@@ -62,10 +62,6 @@ url: /nl/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak projectmanagementtaakafhankelijkheden in Aspose.Tasks
 
 ## Inleiding
@@ -176,9 +172,3 @@ A: Zorg voor je exemplaar door de [aankooppagina](https://purchase.aspose.com/bu
 - [Taken maken Aspose Java – Taakeigenschappen](/tasks/java/task-properties/)
 - [Projectmanagement-baseline – Taakplanning met Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Hoe resources maken – Resourcebeheer met Aspose.Tasks voor Java](/tasks/java/resource-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

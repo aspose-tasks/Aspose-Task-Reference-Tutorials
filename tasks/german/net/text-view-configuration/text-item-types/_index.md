@@ -7,10 +7,6 @@ weight: 10
 url: /de/net/text-view-configuration/text-item-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leitfaden zur Anpassung von Textelementtypen in Aspose.Tasks
 
 ## Einführung
@@ -80,9 +76,3 @@ Glückwunsch! Sie haben gerade erst an der Oberfläche der Handhabung von Textel
 A: Entdecken Sie weitere Tutorials in der Aspose.Tasks-Dokumentation.
 ### F: Wo kann ich Aspose.Tasks für .NET kaufen?
  A: Kaufen Sie die Bibliothek[Hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

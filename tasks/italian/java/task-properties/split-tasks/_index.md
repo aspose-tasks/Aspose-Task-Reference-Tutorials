@@ -10,10 +10,6 @@ url: /it/java/task-properties/split-tasks/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come dividere le attività in Aspose.Tasks
 
 ## Introduzione
@@ -141,10 +137,3 @@ Puoi ottenere una licenza temporanea da [questo link](https://purchase.aspose.co
 **Ultimo aggiornamento:** 2026-02-26  
 **Testato con:** Aspose.Tasks for Java 24.11  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

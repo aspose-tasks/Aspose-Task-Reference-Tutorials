@@ -7,10 +7,6 @@ weight: 18
 url: /hu/net/saving-options/save-template-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentse az MS Project fájlokat sablonként az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -82,9 +78,3 @@ V: Igen, alkalmazhat sablonokat meglévő projektekre, ha betölti a sablonfájl
 V: Az Aspose.Tasks for .NET elsősorban Windows platformon futó .NET-keretrendszer-alkalmazásokhoz készült.
 ### K: Elérhető technikai támogatás az Aspose.Tasks for .NET számára?
  V: Igen, kérhet technikai segítséget és útmutatást az Aspose.Tasks közösségtől[fórumok](https://forum.aspose.com/c/tasks/15)vagy forduljon közvetlenül a támogatási csapatukhoz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

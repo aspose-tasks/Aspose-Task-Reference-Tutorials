@@ -7,10 +7,6 @@ weight: 28
 url: /hi/net/tasks-project-management/group-criterion-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ MS प्रोजेक्ट ग्रुप मानदंड प्रबंधित करें
 
 ## परिचय
@@ -132,9 +128,3 @@ foreach (var criterion in criteria)
 ### Q5: यदि मुझे कोई समस्या आती है तो मुझे सहायता कैसे मिल सकती है?
 
  उत्तर: यदि आपके कोई प्रश्न हैं या किसी समस्या का सामना करना पड़ता है, तो आप Aspose.Tasks फोरम से समर्थन मांग सकते हैं[यहाँ](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /pl/net/task-table-management/task-baseline-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zbiór linii bazowych zadań w Aspose.Tasks
 
 ## Wstęp
@@ -74,9 +70,3 @@ Odp.: Aspose.Tasks dla .NET nie narzuca ścisłych ograniczeń liczby zadań, za
 Odp.: Absolutnie! Masz pełną kontrolę nad formatowaniem podczas drukowania szczegółów linii bazowych, dzięki czemu możesz dostosować je do swoich konkretnych wymagań.
 ### P: Gdzie mogę szukać pomocy, jeśli napotkam problemy lub mam dodatkowe pytania?
  O: Odwiedź[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) za oddane wsparcie i pomoc społeczną.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

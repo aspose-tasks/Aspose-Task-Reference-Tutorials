@@ -10,10 +10,6 @@ url: /el/java/task-properties/task-duration-different-units/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Λάβετε Διάρκεια σε Διαφορετικές Μονάδες με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -143,10 +139,3 @@ double months = task.get(Tsk.DURATION).convert(TimeUnitType.Month).toDouble();
 **Τελευταία ενημέρωση:** 2026-02-28  
 **Δοκιμάστηκε με:** Aspose.Tasks for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

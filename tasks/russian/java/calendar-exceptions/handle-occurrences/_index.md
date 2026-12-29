@@ -70,10 +70,6 @@ url: /ru/java/calendar-exceptions/handle-occurrences/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание исключения календаря Java
 
 ## Введение
@@ -177,10 +173,3 @@ A: Да, вы можете скачать полностью функциона�
 - [Создать исключение календаря Aspose для Java](/tasks/java/calendar-exceptions/add-remove/)
 - [Получить исключения календаря с Aspose.Tasks – учебник asp tasks java](/tasks/java/calendar-exceptions/retrieve/)
 - [Создать пользовательские исключения календаря с Aspose.Tasks для Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

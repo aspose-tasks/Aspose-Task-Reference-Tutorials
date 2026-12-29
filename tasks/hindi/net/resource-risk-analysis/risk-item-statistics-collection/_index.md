@@ -7,10 +7,6 @@ weight: 22
 url: /hi/net/resource-risk-analysis/risk-item-statistics-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में MS प्रोजेक्ट जोखिम आइटम सांख्यिकी एकत्रित करें
 
 ## परिचय
@@ -94,9 +90,3 @@ foreach (var statistic in statistics)
 उत्तर: हां, Aspose.Tasks आपकी विशिष्ट परियोजना आवश्यकताओं और परिदृश्यों के अनुरूप जोखिम विश्लेषण सेटिंग्स को कॉन्फ़िगर करने में लचीलापन प्रदान करता है।
 ### प्रश्न: क्या Aspose.Tasks उपयोगकर्ताओं के लिए तकनीकी सहायता उपलब्ध है?
  उत्तर: हाँ, Aspose.Tasks उपयोगकर्ता Aspose के माध्यम से तकनीकी सहायता प्राप्त कर सकते हैं[मंचों](https://forum.aspose.com/c/tasks/15), जहां वे प्रश्न पूछ सकते हैं, मुद्दों की रिपोर्ट कर सकते हैं और समुदाय के साथ बातचीत कर सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

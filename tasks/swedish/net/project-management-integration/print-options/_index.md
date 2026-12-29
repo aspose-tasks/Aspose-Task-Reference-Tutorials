@@ -7,10 +7,6 @@ weight: 14
 url: /sv/net/project-management-integration/print-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera utskriftsalternativ för MS Project i Aspose.Tasks
 
 ## Introduktion
@@ -67,9 +63,3 @@ S: Ja, Aspose.Tasks för .NET är designat för att stödja multi-threading, vil
  S: Ja, användare kan få tillgång till omfattande teknisk support via[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15), där de kan söka hjälp och vägledning från experter.
 ### F: Kan jag utvärdera Aspose.Tasks för .NET innan jag köper?
  A: Absolut! Du kan använda en gratis testversion av Aspose.Tasks för .NET från[här](https://releases.aspose.com/) att utforska dess egenskaper och funktioner innan du gör ett åtagande.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

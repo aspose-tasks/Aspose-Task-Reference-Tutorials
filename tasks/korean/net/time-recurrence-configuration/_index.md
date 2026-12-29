@@ -7,10 +7,6 @@ weight: 33
 url: /ko/net/time-recurrence-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 시간 구성 및 반복 패턴
 
 ## 소개
@@ -64,9 +60,3 @@ Aspose.Tasks를 사용하여 .NET에서 프로젝트 일정을 개선하세요. 
 .NET용 Aspose.Tasks에서 작업 주를 사용자 정의하는 방법을 알아보세요. 개인화된 프로젝트 달력을 만들기 위한 단계별 가이드입니다. 지금 다운로드하세요!
 ### [Aspose.Tasks에서 연간 반복 패턴 구성](./yearly-recurrence-patterns/)
 .NET용 Aspose.Tasks에서 연간 반복 패턴을 구성하는 방법을 알아보세요. 이 단계별 가이드를 통해 프로젝트 관리 기술을 향상하세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

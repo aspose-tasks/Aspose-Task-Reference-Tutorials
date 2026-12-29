@@ -7,10 +7,6 @@ weight: 20
 url: /vi/net/tasks-project-management/gantt-bar-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh kiểu thanh Gantt với Aspose.Tasks
 
 ## Giới thiệu
@@ -74,9 +70,3 @@ Trả lời: Aspose.Tasks cung cấp khả năng tương thích với nhiều ph
 Trả lời: Có, bạn có thể tạo kiểu thanh tùy chỉnh mới và tùy chỉnh các thuộc tính của chúng theo nhu cầu dự án của mình bằng cách sử dụng API Aspose.Tasks.
 ### Câu hỏi: Aspose.Tasks có hỗ trợ các chức năng quản lý dự án khác ngoài biểu đồ Gantt không?
 Trả lời: Có, Aspose.Tasks cung cấp một bộ tính năng toàn diện để làm việc với dữ liệu quản lý dự án, bao gồm lập lịch tác vụ, quản lý tài nguyên và phân tích dự án.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

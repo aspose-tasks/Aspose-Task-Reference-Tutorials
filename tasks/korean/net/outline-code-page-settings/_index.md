@@ -7,10 +7,6 @@ weight: 25
 url: /ko/net/outline-code-page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 개요 코드 및 페이지 설정
 
 ## 소개
@@ -77,9 +73,3 @@ Aspose.Tasks for .NET을 사용하여 Microsoft Project 개요 코드를 수집�
 .NET용 Aspose.Tasks를 사용하여 MS 프로젝트 페이지 설정을 구성하는 방법을 알아보세요. 간단한 단계를 통해 방향, 크기 등을 맞춤설정하세요.
 ### [Aspose.Tasks에서 MS 프로젝트 페이지 보기 설정 사용자 정의](./page-view-settings/)
 Microsoft Project 문서의 인쇄 형식을 조정하기 위해 .NET용 Aspose.Tasks에서 페이지 보기 설정을 구성하는 방법을 알아보세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

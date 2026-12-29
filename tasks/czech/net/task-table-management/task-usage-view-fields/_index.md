@@ -7,10 +7,6 @@ weight: 25
 url: /cs/net/task-table-management/task-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odhalení polí zobrazení využití úkolů v Aspose.Tasks
 
 ## Úvod
@@ -70,9 +66,3 @@ Aspose.Tasks se primárně zaměřuje na aplikace .NET. Data však můžete expo
  Ano, můžete získat dočasné licence[tady](https://purchase.aspose.com/temporary-license/) pro krátkodobé použití.
 ### Jaké formáty souborů jsou podporovány pro projektové dokumenty?
 Aspose.Tasks for .NET podporuje různé formáty, včetně MPP, XML a CSV.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

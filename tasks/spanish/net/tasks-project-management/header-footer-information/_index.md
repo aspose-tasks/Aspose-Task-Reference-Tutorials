@@ -7,10 +7,6 @@ weight: 29
 url: /es/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraiga información de encabezado y pie de página con Aspose.Tasks
 
 ## Introducción
@@ -76,9 +72,3 @@ Sí, Aspose.Tasks admite varios formatos de archivos de proyecto, incluidos MPP,
  Puede encontrar la documentación para Aspose.Tasks[aquí](https://reference.aspose.com/tasks/net/).
 ### ¿Cómo puedo obtener soporte para Aspose.Tasks?
  Puede obtener soporte para Aspose.Tasks visitando el[Foro Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

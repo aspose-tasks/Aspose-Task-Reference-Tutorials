@@ -60,10 +60,6 @@ url: /de/java/resource-assignments/create-resource-assignments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ressource zum Projekt hinzufügen – Ressourcenzuweisungen in Aspose.Tasks erstellen
 
 ## Einführung
@@ -158,15 +154,8 @@ A: Sie können das [Aspose.Tasks‑Forum](https://forum.aspose.com/c/tasks/15) f
 ResourceAssignment assn = project.getResourceAssignments().add(task, rsc);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man Ressourcen erstellt – Ressourcenverwaltung mit Aspose.Tasks für Java](/tasks/java/resource-management/)
 - [Wie man Notizen zu Ressourcenzuweisungen in Aspose.Tasks hinzufügt](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Wie man eine Ressource zum Projekt hinzufügt und Leveling‑Verzögerungseigenschaften in Aspose.Tasks behandelt](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

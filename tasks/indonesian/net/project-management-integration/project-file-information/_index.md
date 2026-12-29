@@ -7,10 +7,6 @@ weight: 19
 url: /id/net/project-management-integration/project-file-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ambil Informasi File Proyek MS di Aspose.Tasks
 
 ## Perkenalan
@@ -64,9 +60,3 @@ Tentu saja, Aspose.Tasks memberikan kemampuan luas untuk membaca, menulis, dan m
  Ya, Anda dapat mengakses uji coba gratis Aspose.Tasks[Di Sini](https://releases.aspose.com/).
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Tasks?
  Anda bisa mendapatkan dukungan untuk Aspose.Tasks melalui[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15).## Kode Sumber Lengkap
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /th/java/task-properties/estimated-milestone-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ระบุงานสำคัญใน Java ด้วย Aspose.Tasks
 
 ## บทนำ
@@ -181,11 +177,3 @@ A: คุณสามารถขอรับใบอนุญาตชั่�
 - [เส้นทางสำคัญ MS Project – บทแนะนำ Aspose.Tasks Java](/tasks/java/project-management/critical-path/)
 - [การจัดการโครงการ Java: งาน % เสร็จสมบูรณ์โดยใช้ Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
 - [วิธีจัดการความแปรผันของโครงการด้วย Aspose.Tasks for Java](/tasks/java/resource-assignments/deal-with-variances/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

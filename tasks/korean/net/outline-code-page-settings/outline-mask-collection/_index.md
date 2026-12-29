@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/outline-code-page-settings/outline-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 MS 프로젝트 개요 마스크 마스터하기
 
 ## 소개
@@ -115,9 +111,3 @@ A: 예, .NET용 Aspose.Tasks는 .NET Core와 호환되므로 크로스 플랫폼
 A: 예, Aspose.Tasks for .NET은 웹사이트와 웹사이트를 통해 포괄적인 문서와 전담 지원을 제공합니다.[포럼](https://forum.aspose.com/c/tasks/15).
 ### Q5: Aspose.Tasks for .NET에 사용할 수 있는 무료 평가판이 있습니까?
  A: 예, Aspose.Tasks for .NET의 무료 평가판에 액세스할 수 있습니다.[웹사이트](https://releases.aspose.com/tasks/net/). 구매하기 전에 특징과 기능을 살펴보세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

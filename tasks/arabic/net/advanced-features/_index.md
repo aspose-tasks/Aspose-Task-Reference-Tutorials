@@ -9,10 +9,6 @@ url: /ar/net/advanced-features/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين وضع الحساب – ميزات Aspose.Tasks المتقدمة
 
 ## المقدمة
@@ -132,13 +128,6 @@ weight: 21
 تعلم كيفية إدارة أوضاع الحساب بفعالية في Aspose.Tasks لـ .NET لتبسيط جدولة المشروع واعتمادات المهام.
 ### [نوع الحساب في Aspose.Tasks](./calculation-type/)
 تعلم كيفية تخصيص حساب القيم في مشاريع .NET باستخدام نوع الحساب في مكتبة Aspose.Tasks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## الأسئلة المتكررة
 

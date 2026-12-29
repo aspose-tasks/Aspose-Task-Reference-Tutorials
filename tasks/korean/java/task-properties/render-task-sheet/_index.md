@@ -9,9 +9,7 @@ url: /ko/java/task-properties/render-task-sheet/
 weight: 27
 ---
 
- all translated content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+ all translated content.
 
 # 프로젝트를 PDF로 저장 – Aspose.Tasks에서 작업 시트 렌더링
 
@@ -112,10 +110,3 @@ A: Aspose.Tasks for Java를 [here](https://purchase.aspose.com/buy)에서 구�
 **마지막 업데이트:** 2026-02-26  
 **테스트 환경:** Aspose.Tasks for Java 24.11  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

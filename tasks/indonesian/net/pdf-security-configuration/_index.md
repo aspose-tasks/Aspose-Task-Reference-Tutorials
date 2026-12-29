@@ -7,10 +7,6 @@ weight: 35
 url: /id/net/pdf-security-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasi Keamanan PDF Aspose.Tasks
 
 ## Perkenalan
@@ -42,9 +38,3 @@ Di dunia di mana keamanan data tidak dapat dinegosiasikan, menguasai Aspose.Task
 Pelajari cara mengonfigurasi detail tanda tangan digital Microsoft Project PDF menggunakan Aspose.Tasks untuk .NET. Pastikan keamanan dan keaslian file proyek Anda.
 ### [Konfigurasikan Detail Enkripsi PDF Proyek MS di Aspose.Tasks](./pdf-encryption-details/)
 Pelajari cara mengonfigurasi detail enkripsi MS Project PDF di Aspose.Tasks untuk .NET. Amankan file proyek Anda dengan kata sandi pengguna dan pemilik.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

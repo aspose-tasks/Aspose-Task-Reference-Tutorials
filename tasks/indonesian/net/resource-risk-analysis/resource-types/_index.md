@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/resource-risk-analysis/resource-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jenis Sumber Daya di Aspose.Tugas
 
 ## Perkenalan
@@ -66,9 +62,3 @@ J: Ya, Aspose.Tasks mendukung berbagai format, termasuk Microsoft Project (MPP),
  J: Ya, Anda dapat membeli lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
 ### T: Apakah Aspose.Tasks untuk .NET menyediakan dokumentasi untuk referensi?
  A: Ya, Anda dapat menemukan dokumentasinya[Di Sini](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,9 +12,7 @@ weight: 23
 
  unchanged.
 
-Now output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now output.
 
 # Estrai file incorporati da oggetti OLE in Aspose.Tasks
 
@@ -132,10 +130,3 @@ R: Puoi cercare supporto e porre domande sul forum di Aspose.Tasks [here](https:
 **Ultimo aggiornamento:** 2026-03-14  
 **Testato con:** Aspose.Tasks 24.11 for .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

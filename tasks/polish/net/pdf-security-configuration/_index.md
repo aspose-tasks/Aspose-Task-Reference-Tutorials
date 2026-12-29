@@ -7,10 +7,6 @@ weight: 35
 url: /pl/net/pdf-security-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Konfiguracja zabezpieczeń PDF
 
 ## Wstęp
@@ -42,9 +38,3 @@ W świecie, w którym bezpieczeństwo danych nie podlega negocjacjom, opanowanie
 Dowiedz się, jak skonfigurować szczegóły podpisu cyfrowego Microsoft Project PDF przy użyciu Aspose.Tasks dla .NET. Zapewnij bezpieczeństwo i autentyczność plików swojego projektu.
 ### [Skonfiguruj szczegóły szyfrowania plików PDF MS Project w Aspose.Tasks](./pdf-encryption-details/)
 Dowiedz się, jak skonfigurować szczegóły szyfrowania MS Project PDF w Aspose.Tasks dla .NET. Zabezpiecz swoje pliki projektu hasłami użytkownika i właściciela.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

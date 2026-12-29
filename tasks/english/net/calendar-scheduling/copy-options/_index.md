@@ -57,10 +57,6 @@ schemas:
       community‑driven snippets, troubleshooting tips, and official documentation.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Copy Project Data with Copy Options in Aspose.Tasks
 
 ## Introduction
@@ -212,15 +208,8 @@ copyToOptions.CopyViewData = false;
 project.CopyTo(mppProject, copyToOptions);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Mastering Project Data with Aspose.Tasks](/tasks/net/project-management-integration/project-data/)
 - [Mastering MS Project Save Options for Aspose.Tasks](/tasks/net/saving-options/general-save-options/)
 - [Aspose.Tasks Calendar and Scheduling](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Takvimle Çalışmak
 
 ## giriiş
@@ -503,9 +499,3 @@ Cevap4: Evet, Aspose.Tasks for .NET API'lerini kullanarak gece vardiyası takvim
 ### S5: Proje dosyalarından takvim istisnaları hakkında bilgi alabilir miyim?
 
 C5: Evet, Aspose.Tasks for .NET'i kullanarak proje dosyalarından takvim istisnaları hakkındaki bilgileri kolayca alabilirsiniz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /vi/java/resource-assignments/stop-resume-assignment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Dừng Gán Tài Nguyên Java – Tiếp Tục với Aspose.Tasks
 
 ## Giới thiệu
@@ -169,8 +165,3 @@ Bằng cách thực hiện các bước này, bạn giờ đã biết **how to s
 - [Tạo Gán Tài Nguyên trong Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Cách Tính Độ Chênh Lệch Chi Phí và Quản Lý Chi Phí Gán với Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Cách Thêm Ghi Chú vào Gán Tài Nguyên trong Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

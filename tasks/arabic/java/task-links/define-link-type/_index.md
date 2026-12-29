@@ -46,10 +46,6 @@ url: /ar/java/task-links/define-link-type/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين أنواع الروابط في Aspose.Tasks لـ Java
 
 ## مقدمة
@@ -156,11 +152,3 @@ for (TaskLink tskLink : allLinks) {
 - [إنشاء رابط مهمة عبر مشروع في Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
 - [تعيين تاريخ بدء المشروع وإدارة المهام الأصلية والفرعية في Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [تحميل ملف MPP في Java - إدارة خصائص المشروع مع Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

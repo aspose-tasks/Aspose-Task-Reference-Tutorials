@@ -7,10 +7,6 @@ weight: 17
 url: /tr/net/resource-risk-analysis/resource-view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Project Kaynak Görünümü Sütunlarını Özelleştirin
 
 ## giriiş
@@ -100,9 +96,3 @@ Aspose.Tasks, kişiselleştirilmiş görünümlerinizin görünümünü gelişti
 Evet, temeldeki proje verileri değiştiğinde özel görünümü güncelleyebilir ve yeniden oluşturabilirsiniz.
 ### Aspose.Tasks platformlar arası geliştirmeyi destekliyor mu?
 Aspose.Tasks for .NET öncelikli olarak .NET platformlarını hedefler ancak Java ve diğer platformlar için de versiyonlar mevcuttur.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

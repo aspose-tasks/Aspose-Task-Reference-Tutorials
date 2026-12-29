@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/view-wbs-code-configuration/view-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manajemen Tampilan Proyek MS yang Mudah dengan Aspose.Tasks .NET
 
 ## Perkenalan
@@ -101,9 +97,3 @@ Ya, Anda dapat mengakses uji coba gratis[Di Sini](https://releases.aspose.com/).
  Terlibat dengan komunitas Aspose.Tasks di[forum](https://forum.aspose.com/c/tasks/15) untuk pertanyaan atau bantuan apa pun.
 ### Apakah lisensi sementara tersedia untuk Aspose.Tasks?
  Ya, jelajahi lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

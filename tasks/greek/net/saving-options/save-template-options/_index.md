@@ -7,10 +7,6 @@ weight: 18
 url: /el/net/saving-options/save-template-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθηκεύστε τα αρχεία έργου MS ως πρότυπα με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -82,9 +78,3 @@ Console.WriteLine("Project File Format: " + templateFileInfo.ProjectFileFormat);
 Α: Το Aspose.Tasks για .NET έχει σχεδιαστεί κυρίως για εφαρμογές πλαισίου .NET που εκτελούνται σε πλατφόρμες Windows.
 ### Ε: Είναι διαθέσιμη τεχνική υποστήριξη για το Aspose.Tasks για .NET;
  Α: Ναι, μπορείτε να ζητήσετε τεχνική βοήθεια και καθοδήγηση από την κοινότητα Aspose.Tasks[φόρουμ](https://forum.aspose.com/c/tasks/15)ή επικοινωνήστε απευθείας με την ομάδα υποστήριξής τους.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

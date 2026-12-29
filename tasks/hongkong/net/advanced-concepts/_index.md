@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-concepts/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中實作頁面儲存回呼
 
 ## 介紹
@@ -89,13 +85,6 @@ weight: 24
 ## Aspose.Tasks 中的 OLE 物件集合
 
 透過本完整教學，於 Aspose.Tasks for .NET 中管理 OLE 物件。熟悉在專案文件中處理嵌入檔案，確保 OLE 物件順利整合至你的專案中。 [Read more](./ole-object-collection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 進階概念教學
 ### [在 Aspose.Tasks 中處理影像儲存](./image-saving/)

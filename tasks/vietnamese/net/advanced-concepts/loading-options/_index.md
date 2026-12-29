@@ -11,9 +11,7 @@ weight: 16
 
 Make sure to keep markdown formatting.
 
-Now produce final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final output.
 
 # Nhập Tệp Dự Án – Các Tùy Chọn Tải Trong Aspose.Tasks
 
@@ -183,10 +181,3 @@ A: Chắc chắn. Thư viện hoạt động liền mạch với các gói .NET 
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

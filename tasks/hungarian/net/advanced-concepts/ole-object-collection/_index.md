@@ -10,10 +10,6 @@ url: /hu/net/advanced-concepts/ole-object-collection/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott fájlok kinyerése OLE objektumokból az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -130,10 +126,3 @@ V: Támogatást és kérdéseket a Aspose.Tasks fórumon kérhet [itt](https://f
 **Utoljára frissítve:** 2026-03-14  
 **Tesztelve:** Aspose.Tasks 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

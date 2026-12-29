@@ -59,10 +59,6 @@ url: /hu/net/calendar-scheduling/copy-options/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan másolhat projektadatokat a másolási beállításokkal az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -212,15 +208,8 @@ copyToOptions.CopyViewData = false;
 project.CopyTo(mppProject, copyToOptions);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [A projektadatok elsajátítása az Aspose.Tasks segítségével](/tasks/net/project-management-integration/project-data/)
 - [Az MS Project mentési beállításainak elsajátítása az Aspose.Tasks számára](/tasks/net/saving-options/general-save-options/)
 - [Aspose.Tasks naptár és ütemezés](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

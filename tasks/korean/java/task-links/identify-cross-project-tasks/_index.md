@@ -43,10 +43,6 @@ url: /ko/java/task-links/identify-cross-project-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 교차 프로젝트 작업 식별
 
 ## 소개
@@ -145,11 +141,3 @@ A: Aspose.Tasks 지원 포럼을 **[here](https://forum.aspose.com/c/tasks/15)**
 - [Aspose.Tasks에서 프로젝트 관리 작업 종속성 만들기](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks에서 프로젝트 시작 날짜 설정 및 상위/하위 작업 관리](/tasks/java/task-properties/parent-child-tasks/)
 - [MPP 프로젝트 Java 생성 – Aspose.Tasks로 작업 진행률 변경](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /ja/java/task-links/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java でタスクをリンクする方法
 
 ## はじめに
@@ -120,15 +116,8 @@ A: はい、プロジェクトを PDF や HTML にエクスポートすれば、
 **テスト環境:** Aspose.Tasks for Java 24.10  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Tasks でタスクリンクを作成する](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks for Java でリンクタイプを設定する方法](/tasks/java/task-links/define-link-type/)
 - [Aspose.Tasks でクロスプロジェクトタスクリンクを作成する](/tasks/java/task-links/create-cross-project-task-link/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

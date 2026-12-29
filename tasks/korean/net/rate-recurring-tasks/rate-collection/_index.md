@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/rate-recurring-tasks/rate-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용한 마스터 MS 프로젝트 요금
 
 ## 소개
@@ -116,9 +112,3 @@ A: 물론 Aspose.Tasks for .NET은 다양한 버전의 MS 프로젝트 파일 �
 A: 예, .NET용 Aspose.Tasks 무료 평가판을 사용하여 해당 기능과 요구 사항과의 호환성을 평가할 수 있습니다.
 ### Q: .NET용 Aspose.Tasks 라이선스를 어떻게 구매할 수 있나요?
  A: Aspose.Tasks for .NET 라이선스는 다음 사이트에서 구매할 수 있습니다.[웹사이트](https://purchase.aspose.com/temporary-license/)귀하의 필요에 맞는 유연한 라이센스 옵션을 제공합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

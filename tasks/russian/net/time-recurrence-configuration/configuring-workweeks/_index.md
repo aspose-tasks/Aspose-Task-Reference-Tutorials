@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/time-recurrence-configuration/configuring-workweeks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение конфигурации рабочей недели в Aspose.Tasks
 
 ## Введение
@@ -96,9 +92,3 @@ foreach (var workWeek in calendar.WorkWeeks)
 В текущей версии нет предопределенного ограничения на количество рабочих недель, которые можно настроить в проекте.
 ### Есть ли встроенные шаблоны для общих рабочих недель?
 Да, Aspose.Tasks включает стандартный шаблон календаря, который вы можете использовать в качестве отправной точки для своего проекта.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

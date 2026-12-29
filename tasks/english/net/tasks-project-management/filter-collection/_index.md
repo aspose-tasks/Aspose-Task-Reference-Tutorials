@@ -7,10 +7,6 @@ weight: 17
 url: /net/tasks-project-management/filter-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efficiently Manage MS Project Filters with Aspose.Tasks
 
 ## Introduction
@@ -108,10 +104,3 @@ A: Absolutely! Aspose.Tasks allows developers to create custom filters tailored 
 A: Yes, Aspose.Tasks offers extensive documentation, tutorials, and a dedicated support forum to assist developers at every step of their project implementation.
 ### Q: Is there a trial version available for Aspose.Tasks?
 A: Yes, developers can access a free trial version of Aspose.Tasks to explore its features before making a purchase decision.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

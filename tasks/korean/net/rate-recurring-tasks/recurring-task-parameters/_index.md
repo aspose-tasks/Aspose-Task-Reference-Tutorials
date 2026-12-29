@@ -7,10 +7,6 @@ weight: 14
 url: /ko/net/rate-recurring-tasks/recurring-task-parameters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 반복 작업 매개변수 설정
 
 ## 소개
@@ -85,9 +81,3 @@ project.RootTask.Children.Add(parameters);
 예, Aspose.Tasks 포럼을 방문하여 커뮤니티의 도움을 받거나 지원팀에 문의하여 직접적인 도움을 받을 수 있습니다.
 ### Aspose.Tasks에 대한 임시 라이선스를 어떻게 얻을 수 있나요?
  임시면허를 취득할 수 있습니다.[웹사이트](https://purchase.aspose.com/temporary-license/) 테스트 목적으로.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

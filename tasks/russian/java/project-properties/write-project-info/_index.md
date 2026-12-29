@@ -47,10 +47,6 @@ url: /ru/java/project-properties/write-project-info/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить дату начала проекта в MS Project с помощью Aspose.Tasks for Java
 
 ## Введение
@@ -155,9 +151,3 @@ A: Да, временные лицензии доступны для кратк�
 - [Как установить календарь проекта с помощью Aspose.Tasks for Java](/tasks/java/calendars/properties/)
 - [Как прочитать информацию о проекте из Microsoft Project с помощью Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [Загрузка MPP-файла Java — управление свойствами проекта с помощью Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

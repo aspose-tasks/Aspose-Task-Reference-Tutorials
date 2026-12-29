@@ -14,10 +14,6 @@ url: /tr/java/project-management/critical-path/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kritik Yol MS Project – Aspose.Tasks Java Eğitimi
 
 ## Giriş
@@ -128,10 +124,3 @@ A: Kesinlikle. `Tsk.IS_CRITICAL` bayrağını ayarlayarak veya API aracılığı
 **Son Güncelleme:** 2026-04-01  
 **Test Edilen Versiyon:** Aspose.Tasks for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

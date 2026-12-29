@@ -62,10 +62,6 @@ url: /pt/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Dependências de Tarefas de Gerenciamento de Projetos no Aspose.Tasks
 
 ## Introdução
@@ -176,9 +172,3 @@ A: Garanta sua cópia visitando a [purchase page](https://purchase.aspose.com/bu
 - [Criar Tarefas Aspose Java – Propriedades da Tarefa](/tasks/java/task-properties/)
 - [Baseline de Gerenciamento de Projetos – Agendamento de Tarefas com Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Como Criar Recursos – Gerenciamento de Recursos com Aspose.Tasks para Java](/tasks/java/resource-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

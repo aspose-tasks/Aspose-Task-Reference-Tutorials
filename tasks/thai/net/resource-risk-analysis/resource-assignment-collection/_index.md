@@ -7,10 +7,6 @@ weight: 12
 url: /th/net/resource-risk-analysis/resource-assignment-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรวบรวมการมอบหมายทรัพยากรใน Aspose.Tasks
 
 ## การแนะนำ
@@ -100,9 +96,3 @@ foreach (var ra in resourceAssignments)
  ตอบ: ใช่ ใบอนุญาตชั่วคราวมีไว้เพื่อวัตถุประสงค์ในการประเมิน คุณสามารถรับได้จาก[ที่นี่](https://purchase.aspose.com/temporary-license/).
 ### ถาม: ฉันจะซื้อใบอนุญาตแบบเต็มสำหรับ Aspose.Tasks สำหรับ .NET ได้ที่ไหน
  ตอบ: คุณสามารถซื้อใบอนุญาตฉบับสมบูรณ์ได้จากร้านค้าออนไลน์ของ Aspose[ที่นี่](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ url: /zh-hant/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 管理指派預算 Java
 
 ## 介紹
@@ -182,11 +178,3 @@ A: 預算值以數值形式儲存；您可以在顯示前於程式碼中自行�
 - [如何計算成本差異並使用 Aspose.Tasks 管理指派成本](/tasks/java/resource-assignments/assignment-cost/)
 - [使用 Aspose.Tasks 監控專案成本——加班與工時](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [使用 Aspose.Tasks for Java 管理 MS Project 資源成本](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

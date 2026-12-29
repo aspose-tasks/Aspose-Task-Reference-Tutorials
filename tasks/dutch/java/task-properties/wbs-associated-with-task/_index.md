@@ -9,10 +9,6 @@ url: /nl/java/task-properties/wbs-associated-with-task/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe WBS opnieuw nummeren in Aspose.Tasks voor Java
 
 ## Introductie
@@ -150,10 +146,3 @@ A: Nee. De methode werkt alleen de WBS‑tekenreeks bij; taak‑koppelingen en -
 **Laatst bijgewerkt:** 2026-03-03  
 **Getest met:** Aspose.Tasks voor Java 24.12 (latest)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

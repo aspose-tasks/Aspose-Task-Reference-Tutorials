@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/text-view-configuration/timescale-tiers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A Gantt-diagram időskála-szintjeinek konfigurálása az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -92,9 +88,3 @@ Természetesen az Aspose.Tasks kiterjedt testreszabási lehetőségeket kínál 
 Természetesen felfedezhet különféle formátumokat és stílusokat az időskálás ábrázoláshoz, hogy a legjobban illeszkedjen a projekt környezetéhez.
 ### Létezik közösségi fórum az Aspose.Tasks támogatására?
  Igen, látogassa meg a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) közösségi támogatásra és beszélgetésekre.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 25
 url: /ja/net/outline-code-page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks アウトライン コードとページ設定
 
 ## 導入
@@ -77,9 +73,3 @@ Aspose.Tasks for .NET を使用して Microsoft Project ファイルのページ
 Aspose.Tasks for .NET を使用して MS Project ページ設定を構成する方法を学習します。簡単な手順で方向やサイズなどをカスタマイズします。
 ### [Aspose.Tasks での MS Project ページ ビュー設定のカスタマイズ](./page-view-settings/)
 Aspose.Tasks for .NET でページ ビュー設定を構成し、Microsoft Project ドキュメントの印刷形式を調整する方法を学びます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /ko/net/calendar-scheduling/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 사용자 정의 필드 유형 – 캘린더 및 일정 관리
 
 ## 소개
@@ -203,10 +199,3 @@ Aspose.Tasks for .NET에서 기간을 효과적으로 처리하는 방법을 단
 **Last Updated:** 2026-04-06  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

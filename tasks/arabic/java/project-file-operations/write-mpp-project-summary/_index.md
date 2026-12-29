@@ -9,10 +9,6 @@ url: /ar/java/project-file-operations/write-mpp-project-summary/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين الكلمات المفتاحية في ملخص مشروع MPP باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -133,10 +129,3 @@ System.out.println("Last Printed: " + project.get(Prj.LAST_PRINTED).toString());
 **آخر تحديث:** 2026-03-29  
 **تم الاختبار مع:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

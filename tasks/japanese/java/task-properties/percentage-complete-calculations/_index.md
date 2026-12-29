@@ -8,10 +8,6 @@ url: /ja/java/task-properties/percentage-complete-calculations/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プロジェクト管理 Java: Aspose.Tasks を使用したタスク完了率の計算
 
 ## はじめに
@@ -129,10 +125,3 @@ A: はい、.mpp 形式で保存されている限り、Project Online からエ
 **最終更新日:** 2026-02-23  
 **テスト環境:** Aspose.Tasks for Java 24.11（最新）  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

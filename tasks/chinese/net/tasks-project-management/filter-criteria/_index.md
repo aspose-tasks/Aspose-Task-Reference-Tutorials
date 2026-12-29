@@ -7,10 +7,6 @@ weight: 18
 url: /zh/net/tasks-project-management/filter-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 掌握 MS 项目过滤标准
 
 ## 介绍
@@ -95,9 +91,3 @@ Console.WriteLine(criteria22.ToString());
 答：当然，您可以根据动态参数以编程方式调整过滤条件，从而实现自适应项目数据分析。
 ### 问：如果遇到 Aspose.Tasks 问题，我可以在哪里寻求帮助？
 答：您可以访问[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15)寻求社区支持或直接联系 Aspose.Tasks 支持以获得个性化帮助。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /nl/java/currency/currency-codes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ophalen valutacode java uit MS Project met Aspose.Tasks
 
 ## Inleiding
@@ -184,11 +180,3 @@ A: Tijdelijke licenties zijn beschikbaar via de [website](https://purchase.aspos
 - [Projecteigenschappen Java – Metagegevens lezen met Aspose.Tasks](/tasks/java/project-properties/)
 - [Hoe projectinformatie te lezen uit Microsoft Project met Aspose.Tasks voor Java](/tasks/java/project-properties/read-project-info/)
 - [MS Project Outline‑codes ophalen in Aspose.Tasks](/tasks/java/project-file-operations/retrieve-outline-codes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

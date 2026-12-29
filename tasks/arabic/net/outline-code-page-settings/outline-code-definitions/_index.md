@@ -7,10 +7,6 @@ weight: 12
 url: /ar/net/outline-code-page-settings/outline-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعريفات معالجة التعليمات البرمجية لمشروع MS في Aspose.Tasks
 
 ## مقدمة
@@ -97,9 +93,3 @@ outline.Values.Add(value);
 ج: بالتأكيد، يدعم Aspose.Tasks for .NET قراءة وكتابة الحقول المخصصة، بما في ذلك رموز المخطط التفصيلي، من ملفات MS Project.
 ### س5: هل يوجد منتدى مجتمعي لـ Aspose.Tasks لـ .NET؟
  ج: نعم، يمكنك الانضمام إلى منتدى المجتمع الخاص بـ Aspose.Tasks لـ .NET[هنا](https://forum.aspose.com/c/tasks/15) لطرح الأسئلة ومشاركة المعرفة والتعاون مع المطورين الآخرين.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

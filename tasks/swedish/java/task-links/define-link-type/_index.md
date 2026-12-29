@@ -46,10 +46,6 @@ url: /sv/java/task-links/define-link-type/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in länktyper i Aspose.Tasks för Java
 
 ## Introduktion
@@ -156,10 +152,3 @@ A: Det gör den. Använd `new Project("file.mpp")` för att läsa in MPP‑filer
 - [Skapa korsprojekt‑uppgiftslänk i Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
 - [Ställ in projektets startdatum och hantera föräldra‑ och barnuppgifter i Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Läs in MPP‑fil i Java – hantera projektegenskaper med Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

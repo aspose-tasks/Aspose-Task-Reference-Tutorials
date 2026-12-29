@@ -9,10 +9,6 @@ url: /tr/java/task-properties/task-duration-different-units/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Farklı Birimlerde Süre Nasıl Alınır
 
 ## Giriş
@@ -142,10 +138,3 @@ E: Evet, yeteneklerini değerlendirmek için bir [ücretsiz deneme](https://rele
 **Son Güncelleme:** 2026-02-28  
 **Test Edilen Versiyon:** Aspose.Tasks for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

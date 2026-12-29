@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/text-view-configuration/timephased-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for .NET 掌握時間分段資料處理
 
 ## 介紹
@@ -96,9 +92,3 @@ Aspose.Tasks 主要是為.NET 開發而設計的。然而，它的功能可以�
 了解臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
 ### 在哪裡可以找到 Aspose.Tasks for .NET 的文檔？
 參考綜合[文件](https://reference.aspose.com/tasks/net/)獲取詳細資訊。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

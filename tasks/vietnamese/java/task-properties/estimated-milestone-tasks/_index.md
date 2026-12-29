@@ -69,10 +69,6 @@ url: /vi/java/task-properties/estimated-milestone-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định các nhiệm vụ quan trọng trong Java với Aspose.Tasks
 
 ## Giới thiệu
@@ -182,11 +178,3 @@ Việc thành thạo xử lý các nhiệm vụ ước tính và mốc quan tr�
 - [Hướng dẫn Java Aspose.Tasks – Đường đi quan trọng MS Project](/tasks/java/project-management/critical-path/)
 - [Quản lý dự án Java: % Hoàn thành nhiệm vụ bằng Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Cách xử lý biến thể dự án với Aspose.Tasks cho Java](/tasks/java/resource-assignments/deal-with-variances/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

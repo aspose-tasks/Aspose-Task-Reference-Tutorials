@@ -14,10 +14,6 @@ url: /ru/net/calendar-scheduling/check-circuit/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как проверить цепь в Aspose.Tasks
 
 ## Введение
@@ -116,10 +112,3 @@ catch (TasksException ex)
 **Последнее обновление:** 2026-04-09  
 **Тестировано с:** Aspose.Tasks for .NET (latest version)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

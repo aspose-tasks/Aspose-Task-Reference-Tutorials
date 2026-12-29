@@ -7,10 +7,6 @@ weight: 24
 url: /sv/net/resource-risk-analysis/risk-pattern-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera riskmönster i MS Project med Aspose.Tasks
 
 ## Introduktion
@@ -112,9 +108,3 @@ S: Visst, Aspose.Tasks integreras sömlöst med andra .NET-ramverk, vilket gör 
  S: Ja, du kan få tillgång till en gratis testversion av Aspose.Tasks från[här](https://releases.aspose.com/)så att du kan utforska dess funktioner innan du gör ett köp.
 ### F: Var kan jag hitta support för Aspose.Tasks?
  S: Du kan hitta omfattande support och hjälp på Aspose.Tasks-forumet[här](https://forum.aspose.com/c/tasks/15), där du kan interagera med experter och andra användare för att lösa frågor och problem.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

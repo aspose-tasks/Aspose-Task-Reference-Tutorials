@@ -7,10 +7,6 @@ weight: 16
 url: /nl/net/task-table-management/task-baselines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Taakbasislijnen beheersen in Aspose.Tasks voor .NET
 
 ## Invoering
@@ -78,9 +74,3 @@ A: Aspose.Tasks is compatibel met meerdere .NET-frameworks en biedt flexibilitei
  A: Ontdek de[documentatie](https://reference.aspose.com/tasks/net/) voor een breed scala aan tutorials over Aspose.Tasks-functies.
 ### Vraag: Waar kan ik Aspose.Tasks voor .NET kopen?
  A: U kunt Aspose.Tasks gemakkelijk aanschaffen[hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

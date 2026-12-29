@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/tasks-project-management/earned-value-method-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Aspose.Tasks segítségével szerzett MS projektmódszerek elsajátítása
 
 ## Bevezetés
@@ -59,9 +55,3 @@ V: Igen, igénybe veheti az Aspose.Tasks ingyenes próbaverzióját .NET-hez a k
  V: Igen, ideiglenes licencek állnak rendelkezésre az Aspose.Tasks for .NET számára. Megszerezheti őket:[Ideiglenes jogosítvány](https://purchase.aspose.com/temporary-license/)
 ### K: Hol vásárolhatom meg az Aspose.Tasks-t .NET-hez?
  V: Az Aspose.Tasks for .NET megvásárolható a következő webhelyről:[Vásárlás](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

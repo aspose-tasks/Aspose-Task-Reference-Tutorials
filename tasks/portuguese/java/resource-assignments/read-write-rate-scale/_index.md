@@ -43,10 +43,6 @@ url: /pt/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Ler a Escala de Taxa e Definir a Escala de Taxa para Atribuições de Recursos no Aspose.Tasks
 
 Neste tutorial você descobrirá **como ler a taxa** e ajustá‑la para atribuições de recursos usando Aspose.Tasks para Java. Seja construindo um agendador, uma ferramenta de relatórios ou simplesmente precisando automatizar atualizações de projetos, dominar a manipulação da escala de taxa oferece controle detalhado sobre recursos materiais e de trabalho.
@@ -194,11 +190,3 @@ A: Sim, você pode encontrar suporte e interagir com outros usuários no fórum 
 - [Criar Atribuições de Recursos no Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Como Modificar Atribuições – Ler Recursos Compartilhados com Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Como Adicionar Notas às Atribuições de Recursos no Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /th/net/calendar-scheduling/currency-symbol-positions/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวางสัญลักษณ์สกุลเงินหลังจำนวนใน Aspose.Tasks
 
 ## บทนำ
@@ -168,10 +164,3 @@ Controlling the **currency symbol after amount** is a vital part of financial re
 - [การจัดการคอลเลกชันปฏิทินใน Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-collection/)
 - [คอลเลกชันของข้อยกเว้นปฏิทินใน Aspose.Tasks](/tasks/net/calendar-scheduling/calendar-exception-collection/)
 - [การจัดการอัตรา MS Project ด้วย Aspose.Tasks สำหรับ .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

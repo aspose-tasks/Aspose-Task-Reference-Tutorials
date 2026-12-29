@@ -7,10 +7,6 @@ weight: 19
 url: /tr/net/outline-code-page-settings/page-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile MS Proje Sayfası Kenar Boşluklarını Zahmetsizce Ayarlayın
 
 ## giriiş
@@ -79,9 +75,3 @@ C: Aspose.Tasks, marj değerlerinin ayarlanmasında esneklik sağlayarak gereksi
 C: Evet, Aspose.Tasks proje yönetimi için görev planlama, kaynak tahsisi ve raporlama dahil olmak üzere kapsamlı bir özellikler paketi sunuyor.
 ### S: Aspose.Tasks'i web uygulamalarına entegre edebilir miyim?
 C: Kesinlikle! Aspose.Tasks for .NET, proje yönetimi yeteneklerini geliştirmek için web uygulamalarına sorunsuz bir şekilde entegre edilebilir.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

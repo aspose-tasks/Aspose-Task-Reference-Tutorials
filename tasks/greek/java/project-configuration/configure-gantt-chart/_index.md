@@ -85,10 +85,6 @@ url: /el/java/project-configuration/configure-gantt-chart/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε δραστηριότητα και να ορίσετε τον φάκελο δεδομένων χρησιμοποιώντας το Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -232,11 +228,3 @@ A: Ναι, μπορείτε να αποκτήσετε προσωρινή άδε�
 - [Πώς να δημιουργήσετε κενό αρχείο έργου στο Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Πώς να δημιουργήσετε αρχείο MPP – Δημιουργία & αποθήκευση κενής εργασίας σε μορφή MPP με Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Πώς να δημιουργήσετε έργο aspose.tasks – Ορισμός νέων χαρακτηριστικών εργασίας](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

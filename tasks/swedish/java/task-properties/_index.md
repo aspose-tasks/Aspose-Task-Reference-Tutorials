@@ -71,10 +71,6 @@ url: /sv/java/task-properties/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppgiftsegenskaper
 
 ## Introduktion
@@ -297,10 +293,3 @@ A: Alla Aspose.Tasks‑versioner som släppts efter 2022 stödjer fullt ut Java�
 - [Hur man skapar projekt aspose.tasks – Ställ in nya uppgiftsegenskaper](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Skapa projektledningsuppgiftsberoenden i Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Läs och sätt uppgiftsprioriteringar med Aspose.Tasks för Java](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

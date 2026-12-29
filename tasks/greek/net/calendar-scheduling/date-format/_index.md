@@ -7,10 +7,6 @@ weight: 27
 url: /el/net/calendar-scheduling/date-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφή ημερομηνίας στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -106,9 +102,3 @@ A4: Ναι, το Aspose.Tasks για .NET παρέχει ολοκληρωμέν�
 ### Ε5: Μπορώ να δοκιμάσω το Aspose.Tasks για .NET πριν το αγοράσω;
 
 A5: Σίγουρα, μπορείτε να επωφεληθείτε από μια δωρεάν δοκιμή του Aspose.Tasks για το .NET για να εξερευνήσετε τις δυνατότητές του και να αξιολογήσετε την καταλληλότητά του για τις απαιτήσεις του έργου σας προτού λάβετε μια απόφαση αγοράς.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

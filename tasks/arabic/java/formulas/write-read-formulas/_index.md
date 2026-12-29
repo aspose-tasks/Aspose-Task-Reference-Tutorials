@@ -68,10 +68,6 @@ url: /ar/java/formulas/write-read-formulas/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء حقل مخصص Aspose وحفظ ملف المشروع
 
 ## مقدمة
@@ -184,10 +180,3 @@ A: زر [Aspose.Tasks community forum](https://forum.aspose.com/c/tasks/15) لل
 - [كيفية إنشاء ملف MPP – إنشاء وحفظ مشروع فارغ بتنسيق MPP باستخدام Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [كيفية إنشاء مشروع Aspose.Tasks – تعيين سمات مهمة جديدة](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [قراءة سمات المهمة الموسعة باستخدام Aspose.Tasks for Java](/tasks/java/task-properties/extended-task-attributes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

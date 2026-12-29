@@ -7,10 +7,6 @@ weight: 11
 url: /ja/net/project-management-integration/primavera-database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks で MS Project Primavera データベースを構成する
 
 ## 導入
@@ -79,9 +75,3 @@ A: Aspose.Tasks for .NET は主にオンプレミスのプロジェクト管理�
 A: もちろんです！ Aspose.Tasks for .NET は、さまざまな形式のプロジェクト データの読み取り、書き込み、操作のための豊富な API セットを提供します。
 ### Q: Aspose.Tasks for .NET ユーザーが利用できるコミュニティ フォーラムまたはサポート チャネルはありますか?
  A: はい、次のサイトにアクセスできます。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)コミュニティのサポートや、問題や質問に対する支援が必要です。## 完全なソース コード
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

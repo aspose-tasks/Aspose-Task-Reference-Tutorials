@@ -7,10 +7,6 @@ weight: 16
 url: /id/net/project-management-integration/project-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Data Proyek dengan Aspose.Tasks
 
 ## Perkenalan
@@ -98,9 +94,3 @@ J: Tentu saja, Aspose.Tasks terintegrasi secara mulus dengan pustaka .NET lainny
 J: Ya, Aspose.Tasks menyertakan algoritme penjadwalan tingkat lanjut untuk membantu Anda mengoptimalkan jadwal proyek dan pemanfaatan sumber daya.
 ### T: Apakah ada forum komunitas untuk pengguna Aspose.Tasks?
  J: Ya, Anda dapat menemukan sumber daya yang bermanfaat dan berinteraksi dengan pengguna Aspose.Tasks lainnya di[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

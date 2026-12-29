@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekerja dengan Kalender di Aspose.Tasks
 
 ## Perkenalan
@@ -503,9 +499,3 @@ A4: Ya, Anda dapat membuat kalender khusus seperti kalender shift malam mengguna
 ### Q5: Dapatkah saya mengambil informasi tentang pengecualian kalender dari file proyek?
 
 A5: Ya, Anda dapat dengan mudah mengambil informasi tentang pengecualian kalender dari file proyek menggunakan Aspose.Tasks untuk .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

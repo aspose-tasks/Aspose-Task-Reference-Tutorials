@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/license-management/managing-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks .NET での MS プロジェクト ライセンスの管理
 
 ## 導入
@@ -104,9 +100,3 @@ A: 有効なライセンスがない場合、Aspose.Tasks は評価モードで�
 ### Q: 複数のアプリケーションに同じライセンス ファイルを使用できますか?
 
 A: はい、同じライセンス所有者が開発した複数のアプリケーション間で同じライセンス ファイルを使用できます。ただし、ライセンスが Aspose によって指定された使用条件に準拠していることを確認してください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定專案基準 – 在 Aspose.Tasks 中管理指派基準
 
 ## 介紹
@@ -134,13 +130,6 @@ Console.WriteLine("Assignment baseline 2 hashcode: " + assignmentBaseline2.GetHa
 
 **Q:** 有提供 Aspose.Tasks for .NET 的試用版嗎？  
 **A:** 有，開發人員可從 [此處](https://releases.aspose.com/) 取得 Aspose.Tasks for .NET 的免費試用版，先行評估功能與效能再決定購買。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

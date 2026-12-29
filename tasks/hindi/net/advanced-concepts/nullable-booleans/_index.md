@@ -19,10 +19,6 @@ Now produce final content with shortcodes at top and bottom unchanged.
 
 Let's construct final output.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में Nullable Booleans का उपयोग कैसे करें
 
 इस ट्यूटोरियल में हम **nullable** booleans को Aspose.Tasks .NET API के साथ काम करते समय कैसे उपयोग करें, दिखाएंगे। Nullable booleans आपको तीन संभावित स्थितियाँ देती हैं—`true`, `false`, या *undefined*—जो विशेष रूप से उन प्रोजेक्ट‑लेवल सेटिंग्स के लिए उपयोगी है जो स्पष्ट रूप से निर्दिष्ट नहीं की गई हों। आप देखेंगे कि nullable boolean मान कैसे बनाते हैं, बदलते हैं, और **set nullable boolean** मान कैसे सेट करते हैं, तथा nullable booleans को सही ढंग से संभालना आपके शेड्यूलिंग एप्लिकेशन में अप्रत्याशित व्यवहार को कैसे रोक सकता है।
@@ -185,10 +181,3 @@ Console.WriteLine("Bool 2: {0} Hash Code 1: {1}", bool2.ToString(), bool2.GetHas
 **अंतिम अपडेट:** 2026-03-14  
 **परीक्षित संस्करण:** Aspose.Tasks for .NET (latest release)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

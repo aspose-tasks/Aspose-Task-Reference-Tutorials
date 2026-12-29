@@ -7,10 +7,6 @@ weight: 29
 url: /ar/net/calendar-scheduling/database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعدادات قاعدة البيانات في Aspose.Tasks
 
 ## مقدمة
@@ -106,9 +102,3 @@ A1: نعم، يمكنك استيراد المشاريع من موفري قواع
 ### س5: هل أحتاج إلى ترخيص مؤقت لاستخدام Aspose.Tasks لـ .NET؟
 
  ج5: إذا كنت تريد تقييم الأداء الوظيفي الكامل للمكتبة، فيمكنك الحصول على ترخيص مؤقت من[هنا](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

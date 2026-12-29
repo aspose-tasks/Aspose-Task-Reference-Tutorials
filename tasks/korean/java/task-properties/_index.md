@@ -70,10 +70,6 @@ url: /ko/java/task-properties/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 작업 속성
 
 ## 소개
@@ -320,10 +316,3 @@ A: 2022년 이후에 출시된 모든 Aspose.Tasks 버전은 Java 11 이상을
 - [프로젝트 만들기 – 새 작업 속성 설정](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Aspose.Tasks에서 프로젝트 관리 작업 종속성 만들기](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks for Java로 작업 우선순위 읽기 및 설정](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

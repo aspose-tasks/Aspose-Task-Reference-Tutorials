@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/vba-module-reference/vba-references/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBA-referenciakezelés elsajátítása – lépésről lépésre
 
 ## Bevezetés
@@ -85,9 +81,3 @@ V: Az Aspose.Tasks elsősorban a .NET nyelveket támogatja, de vannak más Aspos
  V: A dokumentáció elérhető[itt](https://reference.aspose.com/tasks/net/).
 ### K: Megvásárolhatom az Aspose.Tasks-t?
  V: Igen, megvásárolhatja[itt](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

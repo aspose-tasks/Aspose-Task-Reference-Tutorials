@@ -7,10 +7,6 @@ weight: 18
 url: /ru/net/task-table-management/task-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление коллекциями задач в Aspose.Tasks
 
 ## Введение
@@ -101,9 +97,3 @@ foreach (var task in tasks)
  Да, вы можете найти поддержку и пообщаться с сообществом на сайте[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 ### Могу ли я получить временную лицензию на Aspose.Tasks?
  Да, вы можете получить временную лицензию[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

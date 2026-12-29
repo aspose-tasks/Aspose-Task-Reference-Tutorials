@@ -13,9 +13,7 @@ weight: 29
 
 We must keep them unchanged.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Jak rozdělit úkoly v Aspose.Tasks
 
@@ -144,10 +142,3 @@ Dočasnou licenci můžete získat na [this link](https://purchase.aspose.com/te
 **Poslední aktualizace:** 2026-02-26  
 **Testováno s:** Aspose.Tasks for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /vi/net/advanced-features/assignment-view-column/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Nhiều Cột Tùy Chỉnh vào Giao Diện Assignment trong Aspose.Tasks
 
 ## Giới thiệu
@@ -141,10 +137,3 @@ Tham số thứ hai của hàm khởi tạo `AssignmentViewColumn` kiểm soát 
 **Cập nhật lần cuối:** 2026-03-19  
 **Kiểm tra với:** Aspose.Tasks 24.12 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

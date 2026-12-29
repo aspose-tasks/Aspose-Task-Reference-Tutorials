@@ -7,10 +7,6 @@ weight: 16
 url: /pl/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Serwer Zapisz opcje MS Project dla Aspose.Tasks
 
 ## Wstęp
@@ -77,9 +73,3 @@ O: Tak, Aspose.Tasks zaprojektowano tak, aby był bezpieczny dla wątków i umo�
 O: Tak, możesz dostosować opcje zapisywania, takie jak nazwa projektu, limit czasu i interwał odpytywania, do własnych wymagań.
 ### P: Gdzie mogę znaleźć wsparcie dla Aspose.Tasks?
  Odp.: Wsparcie i pomoc można znaleźć na stronie[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

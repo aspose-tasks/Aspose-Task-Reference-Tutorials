@@ -10,10 +10,6 @@ url: /it/java/project-file-operations/update-project-reschedule-work/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riprogrammare il lavoro non completato e aggiornare i file MS Project con Aspose.Tasks
 
 ## Introduzione
@@ -125,10 +121,3 @@ A: Assolutamente. Usa `SaveFileFormat.MPP` per salvare nel formato nativo di Mic
 **Ultimo aggiornamento:** 2026-03-29  
 **Testato con:** Aspose.Tasks for Java 24.11  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

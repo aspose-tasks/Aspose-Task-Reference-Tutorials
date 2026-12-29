@@ -10,10 +10,6 @@ url: /es/java/task-properties/task-notes/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Project Task Java – Notas de Tarea con Aspose.Tasks
 
 ## Introducción
@@ -104,10 +100,3 @@ Gestionar notas de tareas en Aspose.Tasks for Java es un proceso sencillo una ve
 **Última actualización:** 2026-03-03  
 **Probado con:** Aspose.Tasks for Java 24.11 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

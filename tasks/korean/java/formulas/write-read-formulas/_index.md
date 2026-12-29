@@ -68,10 +68,6 @@ url: /ko/java/formulas/write-read-formulas/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose에서 사용자 정의 필드를 만들고 프로젝트 파일을 저장하는 방법
 
 ## 소개
@@ -184,11 +180,3 @@ A: 커뮤니티 지원을 위해 [Aspose.Tasks community forum](https://forum.as
 - [MPP 파일 만들기 – Aspose.Tasks를 사용하여 빈 프로젝트를 MPP 형식으로 만들고 저장하기](/tasks/java/project-configuration/create-save-mpp/)
 - [프로젝트 생성 aspose.tasks – 새 작업 속성 설정](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Aspose.Tasks for Java로 확장 작업 속성 읽기](/tasks/java/task-properties/extended-task-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

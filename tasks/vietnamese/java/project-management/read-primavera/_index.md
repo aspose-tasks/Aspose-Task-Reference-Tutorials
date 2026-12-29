@@ -14,10 +14,6 @@ url: /vi/java/project-management/read-primavera/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc MS Project từ Primavera bằng Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -141,10 +137,3 @@ Bạn đã học được **cách đọc primavera xml** và lấy thông tin ch
 **Cập nhật lần cuối:** 2026-04-24  
 **Kiểm tra với:** Aspose.Tasks for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

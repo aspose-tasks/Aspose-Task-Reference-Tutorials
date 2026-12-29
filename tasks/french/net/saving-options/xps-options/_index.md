@@ -7,10 +7,6 @@ weight: 21
 url: /fr/net/saving-options/xps-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir les options MSP en XPS avec Aspose.Tasks
 
 ## Introduction
@@ -66,9 +62,3 @@ R : Oui, Aspose.Tasks pour .NET prend en charge divers formats de sortie tels qu
 R : Absolument, Aspose.Tasks pour .NET fournit des options étendues pour personnaliser les paramètres de rendu en fonction de vos besoins.
 ### Q : Où puis-je trouver une assistance ou une assistance supplémentaire pour Aspose.Tasks pour .NET ?
  R : Vous pouvez visiter le[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) pour toute question ou assistance concernant Aspose.Tasks pour .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

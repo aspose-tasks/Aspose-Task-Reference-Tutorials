@@ -7,10 +7,6 @@ weight: 21
 url: /pl/net/project-management-integration/project-online-exceptions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie wyjątkami online MS Project w Aspose.Tasks
 
 ## Wstęp
@@ -80,9 +76,3 @@ Odp.: Tak, Aspose.Tasks zapewnia szerokie wsparcie dla pracy z różnymi formata
 Odp.: Możesz uzyskać pomoc na forum społeczności Aspose.Tasks[Tutaj](https://forum.aspose.com/c/tasks/15).
 ### P: Jak kupić licencję na Aspose.Tasks?
  Odp.: Możesz kupić licencję na Aspose.Tasks w witrynie[strona zakupu](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

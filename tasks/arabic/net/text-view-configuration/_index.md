@@ -7,10 +7,6 @@ weight: 30
 url: /ar/net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks النص وعرض التكوين
 
 ## مقدمة
@@ -59,9 +55,3 @@ url: /ar/net/text-view-configuration/
 استكشف Aspose.Tasks لـ .NET لتكوين طبقات الجدول الزمني في طريقة عرض Gantt Chart للحصول على تصور دقيق للمخطط الزمني للمشروع.
 ### [تكوين طرق عرض الاستخدام في Aspose.Tasks](./usage-views/)
 تعرف على كيفية تكوين طرق عرض استخدام المهام في Aspose.Tasks لـ .NET. تعزيز تصور المشروع بخطوات تفصيلية. قم بتنزيل المكتبة الآن!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

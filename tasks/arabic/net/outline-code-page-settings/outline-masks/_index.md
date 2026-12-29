@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/outline-code-page-settings/outline-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان أقنعة Microsoft Project Outline في Aspose.Tasks
 
 ## مقدمة
@@ -82,9 +78,3 @@ outline.Values.Add(value);
  ج: بالطبع! يمكنك الوصول إلى النسخة التجريبية المجانية من Aspose.Tasks[هنا](https://releases.aspose.com/).
 ### س: أين يمكنني الحصول على ترخيص مؤقت لـ Aspose.Tasks؟
  ج: إذا كنت بحاجة إلى ترخيص مؤقت لأغراض التقييم أو الاختبار، فيمكنك الحصول على واحد[هنا](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

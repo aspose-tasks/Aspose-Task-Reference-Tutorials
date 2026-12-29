@@ -35,9 +35,7 @@ Also note: "Pro tip:" inside blockquote. Keep blockquote.
 
 Also note: "Q:" and "A:" lines. Keep.
 
-Let's craft final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final output.
 
 # Ustawienia bazy danych Microsoft Project w Aspose.Tasks
 
@@ -155,10 +153,3 @@ O: Zwiększ wartość `ConnectTimeout` w ciągu połączenia i rozważ ładowani
 **Ostatnia aktualizacja:** 2026-03-14  
 **Testowano z:** Aspose.Tasks 24.12 dla .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

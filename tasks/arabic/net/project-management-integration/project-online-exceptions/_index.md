@@ -7,10 +7,6 @@ weight: 21
 url: /ar/net/project-management-integration/project-online-exceptions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة استثناءات MS Project عبر الإنترنت في Aspose.Tasks
 
 ## مقدمة
@@ -80,9 +76,3 @@ manager.CreateNewProject(project);
 ج: يمكنك الحصول على الدعم من منتدى مجتمع Aspose.Tasks[هنا](https://forum.aspose.com/c/tasks/15).
 ### س: كيف يمكنني شراء ترخيص Aspose.Tasks؟
  ج: يمكنك شراء ترخيص Aspose.Tasks من[صفحة الشراء](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

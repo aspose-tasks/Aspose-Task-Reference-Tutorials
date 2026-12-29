@@ -7,10 +7,6 @@ weight: 14
 url: /net/vba-module-reference/vba-projects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering VBA Projects Made Easy with Aspose.Tasks
 
 ## Introduction
@@ -85,10 +81,3 @@ A: Yes, you can access the free trial [here](https://releases.aspose.com/).
 A: You can get a temporary license [here](https://purchase.aspose.com/temporary-license/).
 ### Q: Where can I purchase Aspose.Tasks?
 A: Purchase Aspose.Tasks [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

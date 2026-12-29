@@ -13,10 +13,6 @@ url: /fr/net/advanced-features/styling-bar/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment modifier le style des barres dans Aspose.Tasks
 
 ## Introduction
@@ -175,10 +171,3 @@ R : Non, les styles sont appliqués lors de l’opération d’enregistrement�
 **Dernière mise à jour :** 2026-04-06  
 **Testé avec :** Aspose.Tasks 24.11 pour .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

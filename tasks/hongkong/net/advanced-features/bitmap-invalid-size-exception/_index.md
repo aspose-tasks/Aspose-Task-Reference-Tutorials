@@ -9,10 +9,6 @@ url: /zh-hant/net/advanced-features/bitmap-invalid-size-exception/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何匯出圖像 – 處理 Aspose.Tasks 中 Bitmap 的無效尺寸例外
 
 在本教學中，您將學習如何使用 Aspose.Tasks for .NET 從 Microsoft Project 檔案 **匯出圖像**，以及更重要的，如何捕捉在此過程中可能拋出的 `BitmapInvalidSizeException`。將專案匯出為圖像是報表儀表板、文件或僅僅分享排程視覺快照的常見需求。完成本指南後，您將能夠可靠地 **將專案儲存為圖像**，甚至 **將專案匯出為 PNG** 格式，而不會發生意外崩潰。
@@ -125,13 +121,6 @@ A: 提高 DPI 設定（`options.DpiX` 與 `options.DpiY`）或調整檢視的時
 
 ## 結論
 依照上述步驟，您現在已掌握 **如何匯出圖像**、**如何將專案儲存為圖像**，以及如何優雅地處理 `BitmapInvalidSizeException`。這些技巧能讓您的報表流程更健全，確保在不同專案規模與時間尺度下，視覺匯出皆能可靠執行。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

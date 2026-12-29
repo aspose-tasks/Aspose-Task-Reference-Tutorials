@@ -13,10 +13,6 @@ keywords:
   - set calculation mode automatic
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Critical Path MS Project – Aspose.Tasks Java Tutorial
 
 ## Introduction
@@ -127,10 +123,3 @@ A: Absolutely. Set the `Tsk.IS_CRITICAL` flag or modify task formatting via the 
 **Last Updated:** 2026-04-01  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

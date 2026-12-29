@@ -10,10 +10,6 @@ url: /id/net/advanced-concepts/invalid-password-exception/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menangani pengecualian password tidak valid di Aspose.Tasks
 
 Dalam panduan ini, Anda akan mempelajari **cara menangani pengecualian password tidak valid** saat bekerja dengan Aspose.Tasks untuk .NET. Pengecualian adalah bagian normal dari pengembangan, tetapi menanganinya dengan benar menjaga aplikasi Anda tetap stabil dan pengguna Anda senang. Ketika file proyek dilindungi dengan password, Aspose.Tasks melempar `InvalidPasswordException`. Kami akan memandu Anda melalui langkah‑langkah tepat yang perlu Anda lakukan untuk menangkap dan mengelola situasi ini dengan elegan.
@@ -135,10 +131,3 @@ A: Ya, pola `try/catch` yang sama bekerja di semua runtime .NET yang didukung.
 **Terakhir Diperbarui:** 2026-03-08  
 **Diuji Dengan:** Aspose.Tasks 24.11 for .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

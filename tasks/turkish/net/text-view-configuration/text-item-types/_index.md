@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/text-view-configuration/text-item-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Metin Öğesi Türü Özelleştirme Kılavuzu
 
 ## giriiş
@@ -80,9 +76,3 @@ Tebrikler! Aspose.Tasks for .NET'te metin öğesi türlerinin işlenmesine yeni 
 C: Aspose.Tasks belgelerinde daha fazla eğitime göz atın.
 ### S: Aspose.Tasks for .NET'i nereden satın alabilirim?
  C: Kütüphaneyi satın alın[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

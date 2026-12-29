@@ -12,10 +12,6 @@ url: /zh/net/advanced-features/working-with-baseline-collection/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除所有基线使用 Aspose.Tasks 基线集合
 
 ## 介绍
@@ -141,10 +137,3 @@ A: 访问 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 与其他开
 **最后更新:** 2026-04-06  
 **测试环境:** Aspose.Tasks 24.12 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

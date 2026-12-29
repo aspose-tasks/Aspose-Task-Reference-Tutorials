@@ -7,10 +7,6 @@ weight: 22
 url: /id/net/tasks-project-management/gantt-chart-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Tampilan Gantt Chart di Aspose.Tasks
 
 ## Perkenalan
@@ -115,9 +111,3 @@ J: Tentu saja, Aspose.Tasks mendukung ekspor tampilan bagan Gantt ke berbagai fo
 J: Ya, Aspose.Tasks menyediakan algoritma penjadwalan tingkat lanjut untuk menangani jadwal proyek yang kompleks secara efektif.
 ### T: Apakah ada forum komunitas tempat saya dapat mencari bantuan atau berbagi pengalaman saya dengan Aspose.Tasks?
  A: Ya, Anda dapat mengunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) untuk terlibat dengan pengguna lain, mengajukan pertanyaan, dan menemukan solusi atas pertanyaan Anda.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

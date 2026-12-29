@@ -7,10 +7,6 @@ weight: 14
 url: /es/net/outline-code-page-settings/outline-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominar las máscaras de contorno de Microsoft Project en Aspose.Tasks
 
 ## Introducción
@@ -82,9 +78,3 @@ R: De hecho, puedes visitar el[Foro Aspose.Tasks](https://forum.aspose.com/c/tas
  R: ¡Por supuesto! Puedes acceder a una prueba gratuita de Aspose.Tasks[aquí](https://releases.aspose.com/).
 ### P: ¿Dónde puedo obtener una licencia temporal para Aspose.Tasks?
  R: Si necesita una licencia temporal para fines de evaluación o prueba, puede obtener una[aquí](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

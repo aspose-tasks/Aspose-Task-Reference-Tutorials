@@ -7,10 +7,6 @@ weight: 27
 url: /hu/net/calendar-scheduling/date-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dátumformátum az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -106,9 +102,3 @@ A dátumformátumok elsajátítása az Aspose.Tasks for .NET-ben elengedhetetlen
 ### 5. kérdés: Kipróbálhatom az Aspose.Tasks-t .NET-hez a vásárlás előtt?
 
 5. válasz: Természetesen igénybe veheti az Aspose.Tasks for .NET ingyenes próbaverzióját, hogy a vásárlási döntés meghozatala előtt megvizsgálja annak funkcióit és értékelje, hogy megfelel-e a projekt követelményeinek.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

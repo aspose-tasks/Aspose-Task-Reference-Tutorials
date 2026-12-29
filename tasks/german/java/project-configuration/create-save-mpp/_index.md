@@ -72,10 +72,6 @@ url: /de/java/project-configuration/create-save-mpp/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man mpp exportiert und ein leeres Projekt mit Aspose.Tasks erstellt
 
 ## Einleitung
@@ -220,11 +216,3 @@ Durch Befolgen dieser Schritte wissen Sie jetzt **wie man mpp**‑Dateien export
 - [Wie man Aspose.Tasks verwendet: Leeres Projekt erstellen und in Stream speichern](/tasks/java/project-configuration/create-save-stream/)
 - [Wie man Projekt als PDF mit Aspose.Tasks speichert – Export‑Leitfaden](/tasks/java/project-file-operations/save-as-pdf/)
 - [Projekt‑Startdatum in MS Project mit Aspose.Tasks für Java festlegen](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

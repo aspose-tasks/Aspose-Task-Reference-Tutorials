@@ -9,10 +9,6 @@ url: /th/net/advanced-features/layout-builder-out-of-memory/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการหน่วยความจำที่หมดกับ Aspose.Tasks Layout Builder
 
 ## บทนำ
@@ -151,10 +147,3 @@ A: ได้, `ImageSaveOptions` รองรับ JPEG, BMP, และ TIFF �
 **อัปเดตล่าสุด:** 2026-03-24  
 **ทดสอบกับ:** Aspose.Tasks 24.11 สำหรับ .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

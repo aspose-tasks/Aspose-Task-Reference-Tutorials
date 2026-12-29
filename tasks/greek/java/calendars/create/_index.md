@@ -80,10 +80,6 @@ url: /el/java/calendars/create/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε ημερολόγιο στο MS Project με το Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -196,10 +192,3 @@ System.out.println("Process completed Successfully");
 - [Πώς να ορίσετε τις ημέρες της εβδομάδας στα ημερολόγια MS Project – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Πώς να ορίσετε το ημερολόγιο έργου Java με το Aspose.Tasks](/tasks/java/calendars/properties/)
 - [Δημιουργία προσαρμοσμένων εξαιρέσεων ημερολογίου με το Aspose.Tasks για Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

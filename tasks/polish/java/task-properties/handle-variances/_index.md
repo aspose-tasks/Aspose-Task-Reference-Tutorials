@@ -10,10 +10,6 @@ url: /pl/java/task-properties/handle-variances/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw datę rozpoczęcia projektu i obsłuż odchylenia zadań Aspose.Tasks
 
 ## Wprowadzenie
@@ -116,13 +112,6 @@ Wsparcie i dyskusje znajdziesz na forum Aspose.Tasks **[tutaj](https://forum.asp
 
 ### Czy mogę pobrać Aspose.Tasks dla Java?
 Tak, pobierz najnowszą wersję Aspose.Tasks for Java **[tutaj](https://releases.aspose.com/tasks/java/)**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

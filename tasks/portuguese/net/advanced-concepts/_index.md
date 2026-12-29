@@ -10,10 +10,6 @@ url: /pt/net/advanced-concepts/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar Callback de Salvamento de Página no Aspose.Tasks
 
 ## Introdução
@@ -88,13 +84,6 @@ Trabalhe eficientemente com objetos OLE em aplicações .NET usando Aspose.Tasks
 ## Coleção de Objetos OLE no Aspose.Tasks
 
 Gerencie objetos OLE no Aspose.Tasks para .NET com este tutorial abrangente. Adquira expertise no manuseio de arquivos incorporados em documentos de projeto, garantindo uma integração fluida de objetos OLE em seus projetos. [Read more](./ole-object-collection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Perguntas Frequentes
 

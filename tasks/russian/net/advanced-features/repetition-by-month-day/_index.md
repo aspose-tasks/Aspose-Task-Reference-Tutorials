@@ -7,10 +7,6 @@ weight: 25
 url: /ru/net/advanced-features/repetition-by-month-day/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Повторение по дням месяца в Aspose.Tasks
 
 ## Введение
@@ -111,9 +107,3 @@ project.Save(DataDir + "CanAddRecurringTask_Months_EndByRecurrenceRange_Test_out
 ### Вопрос 5. Куда я могу обратиться за помощью, если у меня возникнут проблемы или возникнут вопросы?
 
  A5: Вы можете посетить[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15) обратиться за поддержкой к сообществу или команде Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

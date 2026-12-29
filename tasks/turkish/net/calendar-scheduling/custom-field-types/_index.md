@@ -64,10 +64,6 @@ url: /tr/net/calendar-scheduling/custom-field-types/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te Özel Alan Türleri Nasıl Eklenir
 
 ## Giriş
@@ -164,15 +160,8 @@ A: Evet, diğer kullanıcılarla etkileşime geçmek ve Aspose ekibinden destek 
 **Test Edilen:** Aspose.Tasks 24.12 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Tasks'te MS Project için Genişletilmiş Nitelik Tanımlarını Öğren](/tasks/net/tasks-project-management/extended-attribute-definition-collection/)
 - [Aspose.Tasks ile MS Project Genişletilmiş Niteliklerini Manipüle Et](/tasks/net/tasks-project-management/working-with-extended-attributes/)
 - [Aspose.Tasks'te Field Helper MS Project Entegrasyonu](/tasks/net/tasks-project-management/field-helper/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

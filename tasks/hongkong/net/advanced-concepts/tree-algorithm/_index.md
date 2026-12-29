@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-concepts/tree-algorithm/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 的樹狀演算法將資源新增至專案
 
 ## 簡介
@@ -160,10 +156,3 @@ A：使用 `project.ResourceAssignments.Add(task, resource)` 為每個資源新�
 **最後更新：** 2026-03-19  
 **測試環境：** Aspose.Tasks 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

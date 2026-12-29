@@ -10,10 +10,6 @@ url: /vi/net/advanced-features/calculation-type/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Loại Tính Toán trong Aspose.Tasks
 
 ## Giới thiệu
@@ -129,10 +125,3 @@ A5: Bạn có thể khám phá tài liệu và diễn đàn hỗ trợ cộng đ
 **Cập nhật lần cuối:** 2026-03-24  
 **Kiểm tra với:** Aspose.Tasks for .NET (latest release)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

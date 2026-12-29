@@ -16,9 +16,7 @@ Make sure to keep bold markup.
 
 Now produce final content with all translations, preserving placeholders.
 
-Let's assemble.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's assemble.
 
 # 如何在 Aspose.Tasks for .NET 中移除 OLE 对象
 
@@ -187,13 +185,6 @@ A: 请查看官方 Aspose.Tasks 文档以及 `OleObject` 和 `VisualObjectsPlace
 ## 结论
 
 我们已经介绍了在 Aspose.Tasks for .NET 中**移除 OLE 对象**并管理 OLE 内容所需的全部内容。通过遵循步骤示例，您可以检查、清除并调整 OLE 对象的可视放置，使项目文件保持精简和专注。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

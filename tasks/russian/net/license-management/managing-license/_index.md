@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/license-management/managing-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление лицензией MS Project в Aspose.Tasks .NET
 
 ## Введение
@@ -104,9 +100,3 @@ public void ApplyLicenseUsingStream()
 ### Вопрос: Могу ли я использовать один и тот же файл лицензии для нескольких приложений?
 
 О: Да, вы можете использовать один и тот же файл лицензии в нескольких приложениях, разработанных одним лицензиатом. Однако убедитесь, что ваша лицензия соответствует условиям использования, указанным Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

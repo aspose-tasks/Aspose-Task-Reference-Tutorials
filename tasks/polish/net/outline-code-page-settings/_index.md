@@ -7,10 +7,6 @@ weight: 25
 url: /pl/net/outline-code-page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Zarys kodu i ustawienia strony
 
 ## Wstęp
@@ -77,9 +73,3 @@ Dowiedz się, jak dostosować marginesy strony w plikach Microsoft Project przy 
 Dowiedz się, jak skonfigurować ustawienia strony MS Project przy użyciu Aspose.Tasks dla .NET. Dostosuj orientację, rozmiar i inne parametry za pomocą prostych kroków.
 ### [Dostosuj ustawienia widoku strony MS Project w Aspose.Tasks](./page-view-settings/)
 Dowiedz się, jak skonfigurować ustawienia widoku strony w Aspose.Tasks dla .NET, aby dostosować format drukowania dokumentów Microsoft Project.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

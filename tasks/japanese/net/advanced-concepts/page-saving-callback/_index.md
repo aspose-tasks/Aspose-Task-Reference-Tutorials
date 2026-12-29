@@ -8,10 +8,6 @@ url: /ja/net/advanced-concepts/page-saving-callback/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks でページ保存コールバックを実装する
 
 ## はじめに
@@ -143,10 +139,3 @@ A: [Aspose.Tasks フォーラム](https://forum.aspose.com/c/tasks/15) で質問
 **最終更新日:** 2026-03-16  
 **テスト環境:** Aspose.Tasks 24.12 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

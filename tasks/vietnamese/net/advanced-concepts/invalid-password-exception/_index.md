@@ -10,10 +10,6 @@ url: /vi/net/advanced-concepts/invalid-password-exception/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xử lý ngoại lệ mật khẩu không hợp lệ trong Aspose.Tasks
 
 Trong hướng dẫn này, bạn sẽ học **cách xử lý ngoại lệ mật khẩu không hợp lệ** khi làm việc với Aspose.Tasks cho .NET. Ngoại lệ là một phần bình thường của quá trình phát triển, nhưng việc xử lý chúng đúng cách giúp ứng dụng của bạn ổn định và người dùng hài lòng. Khi một tệp dự án được bảo vệ bằng mật khẩu, Aspose.Tasks sẽ ném ra `InvalidPasswordException`. Chúng tôi sẽ hướng dẫn chi tiết các bước bạn cần thực hiện để bắt và quản lý tình huống này một cách khéo léo.
@@ -135,10 +131,3 @@ Trả lời: Có, mẫu `try/catch` giống nhau áp dụng cho tất cả các 
 **Cập nhật lần cuối:** 2026-03-08  
 **Đã kiểm tra với:** Aspose.Tasks 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

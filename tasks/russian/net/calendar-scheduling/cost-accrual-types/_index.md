@@ -69,10 +69,6 @@ url: /ru/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отслеживание бюджета проекта с типами начисления затрат в Aspose.Tasks
 
 ## Введение
@@ -173,15 +169,8 @@ A: Нет, библиотека в текущий момент поддержи�
 **Tested With:** Aspose.Tasks 24.8 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебные материалы
 
 - [Календарь и планирование Aspose.Tasks](/tasks/net/calendar-scheduling/)
 - [Работа с тарифами MS Project в Aspose.Tasks для .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [Легкое управление ресурсами MS Project с Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

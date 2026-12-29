@@ -7,10 +7,6 @@ weight: 28
 url: /hu/net/tasks-project-management/group-criterion-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kezelje az MS Project Group kritériumait az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -132,9 +128,3 @@ V: Természetesen több feltételt is hozzáadhat egy csoporthoz úgy, hogy mind
 ### 5. kérdés: Hogyan kaphatok támogatást, ha bármilyen problémába ütközöm?
 
  V: Ha bármilyen kérdése van, vagy bármilyen problémája van, kérhet támogatást az Aspose.Tasks fórumon[itt](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

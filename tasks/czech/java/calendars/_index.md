@@ -56,10 +56,6 @@ url: /cs/java/calendars/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kalendáře
 
 ## Úvod
@@ -211,10 +207,3 @@ A: Všechny nedávné verze (20.10 a novější) podporují kompletní API pro p
 - [Přidejte kalendář do projektu pomocí Aspose.Tasks pro Java](/tasks/java/calendars/create/)
 - [Určete pracovní dny a pracovní hodiny pomocí Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [Vytvořte vlastní výjimky kalendáře pomocí Aspose.Tasks pro Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

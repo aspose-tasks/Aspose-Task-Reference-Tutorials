@@ -13,10 +13,6 @@ url: /sv/net/advanced-features/styling-bar/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så ändrar du stapelstil i Aspose.Tasks
 
 ## Introduktion
@@ -177,10 +173,3 @@ A: Nej, stilar tillämpas under sparoperationen; omräkning behövs bara för sc
 **Last Updated:** 2026-04-06  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

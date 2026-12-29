@@ -56,10 +56,6 @@ url: /sv/java/calendars/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kalendrar
 
 ## Introduktion
@@ -203,10 +199,3 @@ A: Alla senaste versioner (20.10 och senare) stödjer fulla veckodags‑API:er. 
 - [Lägg till kalender i projekt med Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Bestäm arbetsdagar & arbetstimmar med Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [Skapa anpassade kalenderexceptioner med Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

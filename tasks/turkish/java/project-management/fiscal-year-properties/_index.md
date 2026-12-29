@@ -13,10 +13,6 @@ url: /tr/java/project-management/fiscal-year-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML Kaydetme ve Aspose.Tasks'te Mali Yılı Yönetme
 
 ## Giriş
@@ -130,10 +126,3 @@ Aspose.Tasks for Java'da mali yıl özelliklerini yönetmek basittir. Yukarıdak
 **Son Güncelleme:** 2026-04-01  
 **Test Edilen Versiyon:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

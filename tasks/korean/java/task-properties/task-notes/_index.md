@@ -9,10 +9,6 @@ url: /ko/java/task-properties/task-notes/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Project Task Java – Aspose.Tasks와 작업 메모
 
 ## 소개
@@ -103,10 +99,3 @@ Aspose.Tasks for Java에서 작업 메모를 관리하는 과정은 **how to cre
 **마지막 업데이트:** 2026-03-03  
 **테스트 환경:** Aspose.Tasks for Java 24.11 (최신)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

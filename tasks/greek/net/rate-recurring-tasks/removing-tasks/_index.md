@@ -7,10 +7,6 @@ weight: 15
 url: /el/net/rate-recurring-tasks/removing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάργηση εργασιών MS Project με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -81,9 +77,3 @@ foreach (var task in project.RootTask.SelectAllChildTasks())
 Α: Απολύτως, το Aspose.Tasks προσφέρει ολοκληρωμένη υποστήριξη για πολύπλοκες δομές έργου, επιτρέποντάς σας να χειρίζεστε εργασίες, πόρους και άλλα στοιχεία του έργου με ευκολία.
 ### Ε: Υπάρχει διαθέσιμη δοκιμαστική έκδοση για το Aspose.Tasks;
  Α: Ναι, μπορείτε να κάνετε λήψη μιας δωρεάν δοκιμαστικής έκδοσης του Aspose.Tasks από[εδώ](https://releases.aspose.com/tasks/net/) για να εξερευνήσετε τα χαρακτηριστικά του πριν κάνετε μια αγορά.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

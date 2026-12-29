@@ -7,10 +7,6 @@ weight: 18
 url: /ja/net/resource-risk-analysis/risk-analysis-results/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks による効率的なリスク分析
 
 ## 導入
@@ -95,9 +91,3 @@ A: はい、Aspose.Tasks はリスク分析のために正規分布や一様分�
 A: 確かに、Aspose.Tasks では、さまざまなプロジェクト シナリオに合わせてリスク分析設定を広範囲にカスタマイズできます。
 ### Q: Aspose.Tasks ユーザーはテクニカル サポートを利用できますか?
  A: はい、ユーザーは、[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

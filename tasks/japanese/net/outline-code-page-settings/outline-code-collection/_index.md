@@ -7,10 +7,6 @@ weight: 11
 url: /ja/net/outline-code-page-settings/outline-code-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のアウトライン コードのコレクション MS プロジェクト
 
 ## 導入
@@ -101,9 +97,3 @@ A: はい、Aspose.Tasks for .NET は、最新バージョンを含むさまざ�
 A: もちろん、Aspose.Tasks for .NET には、要件に応じて出力形式をカスタマイズするための広範なオプションが用意されています。
 ### Q: Aspose.Tasks for .NET の追加のサポートやリソースはどこで見つけられますか?
  A: にアクセスできます。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15) Aspose.Tasks for .NET に関するサポートや質問については、こちらをご覧ください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

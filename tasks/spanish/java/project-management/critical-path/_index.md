@@ -14,10 +14,6 @@ url: /es/java/project-management/critical-path/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ruta Crítica MS Project – Tutorial de Aspose.Tasks para Java
 
 ## Introducción
@@ -128,10 +124,3 @@ R: Absolutamente. Establezca la bandera `Tsk.IS_CRITICAL` o modifique el formato
 **Última actualización:** 2026-04-01  
 **Probado con:** Aspose.Tasks para Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 25
 url: /hu/net/tasks-project-management/grouping-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hatékony MS Project Task Csoportosítás az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -90,9 +86,3 @@ Igen, az Aspose.Tasks támogatja az MS Project fájlok különféle verzióit, �
 Az Aspose.Tasks természetesen lehetőséget biztosít a csoportosított feladatok megjelenésének testreszabására, beleértve a cellaszíneket, a betűtípusokat és a stílusokat.
 ### Hol találok támogatást az Aspose.Tasks for .NET-hez?
  Az Aspose.Tasks for .NET-hez támogatást és segítséget találhat a következő helyen[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

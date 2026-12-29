@@ -10,10 +10,6 @@ url: /pl/net/advanced-concepts/ole-object-collection/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie osadzonych plików z obiektów OLE w Aspose.Tasks
 
 ## Wprowadzenie
@@ -130,10 +126,3 @@ A: Wsparcie i pytania możesz kierować na forum Aspose.Tasks [tutaj](https://fo
 **Ostatnia aktualizacja:** 2026-03-14  
 **Testowano z:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /id/net/outline-code-page-settings/outline-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kuasai Masker Garis Besar Proyek MS dengan Aspose.Tasks
 
 ## Perkenalan
@@ -115,9 +111,3 @@ J: Tentu saja! Anda dapat mengkustomisasi masker kerangka dengan menyesuaikan pa
 J: Ya, Aspose.Tasks untuk .NET menawarkan dokumentasi komprehensif dan dukungan khusus melalui situs web mereka dan[forum](https://forum.aspose.com/c/tasks/15).
 ### Q5: Apakah ada uji coba gratis yang tersedia untuk Aspose.Tasks untuk .NET?
  J: Ya, Anda dapat mengakses uji coba gratis Aspose.Tasks untuk .NET dari mereka[situs web](https://releases.aspose.com/tasks/net/). untuk menjelajahi fitur dan fungsinya sebelum melakukan pembelian.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

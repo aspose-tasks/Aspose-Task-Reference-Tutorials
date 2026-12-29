@@ -7,10 +7,6 @@ weight: 25
 url: /tr/net/calendar-scheduling/daily-calendar-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Günlük Takvim Tekrarı
 
 ## giriiş
@@ -123,9 +119,3 @@ Cevap4: Kesinlikle Aspose.Tasks, yinelenen görevleri etkili bir şekilde analiz
 ### S5: Aspose.Tasks'ın deneme sürümü mevcut mu?
 
  Cevap5: Evet, Aspose.Tasks'ın ücretsiz deneme sürümünden yararlanabilirsiniz.[Burada](https://releases.aspose.com/) Bir satın alma işlemi yapmadan önce özelliklerini keşfetmek için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

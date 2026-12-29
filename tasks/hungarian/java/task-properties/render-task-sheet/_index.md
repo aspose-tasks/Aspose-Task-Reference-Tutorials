@@ -10,10 +10,6 @@ url: /hu/java/task-properties/render-task-sheet/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt mentése PDF‑ként – Feladatlap renderelése az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -113,10 +109,3 @@ Ezeknek a lépéseknek a követésével megtanulta, hogyan **mentse a projektet 
 **Utoljára frissítve:** 2026-02-26  
 **Tesztelt verzió:** Aspose.Tasks for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

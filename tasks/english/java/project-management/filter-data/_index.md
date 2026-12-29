@@ -34,10 +34,6 @@ schemas:
     answer: Aspose.Tasks supports Java 8 and later versions.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Filter MPP Files Using Aspose.Tasks for Java
 
 ## Introduction
@@ -164,10 +160,3 @@ FilterCriteria criteria22 = criteria2.getCriteriaRows().get(1);
 System.out.println(criteria22.getTest());
 System.out.println(criteria22.getField());
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

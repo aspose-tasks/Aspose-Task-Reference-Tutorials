@@ -74,10 +74,6 @@ url: /tr/java/currency-properties/read-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks kullanarak java’da para birimi simgesi nasıl alınır
 
 ## Giriş
@@ -202,10 +198,3 @@ Artık Aspose.Tasks for Java kullanarak bir MS Project dosyasından **java’da 
 - [currency code java – Aspose.Tasks Projelerinde Nasıl Ayarlanır](/tasks/java/currency-properties/set-properties/)
 - [java project properties – Aspose.Tasks for Java kullanarak MPP'den para birimi simgesi çıkarma](/tasks/java/currency/currency-symbols/)
 - [Aspose.Tasks ile Java’da Para Birimi Kodlarını Yönetme](/tasks/java/currency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

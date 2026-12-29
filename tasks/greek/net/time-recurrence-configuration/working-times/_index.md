@@ -7,10 +7,6 @@ weight: 13
 url: /el/net/time-recurrence-configuration/working-times/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση ωρών εργασίας στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -90,9 +86,3 @@ foreach (var day in weekDays)
 Το Aspose.Tasks υποστηρίζει πολλαπλές μορφές αρχείων, επιτρέποντας απρόσκοπτες λειτουργίες εισαγωγής/εξαγωγής για δεδομένα έργου.
 ### Πόσο συχνά κυκλοφορούν οι ενημερώσεις του Aspose.Tasks;
 Ενημερώσεις κυκλοφορούν τακτικά για να διασφαλιστεί η συμβατότητα με τις πιο πρόσφατες τεχνολογίες και να ληφθούν τα σχόλια των χρηστών.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

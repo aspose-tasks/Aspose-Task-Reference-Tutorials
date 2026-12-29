@@ -74,10 +74,6 @@ url: /hu/java/formulas/work-with-formulas/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tesztprojekt létrehozása és napok számítása dátumok között
 
 Ebben az útmutatóban **tesztprojektet hoz létre** és **napok számítását végzi dátumok között** egy egyéni mező hozzáadásával, egy kiterjesztett attribútum meghatározásával, és egy Microsoft Project képlet alkalmazásával az Aspose.Tasks Java könyvtáron keresztül. Akár ütemterveket kell generálnia, határidőket számítania, vagy jelentéseket automatizálnia, az Aspose.Tasks lehetővé teszi a Project adatok programozott manipulálását asztali telepítés nélkül, több mint 50 bemeneti és kimeneti formátumot támogat, és több száz oldalas fájlokat kezel memóriahatékony módban.
@@ -195,11 +191,3 @@ V: Ideiglenes licenc áll rendelkezésre rövid távú teszteléshez; kérhet eg
 - [Hogyan hozzunk létre MPP fájlt – Üres projekt létrehozása és mentése MPP formátumban az Aspose.Tasks segítségével](/tasks/java/project-configuration/create-save-mpp/)
 - [Projekt kezdő dátum beállítása MS Projectben az Aspose.Tasks for Java használatával](/tasks/java/project-properties/write-project-info/)
 - [Kiterjesztett attribútum létrehozása Java-ban az Aspose.Tasks segítségével](/tasks/java/resource-management/extended-resource-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

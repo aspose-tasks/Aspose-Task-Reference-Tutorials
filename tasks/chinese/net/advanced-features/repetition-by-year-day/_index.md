@@ -12,10 +12,6 @@ url: /zh/net/advanced-features/repetition-by-year-day/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中按年日重复的项目管理任务调度
 
 ## 介绍
@@ -134,10 +130,3 @@ A: 确实，Aspose.Tasks 旨在满足各种规模项目的开发者需求，从�
 **最后更新:** 2026-04-03  
 **测试环境:** Aspose.Tasks 24.12 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

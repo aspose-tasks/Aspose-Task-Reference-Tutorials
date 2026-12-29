@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatmező-gyűjtemények elsajátítása az Aspose.Tasks-ban .NET-hez
 
 ## Bevezetés
@@ -117,9 +113,3 @@ Teljesen! Ahogy az oktatóanyagban is látható, szükség szerint dinamikusan h
  Meglátogatni a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15)támogatást kapni, kérdéseket feltenni és együttműködni a közösséggel.
 ### Létezik ingyenes próbaverzió az Aspose.Tasks for .NET számára?
  Igen, egy ingyenes próbaverzióval felfedezheti az Aspose.Tasks for .NET szolgáltatásait. Töltsd le[itt](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

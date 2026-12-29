@@ -9,10 +9,6 @@ url: /ko/net/advanced-features/bitmap-invalid-size-exception/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 내보내기 – Aspose.Tasks에서 Bitmap의 잘못된 크기 예외 처리
 
 이 튜토리얼에서는 Aspose.Tasks for .NET을 사용하여 Microsoft Project 파일에서 **이미지를 내보내는 방법**을 배우고, 더 중요한 것은 프로세스 중에 발생할 수 있는 `BitmapInvalidSizeException`을 잡는 방법을 배웁니다. 프로젝트를 이미지로 내보내는 것은 보고 대시보드, 문서화, 또는 일정의 시각적 스냅샷을 공유하기 위한 일반적인 요구 사항입니다. 이 가이드를 마치면 **프로젝트를 이미지로 저장**하는 방법을 안정적으로 사용할 수 있으며, **프로젝트를 PNG 형식으로 내보내기**도 예기치 않은 충돌 없이 수행할 수 있습니다.
@@ -125,13 +121,6 @@ A: DPI 설정(`options.DpiX`와 `options.DpiY`)을 높이거나 보기의 타임
 
 ## 결론
 위 단계들을 따라 하면 이제 Project 파일에서 **이미지를 내보내는 방법**, **프로젝트를 이미지로 저장하는 방법**, 그리고 `BitmapInvalidSizeException`을 우아하게 처리하는 방법을 알게 됩니다. 이러한 기술은 보고 파이프라인을 더욱 견고하게 만들고, 다양한 프로젝트 규모와 타임스케일에 걸쳐 시각적 내보내기가 안정적으로 작동하도록 보장합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

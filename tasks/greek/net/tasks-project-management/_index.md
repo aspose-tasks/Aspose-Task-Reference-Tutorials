@@ -7,10 +7,6 @@ weight: 23
 url: /el/net/tasks-project-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Διαχείριση Έργου και Προσαρμογή
 
 ## Εισαγωγή
@@ -136,9 +132,3 @@ url: /el/net/tasks-project-management/
 Μάθετε πώς να διαχειρίζεστε τη συλλογή MS Criterion Project χρησιμοποιώντας το Aspose.Tasks για .NET. Οδηγός βήμα προς βήμα για προγραμματιστές.
 ### [Εξαγωγή πληροφοριών κεφαλίδας και υποσέλιδου με το Aspose.Tasks](./header-footer-information/)
 Μάθετε να εξάγετε πληροφορίες κεφαλίδας και υποσέλιδου από αρχεία MS Project χρησιμοποιώντας το Aspose.Tasks για .NET. Εύκολη, αποτελεσματική και φιλική προς τους προγραμματιστές λύση.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

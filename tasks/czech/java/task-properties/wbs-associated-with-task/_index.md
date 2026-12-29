@@ -9,10 +9,6 @@ url: /cs/java/task-properties/wbs-associated-with-task/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přečíslovat WBS v Aspose.Tasks pro Java
 
 ## Úvod
@@ -150,10 +146,3 @@ A: Ne. Metoda aktualizuje pouze řetězec WBS; odkazy a omezení úkolů zůstá
 **Poslední aktualizace:** 2026-03-03  
 **Testováno s:** Aspose.Tasks for Java 24.12 (nejnovější)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /sv/net/project-management-integration/project-server-credentials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera MS Project Server-referenser i Aspose.Tasks
 
 ## Introduktion
@@ -89,9 +85,3 @@ S: Absolut, Aspose.Tasks för .NET erbjuder omfattande stöd för att komma åt 
 S: Ja, Aspose.Tasks för .NET erbjuder flexibla licensalternativ, inklusive tillfälliga licenser för teständamål och fullständiga licenser för kommersiellt bruk.
 ### F: Var kan jag söka hjälp eller support för Aspose.Tasks för .NET?
  S: För eventuella frågor eller hjälp angående Aspose.Tasks för .NET kan du besöka supportforumet på[Aspose.Tasks Forum](https://forum.aspose.com/c/tasks/15).## Komplett källkod
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /pl/java/project-file-operations/set-time-scale-count/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz PDF projektu – Dostosuj skalę czasu wykresu Gantta
 
 ## Wprowadzenie
@@ -151,10 +147,3 @@ By following these steps you’ve learned how to **create project PDF** files wi
 **Ostatnia aktualizacja:** 2026-03-29  
 **Testowano z:** Aspose.Tasks for Java (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

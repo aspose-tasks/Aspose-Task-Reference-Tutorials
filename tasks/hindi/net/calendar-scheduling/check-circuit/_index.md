@@ -14,10 +14,6 @@ url: /hi/net/calendar-scheduling/check-circuit/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में सर्किट कैसे जांचें
 
 ## परिचय
@@ -114,10 +110,3 @@ catch (TasksException ex)
 **अंतिम अपडेट:** 2026-04-09  
 **परीक्षित संस्करण:** Aspose.Tasks for .NET (latest version)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

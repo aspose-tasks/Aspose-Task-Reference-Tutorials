@@ -36,10 +36,6 @@ url: /hu/java/resource-management/percentage-calculations/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # erőforrás százalék számítása Java-ban az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -157,12 +153,3 @@ Ebben az útmutatóban bemutattuk, **hogyan számítsa ki az erőforrás százal
 - [Erőforrás hozzáadása projekthez az Aspose.Tasks for Java-val](/tasks/java/resource-management/create-resources/)
 - [MS Project erőforrás költségek kezelése az Aspose.Tasks for Java-val](/tasks/java/resource-management/resource-cost/)
 - [Feladatok százalékos befejezésének számítása az Aspose.Tasks-ben](/tasks/java/task-properties/percentage-complete-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -69,10 +69,6 @@ url: /de/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektbudget mit Kostenabrechnungsarten in Aspose.Tasks verfolgen
 
 ## Einführung
@@ -173,15 +169,8 @@ A: Nein, die Bibliothek unterstützt derzeit nur die vier integrierten Typen; be
 **Getestet mit:** Aspose.Tasks 24.8 für .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Aspose.Tasks Kalender und Planung](/tasks/net/calendar-scheduling/)
 - [Verwalten von MS Project‑Raten mit Aspose.Tasks für .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [MS Project‑Ressourcen mühelos verwalten mit Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

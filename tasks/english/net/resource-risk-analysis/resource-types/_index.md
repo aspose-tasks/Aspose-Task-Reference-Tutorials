@@ -7,10 +7,6 @@ weight: 14
 url: /net/resource-risk-analysis/resource-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Types of Resources in Aspose.Tasks
 
 ## Introduction
@@ -66,10 +62,3 @@ A: You can visit the Aspose.Tasks forum [here](https://forum.aspose.com/c/tasks/
 A: Yes, you can purchase a temporary license [here](https://purchase.aspose.com/temporary-license/).
 ### Q: Does Aspose.Tasks for .NET provide documentation for reference?
 A: Yes, you can find the documentation [here](https://reference.aspose.com/tasks/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

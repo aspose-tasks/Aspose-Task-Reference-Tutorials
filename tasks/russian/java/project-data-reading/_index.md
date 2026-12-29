@@ -54,10 +54,6 @@ url: /ru/java/project-data-reading/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Подключитесь к Project Online и читайте файлы MS Project на Java
 
 ## Введение
@@ -179,10 +175,3 @@ A: Получите объект `Table`, затем переберите его
 - [Как получить поля таблицы и читать данные таблицы в Aspose.Tasks](/tasks/java/project-data-reading/read-table-data/)
 - [Как читать данные определения групп в Aspose.Tasks](/tasks/java/project-data-reading/read-group-definition/)
 - [Как читать файлы MPP на Java – учебник Aspose Tasks](/tasks/java/project-data-reading/read-password-protected/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

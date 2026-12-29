@@ -78,10 +78,6 @@ url: /tr/java/calendars/create/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project'e Aspose.Tasks for Java ile takvim ekleme
 
 ## Giriş
@@ -191,17 +187,8 @@ C: Aspose.Tasks topluluk forumu mükemmel bir kaynaktır: [Aspose.Tasks forumu](
 **Test Edilen Sürüm:** Aspose.Tasks for Java 24.12 (yazım anındaki en yeni sürüm)  
 **Yazar:** Aspose  
 
-
-
 ## İlgili Eğitimler
 
 - [MS Project Takvimlerinde Hafta Günlerini Tanımlama – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Aspose.Tasks ile Java’da Proje Takvimini Ayarlama](/tasks/java/calendars/properties/)
 - [Aspose.Tasks for Java ile Özel Takvim İstisnaları Oluşturma](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /ko/net/outline-code-page-settings/page-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 MS 프로젝트 페이지 여백을 손쉽게 설정하세요.
 
 ## 소개
@@ -79,9 +75,3 @@ A: Aspose.Tasks는 마진 값 설정에 유연성을 제공하므로 요구 사�
 A: 예, Aspose.Tasks는 작업 일정 관리, 리소스 할당 및 보고를 포함하여 프로젝트 관리를 위한 포괄적인 기능 제품군을 제공합니다.
 ### Q: Aspose.Tasks를 웹 애플리케이션에 통합할 수 있나요?
 답: 물론이죠! Aspose.Tasks for .NET은 웹 애플리케이션에 완벽하게 통합되어 프로젝트 관리 기능을 향상시킬 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

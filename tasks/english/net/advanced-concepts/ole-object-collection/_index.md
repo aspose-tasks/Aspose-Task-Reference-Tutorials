@@ -8,10 +8,6 @@ url: /net/advanced-concepts/ole-object-collection/
 date: 2026-03-14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Embedded Files from OLE Objects in Aspose.Tasks
 
 ## Introduction
@@ -128,10 +124,3 @@ A: You can seek support and ask questions on the Aspose.Tasks forum [here](https
 **Last Updated:** 2026-03-14  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

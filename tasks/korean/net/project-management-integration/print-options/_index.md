@@ -7,10 +7,6 @@ weight: 14
 url: /ko/net/project-management-integration/print-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 MS 프로젝트 인쇄 옵션 구성
 
 ## 소개
@@ -67,9 +63,3 @@ A: 예, Aspose.Tasks for .NET은 멀티스레딩을 지원하도록 설계되어
  A: 예, 사용자는 다음을 통해 포괄적인 기술 지원에 액세스할 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15), 전문가로부터 도움과 지도를 구할 수 있습니다.
 ### Q: 구매하기 전에 .NET용 Aspose.Tasks를 평가할 수 있나요?
  답: 물론이죠! Aspose.Tasks for .NET의 무료 평가판을 다음에서 이용할 수 있습니다.[여기](https://releases.aspose.com/) 약속을 하기 전에 특징과 기능을 살펴보세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

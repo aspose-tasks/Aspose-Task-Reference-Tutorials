@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/text-view-configuration/text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Kustomisasi Gaya Teks di Aspose.Tasks
 
 ## Perkenalan
@@ -71,9 +67,3 @@ Tentu saja, Anda dapat menghilangkan kode penyesuaian atau secara eksplisit meng
 Ya, Aspose.Tasks mendukung berbagai format output, seperti XLSX, PNG, dan HTML. Sesuaikan opsi penyimpanan.
 ### Apakah ada komunitas tempat saya dapat mencari bantuan atau berbagi pengalaman terkait Aspose.Tasks?
  Tentu saja, kunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) untuk dukungan dan diskusi komunitas.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

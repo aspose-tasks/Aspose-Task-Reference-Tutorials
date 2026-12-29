@@ -7,10 +7,6 @@ weight: 20
 url: /vi/net/resource-risk-analysis/risk-analyzer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích rủi ro dự án MS với Aspose.Tasks
 
 ## Giới thiệu
@@ -104,9 +100,3 @@ Trả lời: Có, Aspose.Tasks hỗ trợ tích hợp với nhiều nền tảng
 Trả lời: Aspose.Tasks chủ yếu nhắm đến các ngôn ngữ .NET, nhưng nó cũng cung cấp hỗ trợ cho Java.
 ### Câu hỏi: Tôi có thể tìm hỗ trợ bổ sung cho Aspose.Tasks ở đâu?
  Trả lời: Bạn có thể khám phá tài liệu Aspose.Tasks hoặc truy cập trang hỗ trợ[diễn đàn]( https://forum.aspose.com/c/tasks/15) để được hỗ trợ.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

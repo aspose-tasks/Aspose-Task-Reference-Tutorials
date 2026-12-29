@@ -15,10 +15,6 @@ url: /tr/net/calendar-scheduling/child-tasks-collector/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te Çocuk Görev Toplayıcı Oluşturma
 
 ## Giriş
@@ -129,10 +125,3 @@ Son olarak, toplanan görevler üzerinde döngü yapar ve her bir görevin adın
 **Son Güncelleme:** 2026-04-13  
 **Test Edildiği Versiyon:** Aspose.Tasks 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

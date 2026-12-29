@@ -7,10 +7,6 @@ weight: 35
 url: /sv/net/pdf-security-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks PDF-säkerhetskonfiguration
 
 ## Introduktion
@@ -42,9 +38,3 @@ I en värld där datasäkerhet inte är förhandlingsbar är det en värdefull f
 Lär dig hur du konfigurerar Microsoft Project PDFs digitala signaturdetaljer med Aspose.Tasks för .NET. Säkerställ säkerhet och autenticitet för dina projektfiler.
 ### [Konfigurera MS Project PDF-krypteringsdetaljer i Aspose.Tasks](./pdf-encryption-details/)
 Lär dig hur du konfigurerar MS Project PDF-krypteringsdetaljer i Aspose.Tasks för .NET. Säkra dina projektfiler med användar- och ägarlösenord.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

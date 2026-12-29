@@ -15,10 +15,6 @@ url: /id/net/advanced-features/baseline-types/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Berbagai Jenis Baseline dalam Aspose.Tasks
 
 ## Pendahuluan
@@ -108,10 +104,3 @@ A: Ya, Anda dapat menjelajahi Aspose.Tasks melalui versi percobaan gratis yang t
 **Terakhir Diperbarui:** 2026-04-30  
 **Diuji Dengan:** Aspose.Tasks for .NET (latest stable release)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

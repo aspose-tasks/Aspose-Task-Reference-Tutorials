@@ -7,10 +7,6 @@ weight: 18
 url: /hi/net/tasks-project-management/filter-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ MS प्रोजेक्ट फ़िल्टर मानदंड में महारत हासिल करना
 
 ## परिचय
@@ -95,9 +91,3 @@ Console.WriteLine(criteria22.ToString());
 ए: बिल्कुल, आप अनुकूली परियोजना डेटा विश्लेषण को सक्षम करते हुए, गतिशील मापदंडों के आधार पर फ़िल्टर मानदंड को प्रोग्रामेटिक रूप से समायोजित कर सकते हैं।
 ### प्रश्न: यदि मुझे Aspose.Tasks में कोई समस्या आती है तो मैं कहां सहायता प्राप्त कर सकता हूं?
  उत्तर: आप यहां जा सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15) समुदाय से समर्थन प्राप्त करने के लिए या वैयक्तिकृत सहायता के लिए सीधे Aspose.Tasks समर्थन तक पहुँचने के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

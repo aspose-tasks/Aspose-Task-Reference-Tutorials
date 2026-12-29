@@ -40,10 +40,6 @@ url: /pt/java/project-file-operations/custom-views/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar Visualização ao Projeto com Aspose.Tasks
 
 ## Introdução
@@ -196,11 +192,3 @@ A: Sim, você pode obter ajuda de outros desenvolvedores e da equipe Aspose no [
 - [Como Criar Arquivo MPP – Criar & Salvar Projeto Vazio em Formato MPP com Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Definir Diretório de Dados para Visualização de Diagrama de Gantt no Aspose.Tasks](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Carregar Arquivo MPP Java - Gerenciar Propriedades do Projeto com Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

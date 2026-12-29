@@ -7,10 +7,6 @@ weight: 18
 url: /es/net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominar el manejo de archivos de MS Project con Aspose.Tasks
 
 ## Introducción
@@ -58,9 +54,3 @@ R: Por supuesto, Aspose.Tasks proporciona una amplia funcionalidad para manipula
 R: Sí, puede trabajar con campos de proyecto personalizados utilizando Aspose.Tasks y realizar operaciones como agregar, actualizar o eliminar campos personalizados.
 ### P: ¿Puedo generar informes de proyectos usando Aspose.Tasks?
 R: Sí, Aspose.Tasks le permite generar varios tipos de informes de proyectos mediante programación.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

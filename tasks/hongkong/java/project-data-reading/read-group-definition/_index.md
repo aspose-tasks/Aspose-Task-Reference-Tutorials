@@ -78,10 +78,6 @@ url: /zh-hant/java/project-data-reading/read-group-definition/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks for Java 中讀取群組定義資料
 
 ## 簡介
@@ -216,11 +212,3 @@ A: 前往 [Aspose.Tasks for Java documentation](https://reference.aspose.com/tas
 - [如何使用 Aspose.Tasks for Java 讀取 Microsoft Project 的專案資訊](/tasks/java/project-properties/read-project-info/)
 - [如何取得表格欄位並讀取 Aspose.Tasks 中的表格資料](/tasks/java/project-data-reading/read-table-data/)
 - [讀取 Gantt 圖表 Java – 擷取特定 Gantt 資料](/tasks/java/project-data-reading/read-specific-gantt-chart-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

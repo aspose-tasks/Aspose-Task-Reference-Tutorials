@@ -7,10 +7,6 @@ weight: 15
 url: /net/task-table-management/managing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Managing Tasks in Aspose.Tasks
 
 ## Introduction
@@ -150,9 +146,3 @@ A: Split tasks are a powerful feature, and detailed documentation can be found [
 A: Absolutely! Aspose.Tasks provides extensive customization options for task properties. Check the documentation for more details.
 ### Q: How do I get support for Aspose.Tasks?
 A: Visit the [Aspose.Tasks Forum](https://forum.aspose.com/c/tasks/15) for community support and discussions.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

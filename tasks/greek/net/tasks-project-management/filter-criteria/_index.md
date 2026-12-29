@@ -7,10 +7,6 @@ weight: 18
 url: /el/net/tasks-project-management/filter-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατοχή κριτηρίων φίλτρου MS Project με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -95,9 +91,3 @@ Console.WriteLine(criteria22.ToString());
 Α: Οπωσδήποτε, μπορείτε να προσαρμόσετε μέσω προγραμματισμού τα κριτήρια φίλτρου με βάση δυναμικές παραμέτρους, επιτρέποντας την προσαρμοστική ανάλυση δεδομένων έργου.
 ### Ε: Πού μπορώ να αναζητήσω βοήθεια εάν αντιμετωπίσω προβλήματα με το Aspose.Tasks;
  Α: Μπορείτε να επισκεφθείτε το[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15) να αναζητήσετε υποστήριξη από την κοινότητα ή να επικοινωνήσετε απευθείας με την Aspose.Tasks υποστήριξη για εξατομικευμένη βοήθεια.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

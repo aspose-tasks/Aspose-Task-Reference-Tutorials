@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/resource-risk-analysis/resource-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين طرق عرض استخدام موارد مشروع MS في Aspose.Tasks
 
 ## مقدمة
@@ -64,9 +60,3 @@ project.Save(DataDir + "ResourceUsage_days_out.pdf", options);
  ج: نعم، يمكنك زيارة[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15) لأية استفسارات أو مناقشات أو احتياجات الدعم.
 ### س: هل يمكنني تجربة Aspose.Tasks قبل الشراء؟
  ج: بالطبع، يمكنك استكشاف Aspose.Tasks من خلال الإصدار التجريبي المجاني المتاح[هنا](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

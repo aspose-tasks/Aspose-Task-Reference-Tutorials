@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/rate-recurring-tasks/removing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة مهام مشروع MS باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -81,9 +77,3 @@ foreach (var task in project.RootTask.SelectAllChildTasks())
 ج: بالتأكيد، يقدم Aspose.Tasks دعمًا شاملاً لهياكل المشروع المعقدة، مما يسمح لك بمعالجة المهام والموارد وعناصر المشروع الأخرى بسهولة.
 ### س: هل هناك نسخة تجريبية متاحة لـ Aspose.Tasks؟
  ج: نعم، يمكنك تنزيل نسخة تجريبية مجانية من Aspose.Tasks من[هنا](https://releases.aspose.com/tasks/net/) لاستكشاف ميزاته قبل إجراء عملية الشراء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

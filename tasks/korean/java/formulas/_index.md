@@ -77,10 +77,6 @@ url: /ko/java/formulas/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java를 사용한 MS Project 수식 구문
 
 이 포괄적인 가이드에서는 Aspose.Tasks for Java를 사용하여 **MS Project 수식**을 만들고, 이를 통해 **MS Project 파일을 조작**하고 **작업 값을 프로그래밍 방식으로 계산**할 수 있습니다. 비용 계산을 자동화하는 프로젝트 관리자이든, MS Project 기능을 확장하는 개발자이든, 오늘 바로 적용할 수 있는 실제 시나리오를 단계별로 살펴보게 됩니다.
@@ -188,11 +184,3 @@ A: 작업을 배치로 처리하고, 단일 `FormulaEvaluator` 인스턴스를 �
 - [Aspose.Tasks Java API를 사용한 날짜 사이 일수 계산](/tasks/java/formulas/work-with-formulas/)
 - [Aspose.Tasks(MS Project)에서 빈 프로젝트 파일 만드는 방법](/tasks/java/project-configuration/create-empty-project-file/)
 - [MPP 프로젝트 Java 생성 – Aspose.Tasks로 작업 진행률 변경](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

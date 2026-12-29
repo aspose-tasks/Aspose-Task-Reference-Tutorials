@@ -8,10 +8,6 @@ url: /java/task-properties/handle-variances/
 date: 2026-02-20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set project start date and handle task variances
 
 ## Introduction
@@ -115,22 +111,8 @@ For support and discussions, visit the **Aspose.Tasks community forum**.
 ### Can I download Aspose.Tasks for Java?
 Yes, **download the latest Aspose.Tasks for Java release**.
 
-
-
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Tasks latest Java release  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

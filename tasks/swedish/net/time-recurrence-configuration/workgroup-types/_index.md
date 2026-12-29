@@ -7,10 +7,6 @@ weight: 12
 url: /sv/net/time-recurrence-configuration/workgroup-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enkel arbetsgruppshantering med Aspose.Tasks för .NET
 
 ## Introduktion
@@ -52,9 +48,3 @@ Ja, du kan ställa in olika arbetsgruppstyper för en resurs i olika skeden av d
  Ja, du kan få tillgång till en gratis provperiod från[här](https://releases.aspose.com/).
 ### Hur kan jag få en tillfällig licens för Aspose.Tasks?
  Du kan få en tillfällig licens[här](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

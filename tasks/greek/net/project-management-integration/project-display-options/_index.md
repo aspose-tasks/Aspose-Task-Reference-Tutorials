@@ -7,10 +7,6 @@ weight: 17
 url: /el/net/project-management-integration/project-display-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση επιλογών εμφάνισης MS Project στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -91,9 +87,3 @@ project.Save(DataDir + "ModifiedProjectFile.mpp", SaveFileFormat.Mpp);
 Α: Ναι, μπορείτε να επαναφέρετε τις επιλογές εμφάνισης στις προεπιλεγμένες τιμές τους χρησιμοποιώντας το Aspose.Tasks API.
 ### Ε: Υπάρχουν περιορισμοί στην προσαρμογή των επιλογών εμφάνισης μέσω προγραμματισμού;
 Α: Ενώ το Aspose.Tasks παρέχει εκτεταμένες δυνατότητες προσαρμογής, ορισμένες επιλογές εμφάνισης ενδέχεται να μην είναι προσβάσιμες μέσω προγραμματισμού λόγω περιορισμών στη μορφή αρχείου MS Project.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

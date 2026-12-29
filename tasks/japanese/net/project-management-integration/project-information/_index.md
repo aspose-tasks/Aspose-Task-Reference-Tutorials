@@ -7,10 +7,6 @@ weight: 20
 url: /ja/net/project-management-integration/project-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks で MS プロジェクト情報を抽出する
 
 ## 導入
@@ -79,9 +75,3 @@ A: もちろんです！ Aspose.Tasks for .NET は、基本的なプロジェク
  A: はい、Aspose.Tasks for .NET のテクニカル サポートは、[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)、ここで質問したり、専門家に支援を求めることができます。
 ### Q5: Aspose.Tasks for .NET を購入する前に試すことはできますか?
  A：確かに！ Aspose.Tasks for .NET の無料トライアルは、[リリースページ](https://releases.aspose.com/)を使用すると、購入を決定する前にその機能を調べることができます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

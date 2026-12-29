@@ -9,10 +9,6 @@ url: /vi/java/project-file-operations/retrieve-outline-codes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy xuất MS Project Outline Codes trong Aspose.Tasks
 
 ## Giới thiệu
@@ -143,10 +139,3 @@ Trong hướng dẫn này, chúng ta đã học cách truy xuất **ms project o
 **Last Updated:** 2026-03-27  
 **Tested With:** Aspose.Tasks for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

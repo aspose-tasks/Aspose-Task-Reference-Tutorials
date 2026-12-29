@@ -7,10 +7,6 @@ weight: 18
 url: /vi/net/outline-code-page-settings/page-legend/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định cấu hình MS Project Legends trong Aspose.Tasks
 
 ## Giới thiệu
@@ -91,9 +87,3 @@ Trả lời: Giấy phép tạm thời cung cấp quyền truy cập đầy đ�
 Trả lời: Hoàn toàn có thể, Aspose.Tasks dành cho .NET cung cấp các tùy chọn tùy chỉnh mở rộng, cho phép bạn điều chỉnh chú giải trang theo yêu cầu dự án cụ thể của mình.
 ### Câu hỏi: Tôi có thể tìm diễn đàn cộng đồng hoặc hỗ trợ cho Aspose.Tasks cho .NET ở đâu?
  Đáp: Bạn có thể tìm kiếm sự hỗ trợ và tương tác với cộng đồng tại[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15), nơi bạn có thể tìm thấy câu trả lời cho các truy vấn và tương tác với các nhà phát triển đồng nghiệp.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

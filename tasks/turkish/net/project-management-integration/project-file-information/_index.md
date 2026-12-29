@@ -7,10 +7,6 @@ weight: 19
 url: /tr/net/project-management-integration/project-file-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Project Dosya Bilgilerini Alma
 
 ## giriiş
@@ -64,9 +60,3 @@ Aspose.Tasks kesinlikle proje verilerini programlı olarak okumak, yazmak ve de�
  Evet, Aspose.Tasks'ın ücretsiz deneme sürümüne erişebilirsiniz[Burada](https://releases.aspose.com/).
 ### Aspose.Tasks için nereden destek alabilirim?
  Aspose.Tasks için destek alabilirsiniz.[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15).## Kaynak Kodunu Tamamlayın
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

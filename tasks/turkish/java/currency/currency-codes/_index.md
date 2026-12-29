@@ -76,10 +76,6 @@ url: /tr/java/currency/currency-codes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project'ten Aspose.Tasks ile Java para birimi kodunu alın
 
 ## Giriş
@@ -181,10 +177,3 @@ A: Geçici lisanslar [web sitesi](https://purchase.aspose.com/temporary-license/
 - [Project Özellikleri Java – Aspose.Tasks ile Meta Verileri Okuma](/tasks/java/project-properties/)
 - [Microsoft Project'ten Proje Bilgilerini Aspose.Tasks for Java ile Okuma](/tasks/java/project-properties/read-project-info/)
 - [Aspose.Tasks içinde MS Project Taslak Kodlarını Al](/tasks/java/project-file-operations/retrieve-outline-codes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

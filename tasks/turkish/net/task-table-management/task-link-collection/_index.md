@@ -7,10 +7,6 @@ weight: 19
 url: /tr/net/task-table-management/task-link-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Görev Bağlantılarını Yönetme
 
 ## giriiş
@@ -91,9 +87,3 @@ Aspose.Tasks şu anda standart görev bağlantı türlerini desteklemektedir ve 
 Aspose.Tasks, büyük proje dosyalarını minimum performans etkisi ile verimli bir şekilde işleyebilir.
 ### Aspose.Tasks desteği için bir topluluk forumu var mı?
  Evet, destek bulabilir ve toplulukla etkileşime geçebilirsiniz.[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

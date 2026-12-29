@@ -50,10 +50,6 @@ url: /cs/java/task-baselines/create-task-baseline/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat úkol do projektu v Javě a nastavit základní linii
 
 ## Úvod
@@ -163,11 +159,3 @@ Po provedení těchto kroků jste se naučili, jak **přidat úkol do projektu**
 - [Jak vytvořit projekt aspose.tasks – Nastavit nové atributy úkolu](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Jak nastavit dobu trvání základní linie v Aspose.Tasks pro Javu](/tasks/java/task-baselines/task-baseline-duration/)
 - [Vytvořit úkoly Aspose Java – Vlastnosti úkolu](/tasks/java/task-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

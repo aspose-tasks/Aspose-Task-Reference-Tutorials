@@ -52,10 +52,6 @@ url: /ko/java/project-management/determine-version/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로젝트 버전 가져오기 – Aspose Tasks Java 튜토리얼
 
 이 **Aspose Tasks Java 튜토리얼**에서는 Microsoft Project 파일의 **프로젝트 버전 가져오기**와 Aspose.Tasks for Java 라이브러리를 사용하여 **마지막 저장 날짜 검색** 방법을 배웁니다. 파일 버전과 저장 타임스탬프를 알면 호환성 문제를 피하고, 마이그레이션 정책을 적용하며, 정확한 감사 로그를 유지할 수 있습니다. 환경 설정부터 버전 및 날짜 출력까지 모든 단계를 안내하므로, 이 검사를 Java 애플리케이션에 자신 있게 삽입할 수 있습니다.
@@ -168,14 +164,8 @@ A: 오래된 파일을 로드한 뒤 `project.save("newfile.mpp", SaveFileFormat
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Tasks for Java를 사용해 MS Project에서 프로젝트 시작 날짜 설정](/tasks/java/project-properties/write-project-info/)
 - [Aspose.Tasks for Java로 Microsoft Project 데이터베이스 읽기](/tasks/java/project-data-reading/read-project-database/)
 - [Aspose.Tasks for Java로 프로젝트를 템플릿, CSV, 텍스트 형식으로 저장](/tasks/java/project-file-operations/save-csv-text-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /fr/net/tasks-project-management/gantt-bar-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnalisation des styles de barre du Gantt avec Aspose.Tasks
 
 ## Introduction
@@ -74,9 +70,3 @@ R : Aspose.Tasks offre une compatibilité avec différentes versions de Microsof
 R : Oui, vous pouvez créer de nouveaux styles de barres personnalisés et personnaliser leurs propriétés en fonction des besoins de votre projet à l'aide des API Aspose.Tasks.
 ### Q : Aspose.Tasks prend-il en charge d'autres fonctionnalités de gestion de projet en plus des diagrammes de Gantt ?
 R : Oui, Aspose.Tasks fournit un ensemble complet de fonctionnalités pour travailler avec des données de gestion de projet, notamment la planification des tâches, la gestion des ressources et l'analyse de projet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

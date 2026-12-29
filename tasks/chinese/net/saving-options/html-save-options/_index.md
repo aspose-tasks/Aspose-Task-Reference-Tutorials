@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/saving-options/html-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 将 MS 项目保存为 HTML
 
 ## 介绍
@@ -63,9 +59,3 @@ project.Save("OutputFilePath.html", options);
 答：当然，您可以根据您的要求提取并包含项目的特定页面或部分。
 ### 问：Aspose.Tasks 有试用版吗？
 答：是的，您可以在购买之前免费试用 Aspose.Tasks 以探索其功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /sv/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa projektledningsuppgiftsberoenden i Aspose.Tasks
 
 ## Introduktion
@@ -173,9 +169,3 @@ A: Säkerställ ditt exemplar genom att besöka [purchase page](https://purchase
 - [Skapa uppgifter Aspose Java – Uppgiftsegenskaper](/tasks/java/task-properties/)
 - [Projektledningsbaslinje – Uppgiftsschemaläggning med Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Hur man skapar resurser – Resurshantering med Aspose.Tasks för Java](/tasks/java/resource-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

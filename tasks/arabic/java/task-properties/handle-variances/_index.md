@@ -29,9 +29,7 @@ Translate labels but keep dates and names.
 
 Make sure to keep markdown bold formatting.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # تعيين تاريخ بدء المشروع ومعالجة تباينات المهام Aspose.Tasks
 
@@ -135,13 +133,6 @@ Aspose.Tasks هي أداة متعددة الاستخدامات مناسبة لم
 
 ### هل يمكنني تنزيل Aspose.Tasks لـ Java؟
 نعم، قم بتنزيل أحدث نسخة من Aspose.Tasks لـ Java **[هنا](https://releases.aspose.com/tasks/java/)**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

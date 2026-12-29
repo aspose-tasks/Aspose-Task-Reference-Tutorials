@@ -7,10 +7,6 @@ weight: 13
 url: /de/net/rate-recurring-tasks/recurring-task-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahieren wiederkehrender Aufgabeninformationen in Aspose.Tasks
 
 ## Einführung
@@ -68,9 +64,3 @@ A: Ja, Aspose.Tasks unterstützt verschiedene Projektdateiformate wie MPP, XML u
  A: Sie finden die Dokumentation[Hier](https://reference.aspose.com/tasks/net/).
 ### F: Wie erhalte ich technischen Support für Aspose.Tasks für .NET?
  A: Technischen Support erhalten Sie im Aspose.Tasks-Forum[Hier](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

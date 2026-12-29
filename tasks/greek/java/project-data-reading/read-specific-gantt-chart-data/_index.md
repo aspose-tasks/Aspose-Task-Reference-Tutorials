@@ -70,10 +70,6 @@ url: /el/java/project-data-reading/read-specific-gantt-chart-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή gantt σε pdf σε Java – εξαγωγή συγκεκριμένων δεδομένων
 
 ## Εισαγωγή
@@ -277,10 +273,3 @@ System.out.println("BottomTimescaleTier.Count: " + view.getBottomTimescaleTier()
 - [Πώς να αποθηκεύσετε το έργο ως PDF με Aspose.Tasks – Οδηγός εξαγωγής](/tasks/java/project-file-operations/save-as-pdf/)
 - [Δημιουργία PDF έργου – Προσαρμογή κλίμακας χρόνου διαγράμματος Gantt](/tasks/java/project-file-operations/set-time-scale-count/)
 - [Εξαγωγή έργου σε PDF και μείωση κενών μεταξύ λίστας εργασιών και υποσέλιδου στο Aspose.Tasks](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

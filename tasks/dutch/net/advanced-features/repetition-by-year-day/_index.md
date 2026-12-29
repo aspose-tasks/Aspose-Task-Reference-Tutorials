@@ -13,10 +13,6 @@ url: /nl/net/advanced-features/repetition-by-year-day/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projectmanagementtaakplanning met jaardagherhaling in Aspose.Tasks
 
 ## Introductie
@@ -135,10 +131,3 @@ A: Inderdaad, Aspose.Tasks is ontworpen om te voldoen aan de behoeften van ontwi
 **Laatst bijgewerkt:** 2026-04-03  
 **Getest met:** Aspose.Tasks 24.12 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

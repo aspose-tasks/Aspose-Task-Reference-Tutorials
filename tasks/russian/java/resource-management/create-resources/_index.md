@@ -69,10 +69,6 @@ url: /ru/java/resource-management/create-resources/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить ресурс в MS Project с помощью Aspose.Tasks для Java
 
 ## Введение
@@ -157,10 +153,3 @@ A: Пример работает со всеми недавними версия
 - [Как создать ресурсы – Управление ресурсами с Aspose.Tasks для Java](/tasks/java/resource-management/)
 - [Управление стоимостью ресурсов MS Project с Aspose.Tasks для Java](/tasks/java/resource-management/resource-cost/)
 - [Как добавить ресурс в проект и работать со свойствами задержки выравнивания в Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

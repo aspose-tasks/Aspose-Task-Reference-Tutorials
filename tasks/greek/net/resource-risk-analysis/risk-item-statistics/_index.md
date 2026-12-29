@@ -7,10 +7,6 @@ weight: 21
 url: /el/net/resource-risk-analysis/risk-item-statistics/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στατιστικά στοιχεία για στοιχεία κινδύνου στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -96,9 +92,3 @@ Console.WriteLine("Maximum: {0}", statistics.Maximum);
 Σίγουρα! Η ειδική ομάδα υποστήριξής μας είναι άμεσα διαθέσιμη στο[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15) για να σας βοηθήσει με τυχόν απορίες ή προκλήσεις που μπορεί να συναντήσετε κατά τη διάρκεια της διαδρομής υλοποίησης.
 ### Προσφέρετε προσωρινές άδειες για βραχυπρόθεσμα έργα;
  Ναι, εάν χρειάζεστε Aspose.Tasks για ένα βραχυπρόθεσμο έργο, μπορείτε να επωφεληθείτε από το βολικό μας[προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) επιλογή να εκπληρώσετε τις ανάγκες αδειοδότησης χωρίς μακροπρόθεσμες δεσμεύσεις.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

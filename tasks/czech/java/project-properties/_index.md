@@ -61,10 +61,6 @@ url: /cs/java/project-properties/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastnosti projektu
 
 ## Úvod
@@ -159,11 +155,3 @@ A: Otevřete soubor s příslušným heslem pomocí `new Project(filePath, new L
 - [Jak číst informace o projektu z Microsoft Project pomocí Aspose.Tasks pro Java](/tasks/java/project-properties/read-project-info/)
 - [Načíst soubor MPP Java - Spravovat vlastnosti projektu pomocí Aspose.Tasks](/tasks/java/project-management/default-properties/)
 - [Nastavit datum zahájení projektu v MS Project pomocí Aspose.Tasks pro Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

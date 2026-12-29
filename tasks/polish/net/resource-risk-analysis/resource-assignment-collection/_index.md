@@ -7,10 +7,6 @@ weight: 12
 url: /pl/net/resource-risk-analysis/resource-assignment-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zbiór przypisań zasobów w Aspose.Tasks
 
 ## Wstęp
@@ -100,9 +96,3 @@ O: Tak, Aspose.Tasks dla .NET obsługuje różne wersje plików Microsoft Projec
  Odpowiedź: Tak, licencje tymczasowe są dostępne do celów próbnych. Możesz dostać jeden z[Tutaj](https://purchase.aspose.com/temporary-license/).
 ### P: Gdzie mogę kupić pełną licencję na Aspose.Tasks dla .NET?
  Odp.: Możesz kupić pełną licencję w sklepie internetowym Aspose[Tutaj](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

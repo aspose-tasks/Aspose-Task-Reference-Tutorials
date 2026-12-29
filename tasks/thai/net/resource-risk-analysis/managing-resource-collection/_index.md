@@ -7,10 +7,6 @@ weight: 13
 url: /th/net/resource-risk-analysis/managing-resource-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการการรวบรวมทรัพยากรโครงการใน Aspose.Tasks
 
 ## การแนะนำ
@@ -105,9 +101,3 @@ foreach (var rsc in list)
 ### ถาม: มีการสนับสนุนทางเทคนิคสำหรับผู้ใช้ Aspose.Tasks หรือไม่
 
  ตอบ: ได้ ผู้ใช้ Aspose.Tasks สามารถเข้าถึงการสนับสนุนด้านเทคนิคผ่านฟอรัม[ที่นี่](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

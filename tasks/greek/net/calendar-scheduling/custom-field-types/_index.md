@@ -64,10 +64,6 @@ url: /el/net/calendar-scheduling/custom-field-types/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Τύπους Προσαρμοσμένων Πεδίων στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -167,14 +163,8 @@ A: Ναι, μπορείτε να επισκεφθείτε το [Aspose.Tasks for
 **Δοκιμασμένο με:** Aspose.Tasks 24.12 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Κατακτήστε τους Ορισμούς Εκτεταμένων Χαρακτηριστικών MS Project στο Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-definition-collection/)
 - [Διαχείριση Εκτεταμένων Χαρακτηριστικών MS Project με Aspose.Tasks](/tasks/net/tasks-project-management/working-with-extended-attributes/)
 - [Βοηθός Πεδίου Ενσωμάτωση MS Project στο Aspose.Tasks](/tasks/net/tasks-project-management/field-helper/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

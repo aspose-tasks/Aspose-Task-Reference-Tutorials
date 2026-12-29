@@ -45,10 +45,6 @@ url: /el/java/task-links/identify-cross-project-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση εργασιών μεταξύ έργων στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -147,11 +143,3 @@ A: Επισκεφθείτε το φόρουμ υποστήριξης του Aspo
 - [Δημιουργία εξαρτήσεων εργασιών διαχείρισης έργου στο Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Ορισμός ημερομηνίας έναρξης έργου και διαχείριση γονικών και θυγατρικών εργασιών στο Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Δημιουργία έργου MPP Java – Αλλαγή προόδου εργασίας με Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

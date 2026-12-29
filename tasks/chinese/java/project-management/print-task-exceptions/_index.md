@@ -12,10 +12,6 @@ url: /zh/java/project-management/print-task-exceptions/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出项目为 PDF 并处理 Aspose.Tasks 中的任务写入异常
 
 ## 介绍
@@ -127,10 +123,3 @@ try {
 **最后更新:** 2026-04-24  
 **测试于:** Aspose.Tasks Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

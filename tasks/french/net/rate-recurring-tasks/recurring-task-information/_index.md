@@ -7,10 +7,6 @@ weight: 13
 url: /fr/net/rate-recurring-tasks/recurring-task-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraction des informations sur les tâches récurrentes dans Aspose.Tasks
 
 ## Introduction
@@ -68,9 +64,3 @@ R : Oui, Aspose.Tasks prend en charge divers formats de fichiers de projet tels 
  R : Vous pouvez trouver la documentation[ici](https://reference.aspose.com/tasks/net/).
 ### Q : Comment puis-je obtenir une assistance technique pour Aspose.Tasks pour .NET ?
  R : Vous pouvez obtenir une assistance technique sur le forum Aspose.Tasks.[ici](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

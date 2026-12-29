@@ -10,10 +10,6 @@ url: /id/net/advanced-features/calculation-type/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Tipe Perhitungan di Aspose.Tasks
 
 ## Pendahuluan
@@ -133,10 +129,3 @@ A5: Anda dapat menjelajahi dokumentasi dan forum dukungan komunitas yang tersedi
 **Terakhir Diperbarui:** 2026-03-24  
 **Diuji Dengan:** Aspose.Tasks for .NET (rilis terbaru)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ url: /it/java/task-links/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come collegare le attività con Aspose.Tasks per Java
 
 ## Introduzione
@@ -122,15 +118,8 @@ A: Sì, è possibile esportare il progetto in PDF o HTML dove i collegamenti son
 **Tested With:** Aspose.Tasks for Java 24.10  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Crea collegamento di attività in Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Come impostare i tipi di collegamento in Aspose.Tasks per Java](/tasks/java/task-links/define-link-type/)
 - [Crea collegamento di attività cross‑project in Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

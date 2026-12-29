@@ -7,10 +7,6 @@ weight: 24
 url: /tr/net/tasks-project-management/gridlines-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET ile Proje Kılavuz Çizgilerini Özelleştirin
 
 ## giriiş
@@ -75,9 +71,3 @@ C: Kesinlikle. Aspose.Tasks, kılavuz çizgilerini çizgi kalınlığı, stili v
 C: Kesinlikle. Aspose.Tasks ile kılavuz çizgisi ayarlarını proje verilerine veya kullanıcı tanımlı kriterlere göre dinamik olarak ayarlamak için mantığı dahil edebilirsiniz.
 ### S: Aspose.Tasks for .NET için daha fazla kaynağı ve desteği nerede bulabilirim?
  C: Keşfedebilirsiniz[dokümantasyon](https://reference.aspose.com/tasks/net/) kapsamlı kılavuzlar için şu adresi ziyaret edin:[destek Forumu](https://forum.aspose.com/c/tasks/15) yardım için veya bir yardım almayı düşünün[geçici lisans](https://purchase.aspose.com/temporary-license/) Genişletilmiş değerlendirme için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

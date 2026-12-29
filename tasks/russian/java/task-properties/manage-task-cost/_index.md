@@ -10,10 +10,6 @@ url: /ru/java/task-properties/manage-task-cost/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рассчитать отклонение стоимости проекта с помощью Aspose.Tasks
 
 ## Introduction
@@ -134,10 +130,3 @@ If your project has multiple phases, repeat Steps 2‑4 for each task. Summing
 **Последнее обновление:** 2026-02-20  
 **Тестировано с:** Aspose.Tasks for Java 24.12 (последняя на момент написания)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

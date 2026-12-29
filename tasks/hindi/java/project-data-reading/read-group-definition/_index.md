@@ -82,10 +82,6 @@ url: /hi/java/project-data-reading/read-group-definition/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java में समूह परिभाषा डेटा पढ़ें
 
 ## परिचय
@@ -222,11 +218,3 @@ A: API रेफ़रेंस के लिए [Aspose.Tasks for Java document
 - [Aspose.Tasks for Java के साथ Microsoft Project से प्रोजेक्ट जानकारी पढ़ें](/tasks/java/project-properties/read-project-info/)
 - [Aspose.Tasks में टेबल फ़ील्ड प्राप्त करें और टेबल डेटा पढ़ें](/tasks/java/project-data-reading/read-table-data/)
 - [read gantt chart java – विशिष्ट Gantt डेटा निकालें](/tasks/java/project-data-reading/read-specific-gantt-chart-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

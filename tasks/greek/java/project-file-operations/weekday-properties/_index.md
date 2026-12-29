@@ -11,10 +11,6 @@ url: /el/java/project-file-operations/weekday-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή Ημερών ανά Μήνα με τις Ιδιότητες Εργάσιμων Ημερών του Aspose.Tasks
 
 ## Εισαγωγή
@@ -126,10 +122,3 @@ System.out.println("Process completed Successfully");
 **Τελευταία Ενημέρωση:** 2026-03-29  
 **Δοκιμάστηκε Με:** Aspose.Tasks for Java 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

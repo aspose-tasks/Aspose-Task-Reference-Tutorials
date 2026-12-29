@@ -16,10 +16,6 @@ url: /de/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitszeiten im Aspose.Tasks Kalender-Set festlegen
 
 In diesem Tutorial lernen Sie, wie Sie **Arbeitszeiten festlegen** und Kalender‑Sammlungen mit Aspose.Tasks für .NET verwalten. Kalender definieren Arbeitstage, Feiertage und Ausnahmen, sodass Sie durch deren Beherrschung Projektpläne präzise steuern können. Wir zeigen Ihnen außerdem, wie Sie Kalender aus Microsoft Project importieren, einen Kalender aus einem Projekt entfernen und einen Kalender nach Namen abrufen.
@@ -212,10 +208,3 @@ A: Ja – Aufgaben, die mit einem Kalender verknüpft sind, übernehmen die aktu
 **Letzte Aktualisierung:** 2026-04-13  
 **Getestet mit:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

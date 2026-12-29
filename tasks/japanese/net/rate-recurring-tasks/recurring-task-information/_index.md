@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/rate-recurring-tasks/recurring-task-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での定期的なタスク情報の抽出
 
 ## 導入
@@ -68,9 +64,3 @@ A: はい、Aspose.Tasks は MPP、XML、CSV などのさまざまなプロジ�
  A: ドキュメントは見つかります。[ここ](https://reference.aspose.com/tasks/net/).
 ### Q: Aspose.Tasks for .NET のテクニカル サポートを受けるにはどうすればよいですか?
  A: Aspose.Tasks フォーラムから技術サポートを受けることができます。[ここ](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

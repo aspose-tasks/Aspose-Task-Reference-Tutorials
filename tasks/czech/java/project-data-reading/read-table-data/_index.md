@@ -39,10 +39,6 @@ url: /cs/java/project-data-reading/read-table-data/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat pole tabulky a číst data tabulky v Aspose.Tasks
 
 ## Úvod
@@ -159,9 +155,3 @@ Po absolvování těchto kroků nyní umíte **získat pole tabulky** a číst d
 - [Jak číst informace o projektu z Microsoft Project pomocí Aspose.Tasks pro Java](/tasks/java/project-properties/read-project-info/)
 - [Čtení databáze Microsoft Project s Aspose.Tasks pro Java](/tasks/java/project-data-reading/read-project-database/)
 - [java read access database: Čtení dat projektu s Aspose.Tasks](/tasks/java/project-data-reading/read-access-database/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

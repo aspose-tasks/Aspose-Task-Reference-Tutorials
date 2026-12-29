@@ -72,10 +72,6 @@ url: /id/java/task-properties/change-progress/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur kemajuan dalam proyek MPP menggunakan Java dan Aspose.Tasks
 
 ## Pendahuluan
@@ -196,11 +192,3 @@ Menguasai **cara mengatur kemajuan** dalam proyek MPP dengan Java memberi Anda k
 - [Manajemen Proyek Java: Persentase Tugas % menggunakan Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Cara Memperbarui Data Tugas ke Format MPP dengan Aspose.Tasks untuk Java](/tasks/java/task-properties/update-task-data/)
 - [Baca dan Atur Prioritas Tugas dengan Aspose.Tasks untuk Java](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

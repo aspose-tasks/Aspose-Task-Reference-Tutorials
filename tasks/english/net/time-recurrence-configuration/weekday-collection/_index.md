@@ -7,10 +7,6 @@ weight: 11
 url: /net/time-recurrence-configuration/weekday-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Weekdays in Aspose.Tasks
 
 ## Introduction
@@ -101,10 +97,3 @@ A: Visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) for commu
 A: Refer to the [Aspose.Tasks for .NET documentation](https://reference.aspose.com/tasks/net/) for detailed information.
 ### Q: How do I obtain a temporary license for Aspose.Tasks for .NET?
 A: You can acquire a temporary license from the [temporary license page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

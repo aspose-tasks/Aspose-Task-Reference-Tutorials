@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/time-recurrence-configuration/defining-weekdays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Hari Kerja di Aspose.Tasks untuk .NET
 
 ## Perkenalan
@@ -122,9 +118,3 @@ Manfaatkan metode yang sesuai yang disediakan oleh perpustakaan Aspose.Tasks unt
 Ya, setiap modifikasi pada hari kerja akan tercermin dalam file proyek saat disimpan.
 ### Bisakah saya menggunakan Aspose.Tasks dengan bahasa pemrograman lain?
 Aspose.Tasks mendukung berbagai bahasa pemrograman, namun contoh di sini khusus untuk .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

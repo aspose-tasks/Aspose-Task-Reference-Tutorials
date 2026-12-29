@@ -7,10 +7,6 @@ weight: 19
 url: /nl/net/saving-options/spreadsheet-2003-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project met Spreadsheet 2003-opties voor Aspose.Tasks
 
 ## Invoering
@@ -71,9 +67,3 @@ A: Aspose.Tasks voor .NET biedt uitgebreide aanpassingsopties voor weergavekolom
  EEN: Absoluut! Uitgebreide ondersteuning en bronnen vindt u op het Aspose.Tasks-forum op[https://forum.aspose.com/c/tasks/15](https://forum.aspose.com/c/tasks/15), waar experts en communityleden beschikbaar zijn om u te helpen bij het oplossen van eventuele vragen of uitdagingen waarmee u te maken kunt krijgen.
 ### Vraag: Hoe kan ik een tijdelijke licentie verkrijgen voor Aspose.Tasks voor .NET?
  A: U kunt een tijdelijke licentie voor Aspose.Tasks voor .NET aanschaffen bij de[aankooppagina](https://purchase.aspose.com/temporary-license/), zodat u de volledige mogelijkheden van de bibliotheek kunt evalueren.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

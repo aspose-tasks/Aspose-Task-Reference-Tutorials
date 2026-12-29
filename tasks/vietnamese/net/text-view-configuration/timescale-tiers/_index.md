@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/text-view-configuration/timescale-tiers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định cấu hình các bậc thang thời gian của biểu đồ Gantt trong Aspose.Tasks
 
 ## Giới thiệu
@@ -92,9 +88,3 @@ Hoàn toàn có thể, Aspose.Tasks cung cấp các tùy chọn tùy chỉnh m�
 Chắc chắn, bạn có thể khám phá nhiều định dạng và phong cách khác nhau để biểu diễn thang thời gian sao cho phù hợp nhất với bối cảnh dự án của bạn.
 ### Có diễn đàn cộng đồng nào hỗ trợ Aspose.Tasks không?
  Vâng, hãy ghé thăm[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) để được cộng đồng hỗ trợ và thảo luận.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

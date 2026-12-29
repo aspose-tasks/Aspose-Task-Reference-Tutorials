@@ -84,10 +84,6 @@ url: /pl/java/project-configuration/configure-gantt-chart/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć aktywność i ustawić katalog danych przy użyciu Aspose.Tasks dla Javy
 
 ## Wprowadzenie
@@ -231,11 +227,3 @@ Teraz wiesz **jak utworzyć aktywność**, ustawić katalog danych, zdefiniować
 - [Jak utworzyć pusty plik projektu w Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Jak utworzyć plik MPP – Utwórz i zapisz pusty projekt w formacie MPP przy użyciu Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Jak utworzyć projekt aspose.tasks – Ustaw nowe atrybuty zadania](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

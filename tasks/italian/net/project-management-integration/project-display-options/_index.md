@@ -7,10 +7,6 @@ weight: 17
 url: /it/net/project-management-integration/project-display-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurazione delle opzioni di visualizzazione di MS Project in Aspose.Tasks
 
 ## introduzione
@@ -91,9 +87,3 @@ R: No, alcune opzioni potrebbero essere specifiche per determinate versioni di M
 R: Sì, puoi ripristinare le opzioni di visualizzazione sui valori predefiniti utilizzando l'API Aspose.Tasks.
 ### D: Esistono limitazioni alla personalizzazione delle opzioni di visualizzazione a livello di codice?
 R: Sebbene Aspose.Tasks offra ampie funzionalità di personalizzazione, alcune opzioni di visualizzazione potrebbero non essere accessibili a livello di programmazione a causa delle limitazioni nel formato di file MS Project.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

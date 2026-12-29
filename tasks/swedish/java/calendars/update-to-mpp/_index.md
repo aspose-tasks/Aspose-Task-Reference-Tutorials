@@ -79,10 +79,6 @@ url: /sv/java/calendars/update-to-mpp/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till helgdagar i kalendern och spara som MPP med Aspose.Tasks
 
 ## Introduktion
@@ -228,14 +224,8 @@ A: Tillfälliga licenser kan begäras via Aspose‑webbplatsen [Aspose temporary
 **Testad med:** Aspose.Tasks for Java 24.12  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Lägg till kalender i projekt med Aspose.Tasks för Java](/tasks/java/calendars/create/)
 - [Hur man definierar veckodagar i MS Project‑kalendrar – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Skapa anpassade kalenderundantag med Aspose.Tasks för Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

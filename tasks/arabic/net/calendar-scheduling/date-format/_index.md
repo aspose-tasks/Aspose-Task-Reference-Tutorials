@@ -7,10 +7,6 @@ weight: 27
 url: /ar/net/calendar-scheduling/date-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق التاريخ في Aspose.Tasks
 
 ## مقدمة
@@ -106,9 +102,3 @@ project.Save("output_path.pdf", SaveFileFormat.Pdf);
 ### س5: هل يمكنني تجربة Aspose.Tasks لـ .NET قبل شرائه؟
 
 ج5: بالتأكيد، يمكنك الاستفادة من النسخة التجريبية المجانية من Aspose.Tasks لـ .NET لاستكشاف ميزاته وتقييم مدى ملاءمته لمتطلبات مشروعك قبل اتخاذ قرار الشراء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

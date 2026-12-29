@@ -7,10 +7,6 @@ weight: 12
 url: /net/time-recurrence-configuration/workgroup-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effortless Workgroup Handling with Aspose.Tasks for .NET
 
 ## Introduction
@@ -52,10 +48,3 @@ Visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) for communit
 Yes, you can access a free trial from [here](https://releases.aspose.com/).
 ### How can I obtain a temporary license for Aspose.Tasks?
 You can get a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

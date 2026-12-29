@@ -9,10 +9,6 @@ url: /th/net/advanced-features/calculation-mode/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าโหมดการคำนวณใน Aspose.Tasks สำหรับ .NET
 
 ## บทนำ
@@ -174,10 +170,3 @@ A5: มี, คุณสามารถเยี่ยมชม [Aspose.Tasks fo
 **อัปเดตล่าสุด:** 2026-03-24  
 **ทดสอบกับ:** Aspose.Tasks 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

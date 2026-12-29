@@ -53,10 +53,6 @@ url: /ja/java/resource-assignments/assignment-cost/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用した分散の計算と割り当てコストの管理方法
 
 ## はじめに
@@ -181,15 +177,8 @@ A: ライブラリは数値データをそのまま保持します。表示前�
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Tasks を使用した Java の割り当て予算管理](/tasks/java/resource-assignments/assignment-budget/)
 - [Aspose.Tasks for Java で MS Project リソースコストを管理](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks でリソース割り当てを作成](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

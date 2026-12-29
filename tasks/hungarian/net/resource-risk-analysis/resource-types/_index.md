@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/resource-risk-analysis/resource-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Aspose.Tasks erőforrásainak típusai
 
 ## Bevezetés
@@ -66,9 +62,3 @@ V: Igen, az Aspose.Tasks különféle formátumokat támogat, beleértve a Micro
  V: Igen, vásárolhat ideiglenes licencet[itt](https://purchase.aspose.com/temporary-license/).
 ### K: Az Aspose.Tasks for .NET tartalmaz dokumentációt referenciaként?
  V: Igen, megtalálja a dokumentációt[itt](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

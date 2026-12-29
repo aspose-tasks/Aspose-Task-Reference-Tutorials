@@ -7,10 +7,6 @@ weight: 25
 url: /sv/net/outline-code-page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Outline Kod och Sidinställningar
 
 ## Introduktion
@@ -77,9 +73,3 @@ Lär dig hur du justerar sidmarginalerna i Microsoft Project-filer med Aspose.Ta
 Lär dig hur du konfigurerar MS Project-sidans inställningar med Aspose.Tasks för .NET. Anpassa orientering, storlek och mer med enkla steg.
 ### [Anpassa MS Project Page View Settings i Aspose.Tasks](./page-view-settings/)
 Lär dig hur du konfigurerar sidvisningsinställningar i Aspose.Tasks för .NET för att skräddarsy utskriftsformatet för dina Microsoft Project-dokument.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

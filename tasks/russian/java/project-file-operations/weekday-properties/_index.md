@@ -10,10 +10,6 @@ url: /ru/java/project-file-operations/weekday-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение количества дней в месяц с помощью свойств дней недели Aspose.Tasks
 
 ## Введение
@@ -123,10 +119,3 @@ A: Да, вы можете скачать бесплатную пробную в
 **Последнее обновление:** 2026-03-29  
 **Тестировано с:** Aspose.Tasks for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

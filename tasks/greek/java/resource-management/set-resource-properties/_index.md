@@ -64,10 +64,6 @@ url: /el/java/resource-management/set-resource-properties/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη πόρου ms project και ορισμός τιμής στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -169,11 +165,3 @@ A: Αγοράστε πλήρη άδεια από τη [purchase page](https://pu
 - [Πώς να δημιουργήσετε πόρους – Διαχείριση πόρων με Aspose.Tasks για Java](/tasks/java/resource-management/)
 - [Προσθήκη πόρου στο έργο με Aspose.Tasks για Java](/tasks/java/resource-management/create-resources/)
 - [Πώς να προσθέσετε πόρο στο έργο και να διαχειριστείτε τις ιδιότητες καθυστέρησης εξισορρόπησης στο Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

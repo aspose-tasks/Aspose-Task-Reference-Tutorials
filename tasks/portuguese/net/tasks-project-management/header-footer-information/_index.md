@@ -7,10 +7,6 @@ weight: 29
 url: /pt/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraia informações de cabeçalho e rodapé com Aspose.Tasks
 
 ## Introdução
@@ -76,9 +72,3 @@ Sim, Aspose.Tasks oferece suporte a vários formatos de arquivo de projeto, incl
  Você pode encontrar a documentação para Aspose.Tasks[aqui](https://reference.aspose.com/tasks/net/).
 ### Como posso obter suporte para Aspose.Tasks?
  Você pode obter suporte para Aspose.Tasks visitando o[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

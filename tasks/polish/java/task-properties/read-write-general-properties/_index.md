@@ -10,10 +10,6 @@ url: /pl/java/task-properties/read-write-general-properties/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie zadania Aspose Java – Opanowanie właściwości zadania
 
 ## Introduction
@@ -144,10 +140,3 @@ W tym tutorialu omówiliśmy podstawowe kroki do **tworzenia projektów task Asp
 **Ostatnia aktualizacja:** 2026-02-26  
 **Testowano z:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

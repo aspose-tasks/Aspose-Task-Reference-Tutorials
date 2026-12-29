@@ -7,10 +7,6 @@ weight: 13
 url: /tr/net/time-recurrence-configuration/working-times/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Çalışma Sürelerini Yapılandırma
 
 ## giriiş
@@ -90,9 +86,3 @@ Evet, Aspose.Tasks çeşitli proje yönetimi araçlarıyla entegrasyonu kolayla�
 Aspose.Tasks birden fazla dosya formatını destekleyerek proje verileri için sorunsuz içe/dışa aktarma işlemlerine olanak tanır.
 ### Aspose.Tasks güncellemeleri ne sıklıkta yayınlanıyor?
 En son teknolojilerle uyumluluğu sağlamak ve kullanıcı geri bildirimlerini dikkate almak için güncellemeler düzenli olarak yayınlanmaktadır.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

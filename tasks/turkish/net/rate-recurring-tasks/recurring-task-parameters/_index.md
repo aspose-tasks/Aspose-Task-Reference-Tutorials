@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/rate-recurring-tasks/recurring-task-parameters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Tekrarlanan Görev Parametrelerini Ayarlama
 
 ## giriiş
@@ -85,9 +81,3 @@ Evet, Aspose.Tasks MPP, XML, XLSX ve daha fazlasını içeren çeşitli proje do
 Evet, topluluktan yardım almak için Aspose.Tasks forumunu ziyaret edebilir veya doğrudan yardım için destek ekibiyle iletişime geçebilirsiniz.
 ### Aspose.Tasks için nasıl geçici lisans alabilirim?
  Geçici lisansı adresinden alabilirsiniz.[İnternet sitesi](https://purchase.aspose.com/temporary-license/) test amaçlı.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /pt/net/resource-risk-analysis/resource-assignment-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Coleção de atribuições de recursos em Aspose.Tasks
 
 ## Introdução
@@ -100,9 +96,3 @@ R: Sim, Aspose.Tasks for .NET oferece suporte a várias versões de arquivos do 
  R: Sim, licenças temporárias estão disponíveis para fins de avaliação. Você pode obter um de[aqui](https://purchase.aspose.com/temporary-license/).
 ### P: Onde posso adquirir uma licença completa do Aspose.Tasks for .NET?
  R: Você pode comprar uma licença completa na loja online Aspose[aqui](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

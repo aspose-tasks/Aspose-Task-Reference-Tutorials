@@ -11,9 +11,7 @@ weight: 30
 
  and end.
 
-Let's craft final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final output.
 
 # Como Retomar Tarefa e Parar Tarefa no Aspose.Tasks
 
@@ -136,10 +134,3 @@ Neste guia abordamos **como retomar tarefa** e **como parar tarefa** usando o As
 **Última atualização:** 2026-02-26  
 **Testado com:** Aspose.Tasks para Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

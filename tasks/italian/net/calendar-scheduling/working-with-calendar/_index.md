@@ -7,10 +7,6 @@ weight: 10
 url: /it/net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lavorare con il calendario in Aspose.Tasks
 
 ## introduzione
@@ -503,9 +499,3 @@ A4: Sì, puoi creare calendari personalizzati come calendari dei turni di notte 
 ### Q5: Posso recuperare informazioni sulle eccezioni del calendario dai file di progetto?
 
 A5: Sì, puoi facilmente recuperare informazioni sulle eccezioni del calendario dai file di progetto utilizzando Aspose.Tasks per .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

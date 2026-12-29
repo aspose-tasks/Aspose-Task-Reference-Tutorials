@@ -7,10 +7,6 @@ weight: 15
 url: /ru/net/vba-module-reference/vba-references/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение обработки ссылок VBA пошаговое руководство
 
 ## Введение
@@ -85,9 +81,3 @@ foreach (var reference in project.VbaProject.References)
  О: Документация доступна.[здесь](https://reference.aspose.com/tasks/net/).
 ### Вопрос: Могу ли я приобрести Aspose.Tasks?
  О: Да, вы можете приобрести его.[здесь](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

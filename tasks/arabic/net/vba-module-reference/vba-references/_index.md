@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/vba-module-reference/vba-references/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان التعامل مع مراجع VBA - دليل خطوة بخطوة
 
 ## مقدمة
@@ -85,9 +81,3 @@ foreach (var reference in project.VbaProject.References)
  ج: الوثائق متاحة[هنا](https://reference.aspose.com/tasks/net/).
 ### س: هل يمكنني شراء Aspose.Tasks؟
  ج: نعم يمكنك شرائها[هنا](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/task-table-management/table-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में तालिका संग्रह मार्गदर्शिका में महारत हासिल करना
 
 ## परिचय
@@ -101,9 +97,3 @@ foreach (var table in list)
 उत्तर: हाँ, आप सत्र के दौरान किए गए परिवर्तनों को वापस लाने के लिए project.Undo() का उपयोग कर सकते हैं।
 ### प्रश्न: क्या बड़ी परियोजनाओं के साथ काम करते समय प्रदर्शन पर कोई विचार किया जाता है?
 उ: इष्टतम प्रदर्शन के लिए, बैचिंग संचालन पर विचार करें और अनावश्यक पुनरावृत्तियों से बचें।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

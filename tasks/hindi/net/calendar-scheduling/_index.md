@@ -15,10 +15,6 @@ url: /hi/net/calendar-scheduling/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks कस्टम फ़ील्ड प्रकार – कैलेंडर और शेड्यूलिंग
 
 ## परिचय
@@ -183,10 +179,3 @@ Aspose.Tasks for .NET में ड्यूरेशन को प्रभा�
 **Last Updated:** 2026-04-06  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

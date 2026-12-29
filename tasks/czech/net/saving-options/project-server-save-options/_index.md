@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Server Uložit možnosti MS Project pro Aspose.Tasks
 
 ## Úvod
@@ -77,9 +73,3 @@ Odpověď: Ano, Aspose.Tasks je navržen tak, aby byl bezpečný pro vlákna a u
 Odpověď: Ano, můžete přizpůsobit možnosti ukládání, jako je název projektu, časový limit a interval dotazování, aby vyhovovaly vašim požadavkům.
 ### Otázka: Kde najdu podporu pro Aspose.Tasks?
  Odpověď: Podporu a pomoc najdete na[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

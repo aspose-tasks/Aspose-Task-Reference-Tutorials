@@ -12,9 +12,7 @@ weight: 19
 
 Check for any missing items: Ensure we preserve all shortcodes at top and bottom.
 
-Now produce final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final answer.
 
 # 設定專案開始日期與處理工作變異 Aspose.Tasks
 
@@ -118,13 +116,6 @@ Aspose.Tasks 是一套多功能工具，適用於廣泛的專案管理需求，�
 
 ### 我可以下載 Aspose.Tasks for Java 嗎？
 可以，請於 **[此處](https://releases.aspose.com/tasks/java/)** 下載最新版本的 Aspose.Tasks for Java。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

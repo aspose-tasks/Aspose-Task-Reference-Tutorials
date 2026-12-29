@@ -55,10 +55,6 @@ url: /ru/java/resource-management/resource-cost/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как управлять затратами в MS Project с помощью Aspose.Tasks для Java
 
 ## Введение
@@ -168,9 +164,3 @@ A: Вы можете скачать 30‑дневную оценочную ли�
 - [Как рассчитать отклонение затрат и управлять затратами назначений с Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Управление бюджетом, работой и затратами задач в Aspose.Tasks](/tasks/java/task-properties/task-budget-work-cost/)
 - [Добавление ресурса в проект с помощью Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

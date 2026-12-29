@@ -9,10 +9,6 @@ url: /ar/java/project-file-operations/replace-calendar/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال التقويم في Aspose.Tasks – إضافة تقويم MS Project
 
 ## المقدمة
@@ -143,10 +139,3 @@ System.out.println("Process completed Successfully");
 **آخر تحديث:** 2026-03-27  
 **تم الاختبار مع:** Aspose.Tasks for Java 24.10  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

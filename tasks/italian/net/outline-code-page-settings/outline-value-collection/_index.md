@@ -7,10 +7,6 @@ weight: 17
 url: /it/net/outline-code-page-settings/outline-value-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestisci i valori della struttura di MS Project con Aspose.Tasks
 
 ## introduzione
@@ -114,9 +110,3 @@ R: È possibile implementare meccanismi di gestione degli errori come i blocchi 
 R: Sì, Aspose.Tasks fornisce API estese per personalizzare l'aspetto e il comportamento dei valori di struttura in base alle proprie esigenze.
 ### D: Dove posso trovare risorse aggiuntive e supporto per Aspose.Tasks?
  R: Puoi visitare il[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) per il supporto della comunità ed esplorare il[documentazione](https://reference.aspose.com/tasks/net/) per informazioni dettagliate su API e funzionalità.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

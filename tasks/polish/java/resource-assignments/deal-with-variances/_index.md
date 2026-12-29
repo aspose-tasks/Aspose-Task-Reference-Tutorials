@@ -56,10 +56,6 @@ url: /pl/java/resource-assignments/deal-with-variances/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak radzić sobie z odchyleniami projektu przy użyciu Aspose.Tasks dla Javy
 
 ## Wprowadzenie
@@ -166,15 +162,8 @@ O: Tak, możesz skorzystać z darmowej wersji próbnej Aspose.Tasks dostępnej [
 **Testowano z:** Aspose.Tasks 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Monitorowanie kosztów projektu przy użyciu Aspose.Tasks – Nadgodziny i Praca](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Zarządzanie kosztami zasobów w MS Project przy użyciu Aspose.Tasks dla Javy](/tasks/java/resource-management/resource-cost/)
 - [Ustaw datę rozpoczęcia projektu w MS Project przy użyciu Aspose.Tasks dla Javy](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

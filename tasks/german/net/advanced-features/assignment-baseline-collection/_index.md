@@ -9,10 +9,6 @@ url: /de/net/advanced-features/assignment-baseline-collection/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektmanagement-Baselines mit Aspose.Tasks
 
 ## Einführung
@@ -152,10 +148,3 @@ A: Ja, Sie können Baseline‑Daten programmgesteuert mit den Ist‑Daten vergle
 **Last Updated:** 2026-03-19  
 **Tested With:** Aspose.Tasks for .NET (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

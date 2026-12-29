@@ -8,10 +8,6 @@ url: /zh/java/project-file-operations/update-project-reschedule-work/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 重新安排未完成的工作并使用 Aspose.Tasks 更新 MS Project 文件
 
 ## 介绍
@@ -123,10 +119,3 @@ project.save(dataDir + "rescheduled.xml", SaveFileFormat.Xml);
 **最后更新：** 2026-03-29  
 **测试环境：** Aspose.Tasks for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /el/java/project-file-operations/save-data-to-excel/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε MPP σε Excel με Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -163,8 +159,3 @@ A: Ναι, μια προσωρινή άδεια μπορεί να αποκτηθ
 - [Πώς να δημιουργήσετε αρχείο MPP – Δημιουργία & αποθήκευση κενής εργασίας σε μορφή MPP με Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Αποθήκευση Project ως Πρότυπο, CSV και Κείμενο με Aspose.Tasks for Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Ορισμός Ημερομηνίας Έναρξης Project στο MS Project χρησιμοποιώντας Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

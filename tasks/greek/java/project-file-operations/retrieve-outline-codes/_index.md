@@ -10,10 +10,6 @@ url: /el/java/project-file-operations/retrieve-outline-codes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση Κωδικών Περιγράμματος MS Project με Aspose.Tasks
 
 ## Εισαγωγή
@@ -144,10 +140,3 @@ A: Μπορείτε να ανατρέξετε στην [τεκμηρίωση](ht
 **Τελευταία ενημέρωση:** 2026-03-27  
 **Δοκιμή με:** Aspose.Tasks for Java (latest)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

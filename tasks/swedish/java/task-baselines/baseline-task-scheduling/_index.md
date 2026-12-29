@@ -50,10 +50,6 @@ url: /sv/java/task-baselines/baseline-task-scheduling/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser baslinje och schemalägger uppgifter med Aspose.Tasks
 
 I den här guiden kommer du att upptäcka **hur man läser baslinje**-information och schemalägger uppgifter programmässigt med Aspose.Tasks för Java. I slutet av handledningen kommer du att kunna fånga den ursprungliga projektplanen, jämföra den med faktisk framdrift och generera avvikelserapporter — allt utan att behöva ha Microsoft Project installerat.
@@ -158,13 +154,6 @@ A: Absolut. Hämta varje baslinje via `task.getBaselines().get(index)` och jämf
 **Testat med:** Aspose.Tasks for Java 24.12  
 **Författare:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 System.out.println("Baseline Finish: " + baseline.getFinish());
 ```
@@ -174,11 +163,3 @@ System.out.println("Baseline Finish: " + baseline.getFinish());
 - [Skapa uppgiftslista Java – MS Project-baslinje med Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
 - [Hur man ställer in baslinjevaraktighet i Aspose.Tasks för Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Skapa MPP-projekt Java – Ändra uppgiftens framsteg med Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

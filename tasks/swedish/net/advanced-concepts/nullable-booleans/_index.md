@@ -10,10 +10,6 @@ url: /sv/net/advanced-concepts/nullable-booleans/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder nullable booleska i Aspose.Tasks
 
 I den här handledningen visar vi **hur man använder nullable** booleska när man arbetar med Aspose.Tasks .NET API. Nullable booleska ger dig tre möjliga tillstånd—`true`, `false` eller *undefined*—vilket är särskilt praktiskt för projekt‑nivåinställningar som kanske inte är explicit angivna. Du kommer att se hur man skapar, konverterar och **sätter nullable booleska** värden, och varför korrekt hantering av nullable booleska kan förhindra oväntat beteende i dina schemaläggningsapplikationer.
@@ -176,10 +172,3 @@ A: Du kan hitta detaljerad dokumentation [här](https://reference.aspose.com/tas
 **Senast uppdaterad:** 2026-03-14  
 **Testad med:** Aspose.Tasks for .NET (latest release)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /hu/java/resource-assignments/add-extended-attributes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az MS Project manipulációjának elsajátítása az Aspose.Tasks for Java segítségével
 
 ## Bevezetés
@@ -173,15 +169,8 @@ A: Igen, ideiglenes licencek elérhetők rövid távú használatra. Egyet [itt]
 **Tesztelve:** Aspose.Tasks for Java 24.12 (a legújabb a írás időpontjában)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan adjunk megjegyzéseket erőforrás‑kijelölésekhez az Aspose.Tasks-ben](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Hogyan olvassuk és írjuk a Rate Scale‑t erőforrás‑kijelölésekhez az Aspose.Tasks-ben](/tasks/java/resource-assignments/read-write-rate-scale/)
 - [Hogyan adjunk erőforrást a projekthez és kezeljük a Leveling Delay tulajdonságokat az Aspose.Tasks-ben](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -53,10 +53,6 @@ url: /ar/java/project-management/update-mpp/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة مهمة وتحديث ملف MPP في Aspose.Tasks
 
 ## مقدمة
@@ -172,11 +168,3 @@ project.save(dataDir + "AfterLinking.mpp", SaveFileFormat.Mpp);
 - [كيفية إنشاء ملف MPP – إنشاء وحفظ مشروع فارغ بصيغة MPP باستخدام Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [كيفية إنشاء مشروع – ضبط سمات مهمة جديدة باستخدام Aspose.Tasks](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [إنشاء قائمة مهام Java – خط أساس مشروع MS باستخدام Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

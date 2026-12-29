@@ -7,10 +7,6 @@ weight: 19
 url: /vi/net/tasks-project-management/font-saving-arguments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác phông chữ trong MS Project cho Aspose.Tasks
 
 ## Giới thiệu
@@ -78,9 +74,3 @@ Có, Aspose.Tasks for .NET cung cấp nhiều chức năng để đọc, ghi và
 Có, Aspose.Tasks for .NET có thể được sử dụng trong cả ứng dụng web và máy tính để bàn được phát triển bằng .NET framework.
 ### Tôi có thể tìm nguồn hỗ trợ và tài nguyên bổ sung cho Aspose.Tasks for .NET ở đâu?
  Bạn có thể ghé thăm[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) để được hỗ trợ, truy cập tài liệu về[trang tài liệu](https://reference.aspose.com/tasks/net/)và khám phá các hướng dẫn cũng như ví dụ trên trang web Aspose.Tasks.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

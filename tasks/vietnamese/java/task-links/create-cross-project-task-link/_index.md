@@ -80,10 +80,6 @@ url: /vi/java/task-links/create-cross-project-task-link/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liên kết các Nhiệm vụ Giữa Các Dự án bằng Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -241,11 +237,3 @@ System.out.println("Process completed Successfully");
 - [Tạo Liên kết Nhiệm vụ trong Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Tạo Nhiệm vụ Aspose Java – Thuộc tính Nhiệm vụ](/tasks/java/task-properties/)
 - [Tạo Tệp MS Project Trống trong Aspose.Tasks](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

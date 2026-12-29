@@ -7,10 +7,6 @@ weight: 24
 url: /it/net/tasks-project-management/gridlines-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizza le griglie del progetto con Aspose.Tasks per .NET
 
 ## introduzione
@@ -75,9 +71,3 @@ R: Assolutamente. Aspose.Tasks fornisce ampie opzioni per personalizzare le line
 R: Certamente. Con Aspose.Tasks, puoi incorporare la logica per regolare dinamicamente le impostazioni della griglia in base ai dati del progetto o ai criteri definiti dall'utente.
 ### D: Dove posso trovare ulteriori risorse e supporto per Aspose.Tasks per .NET?
  A: Puoi esplorare il[documentazione](https://reference.aspose.com/tasks/net/) per guide complete, visitare il[Forum di assistenza](https://forum.aspose.com/c/tasks/15) per assistenza o prendere in considerazione l'idea di ottenere un[licenza temporanea](https://purchase.aspose.com/temporary-license/) per una valutazione estesa.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

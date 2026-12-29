@@ -9,10 +9,6 @@ url: /th/net/advanced-concepts/tree-algorithm/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มทรัพยากรลงในโครงการด้วยอัลกอริทึมต้นไม้ใน Aspose.Tasks
 
 ## Introduction
@@ -177,10 +173,3 @@ A: เพิ่มแต่ละทรัพยากรด้วย `project.R
 **อัปเดตล่าสุด:** 2026-03-19  
 **ทดสอบด้วย:** Aspose.Tasks 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

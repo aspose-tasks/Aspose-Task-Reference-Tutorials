@@ -74,10 +74,6 @@ url: /hu/java/project-data-reading/read-project-database/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt mentése PDF-ként és Microsoft Project adatbázis olvasása az Aspose.Tasks for Java segítségével
 
 ## Bevezetés
@@ -207,11 +203,3 @@ A lépésről‑lépésre útmutató követésével most már tudja, hogyan **ol
 - [Hogyan mentse a projektet PDF‑ként az Aspose.Tasks‑el – Export útmutató](/tasks/java/project-file-operations/save-as-pdf/)
 - [Projekt mentése PDF‑ként – Feladatlapon megjelenítés az Aspose.Tasks for Java‑val](/tasks/java/task-properties/render-task-sheet/)
 - [Projekt exportálása PDF‑be és a feladatlista és lábléc közti hézag csökkentése az Aspose.Tasks‑ben](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

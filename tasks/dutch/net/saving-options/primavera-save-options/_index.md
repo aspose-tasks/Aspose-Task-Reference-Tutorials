@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/saving-options/primavera-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bewaar MS-projectopties Primavera met Aspose.Tasks
 
 ## Invoering
@@ -65,9 +61,3 @@ A: Absoluut, Aspose.Tasks is ontworpen om tegemoet te komen aan de behoeften van
  A: Ja, u kunt een gratis proefversie van Aspose.Tasks downloaden van[hier](https://releases.aspose.com/) om de kenmerken en mogelijkheden ervan te verkennen.
 ### Vraag: Waar kan ik ondersteuning krijgen als ik problemen ondervind of vragen heb tijdens het gebruik van Aspose.Tasks?
  A: U kunt hulp zoeken bij de Aspose.Tasks-gemeenschap en het ondersteuningsteam op de[forum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

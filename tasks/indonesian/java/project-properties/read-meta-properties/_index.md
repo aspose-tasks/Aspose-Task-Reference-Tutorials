@@ -14,10 +14,6 @@ url: /id/java/project-properties/read-meta-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca Properti Proyek Java dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -129,10 +125,3 @@ A: Kunjungi [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) untuk bant
 **Terakhir Diperbarui:** 2026-04-24  
 **Diuji Dengan:** Aspose.Tasks for Java (latest release)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

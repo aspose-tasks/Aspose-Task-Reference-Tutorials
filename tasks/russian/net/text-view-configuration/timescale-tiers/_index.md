@@ -7,10 +7,6 @@ weight: 16
 url: /ru/net/text-view-configuration/timescale-tiers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка уровней шкалы времени диаграммы Ганта в Aspose.Tasks
 
 ## Введение
@@ -92,9 +88,3 @@ project.Save(DataDir+ "CustomizeTimescaleTierLabels_out.pdf", pdfSaveOptions);
 Конечно, вы можете изучить различные форматы и стили представления шкалы времени, чтобы лучше всего соответствовать контексту вашего проекта.
 ### Есть ли форум сообщества для поддержки Aspose.Tasks?
  Да, посетите[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15) за поддержку сообщества и обсуждения.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

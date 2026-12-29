@@ -7,10 +7,6 @@ weight: 17
 url: /ko/net/saving-options/general-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에 대한 MS 프로젝트 저장 옵션 마스터하기
 
 ## 소개
@@ -74,9 +70,3 @@ A: 예, Aspose.Tasks는 다양한 버전의 MS 프로젝트 파일을 지원하�
  A: 평가 목적으로 임시 라이선스를 사용할 수 있습니다.[여기](https://purchase.aspose.com/temporary-license/).
 ### Q: Aspose.Tasks 관련 쿼리에 대한 지원은 어디서 구할 수 있나요?
  A: Aspose.Tasks 커뮤니티 포럼에 가입할 수 있습니다.[여기](https://forum.aspose.com/c/tasks/15)전문가와 동료 개발자의 도움을 받으세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

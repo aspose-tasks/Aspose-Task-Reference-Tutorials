@@ -50,10 +50,6 @@ url: /pl/java/resource-management/write-updated-resource-data/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaktualizuj wiele zasobów w Aspise.Tasks dla Javy
 
 ## Wprowadzenie
@@ -182,15 +178,8 @@ O: Ustaw właściwość `Resource.Group` dla każdego obiektu `Resource` przed z
 **Testowane z:** Aspose.Tasks dla Javy 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Dodaj zasób do projektu przy użyciu Aspose.Tasks dla Javy](/tasks/java/resource-management/create-resources/)
 - [Zarządzaj kosztami zasobów MS Project przy użyciu Aspose.Tasks dla Javy](/tasks/java/resource-management/resource-cost/)
 - [Jak wyeksportować MPP do Excela przy użyciu Aspose.Tasks dla Javy](/tasks/java/project-file-operations/save-data-to-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 30
 url: /pl/net/calendar-scheduling/duration-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa czasu trwania w Aspose.Tasks
 
 ## Wstęp
@@ -162,9 +158,3 @@ O4: Tak, Aspose.Tasks obsługuje odczytywanie i zapisywanie plików Microsoft Pr
 ### P5: Czy dostępna jest wersja próbna Aspose.Tasks dla .NET?
 
 O5: Tak, możesz uzyskać bezpłatną wersję próbną Aspose.Tasks dla .NET od[Tutaj](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

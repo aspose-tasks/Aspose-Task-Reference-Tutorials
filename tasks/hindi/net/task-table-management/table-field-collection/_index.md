@@ -7,10 +7,6 @@ weight: 13
 url: /hi/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Tasks में टेबल फ़ील्ड संग्रह में महारत हासिल करना
 
 ## परिचय
@@ -117,9 +113,3 @@ else
  दौरा करना[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15)समर्थन प्राप्त करने, प्रश्न पूछने और समुदाय के साथ सहयोग करने के लिए।
 ### क्या .NET के लिए Aspose.Tasks का निःशुल्क परीक्षण उपलब्ध है?
  हाँ, आप नि:शुल्क परीक्षण के साथ .NET के लिए Aspose.Tasks की सुविधाओं का पता लगा सकते हैं। इसे डाउनलोड करें[यहाँ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

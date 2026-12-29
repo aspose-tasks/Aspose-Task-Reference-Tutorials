@@ -13,10 +13,6 @@ url: /zh-hant/net/calendar-scheduling/compound-document-header-exception/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入 Microsoft Project 檔案並處理 Aspose.Tasks 中的 CompoundDocumentHeaderException
 
 ## 介紹
@@ -116,10 +112,3 @@ A: 此函式庫會定期推出更新與錯誤修正，以保持與最新 .NET �
 **最後更新：** 2026-04-30  
 **測試環境：** Aspose.Tasks 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

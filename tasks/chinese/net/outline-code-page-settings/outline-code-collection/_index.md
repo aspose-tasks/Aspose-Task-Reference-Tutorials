@@ -7,10 +7,6 @@ weight: 11
 url: /zh/net/outline-code-page-settings/outline-code-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中大纲代码的集合 MS 项目
 
 ## 介绍
@@ -101,9 +97,3 @@ Console.WriteLine("Is outline codes contains the inserted value: " + task.Outlin
 答：当然，Aspose.Tasks for .NET 提供了广泛的选项，可根据您的要求自定义输出格式。
 ### 问：在哪里可以找到 Aspose.Tasks for .NET 的其他支持或资源？
 答：您可以访问[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15)有关 Aspose.Tasks for .NET 的任何帮助或疑问。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

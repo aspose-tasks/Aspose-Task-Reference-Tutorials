@@ -7,10 +7,6 @@ weight: 12
 url: /zh/net/tasks-project-management/extended-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中管理 MS 项目属性集合
 
 ## 介绍
@@ -111,9 +107,3 @@ foreach (var attribute in attributes)
 答：是的，Aspose.Tasks for .NET 支持跨不同版本的 MS Project 文件格式。
 ### 问：Aspose.Tasks for .NET 有试用版吗？
 答：是的，您可以从以下位置下载免费试用版：[这里](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

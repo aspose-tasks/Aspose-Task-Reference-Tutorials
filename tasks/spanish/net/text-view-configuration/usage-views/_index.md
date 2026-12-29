@@ -7,10 +7,6 @@ weight: 17
 url: /es/net/text-view-configuration/usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar vistas de uso en Aspose.Tasks
 
 ## Introducción
@@ -78,9 +74,3 @@ project.Save(DataDir + "task_usage2_out.pdf", SaveFileFormat.Pdf);
  Sí, explora la prueba gratuita[aquí](https://releases.aspose.com/).
 ### P: ¿Necesita ayuda o tiene preguntas?
  Visita el foro de soporte[aquí](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

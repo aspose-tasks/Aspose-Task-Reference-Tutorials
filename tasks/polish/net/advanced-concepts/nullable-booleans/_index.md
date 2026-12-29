@@ -9,10 +9,6 @@ url: /pl/net/advanced-concepts/nullable-booleans/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać nullable Boolean w Aspose.Tasks
 
 W tym samouczku pokażemy **jak używać nullable** Booleanów podczas pracy z API Aspose.Tasks .NET. Nullable Booleany dają trzy możliwe stany — `true`, `false` lub *undefined* — co jest szczególnie przydatne w ustawieniach na poziomie projektu, które mogą nie być wyraźnie określone. Zobaczysz, jak tworzyć, konwertować i **ustawiać nullable Boolean** wartości oraz dlaczego prawidłowe obsługiwanie nullable Booleanów może zapobiec nieoczekiwanemu zachowaniu w aplikacjach planistycznych.
@@ -173,10 +169,3 @@ A: Szczegółową dokumentację znajdziesz [here](https://reference.aspose.com/t
 **Ostatnia aktualizacja:** 2026-03-14  
 **Testowano z:** Aspose.Tasks for .NET (latest release)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

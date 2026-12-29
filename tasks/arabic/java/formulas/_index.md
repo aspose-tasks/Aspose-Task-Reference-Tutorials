@@ -77,10 +77,6 @@ url: /ar/java/formulas/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام صيغة MS Project مع Aspose.Tasks للغة Java
 
 في هذا الدليل الشامل سوف **تنشئ صيغ MS Project** باستخدام Aspose.Tasks للغة Java، مما يتيح لك **التعامل مع ملفات MS Project** و**حساب قيم المهام** برمجياً. سواء كنت مدير مشروع يقوم بأتمتة حساب التكاليف أو مطورًا يوسع قدرات MS Project، ستستعرض سيناريوهات واقعية يمكنك تطبيقها اليوم.
@@ -189,10 +185,3 @@ Step 5: Save the project → project.save("updated.mpp");
 - [حساب عدد الأيام بين التواريخ باستخدام Aspose.Tasks Java API](/tasks/java/formulas/work-with-formulas/)
 - [كيفية إنشاء ملف مشروع فارغ في Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [إنشاء مشروع MPP باستخدام Java – تغيير تقدم المهمة مع Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

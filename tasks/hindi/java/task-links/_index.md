@@ -39,10 +39,6 @@ url: /hi/java/task-links/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java के साथ कार्यों को लिंक करने का तरीका
 
 ## परिचय
@@ -122,15 +118,8 @@ Predecessor‑Successor संबंधों को संभालने क�
 **परीक्षण किया गया:** Aspose.Tasks for Java 24.10  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.Tasks में टास्क लिंक बनाएं](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks for Java में लिंक टाइप कैसे सेट करें](/tasks/java/task-links/define-link-type/)
 - [Aspose.Tasks में क्रॉस‑प्रोजेक्ट टास्क लिंक बनाएं](/tasks/java/task-links/create-cross-project-task-link/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

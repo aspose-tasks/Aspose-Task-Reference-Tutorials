@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/outline-code-page-settings/outline-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ các mặt nạ phác thảo của Microsoft Project trong Aspose.Tasks
 
 ## Giới thiệu
@@ -82,9 +78,3 @@ A: Thật vậy, bạn có thể ghé thăm[Diễn đàn Aspose.Tasks](https://f
  Đ: Tất nhiên! Bạn có thể truy cập bản dùng thử miễn phí của Aspose.Tasks[đây](https://releases.aspose.com/).
 ### Câu hỏi: Tôi có thể lấy giấy phép tạm thời cho Aspose.Tasks ở đâu?
  Đáp: Nếu bạn cần giấy phép tạm thời cho mục đích đánh giá hoặc thử nghiệm, bạn có thể lấy một giấy phép[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

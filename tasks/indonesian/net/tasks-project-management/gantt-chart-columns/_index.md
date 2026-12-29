@@ -7,10 +7,6 @@ weight: 21
 url: /id/net/tasks-project-management/gantt-chart-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Kolom Gantt Chart dengan Aspose.Tasks
 
 ## Perkenalan
@@ -105,9 +101,3 @@ J: Aspose.Tasks untuk .NET menyediakan API dan fitur komprehensif untuk mengelol
 J: Aspose.Tasks untuk .NET menawarkan opsi penyesuaian yang luas, memungkinkan Anda menambahkan sejumlah besar kolom ke bagan Gantt tanpa batasan.
 ### T: Di mana saya dapat menemukan dukungan dan sumber daya tambahan untuk Aspose.Tasks untuk .NET?
 J: Anda dapat menjelajahi dokumentasi, forum komunitas, dan saluran dukungan yang disediakan oleh Aspose.Tasks untuk .NET untuk mengakses sumber daya dan bantuan yang komprehensif.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

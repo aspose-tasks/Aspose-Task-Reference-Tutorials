@@ -46,10 +46,6 @@ url: /ja/java/resource-management/iterate-non-root-resources/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java を使用したリソースの反復方法
 
 ## はじめに
@@ -153,10 +149,3 @@ A: 製品には包括的な API ドキュメント、コードサンプル、迅
 - [リソースの作成方法 – Aspose.Tasks for Java によるリソース管理](/tasks/java/resource-management/)
 - [Aspose.Tasks for Java でプロジェクトにリソースを追加する](/tasks/java/resource-management/create-resources/)
 - [Aspose.Tasks for Java で MS Project のリソース コストを管理する](/tasks/java/resource-management/resource-cost/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

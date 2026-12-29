@@ -64,10 +64,6 @@ url: /it/java/task-baselines/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baseline delle attività
 
 ## Introduzione
@@ -187,10 +183,3 @@ Scopri come gestire efficientemente le baseline delle attività in MS Project us
 - [Baseline di gestione progetto – Pianificazione delle attività con Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Come impostare la durata della baseline in Aspose.Tasks per Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Crea progetto MPP Java – Modifica l'avanzamento dell'attività con Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

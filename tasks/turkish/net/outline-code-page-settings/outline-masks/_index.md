@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/outline-code-page-settings/outline-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Microsoft Project Outline Maskelerinde Uzmanlaşma
 
 ## giriiş
@@ -82,9 +78,3 @@ C: Aslında, şurayı ziyaret edebilirsiniz:[Aspose.Tasks forumu](https://forum.
  C: Elbette! Aspose.Tasks'ın ücretsiz deneme sürümüne erişebilirsiniz[Burada](https://releases.aspose.com/).
 ### S: Aspose.Tasks için nereden geçici lisans alabilirim?
  C: Değerlendirme veya test amacıyla geçici bir lisansa ihtiyacınız varsa bir lisans alabilirsiniz.[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

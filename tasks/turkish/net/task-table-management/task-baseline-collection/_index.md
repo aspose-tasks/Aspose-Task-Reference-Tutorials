@@ -7,10 +7,6 @@ weight: 17
 url: /tr/net/task-table-management/task-baseline-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Görev Temellerinin Toplanması
 
 ## giriiş
@@ -74,9 +70,3 @@ C: Aspose.Tasks for .NET, görev sayısına katı sınırlamalar getirmez ve far
 C: Kesinlikle! Temel ayrıntıları yazdırırken biçimlendirme üzerinde tam kontrole sahip olursunuz ve bunu özel gereksinimlerinize göre uyarlamanıza olanak tanır.
 ### S: Sorunlarla karşılaşırsam veya ek sorularım olursa nereden yardım isteyebilirim?
  C: Ziyaret edin[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) özel destek ve topluluk yardımı için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

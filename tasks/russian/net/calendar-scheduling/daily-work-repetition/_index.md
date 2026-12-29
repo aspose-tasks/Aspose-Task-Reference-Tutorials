@@ -7,10 +7,6 @@ weight: 26
 url: /ru/net/calendar-scheduling/daily-work-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ежедневное повторение работы в Aspose.Tasks
 
 ## Введение
@@ -104,9 +100,3 @@ A3: Aspose.Tasks обеспечивает надежную функционал�
 ### В5: Предлагает ли Aspose.Tasks техническую поддержку?
 
 О5: Да, Aspose.Tasks предоставляет комплексную техническую поддержку через свой форум, где вы можете обратиться за помощью, поделиться опытом и пообщаться с другими пользователями.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

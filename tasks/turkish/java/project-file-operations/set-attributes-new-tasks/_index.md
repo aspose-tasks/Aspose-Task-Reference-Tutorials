@@ -10,10 +10,6 @@ url: /tr/java/project-file-operations/set-attributes-new-tasks/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proje Oluşturma aspose.tasks – Yeni Görev Özelliklerini Ayarlama
 
 ## Giriş
@@ -121,10 +117,3 @@ Artık **how to create project aspose.tasks** öğrettik, yeni görevler için v
 **Son Güncelleme:** 2026-03-29  
 **Test Edilen:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

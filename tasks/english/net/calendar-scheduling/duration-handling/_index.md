@@ -7,10 +7,6 @@ weight: 30
 url: /net/calendar-scheduling/duration-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duration Handling in Aspose.Tasks
 
 ## Introduction
@@ -162,10 +158,3 @@ A4: Yes, Aspose.Tasks supports reading and writing Microsoft Project files in va
 ### Q5: Is there a trial version available for Aspose.Tasks for .NET?
 
 A5: Yes, you can get a free trial of Aspose.Tasks for .NET from [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

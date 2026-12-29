@@ -32,10 +32,6 @@ url: /ja/net/calendar-scheduling/css-saving-arguments/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasksでプロジェクトを保存する際のCSSカスタマイズ方法
 
 このガイドでは、Aspose.Tasks for .NET を使用して Microsoft Project ファイルを HTML にエクスポートする際の **CSS のカスタマイズ方法** を紹介します。CSS 保存引数を調整することで、生成された HTML ページのビジュアルスタイルを完全にコントロールでき、出力をブランドやレポート基準に合わせることができます。
@@ -201,11 +197,3 @@ A: はい、`HtmlSaveOptions.EmbeddedCss = true` を設定すると、スタイ�
 - [Aspose.Tasks で MS Project を HTML として保存](/tasks/net/saving-options/html-save-options/)
 - [Aspose.Tasks におけるページ保存コールバックの実装](/tasks/net/advanced-concepts/page-saving-callback/)
 - [Aspose.Tasks における画像保存の処理](/tasks/net/advanced-concepts/image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

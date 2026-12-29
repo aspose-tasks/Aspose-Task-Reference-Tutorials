@@ -13,10 +13,6 @@ url: /ar/net/advanced-features/repetition-by-year-day/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # جدولة مهام إدارة المشاريع مع تكرار يوم السنة في Aspose.Tasks
 
 ## مقدمة
@@ -135,10 +131,3 @@ Finally, we **save the project as an MPP file**, making it ready for opening in 
 **آخر تحديث:** 2026-04-03  
 **تم الاختبار مع:** Aspose.Tasks 24.12 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

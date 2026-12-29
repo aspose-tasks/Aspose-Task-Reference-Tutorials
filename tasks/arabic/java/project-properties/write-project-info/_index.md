@@ -47,10 +47,6 @@ url: /ar/java/project-properties/write-project-info/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد تاريخ بدء المشروع في MS Project باستخدام Aspose.Tasks for Java
 
 ## مقدمة
@@ -155,9 +151,3 @@ project.save(dataDir + "project3.xml", SaveFileFormat.Xml);
 - [كيفية تعيين تقويم المشروع باستخدام Aspose.Tasks for Java](/tasks/java/calendars/properties/)
 - [كيفية قراءة معلومات المشروع من Microsoft Project باستخدام Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [تحميل ملف MPP في Java - إدارة خصائص المشروع باستخدام Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

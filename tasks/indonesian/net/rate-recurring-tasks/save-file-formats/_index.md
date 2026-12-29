@@ -7,10 +7,6 @@ weight: 17
 url: /id/net/rate-recurring-tasks/save-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan File Proyek MS dalam berbagai Format di Aspose.Tasks
 
 ## Perkenalan
@@ -61,9 +57,3 @@ J: Anda bisa mendapatkan dukungan dari forum komunitas Aspose.Tasks[Di Sini](htt
  J: Ya, lisensi sementara tersedia untuk tujuan evaluasi. Anda bisa mendapatkannya[Di Sini](https://purchase.aspose.com/temporary-license/).
 ### T: Berapa harga Aspose.Tasks?
  A: Informasi harga dapat ditemukan di halaman pembelian Aspose.Tasks[Di Sini](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

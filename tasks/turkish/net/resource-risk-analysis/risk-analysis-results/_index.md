@@ -7,10 +7,6 @@ weight: 18
 url: /tr/net/resource-risk-analysis/risk-analysis-results/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Etkin Risk Analizi
 
 ## giriiş
@@ -95,9 +91,3 @@ C: Evet, Aspose.Tasks, risk analizi için normal ve tek tip dağılımlar gibi �
 C: Kesinlikle Aspose.Tasks, risk analizi ayarlarının çeşitli proje senaryolarına uyacak şekilde kapsamlı şekilde özelleştirilmesine olanak tanıyor.
 ### S: Aspose.Tasks kullanıcıları için teknik destek mevcut mu?
  C: Evet, kullanıcılar kapsamlı teknik desteğe şu adresten erişebilirler:[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

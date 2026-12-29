@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 작업 단위 처리 마스터하기
 
 ## 소개
@@ -63,9 +59,3 @@ Console.WriteLine("Working hours: " + workUnit.WorkingHours);
  Aspose.Tasks를 방문하여 임시 라이선스를 취득하세요.[임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Tasks는 작업 단위 처리에 어떤 이점을 제공합니까?
 Aspose.Tasks는 작업 단위 작업을 위한 강력한 기능 세트를 제공하여 프로젝트 일정, 리소스 할당 및 전체 프로젝트 관리를 정밀하게 제어할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

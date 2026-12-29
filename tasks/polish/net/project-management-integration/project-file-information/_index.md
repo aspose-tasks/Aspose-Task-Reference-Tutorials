@@ -7,10 +7,6 @@ weight: 19
 url: /pl/net/project-management-integration/project-file-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz informacje o pliku projektu MS w Aspose.Tasks
 
 ## Wstęp
@@ -64,9 +60,3 @@ Absolutnie Aspose.Tasks zapewnia szerokie możliwości programowego odczytu, zap
  Tak, możesz uzyskać dostęp do bezpłatnej wersji próbnej Aspose.Tasks[Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Tasks?
  Możesz uzyskać wsparcie dla Aspose.Tasks poprzez[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).## Kompletny kod źródłowy
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

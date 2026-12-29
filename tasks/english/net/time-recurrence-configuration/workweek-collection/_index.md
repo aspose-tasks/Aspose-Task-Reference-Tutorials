@@ -7,10 +7,6 @@ weight: 17
 url: /net/time-recurrence-configuration/workweek-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Customize Work Weeks in Aspose.Tasks
 
 ## Introduction
@@ -88,10 +84,3 @@ Yes, Aspose.Tasks supports .NET Core.
 Absolutely, Aspose.Tasks allows you to save your project in various formats, including Microsoft Project.
 ### Where can I seek support for Aspose.Tasks-related queries?
 Visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) for any support or assistance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

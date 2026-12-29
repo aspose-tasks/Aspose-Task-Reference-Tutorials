@@ -7,10 +7,6 @@ weight: 18
 url: /vi/net/task-table-management/task-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý bộ sưu tập nhiệm vụ trong Aspose.Tasks
 
 ## Giới thiệu
@@ -101,9 +97,3 @@ Tuyệt đối! Aspose.Tasks cung cấp các tùy chọn xuất linh hoạt, bao
  Có, bạn có thể tìm sự hỗ trợ và tương tác với cộng đồng tại[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 ### Tôi có thể xin giấy phép tạm thời cho Aspose.Tasks không?
  Có, bạn có thể nhận được giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/task-table-management/managing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feladatok kezelése az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -150,9 +146,3 @@ V: Igen, az Aspose.Tasks támogatja a különböző .NET-keretrendszereket, bizt
 V: Abszolút! Az Aspose.Tasks kiterjedt testreszabási lehetőségeket biztosít a feladat tulajdonságaihoz. További részletekért tekintse meg a dokumentációt.
 ### K: Hogyan kaphatok támogatást az Aspose.Tasks programhoz?
  V: Látogassa meg a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) közösségi támogatásra és beszélgetésekre.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

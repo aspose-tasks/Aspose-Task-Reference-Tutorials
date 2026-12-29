@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/rate-recurring-tasks/handling-rates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera MS-projektpriser med Aspose.Tasks för .NET
 
 ## Introduktion
@@ -83,9 +79,3 @@ A: Absolut! Aspose.Tasks låter dig ändra befintliga priser, lägga till nya pr
 S: Ja, du kan implementera anpassade prisberäkningar med Aspose.Tasks för att uppfylla specifika projektkrav.
 ### F: Finns det ett communityforum eller support tillgängligt för Aspose.Tasks-användare?
  A: Ja, du kan besöka[Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15)att söka hjälp och interagera med andra användare.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

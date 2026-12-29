@@ -7,10 +7,6 @@ weight: 24
 url: /tr/net/project-management-integration/project-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Proje Görünümlerini Özelleştirme
 
 ## giriiş
@@ -66,9 +62,3 @@ Aspose.Tasks for .NET'i .NET uygulamanıza dahil ederek ve proje verilerini ve g
  Evet, Aspose.Tasks for .NET, kapsamlı dokümantasyon ve destek sağlar.[forum](https://forum.aspose.com/c/tasks/15) Ve[dokümantasyon portalı](https://reference.aspose.com/tasks/net/).
 ### 5. Satın almadan önce Aspose.Tasks for .NET'i deneyebilir miyim?
  Evet, yararlanabilirsiniz[ücretsiz deneme](https://releases.aspose.com/) Aspose.Tasks for .NET'in satın alma kararı vermeden önce özelliklerini ve yeteneklerini değerlendirmesi.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

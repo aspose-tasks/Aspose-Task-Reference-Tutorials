@@ -67,10 +67,6 @@ url: /zh/java/calendar-exceptions/retrieve/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks 在 Java 中检索日历例外
 
 ## 介绍
@@ -179,13 +175,6 @@ for (Calendar cal : project.getCalendars()) {
 **测试版本：** Aspose.Tasks for Java 24.11  
 **作者：** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 ```
@@ -213,11 +202,3 @@ for (Calendar cal : project.getCalendars()) {
 - [使用 Aspose.Tasks for Java 创建自定义日历例外](/tasks/java/calendar-exceptions/)
 - [如何使用 Aspose.Tasks 检索 MS Project 日历信息](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [如何在 Java 中读取 MS Project 日历的工作周（Aspose.Tasks）](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /ko/java/task-properties/change-progress/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Tasks를 사용하여 MPP 프로젝트에서 진행률 설정하는 방법
 
 ## 소개
@@ -195,10 +191,3 @@ Java로 MPP 프로젝트에서 **진행률 설정 방법**을 마스터하면 �
 - [Java 프로젝트 관리: Aspose.Tasks를 사용한 작업 % 완료](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Aspose.Tasks for Java를 사용하여 작업 데이터를 MPP 형식으로 업데이트하는 방법](/tasks/java/task-properties/update-task-data/)
 - [Aspose.Tasks for Java로 작업 우선순위 읽기 및 설정](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

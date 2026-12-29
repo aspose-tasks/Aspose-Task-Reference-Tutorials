@@ -8,10 +8,6 @@ url: /ja/java/task-properties/manage-durations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks でプロジェクトにタスクを追加し、期間を管理する
 
 ## Introduction
@@ -136,10 +132,3 @@ A: API は `ArgumentOutOfRangeException` をスローします。結果の期間
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Tasks for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/tasks-project-management/earned-value-method-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Kazanılan Değerde Uzmanlaşın MS Proje Yöntemleri
 
 ## giriiş
@@ -59,9 +55,3 @@ C: Evet, Aspose.Tasks for .NET'in ücretsiz deneme sürümünden şu web sitesin
  C: Evet, Aspose.Tasks for .NET için geçici lisanslar mevcuttur. Bunları şu adresten alabilirsiniz:[Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 ### S: Aspose.Tasks for .NET'i nereden satın alabilirim?
  C: Aspose.Tasks for .NET'i web sitesinden satın alabilirsiniz:[Satın almak](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

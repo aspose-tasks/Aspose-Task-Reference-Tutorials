@@ -7,10 +7,6 @@ weight: 19
 url: /vi/net/project-management-integration/project-file-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy xuất thông tin tệp dự án MS trong Aspose.Tasks
 
 ## Giới thiệu
@@ -64,9 +60,3 @@ Hoàn toàn có thể, Aspose.Tasks cung cấp các khả năng mở rộng đ�
  Có, bạn có thể truy cập bản dùng thử miễn phí của Aspose.Tasks[đây](https://releases.aspose.com/).
 ### Tôi có thể nhận hỗ trợ cho Aspose.Tasks ở đâu?
  Bạn có thể nhận được hỗ trợ cho Aspose.Tasks thông qua[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15).## Mã nguồn hoàn chỉnh
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /zh-hant/net/view-wbs-code-configuration/view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for .NET 掌握 MS Project 視圖列
 
 ## 介紹
@@ -86,9 +82,3 @@ project.Save(OutDir + "WorkWithViewColumn_out.pdf", options);
 答： 的`MyTextStyleCallback`類別示範如何自訂文字樣式以改善特定視圖中的視覺表示。
 ### Q：在哪裡可以找到 Aspose.Tasks 的其他資源和文件？
 答：請參閱[Aspose.Tasks 文檔](https://reference.aspose.com/tasks/net/)以獲得深入的指導和資源。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

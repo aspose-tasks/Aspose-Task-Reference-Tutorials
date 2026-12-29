@@ -7,10 +7,6 @@ weight: 17
 url: /tr/java/task-properties/handle-priorities/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Görev Önceliklerini Yönetin
 
 ## giriiş
@@ -62,9 +58,3 @@ Evet, Aspose.Tasks for Java hem masaüstü hem de web uygulamaları için uygund
  Evet, geçici lisanslar alabilirsiniz[Burada](https://purchase.aspose.com/temporary-license/).
 ### S: Ayrıntılı belgeleri nerede bulabilirim?
  Belgelere bakın[Burada](https://reference.aspose.com/tasks/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

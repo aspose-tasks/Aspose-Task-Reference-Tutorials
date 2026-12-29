@@ -41,10 +41,6 @@ url: /ar/java/project-file-operations/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث جدول MS Project – عمليات ملفات المشروع
 
 ## مقدمة
@@ -192,14 +188,8 @@ A: استدعِ `project.reschedule()` بعد تحديث التعيينات؛ ي
 **تم الاختبار مع:** Aspose.Tasks for Java 24.11  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية تصدير MPP إلى Excel باستخدام Aspose.Tasks for Java](/tasks/java/project-file-operations/save-data-to-excel/)
 - [كيفية تصدير PDF في Aspose.Tasks – حفظ كـ PDF](/tasks/java/project-file-operations/save-as-pdf/)
 - [تعيين تاريخ بدء المشروع في MS Project باستخدام Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

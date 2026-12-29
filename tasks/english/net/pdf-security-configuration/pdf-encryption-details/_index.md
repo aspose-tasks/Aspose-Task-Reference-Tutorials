@@ -7,10 +7,6 @@ weight: 11
 url: /net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configure MS Project PDF Encryption Details in Aspose.Tasks
 
 ## Introduction
@@ -74,10 +70,3 @@ A: No, once the PDF is encrypted and saved, the encryption details cannot be alt
 A: While there are no specific limitations imposed by Aspose.Tasks, it's recommended to use strong passwords for enhanced security.
 ### Q: Can encrypted PDFs be decrypted programmatically?
 A: Aspose.Tasks provides APIs to work with encrypted PDFs, allowing decryption using appropriate credentials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

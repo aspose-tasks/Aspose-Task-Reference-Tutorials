@@ -7,10 +7,6 @@ weight: 25
 url: /tr/net/advanced-features/repetition-by-month-day/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Ay Günlerine Göre Tekrarlama
 
 ## giriiş
@@ -111,9 +107,3 @@ Cevap3: Aspose.Tasks kesinlikle proje yönetimi için görev takibi, kaynak tahs
 ### S5: Sorunlarla karşılaşırsam veya sorularım olursa nereden yardım isteyebilirim?
 
  A5: ziyaret edebilirsiniz[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) topluluktan veya Aspose ekibinden destek istemek.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /ko/net/outline-code-page-settings/outline-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks의 MS 프로젝트 개요 코드 처리 정의
 
 ## 소개
@@ -97,9 +93,3 @@ A: 예, Aspose.Tasks for .NET은 할당 추가, 업데이트 및 제거를 포�
 A: 물론 .NET용 Aspose.Tasks는 MS 프로젝트 파일에서 개요 코드를 포함한 사용자 정의 필드 읽기 및 쓰기를 지원합니다.
 ### Q5: Aspose.Tasks for .NET에 대한 커뮤니티 포럼이 있습니까?
  A: 예, Aspose.Tasks for .NET 커뮤니티 포럼에 가입할 수 있습니다.[여기](https://forum.aspose.com/c/tasks/15) 질문하고, 지식을 공유하고, 다른 개발자와 협력할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

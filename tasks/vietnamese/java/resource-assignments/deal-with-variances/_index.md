@@ -57,10 +57,6 @@ url: /vi/java/resource-assignments/deal-with-variances/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xử lý các biến động dự án với Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -167,15 +163,8 @@ A: Có, bạn có thể dùng bản dùng thử miễn phí của Aspose.Tasks t
 **Kiểm tra với:** Aspose.Tasks 24.12 for Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Giám sát chi phí dự án với Aspose.Tasks - Thời gian làm thêm & Công việc](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Quản lý chi phí nguồn lực MS Project với Aspose.Tasks cho Java](/tasks/java/resource-management/resource-cost/)
 - [Đặt ngày bắt đầu dự án trong MS Project bằng Aspose.Tasks cho Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

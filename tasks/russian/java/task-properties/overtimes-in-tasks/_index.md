@@ -10,9 +10,7 @@ url: /ru/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Как управлять сверхурочной работой в задачах с Aspose.Tasks
 
@@ -117,10 +115,3 @@ Aspose.Tasks for Java упрощает **управление сверхуроч
 **Последнее обновление:** 2026-02-23  
 **Тестировано с:** Aspose.Tasks for Java (latest version)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

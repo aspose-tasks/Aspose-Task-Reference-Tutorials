@@ -53,10 +53,6 @@ url: /id/java/project-management/determine-version/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mendapatkan Versi Proyek – Tutorial Aspose Tasks Java
 
 Dalam **tutorial Aspose Tasks Java** ini Anda akan belajar **cara mendapatkan versi proyek** dari file Microsoft Project dan juga cara **mengambil tanggal terakhir disimpan** menggunakan pustaka Aspose.Tasks untuk Java. Mengetahui versi file dan cap waktu penyimpanan membantu Anda menghindari masalah kompatibilitas, menegakkan kebijakan migrasi, dan menjaga log audit yang akurat. Kami akan membimbing Anda melalui setiap langkah—dari penyiapan lingkungan hingga mencetak versi dan tanggal—sehingga Anda dapat menyematkan pemeriksaan ini ke dalam aplikasi Java apa pun dengan percaya diri.
@@ -173,15 +169,8 @@ Anda kini telah menguasai **cara mendapatkan versi proyek** dan **mengambil tang
 **Diuji Dengan:** Aspose.Tasks for Java 24.11  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Atur Tanggal Mulai Proyek di MS Project menggunakan Aspose.Tasks untuk Java](/tasks/java/project-properties/write-project-info/)
 - [Baca basis data Microsoft Project dengan Aspose.Tasks untuk Java](/tasks/java/project-data-reading/read-project-database/)
 - [Simpan Proyek sebagai Template, CSV, dan Teks dengan Aspose.Tasks untuk Java](/tasks/java/project-file-operations/save-csv-text-template/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

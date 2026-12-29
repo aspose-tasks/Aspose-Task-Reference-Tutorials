@@ -10,10 +10,6 @@ url: /cs/net/advanced-concepts/ole-object-collection/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat vložené soubory z OLE objektů v Aspose.Tasks
 
 ## Úvod
@@ -130,10 +126,3 @@ A: Podporu a otázky můžete směřovat na fórum Aspose.Tasks [here](https://f
 **Poslední aktualizace:** 2026-03-14  
 **Testováno s:** Aspose.Tasks 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

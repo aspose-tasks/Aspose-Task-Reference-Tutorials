@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/time-recurrence-configuration/defining-weekdays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững các ngày trong tuần trong Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -122,9 +118,3 @@ Sử dụng các phương pháp thích hợp do thư viện Aspose.Tasks cung c�
 Có, mọi sửa đổi đối với các ngày trong tuần đều được phản ánh trong tệp dự án khi được lưu.
 ### Tôi có thể sử dụng Aspose.Tasks với các ngôn ngữ lập trình khác không?
 Aspose.Tasks hỗ trợ nhiều ngôn ngữ lập trình khác nhau, nhưng các ví dụ ở đây dành riêng cho .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /pl/net/calendar-scheduling/check-circuit/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak sprawdzić obwód w Aspose.Tasks
 
 ## Wprowadzenie
@@ -116,10 +112,3 @@ Korzystając z tego przewodnika, nauczyłeś się **how to check circuit** w pro
 **Ostatnia aktualizacja:** 2026-04-09  
 **Testowano z:** Aspose.Tasks for .NET (latest version)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

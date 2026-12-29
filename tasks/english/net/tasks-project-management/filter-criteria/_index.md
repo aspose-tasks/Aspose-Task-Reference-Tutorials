@@ -7,10 +7,6 @@ weight: 18
 url: /net/tasks-project-management/filter-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering MS Project Filter Criteria with Aspose.Tasks
 
 ## Introduction
@@ -95,10 +91,3 @@ A: Aspose.Tasks supports .NET Framework, .NET Core, and .NET Standard, ensuring 
 A: Absolutely, you can programmatically adjust filter criteria based on dynamic parameters, enabling adaptive project data analysis.
 ### Q: Where can I seek assistance if I encounter issues with Aspose.Tasks?
 A: You can visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) to seek support from the community or directly reach out to Aspose.Tasks support for personalized assistance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /nl/net/resource-risk-analysis/resource-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Weergaven van MS Project-resourcegebruik configureren in Aspose.Tasks
 
 ## Invoering
@@ -64,9 +60,3 @@ A: Ja, Aspose.Tasks ondersteunt verschillende uitvoerformaten, waaronder XLSX, M
  A: Ja, u kunt de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) voor eventuele vragen, discussies of ondersteuningsbehoeften.
 ### Vraag: Kan ik Aspose.Tasks uitproberen voordat ik een aankoop doe?
  A: Natuurlijk kunt u Aspose.Tasks verkennen met een gratis proefversie[hier](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

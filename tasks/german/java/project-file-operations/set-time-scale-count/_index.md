@@ -11,10 +11,6 @@ url: /de/java/project-file-operations/set-time-scale-count/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt-PDF erstellen – Gantt-Diagramm-Zeitskala anpassen
 
 ## Einführung
@@ -154,10 +150,3 @@ Durch das Befolgen dieser Schritte haben Sie gelernt, wie Sie **Projekt-PDFs** m
 **Last Updated:** 2026-03-29  
 **Tested With:** Aspose.Tasks for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

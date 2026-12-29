@@ -7,10 +7,6 @@ weight: 13
 url: /es/net/view-wbs-code-configuration/wbs-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definición de definiciones de código WBS en Aspose.Tasks
 
 ## Introducción
@@ -85,9 +81,3 @@ Aspose.Tasks ofrece escalabilidad y puede definir una cantidad considerable de c
  El foro Aspose.Tasks (enlace a[apoyo](https://forum.aspose.com/c/tasks/15)) es un recurso valioso para buscar asistencia y solucionar consultas.
 ### ¿Existe una versión de prueba disponible antes de comprar Aspose.Tasks?
  Sí, puede explorar las características y capacidades de Aspose.Tasks accediendo al[prueba gratis](https://releases.aspose.com/) versión.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /java/task-properties/percentage-complete-calculations/
 date: 2026-02-23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Project Management Java: Calculate Task Percentage Complete with Aspose.Tasks
 
 ## Introduction
@@ -129,10 +125,3 @@ A: Yes, you can load files exported from Project Online as long as they are save
 **Last Updated:** 2026-02-23  
 **Tested With:** Aspose.Tasks for Java 24.11 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

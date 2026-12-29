@@ -9,10 +9,6 @@ url: /id/net/advanced-features/and-operator-all-conditions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Operator AND dalam Semua Kondisi dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -141,13 +137,6 @@ A: Ya, Anda dapat mengakses forum komunitas Aspose.Tasks [here](https://forum.as
 ## Kesimpulan
 
 Sebagai kesimpulan, memanfaatkan **use and operator** dalam semua kondisi dengan Aspose.Tasks untuk .NET memungkinkan Anda menyaring tugas proyek secara efisien berdasarkan beberapa kriteria secara bersamaan. Dengan mengikuti panduan langkah demi langkah yang disediakan dalam tutorial ini, Anda dapat mengintegrasikan fungsionalitas ini ke dalam alur kerja manajemen proyek Anda dengan mulus, meningkatkan produktivitas dan organisasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

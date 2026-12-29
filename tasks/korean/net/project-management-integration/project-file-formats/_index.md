@@ -7,10 +7,6 @@ weight: 18
 url: /ko/net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks로 MS 프로젝트 파일 처리 마스터하기
 
 ## 소개
@@ -58,9 +54,3 @@ A: 물론 Aspose.Tasks는 작업, 리소스 추가, 프로젝트 속성 업데�
 A: 예, Aspose.Tasks를 사용하여 사용자 정의 프로젝트 필드로 작업하고 사용자 정의 필드 추가, 업데이트 또는 제거와 같은 작업을 수행할 수 있습니다.
 ### Q: Aspose.Tasks를 사용하여 프로젝트 보고서를 생성할 수 있나요?
 A: 예, Aspose.Tasks를 사용하면 프로그래밍 방식으로 다양한 유형의 프로젝트 보고서를 생성할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

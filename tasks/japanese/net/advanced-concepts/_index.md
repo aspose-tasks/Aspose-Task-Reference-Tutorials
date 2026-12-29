@@ -8,10 +8,6 @@ url: /ja/net/advanced-concepts/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks でページ保存コールバックを実装する
 
 ## Introduction
@@ -112,12 +108,6 @@ Aspose.Tasks for .NET で nullable bool を効果的に扱う包括的なチュ�
 Aspose.Tasks を使用して .NET アプリケーションで OLE オブジェクトを効率的に扱う方法を学び、プロジェクト管理能力を向上させます。
 ### [Aspose.Tasks の OLE オブジェクトコレクション](./ole-object-collection/)
 Aspose.Tasks for .NET で OLE オブジェクトを管理する包括的なチュートリアルです。プロジェクトドキュメント内の埋め込みファイルをシームレスに統合する方法を習得してください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Frequently Asked Questions
 

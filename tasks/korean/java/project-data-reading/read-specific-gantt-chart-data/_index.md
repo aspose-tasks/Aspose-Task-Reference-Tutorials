@@ -68,10 +68,6 @@ url: /ko/java/project-data-reading/read-specific-gantt-chart-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 gantt를 pdf로 내보내기 – 특정 데이터 추출
 
 ## 소개
@@ -204,8 +200,6 @@ A: 수정 후 `project.save("output.mpp");`를 호출하면 변경 내용이 프
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
 
-
-
 ```java
 import com.aspose.tasks.DateLabel;
 import com.aspose.tasks.DayType;
@@ -277,11 +271,3 @@ System.out.println("BottomTimescaleTier.Count: " + view.getBottomTimescaleTier()
 - [Aspose.Tasks로 프로젝트를 PDF로 저장하는 방법 – 내보내기 가이드](/tasks/java/project-file-operations/save-as-pdf/)
 - [프로젝트 PDF 만들기 – Gantt 차트 시간 축 맞춤 설정](/tasks/java/project-file-operations/set-time-scale-count/)
 - [Aspose.Tasks에서 프로젝트를 PDF로 내보내고 작업 목록과 푸터 사이의 간격 줄이기](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

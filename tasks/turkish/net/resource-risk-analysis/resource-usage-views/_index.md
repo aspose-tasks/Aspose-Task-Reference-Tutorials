@@ -7,10 +7,6 @@ weight: 15
 url: /tr/net/resource-risk-analysis/resource-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta MS Project Kaynak Kullanımı Görünümlerini Yapılandırma
 
 ## giriiş
@@ -64,9 +60,3 @@ C: Evet, Aspose.Tasks, XLSX, MPP, XML, HTML ve daha fazlasını içeren çeşitl
  C: Evet, ziyaret edebilirsiniz[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) Sorularınız, tartışmalarınız veya destek ihtiyaçlarınız için.
 ### S: Satın almadan önce Aspose.Tasks'ı deneyebilir miyim?
  C: Elbette Aspose.Tasks'ı ücretsiz deneme sürümüyle keşfedebilirsiniz.[Burada](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

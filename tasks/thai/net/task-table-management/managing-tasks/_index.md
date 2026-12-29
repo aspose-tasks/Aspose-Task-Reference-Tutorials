@@ -7,10 +7,6 @@ weight: 15
 url: /th/net/task-table-management/managing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการงานใน Aspose.Tasks
 
 ## การแนะนำ
@@ -150,9 +146,3 @@ Console.WriteLine("Number of tasks: " + project.RootTask.Children.Count);
 ตอบ: แน่นอน! Aspose.Tasks มีตัวเลือกการปรับแต่งที่ครอบคลุมสำหรับคุณสมบัติของงาน ตรวจสอบเอกสารประกอบสำหรับรายละเอียดเพิ่มเติม
 ### ถาม: ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Tasks ได้อย่างไร
  ตอบ: เยี่ยมชม[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15) สำหรับการสนับสนุนและการอภิปรายของชุมชน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

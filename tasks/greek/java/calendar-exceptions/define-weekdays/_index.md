@@ -75,10 +75,6 @@ url: /el/java/calendar-exceptions/define-weekdays/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προγραμματισμός μη εργάσιμων ημερών – Δημιουργία ημερολογίου έργου Aspose
 
 ### Εισαγωγή
@@ -209,10 +205,3 @@ A: Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκ
 - [Προσθήκη ημερολογίου στο έργο με Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Δημιουργία Εξαίρεσης Ημερολογίου Aspose για Java](/tasks/java/calendar-exceptions/add-remove/)
 - [Πώς να ορίσετε Ημερολόγιο και Ημέρες Εβδομάδας στο MS Project με Aspose.Tasks](/tasks/java/calendars/define-weekdays/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

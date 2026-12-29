@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/tasks-project-management/earned-value-method-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освойте методы MS Project прибавки освоенного объема с помощью Aspose.Tasks
 
 ## Введение
@@ -59,9 +55,3 @@ project.Set(Prj.DefaultTaskEVMethod, EarnedValueMethodType.PercentComplete);
  О: Да, для Aspose.Tasks for .NET доступны временные лицензии. Вы можете получить их:[Временная лицензия](https://purchase.aspose.com/temporary-license/)
 ### Вопрос: Где я могу приобрести Aspose.Tasks для .NET?
  О: Вы можете приобрести Aspose.Tasks для .NET на сайте:[Покупка](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

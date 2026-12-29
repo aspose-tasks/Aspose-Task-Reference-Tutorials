@@ -10,10 +10,6 @@ url: /pl/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostępność zasobów projektu: Zbiór okresów dostępności w Aspose.Tasks
 
 Zarządzanie **dostępnością zasobów projektu** jest kluczową częścią skutecznego planowania projektu. W tym samouczku nauczysz się **zarządzać dostępnością** zasobów przy użyciu API Aspose.Tasks dla .NET, krok po kroku, od wczytania projektu po kopiowanie okresów między zasobami.
@@ -170,10 +166,3 @@ W tym przewodniku omówiliśmy wszystko, co musisz wiedzieć, aby zarządzać **
 **Ostatnia aktualizacja:** 2026-03-21  
 **Testowano z:** Aspose.Tasks for .NET (latest release)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में कैलेंडर के साथ कार्य करना
 
 ## परिचय
@@ -503,9 +499,3 @@ A4: हां, आप .NET API के लिए Aspose.Tasks का उपयो
 ### Q5: क्या मैं प्रोजेक्ट फ़ाइलों से कैलेंडर अपवादों के बारे में जानकारी प्राप्त कर सकता हूँ?
 
 A5: हां, आप .NET के लिए Aspose.Tasks का उपयोग करके प्रोजेक्ट फ़ाइलों से कैलेंडर अपवादों के बारे में आसानी से जानकारी प्राप्त कर सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

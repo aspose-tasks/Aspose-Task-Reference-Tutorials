@@ -14,10 +14,6 @@ url: /es/net/advanced-features/repetition-by-year-week-day/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Repetición por Año Semana Día en Aspose.Tasks
 
 ## Introducción
@@ -150,10 +146,3 @@ Al dominar **how to use Aspose.Tasks** para el escenario **Repetition by Year We
 **Última actualización:** 2026-04-03  
 **Probado con:** Aspose.Tasks 24.12 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

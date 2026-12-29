@@ -7,10 +7,6 @@ weight: 12
 url: /hu/net/outline-code-page-settings/outline-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az MS Project Outline kódkezelési definíciói az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -97,9 +93,3 @@ V: Igen, az Aspose.Tasks for .NET kiterjedt szolgáltatásokat kínál az erőfo
 V: Az Aspose.Tasks for .NET természetesen támogatja az egyéni mezők, köztük a vázlatkódok olvasását és írását az MS Project fájlokból.
 ### 5. kérdés: Létezik közösségi fórum az Aspose.Tasks for .NET számára?
  V: Igen, csatlakozhat az Aspose.Tasks for .NET közösségi fórumához[itt](https://forum.aspose.com/c/tasks/15) kérdéseket feltenni, tudást megosztani és együttműködni más fejlesztőkkel.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

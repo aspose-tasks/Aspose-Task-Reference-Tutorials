@@ -7,10 +7,6 @@ weight: 24
 url: /tr/net/task-table-management/task-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET'te Görev Kullanım Görünümlerinde Uzmanlaşma
 
 ## giriiş
@@ -81,9 +77,3 @@ Evet, Aspose.Tasks MPP, XML ve CSV gibi popüler proje dosyası formatlarını d
 Kesinlikle, projenizdeki bireysel görevler için zaman ölçeği ayarlarını özelleştirebilirsiniz.
 ### Aspose.Tasks için nasıl destek alabilirim veya yardım isteyebilirim?
  Ziyaret edin[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) topluluk desteği ve rehberlik için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

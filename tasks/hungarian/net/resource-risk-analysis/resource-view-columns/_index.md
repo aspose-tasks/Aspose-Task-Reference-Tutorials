@@ -7,10 +7,6 @@ weight: 17
 url: /hu/net/resource-risk-analysis/resource-view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Testreszabhatja az Aspose.Tasks MS Project erőforrásnézet oszlopait
 
 ## Bevezetés
@@ -100,9 +96,3 @@ Természetesen az Aspose.Tasks kiterjedt formázási lehetőségeket kínál a t
 Igen, frissítheti és újra létrehozhatja az egyéni nézetet, amikor az alapul szolgáló projektadatok megváltoznak.
 ### Az Aspose.Tasks támogatja a platformok közötti fejlesztést?
 Az Aspose.Tasks for .NET elsősorban a .NET-platformokat célozza meg, de vannak Java- és más platformok verziói is.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

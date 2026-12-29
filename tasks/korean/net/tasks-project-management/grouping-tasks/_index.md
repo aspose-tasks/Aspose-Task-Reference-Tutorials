@@ -7,10 +7,6 @@ weight: 25
 url: /ko/net/tasks-project-management/grouping-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용한 효율적인 MS 프로젝트 작업 그룹화
 
 ## 소개
@@ -90,9 +86,3 @@ foreach (var criterion in group.GroupCriteria)
 물론 Aspose.Tasks는 셀 색상, 글꼴 및 스타일을 포함하여 그룹화된 작업의 모양을 사용자 정의하는 옵션을 제공합니다.
 ### .NET용 Aspose.Tasks에 대한 지원은 어디서 찾을 수 있나요?
  .NET용 Aspose.Tasks에 대한 지원 및 지원은 다음에서 찾을 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

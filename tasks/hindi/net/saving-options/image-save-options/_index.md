@@ -7,12 +7,7 @@ weight: 11
 url: /hi/net/saving-options/image-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के लिए इमेज सेव एमएस प्रोजेक्ट विकल्प
-
 
 ## परिचय
 सॉफ्टवेयर विकास की दुनिया में, सफल परियोजना प्रबंधन के लिए परियोजना कार्यों को कुशलतापूर्वक संभालना महत्वपूर्ण है। .NET के लिए Aspose.Tasks Microsoft प्रोजेक्ट फ़ाइलों के साथ काम करने वाले डेवलपर्स के लिए एक शक्तिशाली समाधान प्रदान करता है, जो उन्हें अपने .NET अनुप्रयोगों के भीतर प्रोजेक्ट कार्यों में हेरफेर करने, परिवर्तित करने और प्रबंधित करने की अनुमति देता है।
@@ -82,9 +77,3 @@ project.Save(DataDir + "SaveSelectedPagesImageSaveOptions_page2_out.jpeg", optio
 उ: हां, आप अपनी विशिष्ट आवश्यकताओं के अनुसार छवि सहेजने के विकल्पों को अनुकूलित कर सकते हैं, जैसे पृष्ठ आकार, रिज़ॉल्यूशन या आउटपुट प्रारूप को समायोजित करना।
 ### Q5: मुझे .NET के लिए Aspose.Tasks के लिए समर्थन कहां मिल सकता है?
  उ: आप .NET के लिए Aspose.Tasks के लिए समर्थन और सहायता पा सकते हैं[मंच](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

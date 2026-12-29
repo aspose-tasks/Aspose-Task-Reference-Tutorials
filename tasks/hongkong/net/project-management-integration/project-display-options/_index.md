@@ -7,10 +7,6 @@ weight: 17
 url: /zh-hant/net/project-management-integration/project-display-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中配置 MS Project 顯示選項
 
 ## 介紹
@@ -91,9 +87,3 @@ project.Save(DataDir + "ModifiedProjectFile.mpp", SaveFileFormat.Mpp);
 答：是的，您可以使用 Aspose.Tasks API 將顯示選項重設為其預設值。
 ### Q：以程式設計方式自訂顯示選項有任何限制嗎？
 答：雖然 Aspose.Tasks 提供了廣泛的自訂功能，但由於 MS Project 檔案格式的限制，某些顯示選項可能無法透過程式存取。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

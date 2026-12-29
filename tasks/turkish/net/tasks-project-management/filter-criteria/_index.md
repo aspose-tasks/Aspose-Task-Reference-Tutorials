@@ -7,10 +7,6 @@ weight: 18
 url: /tr/net/tasks-project-management/filter-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile MS Project Filtre Kriterlerinde Uzmanlaşma
 
 ## giriiş
@@ -95,9 +91,3 @@ C: Aspose.Tasks, .NET Framework, .NET Core ve .NET Standard'ı destekleyerek far
 C: Kesinlikle, filtre kriterlerini dinamik parametrelere dayalı olarak programlı bir şekilde ayarlayarak uyarlanabilir proje veri analizine olanak sağlayabilirsiniz.
 ### S: Aspose.Tasks'ta sorunlarla karşılaşırsam nereden yardım alabilirim?
  C: Ziyaret edebilirsiniz[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) topluluktan destek istemek veya kişiselleştirilmiş yardım için doğrudan Aspose.Tasks desteğine ulaşmak için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

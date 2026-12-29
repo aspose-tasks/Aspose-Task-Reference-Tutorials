@@ -7,10 +7,6 @@ weight: 19
 url: /zh-hant/net/resource-risk-analysis/risk-analysis-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中配置 MS 專案風險分析
 
 ## 介紹
@@ -118,9 +114,3 @@ analysisResult.SaveReport(DataDir + "AnalysisReport_out.pdf");
 答：是的，Aspose.Tasks 提供全面的文件、教學課程和專門的支援論壇，以幫助使用者有效地利用其功能並解決遇到的任何問題。
 ### Q：Aspose.Tasks 有試用版嗎？
 答：是的，用戶可以在購買之前使用 Aspose.Tasks 的免費試用版來探索其功能並確定其是否適合其項目要求。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

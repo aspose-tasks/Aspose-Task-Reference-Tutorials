@@ -7,10 +7,6 @@ weight: 20
 url: /de/net/outline-code-page-settings/page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurieren Sie die MS Project-Seiteneinstellungen mit Aspose.Tasks
 
 ## Einführung
@@ -83,9 +79,3 @@ A: Aspose.Tasks unterstützt eine Vielzahl von Papierformaten, einschließlich S
 A: Natürlich können Sie diese Funktionalität in den Workflow Ihrer Anwendung integrieren, um die Konfiguration der Seiteneinstellungen zu automatisieren.
 ### F: Bietet Aspose.Tasks neben .mpp auch Unterstützung für andere Dateiformate?
 A: Ja, Aspose.Tasks unterstützt verschiedene Dateiformate wie unter anderem XML, MPT und HTML.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

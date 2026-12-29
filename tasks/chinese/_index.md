@@ -52,10 +52,6 @@ url: /zh/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 将项目导出为 PDF 教程
 
 将项目导出为 PDF 是与干系人共享 Microsoft Project 只读视图的最常见方式之一。在本指南中，您将了解如何使用 **Aspose.Tasks 将项目导出为 PDF**（只需一次 API 调用），了解此功能在企业报表中的重要性，以及在哪里可以找到针对 .NET、Java、C++ 等语言的更深入教程。我们还将涉及相关任务，如 **添加 VBA 模块**、**设置任务重复** 和 **管理项目许可证**，帮助您全面了解产品功能。
@@ -82,9 +78,8 @@ Aspose.Tasks 让您无需安装 Microsoft Project 即可生成只读计划。API
 下面列出了精选的教程集合，帮助您从基础文件创建到高级 PDF 导出场景一步步实现。
 
 ### Aspose.Tasks .NET 教程
-{{% alert color="primary" %}}
-踏上 Aspose.Tasks for .NET 项目管理的精通之旅。在这套全面的教程系列中，我们深入探讨这款强大工具的细节，涵盖从基本保存选项到高级功能、日历与调度任务、项目管理技巧等多个主题。无论您是经验丰富的专业人士还是刚入门的新手，这些一步步的指南都将帮助您驾驭 Aspose.Tasks for .NET 的复杂性，提升项目管理技能与效率。让我们一起释放 Aspose.Tasks 的全部潜能！
-{{% /alert %}}
+> [!NOTE]
+> 踏上 Aspose.Tasks for .NET 项目管理的精通之旅。在这套全面的教程系列中，我们深入探讨这款强大工具的细节，涵盖从基本保存选项到高级功能、日历与调度任务、项目管理技巧等多个主题。无论您是经验丰富的专业人士还是刚入门的新手，这些一步步的指南都将帮助您驾驭 Aspose.Tasks for .NET 的复杂性，提升项目管理技能与效率。让我们一起释放 Aspose.Tasks 的全部潜能！
 
 以下是一些有用的资源链接：
  
@@ -106,9 +101,8 @@ Aspose.Tasks 让您无需安装 Microsoft Project 即可生成只读计划。API
 - [Aspose.Tasks License Management](./net/license-management/)
 
 ### Aspose.Tasks Java 教程
-{{% alert color="primary" %}}
-欢迎踏入提升 Java 项目管理的全新门户！通过 Aspose.Tasks for Java，我们提供的完整教程和示例将重新定义您处理项目工作流的方式。从掌握日历例外到无缝的 VBA 集成，我们精心策划了丰富资源，帮助各层次开发者提升技能。加入我们，深入项目管理细节，获取分步指导，释放 Aspose.Tasks for Java 的全部潜能。准备好优化项目、简化工作流、提升 Java 开发水平吧！
-{{% /alert %}}
+> [!NOTE]
+> 欢迎踏入提升 Java 项目管理的全新门户！通过 Aspose.Tasks for Java，我们提供的完整教程和示例将重新定义您处理项目工作流的方式。从掌握日历例外到无缝的 VBA 集成，我们精心策划了丰富资源，帮助各层次开发者提升技能。加入我们，深入项目管理细节，获取分步指导，释放 Aspose.Tasks for Java 的全部潜能。准备好优化项目、简化工作流、提升 Java 开发水平吧！
 
 以下是一些有用的资源链接：
 
@@ -193,10 +187,3 @@ Aspose.Tasks 能在典型的 2 GHz 服务器上处理 **10,000‑plus 任务**
 **最后更新：** 2026-11-06  
 **测试环境：** Aspose.Tasks 24.11（所有受支持平台）  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

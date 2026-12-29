@@ -7,10 +7,6 @@ weight: 15
 url: /cs/net/rate-recurring-tasks/removing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání úloh MS Project pomocí Aspose.Tasks
 
 ## Úvod
@@ -81,9 +77,3 @@ Odpověď: Aspose.Tasks poskytuje robustní funkce pro vracení operací. V př�
 Odpověď: Aspose.Tasks nabízí komplexní podporu pro složité projektové struktury, což vám umožňuje snadno manipulovat s úkoly, zdroji a dalšími prvky projektu.
 ### Otázka: Je k dispozici zkušební verze pro Aspose.Tasks?
  Odpověď: Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Tasks z[tady](https://releases.aspose.com/tasks/net/) k prozkoumání jeho funkcí před nákupem.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

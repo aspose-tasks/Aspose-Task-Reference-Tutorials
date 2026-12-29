@@ -52,10 +52,6 @@ url: /sv/java/project-management/determine-version/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man hämtar projektversion – Aspose Tasks Java-handledning
 
 I den här **Aspose Tasks Java-handledningen** lär du dig **hur du får projektversionen** för en Microsoft Project‑fil och även hur du **hämtar datum för senaste sparning** med Aspose.Tasks‑biblioteket för Java. Att känna till filversionen och spar‑tidsstämpeln hjälper dig undvika kompatibilitetsproblem, upprätthålla migrationspolicyer och hålla korrekta audit‑loggar. Vi går igenom varje steg—från miljöinställning till utskrift av version och datum—så att du kan bädda in denna kontroll i vilken Java‑applikation som helst med förtroende.
@@ -172,15 +168,8 @@ Du har nu lärt dig **hur du får projektversionen** och **hämtar datum för se
 **Testat med:** Aspose.Tasks för Java 24.11  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Ställ in projektets startdatum i MS Project med Aspose.Tasks för Java](/tasks/java/project-properties/write-project-info/)
 - [Läs Microsoft Project‑databas med Aspose.Tasks för Java](/tasks/java/project-data-reading/read-project-database/)
 - [Spara projekt som mall, CSV och text med Aspose.Tasks för Java](/tasks/java/project-file-operations/save-csv-text-template/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

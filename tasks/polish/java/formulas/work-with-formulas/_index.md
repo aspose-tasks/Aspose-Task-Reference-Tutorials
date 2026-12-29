@@ -74,10 +74,6 @@ url: /pl/java/formulas/work-with-formulas/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz projekt testowy i oblicz dni między datami
 
 W tym samouczku **utworzysz projekt testowy** i **obliczysz liczbę dni między datami**, dodając pole niestandardowe, definiując atrybut rozszerzony i stosując formułę Microsoft Project przy użyciu biblioteki Aspose.Tasks dla Javy. Niezależnie od tego, czy musisz generować harmonogramy, obliczać terminy, czy automatyzować raportowanie, Aspose.Tasks pozwala programowo manipulować danymi projektu bez instalacji aplikacji desktopowej, obsługując ponad 50 formatów wejścia i wyjścia oraz przetwarzając pliki wielostronicowe w trybie oszczędzającym pamięć.
@@ -195,11 +191,3 @@ A: Tymczasowa licencja jest dostępna dla krótkoterminowych testów; możesz j�
 - [Jak utworzyć plik MPP – Utwórz i zapisz pusty projekt w formacie MPP przy użyciu Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Ustaw datę rozpoczęcia projektu w MS Project przy użyciu Aspose.Tasks dla Javy](/tasks/java/project-properties/write-project-info/)
 - [Jak utworzyć atrybut rozszerzony w Javie z Aspose.Tasks](/tasks/java/resource-management/extended-resource-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

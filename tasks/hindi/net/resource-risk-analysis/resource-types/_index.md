@@ -7,10 +7,6 @@ weight: 14
 url: /hi/net/resource-risk-analysis/resource-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में संसाधनों के प्रकार
 
 ## परिचय
@@ -66,9 +62,3 @@ cost.Set(Rsc.Cost, 59.99m);
  उत्तर: हां, आप अस्थायी लाइसेंस खरीद सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
 ### प्रश्न: क्या .NET के लिए Aspose.Tasks संदर्भ के लिए दस्तावेज़ प्रदान करता है?
  उत्तर: हाँ, आप दस्तावेज़ पा सकते हैं[यहाँ](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

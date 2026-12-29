@@ -54,10 +54,6 @@ url: /tr/java/resource-assignments/assignment-cost/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Varyans Hesaplama ve Atama Maliyetlerini Yönetme
 
 ## Giriş
@@ -179,15 +175,8 @@ A: Kütüphane ham sayısal değerleri saklar; sunumdan önce gerekli dönüşü
 **Test Edilen:** Aspose.Tasks for Java 24.11  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Tasks Kullanarak Java'da Atama Bütçesini Yönet](/tasks/java/resource-assignments/assignment-budget/)
 - [Aspose.Tasks for Java ile MS Project Kaynak Maliyetlerini Yönet](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks'te Kaynak Atamaları Oluştur](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

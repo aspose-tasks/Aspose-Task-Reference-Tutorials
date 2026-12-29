@@ -14,10 +14,6 @@ url: /vi/java/project-management/number-of-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đếm Số Trang trong Java với Aspose.Tasks
 
 ## Giới thiệu
@@ -130,10 +126,3 @@ Bằng cách nắm vững quy trình **how to count pages**, bạn có thể l�
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Tasks 24.12 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

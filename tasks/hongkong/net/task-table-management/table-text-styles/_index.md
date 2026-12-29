@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/task-table-management/table-text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中自訂表格文字樣式指南
 
 ## 介紹
@@ -83,9 +79,3 @@ catch (NotSupportedException ex)
 是的，Aspose.Tasks提供了各種視覺化功能來滿足不同的專案管理需求。
 ### 我可以為特定任務類型自訂樣式嗎？
 當然，您可以透過相應地調整欄位和字體設定來將自訂擴展到不同的任務類型。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

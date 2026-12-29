@@ -7,10 +7,6 @@ weight: 17
 url: /id/java/task-properties/handle-priorities/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tangani Prioritas Tugas di Aspose.Tasks
 
 ## Perkenalan
@@ -62,9 +58,3 @@ Ya, Aspose.Tasks untuk Java cocok untuk aplikasi desktop dan web.
  Ya, Anda bisa mendapatkan lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
 ### T: Di mana saya dapat menemukan dokumentasi detailnya?
  Lihat dokumentasi[Di Sini](https://reference.aspose.com/tasks/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

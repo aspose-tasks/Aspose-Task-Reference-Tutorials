@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/resource-risk-analysis/managing-resources/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 轻松管理 MS 项目资源
 
 ## 介绍
@@ -68,9 +64,3 @@ project.Save(DataDir + "CreateResources_out.xml", SaveFileFormat.Xml);
 答：是的，Aspose.Tasks for .NET 支持将项目数据导出为多种格式，包括 MPP、PDF、XLSX 和 HTML 等。
 ### 问：在哪里可以找到有关 Aspose.Tasks for .NET 的进一步帮助或支持？
 答： 如需进一步帮助或支持，您可以访问[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15)或参考[文档](https://reference.aspose.com/tasks/net/)由 Aspose 提供。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

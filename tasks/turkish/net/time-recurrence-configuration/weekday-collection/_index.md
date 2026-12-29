@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/time-recurrence-configuration/weekday-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Hafta İçi Günlerde Uzmanlaşmak
 
 ## giriiş
@@ -101,9 +97,3 @@ C: Aspose.Tasks öncelikli olarak .NET dillerini destekler ancak Java için de s
  C: Bkz.[Aspose.Tasks for .NET belgeleri](https://reference.aspose.com/tasks/net/) detaylı bilgi için.
 ### S: Aspose.Tasks for .NET için nasıl geçici lisans edinebilirim?
  C: Geçici lisansı şu adresten alabilirsiniz:[geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /ko/net/calendar-scheduling/csv-options/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용한 CSV로 리소스 내보내기
 
 ## 소개
@@ -184,8 +180,6 @@ A: Aspose.Tasks 포럼([Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15)
 **테스트 환경:** Aspose.Tasks 24.10 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 ```
@@ -195,8 +189,3 @@ project.Save(OutDir + "WorkWithCsvOptions_out.csv", options);
 - [Aspose.Tasks로 MS Project 리소스를 손쉽게 관리하기](/tasks/net/resource-risk-analysis/managing-resources/)
 - [Aspose.Tasks로 프로젝트 데이터 마스터하기](/tasks/net/project-management-integration/project-data/)
 - [Aspose.Tasks 파일 형식 옵션](/tasks/net/file-format-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

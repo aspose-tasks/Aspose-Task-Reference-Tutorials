@@ -7,10 +7,6 @@ weight: 19
 url: /pl/net/resource-risk-analysis/risk-analysis-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurowanie analizy ryzyka projektu MS w Aspose.Tasks
 
 ## Wstęp
@@ -118,9 +114,3 @@ O: Oczywiście, Aspose.Tasks bezproblemowo integruje się z innymi aplikacjami .
 O: Tak, Aspose.Tasks oferuje obszerną dokumentację, samouczki i dedykowane forum wsparcia, które pomaga użytkownikom w efektywnym wykorzystaniu jego funkcji i rozwiązywaniu wszelkich napotkanych problemów.
 ### P: Czy dostępna jest wersja próbna Aspose.Tasks?
 Odp.: Tak, użytkownicy mogą skorzystać z bezpłatnej wersji próbnej Aspose.Tasks, aby przed dokonaniem zakupu poznać jego możliwości i określić, czy spełnia wymagania ich projektu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

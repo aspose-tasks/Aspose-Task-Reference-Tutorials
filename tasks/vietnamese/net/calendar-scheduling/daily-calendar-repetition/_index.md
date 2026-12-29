@@ -7,10 +7,6 @@ weight: 25
 url: /vi/net/calendar-scheduling/daily-calendar-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sự lặp lại lịch hàng ngày trong Aspose.Tasks
 
 ## Giới thiệu
@@ -123,9 +119,3 @@ Câu trả lời 4: Chắc chắn, Aspose.Tasks cung cấp các tùy chọn tr�
 ### Câu hỏi 5: Có phiên bản dùng thử cho Aspose.Tasks không?
 
  Câu trả lời 5: Có, bạn có thể tận dụng bản dùng thử miễn phí Aspose.Tasks từ[đây](https://releases.aspose.com/) để khám phá các tính năng của nó trước khi mua hàng.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

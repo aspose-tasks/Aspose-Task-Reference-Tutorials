@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/task-table-management/table-text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Tablo Metin Stillerini Özelleştirme Kılavuzu
 
 ## giriiş
@@ -83,9 +79,3 @@ Aspose.Tasks for .NET'te tablo metni stillerini özelleştirmek, projenizin gör
 Evet, Aspose.Tasks farklı proje yönetimi ihtiyaçlarını karşılamak için çeşitli görselleştirme özellikleri sunar.
 ### Belirli görev türleri için stilleri özelleştirebilir miyim?
 Elbette alan ve yazı tipi ayarlarını buna göre düzenleyerek özelleştirmeyi farklı görev türlerine genişletebilirsiniz.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

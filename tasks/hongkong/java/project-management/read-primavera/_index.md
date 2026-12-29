@@ -13,10 +13,6 @@ url: /zh-hant/java/project-management/read-primavera/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Primavera 讀取 MS Project（使用 Aspose.Tasks for Java）
 
 ## 介紹
@@ -140,10 +136,3 @@ A：您可於 [Aspose.Tasks for Java documentation](https://reference.aspose.com
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

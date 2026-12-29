@@ -7,10 +7,6 @@ weight: 15
 url: /es/net/vba-module-reference/vba-references/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominar el manejo de referencias de VBA una guía paso a paso
 
 ## Introducción
@@ -85,9 +81,3 @@ R: Aspose.Tasks admite principalmente lenguajes .NET, pero existen otros product
  R: La documentación está disponible.[aquí](https://reference.aspose.com/tasks/net/).
 ### P: ¿Puedo comprar Aspose.Tasks?
  R: Sí, puedes comprarlo.[aquí](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/resource-risk-analysis/resource-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bộ sưu tập các trường xem sử dụng tài nguyên trong Aspose.Tasks
 
 ## Giới thiệu
@@ -73,9 +69,3 @@ Trả lời: Có, Aspose.Tasks for .NET hỗ trợ nhiều định dạng tệp 
  Đ: Có, bạn có thể truy cập phiên bản dùng thử miễn phí từ[trang mạng](https://releases.aspose.com/).
 ### Câu hỏi: Làm cách nào tôi có thể nhận được giấy phép tạm thời cho Aspose.Tasks cho .NET?
  Đáp: Bạn có thể xin giấy phép tạm thời từ[trang mua hàng](https://purchase.aspose.com/temporary-license/) cho mục đích đánh giá.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/license-management/managing-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Lisensi Proyek MS di Aspose.Tasks .NET
 
 ## Perkenalan
@@ -104,9 +100,3 @@ J: Tanpa lisensi yang valid, Aspose.Tasks beroperasi dalam mode evaluasi, yang m
 ### T: Dapatkah saya menggunakan file lisensi yang sama untuk beberapa aplikasi?
 
 J: Ya, Anda dapat menggunakan file lisensi yang sama di beberapa aplikasi yang dikembangkan oleh penerima lisensi yang sama. Namun, pastikan lisensi Anda mematuhi ketentuan penggunaan yang ditentukan oleh Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

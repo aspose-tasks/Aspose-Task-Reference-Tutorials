@@ -73,10 +73,6 @@ url: /ar/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة خاصية مخصصة في Aspose.Tasks لـ .NET
 
 ## مقدمة
@@ -232,9 +228,3 @@ A: يمكنك زيارة منتدى Aspose.Tasks [Aspose.Tasks forum](https://fo
 - [كيفية قراءة خصائص المشروع المدمجة باستخدام Aspose.Tasks لـ .NET](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [إدارة مجموعة سمات MS Project في Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [أنواع الحقول المخصصة في Aspose.Tasks – التقويم والجدولة](/tasks/net/calendar-scheduling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

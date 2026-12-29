@@ -7,10 +7,6 @@ weight: 19
 url: /zh/net/saving-options/spreadsheet-2003-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project 与 Aspose.Tasks 的 Spreadsheet 2003 选项
 
 ## 介绍
@@ -71,9 +67,3 @@ project.Save(DataDir + "UsingSpreadsheet2003SaveOptions_out.xml", options);
 答：当然！您可以在 Aspose.Tasks 论坛上找到全面的支持和资源：[https://forum.aspose.com/c/tasks/15](https://forum.aspose.com/c/tasks/15)，专家和社区成员可以帮助解决您可能面临的任何疑问或挑战。
 ### 问：如何获得 Aspose.Tasks for .NET 的临时许可证？
 答：您可以从 Aspose.Tasks for .NET 获取临时许可证。[购买页面](https://purchase.aspose.com/temporary-license/)，使您能够评估库的全部功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

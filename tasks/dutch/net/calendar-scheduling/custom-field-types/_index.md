@@ -64,10 +64,6 @@ url: /nl/net/calendar-scheduling/custom-field-types/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe aangepaste veldtypen toe te voegen in Aspose.Tasks
 
 ## Introductie
@@ -165,15 +161,8 @@ A: Ja, je kunt het [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) bez
 **Getest met:** Aspose.Tasks 24.12 for .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Beheers uitgebreide attribuutdefinities MS Project in Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-definition-collection/)
 - [Manipuleer MS Project uitgebreide attributen met Aspose.Tasks](/tasks/net/tasks-project-management/working-with-extended-attributes/)
 - [Field Helper MS Project integratie in Aspose.Tasks](/tasks/net/tasks-project-management/field-helper/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

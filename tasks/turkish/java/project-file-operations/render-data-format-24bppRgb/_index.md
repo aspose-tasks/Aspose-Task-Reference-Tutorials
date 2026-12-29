@@ -10,10 +10,6 @@ url: /tr/java/project-file-operations/render-data-format-24bppRgb/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü Kalitesini Artırma – Proje Görüntüsü (24bppRgb) Kaydetme Aspose.Tasks ile
 
 ## Giriş
@@ -115,10 +111,3 @@ C: Aspose.Tasks desteğini [Aspose.Tasks forumu](https://forum.aspose.com/c/task
 **Son Güncelleme:** 2026-03-21  
 **Test Edilen Versiyon:** Aspose.Tasks for Java 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

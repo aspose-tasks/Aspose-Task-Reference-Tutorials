@@ -9,10 +9,6 @@ url: /hi/java/project-file-operations/write-mpp-project-summary/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ MPP प्रोजेक्ट सारांश में कीवर्ड सेट करने का तरीका
 
 ## परिचय
@@ -135,10 +131,3 @@ A: आप Aspose.Tasks कम्युनिटी फ़ोरम से सम
 **अंतिम अपडेट:** 2026-03-29  
 **परीक्षण किया गया:** Aspose.Tasks for Java 24.11 (लेखन के समय नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

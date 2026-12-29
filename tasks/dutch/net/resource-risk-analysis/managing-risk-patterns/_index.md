@@ -7,10 +7,6 @@ weight: 23
 url: /nl/net/resource-risk-analysis/managing-risk-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS-projectrisicopatronen beheren in Aspose.Tasks
 
 ## Invoering
@@ -126,9 +122,3 @@ A: Absoluut, Aspose.Tasks maakt uitgebreide aanpassingen van risicopatronen moge
 ### V5: Is er een proefversie beschikbaar voor Aspose.Tasks?
 
  A: Ja, u kunt toegang krijgen tot een gratis proefversie van Aspose.Tasks via de[website](https://releases.aspose.com/) om de functies ervan te verkennen voordat u een aankoop doet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

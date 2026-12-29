@@ -13,10 +13,6 @@ url: /tr/net/advanced-features/repetition-by-year-day/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Yıl Günü Tekrarlaması İçeren Proje Yönetimi Görev Zamanlaması
 
 ## Giriş
@@ -135,10 +131,3 @@ Son olarak, **projeyi bir MPP dosyası olarak kaydediyoruz**, böylece Microsoft
 **Son Güncelleme:** 2026-04-03  
 **Test Edilen:** Aspose.Tasks 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /nl/net/resource-risk-analysis/risk-analysis-results/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efficiënte risicoanalyse met Aspose.Tasks
 
 ## Invoering
@@ -95,9 +91,3 @@ A: Ja, Aspose.Tasks ondersteunt verschillende kansverdelingen, zoals normale en 
 A: Zeker, Aspose.Tasks maakt uitgebreide aanpassingen van de risicoanalyse-instellingen mogelijk, zodat deze geschikt zijn voor diverse projectscenario's.
 ### Vraag: Is er technische ondersteuning beschikbaar voor Aspose.Tasks-gebruikers?
  A: Ja, gebruikers hebben toegang tot uitgebreide technische ondersteuning via de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

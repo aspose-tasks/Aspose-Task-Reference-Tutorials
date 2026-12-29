@@ -33,10 +33,6 @@ url: /hu/net/calendar-scheduling/css-saving-arguments/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan testreszabjuk a CSS-t a projektek mentésekor az Aspose.Tasks használatával
 
 Ebben az útmutatóban megtudja, **hogyan testreszabja a CSS-t** a Microsoft Project fájl HTML exportálása során az Aspose.Tasks for .NET használatával. A CSS mentési argumentumok finomhangolásával teljes irányítást kap a létrehozott HTML oldalak megjelenési stílusa felett, így a kimenet megfelel a márkázási vagy jelentési szabványainak.
@@ -197,11 +193,3 @@ A: Igen, állítsa be a `HtmlSaveOptions.EmbeddedCss = true` értéket, hogy a s
 - [Microsoft Project mentése HTML-ként az Aspose.Tasks használatával](/tasks/net/saving-options/html-save-options/)
 - [Oldal mentési visszahívás megvalósítása az Aspose.Tasks-ben](/tasks/net/advanced-concepts/page-saving-callback/)
 - [Kép mentés kezelése az Aspose.Tasks-ben](/tasks/net/advanced-concepts/image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /hi/net/task-table-management/task-baseline-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में कार्य बेसलाइन का संग्रह
 
 ## परिचय
@@ -74,9 +70,3 @@ for (var i = 0; i < baselines.Count; i++)
 उत्तर: बिल्कुल! बेसलाइन विवरण प्रिंट करते समय फ़ॉर्मेटिंग पर आपका पूरा नियंत्रण होता है, जिससे आप इसे अपनी विशिष्ट आवश्यकताओं के अनुरूप बना सकते हैं।
 ### प्रश्न: यदि मुझे कोई समस्या आती है या मेरे पास अतिरिक्त प्रश्न हैं तो मैं कहां सहायता मांग सकता हूं?
  ए: पर जाएँ[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15) समर्पित समर्थन और सामुदायिक सहायता के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

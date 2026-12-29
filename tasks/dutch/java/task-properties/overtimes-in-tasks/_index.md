@@ -18,9 +18,7 @@ Then closing shortcodes.
 
 Make sure to keep all shortcodes exactly.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Hoe overuren in taken beheren met Aspose.Tasks
 
@@ -119,10 +117,3 @@ Aspose.Tasks voor Java vereenvoudigt **hoe je overuren beheert** in projecttaken
 **Laatst bijgewerkt:** 2026-02-23  
 **Getest met:** Aspose.Tasks for Java (latest version)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

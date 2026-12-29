@@ -7,10 +7,6 @@ weight: 33
 url: /cs/net/time-recurrence-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Časová konfigurace a vzory opakování
 
 ## Úvod
@@ -64,9 +60,3 @@ Naučte se, jak snadno konfigurovat pracovní týdny v Aspose.Tasks pro .NET. Vy
 Naučte se, jak přizpůsobit pracovní týdny v Aspose.Tasks pro .NET. Podrobný průvodce vytvářením personalizovaných projektových kalendářů. Stáhnout teď!
 ### [Konfigurace vzorů ročního opakování v Aspose.Tasks](./yearly-recurrence-patterns/)
 Naučte se konfigurovat vzory ročního opakování v Aspose.Tasks pro .NET. Vylepšete své dovednosti projektového řízení pomocí tohoto podrobného průvodce.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

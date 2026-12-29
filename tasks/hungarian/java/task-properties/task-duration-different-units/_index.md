@@ -9,10 +9,6 @@ url: /hu/java/task-properties/task-duration-different-units/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kérhetjük le a időtartamot különböző egységekben az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -142,10 +138,3 @@ V: Igen, felfedezheted a [próbaverziót](https://releases.aspose.com/), hogy fe
 **Utolsó frissítés:** 2026-02-28  
 **Tesztelt verzió:** Aspose.Tasks for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

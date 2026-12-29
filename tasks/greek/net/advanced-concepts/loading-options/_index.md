@@ -14,9 +14,7 @@ weight: 16
 
 Make sure we keep markdown formatting: headings, bold, lists, code block placeholders.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Εισαγωγή Αρχείου Έργου – Επιλογές Φόρτωσης στο Aspose.Tasks
 
@@ -189,10 +187,3 @@ A: Το Aspose.Tasks λαμβάνει τακτικές ενημερώσεις π
 **Τελευταία Ενημέρωση:** 2026-03-08  
 **Δοκιμάστηκε Με:** Aspose.Tasks 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

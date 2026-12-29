@@ -7,10 +7,6 @@ weight: 17
 url: /net/outline-code-page-settings/outline-value-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manage MS Project Outline Values with Aspose.Tasks
 
 ## Introduction
@@ -114,10 +110,3 @@ A: You can implement error handling mechanisms such as try-catch blocks to manag
 A: Yes, Aspose.Tasks provides extensive APIs to customize the appearance and behavior of outline values according to your requirements.
 ### Q: Where can I find additional resources and support for Aspose.Tasks?
 A: You can visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) for community support and explore the [documentation](https://reference.aspose.com/tasks/net/) for detailed information on APIs and features.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

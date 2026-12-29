@@ -7,10 +7,6 @@ weight: 23
 url: /zh-hant/net/resource-risk-analysis/managing-risk-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中管理 MS 專案風險模式
 
 ## 介紹
@@ -126,9 +122,3 @@ analysisResult.SaveReport(DataDir + "AnalysisReport_out.pdf");
 ### Q5：Aspose.Tasks 有試用版嗎？
 
 答：是的，您可以從以下網站存取 Aspose.Tasks 的免費試用版：[網站](https://releases.aspose.com/)在購買之前探索其功能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

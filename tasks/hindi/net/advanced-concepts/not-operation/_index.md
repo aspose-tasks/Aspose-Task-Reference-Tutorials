@@ -12,9 +12,7 @@ weight: 20
 
  formatting.
 
-Proceed.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Proceed.
 
 # फ़िल्टर टास्क नॉट ऑपरेशन Aspose.Tasks में
 
@@ -155,10 +153,3 @@ A: आप पूरी दस्तावेज़ीकरण [Aspose.Tasks doc
 **Last Updated:** 2026-03-14  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

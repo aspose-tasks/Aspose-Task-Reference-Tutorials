@@ -75,10 +75,6 @@ url: /hu/java/calendar-exceptions/define-weekdays/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nem munkanapok ütemezése – Projekt naptár létrehozása Aspose
 
 ### Bevezetés
@@ -208,10 +204,3 @@ Ezekkel a lépésekkel most már tudja, hogyan **ütemezzen nem munkanapokat** e
 - [Naptár hozzáadása projekthez az Aspose.Tasks for Java segítségével](/tasks/java/calendars/create/)
 - [Naptárkivétel létrehozása Aspose for Java](/tasks/java/calendar-exceptions/add-remove/)
 - [Hogyan állítsunk be naptárat és definiáljunk hétköznapokat az MS Projectben az Aspose.Tasks segítségével](/tasks/java/calendars/define-weekdays/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

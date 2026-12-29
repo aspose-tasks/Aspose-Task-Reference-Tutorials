@@ -10,10 +10,6 @@ url: /el/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρυθμίσεις για τη Βάση Δεδομένων Microsoft Project στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -130,10 +126,3 @@ A5: Μπορείτε να εξερευνήσετε την ολοκληρωμέν
 **Τελευταία ενημέρωση:** 2026-03-14  
 **Δοκιμάστηκε με:** Aspose.Tasks 24.12 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

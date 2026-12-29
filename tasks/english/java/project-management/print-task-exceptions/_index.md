@@ -12,10 +12,6 @@ keywords:
 - Aspose.Tasks Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Project to PDF and Handle Task Writing Exception in Aspose.Tasks
 
 ## Introduction
@@ -128,10 +124,3 @@ A: The API is thread‑safe for read‑only operations; for saving, serialize ca
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Tasks Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

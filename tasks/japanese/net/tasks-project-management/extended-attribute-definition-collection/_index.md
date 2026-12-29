@@ -7,10 +7,6 @@ weight: 14
 url: /ja/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のマスター拡張属性定義 MS プロジェクト
 
 ## 導入
@@ -98,9 +94,3 @@ A: もちろん、拡張属性を使用して、定義した特定の基準に�
 A: Aspose.Tasks はさまざまな .NET フレームワークと互換性があり、柔軟性と統合の容易さを保証します。
 ### Q: Aspose.Tasks のその他のリソースとサポートはどこで入手できますか?
  A: にアクセスできます。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)サポートが必要な場合やドキュメントを参照する場合[ここ](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

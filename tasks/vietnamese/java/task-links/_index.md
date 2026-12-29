@@ -39,10 +39,6 @@ url: /vi/java/task-links/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách liên kết các nhiệm vụ với Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -122,15 +118,8 @@ A: Có, bạn có thể xuất dự án ra PDF hoặc HTML, nơi các liên kế
 **Kiểm tra với:** Aspose.Tasks for Java 24.10  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo liên kết nhiệm vụ trong Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Cách thiết lập loại liên kết trong Aspose.Tasks cho Java](/tasks/java/task-links/define-link-type/)
 - [Tạo liên kết nhiệm vụ giữa các dự án trong Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

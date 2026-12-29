@@ -7,10 +7,6 @@ weight: 25
 url: /hi/net/outline-code-page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks रूपरेखा कोड और पेज सेटिंग्स
 
 ## परिचय
@@ -77,9 +73,3 @@ url: /hi/net/outline-code-page-settings/
 .NET के लिए Aspose.Tasks का उपयोग करके MS प्रोजेक्ट पेज सेटिंग्स को कॉन्फ़िगर करना सीखें। सरल चरणों के साथ अभिविन्यास, आकार और बहुत कुछ अनुकूलित करें।
 ### [Aspose.Tasks में MS प्रोजेक्ट पेज व्यू सेटिंग्स को कस्टमाइज़ करें](./page-view-settings/)
 अपने Microsoft प्रोजेक्ट दस्तावेज़ों के मुद्रण प्रारूप को अनुकूलित करने के लिए .NET के लिए Aspose.Tasks में पृष्ठ दृश्य सेटिंग्स को कॉन्फ़िगर करने का तरीका जानें।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

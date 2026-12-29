@@ -48,10 +48,6 @@ url: /pt/java/project-properties/write-project-info/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir Data de Início do Projeto no MS Project usando Aspose.Tasks para Java
 
 ## Introdução
@@ -156,9 +152,3 @@ Agora você aprendeu como **definir a data de início do projeto**, gravar infor
 - [Como Definir o Calendário do Projeto com Aspose.Tasks para Java](/tasks/java/calendars/properties/)
 - [Como Ler Informações do Projeto do Microsoft Project com Aspose.Tasks para Java](/tasks/java/project-properties/read-project-info/)
 - [Carregar Arquivo MPP Java - Gerenciar Propriedades do Projeto com Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -39,10 +39,6 @@ url: /nl/java/task-links/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe taken koppelen met Aspose.Tasks voor Java
 
 ## Introductie
@@ -122,15 +118,8 @@ A: Ja, you can export the project to PDF or HTML where links are rendered as arr
 **Tested With:** Aspose.Tasks for Java 24.10  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Maak taakkoppeling in Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Hoe koppelingstypen instellen in Aspose.Tasks voor Java](/tasks/java/task-links/define-link-type/)
 - [Maak cross‑project taakkoppeling in Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

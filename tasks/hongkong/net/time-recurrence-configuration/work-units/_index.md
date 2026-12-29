@@ -7,10 +7,6 @@ weight: 15
 url: /zh-hant/net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Tasks 中的工作單元處理
 
 ## 介紹
@@ -63,9 +59,3 @@ Console.WriteLine("Working hours: " + workUnit.WorkingHours);
 透過存取取得 Aspose.Tasks 的臨時許可證[臨時許可證頁面](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Tasks 為處理工作單元提供了哪些好處？
 Aspose.Tasks 提供了一組強大的功能用於與工作單位合作，從而能夠精確控制專案時間表、資源分配和整體專案管理。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

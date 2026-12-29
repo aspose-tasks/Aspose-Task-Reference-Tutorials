@@ -7,10 +7,6 @@ weight: 17
 url: /fr/net/rate-recurring-tasks/save-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrement de fichiers MS Project dans différents formats dans Aspose.Tasks
 
 ## Introduction
@@ -61,9 +57,3 @@ R : Vous pouvez obtenir de l'aide sur le forum de la communauté Aspose.Tasks.[
  R : Oui, des licences temporaires sont disponibles à des fins d'évaluation. Vous pouvez en obtenir un[ici](https://purchase.aspose.com/temporary-license/).
 ### Q : Quel est le prix d’Aspose.Tasks ?
  R : Les informations sur les prix peuvent être trouvées sur la page d'achat d'Aspose.Tasks.[ici](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /tr/java/calendar-exceptions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java ile takvim istisnaları nasıl oluşturulur
 
 ## Giriş
@@ -173,10 +169,3 @@ Aspose.Tasks for Java kullanarak MS Project'ten takvim istisnalarını nasıl al
 **Son Güncelleme:** 2026-11-06  
 **Test Edilen:** Aspose.Tasks for Java 24.11  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

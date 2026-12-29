@@ -59,10 +59,6 @@ url: /nl/java/project-configuration/create-save-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe aspose te gebruiken: een leeg project maken en opslaan naar stream
 
 ## Introductie
@@ -188,10 +184,3 @@ A: De bibliotheek valideert automatisch de output tegen het officiële schema bi
 - [Stel project startdatum in MS Project in met Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
 - [Hoe project opslaan als PDF met Aspose.Tasks – Exportgids](/tasks/java/project-file-operations/save-as-pdf/)
 - [Hoe project maken aspose.tasks – Nieuwe taak‑attributen instellen](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

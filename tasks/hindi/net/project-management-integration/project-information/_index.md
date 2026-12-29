@@ -7,10 +7,6 @@ weight: 20
 url: /hi/net/project-management-integration/project-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में MS प्रोजेक्ट जानकारी निकालें
 
 ## परिचय
@@ -79,9 +75,3 @@ foreach (var info in list)
  उत्तर: हां, आप .NET के लिए Aspose.Tasks के लिए तकनीकी सहायता प्राप्त कर सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15), जहां आप प्रश्न पूछ सकते हैं और विशेषज्ञों से सहायता ले सकते हैं।
 ### Q5: क्या मैं .NET खरीदने से पहले Aspose.Tasks को आज़मा सकता हूँ?
  उत्तर: निश्चित रूप से! आप .NET के लिए Aspose.Tasks के निःशुल्क परीक्षण का लाभ उठा सकते हैं[पृष्ठ जारी करता है](https://releases.aspose.com/), जिससे आप खरीदारी का निर्णय लेने से पहले इसकी विशेषताओं का पता लगा सकते हैं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

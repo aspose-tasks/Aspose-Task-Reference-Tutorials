@@ -11,9 +11,7 @@ weight: 22
 
  code block placeholders unchanged. Also keep markdown formatting.
 
-Let's write final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's write final content.
 
 # Comment supprimer les objets OLE dans Aspose.Tasks pour .NET
 
@@ -182,13 +180,6 @@ R : Consultez la documentation officielle d’Aspose.Tasks et la référence A
 ## Conclusion
 
 Nous avons couvert tout ce dont vous avez besoin pour **supprimer les objets OLE** et gérer le contenu OLE dans Aspose.Tasks pour .NET. En suivant les exemples pas à pas, vous pouvez inspecter, nettoyer et ajuster le placement visuel des objets OLE, gardant ainsi vos fichiers de projet légers et ciblés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

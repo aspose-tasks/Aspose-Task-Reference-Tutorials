@@ -7,10 +7,6 @@ weight: 22
 url: /zh/net/project-management-integration/project-server-credentials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中管理 MS Project Server 凭据
 
 ## 介绍
@@ -89,9 +85,3 @@ foreach (var info in list)
 答：是的，Aspose.Tasks for .NET 提供灵活的许可选项，包括用于试用目的的临时许可证和用于商业用途的完整许可证。
 ### 问：我可以在哪里寻求 Aspose.Tasks for .NET 的帮助或支持？
 答：有关 Aspose.Tasks for .NET 的任何疑问或帮助，您可以访问支持论坛：[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15).## 完整源代码
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

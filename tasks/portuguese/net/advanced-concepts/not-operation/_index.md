@@ -10,10 +10,6 @@ url: /pt/net/advanced-concepts/not-operation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # filtrar tarefas com operação NOT no Aspose.Tasks
 
 ## Introdução
@@ -153,10 +149,3 @@ Ao dominar a **operação de filtro de tarefas NOT** e aprender **como usar filt
 **Última atualização:** 2026-03-14  
 **Testado com:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

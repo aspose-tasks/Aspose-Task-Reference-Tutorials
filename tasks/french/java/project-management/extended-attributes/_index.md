@@ -7,10 +7,6 @@ weight: 13
 url: /fr/java/project-management/extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gérer les attributs étendus dans les projets Aspose.Tasks
 
 ## Introduction
@@ -92,9 +88,3 @@ R : Absolument, Aspose.Tasks vous permet de définir des types d'attributs éten
  R : Vous pouvez trouver une Documentation complète sur le site Web Aspose.Tasks.[documentation](https://reference.aspose.com/tasks/java/).
 ### Q : Le support technique est-il disponible pour les utilisateurs d'Aspose.Tasks ?
  R : Oui, vous pouvez accéder au support technique via le forum Aspose.Tasks.[site web](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

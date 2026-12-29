@@ -64,10 +64,6 @@ url: /ko/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 휴일 캘린더 추가 및 작업일 결정 방법
 
 프로젝트 캘린더 관리는 성공적인 프로젝트 계획의 핵심 부분입니다. 이 튜토리얼에서는 Aspose.Tasks for Java를 사용하여 MS Project 캘린더에서 **휴일 캘린더 추가**, **작업일 결정**, **작업 시간 추출**을 수행합니다. 가이드가 끝날 때쯤이면 **작업 기간 계산**, 작업 시간 사용자 정의, 그리고 Microsoft Project를 설치하지 않고도 필요한 데이터를 가져오기 위해 **MPP 파일 로드**를 신뢰할 수 있게 됩니다.
@@ -217,11 +213,3 @@ A: 예, [Aspose releases page](https://releases.aspose.com/)에서 Aspose.Tasks 
 - [Aspose.Tasks for Java로 프로젝트에 캘린더 추가](/tasks/java/calendars/create/)
 - [Aspose.Tasks로 캘린더에 휴일 추가 및 MPP로 저장](/tasks/java/calendars/update-to-mpp/)
 - [Aspose.Tasks for Java로 사용자 정의 캘린더 예외 만들기](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

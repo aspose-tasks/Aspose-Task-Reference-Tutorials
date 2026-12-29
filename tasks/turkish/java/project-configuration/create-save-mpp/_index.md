@@ -72,10 +72,6 @@ url: /tr/java/project-configuration/create-save-mpp/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mpp dosyasını dışa aktarma, Aspose.Tasks ile boş bir proje oluşturma
 
 ## Giriş
@@ -218,11 +214,3 @@ Bu adımları izleyerek artık Aspose.Tasks for Java ile **mpp dosyasını dış
 - [Aspose.Tasks Kullanımı: Boş Projeyi Akıma Oluşturma ve Kaydetme](/tasks/java/project-configuration/create-save-stream/)
 - [Aspose.Tasks ile Projeyi PDF Olarak Kaydetme – Dışa Aktarma Kılavuzu](/tasks/java/project-file-operations/save-as-pdf/)
 - [Aspose.Tasks for Java ile MS Project'te Proje Başlangıç Tarihini Ayarlama](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

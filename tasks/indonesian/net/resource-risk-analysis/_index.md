@@ -7,10 +7,6 @@ weight: 26
 url: /id/net/resource-risk-analysis/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tugas Manajemen Sumber Daya dan Analisis Risiko
 
 ## Perkenalan
@@ -96,9 +92,3 @@ Pelajari cara mengumpulkan statistik item risiko dari file MS Project menggunaka
 Pelajari cara mengelola pola risiko secara efektif dalam file Microsoft Project menggunakan Aspose.Tasks untuk .NET. Tingkatkan hasil proyek dengan alat analisis risiko yang canggih.
 ### [Kelola Pola Risiko di Proyek MS dengan Aspose.Tasks](./risk-pattern-collection/)
 Pelajari cara menganalisis dan memanipulasi pola risiko secara efektif dalam file Microsoft Project menggunakan Aspose.Tasks untuk .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

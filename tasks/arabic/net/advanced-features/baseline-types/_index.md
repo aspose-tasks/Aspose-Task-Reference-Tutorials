@@ -15,10 +15,6 @@ url: /ar/net/advanced-features/baseline-types/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الأنواع المختلفة للخطوط الأساسية في Aspose.Tasks
 
 ## المقدمة
@@ -106,10 +102,3 @@ project.SetBaseline(BaselineType.Baseline);
 **آخر تحديث:** 2026-04-30  
 **تم الاختبار مع:** Aspose.Tasks for .NET (latest stable release)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

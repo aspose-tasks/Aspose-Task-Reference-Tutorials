@@ -41,10 +41,6 @@ url: /cs/java/project-file-operations/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizace plánu MS Project – Operace se soubory projektu
 
 ## Úvod
@@ -192,15 +188,8 @@ A: Zavolejte `project.reschedule()` po aktualizaci přiřazení; engine automati
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak exportovat MPP do Excelu pomocí Aspose.Tasks pro Java](/tasks/java/project-file-operations/save-data-to-excel/)
 - [Jak exportovat PDF v Aspose.Tasks – Uložení jako PDF](/tasks/java/project-file-operations/save-as-pdf/)
 - [Nastavení data zahájení projektu v MS Project pomocí Aspose.Tasks pro Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

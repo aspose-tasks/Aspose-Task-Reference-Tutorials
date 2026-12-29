@@ -66,10 +66,6 @@ url: /hi/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ ओवरटाइम और कार्य लागत की निगरानी कैसे करें
 
 इस ट्यूटोरियल में आप Aspose.Tasks for Java का उपयोग करके **ओवरटाइम की निगरानी** और कार्य लागत कैसे मॉनिटर करें सीखेंगे। हम MPP फ़ाइल लोड करने, रिसोर्स असाइनमेंट्स पर इटररेट करने, और ओवरटाइम, शेष कार्य, और लागत डेटा निकालने की प्रक्रिया देखेंगे ताकि आप प्रोजेक्ट को समय पर और बजट के भीतर रख सकें।
@@ -197,15 +193,8 @@ A: आप लाइसेंस [here](https://purchase.aspose.com/buy) से �
 **परीक्षित संस्करण:** Aspose.Tasks for Java 24.12  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Tasks for Java के साथ MS Project रिसोर्स लागत प्रबंधन करें](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks के साथ लागत विचलन की गणना और असाइनमेंट लागत प्रबंधन कैसे करें](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks for Java के साथ प्रोजेक्ट में रिसोर्स जोड़ें](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

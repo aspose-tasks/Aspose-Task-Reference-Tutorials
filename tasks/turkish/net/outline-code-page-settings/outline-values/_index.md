@@ -7,10 +7,6 @@ weight: 16
 url: /tr/net/outline-code-page-settings/outline-values/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile MS Project Outline Değerlerinde Uzmanlaşmak
 
 ## giriiş
@@ -82,9 +78,3 @@ C: Evet, Aspose.Tasks çeşitli .NET çerçeveleriyle uyumludur ve geliştirme o
 C: Evet, Aspose.Tasks için geçici lisansı şu adresten satın alabilirsiniz:[Burada](https://purchase.aspose.com/temporary-license/).
 ### S: Aspose.Tasks için ayrıntılı belgeleri nerede bulabilirim?
  C: Mevcut kapsamlı belgelere başvurabilirsiniz[Burada](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

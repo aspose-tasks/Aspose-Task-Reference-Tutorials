@@ -15,10 +15,6 @@ url: /ar/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين ساعات العمل في مجموعة تقويمات Aspose.Tasks
 
 في هذا البرنامج التعليمي، ستتعلم كيفية **تعيين ساعات العمل** وإدارة مجموعات التقويمات باستخدام Aspose.Tasks لـ .NET. تُعرّف التقويمات أيام العمل والعطلات والاستثناءات، لذا فإن إتقانها يتيح لك التحكم بدقة في جداول المشروع. سنظهر لك أيضًا كيفية استيراد التقويمات من Microsoft Project، وإزالة تقويم من مشروع، والحصول على تقويم بالاسم.
@@ -204,10 +200,3 @@ project.Save(OutDir + "MakeAStandardCalendar_out.xml", SaveFileFormat.Xml);
 **آخر تحديث:** 2026-04-13  
 **تم الاختبار مع:** Aspose.Tasks 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

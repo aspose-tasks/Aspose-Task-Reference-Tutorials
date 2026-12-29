@@ -31,10 +31,6 @@ Now produce final content.
 
 Let's assemble.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw datę rozpoczęcia projektu i zarządzaj zadaniami nadrzędnymi i podrzędnymi w Aspose.Tasks
 
 ## Wprowadzenie
@@ -180,10 +176,3 @@ O: Wszystkie najnowsze wersje (2022‑2026) obsługują zapisywanie jako MPP; sp
 **Ostatnia aktualizacja:** 2026-02-23  
 **Testowano z:** Aspose.Tasks for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

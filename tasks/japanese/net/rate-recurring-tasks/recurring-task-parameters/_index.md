@@ -7,10 +7,6 @@ weight: 14
 url: /ja/net/rate-recurring-tasks/recurring-task-parameters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での定期的なタスクのパラメーターの設定
 
 ## 導入
@@ -85,9 +81,3 @@ project.RootTask.Children.Add(parameters);
 はい、Aspose.Tasks フォーラムにアクセスしてコミュニティからの支援を得るか、サポートに問い合わせて直接支援を得ることができます。
 ### Aspose.Tasks の一時ライセンスを取得するにはどうすればよいですか?
 一時ライセンスは以下から取得できます。[Webサイト](https://purchase.aspose.com/temporary-license/)テスト目的のため。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

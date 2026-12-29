@@ -7,10 +7,6 @@ weight: 23
 url: /ru/net/resource-risk-analysis/managing-risk-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление шаблонами рисков MS Project в Aspose.Tasks
 
 ## Введение
@@ -126,9 +122,3 @@ analysisResult.SaveReport(DataDir + "AnalysisReport_out.pdf");
 ### В5: Доступна ли пробная версия для Aspose.Tasks?
 
  О: Да, вы можете получить доступ к бесплатной пробной версии Aspose.Tasks из[Веб-сайт](https://releases.aspose.com/) чтобы изучить его возможности перед покупкой.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

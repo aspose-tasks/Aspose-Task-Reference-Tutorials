@@ -13,10 +13,6 @@ url: /nl/net/advanced-features/working-with-baseline-collection/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle baselines verwijderen met Aspose.Tasks Baseline Collection
 
 ## Inleiding
@@ -142,10 +138,3 @@ In deze gids hebben we laten zien hoe je **alle baselines** van een resource kun
 **Laatst bijgewerkt:** 2026-04-06  
 **Getest met:** Aspose.Tasks 24.12 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

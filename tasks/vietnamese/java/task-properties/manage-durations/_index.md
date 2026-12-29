@@ -10,10 +10,6 @@ url: /vi/java/task-properties/manage-durations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Nhiệm Vụ vào Dự Án và Quản Lý Thời Lượng với Aspose.Tasks
 
 ## Giới thiệu
@@ -138,10 +134,3 @@ A: API sẽ ném ra `ArgumentOutOfRangeException`. Luôn xác thực để thờ
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Tasks for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

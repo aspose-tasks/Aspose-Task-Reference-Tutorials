@@ -70,10 +70,6 @@ url: /ru/java/formulas/write-read-formulas/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать пользовательское поле aspose и сохранить файл проекта
 
 ## Введение
@@ -186,11 +182,3 @@ A: Посетите [Aspose.Tasks community forum](https://forum.aspose.com/c/ta
 - [Как создать файл MPP – создать и сохранить пустой проект в формате MPP с Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Как создать проект aspose.tasks – установить новые атрибуты задачи](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Чтение расширенных атрибутов задачи с Aspose.Tasks for Java](/tasks/java/task-properties/extended-task-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

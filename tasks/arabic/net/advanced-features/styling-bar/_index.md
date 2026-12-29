@@ -13,10 +13,6 @@ url: /ar/net/advanced-features/styling-bar/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تغيير تنسيق الشريط في Aspose.Tasks
 
 ## مقدمة
@@ -177,10 +173,3 @@ project.Save(DataDir + "WorkWithBarStyle_out.mpp", options);
 **Last Updated:** 2026-04-06  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

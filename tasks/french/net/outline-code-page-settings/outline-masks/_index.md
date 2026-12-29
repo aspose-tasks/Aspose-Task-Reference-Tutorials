@@ -7,10 +7,6 @@ weight: 14
 url: /fr/net/outline-code-page-settings/outline-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtriser les masques de plan Microsoft Project dans Aspose.Tasks
 
 ## Introduction
@@ -82,9 +78,3 @@ R : Oui, Aspose.Tasks permet aux développeurs de lire et d'écrire dans des fic
  R : Bien sûr ! Vous pouvez accéder à un essai gratuit d'Aspose.Tasks[ici](https://releases.aspose.com/).
 ### Q : Où puis-je obtenir une licence temporaire pour Aspose.Tasks ?
  R : Si vous avez besoin d'une licence temporaire à des fins d'évaluation ou de test, vous pouvez en obtenir une.[ici](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/time-recurrence-configuration/working-times/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkaidő konfigurálása az Aspose.Tasks-ban
 
 ## Bevezetés
@@ -90,9 +86,3 @@ Igen, az Aspose.Tasks megkönnyíti a különböző projektmenedzsment eszközö
 Az Aspose.Tasks többféle fájlformátumot támogat, lehetővé téve a projektadatok zökkenőmentes importálását/exportálását.
 ### Milyen gyakran adják ki az Aspose.Tasks frissítéseket?
 A legújabb technológiákkal való kompatibilitás biztosítása és a felhasználói visszajelzések figyelembevétele érdekében rendszeresen frissítéseket adunk ki.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

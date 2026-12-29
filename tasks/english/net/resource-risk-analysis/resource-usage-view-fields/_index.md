@@ -7,10 +7,6 @@ weight: 16
 url: /net/resource-risk-analysis/resource-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Collection of Resource Usage View Fields in Aspose.Tasks
 
 ## Introduction
@@ -73,10 +69,3 @@ A: You can seek assistance from the vibrant community and experts at the [Aspose
 A: Yes, you can access a free trial version from the [website](https://releases.aspose.com/).
 ### Q: How can I obtain a temporary license for Aspose.Tasks for .NET?
 A: You can acquire a temporary license from the [purchase page](https://purchase.aspose.com/temporary-license/) for evaluation purposes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

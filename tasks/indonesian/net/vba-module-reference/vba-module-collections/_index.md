@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/vba-module-reference/vba-module-collections/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Koleksi Modul VBA di Aspose.Tasks
 
 ## Perkenalan
@@ -78,9 +74,3 @@ Aspose.Tasks terutama mendukung bahasa .NET seperti C#. Namun, ada versi Java ya
  Ya, Anda bisa mendapatkan lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
 ### Di mana saya dapat menemukan dokumentasi terperinci untuk Aspose.Tasks?
  Jelajahi dokumentasinya[Di Sini](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

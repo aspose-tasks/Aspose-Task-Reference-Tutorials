@@ -57,10 +57,6 @@ url: /hi/java/resource-assignments/deal-with-variances/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java के साथ प्रोजेक्ट वैरिएंस कैसे संभालें
 
 ## परिचय
@@ -168,15 +164,8 @@ A: हाँ, आप [यहाँ](https://releases.aspose.com/) से Aspose.
 **परीक्षित संस्करण:** Aspose.Tasks 24.12 for Java  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Tasks के साथ प्रोजेक्ट लागत मॉनिटरिंग - ओवरटाइम & कार्य](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Aspose.Tasks for Java के साथ MS Project रिसोर्स लागत प्रबंधन](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks for Java का उपयोग करके MS Project में प्रोजेक्ट प्रारंभ तिथि सेट करें](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

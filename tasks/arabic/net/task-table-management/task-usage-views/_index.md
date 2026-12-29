@@ -7,10 +7,6 @@ weight: 24
 url: /ar/net/task-table-management/task-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان طرق عرض استخدام المهام في Aspose.Tasks لـ .NET
 
 ## مقدمة
@@ -81,9 +77,3 @@ project.Save(DataDir + outputProject, options);
 بالتأكيد، يمكنك تخصيص إعدادات الجدول الزمني للمهام الفردية داخل مشروعك.
 ### كيف يمكنني الحصول على الدعم أو طلب المساعدة بخصوص Aspose.Tasks؟
  قم بزيارة[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15) لدعم وتوجيه المجتمع.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

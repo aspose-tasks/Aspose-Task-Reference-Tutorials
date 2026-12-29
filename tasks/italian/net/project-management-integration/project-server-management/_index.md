@@ -7,10 +7,6 @@ weight: 23
 url: /it/net/project-management-integration/project-server-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione di MS Project Server con Aspose.Tasks
 
 ## introduzione
@@ -77,9 +73,3 @@ R: Assolutamente, Aspose.Tasks offre supporto completo per la pianificazione dei
 R: Sì, Aspose.Tasks ti consente di automatizzare la generazione di report personalizzati basati sui dati del progetto, facilitando il monitoraggio e l'analisi efficienti del progetto.
 ### D: Posso provare Aspose.Tasks prima di acquistarlo?
  R: Sì, puoi esplorare le funzionalità di Aspose.Tasks accedendo a una prova gratuita da[sito web](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /ru/net/view-wbs-code-configuration/wbs-code-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение масок кода WBS с помощью Aspose.Tasks для .NET
 
 ## Введение
@@ -145,9 +141,3 @@ foreach (var childTask in otherChildTasks)
 Ответ: Коды WBS помогают организовать и структурировать задачи проекта иерархически, обеспечивая системный подход к планированию проекта.
 ### Вопрос: Могу ли я настроить формат кодов WBS в Aspose.Tasks для .NET?
 О: Конечно, вы имеете полный контроль над форматом и структурой кодов WBS, используя Aspose.Tasks для .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ url: /sv/net/calendar-scheduling/css-saving-arguments/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man anpassar CSS vid sparande av projekt med Aspose.Tasks
 
 I den här guiden kommer du att upptäcka **hur man anpassar CSS** under HTML-export av en Microsoft Project-fil med Aspose.Tasks för .NET. Genom att justera CSS‑sparargument får du full kontroll över den visuella stilen på de genererade HTML‑sidorna, så att resultatet matchar ditt varumärke eller dina rapportstandarder.
@@ -201,11 +197,3 @@ A: Ja, sätt `HtmlSaveOptions.EmbeddedCss = true` för att infoga stilmallen inl
 - [Spara MS Project som HTML med Aspose.Tasks](/tasks/net/saving-options/html-save-options/)
 - [Implementera sid‑spar‑callback i Aspose.Tasks](/tasks/net/advanced-concepts/page-saving-callback/)
 - [Hantera bild‑sparande i Aspose.Tasks](/tasks/net/advanced-concepts/image-saving/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

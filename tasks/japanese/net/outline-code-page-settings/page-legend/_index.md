@@ -7,10 +7,6 @@ weight: 18
 url: /ja/net/outline-code-page-settings/page-legend/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks での MS プロジェクトの凡例の構成
 
 ## 導入
@@ -91,9 +87,3 @@ A: 一時ライセンスでは、Aspose.Tasks for .NET の機能への完全な�
 A: もちろん、Aspose.Tasks for .NET には広範なカスタマイズ オプションが用意されており、特定のプロジェクト要件に応じてページの凡例を調整できます。
 ### Q: Aspose.Tasks for .NET のサポートまたはコミュニティ フォーラムはどこで見つけられますか?
  A: サポートを求めたり、コミュニティに参加したりできます。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)、クエリに対する回答を見つけたり、他の開発者と交流したりできます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

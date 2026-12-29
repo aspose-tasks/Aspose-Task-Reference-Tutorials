@@ -10,10 +10,6 @@ url: /ar/net/advanced-concepts/nullable-booleans/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام القيم المنطقية القابلة للعدم في Aspose.Tasks
 
 في هذا البرنامج التعليمي سنوضح **كيفية استخدام القيم القابلة للعدم** عند العمل مع Aspose.Tasks .NET API. القيم المنطقية القابلة للعدم توفر لك ثلاث حالات ممكنة — `true`، `false`، أو *غير معرف* — وهو مفيد بشكل خاص لإعدادات مستوى المشروع التي قد لا يتم تحديدها صراحةً. سترى كيفية إنشاء، تحويل، و**تعيين القيم المنطقية القابلة للعدم**، ولماذا يمكن أن يمنع التعامل الصحيح مع هذه القيم سلوكًا غير متوقع في تطبيقات الجدولة الخاصة بك.
@@ -174,10 +170,3 @@ Console.WriteLine("Bool 2: {0} Hash Code 1: {1}", bool2.ToString(), bool2.GetHas
 **آخر تحديث:** 2026-03-14  
 **تم الاختبار مع:** Aspose.Tasks for .NET (أحدث إصدار)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

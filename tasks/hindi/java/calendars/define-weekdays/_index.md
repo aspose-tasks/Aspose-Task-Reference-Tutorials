@@ -76,10 +76,6 @@ url: /hi/java/calendars/define-weekdays/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project में कैलेंडर कैसे सेट करें और कार्यदिवस निर्धारित करें
 
 इस ट्यूटोरियल में आप प्रोग्रामेटिक रूप से एक MS Project फ़ाइल में **कैसे कैलेंडर सेट करें**, कार्यदिवस निर्धारित करना, और Aspose.Tasks लाइब्रेरी फॉर जावा का उपयोग करके कस्टम कार्य दिवस कॉन्फ़िगर करना सीखेंगे। चाहे आप शेड्यूलिंग इंजन बना रहे हों, ERP सिस्टम के साथ इंटीग्रेट कर रहे हों, या Microsoft Project खोले बिना प्रोजेक्ट प्लान जेनरेट करना चाहते हों, नीचे दिए गए चरण आपको दिखाएंगे कि कैसे एक कैलेंडर बनाएं, दैनिक कार्य घंटे सेट करें, और कुछ ही कोड लाइनों में सप्ताहांत कार्य दिवस जोड़ें।
@@ -210,10 +206,3 @@ A: हाँ, आप `RecurringTask` क्लास का उपयोग क�
 - [Aspose.Tasks for Java के साथ प्रोजेक्ट में कैलेंडर जोड़ें](/tasks/java/calendars/create/)
 - [Aspose.Tasks के साथ कार्य दिवस और कार्य घंटे निर्धारित करें](/tasks/java/calendars/working-hours/)
 - [Aspose.Tasks के साथ कैलेंडर में छुट्टियां जोड़ें और MPP के रूप में सहेजें](/tasks/java/calendars/update-to-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

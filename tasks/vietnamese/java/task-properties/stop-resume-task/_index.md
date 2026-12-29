@@ -9,10 +9,6 @@ url: /vi/java/task-properties/stop-resume-task/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tiếp tục công việc và dừng công việc trong Aspose.Tasks
 
 ## Giới thiệu
@@ -134,10 +130,3 @@ Trong hướng dẫn này, chúng tôi đã trình bày **cách tiếp tục cô
 **Cập nhật lần cuối:** 2026-02-26  
 **Kiểm tra với:** Aspose.Tasks for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

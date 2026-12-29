@@ -13,10 +13,6 @@ url: /th/net/advanced-features/repetition-by-month-week-day/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งการทำซ้ำใน Aspose.Tasks (เดือน, สัปดาห์, วัน)
 
 ## บทนำ
@@ -152,10 +148,3 @@ A5: คุณสามารถอ้างอิงเอกสารโดย�
 **อัปเดตล่าสุด:** 2026-04-01  
 **ทดสอบกับ:** Aspose.Tasks 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

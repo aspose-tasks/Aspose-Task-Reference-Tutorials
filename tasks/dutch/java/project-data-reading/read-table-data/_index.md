@@ -39,10 +39,6 @@ url: /nl/java/project-data-reading/read-table-data/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe tabelvelden op te halen en tabelgegevens te lezen in Aspose.Tasks
 
 ## Introductie
@@ -159,9 +155,3 @@ Door deze stappen te volgen weet je nu hoe je **tabelvelden kunt ophalen** en ta
 - [Hoe projectinformatie lezen uit Microsoft Project met Aspose.Tasks voor Java](/tasks/java/project-properties/read-project-info/)
 - [Microsoft Project-database lezen met Aspose.Tasks voor Java](/tasks/java/project-data-reading/read-project-database/)
 - [Java read access database: Projectgegevens lezen met Aspose.Tasks](/tasks/java/project-data-reading/read-access-database/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

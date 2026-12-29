@@ -8,10 +8,6 @@ url: /java/task-properties/split-task-finish-date/
 date: 2026-02-26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Split Task Finish Date in Aspose.Tasks
 
 ## Introduction
@@ -114,10 +110,3 @@ A: Use `java.time.format.DateTimeFormatter` on the returned `Date` object to dis
 **Last Updated:** 2026-02-26  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

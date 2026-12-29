@@ -10,10 +10,6 @@ url: /hi/java/project-file-operations/set-attributes-new-tasks/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोजेक्ट aspose.tasks कैसे बनाएं – नई टास्क एट्रिब्यूट सेट करें
 
 ## परिचय
@@ -122,10 +118,3 @@ A: बिल्कुल – `NEW_TASK_DURATION`, `NEW_TASK_COST`, और `NEW_T
 **अंतिम अपडेट:** 2026-03-29  
 **परीक्षित संस्करण:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

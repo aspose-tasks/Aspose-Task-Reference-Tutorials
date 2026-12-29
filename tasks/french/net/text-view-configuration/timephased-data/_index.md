@@ -7,10 +7,6 @@ weight: 14
 url: /fr/net/text-view-configuration/timephased-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtrisez la gestion des données chronologiques avec Aspose.Tasks pour .NET
 
 ## Introduction
@@ -96,9 +92,3 @@ Aspose.Tasks est principalement conçu pour le développement .NET. Cependant, s
  En savoir plus sur les licences temporaires[ici](https://purchase.aspose.com/temporary-license/).
 ### Où puis-je trouver la documentation d’Aspose.Tasks pour .NET ?
  Référez-vous au document complet[Documentation](https://reference.aspose.com/tasks/net/) pour des informations détaillées.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /ja/net/view-wbs-code-configuration/wbs-sequences/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET を使用した WBS シーケンスのマスタリング
 
 ## 導入
@@ -80,9 +76,3 @@ WBS シーケンスの管理は効果的なプロジェクト管理にとって�
 訪問[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)コミュニティとつながり、支援を求めます。
 ### 一時ライセンスは利用できますか?
 はい、入手できます[仮免許](https://purchase.aspose.com/temporary-license/)テスト目的のため。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

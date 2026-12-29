@@ -51,10 +51,6 @@ url: /tr/java/currency-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.Tasks'de Para Birimi Özelliklerini Okuma
 
 ## Giriş
@@ -163,9 +159,3 @@ A: Kesinlikle. Aynı API hem *.mpp* hem de *.xml* formatları için çalışır.
 - [java proje özellikleri – Aspose.Tasks for Java kullanarak MPP'den para birimi simgesi çıkarma](/tasks/java/currency/currency-symbols/)
 - [Aspose.Tasks ile MS Project'ten Para Birimi Nasıl Alınır](/tasks/java/currency/currency-codes/)
 - [Project Özellikleri Java – Aspose.Tasks ile Meta Verileri Okuma](/tasks/java/project-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

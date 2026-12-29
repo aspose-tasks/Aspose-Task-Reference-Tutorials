@@ -7,10 +7,6 @@ weight: 10
 url: /zh-hant/net/time-recurrence-configuration/defining-weekdays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks for .NET 中掌握工作日
 
 ## 介紹
@@ -122,9 +118,3 @@ calendar.WeekDays.Add(sunday);
 是的，對工作日的任何修改都會在儲存時反映在專案文件中。
 ### 我可以將 Aspose.Tasks 與其他程式語言一起使用嗎？
 Aspose.Tasks 支援各種程式語言，但此處的範例專門針對 .NET。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

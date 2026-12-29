@@ -68,10 +68,6 @@ url: /ru/java/calendars/read-work-weeks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать рабочие недели из календаря MS с помощью Aspose.Tasks
 
 ## Введение
@@ -184,16 +180,8 @@ for (WorkWeek workWeek : collection) {
 **Тестировано с:** Aspose.Tasks для Java 24.12 (последняя на момент написания)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Добавить календарь в проект с помощью Aspose.Tasks для Java](/tasks/java/calendars/create/)
 - [Получить исключения календаря с Aspose.Tasks – учебник по Java](/tasks/java/calendar-exceptions/retrieve/)
 - [Как установить календарь и определить рабочие дни в MS Project с Aspose.Tasks](/tasks/java/calendars/define-weekdays/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -48,10 +48,6 @@ url: /tr/java/project-properties/write-project-info/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project'te Proje Başlangıç Tarihini Aspose.Tasks for Java ile Ayarlama
 
 ## Giriş
@@ -156,9 +152,3 @@ Artık Aspose.Tasks for Java kullanarak **proje başlangıç tarihini** ayarlama
 - [Aspose.Tasks for Java ile Proje Takvimini Nasıl Ayarlarsınız](/tasks/java/calendars/properties/)
 - [Aspose.Tasks for Java ile Microsoft Project'ten Proje Bilgilerini Nasıl Okursunuz](/tasks/java/project-properties/read-project-info/)
 - [MPP Dosyasını Java'da Yükle - Aspose.Tasks ile Proje Özelliklerini Yönet](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/rate-recurring-tasks/rate-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tỷ lệ dự án MS chính với Aspose.Tasks
 
 ## Giới thiệu
@@ -116,9 +112,3 @@ Trả lời: Hoàn toàn có thể, Aspose.Tasks for .NET hỗ trợ làm việc
 Trả lời: Có, bạn có thể sử dụng bản dùng thử miễn phí Aspose.Tasks dành cho .NET để đánh giá các tính năng và khả năng tương thích của nó với yêu cầu của bạn.
 ### Câu hỏi: Làm cách nào tôi có thể mua giấy phép Aspose.Tasks cho .NET?
  Trả lời: Bạn có thể mua giấy phép Aspose.Tasks cho .NET từ[trang mạng](https://purchase.aspose.com/temporary-license/)cung cấp các tùy chọn cấp phép linh hoạt phù hợp với nhu cầu của bạn.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

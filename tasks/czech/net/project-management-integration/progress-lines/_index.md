@@ -7,10 +7,6 @@ weight: 15
 url: /cs/net/project-management-integration/progress-lines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s MS Project Progress Lines pomocí Aspose.Tasks
 
 ## Úvod
@@ -102,9 +98,3 @@ Odpověď: Rozhodně, Aspose.Tasks je navržen tak, aby se hladce integroval s o
  Odpověď: Ano, užitečné zdroje a pomoc můžete vyhledat na fóru Aspose.Tasks[tady](https://forum.aspose.com/c/tasks/15).
 ### Otázka: Nabízí Aspose.Tasks dočasné licence pro účely hodnocení?
  Odpověď: Ano, můžete získat dočasnou licenci pro vyzkoušení od[tady](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

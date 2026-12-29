@@ -38,10 +38,6 @@ url: /nl/java/resource-assignments/leveling-delay-properties/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak resource‑toewijzing met Aspose.Tasks voor Java
 
 In deze uitgebreide gids leer je **how to create resource assignment aspotasks** gebruiken met de Aspose.Tasks bibliotheek voor Java. Of je nu een aangepaste planningsengine bouwt, bulk‑projectupdates automatiseert, of gewoon Microsoft Project‑bestanden moet manipuleren zonder de desktop‑applicatie, het beheersen van deze stappen stelt je in staat om je projectgegevens nauwkeurig en volledig controleerbaar te houden.
@@ -174,11 +170,3 @@ A: Vraag een tijdelijke licentie aan via de [temporary license page](https://pur
 - [Maak resource‑toewijzingen in Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Beheer toewijzingsbudget Java met Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Hoe stop je een toewijzing en hervat je resource‑toewijzingen in Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

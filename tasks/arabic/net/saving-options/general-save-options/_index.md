@@ -7,10 +7,6 @@ weight: 17
 url: /ar/net/saving-options/general-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان خيارات حفظ مشروع MS لـ Aspose.Tasks
 
 ## مقدمة
@@ -74,9 +70,3 @@ project.Save("Your Document Directory/UsingSpreadsheet2003SaveOptions_out.xml", 
  ج: التراخيص المؤقتة متاحة لأغراض التقييم[هنا](https://purchase.aspose.com/temporary-license/).
 ### س: أين يمكنني طلب الدعم للاستفسارات المتعلقة بـ Aspose.Tasks؟
  ج: يمكنك الانضمام إلى منتدى مجتمع Aspose.Tasks[هنا](https://forum.aspose.com/c/tasks/15)للحصول على المساعدة من الخبراء وزملائهم المطورين.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

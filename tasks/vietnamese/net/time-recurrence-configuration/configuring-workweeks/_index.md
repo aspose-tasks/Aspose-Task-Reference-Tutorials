@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/time-recurrence-configuration/configuring-workweeks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững cấu hình tuần làm việc trong Aspose.Tasks
 
 ## Giới thiệu
@@ -96,9 +92,3 @@ Mặc dù Aspose.Tasks cung cấp khả năng nhập/xuất mạnh mẽ nhưng c
 Kể từ phiên bản hiện tại, không có giới hạn được xác định trước về số tuần làm việc mà bạn có thể định cấu hình trong một dự án.
 ### Có mẫu dựng sẵn nào cho các tuần làm việc thông thường không?
 Có, Aspose.Tasks bao gồm mẫu lịch tiêu chuẩn mà bạn có thể sử dụng làm điểm bắt đầu cho dự án của mình.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

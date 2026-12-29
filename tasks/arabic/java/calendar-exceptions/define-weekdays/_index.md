@@ -73,10 +73,6 @@ url: /ar/java/calendar-exceptions/define-weekdays/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # جدولة أيام غير العمل – إنشاء تقويم مشروع Aspose
 
 ### مقدمة
@@ -206,10 +202,3 @@ project.save(dataDir + "project.xml", SaveFileFormat.Xml);
 - [إضافة تقويم إلى المشروع باستخدام Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [إنشاء استثناء تقويم Aspose for Java](/tasks/java/calendar-exceptions/add-remove/)
 - [كيفية تعيين التقويم وتحديد أيام الأسبوع في MS Project باستخدام Aspose.Tasks](/tasks/java/calendars/define-weekdays/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

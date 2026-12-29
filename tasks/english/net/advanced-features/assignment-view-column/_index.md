@@ -8,10 +8,6 @@ url: /net/advanced-features/assignment-view-column/
 date: 2026-03-19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Multiple Custom Columns to Assignment View in Aspose.Tasks
 
 ## Introduction
@@ -142,10 +138,3 @@ The second parameter of the `AssignmentViewColumn` constructor controls the colu
 **Last Updated:** 2026-03-19  
 **Tested With:** Aspose.Tasks 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

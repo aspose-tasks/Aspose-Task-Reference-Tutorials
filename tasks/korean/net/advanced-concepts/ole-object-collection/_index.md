@@ -9,10 +9,6 @@ url: /ko/net/advanced-concepts/ole-object-collection/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 OLE 객체의 포함된 파일 추출
 
 ## 소개
@@ -129,10 +125,3 @@ A: Aspose.Tasks 포럼 [here](https://forum.aspose.com/c/tasks/15)에서 지원�
 **마지막 업데이트:** 2026-03-14  
 **테스트 환경:** Aspose.Tasks 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /nl/java/task-baselines/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Taakbaseline
 
 ## Introductie
@@ -187,11 +183,3 @@ Leer hoe je taakbaselines efficiënt beheert in MS Project met Aspose.Tasks voor
 - [Projectmanagement baseline – Taakplanning met Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Hoe baseline‑duur instellen in Aspose.Tasks voor Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Maak MPP‑project Java – Taakvoortgang wijzigen met Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

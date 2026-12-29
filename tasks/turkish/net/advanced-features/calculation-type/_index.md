@@ -10,10 +10,6 @@ url: /tr/net/advanced-features/calculation-type/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te Hesaplama Türünü Nasıl Ayarlarsınız
 
 ## Giriş
@@ -133,10 +129,3 @@ A5: Kapsamlı rehberlik ve destek için [Aspose.Tasks for .NET](https://referenc
 **Son Güncelleme:** 2026-03-24  
 **Test Edilen:** Aspose.Tasks for .NET (latest release)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

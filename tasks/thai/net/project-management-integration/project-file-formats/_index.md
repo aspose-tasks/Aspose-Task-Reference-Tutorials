@@ -7,10 +7,6 @@ weight: 18
 url: /th/net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้การจัดการไฟล์ MS Project ด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -58,9 +54,3 @@ Console.WriteLine("ProjectFileFormat: " + info.ProjectFileFormat);
 ตอบ: ได้ คุณสามารถทำงานกับฟิลด์โปรเจ็กต์แบบกำหนดเองได้โดยใช้ Aspose.Tasks และดำเนินการต่างๆ เช่น การเพิ่ม อัปเดต หรือลบฟิลด์แบบกำหนดเองได้
 ### ถาม: ฉันสามารถสร้างรายงานโปรเจ็กต์โดยใช้ Aspose.Tasks ได้หรือไม่
 ตอบ: ได้ Aspose.Tasks ช่วยให้คุณสร้างรายงานโครงการประเภทต่างๆ ได้โดยใช้โปรแกรม
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

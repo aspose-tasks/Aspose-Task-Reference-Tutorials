@@ -52,10 +52,6 @@ url: /cs/java/calendar-exceptions/add-remove/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odstranit výjimku v kalendáři projektu pomocí Aspose.Tasks pro Java
 
 ## Úvod
@@ -182,10 +178,3 @@ Správa výjimek kalendáře je nezbytná pro realistické časové plány proje
 - [Vytvořit kalendář projektu Aspose – Definovat pracovní dny pro výjimky kalendáře](/tasks/java/calendar-exceptions/define-weekdays/)
 - [Načíst výjimky kalendáře pomocí Aspose.Tasks – tutoriál asp tasks java](/tasks/java/calendar-exceptions/retrieve/)
 - [Přidat kalendář do projektu pomocí Aspose.Tasks pro Java](/tasks/java/calendars/create/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

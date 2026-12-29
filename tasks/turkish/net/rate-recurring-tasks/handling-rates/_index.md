@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/rate-recurring-tasks/handling-rates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET ile MS Project Oranlarını Yönetme
 
 ## giriiş
@@ -83,9 +79,3 @@ C: Kesinlikle! Aspose.Tasks mevcut oranları değiştirmenize, yeni oranlar ekle
 C: Evet, belirli proje gereksinimlerini karşılamak için Aspose.Tasks'ı kullanarak özel oran hesaplamaları uygulayabilirsiniz.
 ### S: Aspose.Tasks kullanıcıları için bir topluluk forumu veya destek mevcut mu?
  C: Evet, ziyaret edebilirsiniz[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15)yardım istemek ve diğer kullanıcılarla etkileşimde bulunmak için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

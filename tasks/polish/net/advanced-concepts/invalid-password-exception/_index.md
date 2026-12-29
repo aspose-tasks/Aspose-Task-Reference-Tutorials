@@ -10,10 +10,6 @@ url: /pl/net/advanced-concepts/invalid-password-exception/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obsłużyć wyjątek nieprawidłowego hasła w Aspose.Tasks
 
 W tym przewodniku dowiesz się **jak obsłużyć wyjątek nieprawidłowego hasła** podczas pracy z Aspose.Tasks dla .NET. Wyjątki są naturalną częścią programowania, ale ich prawidłowa obsługa zapewnia stabilność aplikacji i zadowolenie użytkowników. Gdy plik projektu jest zabezpieczony hasłem, Aspose.Tasks zgłasza `InvalidPasswordException`. Pokażemy dokładne kroki, które pozwolą Ci przechwycić i zarządzać tą sytuacją w elegancki sposób.
@@ -135,10 +131,3 @@ O: Tak, ten sam wzorzec `try/catch` działa we wszystkich obsługiwanych środow
 **Ostatnia aktualizacja:** 2026-03-08  
 **Testowano z:** Aspose.Tasks 24.11 dla .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

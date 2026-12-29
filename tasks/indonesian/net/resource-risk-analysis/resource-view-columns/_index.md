@@ -7,10 +7,6 @@ weight: 17
 url: /id/net/resource-risk-analysis/resource-view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Kolom Tampilan Sumber Daya Proyek MS di Aspose.Tasks
 
 ## Perkenalan
@@ -100,9 +96,3 @@ Tentu saja, Aspose.Tasks menyediakan opsi pemformatan ekstensif untuk menyempurn
 Ya, Anda dapat memperbarui dan membuat ulang tampilan kustom setiap kali data proyek yang mendasarinya berubah.
 ### Apakah Aspose.Tasks mendukung pengembangan lintas platform?
 Aspose.Tasks untuk .NET terutama menargetkan platform .NET, namun ada juga versi yang tersedia untuk Java dan platform lainnya.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /cs/java/formulas/evaluation-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat rozšířený atribut ve formulích Aspose.Tasks
 
 ## Úvod
@@ -163,11 +159,3 @@ Postupem těchto kroků jste se naučili, jak **vytvořit objekt projektu**, **p
 - [Vlastní sloupce a rozšířené atributy v Java řízení projektů](/tasks/java/project-management/extended-attributes/)
 - [Čtení rozšířených atributů úkolů s Aspose.Tasks pro Java](/tasks/java/task-properties/extended-task-attributes/)
 - [Jak používat Aspose.Tasks pro Java – Přidat rozšířené atributy k přiřazením zdrojů](/tasks/java/resource-assignments/add-extended-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

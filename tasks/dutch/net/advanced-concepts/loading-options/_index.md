@@ -20,10 +20,6 @@ Check that we kept all links unchanged.
 
 Now produce final output with all translated content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projectbestand importeren – Opties voor laden in Aspose.Tasks
 
 ## Inleiding
@@ -195,10 +191,3 @@ A: Aspose.Tasks ontvangt regelmatige updates die functies toevoegen, de prestati
 **Laatst bijgewerkt:** 2026-03-08  
 **Getest met:** Aspose.Tasks 24.11 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

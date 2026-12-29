@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/vba-module-reference/vba-module-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBA-modulekenmerken beheersen in Aspose.Tasks
 
 ## Invoering
@@ -69,9 +65,3 @@ Concluderend stelt Aspose.Tasks voor .NET ontwikkelaars in staat om efficiënt m
  A: Ja, u heeft toegang tot een gratis proefperiode[hier](https://releases.aspose.com/).
 ### Vraag: Waar kan ik ondersteuning zoeken voor Aspose.Tasks voor .NET?
  A: Bezoek de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) Voor ondersteuning.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

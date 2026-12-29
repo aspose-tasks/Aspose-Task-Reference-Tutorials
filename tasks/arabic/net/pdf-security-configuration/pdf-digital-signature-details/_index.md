@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/pdf-security-configuration/pdf-digital-signature-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قم بتكوين التوقيع الرقمي لـ MS Project PDF باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -90,9 +86,3 @@ project.Save(DataDir + "WorkWithPdfEncryptionDetails_out.pdf", options);
 ج: لا، بمجرد تطبيق التوقيع الرقمي على ملف PDF، لا يمكن إزالته أو تحديثه. ومع ذلك، يمكنك إضافة توقيعات إضافية إذا لزم الأمر.
 ### س: هل هناك أي قيود على حجم أو تعقيد ملف Microsoft Project؟
 ج: يمكن لـ Aspose.Tasks التعامل مع ملفات Microsoft Project ذات الأحجام والتعقيدات المختلفة دون قيود. ومع ذلك، قد يختلف الأداء وفقًا للأجهزة والموارد المتاحة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

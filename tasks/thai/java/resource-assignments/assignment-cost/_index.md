@@ -54,10 +54,6 @@ url: /th/java/resource-assignments/assignment-cost/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคำนวณส่วนเบี่ยงเบนและจัดการค่าใช้จ่ายการมอบหมายด้วย Aspose.Tasks
 
 ## บทนำ
@@ -176,15 +172,8 @@ A: ไลบรารีเก็บค่าตัวเลขดิบ; คุ
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [จัดการงบประมาณการมอบหมาย Java ด้วย Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [จัดการต้นทุนทรัพยากร MS Project ด้วย Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [สร้างการมอบหมายทรัพยากรใน Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

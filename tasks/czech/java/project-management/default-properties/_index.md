@@ -37,10 +37,6 @@ url: /cs/java/project-management/default-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst soubor MPP v Javě – Spravovat vlastnosti projektu pomocí Aspose.Tasks
 
 ## Úvod
@@ -160,15 +156,8 @@ V tomto tutoriálu jsme si ukázali, jak **načíst soubor MPP v Javě** projekt
 **Testováno s:** Aspose.Tasks for Java 24.12 (nejnovější v době psaní)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Nastavit datum zahájení projektu v MS Project pomocí Aspose.Tasks pro Java](/tasks/java/project-properties/write-project-info/)
 - [Jak nastavit kalendář projektu pomocí Aspose.Tasks pro Java](/tasks/java/calendars/properties/)
 - [Jak vytvořit soubor MPP – Vytvořit a uložit prázdný projekt ve formátu MPP pomocí Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

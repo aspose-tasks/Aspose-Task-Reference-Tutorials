@@ -11,10 +11,6 @@ url: /hi/java/task-properties/parent-child-tasks/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में प्रोजेक्ट की शुरूआती तिथि सेट करें और पैरेंट व चाइल्ड टास्क प्रबंधित करें
 
 ## Introduction
@@ -160,10 +156,3 @@ A: सभी हालिया संस्करण (2022‑2026) MPP के �
 **Last Updated:** 2026-02-23  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

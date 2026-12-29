@@ -7,10 +7,6 @@ weight: 10
 url: /ru/net/outline-code-page-settings/outline-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление кодами структуры проекта в Aspose.Tasks для .NET
 
 ## Введение
@@ -77,9 +73,3 @@ foreach (var task in project.RootTask.SelectAllChildTasks())
 О: Да, вы можете скачать бесплатную пробную версию Aspose.Tasks с сайта, чтобы оценить ее возможности и возможности.
 ### Вопрос: Где я могу получить поддержку для Aspose.Tasks?
  О: Вы можете получить поддержку Aspose.Tasks, посетив форум по адресу[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15).## Полный исходный код
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

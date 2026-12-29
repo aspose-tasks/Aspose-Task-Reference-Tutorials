@@ -7,10 +7,6 @@ weight: 13
 url: /th/net/advanced-features/working-with-assignment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานกับ Assignment ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -115,9 +111,3 @@ A4: ได้ ดังที่แสดงในบทช่วยสอนน
 ### คำถามที่ 5: ฉันจะรับการสนับสนุนสำหรับแบบสอบถามที่เกี่ยวข้องกับ Aspose.Tasks ได้ที่ไหน
 
 A5: คุณสามารถค้นหาการสนับสนุนได้ที่[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15) ที่ซึ่งผู้เชี่ยวชาญและสมาชิกในชุมชนมีส่วนร่วมอย่างแข็งขันในการอภิปราย
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

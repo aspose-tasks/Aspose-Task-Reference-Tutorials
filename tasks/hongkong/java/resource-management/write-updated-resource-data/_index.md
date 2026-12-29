@@ -48,10 +48,6 @@ url: /zh-hant/java/resource-management/write-updated-resource-data/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspise.Tasks for Java 中更新多個資源
 
 ## 簡介
@@ -180,15 +176,8 @@ A: 在儲存專案前，於每個 `Resource` 物件設定 `Resource.Group` 屬�
 **測試環境：** Aspose.Tasks for Java 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.Tasks for Java 為專案新增資源](/tasks/java/resource-management/create-resources/)
 - [使用 Aspose.Tasks for Java 管理 MS Project 資源成本](/tasks/java/resource-management/resource-cost/)
 - [如何使用 Aspose.Tasks for Java 將 MPP 匯出至 Excel](/tasks/java/project-file-operations/save-data-to-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /zh/net/time-recurrence-configuration/configuring-workweeks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Tasks 中的工作周配置
 
 ## 介绍
@@ -96,9 +92,3 @@ foreach (var workWeek in calendar.WorkWeeks)
 截至当前版本，您可以在项目中配置的工作周数没有预定义的限制。
 ### 是否有常见工作周的内置模板？
 是的，Aspose.Tasks 包含一个标准日历模板，您可以将其用作项目的起点。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

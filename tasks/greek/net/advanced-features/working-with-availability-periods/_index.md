@@ -14,10 +14,6 @@ url: /el/net/advanced-features/working-with-availability-periods/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Πόρου στο Έργο και Ορισμός Διαθεσιμότητας στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -139,10 +135,3 @@ A5: Ναι, προσωρινές άδειες είναι διαθέσιμες [h
 **Τελευταία Ενημέρωση:** 2026-04-06  
 **Δοκιμάστηκε Με:** Aspose.Tasks for .NET (τελευταία σταθερή έκδοση)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

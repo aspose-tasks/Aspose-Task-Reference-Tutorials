@@ -7,10 +7,6 @@ weight: 14
 url: /vi/net/resource-risk-analysis/resource-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các loại tài nguyên trong Aspose.Tasks
 
 ## Giới thiệu
@@ -66,9 +62,3 @@ Trả lời: Có, Aspose.Tasks hỗ trợ nhiều định dạng khác nhau, bao
  Đáp: Có, bạn có thể mua giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
 ### Câu hỏi: Aspose.Tasks cho .NET có cung cấp tài liệu để tham khảo không?
  A: Có, bạn có thể tìm tài liệu[đây](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /de/java/project-data-reading/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbinden mit Project Online und MS Project-Dateien in Java
 
 ## Einführung
@@ -179,10 +175,3 @@ A: Rufen Sie das `Table`‑Objekt ab und iterieren Sie über dessen `Rows`‑Sam
 - [Wie man Tabellenspalten abruft und Tabellendaten in Aspose.Tasks liest](/tasks/java/project-data-reading/read-table-data/)
 - [Wie man Gruppendefinitionsdaten in Aspose.Tasks liest](/tasks/java/project-data-reading/read-group-definition/)
 - [Wie man MPP‑Dateien in Java liest – Aspose Tasks Tutorial](/tasks/java/project-data-reading/read-password-protected/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /hi/net/advanced-features/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सेट कैलकुलेशन मोड – Aspose.Tasks उन्नत सुविधाएँ
 
 ## Introduction
@@ -136,13 +132,6 @@ Aspose.Tasks for .NET की शक्ति को आवर्ती टास
 Aspose.Tasks for .NET में कैलकुलेशन मोड को प्रभावी ढंग से कैसे प्रबंधित करें, सीखें, जिससे प्रोजेक्ट शेड्यूलिंग और टास्क निर्भरताओं को सुव्यवस्थित किया जा सके।
 ### [Aspose.Tasks में कैलकुलेशन टाइप](./calculation-type/)
 Aspose.Tasks लाइब्रेरी में Calculation Type के साथ .NET प्रोजेक्ट्स में वैल्यू कैलकुलेशन को कैसे कस्टमाइज़ करें, सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## अक्सर पूछे जाने वाले प्रश्न
 

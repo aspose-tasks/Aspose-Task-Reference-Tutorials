@@ -7,10 +7,6 @@ weight: 15
 url: /sv/net/project-management-integration/progress-lines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera MS Project Progress Lines med Aspose.Tasks
 
 ## Introduktion
@@ -102,9 +98,3 @@ S: Absolut, Aspose.Tasks är designat för att sömlöst integreras med andra .N
  S: Ja, du kan hitta användbara resurser och söka hjälp på Aspose.Tasks-forumet[här](https://forum.aspose.com/c/tasks/15).
 ### F: Erbjuder Aspose.Tasks tillfälliga licenser för utvärderingssyften?
  S: Ja, du kan få en tillfällig licens för utvärdering från[här](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

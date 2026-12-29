@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/time-recurrence-configuration/weekday-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение будней в Aspose.Tasks
 
 ## Введение
@@ -101,9 +97,3 @@ foreach (var weekDay in weekDaysArray)
  О: Обратитесь к[Документация Aspose.Tasks для .NET](https://reference.aspose.com/tasks/net/) для получения подробной информации.
 ### Вопрос: Как получить временную лицензию на Aspose.Tasks для .NET?
  О: Вы можете приобрести временную лицензию на сайте[страница временной лицензии](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

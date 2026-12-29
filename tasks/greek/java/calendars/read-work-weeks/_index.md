@@ -68,10 +68,6 @@ url: /el/java/calendars/read-work-weeks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε τις εβδομάδες εργασίας από το ημερολόγιο MS με το Aspose.Tasks
 
 ## Εισαγωγή
@@ -182,16 +178,8 @@ for (WorkWeek workWeek : collection) {
 **Δοκιμάστηκε με:** Aspose.Tasks for Java 24.12 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Προσθήκη ημερολογίου στο έργο με Aspose.Tasks για Java](/tasks/java/calendars/create/)
 - [Ανάκτηση εξαιρέσεων ημερολογίου με Aspose.Tasks – μάθημα Java](/tasks/java/calendar-exceptions/retrieve/)
 - [Πώς να ορίσετε ημερολόγιο και ημέρες εβδομάδας στο MS Project με Aspose.Tasks](/tasks/java/calendars/define-weekdays/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /vi/java/task-properties/handle-priorities/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý các ưu tiên nhiệm vụ trong Aspose.Tasks
 
 ## Giới thiệu
@@ -62,9 +58,3 @@ Có, Aspose.Tasks for Java phù hợp cho cả ứng dụng máy tính để bà
  Có, bạn có thể lấy giấy phép tạm thời[đây](https://purchase.aspose.com/temporary-license/).
 ### Hỏi: Tôi có thể tìm tài liệu chi tiết ở đâu?
  Tham khảo tài liệu[đây](https://reference.aspose.com/tasks/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /ar/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # توفر موارد المشروع: مجموعة فترات التوفر في Aspose.Tasks
 
 إدارة **توفر موارد المشروع** هي جزء أساسي من التخطيط الناجح للمشروعات. في هذا الدرس ستتعلم **كيفية إدارة التوفر** للموارد باستخدام Aspose.Tasks for .NET API، خطوة بخطوة، بدءًا من تحميل المشروع وحتى نسخ الفترات بين الموارد.
@@ -170,10 +166,3 @@ otherResource.AvailabilityPeriods.Remove(period2013);
 **آخر تحديث:** 2026-03-21  
 **تم الاختبار مع:** Aspose.Tasks for .NET (أحدث إصدار)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

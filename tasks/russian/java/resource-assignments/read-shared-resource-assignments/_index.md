@@ -35,10 +35,6 @@ url: /ru/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение назначений общих ресурсов в Aspose.Tasks
 
 ## Введение
@@ -134,15 +130,8 @@ Double units = resource.get(Rsc.PEAK_UNITS);
 **Тестировано с:** Aspose.Tasks for Java 24.12  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как изменить назначения – чтение общих ресурсов с Aspose](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Создание назначений ресурсов в Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Как добавить заметки к назначениям ресурсов в Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

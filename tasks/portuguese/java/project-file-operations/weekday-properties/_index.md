@@ -10,10 +10,6 @@ url: /pt/java/project-file-operations/weekday-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alterar Dias Por Mês com as Propriedades de Dia da Semana do Aspose.Tasks
 
 ## Introdução
@@ -123,10 +119,3 @@ A: Sim, você pode baixar uma versão de avaliação gratuita do Aspose.Tasks fo
 **Última Atualização:** 2026-03-29  
 **Testado Com:** Aspose.Tasks for Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

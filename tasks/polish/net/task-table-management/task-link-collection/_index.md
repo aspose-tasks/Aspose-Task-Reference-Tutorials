@@ -7,10 +7,6 @@ weight: 19
 url: /pl/net/task-table-management/task-link-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa łączy zadań w Aspose.Tasks
 
 ## Wstęp
@@ -91,9 +87,3 @@ Obecnie Aspose.Tasks obsługuje standardowe typy łączy zadań, a niestandardow
 Aspose.Tasks może efektywnie obsługiwać duże pliki projektu przy minimalnym wpływie na wydajność.
 ### Czy istnieje forum społecznościowe dla wsparcia Aspose.Tasks?
  Tak, możesz znaleźć wsparcie i nawiązać kontakt ze społecznością na stronie[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

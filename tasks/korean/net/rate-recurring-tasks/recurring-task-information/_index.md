@@ -7,10 +7,6 @@ weight: 13
 url: /ko/net/rate-recurring-tasks/recurring-task-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 반복 작업 정보 추출
 
 ## 소개
@@ -68,9 +64,3 @@ A: 예, Aspose.Tasks는 MPP, XML, CSV와 같은 다양한 프로젝트 파일 �
  A: 문서를 찾을 수 있습니다.[여기](https://reference.aspose.com/tasks/net/).
 ### Q: Aspose.Tasks for .NET에 대한 기술 지원은 어떻게 받을 수 있나요?
  A: Aspose.Tasks 포럼에서 기술 지원을 받을 수 있습니다.[여기](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

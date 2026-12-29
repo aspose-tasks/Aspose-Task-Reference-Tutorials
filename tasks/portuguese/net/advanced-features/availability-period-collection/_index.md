@@ -11,10 +11,6 @@ url: /pt/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Disponibilidade de Recursos do Projeto: Coleção de Períodos de Disponibilidade no Aspose.Tasks
 
 Gerenciar **a disponibilidade de recursos do projeto** é uma parte essencial do planejamento bem‑sucedido. Neste tutorial você aprenderá **como gerenciar a disponibilidade** dos recursos usando a API Aspose.Tasks para .NET, passo a passo, desde o carregamento de um projeto até a cópia de períodos entre recursos.
@@ -171,10 +167,3 @@ Neste guia abordamos tudo o que você precisa saber para gerenciar **a disponibi
 **Última atualização:** 2026-03-21  
 **Testado com:** Aspose.Tasks para .NET (última versão)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /es/java/task-baselines/create-task-baseline/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar una tarea a un proyecto en Java y establecer una línea base
 
 ## Introducción
@@ -163,11 +159,3 @@ Al seguir estos pasos has aprendido cómo **agregar una tarea al proyecto** en J
 - [Cómo crear un proyecto aspose.tasks – Establecer nuevos atributos de tarea](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Cómo establecer la duración de la línea base en Aspose.Tasks para Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Crear tareas Aspose Java – Propiedades de la tarea](/tasks/java/task-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

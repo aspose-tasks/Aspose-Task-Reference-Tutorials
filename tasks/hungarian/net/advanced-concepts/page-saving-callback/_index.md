@@ -10,10 +10,6 @@ url: /hu/net/advanced-concepts/page-saving-callback/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Page mentési visszahívás implementálása az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -145,10 +141,3 @@ A: Látogasson el az [Aspose.Tasks fórumra](https://forum.aspose.com/c/tasks/15
 **Utoljára frissítve:** 2026-03-16  
 **Tesztelt verzió:** Aspose.Tasks 24.12 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

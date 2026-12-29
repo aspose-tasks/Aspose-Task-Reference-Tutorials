@@ -51,10 +51,6 @@ url: /nl/java/task-baselines/create-task-baseline/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe taak toevoegen aan project in Java en een baseline instellen
 
 ## Introductie
@@ -164,11 +160,3 @@ Door deze stappen te volgen heb je geleerd hoe je **taak toevoegt aan project** 
 - [Hoe project maken aspose.tasks – Nieuwe taak‑attributen instellen](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Hoe baseline‑duur instellen in Aspose.Tasks voor Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Taken maken Aspose Java – Taakeigenschappen](/tasks/java/task-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

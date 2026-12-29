@@ -7,10 +7,6 @@ weight: 18
 url: /id/net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Penanganan File Proyek MS dengan Aspose.Tasks
 
 ## Perkenalan
@@ -58,9 +54,3 @@ J: Tentu saja, Aspose.Tasks menyediakan fungsionalitas luas untuk memanipulasi d
 J: Ya, Anda dapat bekerja dengan bidang proyek khusus menggunakan Aspose.Tasks dan melakukan operasi seperti menambah, memperbarui, atau menghapus bidang khusus.
 ### T: Bisakah saya membuat laporan proyek menggunakan Aspose.Tasks?
 J: Ya, Aspose.Tasks memungkinkan Anda membuat berbagai jenis laporan proyek secara terprogram.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

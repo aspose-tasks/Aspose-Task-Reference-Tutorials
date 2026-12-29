@@ -7,10 +7,6 @@ weight: 19
 url: /zh-hant/net/project-management-integration/project-file-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中檢索 MS 專案文件信息
 
 ## 介紹
@@ -64,9 +60,3 @@ Console.WriteLine("ProjectFileFormat: " + info.ProjectFileFormat);
 是的，您可以免費試用 Aspose.Tasks[這裡](https://releases.aspose.com/).
 ### 我可以在哪裡獲得 Aspose.Tasks 的支援？
 您可以透過以下方式獲得對 Aspose.Tasks 的支持[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15).## 完整原始碼
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

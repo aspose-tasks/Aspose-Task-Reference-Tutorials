@@ -15,10 +15,6 @@ url: /nl/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Instellen van werktijden in Aspose.Tasks Kalenderverzameling
 
 In deze tutorial leer je hoe je **werktijden instelt** en kalenderverzamelingen beheert met Aspose.Tasks voor .NET. Kalenders definiëren werkdagen, feestdagen en uitzonderingen, dus door ze onder de knie te krijgen kun je projectplanningen nauwkeurig beheersen. We laten ook zien hoe je kalenders uit Microsoft Project importeert, een kalender uit een project verwijdert en een kalender op naam opvraagt.
@@ -211,10 +207,3 @@ A: Ja—taken die gekoppeld zijn aan een kalender weerspiegelen de bijgewerkte w
 **Last Updated:** 2026-04-13  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

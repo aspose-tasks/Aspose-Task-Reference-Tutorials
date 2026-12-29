@@ -7,10 +7,6 @@ weight: 17
 url: /cs/java/task-properties/handle-priorities/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládněte priority úkolů v Aspose.Tasks
 
 ## Úvod
@@ -62,9 +58,3 @@ Ano, Aspose.Tasks for Java je vhodný pro desktopové i webové aplikace.
  Ano, můžete získat dočasné licence[tady](https://purchase.aspose.com/temporary-license/).
 ### Otázka: Kde najdu podrobnou dokumentaci?
  Viz dokumentace[tady](https://reference.aspose.com/tasks/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

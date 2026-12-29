@@ -7,10 +7,6 @@ weight: 15
 url: /pl/net/tasks-project-management/field-helper/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pomocnik terenowy Integracja projektu MS w Aspose.Tasks
 
 ## Wstęp
@@ -80,9 +76,3 @@ O: Tak, Aspose.Tasks dla .NET jest zaprojektowany do współpracy z różnymi we
 ### P5: Gdzie mogę kupić licencję na Aspose.Tasks dla .NET?
 
  Odp.: Możesz kupić licencję na Aspose.Tasks dla .NET ze strony internetowej Aspose[Tutaj](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/view-wbs-code-configuration/view-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks .NET ile Zahmetsiz MS Proje Görünümleri Yönetimi
 
 ## giriiş
@@ -101,9 +97,3 @@ Evet, ücretsiz deneme sürümüne erişebilirsiniz[Burada](https://releases.asp
  Aspose.Tasks topluluğuyla etkileşime geçin[forum](https://forum.aspose.com/c/tasks/15) Herhangi bir sorunuz veya yardımınız için.
 ### Aspose.Tasks için geçici lisanslar mevcut mu?
  Evet, geçici lisansları keşfedin[Burada](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

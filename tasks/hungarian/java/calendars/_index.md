@@ -56,10 +56,6 @@ url: /hu/java/calendars/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Naptárak
 
 ## Bevezetés
@@ -198,10 +194,3 @@ V: Minden legújabb verzió (20.10 és újabb) támogatja a teljes hétköznap A
 - [Naptár hozzáadása projekthez az Aspose.Tasks for Java használatával](/tasks/java/calendars/create/)
 - [Munkanapok és munkaórák meghatározása az Aspose.Tasks segítségével](/tasks/java/calendars/working-hours/)
 - [Egyedi naptárkivétel létrehozása az Aspose.Tasks for Java használatával](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

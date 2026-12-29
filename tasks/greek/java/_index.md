@@ -70,10 +70,6 @@ url: /el/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία διαγράμματος gantt java με Aspose.Tasks for Java οδηγός
 
 Σε αυτόν τον ολοκληρωμένο οδηγό θα μάθετε πώς να **create gantt chart java** και επίσης πώς να διαχειρίζεστε τα ημερολόγια έργων χρησιμοποιώντας το Aspose.Tasks for Java. Είτε δημιουργείτε μια ολοκαίνουργια λύση διαχείρισης έργων είτε επεκτείνετε μια υπάρχουσα εφαρμογή, το API σας επιτρέπει να ορίζετε εργάσιμες ημέρες, αργίες, εξαιρέσεις και ρυθμίσεις οπτικού διαγράμματος Gantt προγραμματιστικά. Θα ολοκληρώσετε το tutorial με ένα πλήρως λειτουργικό διάγραμμα Gantt που μπορεί να αποδοθεί ή να εξαχθεί σε δευτερόλεπτα.
@@ -224,10 +220,3 @@ A: Η επίσημη τεκμηρίωση φιλοξενείται στην ισ
 - [Πώς να χρησιμοποιήσετε το Aspose.Tasks για ανάκτηση πληροφοριών ημερολογίου MS Project](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Αντικατάσταση ημερολογίου στο Aspose.Tasks – Προσθήκη ημερολογίου MS Project](/tasks/java/project-file-operations/replace-calendar/)
 - [Δημιουργία νέας δραστηριότητας και ορισμός καταλόγου δεδομένων χρησιμοποιώντας το Aspose.Tasks for Java](/tasks/java/project-configuration/configure-gantt-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

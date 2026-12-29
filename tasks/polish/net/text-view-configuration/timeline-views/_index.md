@@ -7,10 +7,6 @@ weight: 13
 url: /pl/net/text-view-configuration/timeline-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie widoków osi czasu projektu w Aspose.Tasks
 
 ## Wstęp
@@ -82,9 +78,3 @@ Absolutnie! Aspose.Tasks zapewnia elastyczność dostosowywania wyglądu każdeg
  Tak, możesz skorzystać z bezpłatnego okresu próbnego[Tutaj](https://releases.aspose.com/).
 ### Jak uzyskać tymczasową licencję na Aspose.Tasks?
  Uzyskaj tymczasową licencję[Tutaj](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

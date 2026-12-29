@@ -56,10 +56,6 @@ url: /el/java/calendars/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ημερολόγια
 
 ## Εισαγωγή
@@ -205,10 +201,3 @@ Ready to update calendars to MPP format? [Explore the tutorial](./update-to-mpp/
 - [Προσθήκη ημερολογίου σε έργο με Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Καθορισμός εργάσιμων ημερών & εργάσιμων ωρών με Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [Δημιουργία προσαρμοσμένων εξαιρέσεων ημερολογίου με Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

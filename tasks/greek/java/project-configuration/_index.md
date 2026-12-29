@@ -62,10 +62,6 @@ url: /el/java/project-configuration/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αρχείων MPP με το API διαχείρισης έργων Aspose.Tasks
 
 ## Εισαγωγή
@@ -107,25 +103,25 @@ weight: 26
 
 **GanttChartView** είναι η κλάση που ελέγχει την εμφάνιση του διαγράμματος Gantt σε ένα έργο Aspose.Tasks. Μάθετε την τέχνη της διαμόρφωσης προβολών διαγράμματος Gantt στο Aspose.Tasks χρησιμοποιώντας Java. Σε αυτό το tutorial, θα σας καθοδηγήσουμε στη προσαρμογή της οπτικής αναπαράστασης του έργου σας, συμπεριλαμβανομένων των χρωμάτων μπαρών, γραμματοσειρών και ρυθμίσεων κλίμακας χρόνου, ώστε τα διαγράμματα Gantt να μεταφέρουν ακριβώς τις πληροφορίες που χρειάζεστε.
 
-Έτοιμοι για το πρώτο βήμα; [Configure Gantt Chart View Tutorial]({{< relref "configure-gantt-chart" >}})
+Έτοιμοι για το πρώτο βήμα; [Configure Gantt Chart View Tutorial](configure-gantt-chart/)
 
 ## Πώς να δημιουργήσετε κενό αρχείο MS Project στο Aspose.Tasks
 
 `Project` είναι η βασική κλάση που αντιπροσωπεύει ένα αρχείο Microsoft Project στο Aspose.Tasks. Ξεκινήστε το ταξίδι σας για αποτελεσματικό χειρισμό αρχείων Microsoft Project σε Java. Αυτό το tutorial παρέχει απλά βήματα για τη δημιουργία κενών αρχείων MS Project (MPP) χρησιμοποιώντας το Aspose.Tasks, θέτοντας τη βάση για οποιαδήποτε λύση διαχείρισης έργων.
 
-Έτοιμοι να δημιουργήσετε το κενό αρχείο έργου σας; [Create Empty MS Project File Tutorial]({{< relref "create-empty-project-file" >}})
+Έτοιμοι να δημιουργήσετε το κενό αρχείο έργου σας; [Create Empty MS Project File Tutorial](create-empty-project-file/)
 
 ## Πώς να δημιουργήσετε & αποθηκεύσετε κενό έργο σε μορφή MPP με το Aspose.Tasks
 
 Απλοποιήστε τις εργασίες διαχείρισης έργων με το Aspose.Tasks for Java. Μάθετε πώς να **δημιουργήσετε και να αποθηκεύσετε ένα κενό αρχείο MS Project σε μορφή MPP** χωρίς κόπο. Το tutorial μας σας καθοδηγεί βήμα‑βήμα, εξασφαλίζοντας μια ομαλή εμπειρία καθώς εξερευνάτε τις δυνατότητες του Aspose.Tasks.
 
-Έτοιμοι να απλοποιήσετε τη διαχείριση έργων; [Create & Save Empty Project Tutorial]({{< relref "create-save-mpp" >}})
+Έτοιμοι να απλοποιήσετε τη διαχείριση έργων; [Create & Save Empty Project Tutorial](create-save-mpp/)
 
 ## Πώς να δημιουργήσετε και να αποθηκεύσετε κενό έργο σε ροή στο Aspose.Tasks
 
 `MemoryStream` (ή `ByteArrayOutputStream` σε Java) είναι μια ροή μνήμης που κρατά δυαδικά δεδομένα χωρίς εγγραφή στο δίσκο. Απλοποιήστε τις εργασίες διαχείρισης έργων μαθαίνοντας πώς να αποθηκεύσετε ένα έργο σε ροή σε Java με το Aspose.Tasks. Αυτό το tutorial παρέχει σαφή βήματα, διασφαλίζοντας ότι μπορείτε να προχωρήσετε με ευκολία και, στη συνέχεια, να εξάγετε το έργο σε άλλα συστήματα.
 
-Έτοιμοι να βελτιώσετε τη ροή εργασιών σας; [Create and Save to Stream Tutorial]({{< relref "create-save-stream" >}})
+Έτοιμοι να βελτιώσετε τη ροή εργασιών σας; [Create and Save to Stream Tutorial](create-save-stream/)
 
 ## Εξαγωγή έργου σε PDF, HTML και XML
 
@@ -146,16 +142,16 @@ weight: 26
 Θυμηθείτε να απελευθερώσετε τη ροή σωστά για να αποφύγετε διαρροές μνήμης, ειδικά σε υπηρεσίες υψηλής διακίνησης.
 
 ## Εκπαιδευτικά προγράμματα διαμόρφωσης έργου
-### [Διαμόρφωση προβολής διαγράμματος Gantt σε έργα Aspose.Tasks]({{< relref "configure-gantt-chart" >}})
+### [Διαμόρφωση προβολής διαγράμματος Gantt σε έργα Aspose.Tasks](configure-gantt-chart/)
 Μάθετε πώς να διαμορφώσετε την προβολή διαγράμματος Gantt σε έργα Aspose.Tasks χρησιμοποιώντας Java. Προσαρμόστε το έργο και οπτικοποιήστε το στο διάγραμμα Gantt βήμα‑βήμα.
 
-### [Δημιουργία κενού αρχείου MS Project στο Aspose.Tasks]({{< relref "create-empty-project-file" >}})
+### [Δημιουργία κενού αρχείου MS Project στο Aspose.Tasks](create-empty-project-file/)
 Μάθετε πώς να δημιουργήσετε κενά αρχεία Microsoft Project σε Java χρησιμοποιώντας το Aspose.Tasks. Απλά βήματα για απρόσκοπτη ενσωμάτωση.
 
-### [Δημιουργία & αποθήκευση κενού έργου σε μορφή MPP με το Aspose.Tasks]({{< relref "create-save-mpp" >}})
+### [Δημιουργία & αποθήκευση κενού έργου σε μορφή MPP με το Aspose.Tasks](create-save-mpp/)
 Μάθετε πώς να δημιουργήσετε και να αποθηκεύσετε ένα κενό αρχείο MS Project (MPP) χρησιμοποιώντας το Aspose.Tasks for Java. Απλοποιήστε τις εργασίες διαχείρισης έργων χωρίς κόπο.
 
-### [Δημιουργία και αποθήκευση κενού έργου σε ροή στο Aspose.Tasks]({{< relref "create-save-stream" >}})
+### [Δημιουργία και αποθήκευση κενού έργου σε ροή στο Aspose.Tasks](create-save-stream/)
 Μάθετε να δημιουργείτε και να αποθηκεύετε κενά αρχεία MS Project σε ροή σε Java με το Aspose.Tasks, απλοποιώντας τις εργασίες διαχείρισης έργων.
 
 ## Δείγμα κώδικα: δημιουργία και αποθήκευση αρχείου MPP
@@ -185,12 +181,6 @@ weight: 26
 **Δοκιμάστηκε με:** Aspose.Tasks for Java τελευταία έκδοση  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 
@@ -213,11 +203,3 @@ public class CreateMpp {
 - [How to Create Empty Project File in Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Create New Activity and Set Data Directory Using Aspose.Tasks for Java](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Set Project Start Date in MS Project using Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /nl/java/task-properties/task-notes/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projecttaak Java maken – Taaknotities met Aspose.Tasks
 
 ## Inleiding
@@ -104,10 +100,3 @@ Het beheren van taaknotities in Aspose.Tasks for Java is een eenvoudig proces zo
 **Laatst bijgewerkt:** 2026-03-03  
 **Getest met:** Aspose.Tasks for Java 24.11 (latest)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

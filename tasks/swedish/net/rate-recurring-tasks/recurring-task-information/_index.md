@@ -7,10 +7,6 @@ weight: 13
 url: /sv/net/rate-recurring-tasks/recurring-task-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera information om återkommande uppgifter i Aspose.Tasks
 
 ## Introduktion
@@ -68,9 +64,3 @@ S: Ja, Aspose.Tasks stöder olika projektfilformat som MPP, XML och CSV.
  S: Du kan hitta dokumentationen[här](https://reference.aspose.com/tasks/net/).
 ### F: Hur kan jag få teknisk support för Aspose.Tasks för .NET?
  S: Du kan få teknisk support från Aspose.Tasks-forumet[här](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

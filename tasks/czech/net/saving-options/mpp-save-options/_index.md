@@ -7,10 +7,6 @@ weight: 12
 url: /cs/net/saving-options/mpp-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Snadno uložte možnosti MS Project pro Aspose.Tasks
 
 ## Úvod
@@ -73,9 +69,3 @@ Pro technickou pomoc můžete navštívit fórum Aspose.Tasks[tady](https://foru
  Dočasná licence vám umožňuje hodnotit Aspose.Tasks for .NET bez jakýchkoli omezení. Dočasnou licenci můžete získat od[tady](https://purchase.aspose.com/temporary-license/).
 ### Kde si mohu zakoupit licencovanou verzi Aspose.Tasks pro .NET?
  Můžete si zakoupit licencovanou verzi Aspose.Tasks pro .NET od[tady](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

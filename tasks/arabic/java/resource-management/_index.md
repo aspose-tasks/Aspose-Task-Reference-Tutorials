@@ -59,10 +59,6 @@ url: /ar/java/resource-management/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء الموارد في MS Project باستخدام Aspose.Tasks للـ Java
 
 ## مقدمة
@@ -218,15 +214,8 @@ weight: 31
 **تم الاختبار مع:** Aspose.Tasks for Java (latest 2026 release)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إدارة تكاليف موارد MS Project باستخدام Aspose.Tasks للـ Java](/tasks/java/resource-management/resource-cost/)
 - [كيفية حساب فرق التكلفة وإدارة تكاليف التعيين باستخدام Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [كيفية إضافة مورد إلى المشروع ومعالجة خصائص تأخير التسوية في Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

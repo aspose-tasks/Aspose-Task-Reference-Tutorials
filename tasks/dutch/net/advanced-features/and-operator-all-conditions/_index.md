@@ -9,10 +9,6 @@ url: /nl/net/advanced-features/and-operator-all-conditions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AND-operator gebruiken in alle voorwaarden met Aspose.Tasks
 
 ## Inleiding
@@ -139,13 +135,6 @@ A: Ja, u kunt het Aspose.Tasks community‑forum [hier](https://forum.aspose.com
 ## Conclusie
 
 Samenvattend stelt het gebruik van de **use and operator** in alle voorwaarden met Aspose.Tasks voor .NET u in staat om projecttaken efficiënt te filteren op basis van meerdere criteria tegelijk. Door de stap‑voor‑stap‑gids in deze tutorial te volgen, kunt u deze functionaliteit naadloos integreren in uw projectmanagement‑workflow, waardoor productiviteit en organisatie worden verbeterd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,10 +7,6 @@ weight: 20
 url: /vi/net/outline-code-page-settings/page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định cấu hình cài đặt trang dự án MS với Aspose.Tasks
 
 ## Giới thiệu
@@ -83,9 +79,3 @@ Trả lời: Hoàn toàn có thể, bạn chỉ cần bỏ qua các bước cấ
 Trả lời: Chắc chắn, bạn có thể tích hợp chức năng này vào quy trình làm việc của ứng dụng để tự động hóa cấu hình cài đặt trang.
 ### Câu hỏi: Aspose.Tasks có cung cấp hỗ trợ cho các định dạng tệp khác ngoài .mpp không?
 Trả lời: Có, Aspose.Tasks hỗ trợ nhiều định dạng tệp khác nhau như XML, MPT và HTML, cùng với các định dạng khác.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /el/net/advanced-concepts/invalid-password-exception/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαχειριστείτε την εξαίρεση μη έγκυρου κωδικού πρόσβασης στο Aspose.Tasks
 
 Σε αυτόν τον οδηγό, θα μάθετε **πώς να διαχειρίζεστε την εξαίρεση μη έγκυρου κωδικού πρόσβασης** όταν εργάζεστε με το Aspose.Tasks για .NET. Οι εξαιρέσεις είναι φυσιολογικό μέρος της ανάπτυξης, αλλά η σωστή διαχείρισή τους διατηρεί την εφαρμογή σας σταθερή και τους χρήστες σας ικανοποιημένους. Όταν ένα αρχείο έργου προστατεύεται με κωδικό πρόσβασης, το Aspose.Tasks ρίχνει μια `InvalidPasswordException`. Θα περάσουμε βήμα-βήμα τις ακριβείς ενέργειες που χρειάζεται να κάνετε για να πιάσετε και να διαχειριστείτε αυτήν την κατάσταση με χάρη.
@@ -135,10 +131,3 @@ catch (InvalidPasswordException e)
 **Τελευταία ενημέρωση:** 2026-03-08  
 **Δοκιμασμένο με:** Aspose.Tasks 24.11 για .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

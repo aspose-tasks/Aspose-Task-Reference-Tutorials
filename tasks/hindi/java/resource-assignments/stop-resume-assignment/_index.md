@@ -51,10 +51,6 @@ url: /hi/java/resource-assignments/stop-resume-assignment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में रिसोर्स असाइनमेंट को कैसे रोकें – Aspose.Tasks के साथ पुनः शुरू करें
 
 ## परिचय
@@ -170,8 +166,3 @@ for (ResourceAssignment ra : prj.getResourceAssignments()) {
 - [Aspose.Tasks में रिसोर्स असाइनमेंट बनाएं](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks के साथ लागत विचलन की गणना और असाइनमेंट लागत प्रबंधन कैसे करें](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks में रिसोर्स असाइनमेंट्स में नोट्स कैसे जोड़ें](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

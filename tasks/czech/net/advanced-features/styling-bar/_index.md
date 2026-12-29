@@ -13,10 +13,6 @@ url: /cs/net/advanced-features/styling-bar/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit stylování pruhů v Aspose.Tasks
 
 ## Úvod
@@ -177,10 +173,3 @@ A: No, styles are applied during the save operation; recalculation is only requi
 **Poslední aktualizace:** 2026-04-06  
 **Testováno s:** Aspose.Tasks 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /th/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มคุณสมบัติกำหนดเองใน Aspose.Tasks สำหรับ .NET
 
 ## บทนำ
@@ -230,10 +226,3 @@ A: คุณสามารถเยี่ยมชมฟอรั่ม Aspose.
 - [วิธีอ่านคุณสมบัติโครงการที่มีอยู่ใน Aspose.Tasks สำหรับ .NET](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [จัดการคอลเลกชันแอตทริบิวต์ของ MS Project ใน Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [ประเภทฟิลด์กำหนดเองของ Aspose.Tasks – ปฏิทินและการกำหนดเวลา](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

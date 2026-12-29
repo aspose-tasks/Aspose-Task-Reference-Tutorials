@@ -51,10 +51,6 @@ url: /hu/java/currency-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pénznem tulajdonságok olvasása Java-ban az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -159,9 +155,3 @@ V: Természetesen. Ugyanaz az API működik mind *.mpp*, mind *.xml* formátumok
 - [java projekt tulajdonságok – Pénznem szimbólum kinyerése MPP-ből az Aspose.Tasks for Java használatával](/tasks/java/currency/currency-symbols/)
 - [Hogyan nyerjük ki a pénznemet az MS Projectből az Aspose.Tasks segítségével](/tasks/java/currency/currency-codes/)
 - [Projekt tulajdonságok Java – Metaadatok olvasása az Aspose.Tasks segítségével](/tasks/java/project-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

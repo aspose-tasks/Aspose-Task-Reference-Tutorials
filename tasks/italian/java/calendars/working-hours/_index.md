@@ -66,10 +66,6 @@ url: /it/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere un calendario delle festività e determinare i giorni lavorativi
 
 Gestire i calendari di progetto è una parte fondamentale della pianificazione di progetto di successo. In questo tutorial **aggiungerai un calendario delle festività**, **determinerai i giorni lavorativi** per qualsiasi attività e **estrarrai le ore lavorative** da un calendario MS Project utilizzando Aspose.Tasks per Java. Alla fine della guida sarai in grado di **calcolare la durata dell'attività**, personalizzare le ore lavorative e caricare in modo affidabile un **file MPP** per recuperare i dati necessari — tutto senza installare Microsoft Project.
@@ -219,11 +215,3 @@ In questa guida abbiamo dimostrato come **add holidays calendar**, **determine w
 - [Aggiungi calendario al progetto con Aspose.Tasks for Java](/tasks/java/calendars/create/)
 - [Aggiungi festività al calendario e salva come MPP con Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
 - [Crea eccezioni di calendario personalizzate con Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

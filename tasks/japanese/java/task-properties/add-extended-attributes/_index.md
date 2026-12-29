@@ -49,10 +49,6 @@ url: /ja/java/task-properties/add-extended-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Java を使用したタスク拡張属性の作成方法
 
 ## はじめに
@@ -191,11 +187,3 @@ project.save(dataDir + "PlainTextExtendedAttribute_out.mpp", SaveFileFormat.Mpp)
 - [Java プロジェクト管理におけるカスタム列と拡張属性](/tasks/java/project-management/extended-attributes/)
 - [Aspose.Tasks for Java で拡張タスク属性を読む](/tasks/java/task-properties/extended-task-attributes/)
 - [プロジェクト aspose.tasks の作成方法 – 新しいタスク属性の設定](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

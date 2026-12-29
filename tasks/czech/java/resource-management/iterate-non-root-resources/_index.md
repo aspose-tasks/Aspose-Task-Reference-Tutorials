@@ -48,10 +48,6 @@ url: /cs/java/resource-management/iterate-non-root-resources/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak iterovat zdroje pomocí Aspose.Tasks pro Java
 
 ## Úvod
@@ -156,11 +152,3 @@ Nyní víte **jak iterovat zdroje**—konkrétně ne‑kořenové—pomocí Aspo
 - [Jak vytvořit zdroje – Správa zdrojů s Aspose.Tasks pro Java](/tasks/java/resource-management/)
 - [Přidat zdroj do projektu pomocí Aspose.Tasks pro Java](/tasks/java/resource-management/create-resources/)
 - [Spravovat náklady na zdroje v MS Project pomocí Aspose.Tasks pro Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

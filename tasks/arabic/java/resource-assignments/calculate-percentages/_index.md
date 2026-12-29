@@ -37,10 +37,6 @@ url: /ar/java/resource-assignments/calculate-percentages/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تحسب نسبة العمل المكتمل للموارد باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -149,14 +145,8 @@ A: نعم، يمكنك استكشاف Aspose.Tasks عبر نسخة تجريبي�
 **تم الاختبار مع:** Aspose.Tasks for Java 24.11 (latest release)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إنشاء الموارد – إدارة الموارد باستخدام Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [إضافة مورد إلى المشروع باستخدام Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [إدارة تكاليف موارد MS Project باستخدام Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

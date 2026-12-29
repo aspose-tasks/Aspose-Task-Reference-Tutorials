@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/tasks-project-management/field-helper/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tích hợp dự án MS của Field Helper trong Aspose.Tasks
 
 ## Giới thiệu
@@ -80,9 +76,3 @@ Trả lời: Có, Aspose.Tasks for .NET được thiết kế để hoạt độ
 ### Câu hỏi 5: Tôi có thể mua giấy phép Aspose.Tasks cho .NET ở đâu?
 
  Trả lời: Bạn có thể mua giấy phép Aspose.Tasks cho .NET từ trang web Aspose[đây](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 28
 url: /zh/net/calendar-scheduling/day-type-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中管理日期类型集合
 
 ## 介绍
@@ -147,9 +143,3 @@ A2：是的，Aspose.Tasks for .NET 同时支持 .NET Core 和 .NET Framework。
 ### Q5：我可以购买 Aspose.Tasks for .NET 的临时许可证吗？
 
  A5：是的，临时许可证可以从[阿斯普斯网站](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

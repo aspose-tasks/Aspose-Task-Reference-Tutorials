@@ -7,10 +7,6 @@ weight: 19
 url: /id/net/resource-risk-analysis/risk-analysis-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonfigurasi Analisis Risiko Proyek MS di Aspose.Tasks
 
 ## Perkenalan
@@ -118,9 +114,3 @@ J: Tentu saja, Aspose.Tasks terintegrasi secara mulus dengan aplikasi .NET lainn
 J: Ya, Aspose.Tasks menawarkan dokumentasi komprehensif, tutorial, dan forum dukungan khusus untuk membantu pengguna dalam memanfaatkan fitur-fiturnya secara efektif dan menyelesaikan setiap masalah yang dihadapi.
 ### T: Apakah ada versi uji coba yang tersedia untuk Aspose.Tasks?
 J: Ya, pengguna dapat memanfaatkan versi uji coba gratis Aspose.Tasks untuk mengeksplorasi kemampuannya dan menentukan kesesuaiannya dengan kebutuhan proyek mereka sebelum melakukan pembelian.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

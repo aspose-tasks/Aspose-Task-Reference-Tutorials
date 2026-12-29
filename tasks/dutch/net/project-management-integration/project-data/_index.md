@@ -7,10 +7,6 @@ weight: 16
 url: /nl/net/project-management-integration/project-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projectgegevens beheren met Aspose.Tasks
 
 ## Invoering
@@ -98,9 +94,3 @@ A: Absoluut, Aspose.Tasks kan naadloos worden geïntegreerd met andere .NET-bibl
 A: Ja, Aspose.Tasks bevat geavanceerde planningsalgoritmen waarmee u de projecttijdlijnen en het gebruik van resources kunt optimaliseren.
 ### Vraag: Is er een communityforum voor Aspose.Tasks-gebruikers?
  A: Ja, u kunt nuttige bronnen vinden en in contact komen met andere Aspose.Tasks-gebruikers op de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /sv/net/outline-code-page-settings/outline-values/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra MS Project Outline Values med Aspose.Tasks
 
 ## Introduktion
@@ -82,9 +78,3 @@ S: Ja, Aspose.Tasks är kompatibelt med olika .NET-ramverk, vilket säkerställe
 S: Ja, du kan köpa en tillfällig licens för Aspose.Tasks från[här](https://purchase.aspose.com/temporary-license/).
 ### F: Var kan jag hitta detaljerad dokumentation för Aspose.Tasks?
  S: Du kan hänvisa till den omfattande dokumentationen som finns tillgänglig[här](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

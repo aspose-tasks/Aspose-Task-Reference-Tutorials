@@ -8,10 +8,6 @@ url: /zh/java/vba-integration/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 VBA 宏 Java – VBA 集成
 
 ## 介绍
@@ -84,13 +80,6 @@ A: 不需要。VBA 在 Microsoft Project 桌面版中运行，服务器只需安
 ## VBA 集成教程
 ### [在 Aspose.Tasks 中使用 VBA 集成](./work-with-vba/)
 使用 Aspose.Tasks for Java 提升项目管理——释放 VBA 集成，实现工作流简化。立即探索，获得高效的任务跟踪！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

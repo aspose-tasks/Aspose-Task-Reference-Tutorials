@@ -7,10 +7,6 @@ weight: 14
 url: /net/task-table-management/table-text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Customizing Table Text Styles Guide in Aspose.Tasks
 
 ## Introduction
@@ -83,10 +79,3 @@ Yes, you can download the trial version [here](https://releases.aspose.com/).
 Yes, Aspose.Tasks offers various visualization features to meet different project management needs.
 ### Can I customize styles for specific task types?
 Absolutely, you can extend the customization to different task types by adjusting the field and font settings accordingly.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

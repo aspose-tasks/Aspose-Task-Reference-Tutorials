@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/project-management-integration/progress-lines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý dòng tiến độ dự án MS với Aspose.Tasks
 
 ## Giới thiệu
@@ -102,9 +98,3 @@ Trả lời: Hoàn toàn có thể, Aspose.Tasks được thiết kế để tí
  Trả lời: Có, bạn có thể tìm thấy các tài nguyên hữu ích và tìm kiếm sự trợ giúp trên diễn đàn Aspose.Tasks[đây](https://forum.aspose.com/c/tasks/15).
 ### Câu hỏi: Aspose.Tasks có cung cấp giấy phép tạm thời cho mục đích đánh giá không?
  Đáp: Có, bạn có thể xin giấy phép tạm thời để đánh giá từ[đây](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /vi/net/advanced-features/bitmap-invalid-size-exception/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất Hình Ảnh – Xử Lý Ngoại Lệ Kích Thước Không Hợp Lệ cho Bitmap trong Aspose.Tasks
 
 Trong hướng dẫn này bạn sẽ học **cách xuất hình ảnh** từ tệp Microsoft Project bằng Aspose.Tasks cho .NET và, quan trọng hơn, cách bắt `BitmapInvalidSizeException` có thể xảy ra trong quá trình này. Việc xuất dự án dưới dạng hình ảnh là yêu cầu phổ biến cho các bảng điều khiển báo cáo, tài liệu, hoặc chỉ đơn giản là chia sẻ một ảnh chụp nhanh của lịch trình. Khi hoàn thành hướng dẫn này, bạn sẽ có thể **lưu dự án dưới dạng hình ảnh** một cách đáng tin cậy và thậm chí **xuất dự án sang định dạng PNG** mà không gặp sự cố bất ngờ.
@@ -126,13 +122,6 @@ A: Tăng cài đặt DPI (`options.DpiX` và `options.DpiY`) hoặc điều ch�
 
 ## Kết Luận
 Sau khi thực hiện các bước trên, bạn đã biết **cách xuất hình ảnh** từ tệp Project, **cách lưu dự án dưới dạng hình ảnh**, và cách xử lý một cách mềm dẻo `BitmapInvalidSizeException`. Những kỹ thuật này giúp quy trình báo cáo của bạn trở nên vững chắc hơn và đảm bảo việc xuất hình ảnh hoạt động ổn định trên các kích thước và thang thời gian dự án khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

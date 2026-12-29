@@ -14,10 +14,6 @@ url: /sv/net/advanced-features/repetition-by-month-week-day/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in återkommande i Aspose.Tasks (Månad, Vecka, Dag)
 
 ## Introduktion
@@ -151,10 +147,3 @@ A5: Du kan hänvisa till den detaljerade [dokumentation](https://reference.aspos
 **Senast uppdaterad:** 2026-04-01  
 **Testad med:** Aspose.Tasks 24.11 för .NET  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

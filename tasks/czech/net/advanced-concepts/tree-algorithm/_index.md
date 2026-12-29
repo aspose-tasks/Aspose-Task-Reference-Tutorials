@@ -9,10 +9,6 @@ url: /cs/net/advanced-concepts/tree-algorithm/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání zdroje do projektu pomocí algoritmu stromu v Aspose.Tasks
 
 ## Úvod
@@ -161,10 +157,3 @@ A: Přidejte každý zdroj pomocí `project.ResourceAssignments.Add(task, resour
 **Last Updated:** 2026-03-19  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

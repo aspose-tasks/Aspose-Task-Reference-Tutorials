@@ -58,10 +58,6 @@ url: /zh/java/resource-assignments/create-resource-assignments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将资源添加到项目 – 在 Aspose.Tasks 中创建资源分配
 
 ## 简介
@@ -159,14 +155,8 @@ A: 您可以访问 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) 获
 ResourceAssignment assn = project.getResourceAssignments().add(task, rsc);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何创建资源 – 使用 Aspose.Tasks for Java 进行资源管理](/tasks/java/resource-management/)
 - [如何向资源分配添加备注](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [如何在 Aspose.Tasks 中将资源添加到项目并处理平衡延迟属性](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

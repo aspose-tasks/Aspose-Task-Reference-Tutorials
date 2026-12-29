@@ -10,10 +10,6 @@ url: /tr/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Görevlerde Fazla Mesaiyi Yönetme
 
 ## Introduction
@@ -111,10 +107,3 @@ Aspose.Tasks for Java, proje görevlerinde **fazla mesaiyi nasıl yöneteceğini
 **Son Güncelleme:** 2026-02-23  
 **Test Edilen Versiyon:** Aspose.Tasks for Java (latest version)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

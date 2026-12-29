@@ -10,10 +10,6 @@ url: /vi/java/task-properties/split-task-finish-date/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ngày Hoàn Thành Nhiệm Vụ Được Chia Trong Aspose.Tasks
 
 ## Giới thiệu
@@ -115,10 +111,3 @@ A5: Có, bạn có thể mua [tại đây](https://purchase.aspose.com/buy).
 **Cập nhật lần cuối:** 2026-02-26  
 **Kiểm tra với:** Aspose.Tasks for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

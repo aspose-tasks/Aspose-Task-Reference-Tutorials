@@ -52,10 +52,6 @@ url: /de/java/formulas/evaluation-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man erweiterte Attribute in Aspose.Tasks-Formeln hinzufügt
 
 ## Einleitung
@@ -165,11 +161,3 @@ Durch das Befolgen dieser Schritte haben Sie gelernt, wie man **create project o
 - [Benutzerdefinierte Spalten und erweiterte Attribute im Java-Projektmanagement](/tasks/java/project-management/extended-attributes/)
 - [Erweiterte Aufgabenattribute mit Aspose.Tasks for Java lesen](/tasks/java/task-properties/extended-task-attributes/)
 - [Wie man Aspose.Tasks for Java verwendet – Erweiterte Attribute zu Ressourcen‑Zuweisungen hinzufügen](/tasks/java/resource-assignments/add-extended-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /el/java/currency/currency-digits/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να λάβετε το νόμισμα του MS Project χρησιμοποιώντας το Aspose.Tasks
 
 ## Εισαγωγή
@@ -160,11 +156,3 @@ A: Μπορείτε να βρείτε υποστήριξη στο [Φόρουμ 
 - [ιδιότητες java project – Εξαγωγή συμβόλου νομίσματος από MPP χρησιμοποιώντας το Aspose.Tasks για Java](/tasks/java/currency/currency-symbols/)
 - [Πώς να ανακτήσετε το νόμισμα από το MS Project με το Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Ιδιότητες Project Java – Ανάγνωση μεταδεδομένων με το Aspose.Tasks](/tasks/java/project-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

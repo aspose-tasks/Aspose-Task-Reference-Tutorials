@@ -7,10 +7,6 @@ weight: 11
 url: /vi/net/project-management-integration/primavera-database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định cấu hình cơ sở dữ liệu MS Project Primavera trong Aspose.Tasks
 
 ## Giới thiệu
@@ -79,9 +75,3 @@ Trả lời: Aspose.Tasks cho .NET chủ yếu tập trung vào các giải phá
 Đ: Chắc chắn rồi! Aspose.Tasks for .NET cung cấp một bộ API phong phú để đọc, ghi và thao tác dữ liệu dự án ở nhiều định dạng khác nhau.
 ### Câu hỏi: Có diễn đàn cộng đồng hoặc kênh hỗ trợ nào dành cho Aspose.Tasks dành cho người dùng .NET không?
  Đ: Có, bạn có thể ghé thăm[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15)để được cộng đồng hỗ trợ và trợ giúp về bất kỳ vấn đề hoặc thắc mắc nào bạn có thể có.## Mã nguồn hoàn chỉnh
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

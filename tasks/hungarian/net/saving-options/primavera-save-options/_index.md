@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/saving-options/primavera-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Options Primavera mentése az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -65,9 +61,3 @@ V: Az Aspose.Tasks minden méretű projekten dolgozó fejlesztők igényeinek me
  V: Igen, letöltheti az Aspose.Tasks ingyenes próbaverzióját a webhelyről[itt](https://releases.aspose.com/) jellemzőinek és képességeinek feltárására.
 ### K: Hol kaphatok támogatást, ha problémákba ütközöm vagy kérdéseim vannak az Aspose.Tasks használata során?
  V: Kérhet segítséget az Aspose.Tasks közösségtől és a támogató csapattól a webhelyen[fórum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

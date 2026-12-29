@@ -7,10 +7,6 @@ weight: 17
 url: /pl/net/resource-risk-analysis/resource-view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosuj kolumny widoku zasobów projektu MS w Aspose.Tasks
 
 ## Wstęp
@@ -100,9 +96,3 @@ Oczywiście, Aspose.Tasks zapewnia szerokie opcje formatowania, aby poprawić wy
 Tak, możesz aktualizować i ponownie generować widok niestandardowy za każdym razem, gdy zmienią się podstawowe dane projektu.
 ### Czy Aspose.Tasks obsługuje rozwój międzyplatformowy?
 Aspose.Tasks dla .NET jest przeznaczony głównie dla platform .NET, ale dostępne są również wersje dla Java i innych platform.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

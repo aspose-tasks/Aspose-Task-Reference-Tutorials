@@ -7,10 +7,6 @@ weight: 13
 url: /net/outline-code-page-settings/outline-code-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Collection of Outline Code Definitions in Aspose.Tasks .NET
 
 ## Introduction
@@ -89,10 +85,3 @@ A: If an outline code definition is read-only, you won't be able to modify it di
 A: Aspose.Tasks for .NET doesn't impose any specific limitations on the number of outline code definitions you can add to a project. However, consider the performance implications when working with a large number of definitions.
 ### Q: Can I use outline code definitions to group tasks based on custom criteria?
 A: Yes, outline code definitions allow you to categorize tasks based on custom criteria, providing flexibility in organizing project data.## Complete Source Code
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

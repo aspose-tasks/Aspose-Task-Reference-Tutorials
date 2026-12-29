@@ -44,10 +44,6 @@ url: /el/java/project-file-operations/reduce-gap-tasks-list-footer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή έργου σε PDF και μείωση του κενού μεταξύ λίστας εργασιών και υποσέλιδου στο Aspose.Tasks
 
 ## Εισαγωγή  
@@ -195,8 +191,3 @@ A: Το Aspose.Tasks μεταδίδει δεδομένα σε ροή και μπ
 - [Αποθήκευση έργου ως εικόνα – Μορφή 24bppRgb με Aspose.Tasks](/tasks/java/project-file-operations/render-data-format-24bppRgb/)
 - [Αποθήκευση έργου ως πρότυπο, CSV και κείμενο με Aspose.Tasks για Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Πώς να δημιουργήσετε αρχείο MPP – Δημιουργία & αποθήκευση κενής έργου σε μορφή MPP με Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

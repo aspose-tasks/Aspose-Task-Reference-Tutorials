@@ -68,10 +68,6 @@ url: /ar/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط جانت جافا باستخدام Aspose.Tasks for Java دليل
 
 في هذا الدليل الشامل ستتعلم كيفية **إنشاء مخطط جانت جافا** وكيفية إدارة تقاويم المشروع باستخدام Aspose.Tasks for Java. سواء كنت تبني حلاً جديدًا لإدارة المشاريع أو توسع تطبيقًا موجودًا، يتيح لك API تعريف أيام العمل، العطلات، الاستثناءات، وإعدادات مخطط جانت البصري برمجيًا. ستنتهي من البرنامج التعليمي بمخطط جانت كامل الوظائف يمكن عرضه أو تصديره في ثوانٍ.
@@ -222,10 +218,3 @@ weight: 10
 - [كيفية استخدام Aspose.Tasks لاسترجاع معلومات تقويم MS Project](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [استبدال التقويم في Aspose.Tasks – إضافة تقويم MS Project](/tasks/java/project-file-operations/replace-calendar/)
 - [إنشاء نشاط جديد وتعيين دليل البيانات باستخدام Aspose.Tasks for Java](/tasks/java/project-configuration/configure-gantt-chart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

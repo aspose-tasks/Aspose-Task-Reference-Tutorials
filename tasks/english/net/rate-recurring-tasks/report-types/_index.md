@@ -7,10 +7,6 @@ weight: 16
 url: /net/rate-recurring-tasks/report-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master MS Project Reporting with Aspose.Tasks
 
 ## Introduction
@@ -61,10 +57,3 @@ A: You can find the documentation [here](https://reference.aspose.com/tasks/net/
 A: You can get support from the community [here](https://forum.aspose.com/c/tasks/15).
 ### Q5: How do I download Aspose.Tasks for .NET?
 A: You can download Aspose.Tasks for .NET from [here](https://releases.aspose.com/tasks/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

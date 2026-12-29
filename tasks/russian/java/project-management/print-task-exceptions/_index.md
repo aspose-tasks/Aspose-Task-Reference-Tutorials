@@ -13,10 +13,6 @@ url: /ru/java/project-management/print-task-exceptions/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт проекта в PDF и обработка исключения записи задачи в Aspose.Tasks
 
 ## Введение
@@ -128,10 +124,3 @@ A: API потокобезопасен для операций только чт�
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Tasks Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

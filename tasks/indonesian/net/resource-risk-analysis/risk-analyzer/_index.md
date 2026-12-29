@@ -7,10 +7,6 @@ weight: 20
 url: /id/net/resource-risk-analysis/risk-analyzer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menganalisis Risiko Proyek MS dengan Aspose.Tasks
 
 ## Perkenalan
@@ -104,9 +100,3 @@ J: Ya, Anda dapat menyesuaikan pengaturan analisis risiko sesuai dengan kebutuha
 J: Aspose.Tasks terutama menargetkan bahasa .NET, namun juga menawarkan dukungan untuk Java.
 ### T: Di mana saya dapat menemukan dukungan tambahan untuk Aspose.Tasks?
  J: Anda dapat menjelajahi dokumentasi Aspose.Tasks atau mengunjungi dukungan[forum]( https://forum.aspose.com/c/tasks/15) untuk bantuan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

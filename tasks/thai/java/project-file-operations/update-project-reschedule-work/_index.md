@@ -9,10 +9,6 @@ url: /th/java/project-file-operations/update-project-reschedule-work/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดเวลางานที่ยังไม่เสร็จและอัปเดตไฟล์ MS Project ด้วย Aspose.Tasks
 
 ## บทนำ
@@ -123,10 +119,3 @@ A: Absolutely. Use `SaveFileFormat.MPP` to save in the native Microsoft Project 
 **Last Updated:** 2026-03-29  
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

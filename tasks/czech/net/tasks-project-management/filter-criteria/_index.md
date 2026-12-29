@@ -7,10 +7,6 @@ weight: 18
 url: /cs/net/tasks-project-management/filter-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí kritérií filtru MS Project pomocí Aspose.Tasks
 
 ## Úvod
@@ -95,9 +91,3 @@ Odpověď: Aspose.Tasks podporuje .NET Framework, .NET Core a .NET Standard, co�
 Odpověď: Kritéria filtru můžete programově upravit na základě dynamických parametrů, což umožňuje adaptivní analýzu dat projektu.
 ### Otázka: Kde mohu vyhledat pomoc, pokud narazím na problémy s Aspose.Tasks?
  A: Můžete navštívit[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) hledat podporu od komunity nebo přímo kontaktovat Aspose.Tasks podporu pro personalizovanou pomoc.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

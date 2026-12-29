@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/outline-code-page-settings/outline-code-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sbírka definic kódu osnovy v Aspose.Tasks .NET
 
 ## Úvod
@@ -89,9 +85,3 @@ Odpověď: Pokud je definice kódu osnovy pouze pro čtení, nebudete ji moci p�
 Odpověď: Aspose.Tasks for .NET neklade žádná konkrétní omezení na počet definic kódu osnovy, které můžete přidat do projektu. Při práci s velkým počtem definic však zvažte dopady na výkon.
 ### Otázka: Mohu použít definice kódu osnovy k seskupení úkolů na základě vlastních kritérií?
 Odpověď: Ano, definice obrysového kódu vám umožňují kategorizovat úkoly na základě vlastních kritérií a poskytují flexibilitu při organizování projektových dat.## Kompletní zdrojový kód
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

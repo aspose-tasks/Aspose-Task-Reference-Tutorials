@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/task-table-management/table-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menangani Bidang Tabel di Aspose.Tasks
 
 ## Perkenalan
@@ -78,9 +74,3 @@ Pada versi terbaru, tidak ada batasan ketat pada jumlah kolom tabel.
 Pembaruan untuk Aspose.Tasks dirilis secara berkala untuk memastikan kompatibilitas dan memperkenalkan fitur baru.
 ### Apakah ada forum komunitas untuk dukungan Aspose.Tasks?
  Ya, Anda dapat menemukan bantuan dan diskusi di[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /vi/net/advanced-features/built-in-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bộ sưu tập Thuộc tính Dự án tích hợp trong Aspose.Tasks
 
 ## Giới thiệu
@@ -133,10 +129,3 @@ A7: Gọi `project.Save("UpdatedProject.mpp")` với định dạng mong muốn;
 **Cập nhật lần cuối:** 2026-03-21  
 **Kiểm tra với:** Aspose.Tasks 24.12 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

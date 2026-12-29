@@ -7,10 +7,6 @@ weight: 10
 url: /ja/net/project-management-integration/presentation-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks で MS プロジェクト プレゼンテーションをフォーマットする
 
 ## 導入
@@ -96,9 +92,3 @@ A: もちろん、Aspose.Tasks は常に更新され、MS Project の最新バ�
 
 ### Q5: テスト目的には一時ライセンスが必要ですか?
  A: テストまたは評価の目的で一時ライセンスが必要な場合は、次のサイトからライセンスを取得できます。[一時ライセンスのページ](https://purchase.aspose.com/temporary-license/) Aspose Web サイトで。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/file-format-options/configuring-xlsx-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Tasks에서 MS 프로젝트 XLSX 옵션 구성
 
 ## 소개
@@ -96,9 +92,3 @@ A: Aspose.Tasks for .NET은 기본적으로 Windows 플랫폼용으로 설계되
 ### Q: 테스트 목적으로 사용할 수 있는 임시 라이선스 옵션이 있습니까?
 
  A: 네, 임시 면허를 취득할 수 있습니다.[Aspose.Tasks 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

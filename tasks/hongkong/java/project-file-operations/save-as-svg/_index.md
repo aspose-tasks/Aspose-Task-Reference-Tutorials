@@ -8,10 +8,6 @@ url: /zh-hant/java/project-file-operations/save-as-svg/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 MPP 匯出為 SVG
 
 ## 匯出 MPP 為 SVG – 介紹
@@ -118,10 +114,3 @@ A: 前往社群論壇 **[here](https://forum.aspose.com/c/tasks/15)** 提問或�
 **最後更新：** 2026-03-27  
 **測試環境：** Aspose.Tasks for Java 24.10  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

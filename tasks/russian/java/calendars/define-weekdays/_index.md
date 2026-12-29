@@ -76,10 +76,6 @@ url: /ru/java/calendars/define-weekdays/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить календарь в MS Project и определить рабочие дни
 
 В этом руководстве вы узнаете **как установить календарь** в файле MS Project программно, определить рабочие дни недели и настроить пользовательские рабочие дни с использованием библиотеки Aspose.Tasks для Java. Независимо от того, создаёте ли вы движок планирования, интегрируетесь с ERP‑системами или вам нужно сгенерировать план проекта без открытия Microsoft Project, ниже приведённые шаги покажут, как создать календарь, задать ежедневные рабочие часы и добавить рабочие дни в выходные всего в несколько строк кода.
@@ -211,10 +207,3 @@ prj.save(dataDir + "project.xml", SaveFileFormat.Xml);
 - [Добавить календарь в проект с Aspose.Tasks для Java](/tasks/java/calendars/create/)
 - [Определить рабочие дни и часы с Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [Добавить праздники в календарь и сохранить как MPP с Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

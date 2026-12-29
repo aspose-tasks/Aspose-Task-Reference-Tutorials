@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/vba-module-reference/managing-vba-modules/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks 中管理 VBA 模块
 
 ## 介绍
@@ -80,9 +76,3 @@ foreach (var module in project.VbaProject.Modules)
 是的，您可以免费试用[这里](https://releases.aspose.com/).
 ### 对于与 Aspose.Tasks 相关的任何问题，我如何获得支持或寻求帮助？
 请随时访问[Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15)以获得社区支持。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

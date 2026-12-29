@@ -13,10 +13,6 @@ url: /hi/net/advanced-features/repetition-by-month-week-day/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में आवृत्ति सेट करने का तरीका (माह, सप्ताह, दिन)
 
 ## परिचय
@@ -152,10 +148,3 @@ A5: आप लाइब्रेरी के उपयोग पर विस�
 **अंतिम अपडेट:** 2026-04-01  
 **परीक्षित संस्करण:** Aspose.Tasks 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 项目资源可用性：Aspose.Tasks 中的可用期间集合
 
 管理 **项目资源可用性** 是成功项目规划的核心部分。在本教程中，您将学习 **如何使用 Aspose.Tasks for .NET API 管理资源的可用期间**，一步步从加载项目到在资源之间复制期间。
@@ -168,10 +164,3 @@ otherResource.AvailabilityPeriods.Remove(period2013);
 **最后更新：** 2026-03-21  
 **测试环境：** Aspose.Tasks for .NET（最新发布）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

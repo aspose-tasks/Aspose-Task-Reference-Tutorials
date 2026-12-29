@@ -51,10 +51,6 @@ url: /hu/java/task-baselines/create-task-baseline/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk feladatot a projekthez Java-ban és állítsunk be alapvonalat
 
 ## Bevezetés
@@ -164,11 +160,3 @@ Ezekkel a lépésekkel megtanulta, hogyan **add task to project** Java‑ban, ho
 - [Hogyan hozzunk létre projektet aspose.tasks – Új feladat attribútumok beállítása](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Hogyan állítsuk be az alapvonal időtartamát az Aspose.Tasks for Java-ban](/tasks/java/task-baselines/task-baseline-duration/)
 - [Feladatok létrehozása Aspose Java – Feladat tulajdonságok](/tasks/java/task-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

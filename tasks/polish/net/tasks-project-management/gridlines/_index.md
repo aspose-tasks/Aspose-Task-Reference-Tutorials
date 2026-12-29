@@ -7,10 +7,6 @@ weight: 23
 url: /pl/net/tasks-project-management/gridlines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosuj linie siatki w MS Project dla Aspose.Tasks
 
 ## Wstęp
@@ -119,9 +115,3 @@ O: Tak, Aspose.Tasks dla .NET oferuje obszerną dokumentację i wsparcie w zakre
 ### P5: Czy dostępna jest wersja próbna Aspose.Tasks dla .NET?
 
  Odp.: Tak, możesz pobrać bezpłatną wersję próbną programu[Aspose.Tasks dla .NET z](https://forum.aspose.com/c/tasks/15). aby zapoznać się z jego funkcjami przed dokonaniem zakupu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

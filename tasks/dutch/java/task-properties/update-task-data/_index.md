@@ -9,10 +9,6 @@ url: /nl/java/task-properties/update-task-data/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Taakgegevens naar MPP-indeling in Aspose.Tasks
 
 ## Inleiding
@@ -149,13 +145,6 @@ A: Bezoek het ondersteuningsforum [hier](https://forum.aspose.com/c/tasks/15).
 
 ### V: Biedt u tijdelijke licenties voor testdoeleinden?
 A: Ja, je kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -69,10 +69,6 @@ url: /es/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rastrear el presupuesto del proyecto con tipos de acumulación de costos en Aspose.Tasks
 
 ## Introducción
@@ -173,15 +169,8 @@ Después de establecer el tipo de acumulación de costos, puedes continuar traba
 **Probado con:** Aspose.Tasks 24.8 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Calendario y programación de Aspose.Tasks](/tasks/net/calendar-scheduling/)
 - [Manejo de tarifas de MS Project con Aspose.Tasks para .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [Gestión sin esfuerzo de recursos de MS Project con Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

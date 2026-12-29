@@ -44,10 +44,6 @@ url: /de/java/task-links/identify-cross-project-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifizieren von projektübergreifenden Aufgaben in Aspose.Tasks
 
 ## Einführung
@@ -146,11 +142,3 @@ A: Besuchen Sie das Aspose.Tasks‑Support‑Forum **[hier](https://forum.aspose
 - [Erstellen von Aufgabenabhängigkeiten im Projektmanagement in Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Projektstartdatum festlegen und Eltern‑ und Kindaufgaben in Aspose.Tasks verwalten](/tasks/java/task-properties/parent-child-tasks/)
 - [MPP-Projekt in Java erstellen – Aufgabenfortschritt mit Aspose.Tasks ändern](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

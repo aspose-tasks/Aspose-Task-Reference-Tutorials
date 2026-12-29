@@ -7,10 +7,6 @@ weight: 13
 url: /sv/net/resource-risk-analysis/managing-resource-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera projektresursinsamling i Aspose.Tasks
 
 ## Introduktion
@@ -105,9 +101,3 @@ S: Ja, Aspose.Tasks stöder multi-threading, vilket möjliggör samtidiga operat
 ### F: Finns teknisk support tillgänglig för Aspose.Tasks-användare?
 
  S: Ja, Aspose.Tasks-användare kan få tillgång till teknisk support via forumet[här](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

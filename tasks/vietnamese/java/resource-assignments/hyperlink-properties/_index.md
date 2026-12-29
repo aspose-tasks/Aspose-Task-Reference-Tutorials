@@ -40,10 +40,6 @@ url: /vi/java/resource-assignments/hyperlink-properties/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Thuộc Tính Siêu Liên Kết cho Bổ Sung trong Aspose.Tasks
 
 ## Giới thiệu
@@ -140,14 +136,6 @@ Bằng cách thực hiện các bước này, bạn đã biết **cách đặt s
 - [Tạo Gán Tài Nguyên trong Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Cách Thêm Ghi Chú vào Gán Tài Nguyên trong Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Quản Lý Ngân Sách Gán Java bằng Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.tasks.Asn;

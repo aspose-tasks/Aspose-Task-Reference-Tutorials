@@ -17,10 +17,6 @@ Make sure bullet points and table content translated.
 
 Let's craft.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose tasks java：輕鬆讀取 MS Project Online 資料
 
 ## 介紹
@@ -130,10 +126,3 @@ for (ProjectInfo p : reader.getProjectList()) {
 **最後更新：** 2026-02-18  
 **測試環境：** Aspose.Tasks for Java 24.11（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

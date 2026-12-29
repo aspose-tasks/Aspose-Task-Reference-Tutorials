@@ -54,10 +54,6 @@ url: /hu/java/project-data-reading/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csatlakozás a Project Online-hoz és MS Project fájlok olvasása Java-ban
 
 ## Bevezetés
@@ -179,10 +175,3 @@ A: Retrieve the `Table` object, then iterate over its `Rows` collection. For mas
 - [Hogyan szerezze meg a táblamezőket és olvassa a táblázat adatokat az Aspose.Tasks-ben](/tasks/java/project-data-reading/read-table-data/)
 - [Hogyan olvassa a csoportdefiníció adatokat az Aspose.Tasks-ben](/tasks/java/project-data-reading/read-group-definition/)
 - [Hogyan olvassa az MPP fájlokat Java-ban – Aspose Tasks Tutorial](/tasks/java/project-data-reading/read-password-protected/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /ru/net/project-management-integration/project-server-credentials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление учетными данными MS Project Server в Aspose.Tasks
 
 ## Введение
@@ -89,9 +85,3 @@ foreach (var info in list)
 О: Да, Aspose.Tasks для .NET предлагает гибкие варианты лицензирования, включая временные лицензии для пробных целей и полные лицензии для коммерческого использования.
 ### Вопрос: Где я могу получить помощь или поддержку по Aspose.Tasks для .NET?
  О: По любым вопросам или помощи относительно Aspose.Tasks для .NET вы можете посетить форум поддержки по адресу:[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15).## Полный исходный код
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

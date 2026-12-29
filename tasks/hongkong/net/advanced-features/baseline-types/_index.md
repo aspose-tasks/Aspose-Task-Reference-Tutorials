@@ -14,10 +14,6 @@ url: /zh-hant/net/advanced-features/baseline-types/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中的不同基準類型
 
 ## 介紹
@@ -107,10 +103,3 @@ A: 可以，您可於官方網站取得免費試用，親自體驗其功能。
 **Last Updated:** 2026-04-30  
 **Tested With:** Aspose.Tasks for .NET (latest stable release)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

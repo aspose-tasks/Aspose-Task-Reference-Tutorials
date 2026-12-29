@@ -47,10 +47,6 @@ url: /nl/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Constrainttype instellen C# met Aspose.Tasks
 
 Wanneer je **set constraint type C#** moet instellen in een projectschema, biedt Aspose.Tasks voor .NET een nette, programmeerbare manier om taakdatums te beheersen. In deze tutorial lopen we de exacte stappen door — een project laden, een beperking toepassen en het resultaat opslaan — zodat je zowel eenvoudige als complexe schema's met vertrouwen kunt beheren.
@@ -149,8 +145,6 @@ A: Je kunt ondersteuning krijgen door hun [forum](https://forum.aspose.com/c/tas
 **Getest met:** Aspose.Tasks 24.11 voor .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -163,8 +157,3 @@ using Aspose.Tasks.Visualization;
 - [Aspose.Tasks Kalender en planning](/tasks/net/calendar-scheduling/)
 - [Task‑startdatumtypes configureren in Aspose.Tasks](/tasks/net/task-table-management/task-start-date-types/)
 - [MS Project‑bestandsinformatie ophalen in Aspose.Tasks](/tasks/net/project-management-integration/project-file-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

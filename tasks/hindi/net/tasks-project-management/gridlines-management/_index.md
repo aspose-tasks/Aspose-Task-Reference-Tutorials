@@ -7,10 +7,6 @@ weight: 24
 url: /hi/net/tasks-project-management/gridlines-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Tasks के साथ प्रोजेक्ट ग्रिडलाइन्स को अनुकूलित करें
 
 ## परिचय
@@ -75,9 +71,3 @@ project.Save(dataDir + "WorkWithGridlines_out.mpp", SaveFileFormat.Mpp);
 ए: निश्चित रूप से. Aspose.Tasks के साथ, आप प्रोजेक्ट डेटा या उपयोगकर्ता-परिभाषित मानदंडों के आधार पर ग्रिडलाइन सेटिंग्स को गतिशील रूप से समायोजित करने के लिए तर्क को शामिल कर सकते हैं।
 ### प्रश्न: मुझे .NET के लिए Aspose.Tasks के लिए अधिक संसाधन और समर्थन कहां मिल सकता है?
  ए: आप इसका पता लगा सकते हैं[प्रलेखन](https://reference.aspose.com/tasks/net/) व्यापक गाइड के लिए, पर जाएँ[सहयता मंच](https://forum.aspose.com/c/tasks/15) सहायता के लिए, या प्राप्त करने पर विचार करें[अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) विस्तारित मूल्यांकन के लिए.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /id/java/project-file-operations/custom-views/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Tampilan ke Proyek dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -196,10 +192,3 @@ A: Ya, Anda dapat mendapatkan bantuan dari pengembang lain dan tim Aspose di [As
 - [Cara Membuat File MPP – Buat & Simpan Proyek Kosong dalam Format MPP dengan Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Atur Direktori Data untuk Tampilan Diagram Gantt di Aspose.Tasks](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Muat File MPP Java - Kelola Properti Proyek dengan Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

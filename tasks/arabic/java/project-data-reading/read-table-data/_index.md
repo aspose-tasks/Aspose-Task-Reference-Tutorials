@@ -39,10 +39,6 @@ url: /ar/java/project-data-reading/read-table-data/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على حقول الجدول وقراءة بيانات الجدول في Aspose.Tasks
 
 ## مقدمة
@@ -159,8 +155,3 @@ for (TableField f : t1.getTableFields()) {
 - [كيفية قراءة معلومات المشروع من Microsoft Project باستخدام Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [قراءة قاعدة بيانات مشروع Microsoft باستخدام Aspose.Tasks for Java](/tasks/java/project-data-reading/read-project-database/)
 - [java قراءة قاعدة بيانات Access: قراءة بيانات المشروع باستخدام Aspose.Tasks](/tasks/java/project-data-reading/read-access-database/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

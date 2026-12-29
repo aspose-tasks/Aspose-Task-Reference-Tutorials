@@ -10,10 +10,6 @@ url: /tr/java/task-properties/manage-task-cost/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Proje Maliyet Varyansını Hesaplama
 
 ## Giriş
@@ -134,10 +130,3 @@ C: Destek forumunu **[buradan](https://forum.aspose.com/c/tasks/15)** ziyaret ed
 **Son Güncelleme:** 2026-02-20  
 **Test Edilen:** Aspose.Tasks for Java 24.12 (yazım anındaki en yeni sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

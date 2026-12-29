@@ -67,10 +67,6 @@ url: /zh-hant/java/calendar-exceptions/retrieve/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks 於 Java 取得行事曆例外
 
 ## 簡介
@@ -179,13 +175,6 @@ for (Calendar cal : project.getCalendars()) {
 **測試環境:** Aspose.Tasks for Java 24.11  
 **作者:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 ```
@@ -213,11 +202,3 @@ for (Calendar cal : project.getCalendars()) {
 - [使用 Aspose.Tasks for Java 建立自訂行事曆例外](/tasks/java/calendar-exceptions/)
 - [如何使用 Aspose.Tasks 取得 MS Project 行事曆資訊](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [如何從 MS Project 行事曆讀取工作週（Java） Aspose.Tasks](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

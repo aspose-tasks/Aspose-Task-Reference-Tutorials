@@ -13,10 +13,6 @@ url: /ko/java/project-properties/read-meta-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks와 함께 Java 프로젝트 속성 읽기
 
 ## 소개
@@ -128,10 +124,3 @@ A: [Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15)에서 커뮤니티
 **마지막 업데이트:** 2026-04-24  
 **테스트 환경:** Aspose.Tasks for Java (최신 릴리스)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

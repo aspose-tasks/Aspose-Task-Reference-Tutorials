@@ -19,9 +19,7 @@ Finally backtop button shortcode unchanged.
 
 Make sure to keep all markdown formatting.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Jak odczytać pliki MPP w Javie przy użyciu Aspose.Tasks
 
@@ -115,10 +113,3 @@ A: Możesz potrzebować tymczasowej licencji dla niektórych funkcji lub w okres
 **Ostatnia aktualizacja:** 2026-02-18  
 **Testowano z:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

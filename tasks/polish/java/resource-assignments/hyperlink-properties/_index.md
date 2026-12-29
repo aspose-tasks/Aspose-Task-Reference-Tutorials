@@ -40,10 +40,6 @@ url: /pl/java/resource-assignments/hyperlink-properties/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić właściwości hiperłącza dla przydziałów w Aspose.Tasks
 
 ## Wprowadzenie
@@ -140,14 +136,6 @@ Postępując zgodnie z tymi krokami, teraz wiesz **jak ustawić właściwości h
 - [Utwórz przydziały zasobów w Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Jak dodać notatki do przydziałów zasobów w Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Zarządzaj budżetem przydziałów w Javie przy użyciu Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.tasks.Asn;

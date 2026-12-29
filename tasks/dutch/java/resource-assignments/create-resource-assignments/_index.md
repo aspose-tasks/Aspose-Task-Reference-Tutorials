@@ -60,10 +60,6 @@ url: /nl/java/resource-assignments/create-resource-assignments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resource toevoegen aan project – Resource‑toewijzingen maken in Aspose.Tasks
 
 ## Inleiding
@@ -157,14 +153,8 @@ A: U kunt het [Aspose.Tasks‑forum](https://forum.aspose.com/c/tasks/15) bezoek
 ResourceAssignment assn = project.getResourceAssignments().add(task, rsc);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe resources maken – Resourcebeheer met Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [Hoe notities toevoegen aan resource‑toewijzingen in Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Hoe resource toevoegen aan project en leveling‑vertragingseigenschappen behandelen in Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -41,10 +41,6 @@ url: /ar/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة ميزانية التعيين Java مع Aspose.Tasks
 
 ## مقدمة
@@ -189,11 +185,3 @@ System.out.println(ra.get(Asn.BUDGET_WORK).toString());
 - [كيفية حساب فرق التكلفة وإدارة تكاليف التعيين باستخدام Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [مراقبة تكلفة المشروع باستخدام Aspose.Tasks - العمل الإضافي والعمل](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [إدارة تكاليف موارد MS Project باستخدام Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

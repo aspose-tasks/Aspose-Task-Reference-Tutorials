@@ -66,10 +66,6 @@ url: /sv/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till helgdagar i kalendern och bestämmer arbetsdagar
 
 Att hantera projektkalendrar är en grundläggande del av framgångsrik projektplanering. I den här handledningen kommer du att **lägga till helgdagar i kalendern**, **bestämma arbetsdagar** för vilken uppgift som helst, och **extrahera arbetstimmar** från en MS Project‑kalender med Aspose.Tasks för Java. I slutet av guiden kommer du att kunna **beräkna uppgiftens varaktighet**, anpassa arbetstimmar och på ett pålitligt sätt **ladda en MPP‑fil** för att hämta de data du behöver — utan att installera Microsoft Project.
@@ -217,11 +213,3 @@ I den här guiden demonstrerade vi hur man **add holidays calendar**, **determin
 - [Lägg till kalender i projekt med Aspose.Tasks för Java](/tasks/java/calendars/create/)
 - [Lägg till helgdagar i kalender och spara som MPP med Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
 - [Skapa anpassade kalenderundantag med Aspose.Tasks för Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

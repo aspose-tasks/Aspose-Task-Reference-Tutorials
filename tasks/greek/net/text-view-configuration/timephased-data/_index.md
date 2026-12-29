@@ -7,10 +7,6 @@ weight: 14
 url: /el/net/text-view-configuration/timephased-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κύριος χειρισμός δεδομένων σε χρονική φάση με Aspose.Tasks για .NET
 
 ## Εισαγωγή
@@ -96,9 +92,3 @@ foreach (var assignment in project.ResourceAssignments)
  Μάθετε για τις προσωρινές άδειες[εδώ](https://purchase.aspose.com/temporary-license/).
 ### Πού μπορώ να βρω την τεκμηρίωση για το Aspose.Tasks για .NET;
  Ανατρέξτε στην περιεκτική[τεκμηρίωση](https://reference.aspose.com/tasks/net/) για αναλυτικές πληροφορίες.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

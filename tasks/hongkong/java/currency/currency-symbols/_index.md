@@ -63,10 +63,6 @@ url: /zh-hant/java/currency/currency-symbols/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for Java 從 MPP 提取貨幣符號
 
 ## 介紹
@@ -163,9 +159,3 @@ System.out.println(project.get(Prj.CURRENCY_SYMBOL));
 - [Java 專案屬性 – 使用 Aspose.Tasks 讀取中繼資料](/tasks/java/project-properties/)
 - [如何使用 Aspose.Tasks 從 MS Project 取得貨幣](/tasks/java/currency/currency-codes/)
 - [使用 Aspose.Tasks for Java 設定 MS Project 的專案開始日期](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

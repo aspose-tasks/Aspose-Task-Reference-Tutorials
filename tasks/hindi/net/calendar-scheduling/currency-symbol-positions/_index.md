@@ -61,10 +61,6 @@ url: /hi/net/calendar-scheduling/currency-symbol-positions/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में राशि के बाद मुद्रा प्रतीक कैसे रखें
 
 ## परिचय
@@ -168,11 +164,3 @@ A: आप Aspose.Tasks for .NET का लाइसेंस [here](https://purc
 - [Aspose.Tasks में कैलेंडर संग्रह प्रबंधन](/tasks/net/calendar-scheduling/calendar-collection/)
 - [Aspose.Tasks में कैलेंडर अपवाद संग्रह](/tasks/net/calendar-scheduling/calendar-exception-collection/)
 - [Aspose.Tasks for .NET के साथ MS Project दरें संभालना](/tasks/net/rate-recurring-tasks/handling-rates/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

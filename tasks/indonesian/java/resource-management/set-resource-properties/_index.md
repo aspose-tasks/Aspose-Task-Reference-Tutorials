@@ -64,10 +64,6 @@ url: /id/java/resource-management/set-resource-properties/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan sumber daya ms project dan atur tarif di Aspose.Tasks
 
 ## Pendahuluan
@@ -169,11 +165,3 @@ A: Beli lisensi penuh di [purchase page](https://purchase.aspose.com/buy).
 - [Cara Membuat Sumber Daya – Manajemen Sumber Daya dengan Aspose.Tasks untuk Java](/tasks/java/resource-management/)
 - [Tambahkan sumber daya ke proyek dengan Aspose.Tasks untuk Java](/tasks/java/resource-management/create-resources/)
 - [Cara Menambahkan Sumber Daya ke Proyek dan Menangani Properti Penundaan Leveling dalam Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

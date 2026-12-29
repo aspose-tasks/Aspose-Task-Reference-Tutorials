@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer uitgebreide attribuutdefinities MS Project in Aspose.Tasks
 
 ## Invoering
@@ -98,9 +94,3 @@ A: Absoluut, uitgebreide attributen kunnen worden gebruikt om aangepaste velden 
 A: Aspose.Tasks is compatibel met verschillende .NET-frameworks, wat flexibiliteit en integratiegemak garandeert.
 ### Vraag: Waar kan ik meer bronnen en ondersteuning vinden voor Aspose.Tasks?
  A: U kunt een bezoek brengen aan de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) voor ondersteuning en verken de documentatie[hier](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

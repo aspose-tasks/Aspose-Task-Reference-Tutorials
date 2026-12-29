@@ -53,10 +53,6 @@ url: /de/java/project-management/determine-version/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Projektversion ermittelt – Aspose Tasks Java Tutorial
 
 In diesem **Aspose Tasks Java Tutorial** lernen Sie **wie man die Projektversion** einer Microsoft Project‑Datei ermittelt und außerdem, **wie man das Datum der letzten Speicherung** mit der Aspose.Tasks‑Bibliothek für Java abruft. Das Wissen um die Dateiversion und den Zeitstempel der Speicherung hilft, Kompatibilitätsprobleme zu vermeiden, Migrationsrichtlinien durchzusetzen und genaue Audit‑Logs zu führen. Wir gehen Schritt für Schritt vor – von der Umgebungseinrichtung bis zum Ausgeben von Version und Datum – sodass Sie diese Prüfung mit Vertrauen in jede Java‑Anwendung einbetten können.
@@ -173,15 +169,8 @@ Sie haben nun **gelernt, wie man die Projektversion** und **das Datum der letzte
 **Getestet mit:** Aspose.Tasks for Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Set Project Start Date in MS Project using Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
 - [Read microsoft project database with Aspose.Tasks for Java](/tasks/java/project-data-reading/read-project-database/)
 - [Save Project as Template, CSV, and Text with Aspose.Tasks for Java](/tasks/java/project-file-operations/save-csv-text-template/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

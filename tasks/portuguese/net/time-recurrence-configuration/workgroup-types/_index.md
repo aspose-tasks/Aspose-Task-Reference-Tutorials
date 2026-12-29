@@ -7,10 +7,6 @@ weight: 12
 url: /pt/net/time-recurrence-configuration/workgroup-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tratamento fácil de grupos de trabalho com Aspose.Tasks para .NET
 
 ## Introdução
@@ -52,9 +48,3 @@ Sim, você pode definir diferentes tipos de grupos de trabalho para um recurso e
  Sim, você pode acessar uma avaliação gratuita em[aqui](https://releases.aspose.com/).
 ### Como posso obter uma licença temporária para Aspose.Tasks?
  Você pode obter uma licença temporária[aqui](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

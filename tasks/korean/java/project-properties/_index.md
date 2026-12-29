@@ -60,10 +60,6 @@ url: /ko/java/project-properties/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로젝트 속성
 
 ## 소개
@@ -156,11 +152,3 @@ A: 속성에 접근하기 전에 `new Project(filePath, new LoadOptions(password
 - [Aspose.Tasks for Java를 사용하여 Microsoft Project에서 프로젝트 정보 읽는 방법](/tasks/java/project-properties/read-project-info/)
 - [MPP 파일 로드 Java - Aspose.Tasks로 프로젝트 속성 관리](/tasks/java/project-management/default-properties/)
 - [Aspose.Tasks for Java를 사용하여 MS Project에서 프로젝트 시작 날짜 설정](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

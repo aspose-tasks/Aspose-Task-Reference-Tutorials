@@ -40,10 +40,6 @@ url: /zh/java/project-file-operations/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更新 MS Project 计划 – 项目文件操作
 
 ## 简介
@@ -193,15 +189,8 @@ A: 在更新分配后调用 `project.reschedule()`；引擎会根据活动日历
 **测试环境：** Aspose.Tasks for Java 24.11  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [How to Export MPP to Excel with Aspose.Tasks for Java](/tasks/java/project-file-operations/save-data-to-excel/)
 - [How to Export PDF in Aspose.Tasks – Save As PDF](/tasks/java/project-file-operations/save-as-pdf/)
 - [Set Project Start Date in MS Project using Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

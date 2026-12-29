@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/resource-risk-analysis/resource-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中的資源類型
 
 ## 介紹
@@ -66,9 +62,3 @@ cost.Set(Rsc.Cost, 59.99m);
 答：是的，您可以購買臨時許可證[這裡](https://purchase.aspose.com/temporary-license/).
 ### Q：Aspose.Tasks for .NET 是否提供參考文件？
 答： 是的，你可以找到文檔[這裡](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

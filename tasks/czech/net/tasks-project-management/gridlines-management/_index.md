@@ -7,10 +7,6 @@ weight: 24
 url: /cs/net/tasks-project-management/gridlines-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobte si mřížku projektu pomocí Aspose.Tasks pro .NET
 
 ## Úvod
@@ -75,9 +71,3 @@ A: Rozhodně. Aspose.Tasks poskytuje rozsáhlé možnosti přizpůsobení mří�
 A: Určitě. S Aspose.Tasks můžete začlenit logiku pro dynamickou úpravu nastavení mřížky na základě dat projektu nebo uživatelem definovaných kritérií.
 ### Otázka: Kde najdu další zdroje a podporu pro Aspose.Tasks pro .NET?
  A: Můžete prozkoumat[dokumentace](https://reference.aspose.com/tasks/net/) pro komplexní průvodce navštivte[Fórum podpory](https://forum.aspose.com/c/tasks/15) o pomoc nebo zvažte získání a[dočasná licence](https://purchase.aspose.com/temporary-license/) pro rozšířené hodnocení.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

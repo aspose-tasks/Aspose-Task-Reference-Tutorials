@@ -7,10 +7,6 @@ weight: 19
 url: /cs/net/outline-code-page-settings/page-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bez námahy nastavte okraje stránky MS Project pomocí Aspose.Tasks
 
 ## Úvod
@@ -79,9 +75,3 @@ Odpověď: Aspose.Tasks poskytuje flexibilitu při nastavování hodnot okrajů 
 Odpověď: Ano, Aspose.Tasks nabízí komplexní sadu funkcí pro správu projektů, včetně plánování úloh, přidělování zdrojů a vytváření sestav.
 ### Otázka: Mohu integrovat Aspose.Tasks do webových aplikací?
 A: Rozhodně! Aspose.Tasks for .NET lze bez problémů integrovat do webových aplikací a zlepšit tak možnosti řízení projektů.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

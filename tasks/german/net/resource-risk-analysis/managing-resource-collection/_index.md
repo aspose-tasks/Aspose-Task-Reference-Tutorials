@@ -7,10 +7,6 @@ weight: 13
 url: /de/net/resource-risk-analysis/managing-resource-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwalten der Projektressourcensammlung in Aspose.Tasks
 
 ## Einführung
@@ -105,9 +101,3 @@ A: Ja, Aspose.Tasks unterstützt Multithreading und ermöglicht so gleichzeitige
 ### F: Ist technischer Support für Aspose.Tasks-Benutzer verfügbar?
 
  A: Ja, Aspose.Tasks-Benutzer können über das Forum auf technischen Support zugreifen[Hier](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

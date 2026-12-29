@@ -15,10 +15,6 @@ url: /zh-hant/java/project-management/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 專案管理
 
 ## 簡介
@@ -116,10 +112,3 @@ A: 建議使用最新的穩定版（例如 Aspose.Tasks 24.12），以獲得錯�
 **最後更新：** 2026-04-01  
 **測試環境：** Aspose.Tasks for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /hi/net/outline-code-page-settings/outline-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ मास्टर एमएस प्रोजेक्ट आउटलाइन मास्क
 
 ## परिचय
@@ -115,9 +111,3 @@ foreach (var maskToAdd in masks)
 उत्तर: हां, .NET के लिए Aspose.Tasks अपनी वेबसाइट के माध्यम से व्यापक दस्तावेज़ीकरण और समर्पित समर्थन प्रदान करता है[मंचों](https://forum.aspose.com/c/tasks/15).
 ### Q5: क्या .NET के लिए Aspose.Tasks के लिए कोई निःशुल्क परीक्षण उपलब्ध है?
  उत्तर: हां, आप उनसे .NET के लिए Aspose.Tasks का निःशुल्क परीक्षण प्राप्त कर सकते हैं[वेबसाइट](https://releases.aspose.com/tasks/net/). खरीदारी करने से पहले इसकी विशेषताओं और कार्यक्षमताओं का पता लगाएं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

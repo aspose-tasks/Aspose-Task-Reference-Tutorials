@@ -51,10 +51,6 @@ url: /pt/java/task-baselines/baseline-task-scheduling/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como ler a linha de base e agendar tarefas com Aspose.Tasks
 
 Neste guia você descobrirá **como ler a linha de base** de informações e agendar tarefas programaticamente usando Aspose.Tasks para Java. Ao final do tutorial, você será capaz de capturar o plano original do projeto, compará‑lo com o progresso real e gerar relatórios de variação — tudo sem precisar do Microsoft Project instalado.
@@ -169,10 +165,3 @@ System.out.println("Baseline Finish: " + baseline.getFinish());
 - [Create Task List Java – MS Project Baseline using Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
 - [How to Set Baseline Duration in Aspose.Tasks for Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Create MPP Project Java – Change Task Progress with Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /vi/java/resource-management/extended-resource-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo thuộc tính mở rộng trong Java với Aspose.Tasks
 
 ## Giới thiệu
@@ -205,9 +201,3 @@ A: Gọi `resource.getExtendedAttributes()` và lặp qua bộ sưu tập; lấy
 - [Cách tạo tài nguyên – Quản lý tài nguyên với Aspose.Tasks cho Java](/tasks/java/resource-management/)
 - [Tạo trường tùy chỉnh Aspose - Xử lý thuộc tính mở rộng](/tasks/java/project-management/extended-attributes/)
 - [Cách tạo dự án – Đặt thuộc tính nhiệm vụ mới với Aspose.Tasks](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

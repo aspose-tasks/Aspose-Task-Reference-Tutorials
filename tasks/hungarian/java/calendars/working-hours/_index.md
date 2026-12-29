@@ -66,10 +66,6 @@ url: /hu/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá ünnepnapok naptárát és határozzuk meg a munkanapokat
 
 A projekt naptárak kezelése a sikeres projekttervezés alapvető része. Ebben az útmutatóban **hozzáadjuk az ünnepnapok naptárát**, **meghatározzuk a munkanapokat** bármely feladathoz, és **kivonjuk a munkaórákat** egy MS Project naptárból az Aspose.Tasks for Java segítségével. A végére **kiszámíthatja a feladat időtartamát**, testre szabhatja a munkaórákat, és megbízhatóan **betöltheti az MPP fájlt**, hogy a szükséges adatokat lekérje – mindezt anélkül, hogy a Microsoft Projectet telepítené.
@@ -219,11 +215,3 @@ Ebben az útmutatóban bemutattuk, hogyan **adjunk hozzá ünnepnapok naptárát
 - [Naptár hozzáadása a projekthez az Aspose.Tasks for Java‑val](/tasks/java/calendars/create/)
 - [Ünnepnapok hozzáadása a naptárhoz és mentés MPP‑ként az Aspose.Tasks‑szel](/tasks/java/calendars/update-to-mpp/)
 - [Egyedi naptárkivétel létrehozása az Aspose.Tasks for Java‑val](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

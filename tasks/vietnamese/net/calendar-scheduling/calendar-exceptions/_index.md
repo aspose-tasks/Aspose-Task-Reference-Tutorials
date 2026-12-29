@@ -13,10 +13,6 @@ url: /vi/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Ngoại Lệ Lịch với Aspose.Tasks
 
 ## Giới thiệu
@@ -193,10 +189,3 @@ Chúng ta đã đi qua toàn bộ vòng đời của các thao tác **xóa ngo�
 **Cập nhật lần cuối:** 2026-04-13  
 **Kiểm tra với:** Aspose.Tasks for .NET (phiên bản mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

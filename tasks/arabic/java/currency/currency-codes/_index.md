@@ -75,10 +75,6 @@ url: /ar/java/currency/currency-codes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استرجاع رمز العملة java من MS Project باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -183,11 +179,3 @@ A: التراخيص المؤقتة متاحة من [الموقع](https://purcha
 - [خصائص المشروع Java – قراءة البيانات الوصفية باستخدام Aspose.Tasks](/tasks/java/project-properties/)
 - [كيفية قراءة معلومات المشروع من Microsoft Project باستخدام Aspose.Tasks للـ Java](/tasks/java/project-properties/read-project-info/)
 - [استرجاع رموز المخطط التفصيلي لـ MS Project في Aspose.Tasks](/tasks/java/project-file-operations/retrieve-outline-codes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

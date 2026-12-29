@@ -64,10 +64,6 @@ url: /ko/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용하여 초과근무 및 작업 비용 모니터링하는 방법
 
 이 튜토리얼에서는 Aspose.Tasks for Java를 사용하여 **초과근무를 모니터링**하고 작업 비용을 추적하는 방법을 배웁니다. MPP 파일을 로드하고, 리소스 할당을 반복하며, 초과근무, 남은 작업 및 비용 데이터를 추출하는 과정을 단계별로 안내하여 프로젝트를 일정에 맞추고 예산 내에서 관리할 수 있도록 합니다.
@@ -194,14 +190,8 @@ A: [here](https://purchase.aspose.com/buy)에서 라이선스를 구매할 수 �
 **테스트 환경:** Aspose.Tasks for Java 24.12  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Tasks for Java를 사용하여 MS Project 리소스 비용 관리](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks로 비용 편차 계산 및 할당 비용 관리 방법](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks for Java로 프로젝트에 리소스 추가](/tasks/java/resource-management/create-resources/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

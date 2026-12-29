@@ -10,10 +10,6 @@ url: /pl/java/task-properties/split-task-finish-date/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Data zakończenia podzielonego zadania w Aspose.Tasks
 
 ## Wprowadzenie
@@ -116,10 +112,3 @@ O5: Tak, możesz go kupić [tutaj](https://purchase.aspose.com/buy).
 **Ostatnia aktualizacja:** 2026-02-26  
 **Testowano z:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

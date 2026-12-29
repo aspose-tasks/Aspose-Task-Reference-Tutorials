@@ -15,10 +15,6 @@ url: /pl/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw godziny pracy w kolekcji kalendarzy Aspose.Tasks
 
 W tym samouczku dowiesz się, jak **ustawić godziny pracy** i zarządzać kolekcjami kalendarzy przy użyciu Aspose.Tasks dla .NET. Kalendarze definiują dni robocze, święta i wyjątki, więc ich opanowanie pozwala precyzyjnie kontrolować harmonogramy projektów. Pokażemy również, jak importować kalendarze z Microsoft Project, usunąć kalendarz z projektu oraz pobrać kalendarz po nazwie.
@@ -211,10 +207,3 @@ A: Tak — zadania powiązane z kalendarzem odzwierciedlają zaktualizowane godz
 **Ostatnia aktualizacja:** 2026-04-13  
 **Testowano z:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

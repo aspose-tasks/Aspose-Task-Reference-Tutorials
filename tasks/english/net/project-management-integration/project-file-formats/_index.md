@@ -7,10 +7,6 @@ weight: 18
 url: /net/project-management-integration/project-file-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering MS Project File Handling with Aspose.Tasks
 
 ## Introduction
@@ -58,10 +54,3 @@ A: Absolutely, Aspose.Tasks provides extensive functionality to manipulate proje
 A: Yes, you can work with custom project fields using Aspose.Tasks and perform operations like adding, updating, or removing custom fields.
 ### Q: Can I generate project reports using Aspose.Tasks?
 A: Yes, Aspose.Tasks enables you to generate various types of project reports programmatically.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

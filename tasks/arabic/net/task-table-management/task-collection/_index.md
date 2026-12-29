@@ -7,10 +7,6 @@ weight: 18
 url: /ar/net/task-table-management/task-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة مجموعات المهام في Aspose.Tasks
 
 ## مقدمة
@@ -101,9 +97,3 @@ foreach (var task in tasks)
  نعم، يمكنك العثور على الدعم والتفاعل مع المجتمع على[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15).
 ### هل يمكنني الحصول على ترخيص مؤقت لـ Aspose.Tasks؟
  نعم، يمكنك الحصول على ترخيص مؤقت[هنا](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

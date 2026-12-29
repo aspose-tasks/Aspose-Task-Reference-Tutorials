@@ -10,10 +10,6 @@ url: /sv/java/project-file-operations/set-time-scale-count/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa projekt-PDF – Anpassa Gantt-diagrammets tidslinjeskala
 
 ## Introduktion
@@ -151,10 +147,3 @@ Genom att följa dessa steg har du lärt dig hur du **skapar projekt-PDF**-filer
 **Senast uppdaterad:** 2026-03-29  
 **Testad med:** Aspose.Tasks for Java (latest)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

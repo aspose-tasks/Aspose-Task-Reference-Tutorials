@@ -60,10 +60,6 @@ url: /zh/java/project-properties/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 项目属性
 
 ## 介绍
@@ -158,11 +154,3 @@ A: 在访问属性之前，使用 `new Project(filePath, new LoadOptions(passwor
 - [如何使用 Aspose.Tasks for Java 读取 Microsoft Project 项目信息](/tasks/java/project-properties/read-project-info/)
 - [Load MPP File Java - Manage Project Properties with Aspose.Tasks](/tasks/java/project-management/default-properties/)
 - [使用 Aspose.Tasks for Java 设置 MS Project 项目开始日期](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

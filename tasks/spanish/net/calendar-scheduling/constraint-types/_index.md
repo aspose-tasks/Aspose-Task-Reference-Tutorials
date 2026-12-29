@@ -48,10 +48,6 @@ url: /es/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer tipo de restricción C# con Aspose.Tasks
 
 Cuando necesitas **establecer tipo de restricción C#** en un cronograma de proyecto, Aspose.Tasks para .NET te ofrece una forma limpia y programática de controlar las fechas de las tareas. En este tutorial recorreremos los pasos exactos: cargar un proyecto, aplicar una restricción y guardar el resultado, para que puedas gestionar tanto cronogramas simples como complejos con confianza.
@@ -152,8 +148,6 @@ R: Puedes obtener soporte visitando su [forum](https://forum.aspose.com/c/tasks/
 **Probado con:** Aspose.Tasks 24.11 para .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -166,8 +160,3 @@ using Aspose.Tasks.Visualization;
 - [Aspose.Tasks Calendar and Scheduling](/tasks/net/calendar-scheduling/)
 - [Configuring Task Start Date Types in Aspose.Tasks](/tasks/net/task-table-management/task-start-date-types/)
 - [Retrieve MS Project File Information in Aspose.Tasks](/tasks/net/project-management-integration/project-file-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

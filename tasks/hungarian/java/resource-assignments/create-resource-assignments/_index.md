@@ -61,10 +61,6 @@ url: /hu/java/resource-assignments/create-resource-assignments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt erőforrás hozzáadása – Erőforrás hozzárendelések létrehozása az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -158,15 +154,8 @@ A: Látogassa meg az [Aspose.Tasks fórumot](https://forum.aspose.com/c/tasks/15
 ResourceAssignment assn = project.getResourceAssignments().add(task, rsc);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan hozzunk létre erőforrásokat – Erőforrás-kezelés az Aspose.Tasks for Java-val](/tasks/java/resource-management/)
 - [Hogyan adjunk megjegyzéseket az erőforrás hozzárendelésekhez az Aspose.Tasks-ben](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Hogyan adjunk erőforrást a projekthez és kezeljük a szintezési késleltetés tulajdonságait az Aspose.Tasks-ben](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

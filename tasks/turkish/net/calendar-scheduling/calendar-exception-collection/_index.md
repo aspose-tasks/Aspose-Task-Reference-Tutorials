@@ -13,10 +13,6 @@ url: /tr/net/calendar-scheduling/calendar-exception-collection/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standart Takvimi Ayarla ve Aspose.Tasks'te İstisnaları Yönet
 
 ## Giriş
@@ -169,10 +165,3 @@ C: Evet, belirli planlama ihtiyaçlarını karşılamak için bir istisna içind
 **Son Güncelleme:** 2026-04-09  
 **Test Edilen Versiyon:** Aspose.Tasks 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

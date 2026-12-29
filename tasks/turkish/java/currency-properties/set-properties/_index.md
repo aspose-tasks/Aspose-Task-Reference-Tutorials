@@ -80,10 +80,6 @@ url: /tr/java/currency-properties/set-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks – Java rehberinde para birimi simgesini nasıl değiştiririz
 
 ## Giriş
@@ -178,13 +174,6 @@ Artık Aspose.Tasks projelerinde Java kullanarak **para birimi simgesini nasıl 
 **Test Edilen Versiyon:** Aspose.Tasks for Java 24.11  
 **Yazar:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.CurrencySymbolPositionType;
 import com.aspose.tasks.Prj;
@@ -220,11 +209,3 @@ System.out.println("Process completed Successfully");
 - [java proje özellikleri – Aspose.Tasks for Java kullanarak MPP'den para birimi simgesini çıkar](/tasks/java/currency/currency-symbols/)
 - [Java ile Aspose.Tasks Projelerinde Para Birimi Özelliklerini Oku](/tasks/java/currency-properties/read-properties/)
 - [Java ile Aspose.Tasks kullanarak Para Birimi Kodlarını Yönet](/tasks/java/currency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

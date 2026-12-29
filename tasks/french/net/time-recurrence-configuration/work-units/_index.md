@@ -7,10 +7,6 @@ weight: 15
 url: /fr/net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtriser la gestion des unités de travail dans Aspose.Tasks
 
 ## Introduction
@@ -63,9 +59,3 @@ En conclusion, Aspose.Tasks for .NET permet aux développeurs de gérer de mani�
  Obtenez une licence temporaire pour Aspose.Tasks en visitant le[page de licence temporaire](https://purchase.aspose.com/temporary-license/).
 ### Quels avantages Aspose.Tasks offre-t-il pour la gestion des unités de travail ?
 Aspose.Tasks fournit un ensemble robuste de fonctionnalités pour travailler avec des unités de travail, permettant un contrôle précis sur les délais du projet, l'allocation des ressources et la gestion globale du projet.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

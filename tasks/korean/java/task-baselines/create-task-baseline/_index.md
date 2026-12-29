@@ -49,10 +49,6 @@ url: /ko/java/task-baselines/create-task-baseline/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 프로젝트에 작업을 추가하고 기준선을 설정하는 방법
 
 ## 소개
@@ -158,10 +154,3 @@ A: 예, [support forum](https://forum.aspose.com/c/tasks/15)에서 Aspose 직원
 - [프로젝트 생성 방법 aspose.tasks – 새 작업 속성 설정](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Aspose.Tasks for Java에서 기준선 기간 설정 방법](/tasks/java/task-baselines/task-baseline-duration/)
 - [Aspose Java에서 작업 생성 – 작업 속성](/tasks/java/task-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

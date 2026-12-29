@@ -69,10 +69,6 @@ url: /zh-hant/java/task-properties/create-tasks/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks for Java 建立專案排程
 
 ## 介紹
@@ -195,10 +191,3 @@ Task subtask = task.getChildren().add("Subtask1");
 - [在 MS Project 中使用 Aspose.Tasks for Java 設定專案開始日期](/tasks/java/project-properties/write-project-info/)
 - [在 Aspose.Tasks 中建立專案管理工作相依性](/tasks/java/task-links/create-task-link/)
 - [如何在 Aspose.Tasks 中新增資源至專案並建立資源指派](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

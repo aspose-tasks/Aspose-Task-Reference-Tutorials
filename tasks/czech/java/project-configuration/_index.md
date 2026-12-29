@@ -62,10 +62,6 @@ url: /cs/java/project-configuration/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování souborů MPP pomocí API pro řízení projektů Aspose.Tasks
 
 ## Úvod
@@ -112,25 +108,25 @@ API může **exportovat stejný projekt do PDF, HTML, XML nebo pole bajtů** jed
 
 **GanttChartView** je třída, která řídí vzhled Ganttova diagramu v projektu Aspose.Tasks. Naučte se, jak konfigurovat zobrazení Ganttova diagramu v Aspose.Tasks pomocí Javy. V tomto tutoriálu vás provedeme přizpůsobením vizuální reprezentace vašeho projektu, včetně barev pruhů, fontů a nastavení časové osy, aby vaše Ganttovy diagramy přesně předávaly požadované informace.
 
-Jste připraveni udělat první krok? [Návod na konfiguraci zobrazení Ganttova diagramu]({{< relref "configure-gantt-chart" >}})
+Jste připraveni udělat první krok? [Návod na konfiguraci zobrazení Ganttova diagramu](configure-gantt-chart/)
 
 ## Jak vytvořit prázdný soubor MS Project v Aspose.Tasks
 
 `Project` je základní třída představující soubor Microsoft Project v Aspose.Tasks. Vydejte se na cestu k efektivnímu zpracování souborů Microsoft Project v Javě. Tento tutoriál poskytuje jednoduché kroky k vytvoření prázdných souborů MS Project (MPP) pomocí Aspose.Tasks, čímž položuje základ pro jakékoli řešení řízení projektů.
 
-Jste připraveni vytvořit svůj prázdný soubor projektu? [Návod na vytvoření prázdného souboru MS Project]({{< relref "create-empty-project-file" >}})
+Jste připraveni vytvořit svůj prázdný soubor projektu? [Návod na vytvoření prázdného souboru MS Project](create-empty-project-file/)
 
 ## Jak vytvořit a uložit prázdný projekt ve formátu MPP s Aspose.Tasks
 
 Zjednodušte své úkoly řízení projektů s Aspose.Tasks pro Javu. Naučte se, jak **vytvořit a uložit prázdný soubor MS Project ve formátu MPP** bez námahy. Náš tutoriál vás provede kroky a zajistí plynulý zážitek při objevování možností Aspose.Tasks.
 
-Jste připraveni zjednodušit řízení projektů? [Návod na vytvoření a uložení prázdného projektu]({{< relref "create-save-mpp" >}})
+Jste připraveni zjednodušit řízení projektů? [Návod na vytvoření a uložení prázdného projektu](create-save-mpp/)
 
 ## Jak vytvořit a uložit prázdný projekt do proudu v Aspose.Tasks
 
 `MemoryStream` (nebo `ByteArrayOutputStream` v Javě) je paměťový proud, který uchovává binární data bez zápisu na disk. Bez námahy zefektivněte své úkoly řízení projektů tím, že se naučíte uložit projekt do proudu v Javě s Aspose.Tasks. Tento tutoriál poskytuje jasné kroky, aby vám usnadnil proces a později umožnil export projektu do jiných systémů.
 
-Jste připraveni zefektivnit své úkoly? [Návod na vytvoření a uložení do proudu]({{< relref "create-save-stream" >}})
+Jste připraveni zefektivnit své úkoly? [Návod na vytvoření a uložení do proudu](create-save-stream/)
 
 ## Export projektu do PDF, HTML a XML
 
@@ -151,16 +147,16 @@ Když **uložíte projekt do proudu**, získáte flexibilitu:
 Pamatujte, že je třeba proud řádně uvolnit, aby nedocházelo k únikům paměti, zejména ve službách s vysokým průtokem.
 
 ## Tutoriály konfigurace projektu
-### [Konfigurace zobrazení Ganttova diagramu v projektech Aspose.Tasks]({{< relref "configure-gantt-chart" >}})
+### [Konfigurace zobrazení Ganttova diagramu v projektech Aspose.Tasks](configure-gantt-chart/)
 Naučte se, jak konfigurovat zobrazení Ganttova diagramu v Aspose.Tasks pomocí Javy. Přizpůsobte projekt a vizualizujte jej v Ganttově diagramu krok za krokem.
 
-### [Vytvořit prázdný soubor MS Project v Aspose.Tasks]({{< relref "create-empty-project-file" >}})
+### [Vytvořit prázdný soubor MS Project v Aspose.Tasks](create-empty-project-file/)
 Naučte se, jak vytvořit prázdné soubory Microsoft Project v Javě pomocí Aspose.Tasks. Jednoduché kroky pro bezproblémovou integraci.
 
-### [Vytvořit a uložit prázdný projekt ve formátu MPP s Aspose.Tasks]({{< relref "create-save-mpp" >}})
+### [Vytvořit a uložit prázdný projekt ve formátu MPP s Aspose.Tasks](create-save-mpp/)
 Naučte se, jak vytvořit a uložit prázdný soubor MS Project (MPP) pomocí Aspose.Tasks pro Javu. Zjednodušte úkoly řízení projektů bez námahy.
 
-### [Vytvořit a uložit prázdný projekt do proudu v Aspose.Tasks]({{< relref "create-save-stream" >}})
+### [Vytvořit a uložit prázdný projekt do proudu v Aspose.Tasks](create-save-stream/)
 Naučte se vytvořit a uložit prázdné soubory MS Project do proudu v Javě s Aspose.Tasks, čímž se úkoly řízení projektů zjednoduší bez námahy.
 
 ## Ukázkový kód: vytvořit a uložit soubor MPP
@@ -190,12 +186,6 @@ A: Standardní licence Aspose.Tasks pokrývá všechny exportní funkce, včetn�
 **Testováno s:** Aspose.Tasks for Java latest release  
 **Autor:** Aspose  
 
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 
@@ -218,11 +208,3 @@ public class CreateMpp {
 - [Jak vytvořit prázdný soubor projektu v Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Vytvořit novou aktivitu a nastavit adresář dat pomocí Aspose.Tasks pro Javu](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Nastavit datum zahájení projektu v MS Project pomocí Aspose.Tasks pro Javu](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

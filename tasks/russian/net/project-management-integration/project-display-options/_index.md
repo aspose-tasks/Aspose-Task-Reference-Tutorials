@@ -7,10 +7,6 @@ weight: 17
 url: /ru/net/project-management-integration/project-display-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка параметров отображения MS Project в Aspose.Tasks
 
 ## Введение
@@ -91,9 +87,3 @@ project.Save(DataDir + "ModifiedProjectFile.mpp", SaveFileFormat.Mpp);
 О: Да, вы можете сбросить параметры отображения до значений по умолчанию, используя API Aspose.Tasks.
 ### Вопрос. Существуют ли какие-либо ограничения на программную настройку параметров отображения?
 О: Хотя Aspose.Tasks предоставляет широкие возможности настройки, некоторые параметры отображения могут быть недоступны программно из-за ограничений формата файла MS Project.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

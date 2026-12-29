@@ -7,10 +7,6 @@ weight: 25
 url: /cs/net/tasks-project-management/grouping-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efektivní seskupování úkolů MS Project s Aspose.Tasks
 
 ## Úvod
@@ -90,9 +86,3 @@ Ano, Aspose.Tasks podporuje různé verze souborů MS Project, což zajišťuje 
 Aspose.Tasks rozhodně poskytuje možnosti přizpůsobení vzhledu seskupených úkolů, včetně barev buněk, písem a stylů.
 ### Kde najdu podporu pro Aspose.Tasks pro .NET?
  Podporu a pomoc pro Aspose.Tasks pro .NET najdete v[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

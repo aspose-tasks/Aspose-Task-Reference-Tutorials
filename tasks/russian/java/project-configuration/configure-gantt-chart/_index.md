@@ -84,10 +84,6 @@ url: /ru/java/project-configuration/configure-gantt-chart/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать задачу и установить каталог данных с помощью Aspose.Tasks для Java
 
 ## Введение
@@ -231,11 +227,3 @@ A: Да, вы можете получить временную лицензию 
 - [Как создать пустой файл проекта в Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Как создать файл MPP — создать и сохранить пустой проект в формате MPP с помощью Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Как создать проект aspose.tasks — задать новые атрибуты задачи](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

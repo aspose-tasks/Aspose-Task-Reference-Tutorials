@@ -7,10 +7,6 @@ weight: 20
 url: /ko/net/project-management-integration/project-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 MS 프로젝트 정보 추출
 
 ## 소개
@@ -79,9 +75,3 @@ A: 예, Aspose.Tasks for .NET은 Windows 및 Linux 플랫폼 모두와 호환되
  A: 예. Aspose.Tasks for .NET에 대한 기술 지원은 다음을 통해 받을 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15)에서 질문을 하고 전문가에게 도움을 구할 수 있습니다.
 ### Q5: 구매하기 전에 .NET용 Aspose.Tasks를 사용해 볼 수 있나요?
  답: 물론이죠! Aspose.Tasks for .NET의 무료 평가판을 다음 사이트에서 이용할 수 있습니다.[릴리스 페이지](https://releases.aspose.com/), 구매 결정을 내리기 전에 기능을 탐색할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

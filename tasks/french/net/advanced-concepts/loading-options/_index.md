@@ -22,10 +22,6 @@ Make sure to keep shortcodes at top and bottom unchanged.
 
 Proceed.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importation de fichier de projet – Options de chargement dans Aspose.Tasks
 
 ## Introduction
@@ -197,10 +193,3 @@ R : Aspose.Tasks reçoit des mises à jour régulières qui ajoutent des fonct
 **Dernière mise à jour :** 2026-03-08  
 **Testé avec :** Aspose.Tasks 24.11 for .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

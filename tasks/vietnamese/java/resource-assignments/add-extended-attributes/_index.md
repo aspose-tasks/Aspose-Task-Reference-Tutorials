@@ -61,10 +61,6 @@ url: /vi/java/resource-assignments/add-extended-attributes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm Chủ Việc Thao Tác MS Project với Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -169,14 +165,8 @@ A: Có, giấy phép tạm thời có sẵn cho việc sử dụng ngắn hạn.
 **Đã kiểm tra với:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Cách Thêm Ghi chú vào Gán Tài nguyên trong Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Cách Đọc Rate Scale và Ghi Rate Scale cho Gán Tài nguyên trong Aspose.Tasks](/tasks/java/resource-assignments/read-write-rate-scale/)
 - [Cách Thêm Tài nguyên vào Dự án và Xử lý Thuộc tính Độ trễ Cân bằng trong Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

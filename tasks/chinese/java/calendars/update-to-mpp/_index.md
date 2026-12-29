@@ -77,10 +77,6 @@ url: /zh/java/calendars/update-to-mpp/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将假期添加到日历并使用 Aspose.Tasks 保存为 MPP
 
 ## 介绍
@@ -227,14 +223,8 @@ A: 可通过 Aspose 网站请求临时许可证 [Aspose temporary license reques
 **测试使用:** Aspose.Tasks for Java 24.12  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Tasks for Java 将日历添加到项目](/tasks/java/calendars/create/)
 - [如何在 MS Project 日历中定义工作日 – Aspose.Tasks Java](/tasks/java/calendars/)
 - [使用 Aspose.Tasks for Java 创建自定义日历例外](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

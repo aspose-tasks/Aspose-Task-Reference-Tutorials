@@ -10,10 +10,6 @@ url: /ar/java/project-file-operations/weekday-properties/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير عدد الأيام في الشهر باستخدام خصائص أيام الأسبوع في Aspose.Tasks
 
 ## مقدمة
@@ -129,10 +125,3 @@ System.out.println("Process completed Successfully");
 **آخر تحديث:** 2026-03-29  
 **تم الاختبار مع:** Aspose.Tasks for Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

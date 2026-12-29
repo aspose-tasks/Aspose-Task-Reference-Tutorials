@@ -82,10 +82,6 @@ url: /tr/java/project-configuration/configure-gantt-chart/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java kullanarak etkinlik oluşturma ve veri dizinini ayarlama
 
 ## Giriş
@@ -229,11 +225,3 @@ Artık **etkinlik oluşturmayı**, veri dizinini ayarlamayı, bir özel nitelik 
 - [Aspose.Tasks'te Boş Proje Dosyası Nasıl Oluşturulur (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [MPP Dosyası Nasıl Oluşturulur – Aspose.Tasks ile Boş Projeyi MPP Formatında Oluştur ve Kaydet](/tasks/java/project-configuration/create-save-mpp/)
 - [Aspose.Tasks ile Proje Oluştur – Yeni Görev Niteliklerini Ayarla](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /el/net/project-management-integration/primavera-data-reading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση δεδομένων MS Project Primavera με Aspose.Tasks
 
 ## Εισαγωγή
@@ -73,9 +69,3 @@ Console.WriteLine(project.Get(Prj.Name));
  Α: Ναι, μπορείτε να επωφεληθείτε από μια δωρεάν δοκιμή του Aspose.Tasks από[εδώ](https://releases.aspose.com/)για να εξερευνήσετε τα χαρακτηριστικά και τις δυνατότητές του πριν κάνετε μια αγορά.
 ### Ε: Πού μπορώ να λάβω υποστήριξη για το Aspose.Tasks;
  Α: Για οποιαδήποτε απορία ή βοήθεια σχετικά με το Aspose.Tasks, μπορείτε να επισκεφτείτε το[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15) όπου μπορείτε να λάβετε βοήθεια από την κοινότητα ή το προσωπικό υποστήριξης της Aspose.## Ολοκληρώστε τον πηγαίο κώδικα
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

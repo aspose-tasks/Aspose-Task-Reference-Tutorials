@@ -7,10 +7,6 @@ weight: 26
 url: /zh/net/resource-risk-analysis/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 资源管理和风险分析
 
 ## 介绍
@@ -96,9 +92,3 @@ url: /zh/net/resource-risk-analysis/
 了解如何使用 Aspose.Tasks for .NET 有效管理 Microsoft Project 文件中的风险模式。利用强大的风险分析工具改善项目成果。
 ### [使用 Aspose.Tasks 管理 MS Project 中的风险模式](./risk-pattern-collection/)
 了解如何使用 Aspose.Tasks for .NET 有效分析和操作 Microsoft Project 文件中的风险模式。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

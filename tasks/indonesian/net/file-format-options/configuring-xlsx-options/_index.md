@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/file-format-options/configuring-xlsx-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasikan Opsi MS Project XLSX di Aspose.Tasks untuk .NET
 
 ## Perkenalan
@@ -96,9 +92,3 @@ J: Aspose.Tasks untuk .NET terutama dirancang untuk platform Windows, namun Anda
 ### T: Apakah ada opsi lisensi sementara yang tersedia untuk tujuan pengujian?
 
  J: Ya, Anda bisa mendapatkan lisensi sementara dari[Halaman lisensi sementara Aspose.Tasks](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szerver Save MS Project Options for Aspose.Tasks
 
 ## Bevezetés
@@ -77,9 +73,3 @@ V: Igen, az Aspose.Tasks szálbiztosra lett tervezve, lehetővé téve a projekt
 V: Igen, igényei szerint testreszabhatja a mentési beállításokat, például a projekt nevét, az időtúllépést és a lekérdezési intervallumot.
 ### K: Hol találok támogatást az Aspose.Tasks számára?
  V: Támogatást és segítséget találhat a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

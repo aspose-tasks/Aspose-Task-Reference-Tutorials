@@ -13,10 +13,6 @@ url: /ar/java/project-properties/read-meta-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة خصائص المشروع Java مع Aspose.Tasks
 
 ## مقدمة
@@ -128,10 +124,3 @@ for (BuiltInProjectProperty property : project.getBuiltInProps()) {
 **آخر تحديث:** 2026-04-24  
 **تم الاختبار مع:** Aspose.Tasks for Java (latest release)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

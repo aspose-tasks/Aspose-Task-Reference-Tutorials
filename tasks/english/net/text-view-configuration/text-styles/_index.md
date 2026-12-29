@@ -7,10 +7,6 @@ weight: 11
 url: /net/text-view-configuration/text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Text Style Customization in Aspose.Tasks
 
 ## Introduction
@@ -71,10 +67,3 @@ Certainly, you can either omit the customization code or explicitly set styles b
 Yes, Aspose.Tasks supports various output formats, such as XLSX, PNG, and HTML. Adjust the save options accordingly.
 ### Is there a community where I can seek help or share experiences related to Aspose.Tasks?
 Absolutely, visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) for community support and discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

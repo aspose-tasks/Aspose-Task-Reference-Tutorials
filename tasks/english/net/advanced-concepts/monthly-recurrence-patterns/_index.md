@@ -8,10 +8,6 @@ url: /net/advanced-concepts/monthly-recurrence-patterns/
 date: 2026-03-08
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Monthly Recurring Task Using Aspose.Tasks
 
 ## Introduction
@@ -165,10 +161,3 @@ A: The library stores dates in UTC; you can convert to local time using standard
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

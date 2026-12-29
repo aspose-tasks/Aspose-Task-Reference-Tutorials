@@ -72,10 +72,6 @@ url: /el/java/project-data-reading/read-access-database/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε Access: Java Access DB σε XML με Aspose.Tasks
 
 ## Εισαγωγή
@@ -182,11 +178,3 @@ A: Μπορείτε να αγοράσετε το Aspose.Tasks for Java από τ
 - [Αποθήκευση έργου ως PDF και ανάγνωση Project DB με Aspose.Tasks for Java](/tasks/java/project-data-reading/read-project-database/)
 - [Πώς να λάβετε πεδία πίνακα και να διαβάσετε δεδομένα πίνακα στο Aspose.Tasks](/tasks/java/project-data-reading/read-table-data/)
 - [Πώς να διαβάσετε πληροφορίες έργου από το Microsoft Project με Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

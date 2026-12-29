@@ -35,10 +35,6 @@ url: /tr/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'te Paylaşılan Kaynak Atamalarını Okuma
 
 ## Giriş
@@ -133,15 +129,8 @@ Artık Aspose.Tasks for Java kullanarak paylaşılan kaynaklardan **atanmaları 
 **Test Edilen Versiyon:** Aspose.Tasks for Java 24.12  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Atamaları Değiştirme – Aspose ile Paylaşılan Kaynakları Okuma](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [Aspose.Tasks'te Kaynak Atamaları Oluşturma](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks'te Kaynak Atamalarına Not Ekleme](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -76,10 +76,6 @@ url: /cs/java/calendars/define-weekdays/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit kalendář v MS Project a definovat pracovní dny
 
 V tomto tutoriálu se naučíte **jak nastavit kalendář** v souboru MS Project programově, definovat pracovní dny a nakonfigurovat vlastní pracovní dny pomocí knihovny Aspose.Tasks pro Javu. Ať už vytváříte plánovací engine, integrujete se systémy ERP, nebo potřebujete vygenerovat projektový plán bez otevření Microsoft Project, níže uvedené kroky vám ukážou, jak vytvořit kalendář, nastavit denní pracovní hodiny a přidat víkendové pracovní dny během několika řádků kódu.
@@ -211,10 +207,3 @@ Nyní víte **jak nastavit kalendář** v MS Project, definovat pracovní dny, p
 - [Přidat kalendář do projektu pomocí Aspose.Tasks pro Javu](/tasks/java/calendars/create/)
 - [Určit pracovní dny a pracovní hodiny pomocí Aspose.Tasks](/tasks/java/calendars/working-hours/)
 - [Přidat svátky do kalendáře a uložit jako MPP pomocí Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

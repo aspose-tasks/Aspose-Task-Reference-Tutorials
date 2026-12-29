@@ -7,10 +7,6 @@ weight: 27
 url: /th/net/calendar-scheduling/date-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูปแบบวันที่ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -106,9 +102,3 @@ project.Save("output_path.pdf", SaveFileFormat.Pdf);
 ### คำถามที่ 5: ฉันสามารถลองใช้ Aspose.Tasks สำหรับ .NET ก่อนที่จะซื้อได้หรือไม่
 
 ตอบ 5: แน่นอน คุณสามารถใช้ Aspose.Tasks สำหรับ .NET เวอร์ชันทดลองใช้ฟรีได้ เพื่อสำรวจฟีเจอร์และประเมินความเหมาะสมกับข้อกำหนดของโครงการก่อนตัดสินใจซื้อ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

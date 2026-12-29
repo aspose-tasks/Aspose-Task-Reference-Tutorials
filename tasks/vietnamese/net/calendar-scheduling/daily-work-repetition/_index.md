@@ -7,10 +7,6 @@ weight: 26
 url: /vi/net/calendar-scheduling/daily-work-repetition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sự lặp lại công việc hàng ngày trong Aspose.Tasks
 
 ## Giới thiệu
@@ -104,9 +100,3 @@ Câu trả lời 4: Hoàn toàn có thể, Aspose.Tasks cung cấp hỗ trợ xu
 ### Câu hỏi 5: Aspose.Tasks có cung cấp hỗ trợ kỹ thuật không?
 
 Câu trả lời 5: Có, Aspose.Tasks cung cấp hỗ trợ kỹ thuật toàn diện thông qua diễn đàn, nơi bạn có thể tìm kiếm sự trợ giúp, chia sẻ kinh nghiệm và tương tác với những người dùng khác.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

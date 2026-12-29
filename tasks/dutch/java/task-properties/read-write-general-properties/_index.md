@@ -10,10 +10,6 @@ url: /nl/java/task-properties/read-write-general-properties/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Taak maken Aspose Java – Beheersen van taak‑eigenschappen
 
 ## Inleiding
@@ -147,10 +143,3 @@ In deze tutorial hebben we de fundamentele stappen onderzocht om **taak Aspose J
 **Laatst bijgewerkt:** 2026-02-26  
 **Getest met:** Aspose.Tasks for Java 24.12  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

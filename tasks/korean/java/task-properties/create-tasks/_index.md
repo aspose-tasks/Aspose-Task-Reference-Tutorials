@@ -71,10 +71,6 @@ url: /ko/java/task-properties/create-tasks/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java를 사용하여 프로젝트 일정 만들기
 
 ## 소개
@@ -196,9 +192,3 @@ Task subtask = task.getChildren().add("Subtask1");
 - [Aspose.Tasks for Java를 사용하여 MS Project에서 프로젝트 시작 날짜 설정](/tasks/java/project-properties/write-project-info/)
 - [Aspose.Tasks에서 프로젝트 관리 작업 종속성 만들기](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks에서 프로젝트에 리소스 추가 및 리소스 할당 만들기](/tasks/java/resource-assignments/create-resource-assignments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

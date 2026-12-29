@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/task-table-management/configuring-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET'te Ana Tablo Yapılandırması
 
 ## giriiş
@@ -74,9 +70,3 @@ Tebrikler! Aspose.Tasks for .NET'te tabloları başarıyla yapılandırdınız. 
  C: Evet, ücretsiz deneme sürümünü keşfedebilirsiniz[Burada](https://releases.aspose.com/).
 ### S: Aspose.Tasks'ı nereden satın alabilirim?
  C: Lisansın tamamını satın alabilirsiniz[Burada](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

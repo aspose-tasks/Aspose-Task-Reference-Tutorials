@@ -18,10 +18,6 @@ Now produce final content with all translations.
 
 Let's assemble.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt kezdési dátum beállítása és feladateltérések kezelése Aspose.Tasks
 
 ## Bevezetés
@@ -124,13 +120,6 @@ Támogatásért és megbeszélésekért látogassa meg az Aspose.Tasks fórumot 
 
 ### Letölthetem az Aspose.Tasks-et Java-hoz?
 Igen, töltse le az Aspose.Tasks for Java legújabb verzióját **[itt](https://releases.aspose.com/tasks/java/)**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

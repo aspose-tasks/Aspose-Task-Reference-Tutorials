@@ -7,10 +7,6 @@ weight: 17
 url: /vi/net/project-management-integration/project-display-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định cấu hình tùy chọn hiển thị dự án MS trong Aspose.Tasks
 
 ## Giới thiệu
@@ -91,9 +87,3 @@ Trả lời: Không, các tùy chọn này chỉ sửa đổi cách trình bày 
 Trả lời: Có, bạn có thể đặt lại các tùy chọn hiển thị về giá trị mặc định bằng API Aspose.Tasks.
 ### Câu hỏi: Có bất kỳ hạn chế nào đối với việc tùy chỉnh các tùy chọn hiển thị theo chương trình không?
 Trả lời: Mặc dù Aspose.Tasks cung cấp khả năng tùy chỉnh rộng rãi nhưng một số tùy chọn hiển thị nhất định có thể không truy cập được bằng chương trình do những hạn chế trong định dạng tệp MS Project.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

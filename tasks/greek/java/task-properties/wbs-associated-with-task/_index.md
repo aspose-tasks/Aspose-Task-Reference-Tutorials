@@ -10,10 +10,6 @@ url: /el/java/task-properties/wbs-associated-with-task/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επανααριθμήσετε το WBS στο Aspose.Tasks για Java
 
 ## Εισαγωγή
@@ -151,10 +147,3 @@ A: Όχι. Η μέθοδος ενημερώνει μόνο το string του WB
 **Τελευταία Ενημέρωση:** 2026-03-03  
 **Δοκιμή Με:** Aspose.Tasks for Java 24.12 (latest)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

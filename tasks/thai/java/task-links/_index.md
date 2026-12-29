@@ -39,10 +39,6 @@ url: /th/java/task-links/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเชื่อมโยงงานด้วย Aspose.Tasks สำหรับ Java
 
 ## บทนำ
@@ -122,15 +118,8 @@ A: ใช่, คุณสามารถส่งออกโครงการ
 **ทดสอบกับ:** Aspose.Tasks for Java 24.10  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [สร้างลิงก์งานใน Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [วิธีตั้งค่าประเภทลิงก์ใน Aspose.Tasks for Java](/tasks/java/task-links/define-link-type/)
 - [สร้างลิงก์งานข้ามโครงการใน Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

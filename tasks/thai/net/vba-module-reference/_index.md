@@ -7,12 +7,7 @@ weight: 31
 url: /th/net/vba-module-reference/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โมดูล Aspose.Tasks VBA และการจัดการการอ้างอิง
-
 
 ## การจัดการโมดูล VBA ใน Aspose.Tasks
 
@@ -46,9 +41,3 @@ url: /th/net/vba-module-reference/
 สำรวจพลังของ Aspose.Tasks สำหรับ .NET ในการจัดการโครงการ VBA ได้อย่างง่ายดาย ปรับปรุงความสามารถในการจัดการโครงการของคุณด้วยคำแนะนำทีละขั้นตอนนี้
 ### [การจัดการการอ้างอิง VBA ใน Aspose.Tasks](./vba-references/)
 สำรวจพลังของการจัดการการอ้างอิง VBA ใน Aspose.Tasks .NET ด้วยบทช่วยสอนที่ครอบคลุมของเรา เรียนรู้การอ่าน เปรียบเทียบ และทำงานกับการอ้างอิง VBA ได้อย่างราบรื่น
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

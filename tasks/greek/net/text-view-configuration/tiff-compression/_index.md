@@ -7,10 +7,6 @@ weight: 12
 url: /el/net/text-view-configuration/tiff-compression/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiff Compression Guide στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -62,9 +58,3 @@ project.Save(DataDir + "RenderMultipageTIFF_comp_rle_out.tif", options);
  Για οποιεσδήποτε απορίες ή συζητήσεις, επισκεφθείτε το[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15).
 ### Πώς μπορώ να αποκτήσω μια προσωρινή άδεια για το Aspose.Tasks;
  Για να λάβετε προσωρινή άδεια, επισκεφτείτε το[σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

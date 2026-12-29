@@ -7,10 +7,6 @@ weight: 18
 url: /ko/net/resource-risk-analysis/risk-analysis-results/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 통한 효율적인 위험 분석
 
 ## 소개
@@ -95,9 +91,3 @@ A: 예, Aspose.Tasks는 위험 분석을 위해 정규 분포와 균일 분포�
 A: 물론 Aspose.Tasks를 사용하면 다양한 프로젝트 시나리오에 맞게 위험 분석 설정을 광범위하게 사용자 정의할 수 있습니다.
 ### Q: Aspose.Tasks 사용자에게 기술 지원이 제공됩니까?
  A: 예, 사용자는 다음을 통해 포괄적인 기술 지원에 액세스할 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /tr/net/file-format-options/configuring-xaml-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET ile MS Project XAML Seçeneklerini Yapılandırma
 
 ## giriiş
@@ -74,9 +70,3 @@ C: Evet, Aspose.Tasks for .NET, kesintisiz veri alışverişi için çeşitli pr
 ### S: Aspose.Tasks for .NET'i nereden satın alabilirim?
 
  C: Aspose.Tasks for .NET'i şu adresten satın alabilirsiniz:[bu bağlantı](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

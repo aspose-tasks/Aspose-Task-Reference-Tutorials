@@ -10,10 +10,6 @@ url: /id/java/task-properties/update-task-data/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perbarui Data Tugas ke Format MPP di Aspose.Tasks
 
 ## Pendahuluan
@@ -150,13 +146,6 @@ A: Kunjungi forum dukungan [di sini](https://forum.aspose.com/c/tasks/15).
 
 ### Q: Apakah Anda menawarkan lisensi sementara untuk tujuan pengujian?
 A: Ya, Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -62,10 +62,6 @@ url: /el/java/project-configuration/create-save-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το aspose: δημιουργία και αποθήκευση κενής εργασίας σε ροή
 
 ## Εισαγωγή
@@ -191,11 +187,3 @@ A: Η βιβλιοθήκη αυτόματα επικυρώνει την έξοδ
 - [Ορισμός ημερομηνίας έναρξης έργου στο MS Project χρησιμοποιώντας Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
 - [Πώς να αποθηκεύσετε το έργο ως PDF με Aspose.Tasks – Οδηγός εξαγωγής](/tasks/java/project-file-operations/save-as-pdf/)
 - [Πώς να δημιουργήσετε έργο aspose.tasks – Ορισμός νέων ιδιοτήτων εργασίας](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

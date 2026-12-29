@@ -7,10 +7,6 @@ weight: 16
 url: /ja/net/outline-code-page-settings/outline-values/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用して MS プロジェクトのアウトライン値をマスターする
 
 ## 導入
@@ -82,9 +78,3 @@ A: はい、Aspose.Tasks はさまざまな .NET フレームワークと互換�
 A: はい、Aspose.Tasks の一時ライセンスを次のサイトから購入できます。[ここ](https://purchase.aspose.com/temporary-license/).
 ### Q: Aspose.Tasks の詳細なドキュメントはどこで見つけられますか?
  A: 入手可能な包括的なドキュメントを参照できます。[ここ](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

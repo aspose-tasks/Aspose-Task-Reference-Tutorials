@@ -7,10 +7,6 @@ weight: 25
 url: /net/tasks-project-management/grouping-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efficient MS Project Task Grouping with Aspose.Tasks
 
 ## Introduction
@@ -90,10 +86,3 @@ Yes, you can obtain a free trial version of Aspose.Tasks for .NET from [here](ht
 Absolutely, Aspose.Tasks provides options to customize the appearance of grouped tasks, including cell colors, fonts, and styles.
 ### Where can I find support for Aspose.Tasks for .NET?
 You can find support and assistance for Aspose.Tasks for .NET in the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

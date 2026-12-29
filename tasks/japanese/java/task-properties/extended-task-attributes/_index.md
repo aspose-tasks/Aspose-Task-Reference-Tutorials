@@ -8,10 +8,6 @@ url: /ja/java/task-properties/extended-task-attributes/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Javaで拡張タスク属性を読み取る
 
 ## はじめに
@@ -124,10 +120,3 @@ switch (ea.getAttributeDefinition().getCfType()) {
 **最終更新日：** 2026-01-28  
 **テスト環境：** Aspose.Tasks Java API (latest stable release)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

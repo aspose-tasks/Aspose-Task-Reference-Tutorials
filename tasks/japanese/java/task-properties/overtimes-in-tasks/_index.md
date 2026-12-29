@@ -8,10 +8,6 @@ url: /ja/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用したタスクの残業管理方法
 
 ## Introduction
@@ -109,10 +105,3 @@ Aspose.Tasks for Java はプロジェクトタスクにおける **残業の管�
 **Last Updated:** 2026-02-23  
 **Tested With:** Aspose.Tasks for Java (latest version)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

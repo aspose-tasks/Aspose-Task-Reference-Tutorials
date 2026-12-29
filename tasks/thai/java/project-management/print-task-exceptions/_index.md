@@ -13,10 +13,6 @@ url: /th/java/project-management/print-task-exceptions/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกโครงการเป็น PDF และจัดการข้อยกเว้นการเขียนงานใน Aspose.Tasks
 
 ## บทนำ
@@ -128,10 +124,3 @@ A: API ปลอดภัยต่อเธรดสำหรับการด�
 **อัปเดตล่าสุด:** 2026-04-24  
 **ทดสอบกับ:** Aspose.Tasks Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

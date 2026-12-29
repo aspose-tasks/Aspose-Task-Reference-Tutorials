@@ -7,10 +7,6 @@ weight: 12
 url: /cs/net/vba-module-reference/vba-module-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí atributů modulu VBA v Aspose.Tasks
 
 ## Úvod
@@ -69,9 +65,3 @@ Na závěr, Aspose.Tasks for .NET umožňuje vývojářům efektivně zpracováv
  Odpověď: Ano, máte přístup k bezplatné zkušební verzi[tady](https://releases.aspose.com/).
 ### Otázka: Kde mohu hledat podporu pro Aspose.Tasks pro .NET?
  A: Navštivte[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) pro podporu.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

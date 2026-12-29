@@ -10,10 +10,6 @@ url: /id/net/advanced-concepts/not-operation/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # filter tasks not operation di Aspose.Tasks
 
 ## Introduction
@@ -153,10 +149,3 @@ Dengan menguasai **filter tasks not operation** dan mempelajari **cara menggunak
 **Last Updated:** 2026-03-14  
 **Tested With:** Aspose.Tasks 24.11 untuk .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

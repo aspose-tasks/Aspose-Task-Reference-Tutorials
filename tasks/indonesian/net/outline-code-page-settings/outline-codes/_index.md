@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/outline-code-page-settings/outline-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelola Kode Garis Besar Proyek di Aspose.Tasks untuk .NET
 
 ## Perkenalan
@@ -77,9 +73,3 @@ J: Ya, lisensi yang valid diperlukan untuk penggunaan komersial Aspose.Tasks. An
 J: Ya, Anda dapat mengunduh Aspose.Tasks versi uji coba gratis dari situs web untuk mengevaluasi fitur dan kemampuannya.
 ### T: Di mana saya bisa mendapatkan dukungan untuk Aspose.Tasks?
  A: Anda bisa mendapatkan dukungan untuk Aspose.Tasks dengan mengunjungi forum di[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15).## Kode Sumber Lengkap
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

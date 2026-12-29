@@ -7,10 +7,6 @@ weight: 19
 url: /id/net/saving-options/spreadsheet-2003-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proyek MS dengan Spreadsheet 2003 Opsi untuk Aspose.Tasks
 
 ## Perkenalan
@@ -71,9 +67,3 @@ J: Aspose.Tasks untuk .NET menawarkan opsi penyesuaian ekstensif untuk kolom tam
  J: Tentu saja! Anda dapat menemukan dukungan dan sumber daya yang komprehensif di forum Aspose.Tasks di[https://forum.aspose.com/c/tasks/15](https://forum.aspose.com/c/tasks/15), tempat para ahli dan anggota komunitas siap membantu menyelesaikan pertanyaan atau tantangan apa pun yang mungkin Anda hadapi.
 ### T: Bagaimana cara mendapatkan lisensi sementara Aspose.Tasks untuk .NET?
  J: Anda dapat memperoleh lisensi sementara untuk Aspose.Tasks untuk .NET dari[halaman pembelian](https://purchase.aspose.com/temporary-license/), memungkinkan Anda mengevaluasi kemampuan penuh perpustakaan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

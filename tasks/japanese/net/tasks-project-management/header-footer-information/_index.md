@@ -7,10 +7,6 @@ weight: 29
 url: /ja/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用してヘッダーとフッターの情報を抽出する
 
 ## 導入
@@ -76,9 +72,3 @@ Console.WriteLine("Footer right image size: {0} ", info.Footer.RightImageSize);
  Aspose.Tasks のドキュメントを見つけることができます。[ここ](https://reference.aspose.com/tasks/net/).
 ### Aspose.Tasks のサポートを受けるにはどうすればよいですか?
  Aspose.Tasks のサポートを受けるには、次のサイトにアクセスしてください。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

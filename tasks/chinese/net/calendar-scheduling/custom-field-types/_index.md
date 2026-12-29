@@ -61,10 +61,6 @@ url: /zh/net/calendar-scheduling/custom-field-types/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 中添加自定义字段类型
 
 ## 介绍
@@ -162,14 +158,8 @@ project.ExtendedAttributes.Add(definition);
 **测试环境：** Aspose.Tasks 24.12 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [掌握 Aspose.Tasks 中的 MS Project 扩展属性定义](/tasks/net/tasks-project-management/extended-attribute-definition-collection/)
 - [使用 Aspose.Tasks 操作 MS Project 扩展属性](/tasks/net/tasks-project-management/working-with-extended-attributes/)
 - [Aspose.Tasks 中的字段助手与 MS Project 集成](/tasks/net/tasks-project-management/field-helper/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

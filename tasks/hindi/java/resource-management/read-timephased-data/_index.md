@@ -39,10 +39,6 @@ url: /hi/java/resource-management/read-timephased-data/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में संसाधनों के लिए टाइमफ़ेज़्ड डेटा पढ़ें
 
 ## परिचय
@@ -165,11 +161,3 @@ A: आप समुदाय और सपोर्ट टीम से सह�
 - [Aspose.Tasks for Java के साथ प्रोजेक्ट में रिसोर्स जोड़ें](/tasks/java/resource-management/create-resources/)
 - [Aspose.Tasks for Java के साथ MS Project रिसोर्स लागत प्रबंधित करें](/tasks/java/resource-management/resource-cost/)
 - [Aspose.Tasks के साथ MS Project कैलेंडर से जावा में कार्य सप्ताह पढ़ें](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

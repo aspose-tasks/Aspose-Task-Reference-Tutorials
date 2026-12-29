@@ -40,10 +40,6 @@ url: /zh-hant/java/resource-assignments/read-write-rate-scale/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 中讀取與寫入資源指派的費率比例
 
 在本教學中，您將了解 **如何讀取費率** 比例設定，並使用 Aspose.Tasks for Java 調整資源指派的費率比例。無論您是建立排程器、報表工具，或僅需自動化專案更新，精通費率比例的操作都能讓您對物料與工作資源進行細緻的控制。
@@ -191,11 +187,3 @@ A: 有，您可在 Aspose.Tasks 論壇 [此處](https://forum.aspose.com/c/tasks
 - [在 Aspose.Tasks 中建立資源指派](/tasks/java/resource-assignments/create-resource-assignments/)
 - [如何修改指派 – 使用 Aspose 讀取共享資源](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [如何在 Aspose.Tasks 中為資源指派新增備註](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /pl/net/calendar-scheduling/cost-accrual-types/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Śledź budżet projektu przy użyciu typów naliczania kosztów w Aspose.Tasks
 
 ## Wprowadzenie
@@ -171,15 +167,8 @@ Po ustawieniu typu naliczania kosztów możesz kontynuować pracę z projektem w
 **Testowano z:** Aspose.Tasks 24.8 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Kalendarz i harmonogramowanie w Aspose.Tasks](/tasks/net/calendar-scheduling/)
 - [Obsługa stawek w MS Project przy użyciu Aspose.Tasks dla .NET](/tasks/net/rate-recurring-tasks/handling-rates/)
 - [Łatwe zarządzanie zasobami w MS Project przy użyciu Aspose.Tasks](/tasks/net/resource-risk-analysis/managing-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /vi/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Đường cơ sở Dự án – Quản lý Đường cơ sở Giao nhiệm vụ trong Aspose.Tasks
 
 ## Introduction
@@ -134,13 +130,6 @@ A: Có, các nhà phát triển có thể truy cập tài liệu đầy đủ, h
 
 **Q: Có phiên bản dùng thử cho Aspose.Tasks cho .NET không?**  
 A: Có, các nhà phát triển có thể nhận phiên bản dùng thử miễn phí của Aspose.Tasks cho .NET từ [here](https://releases.aspose.com/), cho phép họ đánh giá các tính năng và khả năng trước khi quyết định mua.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

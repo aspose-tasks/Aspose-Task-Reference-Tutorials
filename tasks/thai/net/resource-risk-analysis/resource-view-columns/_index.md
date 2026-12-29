@@ -7,10 +7,6 @@ weight: 17
 url: /th/net/resource-risk-analysis/resource-view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับแต่งคอลัมน์มุมมองทรัพยากรโครงการ MS ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -100,9 +96,3 @@ project.Save("Output_PDF_File_Path.pdf", options);
 ได้ คุณสามารถอัปเดตและสร้างมุมมองที่กำหนดเองใหม่ได้ทุกครั้งที่ข้อมูลโปรเจ็กต์พื้นฐานมีการเปลี่ยนแปลง
 ### Aspose.Tasks รองรับการพัฒนาข้ามแพลตฟอร์มหรือไม่
 Aspose.Tasks สำหรับ .NET มีเป้าหมายหลักคือแพลตฟอร์ม .NET แต่ก็มีเวอร์ชันสำหรับ Java และแพลตฟอร์มอื่นๆ ด้วย
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

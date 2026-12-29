@@ -69,10 +69,6 @@ url: /ru/java/task-properties/estimated-milestone-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определение критических задач в Java с Aspose.Tasks
 
 ## Введение
@@ -183,10 +179,3 @@ A: Вы можете получить временную лицензию на �
 - [Критический путь MS Project – руководство Aspose.Tasks Java](/tasks/java/project-management/critical-path/)
 - [Project Management Java: процент завершения задачи с использованием Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Как обрабатывать отклонения проекта с Aspose.Tasks for Java](/tasks/java/resource-assignments/deal-with-variances/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

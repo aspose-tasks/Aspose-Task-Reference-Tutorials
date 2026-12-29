@@ -7,10 +7,6 @@ weight: 16
 url: /hu/net/rate-recurring-tasks/report-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mester MS Project Reporting az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -61,9 +57,3 @@ V: Igen, az Aspose.Tasks for .NET használható kereskedelmi projektekben, de eh
  V: Támogatást kaphat a közösségtől[itt](https://forum.aspose.com/c/tasks/15).
 ### 5. kérdés: Hogyan tölthetem le az Aspose.Tasks-t .NET-hez?
  V: Az Aspose.Tasks for .NET innen letölthető[itt](https://releases.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

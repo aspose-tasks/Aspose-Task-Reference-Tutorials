@@ -7,10 +7,6 @@ weight: 16
 url: /net/outline-code-page-settings/outline-values/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering MS Project Outline Values with Aspose.Tasks
 
 ## Introduction
@@ -82,10 +78,3 @@ A: For support and assistance, you can visit the Aspose.Tasks forum [here](https
 A: Yes, you can purchase a temporary license for Aspose.Tasks from [here](https://purchase.aspose.com/temporary-license/).
 ### Q: Where can I find detailed documentation for Aspose.Tasks?
 A: You can refer to the comprehensive documentation available [here](https://reference.aspose.com/tasks/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

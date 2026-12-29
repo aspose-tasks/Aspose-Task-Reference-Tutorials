@@ -15,10 +15,6 @@ url: /hu/java/project-properties/read-project-info/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk ki a projektinformációkat a Microsoft Projectből az Aspose.Tasks for Java segítségével
 
 ## Bevezetés
@@ -126,10 +122,3 @@ Ezzel az útmutatóval most már tudja, hogyan **how to read project** informác
 **Legutóbb frissítve:** 2026-04-24  
 **Tesztelve:** Aspose.Tasks for Java 24.10  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

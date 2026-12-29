@@ -78,10 +78,6 @@ url: /zh/java/project-data-reading/read-group-definition/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Tasks for Java 中读取组定义数据
 
 ## 介绍
@@ -218,10 +214,3 @@ A: 请访问 [Aspose.Tasks for Java documentation](https://reference.aspose.com/
 - [如何使用 Aspose.Tasks for Java 读取 Microsoft Project 项目信息](/tasks/java/project-properties/read-project-info/)
 - [如何获取表字段并读取 Aspose.Tasks 中的表数据](/tasks/java/project-data-reading/read-table-data/)
 - [读取甘特图 Java – 提取特定甘特数据](/tasks/java/project-data-reading/read-specific-gantt-chart-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

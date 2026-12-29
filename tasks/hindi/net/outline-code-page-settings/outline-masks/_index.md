@@ -7,10 +7,6 @@ weight: 14
 url: /hi/net/outline-code-page-settings/outline-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में Microsoft प्रोजेक्ट आउटलाइन मास्क में महारत हासिल करना
 
 ## परिचय
@@ -82,9 +78,3 @@ Microsoft प्रोजेक्ट फ़ाइलों के हेरफ�
  उत्तर: बिल्कुल! आप Aspose.Tasks के निःशुल्क परीक्षण का उपयोग कर सकते हैं[यहाँ](https://releases.aspose.com/).
 ### प्रश्न: मैं Aspose.Tasks के लिए अस्थायी लाइसेंस कहां से प्राप्त कर सकता हूं?
  उ: यदि आपको मूल्यांकन या परीक्षण उद्देश्यों के लिए अस्थायी लाइसेंस की आवश्यकता है, तो आप एक प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

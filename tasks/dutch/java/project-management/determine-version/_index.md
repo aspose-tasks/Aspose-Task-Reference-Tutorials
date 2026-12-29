@@ -53,10 +53,6 @@ url: /nl/java/project-management/determine-version/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de projectversie op te halen – Aspose Tasks Java Tutorial
 
 In deze **Aspose Tasks Java tutorial** leer je **hoe je de projectversie kunt ophalen** van een Microsoft Project‑bestand en ook hoe je de **laatste opgeslagen datum** kunt **ophalen** met behulp van de Aspose.Tasks‑bibliotheek voor Java. Het kennen van de bestandsversie en het opslagtijdstip helpt je compatibiliteitsproblemen te vermijden, migratie‑beleid af te dwingen en nauwkeurige audit‑logboeken bij te houden. We lopen elke stap door — van het opzetten van de omgeving tot het afdrukken van de versie en datum — zodat je deze controle in elke Java‑applicatie kunt integreren met vertrouwen.
@@ -173,15 +169,8 @@ Je hebt nu geleerd **hoe je de projectversie kunt ophalen** en **de laatst opges
 **Getest met:** Aspose.Tasks for Java 24.11  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Project startdatum instellen in MS Project met Aspose.Tasks voor Java](/tasks/java/project-properties/write-project-info/)
 - [Microsoft Project-database lezen met Aspose.Tasks voor Java](/tasks/java/project-data-reading/read-project-database/)
 - [Project opslaan als sjabloon, CSV en tekst met Aspose.Tasks voor Java](/tasks/java/project-file-operations/save-csv-text-template/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

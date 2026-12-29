@@ -12,9 +12,7 @@ weight: 23
 
  unchanged.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Cómo gestionar el tiempo extra en tareas con Aspose.Tasks
 
@@ -113,10 +111,3 @@ Aspose.Tasks para Java simplifica **cómo gestionar el tiempo extra** en tareas 
 **Última actualización:** 2026-02-23  
 **Probado con:** Aspose.Tasks for Java (última versión)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /cs/java/calendar-exceptions/retrieve/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat výjimky kalendáře v Javě pomocí Aspose.Tasks
 
 ## Úvod
@@ -181,13 +177,6 @@ V tomto **asp tasks java tutorial** jsme se naučili, jak získat výjimky kalen
 **Testováno s:** Aspose.Tasks for Java 24.11  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 ```
@@ -215,11 +204,3 @@ for (Calendar cal : project.getCalendars()) {
 - [Vytvořit vlastní výjimky kalendáře s Aspose.Tasks pro Java](/tasks/java/calendar-exceptions/)
 - [Jak použít Aspose.Tasks k získání informací o kalendáři MS Project](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [Jak číst pracovní týdny v Javě z kalendáře MS Project pomocí Aspose.Tasks](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

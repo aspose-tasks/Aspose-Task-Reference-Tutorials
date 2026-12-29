@@ -12,9 +12,7 @@ weight: 23
 
 Make sure to keep markdown formatting.
 
-Proceed.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Proceed.
 
 # 从 Aspose.Tasks 中的 OLE 对象提取嵌入文件
 
@@ -132,10 +130,3 @@ A: 您可以在 Aspose.Tasks 论坛 [here](https://forum.aspose.com/c/tasks/15) 
 **最后更新：** 2026-03-14  
 **测试环境：** Aspose.Tasks 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/saving-options/html-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก MS Project เป็น HTML ด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -63,9 +59,3 @@ project.Save("OutputFilePath.html", options);
 ตอบ: แน่นอน คุณสามารถแยกและรวมหน้าหรือส่วนเฉพาะของโครงการได้ตามความต้องการของคุณ
 ### ถาม: Aspose.Tasks มีเวอร์ชันทดลองใช้งานหรือไม่
 ตอบ: ได้ คุณสามารถเข้าถึง Aspose.Tasks รุ่นทดลองใช้ฟรีเพื่อสำรวจฟีเจอร์ต่างๆ ก่อนตัดสินใจซื้อ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

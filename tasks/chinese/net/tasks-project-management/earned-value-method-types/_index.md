@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/tasks-project-management/earned-value-method-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 掌握挣值 MS 项目方法
 
 ## 介绍
@@ -59,9 +55,3 @@ project.Set(Prj.DefaultTaskEVMethod, EarnedValueMethodType.PercentComplete);
 答：是的，Aspose.Tasks for .NET 可以使用临时许可证。您可以从以下位置获取它们：[临时牌照](https://purchase.aspose.com/temporary-license/)
 ### 问：在哪里可以购买 Aspose.Tasks for .NET？
 答：您可以从以下网站购买 Aspose.Tasks for .NET：[购买](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

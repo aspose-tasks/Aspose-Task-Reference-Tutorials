@@ -7,10 +7,6 @@ weight: 24
 url: /id/net/tasks-project-management/gridlines-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Garis Kisi Proyek dengan Aspose.Tasks untuk .NET
 
 ## Perkenalan
@@ -75,9 +71,3 @@ J: Tentu saja. Aspose.Tasks memberikan opsi luas untuk menyesuaikan garis kisi b
 J: Tentu saja. Dengan Aspose.Tasks, Anda dapat menggabungkan logika untuk menyesuaikan pengaturan garis kisi secara dinamis berdasarkan data proyek atau kriteria yang ditentukan pengguna.
 ### T: Di mana saya dapat menemukan lebih banyak sumber daya dan dukungan untuk Aspose.Tasks untuk .NET?
  A: Anda dapat menjelajahi[dokumentasi](https://reference.aspose.com/tasks/net/) untuk panduan komprehensif, kunjungi[forum dukungan](https://forum.aspose.com/c/tasks/15) untuk bantuan, atau mempertimbangkan untuk mendapatkan a[izin sementara](https://purchase.aspose.com/temporary-license/) untuk evaluasi yang lebih panjang.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

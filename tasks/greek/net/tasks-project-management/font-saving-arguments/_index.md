@@ -7,10 +7,6 @@ weight: 19
 url: /el/net/tasks-project-management/font-saving-arguments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός γραμματοσειράς στο MS Project για Aspose.Tasks
 
 ## Εισαγωγή
@@ -78,9 +74,3 @@ args.KeepStreamOpen = false;
 Ναι, το Aspose.Tasks για .NET μπορεί να χρησιμοποιηθεί τόσο σε επιτραπέζιους υπολογιστές όσο και σε εφαρμογές web που έχουν αναπτυχθεί με χρήση .NET Framework.
 ### Πού μπορώ να βρω πρόσθετη υποστήριξη και πόρους για το Aspose.Tasks για .NET;
  Μπορείτε να επισκεφθείτε το[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15) για υποστήριξη, πρόσβαση στην τεκμηρίωση στο[σελίδα τεκμηρίωσης](https://reference.aspose.com/tasks/net/), και εξερευνήστε μαθήματα και παραδείγματα στον ιστότοπο Aspose.Tasks.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /id/net/project-management-integration/project-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Informasi Proyek MS di Aspose.Tasks
 
 ## Perkenalan
@@ -79,9 +75,3 @@ J: Tentu saja! Aspose.Tasks untuk .NET menyediakan fungsionalitas yang kuat untu
  J: Ya, Anda bisa mendapatkan dukungan teknis untuk Aspose.Tasks untuk .NET melalui[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15), tempat Anda dapat mengajukan pertanyaan dan mencari bantuan dari para ahli.
 ### Q5: Bisakah saya mencoba Aspose.Tasks untuk .NET sebelum membelinya?
  J: Tentu saja! Anda dapat memanfaatkan uji coba gratis Aspose.Tasks untuk .NET dari[halaman rilis](https://releases.aspose.com/), memungkinkan Anda menjelajahi fitur-fiturnya sebelum membuat keputusan pembelian.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

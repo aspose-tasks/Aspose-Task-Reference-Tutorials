@@ -36,10 +36,6 @@ url: /zh/java/resource-assignments/calculate-percentages/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Tasks 计算资源完成工作的百分比
 
 ## 介绍
@@ -148,14 +144,8 @@ A: 有，您可以在 [here](https://releases.aspose.com/) 获取免费试用。
 **测试环境：** Aspose.Tasks for Java 24.11 (latest release)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何创建资源 – 使用 Aspose.Tasks for Java 进行资源管理](/tasks/java/resource-management/)
 - [使用 Aspose.Tasks for Java 将资源添加到项目](/tasks/java/resource-management/create-resources/)
 - [使用 Aspose.Tasks for Java 管理 MS Project 资源成本](/tasks/java/resource-management/resource-cost/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

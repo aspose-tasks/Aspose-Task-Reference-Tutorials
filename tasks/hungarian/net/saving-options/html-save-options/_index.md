@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/saving-options/html-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project mentése HTML formátumban az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -63,9 +59,3 @@ V: Igen, az Aspose.Tasks a Microsoft Project fájlverziók széles skáláját t
 V: Természetesen igénye szerint kibonthatja és beillesztheti a projekt bizonyos oldalait vagy szakaszait.
 ### K: Elérhető az Aspose.Tasks próbaverziója?
 V: Igen, hozzáférhet az Aspose.Tasks ingyenes próbaverziójához, hogy vásárlás előtt felfedezze a funkcióit.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

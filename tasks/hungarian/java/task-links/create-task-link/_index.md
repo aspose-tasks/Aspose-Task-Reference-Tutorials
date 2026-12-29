@@ -63,10 +63,6 @@ url: /hu/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektmenedzsment feladatfüggőségek létrehozása az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -177,8 +173,3 @@ A: Szerezze be a példányt a [purchase page](https://purchase.aspose.com/buy) m
 - [Feladatok létrehozása Aspose Java – Feladat tulajdonságok](/tasks/java/task-properties/)
 - [Projektmenedzsment alapvonal – Feladat ütemezés az Aspose.Tasks-szel](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Hogyan hozzunk létre erőforrásokat – Erőforrás menedzsment az Aspose.Tasks for Java-val](/tasks/java/resource-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

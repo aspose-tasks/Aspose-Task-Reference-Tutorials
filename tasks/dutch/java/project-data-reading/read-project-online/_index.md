@@ -10,10 +10,6 @@ url: /nl/java/project-data-reading/read-project-online/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose tasks java: moeiteloos MS Project Online-gegevens lezen
 
 ## Introductie
@@ -121,10 +117,3 @@ for (ProjectInfo p : reader.getProjectList()) {
 **Laatst bijgewerkt:** 2026-02-18  
 **Getest met:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /it/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazioni per il Database Microsoft Project in Aspose.Tasks
 
 ## Introduzione
@@ -130,10 +126,3 @@ R: Incrementa il valore `ConnectTimeout` nella stringa di connessione e consider
 **Ultimo aggiornamento:** 2026-03-14  
 **Testato con:** Aspose.Tasks 24.12 per .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

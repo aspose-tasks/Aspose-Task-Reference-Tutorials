@@ -7,10 +7,6 @@ weight: 25
 url: /nl/net/outline-code-page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks geeft een overzicht van code en pagina-instellingen
 
 ## Invoering
@@ -77,9 +73,3 @@ Leer hoe u paginamarges in Microsoft Project-bestanden kunt aanpassen met Aspose
 Leer hoe u MS Project-pagina-instellingen configureert met Aspose.Tasks voor .NET. Pas de richting, grootte en meer aan met eenvoudige stappen.
 ### [Pas de MS Project-paginaweergave-instellingen aan in Aspose.Tasks](./page-view-settings/)
 Leer hoe u de instellingen voor paginaweergave in Aspose.Tasks voor .NET configureert om het afdrukformaat van uw Microsoft Project-documenten aan te passen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

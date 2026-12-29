@@ -10,10 +10,6 @@ url: /el/java/task-properties/split-tasks/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διαχωρίσετε Εργασίες στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -141,10 +137,3 @@ java.util.Calendar cal2 = java.util.Calendar.getInstance();
 **Τελευταία Ενημέρωση:** 2026-02-26  
 **Δοκιμάστηκε Με:** Aspose.Tasks for Java 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

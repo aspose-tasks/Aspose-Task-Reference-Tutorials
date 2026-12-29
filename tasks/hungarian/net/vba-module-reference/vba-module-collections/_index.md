@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/vba-module-reference/vba-module-collections/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBA modulgyűjtemények elsajátítása az Aspose.Tasks programban
 
 ## Bevezetés
@@ -78,9 +74,3 @@ Az Aspose.Tasks elsősorban az olyan .NET nyelveket támogatja, mint a C#. Vanna
  Igen, kaphat ideiglenes engedélyt[itt](https://purchase.aspose.com/temporary-license/).
 ### Hol találom az Aspose.Tasks részletes dokumentációját?
  Fedezze fel a dokumentációt[itt](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

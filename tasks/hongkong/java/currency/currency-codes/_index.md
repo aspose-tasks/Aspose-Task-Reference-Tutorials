@@ -73,10 +73,6 @@ url: /zh-hant/java/currency/currency-codes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 MS Project 取得貨幣代碼（Java）使用 Aspose.Tasks
 
 ## 介紹
@@ -181,10 +177,3 @@ A: 暫時授權可從 [website](https://purchase.aspose.com/temporary-license/) 
 - [Project Properties Java – 讀取 Aspose.Tasks 中的中繼資料](/tasks/java/project-properties/)
 - [如何使用 Aspose.Tasks for Java 讀取 Microsoft Project 的專案資訊](/tasks/java/project-properties/read-project-info/)
 - [在 Aspose.Tasks 中取得 MS Project 大綱代碼](/tasks/java/project-file-operations/retrieve-outline-codes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

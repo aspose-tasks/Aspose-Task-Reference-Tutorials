@@ -15,9 +15,7 @@ All good.
 
 Make sure to keep markdown formatting.
 
-Now produce final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final output.
 
 # Quản Lý Dự Án Java: Tính Phần Trăm Hoàn Thành Nhiệm Vụ với Aspose.Tasks
 
@@ -136,10 +134,3 @@ A: Có, bạn có thể tải các tệp được xuất từ Project Online mi�
 **Last Updated:** 2026-02-23  
 **Tested With:** Aspose.Tasks for Java 24.11 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

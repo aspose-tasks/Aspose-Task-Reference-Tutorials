@@ -16,10 +16,6 @@ url: /fr/net/calendar-scheduling/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Types de champs personnalisés Aspose.Tasks – Calendrier et planification
 
 ## Introduction
@@ -202,10 +198,3 @@ Apprenez à gérer efficacement les durées dans Aspose.Tasks pour .NET grâce �
 **Dernière mise à jour :** 2026-04-06  
 **Testé avec :** Aspose.Tasks 24.12 for .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

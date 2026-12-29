@@ -7,10 +7,6 @@ weight: 24
 url: /el/net/project-management-integration/project-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή προβολών έργου MS στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -66,9 +62,3 @@ project.Save(OutDir + "WorkWithProjectView_AssignmentView_out.pdf", options);
  Ναι, το Aspose.Tasks για .NET παρέχει ολοκληρωμένη τεκμηρίωση και υποστήριξη μέσω του[δικαστήριο](https://forum.aspose.com/c/tasks/15) και[πύλη τεκμηρίωσης](https://reference.aspose.com/tasks/net/).
 ### 5. Μπορώ να δοκιμάσω το Aspose.Tasks για .NET πριν το αγοράσω;
  Ναι, μπορείτε να επωφεληθείτε από ένα[δωρεάν δοκιμή](https://releases.aspose.com/) του Aspose.Tasks για το .NET να αξιολογήσει τις δυνατότητες και τις δυνατότητές του πριν λάβει μια απόφαση αγοράς.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

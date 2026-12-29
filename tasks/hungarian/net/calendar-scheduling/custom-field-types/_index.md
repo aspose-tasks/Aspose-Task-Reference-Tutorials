@@ -64,10 +64,6 @@ url: /hu/net/calendar-scheduling/custom-field-types/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni mezőtípusok hozzáadása az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -167,15 +163,8 @@ A: Igen, felkeresheti a [Aspose.Tasks fórumot](https://forum.aspose.com/c/tasks
 **Tesztelve ezzel:** Aspose.Tasks 24.12 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Az Extended Attribute definíciók mesteri kezelése MS Projectben az Aspose.Tasks-ben](/tasks/net/tasks-project-management/extended-attribute-definition-collection/)
 - [MS Project kiterjesztett attribútumok kezelése az Aspose.Tasks segítségével](/tasks/net/tasks-project-management/working-with-extended-attributes/)
 - [Field Helper MS Project integráció az Aspose.Tasks-ben](/tasks/net/tasks-project-management/field-helper/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

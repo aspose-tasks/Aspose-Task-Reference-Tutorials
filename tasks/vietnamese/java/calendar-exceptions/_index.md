@@ -71,10 +71,6 @@ url: /vi/java/calendar-exceptions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo ngoại lệ lịch với Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -183,10 +179,3 @@ A: Tất cả các tính năng đều có trong phiên bản ổn định hiện
 **Cập nhật lần cuối:** 2026-11-06  
 **Kiểm tra với:** Aspose.Tasks for Java 24.11  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

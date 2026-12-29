@@ -73,10 +73,6 @@ url: /nl/java/formulas/work-with-formulas/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak testproject en bereken dagen tussen datums
 
 In deze tutorial **maak je een testproject** en **bereken je dagen tussen datums** door een aangepast veld toe te voegen, een uitgebreid attribuut te definiëren en een Microsoft Project‑formule toe te passen via de Aspose.Tasks‑bibliotheek voor Java. Of je nu planningen moet genereren, deadlines moet berekenen of rapportage moet automatiseren, Aspose.Tasks stelt je in staat Project‑gegevens programmatisch te manipuleren zonder een desktop‑installatie, ondersteunt meer dan 50 invoer‑ en uitvoerformaten en verwerkt bestanden van honderden pagina's in een geheugen‑efficiënte modus.
@@ -195,10 +191,3 @@ A: Een tijdelijke licentie is beschikbaar voor kortetermijntesten; je kunt er ee
 - [Hoe een MPP‑bestand maken – Maak & sla een leeg project op in MPP‑formaat met Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Stel project‑startdatum in MS Project met Aspose.Tasks voor Java](/tasks/java/project-properties/write-project-info/)
 - [Hoe een uitgebreid attribuut maken in Java met Aspose.Tasks](/tasks/java/resource-management/extended-resource-attributes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

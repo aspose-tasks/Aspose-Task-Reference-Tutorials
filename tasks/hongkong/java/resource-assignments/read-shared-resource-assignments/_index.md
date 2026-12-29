@@ -33,10 +33,6 @@ url: /zh-hant/java/resource-assignments/read-shared-resource-assignments/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 閱讀 Aspose.Tasks 中的共享資源指派
 
 ## 介紹
@@ -132,15 +128,8 @@ A: 有，您可以在 Aspose.Tasks 論壇取得協助 [here](https://forum.aspos
 **測試環境：** Aspose.Tasks for Java 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何修改指派 – 使用 Aspose 讀取共享資源](/tasks/java/resource-assignments/read-shared-resource-assignments/)
 - [在 Aspose.Tasks 中建立資源指派](/tasks/java/resource-assignments/create-resource-assignments/)
 - [如何在 Aspose.Tasks 中為資源指派新增備註](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /id/java/task-properties/tasks-and-calendars/
 weight: 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Tugas ke Proyek dan Kelola Kalender dengan Aspose.Tasks untuk Java
 
 ## Pendahuluan
@@ -113,10 +109,3 @@ Selamat! Anda telah berhasil mempelajari cara **add task to project**, membuat k
 **Terakhir Diperbarui:** 2026-02-28  
 **Diuji Dengan:** Aspose.Tasks untuk Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 27
 url: /tr/net/project-management-integration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Proje Yönetimi ve Entegrasyonu
-
 
 ## giriiş
 
@@ -68,9 +63,3 @@ Aspose.Tasks for .NET ile MS Project Server kimlik bilgilerini sorunsuz bir şek
 Aspose.Tasks for .NET ile kusursuz MS Project Server yönetiminin kilidini açın. Proje görevlerini zahmetsizce otomatikleştirin.
 ### [Aspose.Tasks'ta MS Proje Görünümlerini Özelleştirme](./project-views/)
 Aspose.Tasks for .NET'i kullanarak MS Project görünümlerini nasıl özelleştireceğinizi öğrenin. Verimli proje yönetimi görselleştirmesi için adım adım kılavuzumuzu izleyin.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

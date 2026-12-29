@@ -38,10 +38,6 @@ url: /tr/java/resource-assignments/calculate-percentages/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Kaynaklar için Tamamlanan İş Yüzdesi Nasıl Hesaplanır
 
 ## Giriş
@@ -150,15 +146,8 @@ A: Evet, ücretsiz deneme sürümünü [burada](https://releases.aspose.com/) bu
 **Test Edilen:** Aspose.Tasks for Java 24.11 (latest release)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Kaynak Oluşturma – Aspose.Tasks for Java ile Kaynak Yönetimi](/tasks/java/resource-management/)
 - [Projeye kaynak ekleme – Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [MS Project Kaynak Maliyetlerini Aspose.Tasks for Java ile Yönetme](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

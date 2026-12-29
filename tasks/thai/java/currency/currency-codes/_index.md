@@ -74,10 +74,6 @@ url: /th/java/currency/currency-codes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงรหัสสกุลเงิน java จาก MS Project ด้วย Aspose.Tasks
 
 ## บทนำ
@@ -182,11 +178,3 @@ A: ใบอนุญาตชั่วคราวมีให้ที่ [web
 - [คุณสมบัติโครงการ Java – อ่าน Metadata ด้วย Aspose.Tasks](/tasks/java/project-properties/)
 - [วิธีอ่านข้อมูลโครงการจาก Microsoft Project ด้วย Aspose.Tasks for Java](/tasks/java/project-properties/read-project-info/)
 - [ดึงรหัส Outline ของ MS Project ใน Aspose.Tasks](/tasks/java/project-file-operations/retrieve-outline-codes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

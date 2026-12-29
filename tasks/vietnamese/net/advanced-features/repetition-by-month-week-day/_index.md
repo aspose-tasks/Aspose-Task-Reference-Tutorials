@@ -13,10 +13,6 @@ url: /vi/net/advanced-features/repetition-by-month-week-day/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Lặp Lại trong Aspose.Tasks (Tháng, Tuần, Ngày)
 
 ## Giới thiệu
@@ -150,10 +146,3 @@ A5: Bạn có thể tham khảo tài liệu chi tiết [documentation](https://r
 **Cập nhật lần cuối:** 2026-04-01  
 **Đã kiểm tra với:** Aspose.Tasks 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

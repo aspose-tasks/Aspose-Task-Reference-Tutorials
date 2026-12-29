@@ -7,10 +7,6 @@ weight: 12
 url: /id/net/time-recurrence-configuration/workgroup-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penanganan Kelompok Kerja yang Mudah dengan Aspose.Tasks untuk .NET
 
 ## Perkenalan
@@ -52,9 +48,3 @@ Ya, Anda dapat mengatur tipe kelompok kerja yang berbeda untuk sumber daya di be
  Ya, Anda dapat mengakses uji coba gratis dari[Di Sini](https://releases.aspose.com/).
 ### Bagaimana saya bisa mendapatkan lisensi sementara untuk Aspose.Tasks?
  Anda bisa mendapatkan lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

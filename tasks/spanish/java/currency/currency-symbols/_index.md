@@ -66,10 +66,6 @@ url: /es/java/currency/currency-symbols/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer símbolo de moneda mpp usando Aspose.Tasks para Java
 
 ## Introducción
@@ -168,11 +164,3 @@ La llamada `System.out.println` imprime el símbolo (p. ej., `$`) en la consol
 - [Propiedades del proyecto Java – Leer metadatos con Aspose.Tasks](/tasks/java/project-properties/)
 - [Cómo recuperar la moneda de MS Project con Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Establecer la fecha de inicio del proyecto en MS Project usando Aspose.Tasks para Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

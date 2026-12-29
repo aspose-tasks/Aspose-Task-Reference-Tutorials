@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-features/layout-builder-out-of-memory/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks Layout Builder 處理記憶體不足
 
 ## 簡介
@@ -150,10 +146,3 @@ A：可以，`ImageSaveOptions` 除 PNG 外亦支援 JPEG、BMP 與 TIFF。
 **最後更新：** 2026-03-24  
 **測試環境：** Aspose.Tasks 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

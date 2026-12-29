@@ -54,10 +54,6 @@ url: /nl/java/project-data-reading/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbinden met Project Online en MS Project‑bestanden lezen in Java
 
 ## Introductie
@@ -179,11 +175,3 @@ Ontgrendel de kracht van Aspose.Tasks for Java. Leer tabelgegevens uit bestanden
 - [How to get table fields and read table data in Aspose.Tasks](/tasks/java/project-data-reading/read-table-data/)
 - [How to Read Group Definition Data in Aspose.Tasks](/tasks/java/project-data-reading/read-group-definition/)
 - [How to Read MPP Files in Java – Aspose Tasks Tutorial](/tasks/java/project-data-reading/read-password-protected/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /th/net/task-table-management/table-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการเขตข้อมูลตารางใน Aspose.Tasks
 
 ## การแนะนำ
@@ -78,9 +74,3 @@ Aspose.Tasks รองรับไฟล์ Microsoft Project หลากหล
 การอัพเดตสำหรับ Aspose.Tasks ได้รับการเผยแพร่เป็นประจำเพื่อให้มั่นใจถึงความเข้ากันได้และแนะนำคุณสมบัติใหม่
 ### มีฟอรัมชุมชนสำหรับการสนับสนุน Aspose.Tasks หรือไม่
  ใช่ คุณสามารถค้นหาความช่วยเหลือและการสนทนาได้ที่[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

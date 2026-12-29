@@ -19,9 +19,7 @@ All good.
 
 Make sure to keep markdown formatting exactly.
 
-Now produce final output.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final output.
 
 # Hoe OLE-objecten te verwijderen in Aspose.Tasks voor .NET
 
@@ -190,13 +188,6 @@ A: Bekijk de officiële Aspose.Tasks‑documentatie en de API‑referentie voor 
 ## Conclusie
 
 We hebben alles behandeld wat u nodig heeft om **OLE-objecten te verwijderen** en OLE‑inhoud te beheren in Aspose.Tasks voor .NET. Door de stapsgewijze voorbeelden te volgen, kunt u OLE‑objecten inspecteren, wissen en de visuele plaatsing aanpassen, waardoor uw projectbestanden slank en gefocust blijven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

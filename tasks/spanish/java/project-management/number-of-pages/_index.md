@@ -15,10 +15,6 @@ url: /es/java/project-management/number-of-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo contar páginas en Java con Aspose.Tasks
 
 ## Introducción
@@ -131,10 +127,3 @@ Al dominar el flujo de trabajo de **cómo contar páginas**, puede determinar pr
 **Última actualización:** 2026-04-24  
 **Probado con:** Aspose.Tasks 24.12 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

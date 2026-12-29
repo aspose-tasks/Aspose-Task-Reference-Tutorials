@@ -64,10 +64,6 @@ url: /zh/java/calendars/working-hours/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何添加假期日历并确定工作日
 
 管理项目日历是成功项目规划的核心部分。在本教程中，您将**添加假期日历**、**确定任何任务的工作日**，并使用 Aspose.Tasks for Java 从 MS Project 日历中**提取工作时间**。在本指南结束时，您将能够**计算任务持续时间**、自定义工作时间，并可靠地**加载 MPP 文件**以检索所需数据——无需安装 Microsoft Project。
@@ -217,11 +213,3 @@ System.out.println();
 - [使用 Aspose.Tasks for Java 向项目添加日历](/tasks/java/calendars/create/)
 - [向日历添加假期并保存为 MPP 使用 Aspose.Tasks](/tasks/java/calendars/update-to-mpp/)
 - [使用 Aspose.Tasks for Java 创建自定义日历例外](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

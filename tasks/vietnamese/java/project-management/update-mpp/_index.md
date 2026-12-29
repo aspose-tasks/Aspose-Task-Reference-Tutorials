@@ -53,10 +53,6 @@ url: /vi/java/project-management/update-mpp/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Nhiệm Vụ và Cập Nhật Tệp MPP trong Aspose.Tasks
 
 ## Giới thiệu
@@ -174,11 +170,3 @@ Dự án đã cập nhật, hiện chứa nhiệm vụ mới, được lưu dư�
 - [Cách Tạo Tệp MPP – Tạo & Lưu Dự Án Trống ở Định Dạng MPP với Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Cách Tạo Dự Án – Đặt Thuộc Tính Nhiệm Vụ Mới với Aspose.Tasks](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Tạo Danh Sách Nhiệm Vụ Java – Baseline Dự Án MS bằng Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

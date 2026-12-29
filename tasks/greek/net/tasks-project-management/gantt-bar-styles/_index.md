@@ -7,10 +7,6 @@ weight: 20
 url: /el/net/tasks-project-management/gantt-bar-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή στυλ μπαρ Gantt με Aspose.Tasks
 
 ## Εισαγωγή
@@ -74,9 +70,3 @@ Console.WriteLine("Style1.RightField: {0}", style1.RightField);
 Α: Ναι, μπορείτε να δημιουργήσετε νέα προσαρμοσμένα στυλ γραμμής και να προσαρμόσετε τις ιδιότητές τους σύμφωνα με τις ανάγκες του έργου σας χρησιμοποιώντας τα API Aspose.Tasks.
 ### Ε: Το Aspose.Tasks υποστηρίζει άλλες λειτουργίες διαχείρισης έργου εκτός από τα διαγράμματα Gantt;
 Α: Ναι, το Aspose.Tasks παρέχει ένα ολοκληρωμένο σύνολο δυνατοτήτων για εργασία με δεδομένα διαχείρισης έργου, συμπεριλαμβανομένου του προγραμματισμού εργασιών, της διαχείρισης πόρων και της ανάλυσης έργου.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

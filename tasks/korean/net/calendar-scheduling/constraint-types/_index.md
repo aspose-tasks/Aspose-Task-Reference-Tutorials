@@ -47,10 +47,6 @@ url: /ko/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks와 함께 C#에서 제약 조건 유형 설정
 
 프로젝트 일정에서 **set constraint type C#**가 필요할 때, Aspose.Tasks for .NET은 작업 날짜를 제어할 수 있는 깔끔하고 프로그래밍 방식의 방법을 제공합니다. 이 튜토리얼에서는 프로젝트를 로드하고, 제약 조건을 적용하고, 결과를 저장하는 정확한 단계들을 단계별로 안내하므로 단순 및 복잡한 일정 모두를 자신 있게 관리할 수 있습니다.
@@ -154,8 +150,6 @@ A: [forum](https://forum.aspose.com/c/tasks/15)을 방문하면 지원을 받을
 **테스트 환경:** Aspose.Tasks 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -168,7 +162,3 @@ using Aspose.Tasks.Visualization;
 - [Aspose.Tasks 캘린더 및 일정 관리](/tasks/net/calendar-scheduling/)
 - [Aspose.Tasks에서 작업 시작 날짜 유형 구성](/tasks/net/task-table-management/task-start-date-types/)
 - [Aspose.Tasks에서 MS Project 파일 정보 가져오기](/tasks/net/project-management-integration/project-file-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

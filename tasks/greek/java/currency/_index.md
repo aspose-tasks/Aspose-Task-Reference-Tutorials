@@ -50,10 +50,6 @@ url: /el/java/currency/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αλλάξετε το σύμβολο νομίσματος σε Java με το Aspose.Tasks
 
 ## Εισαγωγή  
@@ -166,11 +162,3 @@ A: Για πολύ μεγάλα αρχεία .mpp, σκεφτείτε να ομ�
 - [Διαχείριση κωδικών νομίσματος Java με το Aspose.Tasks](/tasks/java/currency/)
 - [Πώς να ανακτήσετε το νόμισμα από το MS Project με το Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Πώς να λάβετε το νόμισμα από το MS Project χρησιμοποιώντας το Aspose.Tasks](/tasks/java/currency/currency-digits/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

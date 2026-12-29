@@ -65,10 +65,6 @@ url: /el/java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υπολογισμός υπερωριακής εργασίας για πόρους με Aspose.Tasks
 
 ## Εισαγωγή
@@ -177,11 +173,3 @@ A: Όλες οι πρόσφατες εκδόσεις (2022‑2025) υποστη�
 - [Προσθήκη πόρου στο έργο με Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [Παρακολούθηση κόστους έργου με Aspose.Tasks - Υπερωρίες & Εργασία](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Διαχείριση κόστους πόρων MS Project με Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

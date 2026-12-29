@@ -8,10 +8,6 @@ url: /java/project-file-operations/set-time-scale-count/
 date: 2026-03-29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Project PDF – Customize Gantt Chart Time Scale
 
 ## Introduction
@@ -151,10 +147,3 @@ By following these steps you’ve learned how to **create project PDF** files wi
 **Last Updated:** 2026-03-29  
 **Tested With:** Aspose.Tasks for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

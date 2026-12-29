@@ -7,10 +7,6 @@ weight: 29
 url: /tr/net/tasks-project-management/header-footer-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Üstbilgi ve Altbilgi Bilgilerini Çıkarın
 
 ## giriiş
@@ -76,9 +72,3 @@ Evet, Aspose.Tasks MPP, XML ve MPX dahil olmak üzere çeşitli proje dosyası f
  Aspose.Tasks belgelerini burada bulabilirsiniz[Burada](https://reference.aspose.com/tasks/net/).
 ### Aspose.Tasks için nasıl destek alabilirim?
  Aspose.Tasks için destek almak için şu adresi ziyaret edebilirsiniz:[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

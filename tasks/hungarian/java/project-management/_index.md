@@ -17,10 +17,6 @@ url: /hu/java/project-management/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projektmenedzsment
 
 ## Bevezetés
@@ -119,10 +115,3 @@ A: A legújabb stabil kiadás (pl. Aspose.Tasks 24.12) ajánlott, hogy a hibajav
 **Legutóbb frissítve:** 2026-04-01  
 **Tesztelve a következővel:** Aspose.Tasks for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

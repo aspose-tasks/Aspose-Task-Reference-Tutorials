@@ -10,10 +10,6 @@ url: /nl/java/project-file-operations/set-time-scale-count/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Project-PDF maken – Gantt-diagram tijdschaal aanpassen
 
 ## Inleiding
@@ -153,10 +149,3 @@ Door deze stappen te volgen heeft u geleerd hoe u **project-PDF**‑bestanden ku
 **Laatst bijgewerkt:** 2026-03-29  
 **Getest met:** Aspose.Tasks for Java (latest)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

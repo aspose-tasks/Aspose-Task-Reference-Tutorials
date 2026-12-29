@@ -7,10 +7,6 @@ weight: 15
 url: /ja/net/view-wbs-code-configuration/wbs-code-mask-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET を使用して WBS コード マスクをマスターする
 
 ## 導入
@@ -145,9 +141,3 @@ A: Aspose.Tasks は主に .NET 言語をサポートしていますが、他の�
 A: WBS コードは、プロジェクト タスクを階層的に整理および構造化するのに役立ち、プロジェクト計画への体系的なアプローチを提供します。
 ### Q: Aspose.Tasks for .NET で WBS コードの形式をカスタマイズできますか?
 A: もちろん、Aspose.Tasks for .NET を使用すると、WBS コードの形式と構造を完全に制御できます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

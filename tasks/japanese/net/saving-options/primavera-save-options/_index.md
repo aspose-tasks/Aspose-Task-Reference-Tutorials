@@ -7,10 +7,6 @@ weight: 14
 url: /ja/net/saving-options/primavera-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS プロジェクト オプション Primavera を Aspose.Tasks で保存する
 
 ## 導入
@@ -65,9 +61,3 @@ A: もちろん、Aspose.Tasks はあらゆる規模のプロジェクトに取�
  A: はい、Aspose.Tasks の無料トライアルを次のサイトからダウンロードできます。[ここ](https://releases.aspose.com/)その機能と機能を探索します。
 ### Q: Aspose.Tasks の使用中に問題が発生したり質問がある場合、どこでサポートを受けられますか?
  A: Aspose.Tasks コミュニティおよびサポート チームに支援を求めることができます。[フォーラム](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

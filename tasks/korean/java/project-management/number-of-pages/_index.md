@@ -14,10 +14,6 @@ url: /ko/java/project-management/number-of-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Tasks를 사용한 페이지 수 계산 방법
 
 ## 소개
@@ -130,10 +126,3 @@ A: 물론입니다. [웹사이트](https://releases.aspose.com/)에서 무료 �
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Tasks 24.12 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

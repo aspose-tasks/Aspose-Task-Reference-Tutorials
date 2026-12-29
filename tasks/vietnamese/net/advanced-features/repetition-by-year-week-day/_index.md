@@ -14,10 +14,6 @@ url: /vi/net/advanced-features/repetition-by-year-week-day/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lặp lại theo Năm Tuần Ngày trong Aspose.Tasks
 
 ## Giới thiệu
@@ -150,10 +146,3 @@ Bằng cách nắm vững **how to use Aspose.Tasks** cho kịch bản **Repetit
 **Cập nhật lần cuối:** 2026-04-03  
 **Đã kiểm tra với:** Aspose.Tasks 24.12 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

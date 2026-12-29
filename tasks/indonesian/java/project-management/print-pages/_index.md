@@ -7,10 +7,6 @@ weight: 22
 url: /id/java/project-management/print-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cetak Halaman untuk Memisahkan Gambar di Aspose.Tasks
 
 ## Perkenalan
@@ -83,9 +79,3 @@ J: Ya, Anda dapat dengan mudah mengintegrasikan Aspose.Tasks untuk Java ke dalam
 J: Ya, Aspose.Tasks untuk Java mendukung ekspor data proyek ke berbagai format seperti PDF, HTML, XLSX, dll., memberikan fleksibilitas dalam visualisasi dan pelaporan data.
 ### T: Apakah ada dukungan komunitas yang tersedia untuk Aspose.Tasks untuk Java?
  J: Ya, Anda dapat menemukan dukungan komunitas, mengajukan pertanyaan, dan berinteraksi dengan pengguna lain di[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /nl/java/project-management/critical-path/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kritieke Pad MS Project – Aspose.Tasks Java Tutorial
 
 ## Inleiding
@@ -128,10 +124,3 @@ A: Absoluut. Stel de `Tsk.IS_CRITICAL`‑vlag in of wijzig de taakopmaak via de 
 **Last Updated:** 2026-04-01  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

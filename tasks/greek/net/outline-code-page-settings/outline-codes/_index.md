@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/outline-code-page-settings/outline-codes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση Κωδικών Περίληψης Έργων στο Aspose.Tasks για .NET
 
 ## Εισαγωγή
@@ -77,9 +73,3 @@ foreach (var task in project.RootTask.SelectAllChildTasks())
 Α: Ναι, μπορείτε να κάνετε λήψη μιας δωρεάν δοκιμαστικής έκδοσης του Aspose.Tasks από τον ιστότοπο για να αξιολογήσετε τις δυνατότητες και τις δυνατότητές του.
 ### Ε: Πού μπορώ να λάβω υποστήριξη για το Aspose.Tasks;
  Α: Μπορείτε να λάβετε υποστήριξη για το Aspose.Tasks επισκεπτόμενοι το φόρουμ στη διεύθυνση[Aspose.Tasks Forum](https://forum.aspose.com/c/tasks/15).## Ολοκληρώστε τον πηγαίο κώδικα
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

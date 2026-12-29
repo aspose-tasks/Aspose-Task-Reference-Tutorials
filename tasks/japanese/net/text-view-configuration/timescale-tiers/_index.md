@@ -7,10 +7,6 @@ weight: 16
 url: /ja/net/text-view-configuration/timescale-tiers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks でのガント チャートのタイムスケール層の構成
 
 ## 導入
@@ -92,9 +88,3 @@ project.Save(DataDir+ "CustomizeTimescaleTierLabels_out.pdf", pdfSaveOptions);
 確かに、プロジェクトのコンテキストに最適なタイムスケール表現のさまざまな形式とスタイルを検討できます。
 ### Aspose.Tasks サポートのためのコミュニティ フォーラムはありますか?
 はい、訪問してください[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)コミュニティのサポートとディスカッションのために。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

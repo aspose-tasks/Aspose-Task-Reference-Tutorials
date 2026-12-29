@@ -7,10 +7,6 @@ weight: 22
 url: /nl/java/project-management/print-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina's afdrukken om afbeeldingen te scheiden in Aspose.Tasks
 
 ## Invoering
@@ -83,9 +79,3 @@ A: Ja, u kunt Aspose.Tasks voor Java eenvoudig integreren in uw Maven- of Gradle
 A: Ja, Aspose.Tasks voor Java ondersteunt het exporteren van projectgegevens naar verschillende formaten zoals PDF, HTML, XLSX, enz., waardoor flexibiliteit wordt geboden bij de visualisatie en rapportage van gegevens.
 ### Vraag: Is er community-ondersteuning beschikbaar voor Aspose.Tasks voor Java?
  A: Ja, u kunt community-ondersteuning vinden, vragen stellen en met andere gebruikers in contact komen op de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

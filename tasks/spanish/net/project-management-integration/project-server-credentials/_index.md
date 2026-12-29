@@ -7,10 +7,6 @@ weight: 22
 url: /es/net/project-management-integration/project-server-credentials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administrar las credenciales del servidor de MS Project en Aspose.Tasks
 
 ## Introducción
@@ -89,9 +85,3 @@ R: Por supuesto, Aspose.Tasks para .NET ofrece soporte integral para acceder y m
 R: Sí, Aspose.Tasks para .NET ofrece opciones de licencia flexibles, incluidas licencias temporales para fines de prueba y licencias completas para uso comercial.
 ### P: ¿Dónde puedo buscar asistencia o soporte para Aspose.Tasks para .NET?
  R: Para cualquier consulta o ayuda con respecto a Aspose.Tasks para .NET, puede visitar el foro de soporte en[Foro Aspose.Tasks](https://forum.aspose.com/c/tasks/15).## Código fuente completo
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

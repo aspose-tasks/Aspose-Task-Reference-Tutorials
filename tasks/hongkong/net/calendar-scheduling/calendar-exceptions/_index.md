@@ -12,10 +12,6 @@ url: /zh-hant/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除日曆例外與 Aspose.Tasks
 
 ## 簡介
@@ -192,10 +188,3 @@ public void DefineCalendarExceptions()
 **最後更新：** 2026-04-13  
 **測試版本：** Aspose.Tasks for .NET (latest release)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

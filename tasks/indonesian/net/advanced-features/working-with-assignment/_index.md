@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/advanced-features/working-with-assignment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekerja dengan Tugas di Aspose.Tasks
 
 ## Perkenalan
@@ -115,9 +111,3 @@ A4: Ya, seperti yang ditunjukkan dalam tutorial ini, Anda dapat mengatur berbaga
 ### Q5: Di mana saya dapat menemukan dukungan untuk pertanyaan terkait Aspose.Tasks?
 
 A5: Anda dapat menemukan dukungan di[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) di mana para ahli dan anggota masyarakat secara aktif terlibat dalam diskusi.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

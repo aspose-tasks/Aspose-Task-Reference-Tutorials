@@ -7,10 +7,6 @@ weight: 16
 url: /ko/net/time-recurrence-configuration/configuring-workweeks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 Workweek 구성 마스터하기
 
 ## 소개
@@ -96,9 +92,3 @@ Aspose.Tasks는 강력한 가져오기/내보내기 기능을 제공하지만 �
 현재 버전에서는 프로젝트에서 구성할 수 있는 근무 주 수에 대해 사전 정의된 제한이 없습니다.
 ### 일반적인 근무 주간을 위한 기본 제공 템플릿이 있나요?
 예, Aspose.Tasks에는 프로젝트의 시작점으로 사용할 수 있는 표준 달력 템플릿이 포함되어 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/calendar-scheduling/working-with-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εργασία με το Ημερολόγιο στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -503,9 +499,3 @@ A4: Ναι, μπορείτε να δημιουργήσετε προσαρμοσ�
 ### Ε5: Μπορώ να ανακτήσω πληροφορίες σχετικά με εξαιρέσεις ημερολογίου από αρχεία έργου;
 
 A5: Ναι, μπορείτε εύκολα να ανακτήσετε πληροφορίες σχετικά με εξαιρέσεις ημερολογίου από αρχεία έργου χρησιμοποιώντας το Aspose.Tasks για .NET.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

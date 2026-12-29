@@ -69,10 +69,6 @@ url: /id/java/task-properties/estimated-milestone-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifikasi tugas kritis dalam Java dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -182,10 +178,3 @@ Menguasai penanganan tugas estimasi dan milestone dalam Aspose.Tasks untuk Java 
 - [Jalur Kritis MS Project – Tutorial Aspose.Tasks Java](/tasks/java/project-management/critical-path/)
 - [Manajemen Proyek Java: Persentase Penyelesaian Tugas menggunakan Aspose.Tasks](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Cara Menangani Variansi Proyek dengan Aspose.Tasks untuk Java](/tasks/java/resource-assignments/deal-with-variances/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

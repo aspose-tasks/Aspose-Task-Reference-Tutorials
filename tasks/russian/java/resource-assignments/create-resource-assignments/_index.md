@@ -59,10 +59,6 @@ url: /ru/java/resource-assignments/create-resource-assignments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить ресурс в проект – Создание назначений ресурсов в Aspose.Tasks
 
 ## Введение
@@ -156,14 +152,8 @@ A: Вы можете посетить [форум Aspose.Tasks](https://forum.as
 ResourceAssignment assn = project.getResourceAssignments().add(task, rsc);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как создать ресурсы – Управление ресурсами с Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [Как добавить заметки к назначениям ресурсов в Aspose.Tasks](/tasks/java/resource-assignments/resource-assignment-notes/)
 - [Как добавить ресурс в проект и работать со свойствами задержки выравнивания в Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

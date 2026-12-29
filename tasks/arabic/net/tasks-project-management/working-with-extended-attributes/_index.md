@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/tasks-project-management/working-with-extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعامل مع السمات الموسعة لـ MS Project باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -78,9 +74,3 @@ foreach (var task in project.RootTask.Children)
 نعم، يوفر Aspose.Tasks for .NET إمكانات واسعة النطاق لتخصيص السمات الموسعة لتناسب الاحتياجات المحددة لمشروعك.
 ### أين يمكنني الحصول على الدعم إذا واجهت أية مشكلات أثناء استخدام Aspose.Tasks لـ .NET؟
  يمكنك الحصول على الدعم من منتدى مجتمع Aspose.Tasks[هنا](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /net/view-wbs-code-configuration/wbs-sequences/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering WBS Sequences with Aspose.Tasks for .NET
 
 ## Introduction
@@ -80,10 +76,3 @@ Yes, you can [download a free trial](https://releases.aspose.com/) to explore th
 Visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) to connect with the community and seek assistance.
 ### Are temporary licenses available?
 Yes, you can obtain a [temporary license](https://purchase.aspose.com/temporary-license/) for testing purposes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

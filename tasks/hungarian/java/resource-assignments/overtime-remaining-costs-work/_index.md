@@ -66,10 +66,6 @@ url: /hu/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan figyeljük a túlóra és a munkaköltségeket az Aspose.Tasks segítségével
 
 Ebben az oktatóanyagban megtanulja, hogyan **figyelje a túlórát** és a munkaköltségeket az Aspose.Tasks for Java segítségével. Bemutatjuk, hogyan töltsön be egy MPP fájlt, hogyan járja be az erőforrás‑hozzárendeléseket, és hogyan nyerje ki a túlóra, a hátralévő munka és a költség adatokat, hogy a projekteket időben és a költségkereten belül tartsa.
@@ -194,15 +190,8 @@ A túlóra, a hátralévő költségek és a munka nyomon követése a hatékony
 **Tesztelve ezzel:** Aspose.Tasks for Java 24.12  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [MS Project erőforrás költségek kezelése az Aspose.Tasks for Java segítségével](/tasks/java/resource-management/resource-cost/)
 - [Hogyan számítsuk ki a költségeltérést és kezeljük a hozzárendelési költségeket az Aspose.Tasks segítségével](/tasks/java/resource-assignments/assignment-cost/)
 - [Erőforrás hozzáadása a projekthez az Aspose.Tasks for Java segítségével](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

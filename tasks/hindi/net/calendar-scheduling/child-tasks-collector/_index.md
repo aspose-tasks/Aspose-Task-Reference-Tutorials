@@ -15,10 +15,6 @@ url: /hi/net/calendar-scheduling/child-tasks-collector/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में चाइल्ड टास्क कलेक्टर बनाएं
 
 ## परिचय
@@ -129,10 +125,3 @@ A: बिल्कुल! एक मुफ्त ट्रायल [release pag
 **अंतिम अपडेट:** 2026-04-13  
 **टेस्टेड विथ:** Aspose.Tasks 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /tr/java/resource-management/render-resource-usage-sheet-view/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MPP'yi PDF'ye Dönüştürme ve Kaynak Kullanım Görünümünü Oluşturma – Aspose.Tasks
 
 Bu öğreticide, Microsoft Project dosyasının Kaynak Kullanım ve Sayfa görünümlerini oluştururken **mpp'yi pdf'ye nasıl dönüştüreceğinizi** öğreneceksiniz. Aspose.Tasks for Java kullanmak, sunucuda Microsoft Project'e olan ihtiyacı ortadan kaldırır ve MPP dosyalarından PDF raporları oluşturmanın hızlı ve güvenilir bir yolunu sunar. Ayrıca çıktının raporlama gereksinimlerinize uyması için **zaman ölçeğini nasıl ayarlayacağınızı** göstereceğiz.
@@ -182,8 +178,3 @@ project.save(dataDir + months, options);
 - [Aspose.Tasks'te Kaynak Kullanım ve Sayfa Görünümünü Oluştur](/tasks/java/resource-management/render-resource-usage-sheet-view/)
 - [Aspose.Tasks'te PDF'yi Dışa Aktarma – PDF Olarak Kaydet](/tasks/java/project-file-operations/save-as-pdf/)
 - [Aspose.Tasks for Java ile MPP Dosyaları Oluşturma](/tasks/java/project-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

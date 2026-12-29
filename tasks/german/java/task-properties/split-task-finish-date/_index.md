@@ -30,10 +30,6 @@ Let's translate.
 
 Will produce final markdown.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aufteilen des Aufgabenschlussdatums in Aspose.Tasks
 
 ## Einführung
@@ -136,10 +132,3 @@ A: Verwenden Sie `java.time.format.DateTimeFormatter` auf dem zurückgegebenen `
 **Zuletzt aktualisiert:** 2026-02-26  
 **Getestet mit:** Aspose.Tasks für Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

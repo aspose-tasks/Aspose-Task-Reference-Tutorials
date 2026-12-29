@@ -7,10 +7,6 @@ weight: 15
 url: /ar/net/saving-options/primavera-xml-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احفظ مشروع MS في Primavera XML لـ Aspose.Tasks
 
 ## مقدمة
@@ -62,9 +58,3 @@ project.Save(DataDir + "UsingPrimaveraXMLSaveOptions_out.xml", options);
  ج: تتوفر خيارات ترخيص متنوعة، بما في ذلك التراخيص المؤقتة، لـ Aspose.Tasks لـ .NET. استكشاف تفاصيل الترخيص[هنا](https://purchase.aspose.com/buy).
 ### س: هل يمكنني تخصيص خيارات الحفظ لتنسيق Primavera XML؟
 ج: نعم، يوفر Aspose.Tasks for .NET المرونة في تكوين خيارات الحفظ، مما يسمح بالتخصيص وفقًا لمتطلبات المشروع المحددة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /de/net/view-wbs-code-configuration/wbs-code-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schritt-für-Schritt-PSP-Codekonfiguration in Aspose.Tasks .NET
 
 ## Einführung
@@ -97,9 +93,3 @@ In diesem Tutorial haben wir den schrittweisen Prozess der Konfiguration von WBS
  Ja, die umfassende Dokumentation ist vorhanden[Hier](https://reference.aspose.com/tasks/net/).
 ### Wo kann ich Aspose.Tasks kaufen?
  Kaufen Sie Aspose.Tasks[Hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

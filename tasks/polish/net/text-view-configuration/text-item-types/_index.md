@@ -7,10 +7,6 @@ weight: 10
 url: /pl/net/text-view-configuration/text-item-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przewodnik dostosowywania typu elementu tekstowego w Aspose.Tasks
 
 ## Wstęp
@@ -80,9 +76,3 @@ Gratulacje! Właśnie zarysowałeś podstawy obsługi typów elementów tekstowy
 O: Więcej samouczków znajdziesz w dokumentacji Aspose.Tasks.
 ### P: Gdzie mogę kupić Aspose.Tasks dla .NET?
  O: Kup bibliotekę[Tutaj](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 15
 url: /nl/net/project-management-integration/progress-lines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS-projectvoortgangslijnen afhandelen met Aspose.Tasks
 
 ## Invoering
@@ -102,9 +98,3 @@ A: Absoluut, Aspose.Tasks is ontworpen om naadloos te integreren met andere .NET
  A: Ja, u kunt nuttige bronnen vinden en hulp zoeken op het Aspose.Tasks-forum[hier](https://forum.aspose.com/c/tasks/15).
 ### Vraag: Biedt Aspose.Tasks tijdelijke licenties voor evaluatiedoeleinden?
  A: Ja, u kunt een tijdelijke licentie voor evaluatie verkrijgen van[hier](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

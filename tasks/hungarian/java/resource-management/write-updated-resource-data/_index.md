@@ -50,10 +50,6 @@ url: /hu/java/resource-management/write-updated-resource-data/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több erőforrás frissítése az Aspise.Tasks for Java-ban
 
 ## Bevezetés
@@ -171,15 +167,8 @@ A: Állítsa be a `Resource.Group` tulajdonságot minden `Resource` objektumnál
 **Tesztelve:** Aspose.Tasks for Java 24.12  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Erőforrás hozzáadása a projekthez az Aspose.Tasks for Java segítségével](/tasks/java/resource-management/create-resources/)
 - [MS Project erőforrás költségek kezelése az Aspose.Tasks for Java segítségével](/tasks/java/resource-management/resource-cost/)
 - [Hogyan exportáljuk az MPP-t Excelbe az Aspose.Tasks for Java segítségével](/tasks/java/project-file-operations/save-data-to-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

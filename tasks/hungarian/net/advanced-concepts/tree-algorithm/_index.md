@@ -10,10 +10,6 @@ url: /hu/net/advanced-concepts/tree-algorithm/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erőforrás hozzáadása projekthez a Fa Algoritmus segítségével az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -162,10 +158,3 @@ A: Adj minden erőforrást a `project.ResourceAssignments.Add(task, resource)` m
 **Last Updated:** 2026-03-19  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

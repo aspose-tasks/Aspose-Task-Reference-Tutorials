@@ -71,10 +71,6 @@ url: /ja/java/task-properties/create-tasks/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java を使用したプロジェクトスケジュールの作成方法
 
 ## はじめに
@@ -197,10 +193,3 @@ Task subtask = task.getChildren().add("Subtask1");
 - [Aspose.Tasks for Java を使用した MS Project の開始日設定](/tasks/java/project-properties/write-project-info/)
 - [Aspose.Tasks でプロジェクト管理タスクの依存関係を作成](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks でリソースをプロジェクトに追加し、リソース割り当てを作成](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

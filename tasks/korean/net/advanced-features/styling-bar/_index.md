@@ -13,10 +13,6 @@ url: /ko/net/advanced-features/styling-bar/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 바 스타일 변경 방법
 
 ## 소개
@@ -177,10 +173,3 @@ A: 아니요, 스타일은 저장 작업 중에 적용되며 일정 변경에만
 **마지막 업데이트:** 2026-04-06  
 **테스트 환경:** Aspose.Tasks 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

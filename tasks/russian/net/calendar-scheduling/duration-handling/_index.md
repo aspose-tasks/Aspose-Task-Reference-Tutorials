@@ -7,10 +7,6 @@ weight: 30
 url: /ru/net/calendar-scheduling/duration-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка длительности в Aspose.Tasks
 
 ## Введение
@@ -162,9 +158,3 @@ A1: Aspose.Tasks for .NET — это мощная библиотека для р
 ### Вопрос 5: Доступна ли пробная версия Aspose.Tasks для .NET?
 
 О5: Да, вы можете получить бесплатную пробную версию Aspose.Tasks для .NET на сайте[здесь](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

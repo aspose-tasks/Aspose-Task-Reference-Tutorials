@@ -7,10 +7,6 @@ weight: 18
 url: /th/net/saving-options/save-template-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกไฟล์โครงการ MS เป็นเทมเพลตด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -82,9 +78,3 @@ Console.WriteLine("Project File Format: " + templateFileInfo.ProjectFileFormat);
 ตอบ: Aspose.Tasks สำหรับ .NET ได้รับการออกแบบมาเพื่อแอปพลิเคชันเฟรมเวิร์ก .NET ที่ทำงานบนแพลตฟอร์ม Windows เป็นหลัก
 ### ถาม: Aspose.Tasks สำหรับ .NET มีการสนับสนุนด้านเทคนิคหรือไม่
  ตอบ: ได้ คุณสามารถขอความช่วยเหลือด้านเทคนิคและคำแนะนำจากชุมชน Aspose.Tasks ได้[ฟอรั่ม](https://forum.aspose.com/c/tasks/15)หรือติดต่อทีมสนับสนุนโดยตรง
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

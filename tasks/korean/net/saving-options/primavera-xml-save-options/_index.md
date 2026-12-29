@@ -7,10 +7,6 @@ weight: 15
 url: /ko/net/saving-options/primavera-xml-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks용 Primavera XML에 MS 프로젝트 저장
 
 ## 소개
@@ -62,9 +58,3 @@ A: 예, Aspose.Tasks for .NET은 Microsoft Project, Primavera P6 등을 포함�
  A: 임시 라이선스를 포함한 다양한 라이선스 옵션을 Aspose.Tasks for .NET에 사용할 수 있습니다. 라이선스 세부정보 살펴보기[여기](https://purchase.aspose.com/buy).
 ### Q: Primavera XML 형식에 대한 저장 옵션을 사용자 정의할 수 있습니까?
 A: 예, .NET용 Aspose.Tasks는 저장 옵션을 구성하는 데 유연성을 제공하여 특정 프로젝트 요구 사항에 따라 사용자 정의할 수 있습니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

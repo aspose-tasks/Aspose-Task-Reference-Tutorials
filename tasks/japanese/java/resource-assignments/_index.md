@@ -37,10 +37,6 @@ url: /ja/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # リソース割り当て
 
 ## はじめに
@@ -157,8 +153,6 @@ A: いいえ – 1 つの Aspose.Tasks ライセンスでサポート対象の�
 **テスト対象:** Aspose.Tasks for Java 24.12  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## リソース割り当てチュートリアル
 ### [MS Project 操作のマスター (Aspose.Tasks for Java)](./add-extended-attributes/)
 Java 用 Aspose.Tasks を使用して MS Project 情報を書き込む方法を学びます。Java 開発者向けのステップバイステップ ガイドです。  
@@ -194,8 +188,3 @@ Aspose.Tasks for Java を使用してリソース割り当てのタイムフェ�
 - [コストばらつきの計算と割り当てコストの管理 (Aspose.Tasks)](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks を使用した割り当て予算の管理 (Java)](/tasks/java/resource-assignments/assignment-budget/)
 - [Aspose.Tasks を使用したリソースパーセンテージ計算 (Java)](/tasks/java/resource-management/percentage-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

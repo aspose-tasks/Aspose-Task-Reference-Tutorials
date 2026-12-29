@@ -7,10 +7,6 @@ weight: 15
 url: /net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Work Unit Handling in Aspose.Tasks
 
 ## Introduction
@@ -63,10 +59,3 @@ Visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) for communit
 Acquire a temporary license for Aspose.Tasks by visiting the [temporary license page](https://purchase.aspose.com/temporary-license/).
 ### What benefits does Aspose.Tasks offer for handling work units?
 Aspose.Tasks provides a robust set of functionalities for working with work units, enabling precise control over project timelines, resource allocation, and overall project management.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

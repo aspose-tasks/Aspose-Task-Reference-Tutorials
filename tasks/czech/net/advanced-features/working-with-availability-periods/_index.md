@@ -14,10 +14,6 @@ url: /cs/net/advanced-features/working-with-availability-periods/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání zdroje do projektu a nastavení dostupnosti v Aspose.Tasks
 
 ## Úvod
@@ -139,10 +135,3 @@ A5: Ano, dočasné licence jsou k dispozici [zde](https://purchase.aspose.com/te
 **Poslední aktualizace:** 2026-04-06  
 **Testováno s:** Aspose.Tasks pro .NET (nejnovější stabilní verze)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

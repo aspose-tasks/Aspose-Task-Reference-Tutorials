@@ -7,10 +7,6 @@ weight: 19
 url: /hi/net/outline-code-page-settings/page-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ आसानी से MS प्रोजेक्ट पेज मार्जिन सेट करें
 
 ## परिचय
@@ -79,9 +75,3 @@ project.Save(DataDir + "WorkWithPageMargins_out.mpp", SaveFileFormat.Mpp);
 उत्तर: हाँ, Aspose.Tasks परियोजना प्रबंधन के लिए सुविधाओं का एक व्यापक सूट प्रदान करता है, जिसमें कार्य शेड्यूलिंग, संसाधन आवंटन और रिपोर्टिंग शामिल है।
 ### प्रश्न: क्या मैं Aspose.Tasks को वेब अनुप्रयोगों में एकीकृत कर सकता हूँ?
 उत्तर: बिल्कुल! परियोजना प्रबंधन क्षमताओं को बढ़ाने के लिए .NET के लिए Aspose.Tasks को वेब अनुप्रयोगों में सहजता से एकीकृत किया जा सकता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

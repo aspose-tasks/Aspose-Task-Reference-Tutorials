@@ -7,10 +7,6 @@ weight: 28
 url: /ru/net/calendar-scheduling/day-type-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление коллекцией типов дней в Aspose.Tasks
 
 ## Введение
@@ -147,9 +143,3 @@ foreach (var dayType in exc3.DaysOfWeek)
 ### Вопрос 5: Могу ли я приобрести временную лицензию на Aspose.Tasks для .NET?
 
  О5: Да, временные лицензии можно приобрести на сайте[Веб-сайт Aspose](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

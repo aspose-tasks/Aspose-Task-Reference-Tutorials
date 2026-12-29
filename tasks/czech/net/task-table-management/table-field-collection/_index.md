@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí kolekcí polí tabulky v Aspose.Tasks pro .NET
 
 ## Úvod
@@ -117,9 +113,3 @@ Absolutně! Jak je znázorněno ve výukovém programu, můžete podle potřeby 
  Navštivte[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15)získat podporu, klást otázky a spolupracovat s komunitou.
 ### Je k dispozici bezplatná zkušební verze pro Aspose.Tasks pro .NET?
  Ano, funkce Aspose.Tasks for .NET můžete prozkoumat pomocí bezplatné zkušební verze. Stáhnout to[tady](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

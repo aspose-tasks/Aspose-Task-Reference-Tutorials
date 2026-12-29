@@ -8,10 +8,6 @@ url: /th/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกโครงการเป็น PDF ด้วย Aspose.Tasks สำหรับ .NET – คำแนะนำเชิงลึก
 
 ## บทนำ
@@ -94,13 +90,6 @@ weight: 10
 
 ### [การจัดการใบอนุญาต Aspose.Tasks](./license-management/)
 ปลดล็อกพลังของ Aspose.Tasks สำหรับ .NET ด้วยบทเรียนเชิงลึกของเรา จัดการใบอนุญาตและเพิ่มประสิทธิภาพการใช้ MS Project เพื่อการจัดการโครงการที่มีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

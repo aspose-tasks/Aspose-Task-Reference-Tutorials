@@ -7,12 +7,7 @@ weight: 32
 url: /hi/net/view-wbs-code-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks देखें और WBS कोड कॉन्फ़िगरेशन
-
 
 ## परिचय
 
@@ -62,9 +57,3 @@ Aspose.Tasks का उपयोग करके .NET प्रोजेक्�
 .NET के लिए Aspose.Tasks के साथ प्रोजेक्ट प्रबंधन बढ़ाएँ। इस व्यापक ट्यूटोरियल में आसानी से WBS कोड मास्क बनाना, प्रबंधित करना और स्थानांतरित करना सीखें।
 ### [Aspose.Tasks में WBS अनुक्रमों को परिभाषित करना](./wbs-sequences/)
 .NET के लिए Aspose.Tasks के साथ अपने प्रोजेक्ट प्रबंधन को सशक्त बनाएं - WBS अनुक्रमों को सहजता से परिभाषित करें और दक्षता को सहजता से बढ़ाएं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

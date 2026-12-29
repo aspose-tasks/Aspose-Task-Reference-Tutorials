@@ -7,10 +7,6 @@ weight: 23
 url: /vi/net/project-management-integration/project-server-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý MS Project Server với Aspose.Tasks
 
 ## Giới thiệu
@@ -77,9 +73,3 @@ Trả lời: Hoàn toàn có thể, Aspose.Tasks cung cấp hỗ trợ toàn di�
 Trả lời: Có, Aspose.Tasks cho phép bạn tự động hóa việc tạo báo cáo tùy chỉnh dựa trên dữ liệu dự án, tạo điều kiện thuận lợi cho việc giám sát và phân tích dự án hiệu quả.
 ### Hỏi: Tôi có thể dùng thử Aspose.Tasks trước khi mua không?
  Trả lời: Có, bạn có thể khám phá các khả năng của Aspose.Tasks bằng cách truy cập bản dùng thử miễn phí từ[trang mạng](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

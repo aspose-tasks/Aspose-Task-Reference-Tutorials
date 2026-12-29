@@ -7,10 +7,6 @@ weight: 17
 url: /ru/net/saving-options/general-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение параметров сохранения MS Project для Aspose.Tasks
 
 ## Введение
@@ -74,9 +70,3 @@ project.Save("Your Document Directory/UsingSpreadsheet2003SaveOptions_out.xml", 
  О: Временные лицензии доступны для ознакомительных целей.[здесь](https://purchase.aspose.com/temporary-license/).
 ### Вопрос: Где я могу получить поддержку по запросам, связанным с Aspose.Tasks?
  О: Вы можете присоединиться к форуму сообщества Aspose.Tasks.[здесь](https://forum.aspose.com/c/tasks/15)получить помощь от экспертов и коллег-разработчиков.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

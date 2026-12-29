@@ -82,10 +82,6 @@ url: /vi/java/project-configuration/configure-gantt-chart/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hoạt động và thiết lập thư mục dữ liệu bằng Aspose.Tasks cho Java
 
 ## Giới thiệu
@@ -231,11 +227,3 @@ Bạn đã biết **cách tạo hoạt động**, thiết lập thư mục dữ 
 - [Cách tạo tệp dự án trống trong Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Cách tạo tệp MPP – Tạo & Lưu dự án trống ở định dạng MPP với Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Cách tạo dự án Aspose.Tasks – Đặt thuộc tính nhiệm vụ mới](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

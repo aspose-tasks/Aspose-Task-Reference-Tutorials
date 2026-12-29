@@ -7,10 +7,6 @@ weight: 15
 url: /vi/net/resource-risk-analysis/resource-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định cấu hình Chế độ xem sử dụng tài nguyên dự án MS trong Aspose.Tasks
 
 ## Giới thiệu
@@ -64,9 +60,3 @@ Trả lời: Có, Aspose.Tasks hỗ trợ nhiều định dạng đầu ra bao g
  Đ: Có, bạn có thể ghé thăm[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) cho bất kỳ thắc mắc, thảo luận hoặc nhu cầu hỗ trợ.
 ### Câu hỏi: Tôi có thể dùng thử Aspose.Tasks trước khi mua không?
  Trả lời: Tất nhiên, bạn có thể khám phá Aspose.Tasks với bản dùng thử miễn phí[đây](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

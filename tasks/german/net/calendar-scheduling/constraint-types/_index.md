@@ -47,10 +47,6 @@ url: /de/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Constraint-Typ C# festlegen mit Aspose.Tasks
 
 Wenn Sie den **Constraint-Typ C# festlegen** in einem Projektplan benötigen, bietet Aspose.Tasks für .NET eine saubere, programmatische Möglichkeit, Aufgabendaten zu steuern. In diesem Tutorial führen wir Sie durch die genauen Schritte – Laden eines Projekts, Anwenden einer Einschränkung und Speichern des Ergebnisses – damit Sie sowohl einfache als auch komplexe Zeitpläne mit Vertrauen verwalten können.
@@ -151,8 +147,6 @@ A: Sie erhalten Unterstützung, indem Sie ihr [Forum](https://forum.aspose.com/c
 **Getestet mit:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -165,7 +159,3 @@ using Aspose.Tasks.Visualization;
 - [Aspose.Tasks Kalender und Planung](/tasks/net/calendar-scheduling/)
 - [Konfigurieren von Aufgabestartdatentypen in Aspose.Tasks](/tasks/net/task-table-management/task-start-date-types/)
 - [Abrufen von MS Project-Dateiinformationen in Aspose.Tasks](/tasks/net/project-management-integration/project-file-information/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

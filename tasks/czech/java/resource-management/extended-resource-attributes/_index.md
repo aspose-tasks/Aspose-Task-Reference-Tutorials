@@ -62,10 +62,6 @@ url: /cs/java/resource-management/extended-resource-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit rozšířený atribut v Javě pomocí Aspose.Tasks
 
 ## Úvod
@@ -206,9 +202,3 @@ A: Zavolejte `resource.getExtendedAttributes()` a iterujte přes kolekci; získ�
 - [Jak vytvořit zdroje – Správa zdrojů s Aspose.Tasks pro Java](/tasks/java/resource-management/)
 - [Vytvořit vlastní pole Aspose – Práce s rozšířenými atributy](/tasks/java/project-management/extended-attributes/)
 - [Jak vytvořit projekt – Nastavit nové atributy úkolů s Aspose.Tasks](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

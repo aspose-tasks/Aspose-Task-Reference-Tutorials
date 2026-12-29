@@ -12,9 +12,7 @@ weight: 21
 
  if needed" Not needed.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Comment utiliser les booléens nullable dans Aspose.Tasks
 
@@ -176,10 +174,3 @@ R : Vous pouvez trouver une documentation détaillée [here](https://reference
 **Dernière mise à jour :** 2026-03-14  
 **Testé avec :** Aspose.Tasks for .NET (dernière version)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

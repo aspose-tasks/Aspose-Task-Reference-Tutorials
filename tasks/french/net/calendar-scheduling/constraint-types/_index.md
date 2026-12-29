@@ -48,10 +48,6 @@ url: /fr/net/calendar-scheduling/constraint-types/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le type de contrainte C# avec Aspose.Tasks
 
 Lorsque vous devez **définir le type de contrainte C#** dans un planning de projet, Aspose.Tasks pour .NET vous offre une méthode propre et programmatique pour contrôler les dates des tâches. Dans ce tutoriel, nous parcourrons les étapes exactes — charger un projet, appliquer une contrainte et enregistrer le résultat — afin que vous puissiez gérer des plannings simples ou complexes en toute confiance.
@@ -152,8 +148,6 @@ R : Vous pouvez obtenir de l’assistance en visitant leur [forum](https://for
 **Testé avec :** Aspose.Tasks 24.11 for .NET  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 
 using Aspose.Tasks.Saving;
@@ -166,8 +160,3 @@ using Aspose.Tasks.Visualization;
 - [Calendrier et planification Aspose.Tasks](/tasks/net/calendar-scheduling/)
 - [Configuration des types de date de début de tâche dans Aspose.Tasks](/tasks/net/task-table-management/task-start-date-types/)
 - [Récupérer les informations du fichier MS Project dans Aspose.Tasks](/tasks/net/project-management-integration/project-file-information/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

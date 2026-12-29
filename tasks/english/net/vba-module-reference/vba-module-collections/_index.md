@@ -7,10 +7,6 @@ weight: 13
 url: /net/vba-module-reference/vba-module-collections/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering VBA Module Collections in Aspose.Tasks
 
 ## Introduction
@@ -78,10 +74,3 @@ Visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) for communit
 Yes, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
 ### Where can I find detailed documentation for Aspose.Tasks?
 Explore the documentation [here](https://reference.aspose.com/tasks/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /tr/net/advanced-features/working-with-baseline-collection/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Baseline Collection ile Tüm Baseline'ları Sil
 
 ## Giriş
@@ -142,10 +138,3 @@ Bu rehberde Aspose.Tasks for .NET kullanarak bir kaynaktan **tüm baseline'ları
 **Son Güncelleme:** 2026-04-06  
 **Test Edilen:** Aspose.Tasks 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

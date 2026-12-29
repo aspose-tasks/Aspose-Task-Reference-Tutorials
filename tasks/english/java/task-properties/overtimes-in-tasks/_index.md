@@ -8,10 +8,6 @@ url: /java/task-properties/overtimes-in-tasks/
 date: 2026-02-23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Manage Overtime in Tasks with Aspose.Tasks
 
 ## Introduction
@@ -109,10 +105,3 @@ Aspose.Tasks for Java simplifies **how to manage overtime** in project tasks, gi
 **Last Updated:** 2026-02-23  
 **Tested With:** Aspose.Tasks for Java (latest version)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

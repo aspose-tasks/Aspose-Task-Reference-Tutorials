@@ -8,10 +8,6 @@ url: /ja/net/advanced-features/availability-period-collection/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プロジェクトリソースの可用性: Aspose.Tasks における可用期間のコレクション
 
 プロジェクトリソースの **可用性** を管理することは、成功するプロジェクト計画の核心です。このチュートリアルでは、Aspose.Tasks for .NET API を使用して、プロジェクトの読み込みからリソース間で期間をコピーするまで、可用性を段階的に管理する方法を学びます。
@@ -168,10 +164,3 @@ A: ハードコードされた上限はありませんが、非常に大きな�
 **最終更新日:** 2026-03-21  
 **テスト環境:** Aspose.Tasks for .NET（最新リリース）  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

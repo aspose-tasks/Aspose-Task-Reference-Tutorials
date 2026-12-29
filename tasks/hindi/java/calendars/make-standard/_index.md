@@ -76,10 +76,6 @@ url: /hi/java/calendars/make-standard/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में डिफ़ॉल्ट कैलेंडर aspose.tasks कैसे जोड़ें
 
 ## परिचय
@@ -196,10 +192,3 @@ A: हाँ, आप [Aspose वेबसाइट](https://purchase.aspose.com/
 - [Aspose.Tasks for Java के साथ प्रोजेक्ट में कैलेंडर जोड़ें](/tasks/java/calendars/create/)
 - [Aspose.Tasks के साथ Java में प्रोजेक्ट कैलेंडर सेट करने का तरीका](/tasks/java/calendars/properties/)
 - [Aspose.Tasks for Java के साथ कस्टम कैलेंडर अपवाद बनाएं](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

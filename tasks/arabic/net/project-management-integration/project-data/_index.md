@@ -7,10 +7,6 @@ weight: 16
 url: /ar/net/project-management-integration/project-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان بيانات المشروع باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -98,9 +94,3 @@ project.Save(DataDir + "ProjectCreation_out.xml", SaveFileFormat.Xml);
 ج: نعم، يتضمن Aspose.Tasks خوارزميات جدولة متقدمة لمساعدتك على تحسين الجداول الزمنية للمشروع واستخدام الموارد.
 ### س: هل يوجد منتدى مجتمعي لمستخدمي Aspose.Tasks؟
  ج: نعم، يمكنك العثور على موارد مفيدة والتفاعل مع مستخدمي Aspose.Tasks الآخرين على الموقع[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

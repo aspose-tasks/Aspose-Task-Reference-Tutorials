@@ -7,10 +7,6 @@ weight: 23
 url: /el/net/project-management-integration/project-server-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση MS Project Server με Aspose.Tasks
 
 ## Εισαγωγή
@@ -77,9 +73,3 @@ manager.CreateNewProject(project, options);
 Α: Ναι, το Aspose.Tasks σάς δίνει τη δυνατότητα να αυτοματοποιήσετε τη δημιουργία προσαρμοσμένων αναφορών με βάση τα δεδομένα του έργου, διευκολύνοντας την αποτελεσματική παρακολούθηση και ανάλυση του έργου.
 ### Ε: Μπορώ να δοκιμάσω το Aspose.Tasks πριν το αγοράσω;
  Α: Ναι, μπορείτε να εξερευνήσετε τις δυνατότητες του Aspose.Tasks αποκτώντας πρόσβαση σε μια δωρεάν δοκιμή από το[δικτυακός τόπος](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

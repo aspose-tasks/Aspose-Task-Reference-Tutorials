@@ -8,10 +8,6 @@ url: /net/advanced-concepts/tree-algorithm/
 date: 2026-03-19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Resource to Project Using Tree Algorithm
 
 ## Introduction
@@ -162,10 +158,3 @@ A: Add each resource with `project.ResourceAssignments.Add(task, resource)`; the
 **Last Updated:** 2026-03-19  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

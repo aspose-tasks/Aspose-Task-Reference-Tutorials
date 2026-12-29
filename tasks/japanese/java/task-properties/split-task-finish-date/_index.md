@@ -8,10 +8,6 @@ url: /ja/java/task-properties/split-task-finish-date/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks のタスク完了日の分割
 
 ## はじめに
@@ -115,10 +111,3 @@ A: 返された `Date` オブジェクトに `java.time.format.DateTimeFormatter
 **最終更新日:** 2026-02-26  
 **テスト環境:** Aspose.Tasks for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

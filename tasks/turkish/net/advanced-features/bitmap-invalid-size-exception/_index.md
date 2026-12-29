@@ -10,10 +10,6 @@ url: /tr/net/advanced-features/bitmap-invalid-size-exception/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export Image – Handling Invalid Size Exception for Bitmap in Aspose.Tasks
 
 Bu öğreticide **bir Microsoft Project dosyasından görüntü dışa aktarmayı** Aspose.Tasks for .NET kullanarak öğrenecek ve daha da önemlisi, süreç sırasında oluşabilecek `BitmapInvalidSizeException` hatasını nasıl yakalayacağınızı göreceksiniz. Bir projeyi görüntü olarak dışa aktarmak, raporlama panoları, dokümantasyon veya sadece bir takvimin görsel anlık görüntüsünü paylaşmak için yaygın bir gereksinimdir. Bu kılavuzun sonunda **projeyi görüntü olarak kaydetmeyi** güvenilir bir şekilde yapabilecek ve hatta **projeyi PNG formatında dışa aktarabileceksiniz**.
@@ -126,13 +122,6 @@ A: DPI ayarlarını (`options.DpiX` ve `options.DpiY`) artırın veya daha büy�
 
 ## Conclusion
 Yukarıdaki adımları izleyerek artık **bir Project dosyasından görüntü dışa aktarmayı**, **projeyi görüntü olarak kaydetmeyi** ve `BitmapInvalidSizeException` hatasını zarif bir şekilde ele almayı biliyorsunuz. Bu teknikler, raporlama süreçlerinizi daha sağlam hâle getirir ve görsel dışa aktarmaların farklı proje boyutları ve zaman ölçekleriyle sorunsuz çalışmasını sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -62,10 +62,6 @@ url: /tr/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks ile Proje Yönetimi Görev Bağımlılıkları Oluşturma
 
 ## Giriş
@@ -176,9 +172,3 @@ C: Kopyanızı edinmek için [satın alma sayfasını](https://purchase.aspose.c
 - [Create Tasks Aspose Java – Task Properties](/tasks/java/task-properties/)
 - [Project Management Baseline – Task Scheduling with Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [How to Create Resources – Resource Management with Aspose.Tasks for Java](/tasks/java/resource-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

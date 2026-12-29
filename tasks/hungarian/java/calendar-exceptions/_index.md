@@ -72,10 +72,6 @@ url: /hu/java/calendar-exceptions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre naptárkivételes napokat az Aspose.Tasks for Java segítségével
 
 ## Bevezetés
@@ -174,10 +170,3 @@ A: Minden funkció elérhető az aktuális stabil Aspose.Tasks for Java (2025.x)
 **Legutóbb frissítve:** 2026-11-06  
 **Tesztelve ezzel:** Aspose.Tasks for Java 24.11  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

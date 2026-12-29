@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/tasks-project-management/working-with-extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ MS प्रोजेक्ट विस्तारित विशेषताओं में हेरफेर करें
 
 ## परिचय
@@ -78,9 +74,3 @@ foreach (var task in project.RootTask.Children)
 हां, .NET के लिए Aspose.Tasks आपके प्रोजेक्ट की विशिष्ट आवश्यकताओं के अनुरूप विस्तारित विशेषताओं को अनुकूलित करने के लिए व्यापक क्षमताएं प्रदान करता है।
 ### यदि .NET के लिए Aspose.Tasks का उपयोग करते समय मुझे कोई समस्या आती है तो मुझे सहायता कहाँ से मिल सकती है?
  आप Aspose.Tasks समुदाय मंच से समर्थन प्राप्त कर सकते हैं[यहाँ](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

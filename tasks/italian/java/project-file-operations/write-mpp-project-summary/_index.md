@@ -9,10 +9,6 @@ url: /it/java/project-file-operations/write-mpp-project-summary/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare le parole chiave nel riepilogo del progetto MPP con Aspose.Tasks
 
 ## Introduzione
@@ -135,10 +131,3 @@ A: Puoi ottenere supporto dal forum della community di Aspose.Tasks [here](https
 **Ultimo aggiornamento:** 2026-03-29  
 **Testato con:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /it/java/project-file-operations/save-as-jpeg/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea istantanea del progetto JPEG – Regola la qualità con Aspose.Tasks
 
 ## Introduzione
@@ -138,15 +134,8 @@ Abbiamo illustrato come **creare file JPEG di istantanee del progetto** e regola
 **Testato con:** Aspose.Tasks for Java 24.11  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come creare file MPP – Creare e salvare un progetto vuoto in formato MPP con Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Salva progetto come modello, CSV e testo con Aspose.Tasks per Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Crea file MS Project vuoto in Aspose.Tasks](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

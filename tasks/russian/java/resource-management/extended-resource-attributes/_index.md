@@ -62,10 +62,6 @@ url: /ru/java/resource-management/extended-resource-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать расширенный атрибут в Java с Aspose.Tasks
 
 ## Введение
@@ -208,9 +204,3 @@ System.out.println("Process completed Successfully");
 - [Как создать ресурсы – Управление ресурсами с Aspose.Tasks для Java](/tasks/java/resource-management/)
 - [Создать пользовательское поле Aspose – Работа с расширенными атрибутами](/tasks/java/project-management/extended-attributes/)
 - [Как создать проект – Установить новые атрибуты задач с Aspose.Tasks](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

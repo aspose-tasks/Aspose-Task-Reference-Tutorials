@@ -10,10 +10,6 @@ url: /nl/net/advanced-concepts/image-saving/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe afbeeldingen opslaan met Aspose.Tasks voor .NET
 
 ## Inleiding
@@ -170,10 +166,3 @@ A5: Ja, je kunt een gratis proefversie van Aspose.Tasks verkrijgen via [hier](ht
 **Laatst bijgewerkt:** 2026-03-05  
 **Getest met:** Aspose.Tasks 24.11 voor .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 17
 url: /pt/net/resource-risk-analysis/resource-view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalize colunas de visualização de recursos do MS Project em Aspose.Tasks
 
 ## Introdução
@@ -100,9 +96,3 @@ Com certeza, Aspose.Tasks oferece amplas opções de formatação para aprimorar
 Sim, você pode atualizar e gerar novamente a visualização personalizada sempre que os dados subjacentes do projeto forem alterados.
 ### O Aspose.Tasks oferece suporte ao desenvolvimento multiplataforma?
 Aspose.Tasks for .NET tem como alvo principal plataformas .NET, mas também existem versões disponíveis para Java e outras plataformas.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

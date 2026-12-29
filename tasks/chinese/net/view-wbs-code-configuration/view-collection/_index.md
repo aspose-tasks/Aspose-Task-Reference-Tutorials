@@ -7,10 +7,6 @@ weight: 11
 url: /zh/net/view-wbs-code-configuration/view-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks .NET 轻松管理 MS 项目视图
 
 ## 介绍
@@ -101,9 +97,3 @@ Aspose.Tasks 旨在与各种 .NET Framework 版本兼容。查看文档了解具
 与 Aspose.Tasks 社区互动[论坛](https://forum.aspose.com/c/tasks/15)如有任何疑问或帮助。
 ### Aspose.Tasks 是否可以获得临时许可证？
 是的，探索临时许可证[这里](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

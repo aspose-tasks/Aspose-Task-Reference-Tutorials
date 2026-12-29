@@ -81,10 +81,6 @@ url: /th/java/project-configuration/configure-gantt-chart/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างกิจกรรมและตั้งค่าไดเรกทอรีข้อมูลโดยใช้ Aspose.Tasks สำหรับ Java
 
 ## บทนำ
@@ -228,11 +224,3 @@ A: ใช่, คุณสามารถขอรับใบอนุญาต
 - [วิธีสร้างไฟล์โครงการเปล่าใน Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [วิธีสร้างไฟล์ MPP – สร้างและบันทึกโครงการเปล่าในรูปแบบ MPP ด้วย Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [วิธีสร้างโครงการ aspose.tasks – ตั้งค่าคุณลักษณะงานใหม่](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

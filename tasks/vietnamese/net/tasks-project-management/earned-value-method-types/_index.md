@@ -7,10 +7,6 @@ weight: 10
 url: /vi/net/tasks-project-management/earned-value-method-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ các phương pháp dự án MS có giá trị kiếm được với Aspose.Tasks
 
 ## Giới thiệu
@@ -59,9 +55,3 @@ Trả lời: Có, bạn có thể sử dụng bản dùng thử miễn phí Aspo
  Trả lời: Có, giấy phép tạm thời có sẵn cho Aspose.Tasks for .NET. Bạn có thể lấy chúng từ:[Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 ### Câu hỏi: Tôi có thể mua Aspose.Tasks cho .NET ở đâu?
  Trả lời: Bạn có thể mua Aspose.Tasks cho .NET từ trang web:[Mua](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

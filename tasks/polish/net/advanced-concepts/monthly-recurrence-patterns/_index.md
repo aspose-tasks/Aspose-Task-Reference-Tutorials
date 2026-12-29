@@ -9,10 +9,6 @@ url: /pl/net/advanced-concepts/monthly-recurrence-patterns/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz Miesięczne Zadanie Powtarzalne przy użyciu Aspose.Tasks
 
 ## Wprowadzenie
@@ -162,10 +158,3 @@ A: Biblioteka przechowuje daty w UTC; w razie potrzeby możesz przekształcić j
 **Ostatnia aktualizacja:** 2026-03-08  
 **Testowano z:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /java/project-file-operations/write-mpp-project-summary/
 date: 2026-03-29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set Keywords in MPP Project Summary with Aspose.Tasks
 
 ## Introduction
@@ -135,10 +131,3 @@ A: You can get support from the Aspose.Tasks community forum [here](https://foru
 **Last Updated:** 2026-03-29  
 **Tested With:** Aspose.Tasks for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /ja/java/resource-management/resource-cost/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java を使用した MS Project のコスト管理方法
 
 ## はじめに
@@ -167,8 +163,3 @@ A: Aspose のウェブサイトから 30 日間の評価ライセンスをダウ
 - [コスト差異の計算と割り当てコストの管理方法](/tasks/java/resource-assignments/assignment-cost/)
 - [タスクの予算、作業、コスト管理](/tasks/java/task-properties/task-budget-work-cost/)
 - [Aspose.Tasks for Java でプロジェクトにリソースを追加する](/tasks/java/resource-management/create-resources/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

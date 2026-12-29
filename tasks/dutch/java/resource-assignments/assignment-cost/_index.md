@@ -54,10 +54,6 @@ url: /nl/java/resource-assignments/assignment-cost/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe variantie te berekenen en toewijzingskosten te beheren met Aspose.Tasks
 
 ## Introductie
@@ -177,15 +173,8 @@ A: De bibliotheek slaat ruwe numerieke waarden op; je moet eventuele benodigde c
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Beheer toewijzingsbudget Java met Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
 - [Beheer MS Project resourcekosten met Aspose.Tasks voor Java](/tasks/java/resource-management/resource-cost/)
 - [Maak resource‑toewijzingen in Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

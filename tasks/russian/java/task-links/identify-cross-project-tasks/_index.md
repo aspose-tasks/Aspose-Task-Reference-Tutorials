@@ -44,10 +44,6 @@ url: /ru/java/task-links/identify-cross-project-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определение межпроектных задач в Aspose.Tasks
 
 ## Введение
@@ -148,11 +144,3 @@ System.out.println(externalTask.get(Tsk.EXTERNAL_ID).toString());
 - [Создание зависимостей задач управления проектом в Aspose.Tasks](/tasks/java/task-links/create-task-link/)
 - [Установка даты начала проекта и управление родительскими и дочерними задачами в Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Создание MPP проекта на Java – изменение прогресса задачи с Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

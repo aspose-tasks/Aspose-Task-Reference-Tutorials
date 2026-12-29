@@ -7,10 +7,6 @@ weight: 20
 url: /hi/net/outline-code-page-settings/page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ MS प्रोजेक्ट पेज सेटिंग्स कॉन्फ़िगर करें
 
 ## परिचय
@@ -83,9 +79,3 @@ project.Save(dataDir + "TestCanWritePageSettings.mpp", options);
 उ: निश्चित रूप से, आप पेज सेटिंग्स कॉन्फ़िगरेशन को स्वचालित करने के लिए इस कार्यक्षमता को अपने एप्लिकेशन के वर्कफ़्लो में एकीकृत कर सकते हैं।
 ### प्रश्न: क्या Aspose.Tasks .mpp के अलावा विभिन्न फ़ाइल स्वरूपों के लिए समर्थन प्रदान करता है?
 उत्तर: हाँ, Aspose.Tasks विभिन्न फ़ाइल स्वरूपों जैसे XML, MPT और HTML आदि का समर्थन करता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

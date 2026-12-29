@@ -14,10 +14,6 @@ url: /tr/java/project-management/print-task-exceptions/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projeyi PDF Olarak Dışa Aktarma ve Aspose.Tasks'te Görev Yazma İstisnasını İşleme
 
 ## Giriş
@@ -130,10 +126,3 @@ C: API, yalnızca okuma işlemleri için iş parçacığı güvenlidir; kaydetme
 **Son Güncelleme:** 2026-04-24  
 **Test Edilen Versiyon:** Aspose.Tasks Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

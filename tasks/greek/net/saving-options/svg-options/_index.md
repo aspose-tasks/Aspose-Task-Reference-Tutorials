@@ -7,10 +7,6 @@ weight: 20
 url: /el/net/saving-options/svg-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αβίαστη γενιά SVG για Aspose.Tasks
 
 ## Εισαγωγή
@@ -72,9 +68,3 @@ project.Save(DataDir + "UseSvgOptions_out.svg", options);
 
 ### Ε: Είναι διαθέσιμη τεχνική υποστήριξη για τους χρήστες του Aspose.Tasks;
 Α: Ναι, οι χρήστες μπορούν να έχουν πρόσβαση σε τεχνική υποστήριξη μέσω του φόρουμ Aspose.Tasks ή επικοινωνώντας απευθείας με την ομάδα υποστήριξης για βοήθεια με τυχόν απορίες ή ζητήματα.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

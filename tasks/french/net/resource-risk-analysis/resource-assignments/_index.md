@@ -7,10 +7,6 @@ weight: 11
 url: /fr/net/resource-risk-analysis/resource-assignments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des affectations de ressources MS Project dans Aspose.Tasks
 
 ## Introduction
@@ -79,9 +75,3 @@ Absolument, Aspose.Tasks offre des options de personnalisation étendues pour le
 Oui, Aspose.Tasks permet d'exporter les données du projet vers différents formats tels que XML, PDF et HTML, entre autres.
 ### Le support technique est-il disponible pour les utilisateurs d'Aspose.Tasks ?
 Oui, Aspose fournit une assistance technique dédiée via son forum et d'autres canaux pour aider les utilisateurs en cas de questions ou de problèmes.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

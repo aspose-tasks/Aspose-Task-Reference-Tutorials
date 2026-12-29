@@ -7,10 +7,6 @@ weight: 12
 url: /ja/net/outline-code-page-settings/outline-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks の MS プロジェクト アウトライン コード処理定義
 
 ## 導入
@@ -97,9 +93,3 @@ A: はい、Aspose.Tasks for .NET は、割り当ての追加、更新、削除�
 A: もちろん、Aspose.Tasks for .NET は、MS Project ファイルからのカスタム フィールド (アウトライン コードを含む) の読み取りと書き込みをサポートしています。
 ### Q5: Aspose.Tasks for .NET のコミュニティ フォーラムはありますか?
  A: はい、Aspose.Tasks for .NET のコミュニティ フォーラムに参加できます。[ここ](https://forum.aspose.com/c/tasks/15)質問したり、知識を共有したり、他の開発者と協力したりできます。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

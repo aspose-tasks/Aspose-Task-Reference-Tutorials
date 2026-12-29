@@ -7,10 +7,6 @@ weight: 14
 url: /net/view-wbs-code-configuration/wbs-code-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Step-by-Step WBS Code Configuration in Aspose.Tasks .NET
 
 ## Introduction
@@ -97,10 +93,3 @@ You can get a temporary license [here](https://purchase.aspose.com/temporary-lic
 Yes, the comprehensive documentation is available [here](https://reference.aspose.com/tasks/net/).
 ### Where can I purchase Aspose.Tasks?
 Purchase Aspose.Tasks [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

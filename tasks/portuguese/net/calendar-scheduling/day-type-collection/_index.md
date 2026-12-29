@@ -7,10 +7,6 @@ weight: 28
 url: /pt/net/calendar-scheduling/day-type-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciando coleção de tipo de dia em Aspose.Tasks
 
 ## Introdução
@@ -147,9 +143,3 @@ A2: Sim, Aspose.Tasks for .NET oferece suporte a .NET Core e .NET Framework.
 ### Q5: Posso adquirir uma licença temporária para Aspose.Tasks for .NET?
 
  R5: Sim, licenças temporárias estão disponíveis para compra no[Aspor site](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

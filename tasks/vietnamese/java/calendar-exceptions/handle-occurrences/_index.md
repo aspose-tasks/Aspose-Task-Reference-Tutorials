@@ -70,10 +70,6 @@ url: /vi/java/calendar-exceptions/handle-occurrences/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Ngoại lệ Lịch Java
 
 ## Giới thiệu
@@ -179,10 +175,3 @@ Bằng cách theo dõi **java calendar tutorial** này, bạn đã biết cách 
 - [Tạo Ngoại lệ Lịch Aspose cho Java](/tasks/java/calendar-exceptions/add-remove/)
 - [Lấy Ngoại lệ Lịch với Aspose.Tasks – hướng dẫn asp tasks java](/tasks/java/calendar-exceptions/retrieve/)
 - [Tạo Ngoại lệ Lịch Tùy chỉnh với Aspose.Tasks cho Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 33
 url: /hu/net/time-recurrence-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks időkonfiguráció és ismétlődési minták
 
 ## Bevezetés
@@ -64,9 +60,3 @@ Ismerje meg, hogyan konfigurálhatja könnyedén a munkaheteket az Aspose.Tasks 
 Ismerje meg, hogyan szabhatja testre a munkaheteket az Aspose.Tasks for .NET-ben. Lépésről lépésre szóló útmutató személyre szabott projektnaptárak létrehozásához. Letöltés most!
 ### [Éves ismétlődési minták konfigurálása az Aspose.Tasks programban](./yearly-recurrence-patterns/)
 Ismerje meg az éves ismétlődési minták konfigurálását az Aspose.Tasks for .NET-ben. Fejlessze projektmenedzsment készségeit ezzel a lépésről lépésre bemutatott útmutatóval.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

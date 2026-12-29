@@ -69,10 +69,6 @@ url: /hi/java/task-properties/estimated-milestone-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ Aspose.Tasks में महत्वपूर्ण कार्यों की पहचान करें
 
 ## परिचय
@@ -182,11 +178,3 @@ Aspose.Tasks for Java में अनुमानित और माइलस�
 - [क्रिटिकल पाथ MS Project – Aspose.Tasks Java ट्यूटोरियल](/tasks/java/project-management/critical-path/)
 - [प्रोजेक्ट मैनेजमेंट Java: Aspose.Tasks का उपयोग करके टास्क % पूर्णता](/tasks/java/task-properties/percentage-complete-calculations/)
 - [Aspose.Tasks for Java के साथ प्रोजेक्ट वैरिएंस को कैसे संभालें](/tasks/java/resource-assignments/deal-with-variances/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

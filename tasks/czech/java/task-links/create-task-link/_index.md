@@ -62,10 +62,6 @@ url: /cs/java/task-links/create-task-link/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření závislostí úkolů projektového řízení v Aspose.Tasks
 
 ## Úvod
@@ -176,9 +172,3 @@ Výčtový typ `TaskLinkType` definuje typ vztahu, například `FinishToStart` p
 - [Vytvořit úkoly Aspose Java – Vlastnosti úkolu](/tasks/java/task-properties/)
 - [Základní linie projektového řízení – Plánování úkolů s Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Jak vytvořit zdroje – Správa zdrojů s Aspose.Tasks pro Java](/tasks/java/resource-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

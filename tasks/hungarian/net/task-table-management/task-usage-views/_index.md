@@ -7,10 +7,6 @@ weight: 24
 url: /hu/net/task-table-management/task-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feladathasználati nézetek elsajátítása az Aspose.Tasks for .NET-ben
 
 ## Bevezetés
@@ -81,9 +77,3 @@ Igen, az Aspose.Tasks támogatja az olyan népszerű projektfájlformátumokat, 
 Természetesen személyre szabhatja az időskála beállításait az egyes feladatokhoz a projekten belül.
 ### Hogyan kaphatok támogatást vagy kérhetek segítséget az Aspose.Tasks számára?
  Meglátogatni a[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15) közösségi támogatásért és útmutatásért.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

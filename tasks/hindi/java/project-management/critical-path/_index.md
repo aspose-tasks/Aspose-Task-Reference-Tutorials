@@ -14,10 +14,6 @@ url: /hi/java/project-management/critical-path/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # क्रिटिकल पाथ एमएस प्रोजेक्ट – Aspose.Tasks जावा ट्यूटोरियल
 
 ## परिचय
@@ -126,10 +122,3 @@ A: बिल्कुल। `Tsk.IS_CRITICAL` फ़्लैग सेट क�
 **अंतिम अपडेट:** 2026-04-01  
 **परीक्षित संस्करण:** Aspose.Tasks for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

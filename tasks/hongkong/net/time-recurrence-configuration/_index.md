@@ -7,10 +7,6 @@ weight: 33
 url: /zh-hant/net/time-recurrence-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 時間配置與重複模式
 
 ## 介紹
@@ -64,9 +60,3 @@ url: /zh-hant/net/time-recurrence-configuration/
 了解如何在 Aspose.Tasks for .NET 中自訂工作週。建立個人化專案日曆的逐步指南。現在下載！
 ### [在 Aspose.Tasks 中配置每年重複模式](./yearly-recurrence-patterns/)
 了解在 Aspose.Tasks for .NET 中配置每年重複模式。透過本逐步指南提升您的專案管理技能。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /vi/net/rate-recurring-tasks/report-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Báo cáo dự án MS chính với Aspose.Tasks
 
 ## Giới thiệu
@@ -61,9 +57,3 @@ Tóm lại, Aspose.Tasks for .NET là một thư viện linh hoạt để làm v
  A: Bạn có thể nhận được sự hỗ trợ từ cộng đồng[đây](https://forum.aspose.com/c/tasks/15).
 ### Câu hỏi 5: Làm cách nào để tải xuống Aspose.Tasks cho .NET?
  Trả lời: Bạn có thể tải xuống Aspose.Tasks cho .NET từ[đây](https://releases.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /nl/java/project-file-operations/set-attributes-new-tasks/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Project aspose.tasks te maken – Nieuwe Taakattributen Instellen
 
 ## Inleiding
@@ -121,10 +117,3 @@ Je hebt nu geleerd **hoe je project aspose.tasks** maakt, standaard startdatums 
 **Laatst bijgewerkt:** 2026-03-29  
 **Getest met:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

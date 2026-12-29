@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/time-recurrence-configuration/working-time-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление рабочим временем в Aspose.Tasks
 
 ## Введение
@@ -120,9 +116,3 @@ foreach (var day in calendar.WeekDays)
  Да, вы можете изучить Aspose.Tasks с помощью бесплатной пробной версии, посетив[эта ссылка](https://releases.aspose.com/).
 ### Где я могу получить поддержку для Aspose.Tasks?
  По любым вопросам или помощи посетите[Форум поддержки Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

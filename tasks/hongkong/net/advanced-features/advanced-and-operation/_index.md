@@ -20,10 +20,6 @@ All good.
 
 Now produce final content with same markdown structure.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中的進階 AND 運算
 
 ## 簡介
@@ -164,10 +160,3 @@ A：可以——將 `Task` 替換為 `Resource`，並使用相對應的條件類
 **Last Updated:** 2026-03-16  
 **Tested With:** Aspose.Tasks for .NET (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/resource-risk-analysis/resource-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'taki Kaynak Türleri
 
 ## giriiş
@@ -66,9 +62,3 @@ C: Evet, Aspose.Tasks, Microsoft Project (MPP), Primavera P6 ve daha fazlası da
  C: Evet, geçici lisans satın alabilirsiniz[Burada](https://purchase.aspose.com/temporary-license/).
 ### S: Aspose.Tasks for .NET referans amaçlı belgeler sağlıyor mu?
  C: Evet, belgeleri bulabilirsiniz[Burada](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /pt/java/project-data-reading/read-access-database/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como ler acesso: Java Access DB para XML com Aspose.Tasks
 
 ## Introdução
@@ -180,11 +176,3 @@ Agora você tem um exemplo completo e pronto para produção de **aspose tasks r
 - [Salvar projeto como PDF e ler banco de dados do Project com Aspose.Tasks para Java](/tasks/java/project-data-reading/read-project-database/)
 - [Como obter campos de tabela e ler dados de tabela no Aspose.Tasks](/tasks/java/project-data-reading/read-table-data/)
 - [Como ler informações do projeto do Microsoft Project com Aspose.Tasks para Java](/tasks/java/project-properties/read-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

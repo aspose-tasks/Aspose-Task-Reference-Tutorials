@@ -7,10 +7,6 @@ weight: 11
 url: /ko/net/task-table-management/table-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks의 마스터링 테이블 컬렉션 가이드
 
 ## 소개
@@ -101,9 +97,3 @@ A: 최신 버전에서는 테이블 수에 대해 미리 정의된 제한이 없
 A: 예, project.Undo()를 사용하여 세션 중에 변경된 내용을 되돌릴 수 있습니다.
 ### Q: 대규모 프로젝트 작업 시 성능 고려 사항이 있습니까?
 A: 최적의 성능을 위해서는 일괄 작업을 고려하고 불필요한 반복을 피하세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

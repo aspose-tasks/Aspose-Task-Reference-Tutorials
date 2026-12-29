@@ -7,10 +7,6 @@ weight: 20
 url: /hi/net/resource-risk-analysis/risk-analyzer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ एमएस प्रोजेक्ट जोखिमों का विश्लेषण
 
 ## परिचय
@@ -104,9 +100,3 @@ analysisResult.SaveReport(DataDir + "AnalysisReport_out.pdf");
 उत्तर: Aspose.Tasks मुख्य रूप से .NET भाषाओं को लक्षित करता है, लेकिन यह जावा के लिए भी समर्थन प्रदान करता है।
 ### प्रश्न: मुझे Aspose.Tasks के लिए अतिरिक्त सहायता कहां मिल सकती है?
  उ: आप Aspose.Tasks दस्तावेज़ का पता लगा सकते हैं या सहायता पर जा सकते हैं[मंच]( https://forum.aspose.com/c/tasks/15) सहायता के लिए।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 16
 url: /ko/net/resource-risk-analysis/resource-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks의 자원 사용량 보기 필드 모음
 
 ## 소개
@@ -73,9 +69,3 @@ A: 예, Aspose.Tasks for .NET은 광범위한 Microsoft Project 파일 형식을
  A: 예, 다음에서 무료 평가판에 액세스할 수 있습니다.[웹사이트](https://releases.aspose.com/).
 ### Q: .NET용 Aspose.Tasks의 임시 라이선스를 어떻게 얻을 수 있나요?
  A: 임시 라이센스는 다음 사이트에서 취득할 수 있습니다.[구매 페이지](https://purchase.aspose.com/temporary-license/) 평가 목적으로.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 19
 url: /pl/net/saving-options/spreadsheet-2003-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project z opcjami arkusza kalkulacyjnego 2003 dla Aspose.Tasks
 
 ## Wstęp
@@ -71,9 +67,3 @@ Odp.: Aspose.Tasks dla .NET oferuje szerokie możliwości dostosowywania kolumn 
  Odp.: Absolutnie! Kompleksowe wsparcie i zasoby można znaleźć na forum Aspose.Tasks pod adresem[https://forum.aspose.com/c/tasks/15](https://forum.aspose.com/c/tasks/15), gdzie eksperci i członkowie społeczności są dostępni, aby pomóc w rozwiązaniu wszelkich pytań i wyzwań, jakie możesz napotkać.
 ### P: Jak mogę uzyskać tymczasową licencję na Aspose.Tasks dla .NET?
  Odp.: Możesz nabyć tymczasową licencję na Aspose.Tasks dla .NET z[strona zakupu](https://purchase.aspose.com/temporary-license/), umożliwiając ocenę pełnych możliwości biblioteki.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

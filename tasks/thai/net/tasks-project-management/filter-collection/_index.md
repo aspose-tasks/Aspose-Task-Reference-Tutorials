@@ -7,10 +7,6 @@ weight: 17
 url: /th/net/tasks-project-management/filter-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการตัวกรองโครงการ MS อย่างมีประสิทธิภาพด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -108,9 +104,3 @@ foreach (var filter in filtersToDelete)
 ตอบ: ใช่ Aspose.Tasks มีเอกสารประกอบ บทช่วยสอน และฟอรัมการสนับสนุนเฉพาะเพื่อช่วยเหลือนักพัฒนาในทุกขั้นตอนของการดำเนินโครงการ
 ### ถาม: Aspose.Tasks มีเวอร์ชันทดลองใช้งานหรือไม่
 ตอบ: ได้ นักพัฒนาสามารถเข้าถึง Aspose.Tasks เวอร์ชันทดลองใช้ฟรีเพื่อสำรวจฟีเจอร์ต่างๆ ก่อนตัดสินใจซื้อ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

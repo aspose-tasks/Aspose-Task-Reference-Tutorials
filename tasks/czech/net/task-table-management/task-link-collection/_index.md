@@ -7,10 +7,6 @@ weight: 19
 url: /cs/net/task-table-management/task-link-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s odkazy na úkoly v Aspose.Tasks
 
 ## Úvod
@@ -91,9 +87,3 @@ V současné době Aspose.Tasks podporuje standardní typy propojení úloh a vl
 Aspose.Tasks dokáže efektivně zpracovávat velké projektové soubory s minimálním dopadem na výkon.
 ### Existuje komunitní fórum pro podporu Aspose.Tasks?
  Ano, můžete najít podporu a zapojit se do komunity na[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /pl/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportowanie projektu do PDF z samouczkiem Aspose.Tasks
 
 Eksportowanie projektu do PDF jest jednym z najczęstszych sposobów udostępniania widoku tylko do odczytu harmonogramu Microsoft Project interesariuszom. W tym przewodniku dowiesz się, jak **export project to PDF with Aspose.Tasks** przy użyciu jednego wywołania API, dlaczego ta funkcja jest ważna dla raportowania w przedsiębiorstwie oraz gdzie można znaleźć bardziej szczegółowe, specyficzne dla języka samouczki dla .NET, Java, C++ i innych. Omówimy także powiązane zadania, takie jak **add VBA module**, **set task recurrence** i **manage project licenses**, abyś uzyskał pełny obraz możliwości produktu.
@@ -84,9 +80,8 @@ Aspose.Tasks pozwala generować harmonogramy tylko do odczytu bez instalowania M
 Poniżej znajdziesz starannie dobrane kolekcje samouczków, które przeprowadzą Cię przez wszystko, od podstawowego tworzenia plików po zaawansowane scenariusze eksportu PDF.
 
 ### Aspose.Tasks dla .NET
-{{% alert color="primary" %}}
-Rozpocznij podróż ku mistrzostwu w zarządzaniu projektami z Aspose.Tasks dla .NET. W tej kompleksowej serii samouczków zagłębiamy się w zawiłości tego potężnego narzędzia, obejmując szeroki zakres tematów od podstawowych opcji zapisu po zaawansowane funkcje, kalendarz i zadania harmonogramowania, techniki zarządzania projektami i wiele więcej. Niezależnie od tego, czy jesteś doświadczonym profesjonalistą, czy dopiero zaczynasz, te przewodniki krok po kroku umożliwią Ci poruszanie się po złożonościach Aspose.Tasks dla .NET, podnosząc Twoje umiejętności i efektywność w zarządzaniu projektami. Odkryjmy razem pełny potencjał Aspose.Tasks!
-{{% /alert %}}
+> [!NOTE]
+> Rozpocznij podróż ku mistrzostwu w zarządzaniu projektami z Aspose.Tasks dla .NET. W tej kompleksowej serii samouczków zagłębiamy się w zawiłości tego potężnego narzędzia, obejmując szeroki zakres tematów od podstawowych opcji zapisu po zaawansowane funkcje, kalendarz i zadania harmonogramowania, techniki zarządzania projektami i wiele więcej. Niezależnie od tego, czy jesteś doświadczonym profesjonalistą, czy dopiero zaczynasz, te przewodniki krok po kroku umożliwią Ci poruszanie się po złożonościach Aspose.Tasks dla .NET, podnosząc Twoje umiejętności i efektywność w zarządzaniu projektami. Odkryjmy razem pełny potencjał Aspose.Tasks!
 
 These are links to some useful resources:
  
@@ -108,9 +103,8 @@ These are links to some useful resources:
 - [Aspose.Tasks License Management](./net/license-management/)
 
 ### Aspose.Tasks dla Java
-{{% alert color="primary" %}}
-Witamy w bramie ulepszonego zarządzania projektami w Javie! Rozpocznij podróż z Aspose.Tasks dla Java, gdzie nasze kompleksowe samouczki i przykłady redefiniują sposób, w jaki obsługujesz przepływy pracy projektów. Od opanowania wyjątków kalendarza po płynną integrację VBA, przygotowaliśmy bogactwo zasobów, które umożliwiają programistom na każdym poziomie. Dołącz do nas, gdy zagłębiamy się w zawiłości zarządzania projektami, oferując krok po kroku wskazówki i odblokowując pełny potencjał Aspose.Tasks dla Java. Przygotuj się na optymalizację swoich projektów, usprawnienie przepływów pracy i podniesienie umiejętności programistycznych w Javie!
-{{% /alert %}}
+> [!NOTE]
+> Witamy w bramie ulepszonego zarządzania projektami w Javie! Rozpocznij podróż z Aspose.Tasks dla Java, gdzie nasze kompleksowe samouczki i przykłady redefiniują sposób, w jaki obsługujesz przepływy pracy projektów. Od opanowania wyjątków kalendarza po płynną integrację VBA, przygotowaliśmy bogactwo zasobów, które umożliwiają programistom na każdym poziomie. Dołącz do nas, gdy zagłębiamy się w zawiłości zarządzania projektami, oferując krok po kroku wskazówki i odblokowując pełny potencjał Aspose.Tasks dla Java. Przygotuj się na optymalizację swoich projektów, usprawnienie przepływów pracy i podniesienie umiejętności programistycznych w Javie!
 
 These are links to some useful resources:
 
@@ -193,10 +187,3 @@ A: Włącz widok „Risk Analysis” w opcjach PDF; API wyrenderuje tabele ryzyk
 **Last updated:** 2026-11-06  
 **Tested with:** Aspose.Tasks 24.11 (all supported platforms)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

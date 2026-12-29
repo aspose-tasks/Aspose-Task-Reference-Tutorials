@@ -7,10 +7,6 @@ weight: 22
 url: /tr/net/tasks-project-management/gantt-chart-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Gantt Şeması Görünümlerinde Uzmanlaşma
 
 ## giriiş
@@ -115,9 +111,3 @@ C: Kesinlikle Aspose.Tasks, Gantt şeması görünümlerinin PNG, JPEG ve XPS da
 C: Evet, Aspose.Tasks, karmaşık proje programlarını etkili bir şekilde yönetmek için gelişmiş planlama algoritmaları sağlar.
 ### S: Yardım isteyebileceğim veya Aspose.Tasks ile ilgili deneyimlerimi paylaşabileceğim bir topluluk forumu var mı?
  C: Evet, ziyaret edebilirsiniz[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) diğer kullanıcılarla etkileşim kurmak, sorular sormak ve sorularınıza çözüm bulmak için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

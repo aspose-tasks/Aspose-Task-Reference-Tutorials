@@ -7,10 +7,6 @@ weight: 11
 url: /tr/net/text-view-configuration/text-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Metin Stili Özelleştirmesinde Uzmanlaşma
 
 ## giriiş
@@ -71,9 +67,3 @@ Elbette, özelleştirme kodunu atlayabilir veya stilleri açıkça varsayılan d
 Evet, Aspose.Tasks XLSX, PNG ve HTML gibi çeşitli çıktı formatlarını destekler. Kaydetme seçeneklerini buna göre ayarlayın.
 ### Aspose.Tasks ile ilgili yardım isteyebileceğim veya deneyimlerimi paylaşabileceğim bir topluluk var mı?
  Kesinlikle ziyaret edin[Aspose.Tasks forumu](https://forum.aspose.com/c/tasks/15) topluluk desteği ve tartışmalar için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

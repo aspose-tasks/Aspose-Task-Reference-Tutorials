@@ -7,10 +7,6 @@ weight: 15
 url: /hu/net/saving-options/primavera-xml-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project mentése Primavera XML-ben az Aspose.Tasks számára
 
 ## Bevezetés
@@ -62,9 +58,3 @@ V: Igen, az Aspose.Tasks for .NET támogatja a különféle projektmenedzsment e
  V: Az Aspose.Tasks for .NET számára különféle licencelési lehetőségek állnak rendelkezésre, beleértve az ideiglenes licenceket. Fedezze fel az engedélyezés részleteit[itt](https://purchase.aspose.com/buy).
 ### K: Testreszabhatom a Primavera XML formátum mentési beállításait?
 V: Igen, az Aspose.Tasks for .NET rugalmasságot biztosít a mentési beállítások konfigurálásában, lehetővé téve a testreszabást az adott projektkövetelményeknek megfelelően.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

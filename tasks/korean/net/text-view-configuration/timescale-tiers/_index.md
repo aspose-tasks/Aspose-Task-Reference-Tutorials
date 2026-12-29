@@ -7,10 +7,6 @@ weight: 16
 url: /ko/net/text-view-configuration/timescale-tiers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 간트 차트 시간 척도 계층 구성
 
 ## 소개
@@ -92,9 +88,3 @@ project.Save(DataDir+ "CustomizeTimescaleTierLabels_out.pdf", pdfSaveOptions);
 물론, 프로젝트 상황에 가장 잘 맞는 다양한 형식과 스타일을 탐색하여 시간 척도를 표현할 수 있습니다.
 ### Aspose.Tasks 지원을 위한 커뮤니티 포럼이 있나요?
  네, 방문해 보세요[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15) 커뮤니티 지원 및 토론을 위해.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

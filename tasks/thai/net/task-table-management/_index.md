@@ -7,10 +7,6 @@ weight: 29
 url: /th/net/task-table-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการงาน Aspose.Tasks และการจัดรูปแบบตาราง
 
 ## การแนะนำ
@@ -97,9 +93,3 @@ Master Aspose.Tasks สำหรับ .NET พร้อมด้วยคำแ
 สำรวจ Aspose.Tasks สำหรับ .NET เพื่อจัดการและแสดงภาพข้อมูลโครงการได้อย่างง่ายดาย เจาะลึกฟิลด์มุมมองการใช้งานเพื่อรับข้อมูลเชิงลึกของโครงการที่ได้รับการปรับปรุง
 ### [การรวบรวมฟิลด์มุมมองการใช้งานใน Aspose.Tasks](./task-usage-view-fields/)
 สำรวจ Aspose.Tasks สำหรับ .NET และเรียนรู้วิธีกำหนดค่ามุมมองการใช้งาน ปรับแต่งการตั้งค่ามาตราส่วนเวลาและปรับปรุงภาพการจัดการโครงการของคุณ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

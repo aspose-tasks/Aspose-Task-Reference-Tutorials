@@ -15,10 +15,6 @@ url: /el/net/advanced-features/repetition-by-year-day/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προγραμματισμός Εργασιών Διαχείρισης Έργου με Επανάληψη Ημέρας Έτους στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -137,10 +133,3 @@ project.Save(DataDir + "CanAddRecurringTask_Years_YearDay_EndByRecurrenceRange_T
 **Τελευταία Ενημέρωση:** 2026-04-03  
 **Δοκιμή Με:** Aspose.Tasks 24.12 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

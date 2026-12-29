@@ -71,10 +71,6 @@ url: /el/java/resource-assignments/resource-assignment-notes/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Σημειώσεις σε Αναθέσεις Πόρων στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -195,11 +191,3 @@ System.out.println("Process completed Successfully");
 - [Προσθήκη πόρου στο έργο με Aspose.Tasks for Java](/tasks/java/resource-management/create-resources/)
 - [Πώς να Προσθέσετε Πόρο στο Έργο και να Διαχειριστείτε Ιδιότητες Καθυστέρησης Εξισορρόπησης στο Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
 - [Πώς να Σταματήσετε την Ανάθεση και να Επαναλάβετε τις Αναθέσεις Πόρων στο Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

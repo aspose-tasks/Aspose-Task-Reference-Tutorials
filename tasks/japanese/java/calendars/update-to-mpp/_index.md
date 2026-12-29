@@ -78,10 +78,6 @@ url: /ja/java/calendars/update-to-mpp/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カレンダーに祝日を追加し、Aspose.TasksでMPPとして保存
 
 ## はじめに
@@ -228,15 +224,8 @@ System.out.println("Process completed Successfully");
 **テスト環境:** Aspose.Tasks for Java 24.12  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Tasks for Javaでプロジェクトにカレンダーを追加](/tasks/java/calendars/create/)
 - [MS Project カレンダーで平日を定義する方法 – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Aspose.Tasks for Javaでカスタムカレンダー例外を作成](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

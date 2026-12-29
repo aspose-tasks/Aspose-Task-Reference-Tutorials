@@ -66,10 +66,6 @@ url: /id/java/currency/currency-symbols/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak simbol mata uang mpp menggunakan Aspose.Tasks untuk Java
 
 ## Pendahuluan
@@ -168,11 +164,3 @@ J: Lisensi sementara disediakan di [halaman lisensi sementara Aspose](https://pu
 - [Properti Proyek Java – Baca Metadata dengan Aspose.Tasks](/tasks/java/project-properties/)
 - [Cara Mengambil Mata Uang dari MS Project dengan Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Atur Tanggal Mulai Proyek di MS Project menggunakan Aspose.Tasks untuk Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

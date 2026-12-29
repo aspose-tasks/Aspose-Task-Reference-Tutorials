@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/rate-recurring-tasks/rate-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освойте ставки проектов MS с помощью Aspose.Tasks
 
 ## Введение
@@ -116,9 +112,3 @@ foreach (var rt in list)
 О: Да, вы можете воспользоваться бесплатной пробной версией Aspose.Tasks для .NET, чтобы оценить ее возможности и совместимость с вашими требованиями.
 ### Вопрос: Как я могу приобрести лицензию на Aspose.Tasks для .NET?
  О: Вы можете приобрести лицензию на Aspose.Tasks для .NET на сайте[Веб-сайт](https://purchase.aspose.com/temporary-license/)который предоставляет гибкие варианты лицензирования в соответствии с вашими потребностями.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

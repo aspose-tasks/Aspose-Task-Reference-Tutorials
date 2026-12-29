@@ -15,10 +15,6 @@ url: /tr/net/calendar-scheduling/calendar-collection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Takvim Koleksiyonunda Çalışma Saatlerini Ayarlama
 
 Bu öğreticide, **çalışma saatlerini ayarlamayı** ve takvim koleksiyonlarını Aspose.Tasks for .NET ile yönetmeyi öğreneceksiniz. Takvimler çalışma günlerini, tatilleri ve istisnaları tanımlar; bu sayede proje takvimlerini hassas bir şekilde kontrol edebilirsiniz. Ayrıca takvimleri Microsoft Project'ten içe aktarma, bir takvimi projeden kaldırma ve takvimi adına göre alma konularını da göstereceğiz.
@@ -211,10 +207,3 @@ C: Evet—takvime bağlı görevler, projeyi kaydettikten sonra güncellenmiş �
 **Son Güncelleme:** 2026-04-13  
 **Test Edilen Sürüm:** Aspose.Tasks 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

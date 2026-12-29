@@ -7,12 +7,7 @@ weight: 11
 url: /pl/net/saving-options/image-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obraz Zapisz opcje MS Project dla Aspose.Tasks
-
 
 ## Wstęp
 W świecie tworzenia oprogramowania wydajna realizacja zadań projektowych ma kluczowe znaczenie dla skutecznego zarządzania projektami. Aspose.Tasks dla .NET oferuje potężne rozwiązanie dla programistów pracujących z plikami Microsoft Project, umożliwiając im płynne manipulowanie, konwertowanie i zarządzanie zadaniami projektowymi w aplikacjach .NET.
@@ -82,9 +77,3 @@ Odp.: Tak, Aspose.Tasks dla .NET jest kompatybilny z różnymi frameworkami .NET
 O: Tak, możesz dostosować opcje zapisywania obrazu zgodnie ze swoimi specyficznymi wymaganiami, takimi jak rozmiar strony, rozdzielczość lub format wyjściowy.
 ### P5: Gdzie mogę znaleźć wsparcie dla Aspose.Tasks dla .NET?
  Odp.: Możesz znaleźć wsparcie i pomoc dla Aspose.Tasks dla .NET na[forum](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

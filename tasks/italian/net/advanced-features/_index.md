@@ -15,9 +15,7 @@ ed With:** Aspose.Tasks 24.11 for .NET
 
 Translate labels maybe keep English? Should translate "Last Updated", "Tested With", "Author". Probably translate to Italian: "Ultimo aggiornamento", "Testato con", "Autore". Keep dates unchanged.
 
-Let's produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's produce final content.
 
 # Imposta Modalità di Calcolo – Funzionalità Avanzate di Aspose.Tasks
 
@@ -141,13 +139,6 @@ Esplora la potenza di Aspose.Tasks per .NET nella gestione efficiente delle atti
 Scopri come gestire efficacemente le modalità di calcolo in Aspose.Tasks per .NET per ottimizzare la pianificazione del progetto e le dipendenze delle attività.
 ### [Tipo di Calcolo in Aspose.Tasks](./calculation-type/)
 Scopri come personalizzare i calcoli dei valori nei progetti .NET con il Tipo di Calcolo nella libreria Aspose.Tasks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Domande Frequenti
 

@@ -80,10 +80,6 @@ url: /ko/java/project-configuration/configure-gantt-chart/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java를 사용하여 활동을 만들고 데이터 디렉터리를 설정하는 방법
 
 ## 소개
@@ -227,11 +223,3 @@ A: 예, **임시 라이선스 요청 페이지**에서 임시 라이선스를 �
 - [Aspose.Tasks에서 빈 프로젝트 파일 만들기 (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [MPP 파일 만들기 – Aspose.Tasks로 빈 프로젝트를 MPP 형식으로 생성 및 저장](/tasks/java/project-configuration/create-save-mpp/)
 - [프로젝트 생성 Aspose.Tasks – 새 작업 속성 설정](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

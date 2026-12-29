@@ -58,10 +58,6 @@ url: /el/net/calendar-scheduling/copy-options/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αντιγράψετε Δεδομένα Έργου με Επιλογές Αντιγραφής στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -211,15 +207,8 @@ copyToOptions.CopyViewData = false;
 project.CopyTo(mppProject, copyToOptions);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Κατακτώντας τα Δεδομένα Έργου με το Aspose.Tasks](/tasks/net/project-management-integration/project-data/)
 - [Κατακτώντας τις Επιλογές Αποθήκευσης του MS Project για το Aspose.Tasks](/tasks/net/saving-options/general-save-options/)
 - [Η Ημερολόγιο και Προγραμματισμός του Aspose.Tasks](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

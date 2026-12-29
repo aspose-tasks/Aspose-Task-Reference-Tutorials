@@ -7,10 +7,6 @@ weight: 13
 url: /cs/net/vba-module-reference/vba-module-collections/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí kolekcí modulů VBA v Aspose.Tasks
 
 ## Úvod
@@ -78,9 +74,3 @@ Aspose.Tasks primárně podporuje jazyky .NET jako C#. Existují však verze Jav
  Ano, můžete získat dočasnou licenci[tady](https://purchase.aspose.com/temporary-license/).
 ### Kde najdu podrobnou dokumentaci k Aspose.Tasks?
  Prozkoumejte dokumentaci[tady](https://reference.aspose.com/tasks/net/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

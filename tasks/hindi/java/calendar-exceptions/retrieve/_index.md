@@ -69,10 +69,6 @@ url: /hi/java/calendar-exceptions/retrieve/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ जावा में कैलेंडर अपवाद कैसे प्राप्त करें
 
 ## परिचय
@@ -181,13 +177,6 @@ for (Calendar cal : project.getCalendars()) {
 **परीक्षण किया गया:** Aspose.Tasks for Java 24.11  
 **लेखक:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 ```
@@ -215,11 +204,3 @@ for (Calendar cal : project.getCalendars()) {
 - [Aspose.Tasks for Java के साथ कस्टम कैलेंडर अपवाद बनाएं](/tasks/java/calendar-exceptions/)
 - [Aspose.Tasks का उपयोग करके MS Project कैलेंडर जानकारी कैसे प्राप्त करें](/tasks/java/project-file-operations/retrieve-calendar-info/)
 - [MS Project कैलेंडर से Aspose.Tasks के साथ जावा में वर्कवीक कैसे पढ़ें](/tasks/java/calendars/read-work-weeks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

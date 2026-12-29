@@ -65,10 +65,6 @@ url: /ar/java/currency/currency-symbols/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج رمز العملة mpp باستخدام Aspose.Tasks للـ Java
 
 ## مقدمة
@@ -165,11 +161,3 @@ A: توفر تراخيص مؤقتة على [صفحة الترخيص المؤقت
 - [خصائص المشروع Java – قراءة البيانات الوصفية باستخدام Aspose.Tasks](/tasks/java/project-properties/)
 - [كيفية استرجاع العملة من MS Project باستخدام Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [تعيين تاريخ بدء المشروع في MS Project باستخدام Aspose.Tasks للـ Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

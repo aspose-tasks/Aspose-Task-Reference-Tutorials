@@ -7,10 +7,6 @@ weight: 12
 url: /net/project-management-integration/primavera-data-reading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reading MS Project Primavera Data with Aspose.Tasks
 
 ## Introduction
@@ -73,10 +69,3 @@ A: Absolutely! Aspose.Tasks allows you to not only read but also modify and save
 A: Yes, you can avail of a free trial of Aspose.Tasks from [here](https://releases.aspose.com/) to explore its features and capabilities before making a purchase.
 ### Q: Where can I get support for Aspose.Tasks?
 A: For any queries or assistance regarding Aspose.Tasks, you can visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) where you can get help from the community or Aspose support staff.## Complete Source Code
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

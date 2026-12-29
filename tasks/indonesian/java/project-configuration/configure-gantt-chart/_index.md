@@ -84,10 +84,6 @@ url: /id/java/project-configuration/configure-gantt-chart/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat aktivitas dan mengatur direktori data menggunakan Aspose.Tasks untuk Java
 
 ## Pendahuluan
@@ -233,11 +229,3 @@ Anda sekarang tahu **cara membuat aktivitas**, mengatur direktori data, mendefin
 - [Cara Membuat File Proyek Kosong di Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Cara Membuat File MPP – Membuat & Menyimpan Proyek Kosong dalam Format MPP dengan Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Cara Membuat Proyek aspose.tasks – Menetapkan Atribut Tugas Baru](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

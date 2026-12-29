@@ -74,10 +74,6 @@ url: /el/java/currency-properties/read-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να λάβετε το σύμβολο νομίσματος java χρησιμοποιώντας το Aspose.Tasks
 
 ## Εισαγωγή
@@ -195,10 +191,3 @@ A: Το Aspose.Tasks λειτουργεί εντός της διεργασίας
 - [currency code java – Πώς να ορίσετε σε έργα Aspose.Tasks](/tasks/java/currency-properties/set-properties/)
 - [java project properties – Εξαγωγή συμβόλου νομίσματος από MPP χρησιμοποιώντας Aspose.Tasks for Java](/tasks/java/currency/currency-symbols/)
 - [Manage Currency Codes Java with Aspose.Tasks](/tasks/java/currency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

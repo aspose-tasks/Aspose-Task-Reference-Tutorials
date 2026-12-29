@@ -7,10 +7,6 @@ weight: 29
 url: /ko/net/calendar-scheduling/database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks의 데이터베이스 설정
 
 ## 소개
@@ -106,9 +102,3 @@ A1: 예, 연결 문자열과 공급자 고정 이름을 적절하게 조정하�
 ### Q5: Aspose.Tasks for .NET을 사용하려면 임시 라이선스가 필요합니까?
 
  A5: 라이브러리의 전체 기능을 평가하려면 다음에서 임시 라이센스를 얻을 수 있습니다.[여기](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

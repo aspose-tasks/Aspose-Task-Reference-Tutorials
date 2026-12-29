@@ -7,10 +7,6 @@ weight: 28
 url: /tr/net/calendar-scheduling/day-type-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks'ta Gün Türü Koleksiyonunu Yönetme
 
 ## giriiş
@@ -147,9 +143,3 @@ C2: Evet, Aspose.Tasks for .NET hem .NET Core hem de .NET Framework'ü destekler
 ### S5: Aspose.Tasks for .NET için geçici bir lisans satın alabilir miyim?
 
  C5: Evet, geçici lisanslar şu adresten satın alınabilir:[Web sitesi](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

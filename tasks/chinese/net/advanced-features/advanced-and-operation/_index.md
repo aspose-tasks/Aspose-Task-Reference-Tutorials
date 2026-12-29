@@ -8,10 +8,6 @@ url: /zh/net/advanced-features/advanced-and-operation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中的高级 AND 操作
 
 ## 介绍
@@ -152,10 +148,3 @@ A: 您可以在 Aspose.Tasks 社区论坛 **[此处](https://forum.aspose.com/c/
 **最近更新：** 2026-03-16  
 **测试环境：** Aspose.Tasks for .NET（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

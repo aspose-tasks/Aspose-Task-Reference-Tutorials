@@ -66,10 +66,6 @@ url: /hu/java/resource-management/render-resource-usage-sheet-view/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MPP konvertálása PDF-be és az Erőforrás-felhasználási nézet renderelése – Aspose.Tasks
 
 Ebben az oktatóanyagban megtanulja, **hogyan konvertálja az mpp-t pdf-re**, miközben a Microsoft Project fájl Erőforrás-felhasználási és Lap nézeteit rendereli. Az Aspose.Tasks for Java használata megszünteti a Microsoft Project szükségességét a szerveren, és gyors, megbízható módot biztosít PDF jelentések létrehozására MPP fájlokból. Emellett megmutatjuk, **hogyan állítsa be az időskálát**, hogy a kimenet megfeleljen a jelentési követelményeknek.
@@ -181,8 +177,3 @@ A: A támogatás elérhető a [Aspose.Tasks fórumon](https://forum.aspose.com/c
 - [Erőforrás-felhasználási és Lap nézet renderelése az Aspose.Tasks-ben](/tasks/java/resource-management/render-resource-usage-sheet-view/)
 - [PDF exportálása az Aspose.Tasks-ben – Mentés PDF-ként](/tasks/java/project-file-operations/save-as-pdf/)
 - [MPP fájlok létrehozása az Aspose.Tasks for Java segítségével](/tasks/java/project-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

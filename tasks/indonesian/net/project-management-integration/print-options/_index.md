@@ -7,10 +7,6 @@ weight: 14
 url: /id/net/project-management-integration/print-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonfigurasi Opsi Pencetakan Proyek MS di Aspose.Tasks
 
 ## Perkenalan
@@ -67,9 +63,3 @@ J: Ya, Aspose.Tasks untuk .NET dirancang untuk mendukung multi-threading, memung
  J: Ya, pengguna dapat mengakses dukungan teknis yang komprehensif melalui[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15), di mana mereka dapat mencari bantuan dan bimbingan dari para ahli.
 ### T: Dapatkah saya mengevaluasi Aspose.Tasks untuk .NET sebelum melakukan pembelian?
  J: Tentu saja! Anda dapat memanfaatkan uji coba gratis Aspose.Tasks untuk .NET dari[Di Sini](https://releases.aspose.com/) untuk mengeksplorasi fitur dan fungsinya sebelum membuat komitmen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

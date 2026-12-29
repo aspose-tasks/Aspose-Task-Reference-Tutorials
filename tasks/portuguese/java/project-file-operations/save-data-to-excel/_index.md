@@ -57,10 +57,6 @@ url: /pt/java/project-file-operations/save-data-to-excel/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Exportar MPP para Excel com Aspose.Tasks para Java
 
 ## Introdução
@@ -160,8 +156,3 @@ Neste guia demonstramos **como exportar MPP para Excel** usando Aspose.Tasks par
 - [Como Criar Arquivo MPP – Criar & Salvar Projeto Vazio no Formato MPP com Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Salvar Projeto como Modelo, CSV e Texto com Aspose.Tasks para Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Definir Data de Início do Projeto no MS Project usando Aspose.Tasks para Java](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

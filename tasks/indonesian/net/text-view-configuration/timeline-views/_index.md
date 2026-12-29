@@ -7,10 +7,6 @@ weight: 13
 url: /id/net/text-view-configuration/timeline-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Tampilan Garis Waktu Proyek di Aspose.Tasks
 
 ## Perkenalan
@@ -82,9 +78,3 @@ Sangat! Aspose.Tasks memberikan fleksibilitas untuk menyesuaikan tampilan setiap
  Ya, Anda dapat menjelajahi uji coba gratis[Di Sini](https://releases.aspose.com/).
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Tasks?
  Dapatkan lisensi sementara[Di Sini](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

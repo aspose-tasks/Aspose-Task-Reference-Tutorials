@@ -7,10 +7,6 @@ weight: 13
 url: /ru/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение коллекций полей таблиц в Aspose.Tasks для .NET
 
 ## Введение
@@ -117,9 +113,3 @@ else
  Посетить[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15)чтобы получить поддержку, задать вопросы и сотрудничать с сообществом.
 ### Доступна ли бесплатная пробная версия Aspose.Tasks для .NET?
  Да, вы можете изучить возможности Aspose.Tasks для .NET с помощью бесплатной пробной версии. Загрузить[здесь](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /de/java/task-baselines/create-task-baseline/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Aufgabe zu einem Projekt in Java hinzufügt und einen Basisplan festlegt
 
 ## Einführung
@@ -164,10 +160,3 @@ Durch Befolgen dieser Schritte haben Sie gelernt, wie man **add task to project*
 - [How to Create Project aspose.tasks – Set New Task Attributes](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [How to Set Baseline Duration in Aspose.Tasks for Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Create Tasks Aspose Java – Task Properties](/tasks/java/task-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

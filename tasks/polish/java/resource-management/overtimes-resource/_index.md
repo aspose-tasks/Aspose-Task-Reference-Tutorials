@@ -65,10 +65,6 @@ url: /pl/java/resource-management/overtimes-resource/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oblicz nadgodziny dla zasobów przy użyciu Aspose.Tasks
 
 ## Wprowadzenie
@@ -175,11 +171,3 @@ A: Wszystkie recent releases (2022‑2025) obsługują pola nadgodzin użyte w t
 - [Dodaj zasób do projektu przy użyciu Aspose.Tasks dla Javy](/tasks/java/resource-management/create-resources/)
 - [Monitorowanie kosztów projektu z Aspose.Tasks – Nadgodziny i Praca](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Zarządzanie kosztami zasobów MS Project przy użyciu Aspose.Tasks dla Javy](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

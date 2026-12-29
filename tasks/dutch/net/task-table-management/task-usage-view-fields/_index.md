@@ -7,10 +7,6 @@ weight: 25
 url: /nl/net/task-table-management/task-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Onthulling van taakgebruik Bekijk velden in Aspose.Tasks
 
 ## Invoering
@@ -70,9 +66,3 @@ Aspose.Tasks richt zich primair op .NET-applicaties. U kunt gegevens echter expo
  Ja, u kunt tijdelijke licenties aanschaffen[hier](https://purchase.aspose.com/temporary-license/) voor kortdurend gebruik.
 ### Welke bestandsformaten worden ondersteund voor projectdocumenten?
 Aspose.Tasks voor .NET ondersteunt verschillende formaten, waaronder MPP, XML en CSV.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

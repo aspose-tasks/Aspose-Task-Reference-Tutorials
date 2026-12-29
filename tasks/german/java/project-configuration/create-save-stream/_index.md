@@ -59,10 +59,6 @@ url: /de/java/project-configuration/create-save-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Aspose verwendet: leeres Projekt erstellen und in Stream speichern
 
 ## Einleitung
@@ -188,11 +184,3 @@ A: Die Bibliothek validiert die Ausgabe automatisch gegen das offizielle Schema,
 - [Projektstartdatum in MS Project mit Aspose.Tasks für Java festlegen](/tasks/java/project-properties/write-project-info/)
 - [Projekt als PDF mit Aspose.Tasks speichern – Export‑Leitfaden](/tasks/java/project-file-operations/save-as-pdf/)
 - [Projekt mit aspose.tasks erstellen – Neue Aufgabenattribute festlegen](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

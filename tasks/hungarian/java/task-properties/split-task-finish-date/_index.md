@@ -10,10 +10,6 @@ url: /hu/java/task-properties/split-task-finish-date/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feladat Befejezési Dátum Szétválasztása az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -116,10 +112,3 @@ A: Használja a `java.time.format.DateTimeFormatter`-t a visszaadott `Date` obje
 **Last Updated:** 2026-02-26  
 **Tested With:** Aspose.Tasks for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

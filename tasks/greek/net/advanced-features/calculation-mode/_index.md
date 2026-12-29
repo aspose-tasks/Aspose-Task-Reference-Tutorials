@@ -10,10 +10,6 @@ url: /el/net/advanced-features/calculation-mode/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε τη λειτουργία υπολογισμού στο Aspose.Tasks για .NET
 
 ## Εισαγωγή
@@ -175,10 +171,3 @@ A5: Ναι, μπορείτε να επισκεφθείτε το [Aspose.Tasks fo
 **Τελευταία ενημέρωση:** 2026-03-24  
 **Δοκιμάστηκε με:** Aspose.Tasks 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

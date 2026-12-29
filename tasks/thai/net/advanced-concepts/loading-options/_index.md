@@ -19,9 +19,7 @@ Translate bullet points.
 
 Be careful not to translate URLs, code names, etc.
 
-Let's produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's produce final content.
 
 # นำเข้าไฟล์โครงการ – ตัวเลือกการโหลดใน Aspose.Tasks
 
@@ -194,10 +192,3 @@ A: Aspose.Tasks มีการอัปเดตเป็นประจำเ�
 **Last Updated:** 2026-03-08  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /zh-hant/java/task-links/predecessor-successor-tasks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for Java 管理專案工作相依性
 
 ## 介紹
@@ -169,11 +165,3 @@ A: 可以，從 [Aspose free trial page](https://releases.aspose.com/) 下載免
 - [在 Aspose.Tasks 中建立專案管理工作相依性](/tasks/java/task-links/create-task-link/)
 - [設定專案開始日期與管理父子工作於 Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [使用 Aspose.Tasks for Java 讀取與設定工作優先順序](/tasks/java/task-properties/handle-priorities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /de/net/advanced-features/advanced-and-operation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erweiterte AND-Operation in Aspose.Tasks
 
 ## Einleitung
@@ -154,10 +150,3 @@ Durch die oben beschriebenen Schritte wissen Sie jetzt **wie Sie mehrere Bedingu
 **Zuletzt aktualisiert:** 2026-03-16  
 **Getestet mit:** Aspose.Tasks für .NET (neueste Version)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

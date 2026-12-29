@@ -10,10 +10,6 @@ url: /ru/java/project-file-operations/set-time-scale-count/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать PDF проекта – Настроить масштаб времени диаграммы Ганта
 
 ## Введение
@@ -153,10 +149,3 @@ A: Используйте метод `view.getGanttChartProperties().setBackgrou
 **Последнее обновление:** 2026-03-29  
 **Тестировано с:** Aspose.Tasks for Java (latest)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

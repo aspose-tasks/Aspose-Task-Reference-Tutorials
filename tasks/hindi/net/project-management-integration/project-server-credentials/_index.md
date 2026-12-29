@@ -7,10 +7,6 @@ weight: 22
 url: /hi/net/project-management-integration/project-server-credentials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में MS प्रोजेक्ट सर्वर क्रेडेंशियल प्रबंधित करना
 
 ## परिचय
@@ -89,9 +85,3 @@ foreach (var info in list)
 उत्तर: हां, .NET के लिए Aspose.Tasks लचीले लाइसेंसिंग विकल्प प्रदान करता है, जिसमें परीक्षण उद्देश्यों के लिए अस्थायी लाइसेंस और व्यावसायिक उपयोग के लिए पूर्ण लाइसेंस शामिल हैं।
 ### प्रश्न: मैं .NET के लिए Aspose.Tasks के लिए सहायता या समर्थन कहां से प्राप्त कर सकता हूं?
  उ: .NET के लिए Aspose.Tasks के संबंध में किसी भी पूछताछ या सहायता के लिए, आप सहायता मंच पर जा सकते हैं[Aspose.कार्य फोरम](https://forum.aspose.com/c/tasks/15).## संपूर्ण स्रोत कोड
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

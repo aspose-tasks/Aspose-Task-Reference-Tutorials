@@ -7,10 +7,6 @@ weight: 30
 url: /de/net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Text- und Ansichtskonfiguration
 
 ## Einführung
@@ -59,9 +55,3 @@ Entdecken Sie die zeitphasengesteuerte Datenerfassung in Aspose.Tasks für .NET.
 Entdecken Sie Aspose.Tasks für .NET, um Zeitskalenebenen in Ihrer Gantt-Diagrammansicht für eine präzise Visualisierung der Projektzeitachse zu konfigurieren.
 ### [Konfigurieren von Nutzungsansichten in Aspose.Tasks](./usage-views/)
 Erfahren Sie, wie Sie Aufgabennutzungsansichten in Aspose.Tasks für .NET konfigurieren. Verbessern Sie die Projektvisualisierung mit detaillierten Schritten. Laden Sie die Bibliothek jetzt herunter!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

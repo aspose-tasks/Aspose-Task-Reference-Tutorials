@@ -7,12 +7,7 @@ weight: 32
 url: /tr/net/view-wbs-code-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Görünümü ve WBS Kodu Yapılandırması
-
 
 ## giriiş
 
@@ -62,9 +57,3 @@ Aspose.Tasks'ı kullanarak .NET projelerinde adım adım WBS Kod Maskeleri yapı
 Aspose.Tasks for .NET ile proje yönetimini geliştirin. Bu kapsamlı eğitimde WBS Kod Maskelerini zahmetsizce oluşturmayı, yönetmeyi ve aktarmayı öğrenin.
 ### [Aspose.Tasks'ta WBS Dizilerini Tanımlama](./wbs-sequences/)
 Aspose.Tasks for .NET ile proje yönetiminizi güçlendirin; WBS dizilerini sorunsuz bir şekilde tanımlayın ve verimliliği zahmetsizce artırın.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

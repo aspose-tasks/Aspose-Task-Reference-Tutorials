@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/outline-code-page-settings/outline-code-definitions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Outline Codeafhandelingsdefinities in Aspose.Tasks
 
 ## Invoering
@@ -97,9 +93,3 @@ A: Ja, Aspose.Tasks voor .NET biedt uitgebreide functies voor het manipuleren va
 A: Absoluut, Aspose.Tasks voor .NET ondersteunt het lezen en schrijven van aangepaste velden, inclusief overzichtscodes, vanuit MS Project-bestanden.
 ### V5: Is er een communityforum voor Aspose.Tasks voor .NET?
  A: Ja, u kunt lid worden van het communityforum voor Aspose.Tasks voor .NET[hier](https://forum.aspose.com/c/tasks/15) om vragen te stellen, kennis te delen en samen te werken met andere ontwikkelaars.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

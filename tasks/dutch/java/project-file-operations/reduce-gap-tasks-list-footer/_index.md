@@ -44,10 +44,6 @@ url: /nl/java/project-file-operations/reduce-gap-tasks-list-footer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Project exporteren naar PDF en de ruimte tussen takenlijst en voettekst verkleinen in Aspose.Tasks
 
 ## Introductie  
@@ -195,9 +191,3 @@ A: Aspose.Tasks streamt gegevens en kan multi‑honderd‑pagina MPP‑bestanden
 - [Project opslaan als afbeelding – 24bppRgb-formaat met Aspose.Tasks](/tasks/java/project-file-operations/render-data-format-24bppRgb/)
 - [Project opslaan als sjabloon, CSV en tekst met Aspose.Tasks voor Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Hoe een MPP‑bestand maken – Leeg project maken & opslaan in MPP‑formaat met Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

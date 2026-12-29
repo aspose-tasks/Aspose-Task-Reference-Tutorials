@@ -42,10 +42,6 @@ url: /hu/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feladatköltségvetés kezelése Java-val az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -187,11 +183,3 @@ A: A költségvetési értékek numerikus összegekként vannak tárolva; a kód
 - [Hogyan számítsuk ki a költségeltérést és kezeljük a feladatköltségeket az Aspose.Tasks segítségével](/tasks/java/resource-assignments/assignment-cost/)
 - [Projektköltség-figyelés az Aspose.Tasks‑tel – túlóra és munka](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [MS Project erőforrásköltségek kezelése az Aspose.Tasks for Java‑val](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

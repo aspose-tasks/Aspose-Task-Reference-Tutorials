@@ -40,10 +40,6 @@ url: /ko/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks와 Java에서 할당 예산 관리
 
 ## 소개
@@ -187,11 +183,3 @@ A: 예산 값은 숫자 형태로 저장되며, 표시하기 전에 코드에서
 - [Aspose.Tasks를 사용하여 비용 편차 계산 및 할당 비용 관리 방법](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks를 사용한 프로젝트 비용 모니터링 - 초과 근무 및 작업](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Java용 Aspose.Tasks로 MS Project 리소스 비용 관리](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

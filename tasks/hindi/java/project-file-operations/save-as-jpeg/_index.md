@@ -37,10 +37,6 @@ url: /hi/java/project-file-operations/save-as-jpeg/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोजेक्ट स्नैपशॉट JPEG बनाएं – Aspose.Tasks के साथ गुणवत्ता समायोजित करें
 
 ## परिचय
@@ -138,15 +134,8 @@ A: JPEG गुणवत्ता को कम करने या अतिर�
 **परीक्षित संस्करण:** Aspose.Tasks for Java 24.11  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [MPP फ़ाइल कैसे बनाएं – Aspose.Tasks के साथ MPP फ़ॉर्मेट में खाली प्रोजेक्ट बनाएं और सहेजें](/tasks/java/project-configuration/create-save-mpp/)
 - [Aspose.Tasks for Java के साथ प्रोजेक्ट को टेम्पलेट, CSV, और टेक्स्ट के रूप में सहेजें](/tasks/java/project-file-operations/save-csv-text-template/)
 - [Aspose.Tasks में खाली MS Project फ़ाइल बनाएं](/tasks/java/project-configuration/create-empty-project-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

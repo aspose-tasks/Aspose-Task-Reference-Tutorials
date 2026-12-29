@@ -7,10 +7,6 @@ weight: 14
 url: /net/tasks-project-management/extended-attribute-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master Extended Attribute Definitions MS Project in Aspose.Tasks
 
 ## Introduction
@@ -98,10 +94,3 @@ A: Absolutely, extended attributes can be used to calculate custom fields based 
 A: Aspose.Tasks is compatible with various .NET frameworks, ensuring flexibility and ease of integration.
 ### Q: Where can I find more resources and support for Aspose.Tasks?
 A: You can visit the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) for support and explore the documentation [here](https://reference.aspose.com/tasks/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

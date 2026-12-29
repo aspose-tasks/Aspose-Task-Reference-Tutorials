@@ -73,10 +73,6 @@ url: /hu/java/task-properties/create-tasks/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre projekt ütemtervet az Aspose.Tasks for Java segítségével
 
 ## Bevezetés
@@ -198,10 +194,3 @@ Task subtask = task.getChildren().add("Subtask1");
 - [Projekt kezdő dátum beállítása MS Projectben az Aspose.Tasks for Java használatával](/tasks/java/project-properties/write-project-info/)
 - [Projektmenedzsment feladatfüggőségek létrehozása az Aspose.Tasks-ben](/tasks/java/task-links/create-task-link/)
 - [Hogyan adjon hozzá erőforrást a projekthez és hozzon létre erőforrás hozzárendeléseket az Aspose.Tasks-ben](/tasks/java/resource-assignments/create-resource-assignments/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

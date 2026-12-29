@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/tasks-project-management/earned-value-method-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κύρια κερδισμένη αξία MS Project Methods with Aspose.Tasks
 
 ## Εισαγωγή
@@ -59,9 +55,3 @@ project.Set(Prj.DefaultTaskEVMethod, EarnedValueMethodType.PercentComplete);
  Α: Ναι, είναι διαθέσιμες προσωρινές άδειες χρήσης για το Aspose.Tasks για .NET. Μπορείτε να τα προμηθευτείτε από:[Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 ### Ε: Πού μπορώ να αγοράσω το Aspose.Tasks για .NET;
  Α: Μπορείτε να αγοράσετε το Aspose.Tasks για .NET από τον ιστότοπο:[Αγορά](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

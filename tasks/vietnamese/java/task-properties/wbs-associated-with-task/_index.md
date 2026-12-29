@@ -9,10 +9,6 @@ url: /vi/java/task-properties/wbs-associated-with-task/
 weight: 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đánh Số Lại WBS trong Aspose.Tasks cho Java
 
 ## Introduction
@@ -150,10 +146,3 @@ A: Không. Phương thức chỉ cập nhật chuỗi WBS; các liên kết và 
 **Last Updated:** 2026-03-03  
 **Tested With:** Aspose.Tasks for Java 24.12 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

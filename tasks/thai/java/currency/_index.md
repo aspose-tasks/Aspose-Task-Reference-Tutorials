@@ -49,10 +49,6 @@ url: /th/java/currency/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปลี่ยนสัญลักษณ์สกุลเงินใน Java ด้วย Aspose.Tasks
 
 ## บทนำ  
@@ -166,11 +162,3 @@ A: สำหรับไฟล์ .mpp ขนาดใหญ่มาก คว�
 - [จัดการรหัสสกุลเงิน Java ด้วย Aspose.Tasks](/tasks/java/currency/)
 - [วิธีดึงสกุลเงินจาก MS Project ด้วย Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [วิธีรับสกุลเงินจาก MS Project โดยใช้ Aspose.Tasks](/tasks/java/currency/currency-digits/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ schemas:
     answer: Yes, you can get help from the Aspose.Tasks support forum [Aspose.Tasks support forum](https://forum.aspose.com/c/tasks/15).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Retrieve Project Version Using Aspose.Tasks for Java
 
 In this **Aspose Tasks Java tutorial** you’ll learn **how to get project version** of a Microsoft Project file and also how to **retrieve last saved date** using the Aspose.Tasks library for Java. Knowing the file version and save timestamp helps you avoid compatibility problems, enforce migration policies, and keep accurate audit logs. We'll walk through every step—from environment setup to printing the version and date—so you can embed this check into any Java application with confidence.
@@ -171,14 +167,8 @@ You’ve now mastered **how to get project version** and **retrieve last saved d
 **Tested With:** Aspose.Tasks for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 [Set Project Start Date in MS Project using Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
 [Read Microsoft Project database with Aspose.Tasks for Java](/tasks/java/project-data-reading/read-project-database/)
 [Save Project as Template, CSV, and Text with Aspose.Tasks for Java](/tasks/java/project-file-operations/save-csv-text-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

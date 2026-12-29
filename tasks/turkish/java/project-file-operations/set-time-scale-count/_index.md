@@ -10,10 +10,6 @@ url: /tr/java/project-file-operations/set-time-scale-count/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proje PDF Oluştur – Gantt Şeması Zaman Ölçeğini Özelleştir
 
 ## Giriş
@@ -153,10 +149,3 @@ Bu adımları izleyerek, Aspose.Tasks for Java kullanarak tamamen özelleştiril
 **Son Güncelleme:** 2026-03-29  
 **Test Edilen Versiyon:** Aspose.Tasks for Java (latest)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

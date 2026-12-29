@@ -52,10 +52,6 @@ url: /fr/java/formulas/evaluation-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un attribut étendu dans les formules Aspose.Tasks
 
 ## Introduction
@@ -165,11 +161,3 @@ En suivant ces étapes, vous avez appris à **créer un objet projet**, **ajoute
 - [Colonnes personnalisées et attributs étendus en gestion de projet Java](/tasks/java/project-management/extended-attributes/)
 - [Lire les attributs de tâche étendus avec Aspose.Tasks for Java](/tasks/java/task-properties/extended-task-attributes/)
 - [Comment utiliser Aspose.Tasks for Java – Ajouter des attributs étendus aux affectations de ressources](/tasks/java/resource-assignments/add-extended-attributes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

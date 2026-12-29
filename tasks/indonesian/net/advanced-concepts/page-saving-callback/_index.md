@@ -19,10 +19,6 @@ Now produce final content with same structure.
 
 Let's assemble.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan callback penyimpanan halaman di Aspose.Tasks
 
 ## Pendahuluan
@@ -154,10 +150,3 @@ A: Anda dapat mengunjungi [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/
 **Terakhir diperbarui:** 2026-03-16  
 **Diuji dengan:** Aspose.Tasks 24.12 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

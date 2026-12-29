@@ -61,10 +61,6 @@ url: /th/java/resource-management/extended-resource-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแอตทริบิวต์ขยายใน Java ด้วย Aspose.Tasks
 
 ## บทนำ
@@ -204,9 +200,3 @@ A: เรียก `resource.getExtendedAttributes()` และวนลูป�
 - [วิธีสร้างทรัพยากร – การจัดการทรัพยากรด้วย Aspose.Tasks for Java](/tasks/java/resource-management/)
 - [สร้างฟิลด์ที่กำหนดเอง Aspose - จัดการแอตทริบิวต์ขยาย](/tasks/java/project-management/extended-attributes/)
 - [วิธีสร้างโครงการ – ตั้งค่าแอตทริบิวต์งานใหม่ด้วย Aspose.Tasks](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

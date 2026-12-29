@@ -7,10 +7,6 @@ weight: 15
 url: /pt/net/resource-risk-analysis/resource-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurando visualizações de uso de recursos do MS Project em Aspose.Tasks
 
 ## Introdução
@@ -64,9 +60,3 @@ R: Sim, Aspose.Tasks oferece suporte a uma variedade de formatos de saída, incl
  R: Sim, você pode visitar o[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) para quaisquer dúvidas, discussões ou necessidades de suporte.
 ### P: Posso experimentar o Aspose.Tasks antes de comprar?
  R: Claro, você pode explorar o Aspose.Tasks com uma avaliação gratuita disponível[aqui](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

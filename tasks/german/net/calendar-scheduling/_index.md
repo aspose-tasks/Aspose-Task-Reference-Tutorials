@@ -16,10 +16,6 @@ url: /de/net/calendar-scheduling/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks benutzerdefinierte Feldtypen – Kalender und Zeitplanung
 
 ## Einführung
@@ -204,10 +200,3 @@ Erfahren Sie, wie Sie Dauern effektiv in Aspose.Tasks für .NET mit Schritt‑f�
 **Zuletzt aktualisiert:** 2026-04-06  
 **Getestet mit:** Aspose.Tasks 24.12 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

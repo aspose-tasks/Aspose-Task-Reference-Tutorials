@@ -12,10 +12,6 @@ url: /ko/net/advanced-features/working-with-baseline-collection/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 베이스라인 컬렉션을 사용하여 모든 베이스라인 삭제
 
 ## 소개
@@ -141,10 +137,3 @@ A: 다른 개발자와 Aspose 직원이 모여 있는 [Aspose.Tasks 포럼](http
 **마지막 업데이트:** 2026-04-06  
 **테스트 환경:** Aspose.Tasks 24.12 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

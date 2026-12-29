@@ -14,9 +14,7 @@ weight: 13
 
 Check that we kept all markdown formatting, code block placeholders unchanged.
 
-Let's assemble.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's assemble.
 
 # aspose tasks java: सहज MS Project Online डेटा पढ़ना
 
@@ -127,10 +125,3 @@ for (ProjectInfo p : reader.getProjectList()) {
 **अंतिम अपडेट:** 2026-02-18  
 **परीक्षण किया गया:** Aspose.Tasks for Java 24.11 (लेखन के समय नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 25
 url: /zh-hant/net/outline-code-page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 大綱程式碼和頁面設置
 
 ## 介紹
@@ -77,9 +73,3 @@ url: /zh-hant/net/outline-code-page-settings/
 了解如何使用 Aspose.Tasks for .NET 設定 MS Project 頁面設定。透過簡單的步驟自訂方向、尺寸等。
 ### [在 Aspose.Tasks 中自訂 MS Project 頁面視圖設定](./page-view-settings/)
 了解如何在 Aspose.Tasks for .NET 中設定頁面視圖設定以自訂 Microsoft Project 文件的列印格式。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

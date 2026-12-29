@@ -9,10 +9,6 @@ url: /es/java/project-file-operations/retrieve-outline-codes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar códigos de esquema de MS Project en Aspose.Tasks
 
 ## Introducción
@@ -143,10 +139,3 @@ En este tutorial, hemos aprendido cómo recuperar **códigos de esquema de MS Pr
 **Última actualización:** 2026-03-27  
 **Probado con:** Aspose.Tasks para Java (última versión)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /pt/java/project-file-operations/retrieve-outline-codes/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar códigos de contorno do MS Project no Aspose.Tasks
 
 ## Introdução
@@ -143,10 +139,3 @@ Neste tutorial, aprendemos como recuperar **códigos de contorno do ms project**
 **Última atualização:** 2026-03-27  
 **Testado com:** Aspose.Tasks para Java (última versão)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

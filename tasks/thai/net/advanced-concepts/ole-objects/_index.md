@@ -15,9 +15,7 @@ Check that we didn't translate URLs.
 
 Check that we kept markdown formatting.
 
-Now produce final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final answer.
 
 # วิธีการลบวัตถุ OLE ใน Aspose.Tasks สำหรับ .NET
 
@@ -186,13 +184,6 @@ else
 ## Conclusion
 
 We’ve covered everything you need to **remove OLE objects** and manage OLE content in Aspose.Tasks for .NET. By following the step‑by‑step examples, you can inspect, clear, and adjust visual placement of OLE objects, keeping your project files lean and focused.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

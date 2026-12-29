@@ -51,10 +51,6 @@ url: /de/java/task-properties/add-extended-attributes/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man erweiterte Aufgabenattribute mit Aspose.Tasks Java erstellt
 
 ## Einführung
@@ -195,11 +191,3 @@ project.save(dataDir + "PlainTextExtendedAttribute_out.mpp", SaveFileFormat.Mpp)
 - [Benutzerdefinierte Spalten und erweiterte Attribute im Java‑Projektmanagement](/tasks/java/project-management/extended-attributes/)
 - [Erweiterte Aufgabenattribute mit Aspose.Tasks für Java lesen](/tasks/java/task-properties/extended-task-attributes/)
 - [Wie man ein Projekt mit Aspose.Tasks erstellt – Neue Aufgabenattribute festlegen](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /nl/net/tasks-project-management/earned-value-method-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheers de verdiende waarde MS-projectmethoden met Aspose.Tasks
 
 ## Invoering
@@ -59,9 +55,3 @@ A: Ja, u kunt gebruikmaken van een gratis proefversie van Aspose.Tasks voor .NET
  A: Ja, er zijn tijdelijke licenties beschikbaar voor Aspose.Tasks voor .NET. U kunt ze verkrijgen bij:[Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 ### Vraag: Waar kan ik Aspose.Tasks voor .NET kopen?
  A: U kunt Aspose.Tasks voor .NET kopen via de website:[Aankoop](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

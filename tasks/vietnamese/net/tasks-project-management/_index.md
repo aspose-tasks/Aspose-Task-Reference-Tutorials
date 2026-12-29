@@ -7,10 +7,6 @@ weight: 23
 url: /vi/net/tasks-project-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Quản lý và tùy chỉnh dự án
 
 ## Giới thiệu
@@ -136,9 +132,3 @@ Khám phá cách thao tác các tệp MS Project theo chương trình trong .NET
 Tìm hiểu cách quản lý bộ sưu tập Dự án MS Tiêu chí Nhóm bằng Aspose.Tasks cho .NET. Hướng dẫn từng bước dành cho nhà phát triển.
 ### [Trích xuất thông tin đầu trang và chân trang bằng Aspose.Tasks](./header-footer-information/)
 Tìm hiểu cách trích xuất thông tin đầu trang & chân trang từ các tệp MS Project bằng Aspose.Tasks cho .NET. Giải pháp dễ dàng, hiệu quả và thân thiện với nhà phát triển.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

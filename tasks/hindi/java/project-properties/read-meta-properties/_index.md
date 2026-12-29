@@ -13,10 +13,6 @@ url: /hi/java/project-properties/read-meta-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ जावा में प्रोजेक्ट प्रॉपर्टीज़ पढ़ें
 
 ## परिचय
@@ -128,10 +124,3 @@ A: मदद के लिए [Aspose.Tasks forum](https://forum.aspose.com/c/ta
 **अंतिम अपडेट:** 2026-04-24  
 **परीक्षण किया गया:** Aspose.Tasks for Java (नवीनतम रिलीज़)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

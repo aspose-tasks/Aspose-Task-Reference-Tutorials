@@ -7,10 +7,6 @@ weight: 24
 url: /vi/net/task-table-management/task-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nắm vững các chế độ xem sử dụng tác vụ trong Aspose.Tasks cho .NET
 
 ## Giới thiệu
@@ -81,9 +77,3 @@ Có, Aspose.Tasks hỗ trợ các định dạng tệp dự án phổ biến nh�
 Hoàn toàn có thể, bạn có thể tùy chỉnh cài đặt thang thời gian cho từng tác vụ trong dự án của mình.
 ### Làm cách nào tôi có thể nhận được hỗ trợ hoặc tìm kiếm trợ giúp cho Aspose.Tasks?
  Tham quan[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15) để được cộng đồng hỗ trợ và hướng dẫn.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

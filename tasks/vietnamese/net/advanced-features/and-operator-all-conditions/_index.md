@@ -9,10 +9,6 @@ url: /vi/net/advanced-features/and-operator-all-conditions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng toán tử AND trong tất cả các điều kiện với Aspose.Tasks
 
 ## Introduction
@@ -139,13 +135,6 @@ A: Có, bạn có thể truy cập diễn đàn cộng đồng Aspose.Tasks [her
 ## Conclusion
 
 Tóm lại, việc sử dụng **use and operator** trong tất cả các điều kiện với Aspose.Tasks cho .NET cho phép bạn lọc các nhiệm vụ dự án một cách hiệu quả dựa trên nhiều tiêu chí đồng thời. Bằng cách làm theo hướng dẫn từng bước trong tutorial này, bạn có thể tích hợp tính năng này một cách liền mạch vào quy trình quản lý dự án, nâng cao năng suất và tổ chức.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

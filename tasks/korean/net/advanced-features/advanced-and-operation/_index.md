@@ -9,10 +9,6 @@ url: /ko/net/advanced-features/advanced-and-operation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 고급 AND 연산
 
 ## 소개
@@ -153,10 +149,3 @@ A: 예—`Task` 대신 `Resource`를 사용하고 해당 조건 클래스를 이
 **최종 업데이트:** 2026-03-16  
 **테스트 환경:** Aspose.Tasks for .NET (최신)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

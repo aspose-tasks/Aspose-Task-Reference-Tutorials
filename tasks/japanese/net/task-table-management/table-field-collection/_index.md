@@ -7,10 +7,6 @@ weight: 13
 url: /ja/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for .NET のテーブル フィールド コレクションのマスタリング
 
 ## 導入
@@ -117,9 +113,3 @@ else
 訪問[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15)サポートを受けたり、質問したり、コミュニティと協力したりするためです。
 ### Aspose.Tasks for .NET に利用できる無料トライアルはありますか?
 はい、無料トライアルで Aspose.Tasks for .NET の機能を探索できます。ダウンロードしてください[ここ](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

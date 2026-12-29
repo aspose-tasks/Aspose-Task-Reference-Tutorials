@@ -7,10 +7,6 @@ weight: 23
 url: /ko/net/resource-risk-analysis/managing-risk-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 MS 프로젝트 위험 패턴 관리
 
 ## 소개
@@ -126,9 +122,3 @@ A: 물론 Aspose.Tasks를 사용하면 각 프로젝트의 고유한 요구 사�
 ### Q5: Aspose.Tasks에 사용할 수 있는 평가판이 있나요?
 
  A: 예, Aspose.Tasks의 무료 평가판에 액세스할 수 있습니다.[웹사이트](https://releases.aspose.com/) 구매하기 전에 기능을 살펴보세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

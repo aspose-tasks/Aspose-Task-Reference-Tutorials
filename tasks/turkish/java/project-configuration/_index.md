@@ -62,10 +62,6 @@ url: /tr/java/project-configuration/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks proje yönetimi API'si ile MPP dosyaları oluşturma
 
 ## Giriş
@@ -107,25 +103,25 @@ API, aynı projeyi tek bir çağrıyla **PDF, HTML, XML veya bir bayt dizisine**
 
 **GanttChartView**, bir Aspose.Tasks projesindeki Gantt şemasının görünümünü kontrol eden sınıftır. Java kullanarak Aspose.Tasks'te Gantt şeması görünümlerini nasıl yapılandıracağınızı öğrenin. Bu öğreticide, çubuk renkleri, yazı tipleri ve zaman ölçeği ayarları dahil olmak üzere projenizin görsel temsilini nasıl özelleştireceğinizi adım adım göstereceğiz, böylece Gantt şemalarınız tam olarak ihtiyacınız olan bilgiyi iletecek.
 
-İlk adımı atmaya hazır mısınız? [Gantt Şeması Görünümünü Yapılandırma Öğreticisi]({{< relref "configure-gantt-chart" >}})
+İlk adımı atmaya hazır mısınız? [Gantt Şeması Görünümünü Yapılandırma Öğreticisi](configure-gantt-chart/)
 
 ## Aspose.Tasks'te boş MS Project dosyası nasıl oluşturulur
 
 `Project`, Aspose.Tasks içinde bir Microsoft Project dosyasını temsil eden temel sınıftır. Java'da Microsoft Project dosyalarını verimli bir şekilde yönetme yolculuğunuza başlayın. Bu öğretici, Aspose.Tasks kullanarak boş MS Project dosyaları (MPP) oluşturmak için basit adımlar sunar ve her türlü proje‑yönetimi çözümü için temel oluşturur.
 
-Boş proje dosyanızı oluşturmaya hazır mısınız? [Boş MS Project Dosyası Oluşturma Öğreticisi]({{< relref "create-empty-project-file" >}})
+Boş proje dosyanızı oluşturmaya hazır mısınız? [Boş MS Project Dosyası Oluşturma Öğreticisi](create-empty-project-file/)
 
 ## Aspose.Tasks ile boş projeyi MPP formatında nasıl oluşturup kaydedilir
 
 Aspose.Tasks for Java ile proje yönetimi görevlerinizi basitleştirin. **Boş bir MS Project dosyasını MPP formatında oluşturup kaydetmeyi** sorunsuz bir şekilde öğrenin. Öğreticimiz, adımları size rehberlik ederek Aspose.Tasks'in yeteneklerini keşfederken sorunsuz bir deneyim sağlar.
 
-Proje yönetimini basitleştirmeye hazır mısınız? [Boş Proje Oluşturma ve Kaydetme Öğreticisi]({{< relref "create-save-mpp" >}})
+Proje yönetimini basitleştirmeye hazır mısınız? [Boş Proje Oluşturma ve Kaydetme Öğreticisi](create-save-mpp/)
 
 ## Aspose.Tasks'te boş projeyi akışa nasıl oluşturup kaydedilir
 
 `MemoryStream` (veya Java'da `ByteArrayOutputStream`) diske yazmadan ikili verileri tutan bir bellek içi akıştır. Aspose.Tasks ile Java'da bir projeyi akışa kaydetmeyi öğrenerek proje yönetimi görevlerinizi sorunsuz bir şekilde düzenleyin. Bu öğretici, süreci kolaylıkla yönetmenizi ve ardından projeyi diğer sistemlere dışa aktarmanızı sağlayan net adımlar sunar.
 
-Görevlerinizi düzenlemeye hazır mısınız? [Akışa Oluşturma ve Kaydetme Öğreticisi]({{< relref "create-save-stream" >}})
+Görevlerinizi düzenlemeye hazır mısınız? [Akışa Oluşturma ve Kaydetme Öğreticisi](create-save-stream/)
 
 ## Projeyi PDF, HTML ve XML olarak dışa aktar
 
@@ -146,16 +142,16 @@ MPP'nin ötesinde, Aspose.Tasks tek bir yöntem çağrısıyla **projeyi PDF ola
 Özellikle yüksek hacimli hizmetlerde bellek sızıntılarını önlemek için akışı doğru şekilde kapatmayı unutmayın.
 
 ## Proje yapılandırma öğreticileri
-### [Aspose.Tasks Projelerinde Gantt Şeması Görünümünü Yapılandırma]({{< relref "configure-gantt-chart" >}})
+### [Aspose.Tasks Projelerinde Gantt Şeması Görünümünü Yapılandırma](configure-gantt-chart/)
 Aspose.Tasks'te Java kullanarak Gantt MS Project Şeması Görünümünü nasıl yapılandıracağınızı öğrenin. Projeyi özelleştirin ve adım adım Gantt şemasında görselleştirin.
 
-### [Aspose.Tasks'te Boş MS Project Dosyası Oluşturma]({{< relref "create-empty-project-file" >}})
+### [Aspose.Tasks'te Boş MS Project Dosyası Oluşturma](create-empty-project-file/)
 Aspose.Tasks kullanarak Java'da boş Microsoft Project dosyaları nasıl oluşturulacağını öğrenin. Sorunsuz entegrasyon için kolay adımlar.
 
-### [Aspose.Tasks ile Boş Projeyi MPP Formatında Oluşturma ve Kaydetme]({{< relref "create-save-mpp" >}})
+### [Aspose.Tasks ile Boş Projeyi MPP Formatında Oluşturma ve Kaydetme](create-save-mpp/)
 Aspose.Tasks for Java kullanarak boş bir MS Project dosyasını (MPP) nasıl oluşturup kaydedeceğinizi öğrenin. Proje yönetimi görevlerini sorunsuz bir şekilde basitleştirin.
 
-### [Aspose.Tasks'te Boş Projeyi Akışa Oluşturma ve Kaydetme]({{< relref "create-save-stream" >}})
+### [Aspose.Tasks'te Boş Projeyi Akışa Oluşturma ve Kaydetme](create-save-stream/)
 Aspose.Tasks ile Java'da boş MS Project dosyalarını bir akışa nasıl oluşturup kaydedeceğinizi öğrenin, proje yönetimi görevlerini sorunsuz bir şekilde basitleştirin.
 
 ## Örnek kod: bir MPP dosyası oluşturma ve kaydetme
@@ -183,12 +179,6 @@ Aspose.Tasks ile Java'da boş MS Project dosyalarını bir akışa nasıl oluşt
 **Tested With:** Aspose.Tasks for Java latest release  
 **Author:** Aspose  
 
-
-
-
-
-
-
 ```java
 import com.aspose.tasks.*;
 
@@ -211,11 +201,3 @@ public class CreateMpp {
 - [Aspose.Tasks'te Boş Proje Dosyası Nasıl Oluşturulur (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Aspose.Tasks for Java Kullanarak Yeni Aktivite Oluşturma ve Veri Dizinini Ayarlama](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Aspose.Tasks for Java Kullanarak MS Project'te Proje Başlangıç Tarihini Ayarlama](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

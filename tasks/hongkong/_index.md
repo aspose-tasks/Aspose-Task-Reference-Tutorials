@@ -51,10 +51,6 @@ url: /zh-hant/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 匯出專案為 PDF 教學
 
 將專案匯出為 PDF 是與利害關係人分享 Microsoft Project 時程只讀檢視的最常見方式之一。在本指南中，您將了解如何透過單一 API 呼叫 **export project to PDF with Aspose.Tasks**，以及此功能對企業報告的重要性，並可找到針對 .NET、Java、C++ 等語言的更深入教學。我們亦會提及相關工作，例如 **add VBA module**、**set task recurrence** 與 **manage project licenses**，讓您全面了解產品功能。
@@ -81,8 +77,8 @@ Aspose.Tasks 讓您在不安裝 Microsoft Project 的情況下產生只讀時程
 以下列出精選教學集合，帶您從基本檔案建立到進階 PDF 匯出情境逐步了解。
 
 ### Aspose.Tasks for .NET 教學
-{{% alert color="primary" %}}
-踏上專案管理精通之旅，使用 Aspose.Tasks for .NET。在這一系列完整教學中，我們深入探討此強大工具的細節，涵蓋從基本儲存選項到進階功能、行事曆與排程任務、專案管理技巧等各個面向。無論您是資深專業人士或剛起步，這些一步步指引將協助您駕馭 Aspose.Tasks for .NET 的複雜性，提升在專案管理上的技能與效率。讓我們一起解鎖 Aspose.Tasks 的全部潛能！{{% /alert %}}
+> [!NOTE]
+> 踏上專案管理精通之旅，使用 Aspose.Tasks for .NET。在這一系列完整教學中，我們深入探討此強大工具的細節，涵蓋從基本儲存選項到進階功能、行事曆與排程任務、專案管理技巧等各個面向。無論您是資深專業人士或剛起步，這些一步步指引將協助您駕馭 Aspose.Tasks for .NET 的複雜性，提升在專案管理上的技能與效率。讓我們一起解鎖 Aspose.Tasks 的全部潛能！
 
 以下是一些有用的資源連結：
 
@@ -104,8 +100,8 @@ Aspose.Tasks 讓您在不安裝 Microsoft Project 的情況下產生只讀時程
 - [Aspose.Tasks 授權管理](./net/license-management/)
 
 ### Aspose.Tasks for Java 教學
-{{% alert color="primary" %}}
-歡迎踏入提升 Java 專案管理的全新入口！與 Aspose.Tasks for Java 一起展開旅程，我們的完整教學與範例將重新定義您處理專案工作流程的方式。從精通行事曆例外到無縫 VBA 整合，我們精心策劃了豐富資源，協助各層級開發者。讓我們深入探討專案管理的細節，提供一步步指引，釋放 Aspose.Tasks for Java 的全部潛能。準備好優化您的專案、簡化工作流程，提升 Java 開發技能！{{% /alert %}}
+> [!NOTE]
+> 歡迎踏入提升 Java 專案管理的全新入口！與 Aspose.Tasks for Java 一起展開旅程，我們的完整教學與範例將重新定義您處理專案工作流程的方式。從精通行事曆例外到無縫 VBA 整合，我們精心策劃了豐富資源，協助各層級開發者。讓我們深入探討專案管理的細節，提供一步步指引，釋放 Aspose.Tasks for Java 的全部潛能。準備好優化您的專案、簡化工作流程，提升 Java 開發技能！
 
 以下是一些有用的資源連結：
 
@@ -188,10 +184,3 @@ A: 在 PDF 選項中啟用「Risk Analysis」視圖；API 會在時程旁呈現�
 **最後更新：** 2026-11-06  
 **測試環境：** Aspose.Tasks 24.11 (all supported platforms)  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

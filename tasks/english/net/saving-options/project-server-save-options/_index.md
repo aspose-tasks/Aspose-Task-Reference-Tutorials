@@ -7,10 +7,6 @@ weight: 16
 url: /net/saving-options/project-server-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Server Save MS Project Options for Aspose.Tasks
 
 ## Introduction
@@ -77,10 +73,3 @@ A: Yes, Aspose.Tasks is designed to be thread-safe, allowing concurrent access t
 A: Yes, you can tailor save options such as project name, timeout, and polling interval to suit your requirements.
 ### Q: Where can I find support for Aspose.Tasks?
 A: You can find support and assistance on the [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

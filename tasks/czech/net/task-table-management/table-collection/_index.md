@@ -7,10 +7,6 @@ weight: 11
 url: /cs/net/task-table-management/table-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Table Collections Guide v Aspose.Tasks
 
 ## Úvod
@@ -101,9 +97,3 @@ A: Od nejnovější verze neexistují žádná předem definovaná omezení poč
 Odpověď: Ano, můžete použít project.Undo() k vrácení změn provedených během relace.
 ### Otázka: Jsou nějaké úvahy o výkonu při práci s velkými projekty?
 Odpověď: Pro optimální výkon zvažte dávkové operace a vyhněte se zbytečným iteracím.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

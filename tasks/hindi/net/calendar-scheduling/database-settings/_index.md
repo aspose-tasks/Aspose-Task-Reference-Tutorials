@@ -7,10 +7,6 @@ weight: 29
 url: /hi/net/calendar-scheduling/database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में डेटाबेस सेटिंग्स
 
 ## परिचय
@@ -106,9 +102,3 @@ A1: हाँ, आप कनेक्शन स्ट्रिंग और प�
 ### Q5: क्या मुझे .NET के लिए Aspose.Tasks का उपयोग करने के लिए अस्थायी लाइसेंस की आवश्यकता है?
 
  A5: यदि आप लाइब्रेरी की पूर्ण कार्यक्षमता का मूल्यांकन करना चाहते हैं, तो आप एक अस्थायी लाइसेंस प्राप्त कर सकते हैं[यहाँ](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 11
 url: /id/net/tasks-project-management/working-with-extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memanipulasi Atribut Diperluas Proyek MS dengan Aspose.Tasks
 
 ## Perkenalan
@@ -78,9 +74,3 @@ Ya, Anda perlu membeli lisensi untuk penggunaan komersial Aspose.Tasks untuk .NE
 Ya, Aspose.Tasks untuk .NET menyediakan kemampuan ekstensif untuk menyesuaikan atribut yang diperluas agar sesuai dengan kebutuhan spesifik proyek Anda.
 ### Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah apa pun saat menggunakan Aspose.Tasks untuk .NET?
  Anda bisa mendapatkan dukungan dari forum komunitas Aspose.Tasks[Di Sini](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

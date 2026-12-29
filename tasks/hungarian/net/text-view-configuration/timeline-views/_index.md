@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/text-view-configuration/timeline-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A projekt idővonalainak nézeteinek elsajátítása az Aspose.Tasks programban
 
 ## Bevezetés
@@ -82,9 +78,3 @@ Teljesen! Az Aspose.Tasks rugalmasságot biztosít az egyes feladatok megjelené
  Igen, felfedezheti az ingyenes próbaverziót[itt](https://releases.aspose.com/).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Tasks számára?
  Szerezzen ideiglenes engedélyt[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

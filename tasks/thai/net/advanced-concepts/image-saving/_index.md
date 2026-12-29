@@ -9,10 +9,6 @@ url: /th/net/advanced-concepts/image-saving/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกรูปภาพด้วย Aspose.Tasks สำหรับ .NET
 
 ## คำแนะนำ
@@ -165,10 +161,3 @@ A5: ได้, คุณสามารถรับเวอร์ชันท�
 **Last Updated:** 2026-03-05  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 25
 url: /ar/net/task-table-management/task-usage-view-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الكشف عن حقول عرض استخدام المهام في Aspose.Tasks
 
 ## مقدمة
@@ -70,9 +66,3 @@ foreach (var field in fields)
  نعم، يمكنك الحصول على تراخيص مؤقتة[هنا](https://purchase.aspose.com/temporary-license/) للاستخدام على المدى القصير.
 ### ما هي تنسيقات الملفات المدعومة لمستندات المشروع؟
 يدعم Aspose.Tasks for .NET العديد من التنسيقات، بما في ذلك MPP وXML وCSV.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

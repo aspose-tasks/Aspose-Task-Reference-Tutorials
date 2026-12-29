@@ -75,10 +75,6 @@ url: /hu/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá egyéni tulajdonságot az Aspose.Tasks for .NET-ben
 
 ## Bevezetés
@@ -235,10 +231,3 @@ A: Látogasson el az Aspose.Tasks fórumra: [Aspose.Tasks forum](https://forum.a
 - [Hogyan olvassuk be a beépített projekt tulajdonságokat az Aspose.Tasks for .NET használatával](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [MS Project attribútumgyűjtemény kezelése az Aspose.Tasks-ben](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [Aspose.Tasks egyéni mezőtípusok – Naptár és ütemezés](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

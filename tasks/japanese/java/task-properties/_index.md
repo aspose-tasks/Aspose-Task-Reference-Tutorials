@@ -70,10 +70,6 @@ url: /ja/java/task-properties/
 weight: 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # タスク プロパティ
 
 ## 概要
@@ -331,10 +327,3 @@ A: 2022 年以降にリリースされたすべての Aspose.Tasks バージョ�
 - [プロジェクト作成方法 aspose.tasks – 新しいタスク属性の設定](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Aspose.Tasks でプロジェクト管理タスク依存関係を作成](/tasks/java/task-links/create-task-link/)
 - [Aspose.Tasks for Java でタスク優先度を読み取り・設定](/tasks/java/task-properties/handle-priorities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

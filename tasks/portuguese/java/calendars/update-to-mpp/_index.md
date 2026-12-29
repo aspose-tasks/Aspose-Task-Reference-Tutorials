@@ -80,10 +80,6 @@ url: /pt/java/calendars/update-to-mpp/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar feriados ao calendário e salvar como MPP com Aspose.Tasks
 
 ## Introdução
@@ -228,15 +224,8 @@ A: Licenças temporárias podem ser solicitadas através do site da Aspose [soli
 **Testado com:** Aspose.Tasks for Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Adicionar calendário ao projeto com Aspose.Tasks para Java](/tasks/java/calendars/create/)
 - [Como definir dias da semana em calendários do MS Project – Aspose.Tasks Java](/tasks/java/calendars/)
 - [Criar exceções de calendário personalizadas com Aspose.Tasks para Java](/tasks/java/calendar-exceptions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /ko/net/tasks-project-management/filter-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks로 MS 프로젝트 필터 기준 익히기
 
 ## 소개
@@ -95,9 +91,3 @@ A: Aspose.Tasks는 .NET Framework, .NET Core 및 .NET Standard를 지원하여 �
 A: 물론, 동적 매개변수를 기반으로 필터 기준을 프로그래밍 방식으로 조정하여 적응형 프로젝트 데이터 분석을 활성화할 수 있습니다.
 ### Q: Aspose.Tasks에 문제가 발생하면 어디서 도움을 받을 수 있나요?
  A: 다음을 방문하실 수 있습니다.[Aspose.Tasks 포럼](https://forum.aspose.com/c/tasks/15) 커뮤니티에서 지원을 구하거나 Aspose.Tasks 지원에 직접 연락하여 맞춤형 지원을 받으세요.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

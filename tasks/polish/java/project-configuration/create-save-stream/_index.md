@@ -58,10 +58,6 @@ url: /pl/java/project-configuration/create-save-stream/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać Aspose: tworzyć i zapisywać pusty projekt do strumienia
 
 ## Wprowadzenie
@@ -187,11 +183,3 @@ O: Biblioteka automatycznie waliduje wyjście względem oficjalnego schematu prz
 - [Ustaw datę rozpoczęcia projektu w MS Project przy użyciu Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
 - [Jak zapisać projekt jako PDF przy użyciu Aspose.Tasks – przewodnik eksportu](/tasks/java/project-file-operations/save-as-pdf/)
 - [Jak utworzyć projekt aspose.tasks – ustaw nowe atrybuty zadania](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

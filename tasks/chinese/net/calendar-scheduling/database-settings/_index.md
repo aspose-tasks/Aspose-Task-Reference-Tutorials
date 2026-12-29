@@ -7,10 +7,6 @@ weight: 29
 url: /zh/net/calendar-scheduling/database-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks 中的数据库设置
 
 ## 介绍
@@ -106,9 +102,3 @@ A3：你可以找到文档[这里](https://reference.aspose.com/tasks/net/).
 ### Q5：我需要临时许可证才能使用 Aspose.Tasks for .NET 吗？
 
  A5：如果您想评估该库的全部功能，您可以从以下地址获取临时许可证：[这里](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

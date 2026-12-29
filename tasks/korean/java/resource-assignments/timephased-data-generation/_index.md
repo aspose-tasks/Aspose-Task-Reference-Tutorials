@@ -40,10 +40,6 @@ url: /ko/java/resource-assignments/timephased-data-generation/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에서 시간별 데이터의 컨투어 변경 방법
 
 ## 소개
@@ -223,15 +219,8 @@ A: 예, [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15)에서 지원, 
 **테스트 대상:** Aspose.Tasks for Java (latest release)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Tasks에서 리소스 할당 만들기](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Aspose.Tasks에서 리소스용 시간별 데이터 읽기](/tasks/java/resource-management/read-timephased-data/)
 - [Aspose.Tasks에서 할당 중지 및 리소스 할당 재개 방법](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

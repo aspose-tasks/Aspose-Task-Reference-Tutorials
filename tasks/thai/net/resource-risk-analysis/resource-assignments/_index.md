@@ -7,10 +7,6 @@ weight: 11
 url: /th/net/resource-risk-analysis/resource-assignments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการการกำหนดทรัพยากรโครงการ MS ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -79,9 +75,3 @@ project.Save(DataDir + "CreateSplitTasks_out.xml", SaveFileFormat.Xml);
 ใช่ Aspose.Tasks อนุญาตให้ส่งออกข้อมูลโครงการเป็นรูปแบบต่างๆ เช่น XML, PDF และ HTML และอื่นๆ อีกมากมาย
 ### มีการสนับสนุนทางเทคนิคสำหรับผู้ใช้ Aspose.Tasks หรือไม่
 ใช่ Aspose ให้การสนับสนุนทางเทคนิคโดยเฉพาะผ่านทางฟอรัมและช่องทางอื่นๆ เพื่อช่วยเหลือผู้ใช้ในการสอบถามหรือปัญหาใดๆ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

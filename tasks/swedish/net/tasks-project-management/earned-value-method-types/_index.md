@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/tasks-project-management/earned-value-method-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master Earned Value MS-projektmetoder med Aspose.Tasks
 
 ## Introduktion
@@ -59,9 +55,3 @@ S: Ja, du kan använda en gratis testversion av Aspose.Tasks för .NET från web
  S: Ja, temporära licenser är tillgängliga för Aspose.Tasks för .NET. Du kan få dem från:[Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 ### F: Var kan jag köpa Aspose.Tasks för .NET?
  S: Du kan köpa Aspose.Tasks för .NET från webbplatsen:[Inköp](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

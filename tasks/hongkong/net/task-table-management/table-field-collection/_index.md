@@ -7,10 +7,6 @@ weight: 13
 url: /zh-hant/net/task-table-management/table-field-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Tasks for .NET 中的表格欄位集合
 
 ## 介紹
@@ -117,9 +113,3 @@ else
 參觀[Aspose.Tasks 論壇](https://forum.aspose.com/c/tasks/15)獲得支持、提出問題以及與社區合作。
 ### Aspose.Tasks for .NET 有沒有免費試用版？
 是的，您可以透過免費試用來探索 Aspose.Tasks for .NET 的功能。下載它[這裡](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

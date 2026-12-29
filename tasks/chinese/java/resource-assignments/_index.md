@@ -37,10 +37,6 @@ url: /zh/java/resource-assignments/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 资源分配
 
 ## 介绍
@@ -140,8 +136,6 @@ A: 不需要——单个 Aspose.Tasks 许可证覆盖所有受支持的 Java 版
 **测试环境:** Aspose.Tasks for Java 24.12  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 资源分配教程
 ### [精通 Aspose.Tasks for Java 的 MS Project 操作](./add-extended-attributes/)
 学习如何使用 Aspose.Tasks for Java 高效编写 MS Project 信息。面向 Java 开发者的分步指南。  
@@ -177,8 +171,3 @@ A: 不需要——单个 Aspose.Tasks 许可证覆盖所有受支持的 Java 版
 - [如何使用 Aspose.Tasks 计算成本差异并管理分配成本](/tasks/java/resource-assignments/assignment-cost/)
 - [使用 Aspose.Tasks 管理 Java 分配预算](/tasks/java/resource-assignments/assignment-budget/)
 - [使用 Aspose.Tasks 计算资源百分比（Java）](/tasks/java/resource-management/percentage-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

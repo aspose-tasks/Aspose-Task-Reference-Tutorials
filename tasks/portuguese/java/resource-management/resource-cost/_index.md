@@ -55,10 +55,6 @@ url: /pt/java/resource-management/resource-cost/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Gerenciar Custos no MS Project com Aspose.Tasks para Java
 
 ## Introdução
@@ -168,9 +164,3 @@ A: Você pode baixar uma licença de avaliação de 30 dias no site da Aspose 
 - [Como Calcular Variação de Custos e Gerenciar Custos de Atribuição com Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Orçamento, Trabalho e Gerenciamento de Custos para Tarefas no Aspose.Tasks](/tasks/java/task-properties/task-budget-work-cost/)
 - [Adicionar recurso ao projeto com Aspose.Tasks para Java](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

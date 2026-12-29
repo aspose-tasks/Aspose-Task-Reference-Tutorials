@@ -10,10 +10,6 @@ url: /tr/net/advanced-concepts/ole-object-collection/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE Nesnelerinden Gömülü Dosyaları Aspose.Tasks ile Çıkarma
 
 ## Giriş
@@ -130,10 +126,3 @@ C: Aspose.Tasks forumunda [buradan](https://forum.aspose.com/c/tasks/15) destek 
 **Son Güncelleme:** 2026-03-14  
 **Test Edilen:** Aspose.Tasks 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /fr/net/calendar-scheduling/custom-project-property-collection/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter une propriété personnalisée dans Aspose.Tasks pour .NET
 
 ## Introduction
@@ -236,10 +232,3 @@ R : You can visit the Aspose.Tasks forum [Aspose.Tasks forum](https://forum.as
 - [Comment lire les propriétés de projet intégrées avec Aspose.Tasks pour .NET](/tasks/net/advanced-features/built-in-project-property-collection/)
 - [Gérer la collection d'attributs MS Project dans Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-collection/)
 - [Types de champs personnalisés Aspose.Tasks – Calendrier et planification](/tasks/net/calendar-scheduling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

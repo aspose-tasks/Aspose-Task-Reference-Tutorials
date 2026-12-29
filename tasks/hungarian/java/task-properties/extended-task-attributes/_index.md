@@ -10,10 +10,6 @@ url: /hu/java/task-properties/extended-task-attributes/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiterjesztett feladatattribútumok olvasása az Aspose.Tasks for Java segítségével
 
 ## Bevezetés
@@ -125,10 +121,3 @@ A teljes verziót **[itt](https://purchase.aspose.com/buy) ** vásárolhatja meg
 **Utolsó frissítés:** 2026. 01. 28
 **Tesztelve:** Aspose.Tasks Java API (legújabb stabil kiadás)
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

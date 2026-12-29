@@ -38,10 +38,6 @@ url: /th/java/project-data-reading/read-table-data/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีรับฟิลด์ตารางและอ่านข้อมูลตารางใน Aspose.Tasks
 
 ## บทนำ
@@ -156,9 +152,3 @@ A: ตรวจสอบเมธอด `getVisible()` ของแต่ละ 
 - [วิธีอ่านข้อมูลโครงการจาก Microsoft Project ด้วย Aspose.Tasks สำหรับ Java](/tasks/java/project-properties/read-project-info/)
 - [อ่านฐานข้อมูล Microsoft Project ด้วย Aspose.Tasks สำหรับ Java](/tasks/java/project-data-reading/read-project-database/)
 - [java read access database: อ่านข้อมูลโครงการด้วย Aspose.Tasks](/tasks/java/project-data-reading/read-access-database/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

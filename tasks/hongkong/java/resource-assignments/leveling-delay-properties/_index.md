@@ -37,10 +37,6 @@ url: /zh-hant/java/resource-assignments/leveling-delay-properties/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks for Java 建立資源指派
 
 在本完整指南中，您將學習 **如何建立資源指派 aspotasks**，使用 Aspose.Tasks for Java 函式庫。無論您是構建自訂排程引擎、批量自動化專案更新，或僅需在未安裝桌面應用程式的情況下操作 Microsoft Project 檔案，掌握這些步驟即可確保專案資料的正確性與完整控制。
@@ -170,10 +166,3 @@ A: 可從 [臨時授權頁面](https://purchase.aspose.com/temporary-license/) �
 - [在 Aspose.Tasks 中建立資源指派](/tasks/java/resource-assignments/create-resource-assignments/)
 - [使用 Aspose.Tasks 管理指派預算 (Java)](/tasks/java/resource-assignments/assignment-budget/)
 - [如何在 Aspose.Tasks 中停止指派並恢復資源指派](/tasks/java/resource-assignments/stop-resume-assignment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

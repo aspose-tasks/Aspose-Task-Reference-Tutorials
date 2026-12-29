@@ -7,10 +7,6 @@ weight: 12
 url: /hi/net/project-management-integration/primavera-data-reading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ एमएस प्रोजेक्ट प्रिमावेरा डेटा पढ़ना
 
 ## परिचय
@@ -73,9 +69,3 @@ Console.WriteLine(project.Get(Prj.Name));
  उत्तर: हाँ, आप Aspose.Tasks के निःशुल्क परीक्षण का लाभ उठा सकते हैं[यहाँ](https://releases.aspose.com/)खरीदारी करने से पहले इसकी विशेषताओं और क्षमताओं का पता लगाएं।
 ### प्रश्न: मुझे Aspose.Tasks के लिए सहायता कहाँ से मिल सकती है?
  उत्तर: Aspose.Tasks के संबंध में किसी भी प्रश्न या सहायता के लिए, आप यहां जा सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15) जहां आप समुदाय या एस्पोज़ सपोर्ट स्टाफ से सहायता प्राप्त कर सकते हैं।## संपूर्ण स्रोत कोड
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

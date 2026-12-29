@@ -7,10 +7,6 @@ weight: 17
 url: /ar/net/tasks-project-management/filter-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة مرشحات مشروع MS بكفاءة باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -108,9 +104,3 @@ foreach (var filter in filtersToDelete)
 ج: نعم، يقدم Aspose.Tasks وثائق شاملة وبرامج تعليمية ومنتدى دعم مخصص لمساعدة المطورين في كل خطوة من خطوات تنفيذ مشروعهم.
 ### س: هل هناك نسخة تجريبية متاحة لـ Aspose.Tasks؟
 ج: نعم، يمكن للمطورين الوصول إلى نسخة تجريبية مجانية من Aspose.Tasks لاستكشاف ميزاته قبل اتخاذ قرار الشراء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 12
 url: /ko/net/saving-options/mpp-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks에 대한 MS 프로젝트 옵션을 손쉽게 저장하세요.
 
 ## 소개
@@ -73,9 +69,3 @@ project.Save(stream, options);
  임시 라이선스를 사용하면 아무런 제한 없이 .NET용 Aspose.Tasks를 평가할 수 있습니다. 에서 임시 라이센스를 취득할 수 있습니다.[여기](https://purchase.aspose.com/temporary-license/).
 ### .NET용 Aspose.Tasks의 라이선스 버전을 어디에서 구입할 수 있나요?
  .NET용 Aspose.Tasks의 라이선스 버전을 다음에서 구입할 수 있습니다.[여기](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

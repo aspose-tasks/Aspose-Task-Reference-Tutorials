@@ -10,10 +10,6 @@ url: /tr/net/advanced-concepts/msp-database-settings/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks içinde Microsoft Project Veritabanı Ayarları
 
 ## Giriş
@@ -130,10 +126,3 @@ C: Bağlantı dizesindeki `ConnectTimeout` değerini artırın ve gerekirse proj
 **Son Güncelleme:** 2026-03-14  
 **Test Edilen:** Aspose.Tasks 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

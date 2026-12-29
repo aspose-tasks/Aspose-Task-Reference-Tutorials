@@ -7,10 +7,6 @@ weight: 19
 url: /fr/net/rate-recurring-tasks/split-part-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Collecter MS Project de pièces divisées dans Aspose.Tasks
 
 ## Introduction
@@ -72,9 +68,3 @@ R : Aspose.Tasks prend en charge différentes versions de fichiers MS Project, 
  R : Les licences temporaires peuvent être acquises auprès de[ici](https://purchase.aspose.com/temporary-license/) pour une utilisation à court terme.
 ### Q : Où puis-je demander de l'aide ou de l'assistance concernant Aspose.Tasks ?
  R : Vous pouvez visiter le forum Aspose.Tasks[ici](https://forum.aspose.com/c/tasks/15)pour demander de l'aide à la communauté ou à l'équipe d'assistance Aspose.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

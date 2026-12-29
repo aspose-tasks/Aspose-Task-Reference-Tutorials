@@ -49,10 +49,6 @@ url: /vi/java/task-baselines/baseline-task-scheduling/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc baseline và lên lịch các nhiệm vụ với Aspose.Tasks
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách đọc thông tin baseline** và lên lịch các nhiệm vụ một cách lập trình bằng Aspose.Tasks cho Java. Khi kết thúc tutorial, bạn sẽ có thể nắm bắt kế hoạch dự án gốc, so sánh với tiến độ thực tế và tạo báo cáo chênh lệch — tất cả mà không cần cài đặt Microsoft Project.
@@ -159,13 +155,6 @@ A: Chắc chắn. Lấy mỗi baseline qua `task.getBaselines().get(index)` và 
 **Đã kiểm tra với:** Aspose.Tasks cho Java 24.12  
 **Tác giả:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 System.out.println("Baseline Finish: " + baseline.getFinish());
 ```
@@ -175,11 +164,3 @@ System.out.println("Baseline Finish: " + baseline.getFinish());
 - [Tạo danh sách nhiệm vụ Java – Baseline MS Project bằng Aspose.Tasks](/tasks/java/task-baselines/create-task-baseline/)
 - [Cách thiết lập thời lượng baseline trong Aspose.Tasks cho Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Tạo dự án MPP Java – Thay đổi tiến độ nhiệm vụ với Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

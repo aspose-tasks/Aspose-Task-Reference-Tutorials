@@ -7,10 +7,6 @@ weight: 23
 url: /cs/net/project-management-integration/project-server-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa MS Project Server pomocí Aspose.Tasks
 
 ## Úvod
@@ -77,9 +73,3 @@ Odpověď: Aspose.Tasks nabízí komplexní podporu pro plánování projektů, 
 Odpověď: Ano, Aspose.Tasks vám umožňuje automatizovat generování vlastních zpráv na základě projektových dat, což usnadňuje efektivní monitorování a analýzu projektu.
 ### Otázka: Mohu vyzkoušet Aspose.Tasks před jeho zakoupením?
  Odpověď: Ano, můžete prozkoumat možnosti Aspose.Tasks přístupem k bezplatné zkušební verzi z[webová stránka](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

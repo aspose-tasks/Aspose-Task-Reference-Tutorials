@@ -10,10 +10,6 @@ url: /vi/java/task-properties/overtimes-in-tasks/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Quản Lý Thời Gian Làm Thêm Trong Các Nhiệm Vụ Với Aspose.Tasks
 
 ## Giới thiệu
@@ -111,10 +107,3 @@ Aspose.Tasks for Java đơn giản hoá **cách quản lý thời gian làm thê
 **Cập nhật lần cuối:** 2026-02-23  
 **Đã kiểm tra với:** Aspose.Tasks for Java (phiên bản mới nhất)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

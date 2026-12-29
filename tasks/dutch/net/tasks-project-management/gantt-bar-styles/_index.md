@@ -7,10 +7,6 @@ weight: 20
 url: /nl/net/tasks-project-management/gantt-bar-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gantt-balkstijlen aanpassen met Aspose.Tasks
 
 ## Invoering
@@ -74,9 +70,3 @@ A: Aspose.Tasks biedt compatibiliteit met verschillende versies van Microsoft Pr
 A: Ja, u kunt nieuwe aangepaste balkstijlen maken en de eigenschappen ervan aanpassen aan uw projectbehoeften met behulp van Aspose.Tasks API's.
 ### Vraag: Ondersteunt Aspose.Tasks naast Gantt-diagrammen ook andere functionaliteiten voor projectbeheer?
 A: Ja, Aspose.Tasks biedt een uitgebreide reeks functies voor het werken met projectmanagementgegevens, waaronder taakplanning, resourcebeheer en projectanalyse.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

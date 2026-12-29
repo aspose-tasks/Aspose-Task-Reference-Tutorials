@@ -7,10 +7,6 @@ weight: 30
 url: /hu/net/text-view-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks szöveg és nézet konfigurációja
 
 ## Bevezetés
@@ -59,9 +55,3 @@ Fedezze fel az időzített adatgyűjtést az Aspose.Tasks for .NET-ben. Lépésr
 Fedezze fel az Aspose.Tasks for .NET-et az időskála-szintek konfigurálásához a Gantt-diagram nézetben a projekt idővonalának pontos megjelenítéséhez.
 ### [Használati nézetek konfigurálása az Aspose.Tasks programban](./usage-views/)
 Ismerje meg a feladathasználati nézetek konfigurálását az Aspose.Tasks for .NET alkalmazásban. Javítsa a projekt vizualizációját részletes lépésekkel. Töltse le a könyvtárat most!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

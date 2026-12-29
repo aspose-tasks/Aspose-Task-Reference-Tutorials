@@ -66,10 +66,6 @@ url: /nl/java/currency/currency-symbols/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Haal valutateken mpp op met Aspose.Tasks voor Java
 
 ## Inleiding
@@ -166,10 +162,3 @@ A: Tijdelijke licenties worden aangeboden op de [Aspose temporary‑license page
 - [Projecteigenschappen Java – Metagegevens lezen met Aspose.Tasks](/tasks/java/project-properties/)
 - [Hoe valuta op te halen uit MS Project met Aspose.Tasks](/tasks/java/currency/currency-codes/)
 - [Stel project‑startdatum in MS Project in met Aspose.Tasks voor Java](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

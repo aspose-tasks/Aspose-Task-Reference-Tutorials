@@ -13,10 +13,6 @@ url: /th/net/advanced-features/styling-bar/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเปลี่ยนแปลงการจัดรูปแบบแถบใน Aspose.Tasks
 
 ## บทนำ
@@ -176,10 +172,3 @@ A: ไม่จำเป็น, สไตล์จะถูกนำไปใช
 **อัปเดตล่าสุด:** 2026-04-06  
 **ทดสอบด้วย:** Aspose.Tasks 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

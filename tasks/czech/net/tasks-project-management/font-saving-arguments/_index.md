@@ -7,10 +7,6 @@ weight: 19
 url: /cs/net/tasks-project-management/font-saving-arguments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s písmy v MS Project pro Aspose.Tasks
 
 ## Úvod
@@ -78,9 +74,3 @@ Ano, Aspose.Tasks for .NET poskytuje širokou škálu funkcí pro čtení, zápi
 Ano, Aspose.Tasks for .NET lze použít v desktopových i webových aplikacích vyvinutých pomocí .NET frameworku.
 ### Kde najdu další podporu a zdroje pro Aspose.Tasks pro .NET?
  Můžete navštívit[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) pro podporu, přístup k dokumentaci na[dokumentační stránku](https://reference.aspose.com/tasks/net/)a prozkoumejte výukové programy a příklady na webu Aspose.Tasks.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

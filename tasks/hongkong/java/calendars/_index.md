@@ -54,10 +54,6 @@ url: /zh-hant/java/calendars/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 行事曆
 
 ## 介紹
@@ -201,10 +197,3 @@ A: 所有近期版本（20.10 及之後）皆支援完整的工作日 API。我�
 - [將行事曆加入專案（使用 Aspose.Tasks for Java）](/tasks/java/calendars/create/)
 - [確定工作日與工作時間（使用 Aspose.Tasks）](/tasks/java/calendars/working-hours/)
 - [建立自訂行事曆例外（使用 Aspose.Tasks for Java）](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /de/java/calendar-exceptions/define-weekdays/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nichtarbeitstage planen – Projektkalender mit Aspose erstellen
 
 ### Einleitung
@@ -206,10 +202,3 @@ Durch das Befolgen dieser Schritte wissen Sie jetzt, wie Sie **Nichtarbeitstage 
 - [Kalender zum Projekt hinzufügen mit Aspose.Tasks für Java](/tasks/java/calendars/create/)
 - [Kalenderausnahme in Aspose für Java erstellen](/tasks/java/calendar-exceptions/add-remove/)
 - [Wie man Kalender festlegt und Wochentage in MS Project mit Aspose.Tasks definiert](/tasks/java/calendars/define-weekdays/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

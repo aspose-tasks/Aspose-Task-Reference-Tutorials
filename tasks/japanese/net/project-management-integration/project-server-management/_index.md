@@ -7,10 +7,6 @@ weight: 23
 url: /ja/net/project-management-integration/project-server-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用した MS Project Server の管理
 
 ## 導入
@@ -77,9 +73,3 @@ A: もちろん、Aspose.Tasks はプロジェクトのスケジューリング�
 A: はい、Aspose.Tasks を使用すると、プロジェクト データに基づいてカスタム レポートの生成を自動化でき、効率的なプロジェクトの監視と分析が容易になります。
 ### Q: Aspose.Tasks を購入する前に試してみることはできますか?
  A: はい、から無料トライアルにアクセスして、Aspose.Tasks の機能を調べることができます。[Webサイト](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

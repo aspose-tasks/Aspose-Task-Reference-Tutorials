@@ -14,10 +14,6 @@ keywords:
 - set task duration
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Working with Assignment in Aspose.Tasks
 
 ## Introduction
@@ -163,10 +159,3 @@ A: The `WorkContourType` enum has been available since Aspose.Tasks 7.5 for .NET
 **Last Updated:** 2026-04-03  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

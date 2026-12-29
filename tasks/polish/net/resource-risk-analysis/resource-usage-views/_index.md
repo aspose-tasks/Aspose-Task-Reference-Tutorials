@@ -7,10 +7,6 @@ weight: 15
 url: /pl/net/resource-risk-analysis/resource-usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurowanie widoków użycia zasobów MS Project w Aspose.Tasks
 
 ## Wstęp
@@ -64,9 +60,3 @@ O: Tak, Aspose.Tasks obsługuje różne formaty wyjściowe, w tym XLSX, MPP, XML
  Odpowiedź: Tak, możesz odwiedzić[Forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) w przypadku jakichkolwiek pytań, dyskusji lub potrzeb wsparcia.
 ### P: Czy mogę wypróbować Aspose.Tasks przed zakupem?
  Odp.: Oczywiście możesz poznać Aspose.Tasks w ramach bezpłatnej wersji próbnej[Tutaj](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

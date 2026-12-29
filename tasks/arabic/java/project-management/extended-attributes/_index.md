@@ -7,10 +7,6 @@ weight: 13
 url: /ar/java/project-management/extended-attributes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعامل مع السمات الموسعة في مشاريع Aspose.Tasks
 
 ## مقدمة
@@ -92,9 +88,3 @@ prj.save(dataDir + "project5.xml", SaveFileFormat.Xml);
  ج: يمكنك العثور على وثائق شاملة على موقع Aspose.Tasks[توثيق](https://reference.aspose.com/tasks/java/).
 ### س: هل يتوفر الدعم الفني لمستخدمي Aspose.Tasks؟
  ج: نعم، يمكنك الوصول إلى الدعم الفني من خلال منتدى Aspose.Tasks[موقع إلكتروني](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

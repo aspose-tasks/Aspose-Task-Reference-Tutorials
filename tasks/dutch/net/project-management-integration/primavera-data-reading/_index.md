@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/project-management-integration/primavera-data-reading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS Project Primavera-gegevens lezen met Aspose.Tasks
 
 ## Invoering
@@ -73,9 +69,3 @@ EEN: Absoluut! Met Aspose.Tasks kunt u niet alleen wijzigingen in MS Project Pri
  A: Ja, u kunt profiteren van een gratis proefperiode van Aspose.Tasks vanaf[hier](https://releases.aspose.com/)om de functies en mogelijkheden ervan te verkennen voordat u een aankoop doet.
 ### Vraag: Waar kan ik ondersteuning krijgen voor Aspose.Tasks?
  A: Voor vragen of hulp met betrekking tot Aspose.Tasks kunt u terecht op de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) waar u hulp kunt krijgen van de community of het ondersteunend personeel van Aspose.## Volledige broncode
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

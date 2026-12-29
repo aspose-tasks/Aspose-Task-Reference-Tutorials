@@ -7,10 +7,6 @@ weight: 11
 url: /ar/net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قم بتكوين تفاصيل تشفير MS Project PDF في Aspose.Tasks
 
 ## مقدمة
@@ -74,9 +70,3 @@ project.Save(DataDir + "EncryptedProject.pdf", options);
 ج: على الرغم من عدم وجود قيود محددة يفرضها Aspose.Tasks، فمن المستحسن استخدام كلمات مرور قوية لتعزيز الأمان.
 ### س: هل يمكن فك تشفير ملفات PDF المشفرة برمجياً؟
 ج: يوفر Aspose.Tasks واجهات برمجة التطبيقات للعمل مع ملفات PDF المشفرة، مما يسمح بفك التشفير باستخدام بيانات الاعتماد المناسبة.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

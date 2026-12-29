@@ -7,10 +7,6 @@ weight: 16
 url: /cs/net/tasks-project-management/filtering-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efektivní filtrování dat pomocí Aspose.Tasks
 
 ## Úvod
@@ -84,9 +80,3 @@ Odpověď: V Aspose.Tasks můžete zkombinovat více filtrů a zpřesnit extrakc
  Odpověď: Ano, můžete odkazovat na komplexní[dokumentace](https://reference.aspose.com/tasks/net/) poskytuje Aspose.Tasks pro podrobné pokyny.
 ### Otázka: Je pro uživatele Aspose.Tasks k dispozici technická podpora?
  Odpověď: Ano, můžete získat přístup k technické podpoře prostřednictvím[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) pro jakékoli dotazy nebo problémy, se kterými se setkáte.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /fr/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment surveiller les heures supplémentaires et les coûts de travail avec Aspose.Tasks
 
 Dans ce tutoriel, vous apprendrez **comment surveiller les heures supplémentaires** et les coûts de travail en utilisant Aspose.Tasks pour Java. Nous parcourrons le chargement d'un fichier MPP, l'itération sur les affectations de ressources et l'extraction des heures supplémentaires, du travail restant et des données de coût afin que vous puissiez maintenir les projets selon le planning et le budget.
@@ -200,14 +196,8 @@ Surveiller les heures supplémentaires, les coûts restants et le travail est un
 **Testé avec :** Aspose.Tasks for Java 24.12  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Gérer les coûts des ressources MS Project avec Aspose.Tasks pour Java](/tasks/java/resource-management/resource-cost/)
 - [Comment calculer la variance des coûts et gérer les coûts d’affectation avec Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Ajouter une ressource au projet avec Aspose.Tasks pour Java](/tasks/java/resource-management/create-resources/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

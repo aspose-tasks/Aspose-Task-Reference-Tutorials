@@ -58,10 +58,6 @@ url: /zh/java/project-configuration/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 项目管理 API 生成 MPP 文件
 
 ## 介绍
@@ -101,25 +97,25 @@ weight: 26
 
 **GanttChartView** 是控制 Aspose.Tasks 项目中甘特图外观的类。学习如何使用 Java 在 Aspose.Tasks 中配置甘特图视图的技巧。在本教程中，我们将指导您自定义项目的视觉表现，包括条形颜色、字体和时间刻度设置，使您的甘特图准确传达所需信息。
 
-准备好迈出第一步了吗？ [配置甘特图视图教程]({{< relref "configure-gantt-chart" >}})
+准备好迈出第一步了吗？ [配置甘特图视图教程](configure-gantt-chart/)
 
 ## 如何在 Aspose.Tasks 中创建空的 MS Project 文件
 
 `Project` 是 Aspose.Tasks 中表示 Microsoft Project 文件的核心类。踏上高效处理 Java 中 Microsoft Project 文件的旅程。本教程提供了使用 Aspose.Tasks 创建空的 MS Project 文件（MPP）的简单步骤，为任何项目管理解决方案奠定基础。
 
-准备创建您的空项目文件吗？ [创建空的 MS Project 文件教程]({{< relref "create-empty-project-file" >}})
+准备创建您的空项目文件吗？ [创建空的 MS Project 文件教程](create-empty-project-file/)
 
 ## 如何使用 Aspose.Tasks 创建并保存空的 MPP 格式项目
 
 使用 Aspose.Tasks for Java 简化您的项目管理任务。学习如何 **create and save an empty MS Project file in MPP format**，轻松完成。本教程将引导您完成各步骤，确保在探索 Aspose.Tasks 功能时获得流畅体验。
 
-准备简化项目管理吗？ [创建并保存空项目教程]({{< relref "create-save-mpp" >}})
+准备简化项目管理吗？ [创建并保存空项目教程](create-save-mpp/)
 
 ## 如何在 Aspose.Tasks 中创建并保存空项目到流
 
 `MemoryStream`（在 Java 中为 `ByteArrayOutputStream`）是一种在内存中保存二进制数据而不写入磁盘的流。通过学习如何使用 Aspose.Tasks 将项目保存到 Java 中的流，轻松简化您的项目管理任务。本教程提供清晰步骤，确保您轻松完成过程，并可随后将项目导出到其他系统。
 
-准备简化您的任务吗？ [创建并保存到流教程]({{< relref "create-save-stream" >}})
+准备简化您的任务吗？ [创建并保存到流教程](create-save-stream/)
 
 ## 导出项目为 PDF、HTML 和 XML
 
@@ -140,16 +136,16 @@ weight: 26
 请务必正确释放流，以避免内存泄漏，尤其是在高吞吐量服务中。
 
 ## 项目配置教程
-### [在 Aspose.Tasks 项目中配置甘特图视图]({{< relref "configure-gantt-chart" >}})
+### [在 Aspose.Tasks 项目中配置甘特图视图](configure-gantt-chart/)
 了解如何使用 Java 在 Aspose.Tasks 中配置甘特图视图。通过逐步操作自定义项目并在甘特图中可视化。
 
-### [在 Aspose.Tasks 中创建空的 MS Project 文件]({{< relref "create-empty-project-file" >}})
+### [在 Aspose.Tasks 中创建空的 MS Project 文件](create-empty-project-file/)
 了解如何使用 Java 和 Aspose.Tasks 创建空的 Microsoft Project 文件。简易步骤实现无缝集成。
 
-### [使用 Aspose.Tasks 创建并保存空的 MPP 格式项目]({{< relref "create-save-mpp" >}})
+### [使用 Aspose.Tasks 创建并保存空的 MPP 格式项目](create-save-mpp/)
 了解如何使用 Aspose.Tasks for Java 创建并保存空的 MS Project 文件（MPP）。轻松简化项目管理任务。
 
-### [在 Aspose.Tasks 中创建并保存空项目到流]({{< relref "create-save-stream" >}})
+### [在 Aspose.Tasks 中创建并保存空项目到流](create-save-stream/)
 学习使用 Java 和 Aspose.Tasks 将空的 MS Project 文件保存到流中，简化项目管理任务。
 
 ## 示例代码：创建并保存 MPP 文件
@@ -199,10 +195,3 @@ public class CreateMpp {
 - [如何在 Aspose.Tasks 中创建空的项目文件 (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [使用 Aspose.Tasks for Java 创建新活动并设置数据目录](/tasks/java/project-configuration/configure-gantt-chart/)
 - [使用 Aspose.Tasks for Java 设置 MS Project 的项目开始日期](/tasks/java/project-properties/write-project-info/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

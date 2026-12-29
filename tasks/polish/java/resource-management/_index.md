@@ -59,10 +59,6 @@ url: /pl/java/resource-management/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć zasoby w MS Project przy użyciu Aspose.Tasks dla Javy
 
 ## Wprowadzenie
@@ -220,15 +216,8 @@ Opanowanie Aspose.Tasks dla Javy poprzez te samouczki zapewnia, że jesteś dobr
 **Testowano z:** Aspose.Tasks dla Javy (najnowsze wydanie 2026)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Zarządzaj kosztami zasobów MS Project przy użyciu Aspose.Tasks dla Javy](/tasks/java/resource-management/resource-cost/)
 - [Jak obliczyć odchylenie kosztów i zarządzać kosztami przydziałów przy użyciu Aspose.Tasks](/tasks/java/resource-assignments/assignment-cost/)
 - [Jak dodać zasób do projektu i obsłużyć właściwości opóźnień poziomowania w Aspose.Tasks](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

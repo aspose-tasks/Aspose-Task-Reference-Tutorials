@@ -7,10 +7,6 @@ weight: 13
 url: /nl/net/advanced-features/working-with-assignment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werken met toewijzingen in Aspose.Tasks
 
 ## Invoering
@@ -115,9 +111,3 @@ A4: Ja, zoals gedemonstreerd in deze tutorial, kunt u verschillende contouren in
 ### V5: Waar kan ik ondersteuning vinden voor Aspose.Tasks-gerelateerde vragen?
 
 A5: U kunt ondersteuning vinden op de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) waar experts en leden van de gemeenschap actief deelnemen aan discussies.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

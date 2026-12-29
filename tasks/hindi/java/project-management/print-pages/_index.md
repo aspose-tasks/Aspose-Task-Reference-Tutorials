@@ -7,10 +7,6 @@ weight: 22
 url: /hi/java/project-management/print-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में छवि को अलग करने के लिए पेज प्रिंट करें
 
 ## परिचय
@@ -83,9 +79,3 @@ project.save(dataDir + "CustomerFeedback_.png", saveOptions);
 उत्तर: हां, जावा के लिए Aspose.Tasks प्रोजेक्ट डेटा को पीडीएफ, HTML, XLSX आदि जैसे विभिन्न प्रारूपों में निर्यात करने का समर्थन करता है, जो डेटा विज़ुअलाइज़ेशन और रिपोर्टिंग में लचीलापन प्रदान करता है।
 ### प्रश्न: क्या जावा के लिए Aspose.Tasks के लिए कोई सामुदायिक सहायता उपलब्ध है?
  उत्तर: हां, आप सामुदायिक सहायता पा सकते हैं, प्रश्न पूछ सकते हैं और अन्य उपयोगकर्ताओं के साथ जुड़ सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

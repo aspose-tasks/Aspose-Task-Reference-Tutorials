@@ -38,10 +38,6 @@ schemas:
       you should implement custom validation logic in Java.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Hyperlink Properties for Resource Assignments with Aspose.Tasks Java API
 
 ## Introduction
@@ -184,10 +180,3 @@ System.out.println("Hyperlink Sub Address: " + assignment.get(Asn.HYPERLINK_SUB_
 ```java
 System.out.println("Process completed Successfully");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

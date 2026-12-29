@@ -7,10 +7,6 @@ weight: 12
 url: /ru/net/vba-module-reference/vba-module-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение атрибутов модуля VBA в Aspose.Tasks
 
 ## Введение
@@ -69,9 +65,3 @@ foreach (var attribute in module.Attributes)
  О: Да, вы можете получить доступ к бесплатной пробной версии.[здесь](https://releases.aspose.com/).
 ### Вопрос: Где я могу получить поддержку по Aspose.Tasks для .NET?
  А: Посетите[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15) для поддержки.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

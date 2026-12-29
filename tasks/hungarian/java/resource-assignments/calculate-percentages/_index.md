@@ -40,10 +40,6 @@ url: /hu/java/resource-assignments/calculate-percentages/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számítsuk ki a befejezett munka százalékát az erőforrások számára az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -152,15 +148,8 @@ A: Igen, az Aspose.Tasks ingyenes próba verziója elérhető [itt](https://rele
 **Tested With:** Aspose.Tasks for Java 24.11 (latest release)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan hozzunk létre erőforrásokat – Erőforrás-kezelés az Aspose.Tasks for Java segítségével](/tasks/java/resource-management/)
 - [Erőforrás hozzáadása a projekthez az Aspose.Tasks for Java segítségével](/tasks/java/resource-management/create-resources/)
 - [MS Project erőforrásköltségek kezelése az Aspose.Tasks for Java segítségével](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

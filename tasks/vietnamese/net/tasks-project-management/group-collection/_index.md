@@ -7,10 +7,6 @@ weight: 26
 url: /vi/net/tasks-project-management/group-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý bộ sưu tập dự án trong Aspose.Tasks
 
 ## Giới thiệu
@@ -114,9 +110,3 @@ Aspose.Tasks for .NET chủ yếu nhắm vào .NET framework, nhưng nó có th�
  Bạn có thể nhận được hỗ trợ cho Aspose.Tasks cho .NET thông qua[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
 ### Có phiên bản dùng thử cho Aspose.Tasks cho .NET không?
  Có, bạn có thể tải xuống phiên bản dùng thử miễn phí của Aspose.Tasks cho .NET từ[trang mạng](https://releases.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

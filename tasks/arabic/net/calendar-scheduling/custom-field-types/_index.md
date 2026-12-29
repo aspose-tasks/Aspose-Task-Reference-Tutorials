@@ -63,10 +63,6 @@ url: /ar/net/calendar-scheduling/custom-field-types/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة أنواع الحقول المخصصة في Aspose.Tasks
 
 ## مقدمة
@@ -164,14 +160,8 @@ project.ExtendedAttributes.Add(definition);
 **تم الاختبار مع:** Aspose.Tasks 24.12 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إتقان تعريفات السمات الموسعة في MS Project باستخدام Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-definition-collection/)
 - [التعامل مع السمات الموسعة في MS Project باستخدام Aspose.Tasks](/tasks/net/tasks-project-management/working-with-extended-attributes/)
 - [مساعد الحقول لتكامل MS Project في Aspose.Tasks](/tasks/net/tasks-project-management/field-helper/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

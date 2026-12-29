@@ -74,10 +74,6 @@ url: /vi/java/currency-properties/read-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy ký hiệu tiền tệ java bằng Aspose.Tasks
 
 ## Giới thiệu
@@ -198,10 +194,3 @@ Bạn đã học cách **get currency symbol java** và **extract currency code 
 - [currency code java – Cách đặt trong dự án Aspose.Tasks](/tasks/java/currency-properties/set-properties/)
 - [java project properties – Trích xuất ký hiệu tiền tệ từ MPP bằng Aspose.Tasks cho Java](/tasks/java/currency/currency-symbols/)
 - [Quản lý mã tiền tệ Java với Aspose.Tasks](/tasks/java/currency/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

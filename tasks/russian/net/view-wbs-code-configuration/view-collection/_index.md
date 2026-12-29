@@ -7,10 +7,6 @@ weight: 11
 url: /ru/net/view-wbs-code-configuration/view-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Легкое управление представлениями проектов MS с помощью Aspose.Tasks .NET
 
 ## Введение
@@ -101,9 +97,3 @@ Aspose.Tasks разработан для совместимости с разл�
  Взаимодействуйте с сообществом Aspose.Tasks на[Форум](https://forum.aspose.com/c/tasks/15) для любых вопросов или помощи.
 ### Доступны ли временные лицензии для Aspose.Tasks?
  Да, изучите временные лицензии[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

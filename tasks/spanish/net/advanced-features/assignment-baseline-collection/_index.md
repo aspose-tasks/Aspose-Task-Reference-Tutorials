@@ -9,10 +9,6 @@ url: /es/net/advanced-features/assignment-baseline-collection/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Líneas Base de Gestión de Proyectos usando Aspose.Tasks
 
 ## Introducción
@@ -152,10 +148,3 @@ R: Sí, puede comparar fechas de línea base con fechas reales programáticament
 **Última actualización:** 2026-03-19  
 **Probado con:** Aspose.Tasks para .NET (última versión)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

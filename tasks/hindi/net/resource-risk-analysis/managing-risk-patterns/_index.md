@@ -7,10 +7,6 @@ weight: 23
 url: /hi/net/resource-risk-analysis/managing-risk-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में MS प्रोजेक्ट जोखिम पैटर्न का प्रबंधन करना
 
 ## परिचय
@@ -126,9 +122,3 @@ analysisResult.SaveReport(DataDir + "AnalysisReport_out.pdf");
 ### Q5: क्या Aspose.Tasks के लिए कोई परीक्षण संस्करण उपलब्ध है?
 
  उत्तर: हाँ, आप Aspose.Tasks के निःशुल्क परीक्षण का उपयोग कर सकते हैं[वेबसाइट](https://releases.aspose.com/) खरीदारी करने से पहले इसकी विशेषताओं का पता लगाएं।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -18,9 +18,7 @@ Also need to translate "## Quick Answers" to "## Réponses rapides". Ensure bull
 
 Now produce final content with all translations, preserving shortcodes and code placeholders.
 
-Let's craft final answer.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Let's craft final answer.
 
 # Implémenter le rappel d'enregistrement de page dans Aspose.Tasks
 
@@ -153,10 +151,3 @@ R : Vous pouvez visiter le [forum Aspose.Tasks](https://forum.aspose.com/c/tas
 **Dernière mise à jour :** 2026-03-16  
 **Testé avec :** Aspose.Tasks 24.12 for .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

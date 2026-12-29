@@ -65,10 +65,6 @@ url: /hu/java/resource-management/set-resource-properties/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erőforrás hozzáadása MS Projecthez és díj beállítása az Aspose.Tasks-ben
 
 ## Bevezetés
@@ -170,11 +166,3 @@ A: Teljes licencet vásárolhat a [purchase page](https://purchase.aspose.com/bu
 - [Hogyan hozzunk létre erőforrásokat – Erőforrás-kezelés az Aspose.Tasks for Java-val](/tasks/java/resource-management/)
 - [Erőforrás hozzáadása projekthez az Aspose.Tasks for Java-val](/tasks/java/resource-management/create-resources/)
 - [Hogyan adjunk hozzá erőforrást projekthez és kezeljük a szintelési késleltetés tulajdonságait az Aspose.Tasks-ben](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /zh-hant/java/task-properties/critical-effort-driven-tasks/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.Tasks 管理關鍵與工作量驅動的任務
 
 在現代專案管理中，**manage critical tasks java** 是開發人員每日面對的挑戰，因為他們需要在處理工作量驅動的工作項目時，保持進度表的正確。Aspose.Tasks for Java 為您提供一種簡潔、程式化的方式，讓您能夠辨識、檢查並更新關鍵與工作量驅動的任務，而無需手動操作試算表。
@@ -179,11 +175,3 @@ for (Task tsk : collector.getTasks()) {
 - [MS Project 關鍵路徑 – Aspose.Tasks Java 教學](/tasks/java/project-management/critical-path/)
 - [在 Aspose.Tasks 中建立專案管理任務相依性](/tasks/java/task-links/create-task-link/)
 - [專案管理 Java：使用 Aspose.Tasks 計算任務完成百分比](/tasks/java/task-properties/percentage-complete-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/view-wbs-code-configuration/wbs-code-masks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين كود WBS خطوة بخطوة في Aspose.Tasks .NET
 
 ## مقدمة
@@ -97,9 +93,3 @@ project.Save(DataDir + @"AddWBSCodes_out.xml", SaveFileFormat.Xml);
  نعم، الوثائق الشاملة متوفرة[هنا](https://reference.aspose.com/tasks/net/).
 ### أين يمكنني شراء Aspose.Tasks؟
  شراء Aspose.Tasks[هنا](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

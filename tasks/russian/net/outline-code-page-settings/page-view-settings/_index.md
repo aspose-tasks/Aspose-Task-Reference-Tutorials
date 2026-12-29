@@ -7,10 +7,6 @@ weight: 21
 url: /ru/net/outline-code-page-settings/page-view-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройте параметры просмотра страницы MS Project в Aspose.Tasks
 
 ## Введение
@@ -82,9 +78,3 @@ project.Save(DataDir + "ProjectWithComments_out.pdf", SaveFileFormat.Pdf);
 О: Aspose.Tasks обеспечивает совместимость с Microsoft Project 2003 и более поздними версиями.
 ### Вопрос: Где я могу найти дополнительную помощь или поддержку для Aspose.Tasks?
  О: Вы можете посетить[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15) для любых вопросов или проблем, с которыми вы столкнулись во время использования.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

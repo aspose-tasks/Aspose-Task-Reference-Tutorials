@@ -7,10 +7,6 @@ weight: 15
 url: /id/net/tasks-project-management/field-helper/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Integrasi Proyek MS Pembantu Lapangan di Aspose.Tasks
 
 ## Perkenalan
@@ -80,9 +76,3 @@ J: Ya, Aspose.Tasks untuk .NET dirancang untuk bekerja dengan berbagai versi Mic
 ### Q5: Di mana saya dapat membeli lisensi Aspose.Tasks untuk .NET?
 
  J: Anda dapat membeli lisensi Aspose.Tasks untuk .NET dari situs web Aspose[Di Sini](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

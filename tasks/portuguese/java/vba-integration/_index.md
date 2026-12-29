@@ -10,10 +10,6 @@ url: /pt/java/vba-integration/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Macros VBA Java – Integração VBA
 
 ## Introdução
@@ -84,12 +80,6 @@ Pronto para desbloquear todo o potencial do Aspose.Tasks for Java com integraç�
 ## Tutoriais de Integração VBA
 ### [Trabalhar com Integração VBA no Aspose.Tasks](./work-with-vba/)
 Aprimore o gerenciamento de projetos com Aspose.Tasks for Java – Liberte a integração VBA para fluxos de trabalho simplificados. Explore agora para um rastreamento de tarefas eficiente!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

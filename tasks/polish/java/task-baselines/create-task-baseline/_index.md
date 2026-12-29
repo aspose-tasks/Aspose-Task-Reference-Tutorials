@@ -50,10 +50,6 @@ url: /pl/java/task-baselines/create-task-baseline/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać zadanie do projektu w Javie i ustawić baseline
 
 ## Wprowadzenie
@@ -163,11 +159,3 @@ Postępując zgodnie z tymi krokami, nauczyłeś się **dodawać zadanie do proj
 - [Jak utworzyć projekt aspose.tasks – Ustaw nowe atrybuty zadania](/tasks/java/project-file-operations/set-attributes-new-tasks/)
 - [Jak ustawić czas trwania baseline w Aspose.Tasks dla Javy](/tasks/java/task-baselines/task-baseline-duration/)
 - [Tworzenie zadań Aspose Java – Właściwości zadania](/tasks/java/task-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

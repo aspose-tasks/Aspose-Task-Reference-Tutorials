@@ -8,10 +8,6 @@ url: /java/task-properties/update-task-data/
 date: 2026-03-03
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Task Data to MPP Format in Aspose.Tasks
 
 ## Introduction
@@ -149,13 +145,6 @@ A: Visit the support forum [Aspose.Tasks support forum](https://forum.aspose.com
 ### Q: Do you offer temporary licenses for testing purposes?
 A: Yes, you can obtain a temporary license [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-
-
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-03-03  
@@ -163,10 +152,3 @@ A: Yes, you can obtain a temporary license [temporary license page](https://purc
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

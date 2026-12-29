@@ -7,10 +7,6 @@ weight: 22
 url: /th/net/project-management-integration/project-server-credentials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการข้อมูลประจำตัวเซิร์ฟเวอร์โครงการ MS ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -89,9 +85,3 @@ foreach (var info in list)
 ตอบ: ใช่ Aspose.Tasks สำหรับ .NET มีตัวเลือกการให้สิทธิ์การใช้งานที่ยืดหยุ่น รวมถึงสิทธิ์การใช้งานชั่วคราวสำหรับการทดลองและสิทธิ์การใช้งานเต็มรูปแบบสำหรับการใช้งานเชิงพาณิชย์
 ### ถาม: ฉันจะขอความช่วยเหลือหรือสนับสนุน Aspose.Tasks for .NET ได้ที่ไหน
  ตอบ: หากมีข้อสงสัยหรือความช่วยเหลือเกี่ยวกับ Aspose.Tasks สำหรับ .NET คุณสามารถไปที่ฟอรัมสนับสนุนได้ที่[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15).## ซอร์สโค้ดที่สมบูรณ์
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

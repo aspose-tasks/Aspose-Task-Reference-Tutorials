@@ -7,10 +7,6 @@ weight: 19
 url: /net/rate-recurring-tasks/split-part-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Collect MS Project of Split Parts in Aspose.Tasks
 
 ## Introduction
@@ -72,10 +68,3 @@ A: Yes, you can obtain a free trial version from [here](https://releases.aspose.
 A: Temporary licenses can be acquired from [here](https://purchase.aspose.com/temporary-license/) for short-term usage.
 ### Q: Where can I seek help or support regarding Aspose.Tasks?
 A: You can visit the Aspose.Tasks forum [here](https://forum.aspose.com/c/tasks/15) to seek assistance from the community or Aspose support team.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

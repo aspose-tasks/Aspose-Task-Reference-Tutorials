@@ -46,10 +46,6 @@ url: /pl/java/task-links/define-link-type/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić typy połączeń w Aspose.Tasks dla Javy
 
 ## Wprowadzenie
@@ -156,11 +152,3 @@ O: Tak. Użyj `new Project("file.mpp")`, aby wczytać pliki MPP i pracować z ic
 - [Utwórz połączenie zadania między projektami w Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
 - [Ustaw datę rozpoczęcia projektu i zarządzaj zadaniami nadrzędnymi i podrzędnymi w Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Wczytaj plik MPP w Javie – zarządzaj właściwościami projektu przy użyciu Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

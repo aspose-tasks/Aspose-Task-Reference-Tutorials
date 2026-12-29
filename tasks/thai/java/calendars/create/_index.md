@@ -78,10 +78,6 @@ url: /th/java/calendars/create/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มปฏิทินใน MS Project ด้วย Aspose.Tasks for Java
 
 ## บทนำ
@@ -189,17 +185,8 @@ A: ฟอรั่มชุมชนของ Aspose.Tasks เป็นแหล
 **ทดสอบด้วย:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **ผู้เขียน:** Aspose  
 
-
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีกำหนดวันทำงานในปฏิทิน MS Project – Aspose.Tasks Java](/tasks/java/calendars/)
 - [วิธีตั้งค่าปฏิทินโครงการ Java ด้วย Aspose.Tasks](/tasks/java/calendars/properties/)
 - [สร้างข้อยกเว้นปฏิทินแบบกำหนดเองด้วย Aspose.Tasks for Java](/tasks/java/calendar-exceptions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

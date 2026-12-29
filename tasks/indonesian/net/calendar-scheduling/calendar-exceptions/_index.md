@@ -13,10 +13,6 @@ url: /id/net/calendar-scheduling/calendar-exceptions/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Pengecualian Kalender dengan Aspose.Tasks
 
 ## Pendahuluan
@@ -193,10 +189,3 @@ Kami telah menelusuri siklus lengkap operasi **menghapus pengecualian kalender**
 **Last Updated:** 2026-04-13  
 **Diuji Dengan:** Aspose.Tasks for .NET (latest release)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

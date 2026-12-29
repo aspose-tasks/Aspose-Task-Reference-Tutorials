@@ -10,10 +10,6 @@ url: /tr/net/advanced-features/assignment-baseline/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proje Temel Çizgisini Ayarlama – Aspose.Tasks'te Atama Temel Çizgisini Yönetme
 
 ## Introduction
@@ -136,13 +132,6 @@ A: Evet, geliştiriciler Aspose.Tasks web sitesinde kapsamlı dokümantasyon, ö
 
 **Q: Aspose.Tasks for .NET için bir deneme sürümü mevcut mu?**  
 A: Evet, geliştiriciler [buradan](https://releases.aspose.com/) Aspose.Tasks for .NET'in ücretsiz deneme sürümünü edinebilir; böylece satın alma kararı vermeden önce özelliklerini ve yeteneklerini değerlendirebilirler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

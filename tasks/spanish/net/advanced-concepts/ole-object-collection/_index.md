@@ -12,9 +12,7 @@ weight: 23
 
 .
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Extraer archivos incrustados de objetos OLE en Aspose.Tasks
 
@@ -132,10 +130,3 @@ R: Puede buscar soporte y hacer preguntas en el foro de Aspose.Tasks [here](http
 **Última actualización:** 2026-03-14  
 **Probado con:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

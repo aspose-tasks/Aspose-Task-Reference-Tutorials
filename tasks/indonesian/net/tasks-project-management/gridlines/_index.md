@@ -7,10 +7,6 @@ weight: 23
 url: /id/net/tasks-project-management/gridlines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Garis Kisi di Proyek MS untuk Aspose.Tasks
 
 ## Perkenalan
@@ -119,9 +115,3 @@ J: Ya, Aspose.Tasks untuk .NET menawarkan dokumentasi dan dukungan ekstensif unt
 ### Q5: Apakah ada versi uji coba yang tersedia untuk Aspose.Tasks untuk .NET?
 
  A: Ya, Anda dapat mengunduh versi uji coba gratis[Aspose.Tugas untuk .NET dari](https://forum.aspose.com/c/tasks/15). untuk menjelajahi fitur-fiturnya sebelum melakukan pembelian.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

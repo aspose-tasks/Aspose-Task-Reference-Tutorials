@@ -74,10 +74,6 @@ url: /ar/java/currency-properties/read-properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على رمز العملة java باستخدام Aspose.Tasks
 
 ## مقدمة
@@ -202,11 +198,3 @@ System.out.println("Process completed Successfully");
 - [رمز العملة java – كيفية الإعداد في مشاريع Aspose.Tasks](/tasks/java/currency-properties/set-properties/)
 - [خصائص مشروع java – استخراج رمز العملة من MPP باستخدام Aspose.Tasks for Java](/tasks/java/currency/currency-symbols/)
 - [إدارة رموز العملة Java باستخدام Aspose.Tasks](/tasks/java/currency/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /zh-hant/java/project-data-reading/read-specific-gantt-chart-data/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中匯出甘特圖為 PDF – 提取特定資料
 
 ## 簡介
@@ -213,8 +209,6 @@ A: 在完成任何修改後，呼叫 `project.save("output.mpp");` 以將變更�
 **測試環境：** Aspose.Tasks for Java 24.12  
 **作者：** Aspose  
 
-
-
 ```java
 import com.aspose.tasks.DateLabel;
 import com.aspose.tasks.DayType;
@@ -286,11 +280,3 @@ System.out.println("BottomTimescaleTier.Count: " + view.getBottomTimescaleTier()
 - [如何使用 Aspose.Tasks 將專案儲存為 PDF – 匯出指南](/tasks/java/project-file-operations/save-as-pdf/)
 - [建立專案 PDF – 自訂甘特圖時間刻度](/tasks/java/project-file-operations/set-time-scale-count/)
 - [匯出專案為 PDF 並縮小任務清單與頁腳之間的間距 – Aspose.Tasks](/tasks/java/project-file-operations/reduce-gap-tasks-list-footer/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

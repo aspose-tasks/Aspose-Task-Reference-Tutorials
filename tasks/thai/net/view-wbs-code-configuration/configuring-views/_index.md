@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/view-wbs-code-configuration/configuring-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้มุมมองโครงการ Microsoft ด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -84,9 +80,3 @@ Aspose.Tasks ได้รับการออกแบบมาเพื่อ 
  เจาะลึกเอกสารประกอบของ Aspose.Tasks อย่างแน่นอน[ที่นี่](https://reference.aspose.com/tasks/net/) สำหรับตัวเลือกการปรับแต่งขั้นสูง
 ### ฉันจะซื้อ Aspose.Tasks สำหรับ .NET ได้ที่ไหน
  คุณสามารถซื้อห้องสมุดได้[ที่นี่](https://purchase.aspose.com/buy) เพื่อประสบการณ์การจัดการโครงการที่ราบรื่น
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

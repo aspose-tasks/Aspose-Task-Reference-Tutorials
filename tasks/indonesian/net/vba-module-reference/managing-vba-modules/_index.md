@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/vba-module-reference/managing-vba-modules/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Modul VBA di Aspose.Tasks
 
 ## Perkenalan
@@ -80,9 +76,3 @@ Sangat! Aspose.Tasks menyediakan metode untuk tidak hanya membaca tetapi juga me
 Ya, Anda dapat mengakses uji coba gratis[Di Sini](https://releases.aspose.com/).
 ### Bagaimana saya bisa mendapatkan dukungan atau mencari bantuan untuk masalah apa pun terkait Aspose.Tasks?
 Jangan ragu untuk mengunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) untuk dukungan masyarakat.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /ja/java/resource-assignments/assignment-budget/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用した Java の割り当て予算管理
 
 ## はじめに
@@ -181,11 +177,3 @@ A: 予算値は数値として保存されます。表示前にコード内で�
 - [Aspose.Tasks を使用したコスト差異の計算と割り当てコストの管理](/tasks/java/resource-assignments/assignment-cost/)
 - [Aspose.Tasks でのプロジェクト コスト監視 - 残業と作業](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Aspose.Tasks for Java で MS Project のリソース コストを管理](/tasks/java/resource-management/resource-cost/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

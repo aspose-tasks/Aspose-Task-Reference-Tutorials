@@ -7,10 +7,6 @@ weight: 24
 url: /id/net/project-management-integration/project-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyesuaikan Tampilan Proyek MS di Aspose.Tasks
 
 ## Perkenalan
@@ -66,9 +62,3 @@ Anda dapat mengintegrasikan tampilan proyek yang disesuaikan dengan memasukkan A
  Ya, Aspose.Tasks untuk .NET menyediakan dokumentasi dan dukungan komprehensif melaluinya[forum](https://forum.aspose.com/c/tasks/15) Dan[portal dokumentasi](https://reference.aspose.com/tasks/net/).
 ### 5. Bisakah saya mencoba Aspose.Tasks untuk .NET sebelum membeli?
  Ya, Anda dapat memanfaatkan a[uji coba gratis](https://releases.aspose.com/) dari Aspose.Tasks untuk .NET untuk mengevaluasi fitur dan kemampuannya sebelum membuat keputusan pembelian.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

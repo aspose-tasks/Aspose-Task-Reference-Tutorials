@@ -7,10 +7,6 @@ weight: 33
 url: /tr/net/time-recurrence-configuration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Zaman Yapılandırması ve Yinelenme Modelleri
 
 ## giriiş
@@ -64,9 +60,3 @@ Aspose.Tasks for .NET'te çalışma haftalarını zahmetsizce nasıl yapılandı
 Aspose.Tasks for .NET'te çalışma haftalarını nasıl özelleştireceğinizi öğrenin. Kişiselleştirilmiş proje takvimleri oluşturmak için adım adım kılavuz. Şimdi İndirin!
 ### [Aspose.Tasks'ta Yıllık Yinelenme Modellerini Yapılandırma](./yearly-recurrence-patterns/)
 Aspose.Tasks for .NET'te yıllık yineleme modellerini yapılandırmayı öğrenin. Bu adım adım kılavuzla proje yönetimi becerilerinizi geliştirin.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

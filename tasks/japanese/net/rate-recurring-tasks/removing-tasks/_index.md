@@ -7,10 +7,6 @@ weight: 15
 url: /ja/net/rate-recurring-tasks/removing-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用した MS Project タスクの削除
 
 ## 導入
@@ -81,9 +77,3 @@ A: Aspose.Tasks は、操作を取り消すための堅牢な機能を提供し�
 A: もちろん、Aspose.Tasks は複雑なプロジェクト構造を包括的にサポートしており、タスク、リソース、その他のプロジェクト要素を簡単に操作できます。
 ### Q: Aspose.Tasks の試用版はありますか?
  A: はい、Aspose.Tasks の無料試用版を次のサイトからダウンロードできます。[ここ](https://releases.aspose.com/tasks/net/)購入する前にその機能を調べてください。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /tr/java/calendars/read-work-weeks/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MS takviminden Aspose.Tasks ile çalışma haftalarını okuma
 
 ## Giriş
@@ -182,16 +178,8 @@ C: Aspose topluluk forumu en iyi yerdir: [Aspose.Tasks forum](https://forum.aspo
 **Test Edilen Sürüm:** Aspose.Tasks for Java 24.12 (yazım zamanındaki en son)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.Tasks for Java ile projeye takvim ekleme](/tasks/java/calendars/create/)
 - [Aspose.Tasks ile Takvim İstisnalarını Getirme – asp tasks java tutorial](/tasks/java/calendar-exceptions/retrieve/)
 - [MS Project'te Takvim Ayarlama ve Hafta Günlerini Tanımlama Aspose.Tasks ile](/tasks/java/calendars/define-weekdays/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -14,10 +14,6 @@ url: /id/java/project-management/print-task-exceptions/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Proyek ke PDF dan Tangani Pengecualian Penulisan Tugas di Aspose.Tasks
 
 ## Pendahuluan
@@ -129,10 +125,3 @@ try {
 **Terakhir Diperbarui:** 2026-04-24  
 **Diuji Dengan:** Aspose.Tasks Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

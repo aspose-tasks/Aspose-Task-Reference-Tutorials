@@ -54,10 +54,6 @@ url: /id/java/project-data-reading/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sambungkan ke Project Online dan baca file MS Project di Java
 
 ## Pendahuluan
@@ -179,10 +175,3 @@ A: Dapatkan objek `Table`, lalu iterasi koleksi `Rows`-nya. Untuk dataset yang s
 - [Cara mendapatkan bidang tabel dan membaca data tabel di Aspose.Tasks](/tasks/java/project-data-reading/read-table-data/)
 - [Cara Membaca Data Definisi Grup di Aspose.Tasks](/tasks/java/project-data-reading/read-group-definition/)
 - [Cara Membaca File MPP di Java – Tutorial Aspose Tasks](/tasks/java/project-data-reading/read-password-protected/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

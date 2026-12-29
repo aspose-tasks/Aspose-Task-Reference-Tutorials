@@ -51,10 +51,6 @@ url: /de/java/resource-assignments/stop-resume-assignment/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Ressourcenzuweisungen in Java stoppt – Fortsetzen mit Aspose.Tasks
 
 ## Einführung
@@ -170,9 +166,3 @@ Durch Befolgen dieser Schritte wissen Sie jetzt **wie man Ressourcenzuweisungen 
 - [Ressourcenzuweisungen in Aspose.Tasks erstellen](/tasks/java/resource-assignments/create-resource-assignments/)
 - [Kostenabweichung berechnen und Zuweisungskosten mit Aspose.Tasks verwalten](/tasks/java/resource-assignments/assignment-cost/)
 - [Notizen zu Ressourcenzuweisungen in Aspose.Tasks hinzufügen](/tasks/java/resource-assignments/resource-assignment-notes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

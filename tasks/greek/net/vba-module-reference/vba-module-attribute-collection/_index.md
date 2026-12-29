@@ -7,10 +7,6 @@ weight: 12
 url: /el/net/vba-module-reference/vba-module-attribute-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατακτήστε τα χαρακτηριστικά της μονάδας VBA στο Aspose.Tasks
 
 ## Εισαγωγή
@@ -69,9 +65,3 @@ foreach (var attribute in module.Attributes)
  Α: Ναι, μπορείτε να έχετε πρόσβαση σε μια δωρεάν δοκιμή[εδώ](https://releases.aspose.com/).
 ### Ε: Πού μπορώ να αναζητήσω υποστήριξη για το Aspose.Tasks για .NET;
  Α: Επισκεφθείτε το[Aspose.Tasks φόρουμ](https://forum.aspose.com/c/tasks/15) για υποστήριξη.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

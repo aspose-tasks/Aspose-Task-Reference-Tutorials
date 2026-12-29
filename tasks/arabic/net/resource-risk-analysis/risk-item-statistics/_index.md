@@ -7,10 +7,6 @@ weight: 21
 url: /ar/net/resource-risk-analysis/risk-item-statistics/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إحصائيات لعناصر المخاطرة في Aspose.Tasks
 
 ## مقدمة
@@ -96,9 +92,3 @@ Console.WriteLine("Maximum: {0}", statistics.Maximum);
 بالتأكيد! فريق الدعم المخصص لدينا متاح بسهولة على[Aspose.منتدى المهام](https://forum.aspose.com/c/tasks/15) لمساعدتك في أي استفسارات أو تحديات قد تواجهها أثناء رحلة التنفيذ.
 ### هل تقدمون تراخيص مؤقتة للمشاريع قصيرة المدى؟
  نعم، إذا كنت بحاجة إلى Aspose.Tasks لمشروع قصير المدى، فيمكنك الاستفادة من خدماتنا المريحة[ترخيص مؤقت](https://purchase.aspose.com/temporary-license/) خيار لتلبية احتياجات الترخيص الخاصة بك دون أي التزامات طويلة الأجل.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

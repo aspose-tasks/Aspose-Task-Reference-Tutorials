@@ -7,10 +7,6 @@ weight: 23
 url: /ar/net/resource-risk-analysis/managing-risk-patterns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة أنماط مخاطر مشروع MS في Aspose.Tasks
 
 ## مقدمة
@@ -126,9 +122,3 @@ analysisResult.SaveReport(DataDir + "AnalysisReport_out.pdf");
 ### س5: هل هناك نسخة تجريبية متاحة لـ Aspose.Tasks؟
 
  ج: نعم، يمكنك الوصول إلى النسخة التجريبية المجانية من Aspose.Tasks من الموقع[موقع إلكتروني](https://releases.aspose.com/) لاستكشاف ميزاته قبل إجراء عملية الشراء.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

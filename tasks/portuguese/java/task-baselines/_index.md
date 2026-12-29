@@ -64,10 +64,6 @@ url: /pt/java/task-baselines/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linhas de base de tarefas
 
 ## Introdução
@@ -190,11 +186,3 @@ Aprenda a gerenciar eficientemente linhas de base de tarefas no MS Project usand
 - [Baseline de Gerenciamento de Projetos – Agendamento de Tarefas com Aspose.Tasks](/tasks/java/task-baselines/baseline-task-scheduling/)
 - [Como Definir Duração da Linha de Base no Aspose.Tasks for Java](/tasks/java/task-baselines/task-baseline-duration/)
 - [Criar Projeto MPP Java – Alterar Progresso da Tarefa com Aspose.Tasks](/tasks/java/task-properties/change-progress/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

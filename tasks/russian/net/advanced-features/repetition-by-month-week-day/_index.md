@@ -13,10 +13,6 @@ url: /ru/net/advanced-features/repetition-by-month-week-day/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить повторяемость в Aspose.Tasks (Месяц, Неделя, День)
 
 ## Введение
@@ -150,10 +146,3 @@ A5: Вы можете обратиться к подробной [докумен
 **Last Updated:** 2026-04-01  
 **Tested With:** Aspose.Tasks 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -28,9 +28,7 @@ Finally backtop button shortcode.
 
 Make sure to keep all shortcodes exactly.
 
-Now produce final content.{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+Now produce final content.
 
 # Görev Ekleyin Projeye ve Süreleri Aspose.Tasks ile Yönetin
 
@@ -157,10 +155,3 @@ C: API bir `ArgumentOutOfRangeException` fırlatır. Sonucun pozitif kalmasını
 **Last Updated:** 2026-02-20  
 **Tested With:** Aspose.Tasks for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

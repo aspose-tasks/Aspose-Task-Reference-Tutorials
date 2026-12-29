@@ -7,10 +7,6 @@ weight: 17
 url: /nl/net/text-view-configuration/usage-views/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruiksweergaven configureren in Aspose.Tasks
 
 ## Invoering
@@ -78,9 +74,3 @@ Gefeliciteerd! U hebt met succes gebruiksweergaven geconfigureerd in Aspose.Task
  Ja, ontdek de gratis proefperiode[hier](https://releases.aspose.com/).
 ### Vraag: Heeft u ondersteuning nodig of heeft u vragen?
  Bezoek het ondersteuningsforum[hier](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /zh-hant/java/project-management/number-of-pages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Tasks 計算頁數
 
 ## 介紹
@@ -130,10 +126,3 @@ A: 當然可以，您可從 [website](https://releases.aspose.com/) 取得免費
 **Last Updated:** 2026-04-24  
 **Tested With:** Aspose.Tasks 24.12 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

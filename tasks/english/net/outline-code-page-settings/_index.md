@@ -7,10 +7,6 @@ weight: 25
 url: /net/outline-code-page-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks Outline Code and Page Settings
 
 ## Introduction
@@ -77,9 +73,3 @@ Learn how to adjust page margins in Microsoft Project files using Aspose.Tasks f
 Learn how to configure MS Project page settings using Aspose.Tasks for .NET. Customize orientation, size, and more with simple steps.
 ### [Customize MS Project Page View Settings in Aspose.Tasks](./page-view-settings/)
 Learn how to configure page view settings in Aspose.Tasks for .NET to tailor the printing format of your Microsoft Project documents.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

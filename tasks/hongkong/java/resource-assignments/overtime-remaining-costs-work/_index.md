@@ -62,10 +62,6 @@ url: /zh-hant/java/resource-assignments/overtime-remaining-costs-work/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Tasks 監控加班與工作成本
 
 在本教學中，您將學習 **如何監控加班** 及工作成本，使用 Aspose.Tasks for Java。我們將示範載入 MPP 檔案、遍歷資源指派，並擷取加班、剩餘工作與成本資料，讓您能確保專案按時完成且符合預算。
@@ -193,15 +189,8 @@ A：您可從 [here](https://purchase.aspose.com/buy) 購買授權。
 **測試環境：** Aspose.Tasks for Java 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.Tasks for Java 管理 MS Project 資源成本](/tasks/java/resource-management/resource-cost/)
 - [如何計算成本差異與管理指派成本（使用 Aspose.Tasks）](/tasks/java/resource-assignments/assignment-cost/)
 - [使用 Aspose.Tasks for Java 為專案新增資源](/tasks/java/resource-management/create-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

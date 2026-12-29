@@ -7,10 +7,6 @@ weight: 18
 url: /vi/net/resource-risk-analysis/risk-analysis-results/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích rủi ro hiệu quả với Aspose.Tasks
 
 ## Giới thiệu
@@ -95,9 +91,3 @@ Trả lời: Có, Aspose.Tasks hỗ trợ các phân phối xác suất khác nh
 Trả lời: Chắc chắn, Aspose.Tasks cho phép tùy chỉnh rộng rãi các cài đặt phân tích rủi ro để phù hợp với các kịch bản dự án đa dạng.
 ### Câu hỏi: Người dùng Aspose.Tasks có được hỗ trợ kỹ thuật không?
  Đáp: Có, người dùng có thể tiếp cận hỗ trợ kỹ thuật toàn diện thông qua[Diễn đàn Aspose.Tasks](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

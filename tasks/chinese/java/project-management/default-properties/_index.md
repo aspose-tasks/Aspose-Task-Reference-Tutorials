@@ -36,10 +36,6 @@ url: /zh/java/project-management/default-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载 MPP 文件 Java – 使用 Aspose.Tasks 管理项目属性
 
 ## 介绍
@@ -159,15 +155,8 @@ A: 您可以在 [purchase page](https://purchase.aspose.com/temporary-license/) 
 **已测试：** Aspose.Tasks for Java 24.12（撰写时的最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Tasks for Java 设置 MS Project 项目开始日期](/tasks/java/project-properties/write-project-info/)
 - [如何使用 Aspose.Tasks for Java 设置项目日历](/tasks/java/calendars/properties/)
 - [如何创建 MPP 文件 – 使用 Aspose.Tasks 创建并保存空项目为 MPP 格式](/tasks/java/project-configuration/create-save-mpp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

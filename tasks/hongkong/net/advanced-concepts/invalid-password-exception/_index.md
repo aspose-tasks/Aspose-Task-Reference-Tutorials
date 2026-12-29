@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-concepts/invalid-password-exception/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Tasks 中處理無效密碼例外
 
 在本指南中，您將學習 **如何在使用 Aspose.Tasks for .NET 時處理無效密碼例外**。例外是開發過程中的常見情況，但正確處理它們能讓您的應用程式保持穩定，使用者也能獲得更好的體驗。當專案檔案受到密碼保護時，Aspose.Tasks 會拋出 `InvalidPasswordException`。我們將一步步說明如何優雅地捕捉並管理此情況。
@@ -133,10 +129,3 @@ A：是的，同樣的 `try/catch` 模式在所有受支援的 .NET 執行環境
 **最後更新：** 2026-03-08  
 **測試版本：** Aspose.Tasks 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

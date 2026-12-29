@@ -56,10 +56,6 @@ url: /sv/java/calendars/properties/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man redigerar MS Project-kalender i Java med Aspose.Tasks
 
 ## Introduktion
@@ -194,11 +190,3 @@ A: Ja, Aspose erbjuder dedikerade forum, e‑postsupport och omfattande dokument
 - [Skapa projektkalender Java – Aspose.Tasks för Java‑guide](/tasks/java/)
 - [Läs in projektfiler i Java och hantera projekt‑egenskaper](/tasks/java/project-management/default-properties/)
 - [Ställ in projektets startdatum i MS Project med Aspose.Tasks för Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

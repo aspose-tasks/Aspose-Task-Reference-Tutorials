@@ -7,10 +7,6 @@ weight: 17
 url: /ru/java/task-properties/handle-priorities/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка приоритетов задач в Aspose.Tasks
 
 ## Введение
@@ -62,9 +58,3 @@ for (Task tsk : collector.getTasks()) {
  Да, вы можете получить временные лицензии[здесь](https://purchase.aspose.com/temporary-license/).
 ### Вопрос: Где я могу найти подробную документацию?
  Обратитесь к документации[здесь](https://reference.aspose.com/tasks/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

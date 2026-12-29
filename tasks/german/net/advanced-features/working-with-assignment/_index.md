@@ -7,10 +7,6 @@ weight: 13
 url: /de/net/advanced-features/working-with-assignment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeiten mit Zuweisungen in Aspose.Tasks
 
 ## Einführung
@@ -115,9 +111,3 @@ A4: Ja, wie in diesem Tutorial gezeigt, können Sie je nach Projektanforderungen
 ### F5: Wo finde ich Unterstützung für Aspose.Tasks-bezogene Abfragen?
 
 A5: Unterstützung finden Sie auf der[Aspose.Tasks-Forum](https://forum.aspose.com/c/tasks/15) wo Experten und Community-Mitglieder aktiv an Diskussionen teilnehmen.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

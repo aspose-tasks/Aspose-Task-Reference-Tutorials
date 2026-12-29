@@ -7,10 +7,6 @@ weight: 25
 url: /hi/net/tasks-project-management/grouping-tasks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ कुशल एमएस प्रोजेक्ट टास्क ग्रुपिंग
 
 ## परिचय
@@ -90,9 +86,3 @@ foreach (var criterion in group.GroupCriteria)
 बिल्कुल, Aspose.Tasks सेल रंग, फ़ॉन्ट और शैलियों सहित समूहीकृत कार्यों की उपस्थिति को अनुकूलित करने के विकल्प प्रदान करता है।
 ### मुझे .NET के लिए Aspose.Tasks के लिए समर्थन कहां मिल सकता है?
  आप .NET के लिए Aspose.Tasks के लिए समर्थन और सहायता पा सकते हैं[Aspose.कार्य मंच](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

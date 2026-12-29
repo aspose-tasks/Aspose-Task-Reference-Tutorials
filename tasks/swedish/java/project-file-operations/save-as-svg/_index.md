@@ -9,10 +9,6 @@ url: /sv/java/project-file-operations/save-as-svg/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så exporterar du MPP till SVG i Java
 
 ## Export MPP till SVG – Introduktion
@@ -119,10 +115,3 @@ Du vet nu hur du **exporterar MPP till SVG** i Java och effektivt **sparar proje
 **Senast uppdaterad:** 2026-03-27  
 **Testad med:** Aspose.Tasks för Java 24.10  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

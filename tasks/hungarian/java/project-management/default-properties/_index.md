@@ -39,10 +39,6 @@ url: /hu/java/project-management/default-properties/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MPP fájl betöltése Java – Projekt tulajdonságok kezelése az Aspose.Tasks segítségével
 
 ## Bevezetés
@@ -162,15 +158,8 @@ Ebben az útmutatóban bemutattuk, hogyan **load MPP file Java** projekteket tö
 **Tesztelve a következővel:** Aspose.Tasks for Java 24.12 (latest at time of writing)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Projekt kezdő dátum beállítása MS Projectben az Aspose.Tasks for Java használatával](/tasks/java/project-properties/write-project-info/)
 - [Hogyan állítsuk be a projekt naptárát az Aspose.Tasks for Java segítségével](/tasks/java/calendars/properties/)
 - [Hogyan hozzunk létre MPP fájlt – Üres projekt létrehozása és mentése MPP formátumban az Aspose.Tasks segítségével](/tasks/java/project-configuration/create-save-mpp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

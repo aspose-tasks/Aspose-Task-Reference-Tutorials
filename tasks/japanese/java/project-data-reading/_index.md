@@ -51,10 +51,6 @@ url: /ja/java/project-data-reading/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Project Online に接続し、Java で MS Project ファイルを読み取る
 
 ## はじめに
@@ -175,10 +171,3 @@ A: `Table` オブジェクトを取得し、その `Rows` コレクションを�
 - [Aspose.Tasks でテーブル フィールドを取得し、テーブル データを読み取る方法](/tasks/java/project-data-reading/read-table-data/)
 - [Aspose.Tasks でグループ定義データを読み取る方法](/tasks/java/project-data-reading/read-group-definition/)
 - [Java で MPP ファイルを読み取る方法 – Aspose Tasks チュートリアル](/tasks/java/project-data-reading/read-password-protected/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

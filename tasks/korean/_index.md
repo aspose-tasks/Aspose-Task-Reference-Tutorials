@@ -52,10 +52,6 @@ url: /ko/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks를 사용한 프로젝트 PDF 내보내기 튜토리얼
 
 프로젝트를 PDF로 내보내는 것은 Microsoft Project 일정의 읽기 전용 보기를 이해관계자와 공유하는 가장 일반적인 방법 중 하나입니다. 이 가이드에서는 **export project to PDF with Aspose.Tasks**를 단일 API 호출로 수행하는 방법, 이 기능이 기업 보고에 왜 중요한지, 그리고 .NET, Java, C++ 등 언어별 심화 튜토리얼을 어디서 찾을 수 있는지 알아봅니다. 또한 **add VBA module**, **set task recurrence**, **manage project licenses**와 같은 관련 작업도 다루어 제품 기능을 전체적으로 파악할 수 있도록 합니다.
@@ -82,9 +78,8 @@ Aspose.Tasks를 사용하면 Microsoft Project를 설치하지 않고도 읽기 
 아래에서는 기본 파일 생성부터 고급 PDF 내보내기 시나리오까지 모든 과정을 안내하는 튜토리얼 모음이 정리되어 있습니다.
 
 ### Aspose.Tasks for .NET 튜토리얼
-{{% alert color="primary" %}}
-Aspose.Tasks for .NET와 함께 프로젝트 관리의 숙련도를 높이는 여정을 시작하세요. 이 포괄적인 튜토리얼 시리즈에서는 기본 저장 옵션부터 고급 기능, 캘린더 및 일정 작업, 프로젝트 관리 기법 등에 이르는 다양한 주제를 깊이 있게 다룹니다. 숙련된 전문가이든 이제 시작하는 초보이든, 이 단계별 가이드는 Aspose.Tasks for .NET의 복잡성을 탐색하고 프로젝트 관리 기술과 효율성을 향상시킬 수 있도록 도와줍니다. 함께 Aspose.Tasks의 전체 잠재력을 열어봅시다!
-{{% /alert %}}
+> [!NOTE]
+> Aspose.Tasks for .NET와 함께 프로젝트 관리의 숙련도를 높이는 여정을 시작하세요. 이 포괄적인 튜토리얼 시리즈에서는 기본 저장 옵션부터 고급 기능, 캘린더 및 일정 작업, 프로젝트 관리 기법 등에 이르는 다양한 주제를 깊이 있게 다룹니다. 숙련된 전문가이든 이제 시작하는 초보이든, 이 단계별 가이드는 Aspose.Tasks for .NET의 복잡성을 탐색하고 프로젝트 관리 기술과 효율성을 향상시킬 수 있도록 도와줍니다. 함께 Aspose.Tasks의 전체 잠재력을 열어봅시다!
 
 - [Aspose.Tasks 고급 기능](./net/advanced-features/)
 - [Aspose.Tasks 캘린더 및 일정 관리](./net/calendar-scheduling/)
@@ -104,9 +99,8 @@ Aspose.Tasks for .NET와 함께 프로젝트 관리의 숙련도를 높이는 �
 - [Aspose.Tasks 라이선스 관리](./net/license-management/)
 
 ### Aspose.Tasks for Java 튜토리얼
-{{% alert color="primary" %}}
-향상된 Java 프로젝트 관리의 관문에 오신 것을 환영합니다! Aspose.Tasks for Java와 함께 여정을 시작하세요. 포괄적인 튜토리얼과 예제가 프로젝트 워크플로우를 다루는 방식을 재정의합니다. 캘린더 예외 마스터링부터 원활한 VBA 통합까지, 모든 수준의 개발자를 위한 풍부한 리소스를 준비했습니다. 프로젝트 관리의 복잡성을 깊이 탐구하고 단계별 안내를 제공하여 Aspose.Tasks for Java의 전체 잠재력을 열어드립니다. 프로젝트를 최적화하고 워크플로우를 간소화하며 Java 개발 역량을 향상시킬 준비를 하세요!
-{{% /alert %}}
+> [!NOTE]
+> 향상된 Java 프로젝트 관리의 관문에 오신 것을 환영합니다! Aspose.Tasks for Java와 함께 여정을 시작하세요. 포괄적인 튜토리얼과 예제가 프로젝트 워크플로우를 다루는 방식을 재정의합니다. 캘린더 예외 마스터링부터 원활한 VBA 통합까지, 모든 수준의 개발자를 위한 풍부한 리소스를 준비했습니다. 프로젝트 관리의 복잡성을 깊이 탐구하고 단계별 안내를 제공하여 Aspose.Tasks for Java의 전체 잠재력을 열어드립니다. 프로젝트를 최적화하고 워크플로우를 간소화하며 Java 개발 역량을 향상시킬 준비를 하세요!
 
 - [캘린더 예외](./java/calendar-exceptions/)
 - [캘린더](./java/calendars/)
@@ -187,10 +181,3 @@ A: PDF 옵션에서 “Risk Analysis” 뷰를 활성화하면 API가 일정과 
 **마지막 업데이트:** 2026-11-06  
 **테스트 환경:** Aspose.Tasks 24.11 (모든 지원 플랫폼)  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

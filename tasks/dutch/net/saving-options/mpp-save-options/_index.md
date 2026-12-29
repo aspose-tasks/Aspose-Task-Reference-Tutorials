@@ -7,10 +7,6 @@ weight: 12
 url: /nl/net/saving-options/mpp-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bewaar moeiteloos MS-projectopties voor Aspose.Tasks
 
 ## Invoering
@@ -73,9 +69,3 @@ Voor technische assistentie kunt u het Aspose.Tasks-forum bezoeken[hier](https:/
  Met een tijdelijke licentie kunt u Aspose.Tasks voor .NET zonder enige beperking evalueren. U kunt een tijdelijke licentie verkrijgen via[hier](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik een gelicentieerde versie van Aspose.Tasks voor .NET kopen?
  U kunt een gelicentieerde versie van Aspose.Tasks voor .NET aanschaffen bij[hier](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

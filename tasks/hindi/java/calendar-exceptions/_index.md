@@ -72,10 +72,6 @@ url: /hi/java/calendar-exceptions/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks for Java के साथ कैलेंडर अपवाद कैसे बनाएं
 
 ## परिचय
@@ -171,10 +167,3 @@ Aspose.Tasks for Java का उपयोग करके MS Project से क�
 **अंतिम अपडेट:** 2026-11-06  
 **परीक्षित संस्करण:** Aspose.Tasks for Java 24.11  
 **लेखक:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

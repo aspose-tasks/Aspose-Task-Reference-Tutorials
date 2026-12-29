@@ -7,10 +7,6 @@ weight: 16
 url: /nl/net/view-wbs-code-configuration/wbs-sequences/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WBS-reeksen beheersen met Aspose.Tasks voor .NET
 
 ## Invoering
@@ -80,9 +76,3 @@ Absoluut! Aspose.Tasks biedt flexibiliteit bij het definiëren van WBS-codes op 
  Bezoek de[Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) om verbinding te maken met de gemeenschap en hulp te zoeken.
 ### Zijn er tijdelijke licenties beschikbaar?
  Ja, u kunt een[tijdelijke licentie](https://purchase.aspose.com/temporary-license/) voor testdoeleinden.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

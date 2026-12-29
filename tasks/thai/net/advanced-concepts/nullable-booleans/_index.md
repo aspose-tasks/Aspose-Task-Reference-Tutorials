@@ -25,10 +25,6 @@ Be careful with Thai punctuation.
 
 Proceed.
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการใช้ Nullable Booleans ใน Aspose.Tasks
 
 ในบทแนะนำนี้เราจะอธิบาย **วิธีการใช้ nullable** booleans เมื่อทำงานกับ Aspose.Tasks .NET API. Nullable booleans ให้สถานะได้สามแบบ—`true`, `false`, หรือ *undefined*—ซึ่งเป็นประโยชน์อย่างยิ่งสำหรับการตั้งค่าระดับโครงการที่อาจไม่ได้ระบุอย่างชัดเจน คุณจะได้เห็นวิธีการสร้าง, แปลง, และ **ตั้งค่า nullable boolean** รวมถึงเหตุผลว่าการจัดการ nullable booleans อย่างถูกต้องสามารถป้องกันพฤติกรรมที่ไม่คาดคิดในแอปพลิเคชันการจัดตารางของคุณได้อย่างไร
@@ -191,10 +187,3 @@ Console.WriteLine("Bool 2: {0} Hash Code 1: {1}", bool2.ToString(), bool2.GetHas
 **อัปเดตล่าสุด:** 2026-03-14  
 **ทดสอบด้วย:** Aspose.Tasks for .NET (latest release)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /hu/net/advanced-features/baseline-types/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Aspose.Tasks különböző típusú bázisvonalai
 
 ## Bevezetés
@@ -108,10 +104,3 @@ A: Igen, a weboldalon elérhető ingyenes próba segítségével felfedezheti az
 **Utoljára frissítve:** 2026-04-30  
 **Tesztelve:** Aspose.Tasks for .NET (legújabb stabil kiadás)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

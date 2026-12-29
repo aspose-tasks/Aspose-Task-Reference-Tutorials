@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/tasks-project-management/earned-value-method-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks के साथ अर्जित मूल्य एमएस प्रोजेक्ट विधियों में महारत हासिल करें
 
 ## परिचय
@@ -59,9 +55,3 @@ project.Set(Prj.DefaultTaskEVMethod, EarnedValueMethodType.PercentComplete);
  उत्तर: हां, .NET के लिए Aspose.Tasks के लिए अस्थायी लाइसेंस उपलब्ध हैं। आप उन्हें यहां से प्राप्त कर सकते हैं:[अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 ### प्रश्न: मैं .NET के लिए Aspose.Tasks कहां से खरीद सकता हूं?
  उ: आप वेबसाइट से .NET के लिए Aspose.Tasks खरीद सकते हैं:[खरीदना](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

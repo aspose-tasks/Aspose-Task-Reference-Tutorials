@@ -57,10 +57,6 @@ url: /fr/java/resource-assignments/deal-with-variances/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment gérer les écarts de projet avec Aspose.Tasks pour Java
 
 ## Introduction
@@ -168,15 +164,8 @@ R : Oui, vous pouvez profiter d’un essai gratuit d’Aspose.Tasks depuis [ic
 **Testé avec :** Aspose.Tasks 24.12 for Java  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Suivi des coûts du projet avec Aspose.Tasks - Heures supplémentaires et Travail](/tasks/java/resource-assignments/overtime-remaining-costs-work/)
 - [Gestion des coûts des ressources MS Project avec Aspose.Tasks pour Java](/tasks/java/resource-management/resource-cost/)
 - [Définir la date de début du projet dans MS Project à l’aide d’Aspose.Tasks pour Java](/tasks/java/project-properties/write-project-info/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

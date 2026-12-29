@@ -7,10 +7,6 @@ weight: 17
 url: /id/net/outline-code-page-settings/outline-value-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelola Nilai Garis Besar Proyek MS dengan Aspose.Tasks
 
 ## Perkenalan
@@ -114,9 +110,3 @@ J: Anda dapat menerapkan mekanisme penanganan kesalahan seperti blok coba-tangka
 J: Ya, Aspose.Tasks menyediakan API ekstensif untuk menyesuaikan tampilan dan perilaku nilai kerangka sesuai dengan kebutuhan Anda.
 ### T: Di mana saya dapat menemukan sumber daya tambahan dan dukungan untuk Aspose.Tasks?
  A: Anda dapat mengunjungi[Forum Aspose.Tugas](https://forum.aspose.com/c/tasks/15) untuk dukungan komunitas dan menjelajahi[dokumentasi](https://reference.aspose.com/tasks/net/) untuk informasi mendetail tentang API dan fitur.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

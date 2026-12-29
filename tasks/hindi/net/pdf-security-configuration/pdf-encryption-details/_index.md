@@ -7,10 +7,6 @@ weight: 11
 url: /hi/net/pdf-security-configuration/pdf-encryption-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks में एमएस प्रोजेक्ट पीडीएफ एन्क्रिप्शन विवरण कॉन्फ़िगर करें
 
 ## परिचय
@@ -74,9 +70,3 @@ project.Save(DataDir + "EncryptedProject.pdf", options);
 उत्तर: हालाँकि Aspose.Tasks द्वारा कोई विशिष्ट सीमाएँ नहीं लगाई गई हैं, लेकिन बेहतर सुरक्षा के लिए मजबूत पासवर्ड का उपयोग करने की अनुशंसा की जाती है।
 ### प्रश्न: क्या एन्क्रिप्टेड पीडीएफ को प्रोग्रामेटिक रूप से डिक्रिप्ट किया जा सकता है?
 उत्तर: Aspose.Tasks एन्क्रिप्टेड पीडीएफ के साथ काम करने के लिए एपीआई प्रदान करता है, जो उचित क्रेडेंशियल का उपयोग करके डिक्रिप्शन की अनुमति देता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

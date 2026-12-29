@@ -7,10 +7,6 @@ weight: 17
 url: /id/net/tasks-project-management/filter-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelola Filter Proyek MS secara Efisien dengan Aspose.Tasks
 
 ## Perkenalan
@@ -108,9 +104,3 @@ J: Tentu saja! Aspose.Tasks memungkinkan pengembang membuat filter khusus yang d
 J: Ya, Aspose.Tasks menawarkan dokumentasi ekstensif, tutorial, dan forum dukungan khusus untuk membantu pengembang di setiap langkah implementasi proyek mereka.
 ### T: Apakah ada versi uji coba yang tersedia untuk Aspose.Tasks?
 J: Ya, pengembang dapat mengakses Aspose.Tasks versi uji coba gratis untuk menjelajahi fitur-fiturnya sebelum membuat keputusan pembelian.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

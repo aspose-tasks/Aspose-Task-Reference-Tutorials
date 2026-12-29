@@ -54,10 +54,6 @@ url: /sv/java/project-data-reading/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anslut till Project Online och läs MS Project-filer i Java
 
 ## Introduktion
@@ -179,10 +175,3 @@ A: Hämta `Table`‑objektet, iterera sedan över dess `Rows`‑samling. För st
 - [Hur man får tabellfält och läser tabelldata i Aspose.Tasks](/tasks/java/project-data-reading/read-table-data/)
 - [Hur man läser gruppdefinitionsdata i Aspose.Tasks](/tasks/java/project-data-reading/read-group-definition/)
 - [Hur man läser MPP‑filer i Java – Aspose Tasks‑handledning](/tasks/java/project-data-reading/read-password-protected/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

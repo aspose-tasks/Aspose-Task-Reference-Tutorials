@@ -7,10 +7,6 @@ weight: 22
 url: /th/net/resource-risk-analysis/risk-item-statistics-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รวบรวมสถิติรายการความเสี่ยงของโครงการ MS ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -94,9 +90,3 @@ foreach (var statistic in statistics)
 ตอบ: ได้ Aspose.Tasks มอบความยืดหยุ่นในการกำหนดการตั้งค่าการวิเคราะห์ความเสี่ยงเพื่อให้เหมาะกับความต้องการและสถานการณ์เฉพาะของโครงการของคุณ
 ### ถาม: มีการสนับสนุนทางเทคนิคสำหรับผู้ใช้ Aspose.Tasks หรือไม่
  ตอบ: ได้ ผู้ใช้ Aspose.Tasks สามารถเข้าถึงการสนับสนุนด้านเทคนิคผ่าน Aspose[ฟอรั่ม](https://forum.aspose.com/c/tasks/15)ซึ่งพวกเขาสามารถถามคำถาม รายงานปัญหา และโต้ตอบกับชุมชนได้
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

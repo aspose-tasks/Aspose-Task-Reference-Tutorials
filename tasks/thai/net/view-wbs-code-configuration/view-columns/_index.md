@@ -7,10 +7,6 @@ weight: 12
 url: /th/net/view-wbs-code-configuration/view-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้คอลัมน์มุมมองโครงการ MS ด้วย Aspose.Tasks สำหรับ .NET
 
 ## การแนะนำ
@@ -86,9 +82,3 @@ project.Save(OutDir + "WorkWithViewColumn_out.pdf", options);
  ตอบ:`MyTextStyleCallback` คลาสสาธิตวิธีปรับแต่งสไตล์ข้อความเพื่อการแสดงภาพที่ดีขึ้นในมุมมองเฉพาะ
 ### ถาม: ฉันจะหาแหล่งข้อมูลเพิ่มเติมและเอกสารประกอบสำหรับ Aspose.Tasks ได้ที่ไหน
  ตอบ: โปรดดูที่[เอกสารประกอบ Aspose.Tasks](https://reference.aspose.com/tasks/net/) สำหรับคำแนะนำและแหล่งข้อมูลเชิงลึก
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

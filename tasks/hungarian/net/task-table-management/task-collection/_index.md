@@ -7,10 +7,6 @@ weight: 18
 url: /hu/net/task-table-management/task-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feladatgyűjtemények kezelése az Aspose.Tasks alkalmazásban
 
 ## Bevezetés
@@ -101,9 +97,3 @@ Teljesen! Az Aspose.Tasks sokoldalú exportálási lehetőségeket kínál, bele
  Igen, itt találhat támogatást és kapcsolatba léphet a közösséggel[Aspose.Tasks fórum](https://forum.aspose.com/c/tasks/15).
 ### Kaphatok ideiglenes licencet az Aspose.Tasks számára?
  Igen, kaphat ideiglenes engedélyt[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

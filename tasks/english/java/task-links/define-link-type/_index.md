@@ -48,10 +48,6 @@ url: /java/task-links/define-link-type/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set link types in Aspose.Tasks for Java
 
 ## Introduction
@@ -158,11 +154,3 @@ A: It does. Use `new Project("file.mpp")` to load MPP files and work with their 
 - [Create Cross-Project Task Link in Aspose.Tasks](/tasks/java/task-links/create-cross-project-task-link/)
 - [Set Project Start Date and Manage Parent and Child Tasks in Aspose.Tasks](/tasks/java/task-properties/parent-child-tasks/)
 - [Load MPP File Java - Manage Project Properties with Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

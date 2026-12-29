@@ -7,10 +7,6 @@ weight: 27
 url: /th/net/tasks-project-management/group-criteria/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการเกณฑ์กลุ่มโครงการ MS ใน Aspose.Tasks
 
 ## การแนะนำ
@@ -84,9 +80,3 @@ Aspose.Tasks ได้รับการปรับให้เหมาะส�
 ใช่ Aspose.Tasks รองรับแพลตฟอร์ม .NET หลายแพลตฟอร์ม รวมถึง .NET Framework, .NET Core และ .NET Standard
 ### มีฟอรัมชุมชนสำหรับ Aspose.Tasks ที่ฉันสามารถขอความช่วยเหลือได้หรือไม่?
  ใช่ คุณสามารถเยี่ยมชม[ฟอรั่ม Aspose.Tasks](https://forum.aspose.com/c/tasks/15) เพื่อถามคำถาม แบ่งปันความรู้ และทำงานร่วมกับผู้ใช้รายอื่น
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

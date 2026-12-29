@@ -41,10 +41,6 @@ url: /ar/java/project-file-operations/reduce-gap-tasks-list-footer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير المشروع إلى PDF وتقليل الفجوة بين قائمة المهام وتذييل الصفحة في Aspose.Tasks
 
 ## مقدمة
@@ -189,8 +185,3 @@ A: تقوم Aspose.Tasks ببث البيانات ويمكنها معالجة م�
 - [حفظ المشروع كصورة – تنسيق 24bppRgb مع Aspose.Tasks](/tasks/java/project-file-operations/render-data-format-24bppRgb/)
 - [حفظ المشروع كقالب، CSV، ونص مع Aspose.Tasks for Java](/tasks/java/project-file-operations/save-csv-text-template/)
 - [كيفية إنشاء ملف MPP – إنشاء وحفظ مشروع فارغ بصيغة MPP مع Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

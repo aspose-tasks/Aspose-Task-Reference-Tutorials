@@ -7,10 +7,6 @@ weight: 15
 url: /id/net/time-recurrence-configuration/work-units/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Penanganan Satuan Kerja di Aspose.Tugas
 
 ## Perkenalan
@@ -63,9 +59,3 @@ Kesimpulannya, Aspose.Tasks untuk .NET memberdayakan pengembang untuk menangani 
  Dapatkan lisensi sementara untuk Aspose.Tasks dengan mengunjungi[halaman lisensi sementara](https://purchase.aspose.com/temporary-license/).
 ### Apa manfaat yang ditawarkan Aspose.Tasks untuk menangani unit kerja?
 Aspose.Tasks menyediakan serangkaian fungsi yang kuat untuk bekerja dengan unit kerja, memungkinkan kontrol yang tepat atas jadwal proyek, alokasi sumber daya, dan manajemen proyek secara keseluruhan.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /cs/net/project-management-integration/project-server-credentials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa přihlašovacích údajů serveru MS Project v Aspose.Tasks
 
 ## Úvod
@@ -89,9 +85,3 @@ Odpověď: Aspose.Tasks for .NET nabízí komplexní podporu pro přístup a man
 Odpověď: Ano, Aspose.Tasks for .NET nabízí flexibilní možnosti licencování, včetně dočasných licencí pro zkušební účely a úplných licencí pro komerční použití.
 ### Otázka: Kde mohu hledat pomoc nebo podporu pro Aspose.Tasks pro .NET?
  Odpověď: Máte-li jakékoli dotazy nebo pomoc týkající se Aspose.Tasks pro .NET, můžete navštívit fórum podpory na adrese[Fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/15).## Kompletní zdrojový kód
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 13
 url: /it/net/outline-code-page-settings/outline-code-definition-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Raccolta di definizioni di codice struttura in Aspose.Tasks .NET
 
 ## introduzione
@@ -89,9 +85,3 @@ R: Se la definizione di un codice di struttura è di sola lettura, non sarà pos
 R: Aspose.Tasks per .NET non impone limitazioni specifiche sul numero di definizioni di codice di struttura che è possibile aggiungere a un progetto. Tuttavia, considerare le implicazioni sulle prestazioni quando si lavora con un numero elevato di definizioni.
 ### D: Posso utilizzare le definizioni del codice di struttura per raggruppare le attività in base a criteri personalizzati?
 R: Sì, le definizioni del codice di contorno ti consentono di classificare le attività in base a criteri personalizzati, fornendo flessibilità nell'organizzazione dei dati del progetto.## Codice sorgente completo
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

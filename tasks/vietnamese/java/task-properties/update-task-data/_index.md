@@ -9,10 +9,6 @@ url: /vi/java/task-properties/update-task-data/
 weight: 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật dữ liệu nhiệm vụ sang định dạng MPP trong Aspose.Tasks
 
 ## Giới thiệu
@@ -149,13 +145,6 @@ A: Truy cập diễn đàn hỗ trợ [tại đây](https://forum.aspose.com/c/t
 
 ### Q: Bạn có cung cấp giấy phép tạm thời cho mục đích thử nghiệm không?
 A: Có, bạn có thể nhận giấy phép tạm thời [tại đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,10 +7,6 @@ weight: 23
 url: /th/net/project-management-integration/project-server-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการเซิร์ฟเวอร์โครงการ MS ด้วย Aspose.Tasks
 
 ## การแนะนำ
@@ -77,9 +73,3 @@ manager.CreateNewProject(project, options);
 ตอบ: ได้ Aspose.Tasks ช่วยให้คุณสามารถสร้างรายงานแบบกำหนดเองโดยอัตโนมัติตามข้อมูลโปรเจ็กต์ อำนวยความสะดวกในการติดตามและวิเคราะห์โปรเจ็กต์ที่มีประสิทธิภาพ
 ### ถาม: ฉันสามารถลองใช้ Aspose.Tasks ก่อนซื้อได้หรือไม่
  ตอบ: ได้ คุณสามารถสำรวจความสามารถของ Aspose.Tasks ได้ด้วยการเข้าถึงรุ่นทดลองใช้ฟรีจาก[เว็บไซต์](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

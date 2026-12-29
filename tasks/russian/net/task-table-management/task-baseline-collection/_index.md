@@ -7,10 +7,6 @@ weight: 17
 url: /ru/net/task-table-management/task-baseline-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сбор базовых показателей задач в Aspose.Tasks
 
 ## Введение
@@ -74,9 +70,3 @@ for (var i = 0; i < baselines.Count; i++)
 А: Абсолютно! У вас есть полный контроль над форматированием при печати базовых данных, что позволяет адаптировать его к вашим конкретным требованиям.
 ### Вопрос: Куда я могу обратиться за помощью, если у меня возникнут проблемы или возникнут дополнительные вопросы?
  А: Посетите[Форум Aspose.Tasks](https://forum.aspose.com/c/tasks/15) за целенаправленную поддержку и помощь сообществу.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 18
 url: /net/task-table-management/task-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Managing Task Collections in Aspose.Tasks
 
 ## Introduction
@@ -101,10 +97,3 @@ You can set task dependencies using the `TaskLink` class provided by Aspose.Task
 Yes, you can find support and engage with the community at [Aspose.Tasks Forum](https://forum.aspose.com/c/tasks/15).
 ### Can I obtain a temporary license for Aspose.Tasks?
 Yes, you can get a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ url: /sv/java/project-file-operations/custom-views/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till vy i projekt med Aspose.Tasks
 
 ## Introduktion
@@ -195,11 +191,3 @@ A: Ja, du kan få hjälp från andra utvecklare och Aspose‑personalen i [Aspos
 - [Hur man skapar MPP‑fil – Skapa & spara tomt projekt i MPP‑format med Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Ställ in datakatalog för Gantt‑diagramvy i Aspose.Tasks](/tasks/java/project-configuration/configure-gantt-chart/)
 - [Läs in MPP‑fil Java – Hantera projektegenskaper med Aspose.Tasks](/tasks/java/project-management/default-properties/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

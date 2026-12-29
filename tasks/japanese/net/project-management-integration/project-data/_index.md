@@ -7,10 +7,6 @@ weight: 16
 url: /ja/net/project-management-integration/project-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Tasks を使用したプロジェクト データのマスタリング
 
 ## 導入
@@ -98,9 +94,3 @@ A: もちろん、Aspose.Tasks は他の .NET ライブラリとシームレス�
 A: はい、Aspose.Tasks には、プロジェクトのタイムラインとリソース使用率の最適化に役立つ高度なスケジュール アルゴリズムが含まれています。
 ### Q: Aspose.Tasks ユーザー向けのコミュニティ フォーラムはありますか?
  A: はい、役立つリソースを見つけたり、他の Aspose.Tasks ユーザーと交流したりできます。[Aspose.Task フォーラム](https://forum.aspose.com/c/tasks/15).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

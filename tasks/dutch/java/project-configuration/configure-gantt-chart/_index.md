@@ -85,10 +85,6 @@ url: /nl/java/project-configuration/configure-gantt-chart/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een activiteit te maken en de gegevensdirectory in te stellen met Aspose.Tasks voor Java
 
 ## Inleiding
@@ -234,11 +230,3 @@ U weet nu **hoe u een activiteit maakt**, de gegevensdirectory instellen, een aa
 - [Hoe een leeg projectbestand te maken in Aspose.Tasks (MS Project)](/tasks/java/project-configuration/create-empty-project-file/)
 - [Hoe een MPP‑bestand te maken – Leeg project maken en opslaan in MPP‑formaat met Aspose.Tasks](/tasks/java/project-configuration/create-save-mpp/)
 - [Hoe een project te maken met Aspose.Tasks – Nieuwe taak‑attributen instellen](/tasks/java/project-file-operations/set-attributes-new-tasks/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

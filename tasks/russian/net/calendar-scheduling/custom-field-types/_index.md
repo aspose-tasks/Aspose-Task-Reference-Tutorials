@@ -64,10 +64,6 @@ url: /ru/net/calendar-scheduling/custom-field-types/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить пользовательские типы полей в Aspose.Tasks
 
 ## Введение
@@ -165,15 +161,8 @@ project.ExtendedAttributes.Add(definition);
 **Тестировано с:** Aspose.Tasks 24.12 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебные материалы
 
 - [Мастер определения расширенных атрибутов MS Project в Aspose.Tasks](/tasks/net/tasks-project-management/extended-attribute-definition-collection/)
 - [Работа с расширенными атрибутами MS Project с помощью Aspose.Tasks](/tasks/net/tasks-project-management/working-with-extended-attributes/)
 - [Интеграция Field Helper MS Project в Aspose.Tasks](/tasks/net/tasks-project-management/field-helper/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -60,10 +60,6 @@ url: /hu/java/resource-management/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre erőforrásokat az MS Projectben az Aspose.Tasks for Java segítségével
 
 ## Bevezetés
@@ -221,14 +217,8 @@ Az Aspose.Tasks for Java elsajátítása ezen oktatóanyagok segítségével biz
 **Tesztelt környezet:** Aspose.Tasks for Java (legújabb 2026 kiadás)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [MS Project erőforrás költségek kezelése Aspose.Tasks for Java](/tasks/java/resource-management/resource-cost/)
 - [Hogyan számítsuk ki a költségeltérést és kezeljük a feladatkiosztási költségeket az Aspose.Tasks segítségével](/tasks/java/resource-assignments/assignment-cost/)
 - [Hogyan adjunk hozzá erőforrást a projekthez és kezeljük a szintezési késleltetés tulajdonságait az Aspose.Tasks-ben](/tasks/java/resource-assignments/leveling-delay-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

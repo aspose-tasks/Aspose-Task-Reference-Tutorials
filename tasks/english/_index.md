@@ -54,10 +54,6 @@ url: /
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export project to PDF with Aspose.Tasks tutorial
 
 Exporting a project to PDF is one of the most common ways to share a read‑only view of your Microsoft Project schedule with stakeholders. In this guide you’ll discover how **export project to PDF with Aspose.Tasks** using a single API call, why the feature matters for enterprise reporting, and where you can find deeper, language‑specific tutorials for .NET, Java, C++, and more. We’ll also touch on related tasks such as **add VBA module**, **set task recurrence**, and **manage project licenses** so you get a full picture of the product’s capabilities.
@@ -84,9 +80,8 @@ Aspose.Tasks lets you generate read‑only schedules without installing Microsof
 Below you’ll find curated collections of tutorials that walk you through everything from basic file creation to advanced PDF export scenarios.
 
 ### Aspose.Tasks for .NET tutorials
-{{% alert color="primary" %}}
-Embark on a journey of mastery in project management with Aspose.Tasks for .NET. In this comprehensive series of tutorials, we delve into the intricacies of this powerful tool, covering a spectrum of topics from basic saving options to advanced features, calendar and scheduling tasks, project management techniques, and beyond. Whether you're a seasoned professional or just starting, these step‑by‑step guides will empower you to navigate the complexities of Aspose.Tasks for .NET, enhancing your skills and efficiency in project management. Let's unlock the full potential of Aspose.Tasks together!
-{{% /alert %}}
+> [!NOTE]
+> Embark on a journey of mastery in project management with Aspose.Tasks for .NET. In this comprehensive series of tutorials, we delve into the intricacies of this powerful tool, covering a spectrum of topics from basic saving options to advanced features, calendar and scheduling tasks, project management techniques, and beyond. Whether you're a seasoned professional or just starting, these step‑by‑step guides will empower you to navigate the complexities of Aspose.Tasks for .NET, enhancing your skills and efficiency in project management. Let's unlock the full potential of Aspose.Tasks together!
 
 These are links to some useful resources:
  
@@ -108,9 +103,8 @@ These are links to some useful resources:
 - [Aspose.Tasks License Management](./net/license-management/)
 
 ### Aspose.Tasks for Java tutorials
-{{% alert color="primary" %}}
-Welcome to the gateway of enhanced Java project management! Embark on a journey with Aspose.Tasks for Java, where our comprehensive tutorials and examples redefine the way you handle project workflows. From mastering calendar exceptions to seamless VBA integration, we've curated a wealth of resources to empower developers of all levels. Join us as we delve into the intricacies of project management, offering step‑by‑step guidance and unlocking the full potential of Aspose.Tasks for Java. Get ready to optimize your projects, streamline workflows, and elevate your Java development skills!
-{{% /alert %}}
+> [!NOTE]
+> Welcome to the gateway of enhanced Java project management! Embark on a journey with Aspose.Tasks for Java, where our comprehensive tutorials and examples redefine the way you handle project workflows. From mastering calendar exceptions to seamless VBA integration, we've curated a wealth of resources to empower developers of all levels. Join us as we delve into the intricacies of project management, offering step‑by‑step guidance and unlocking the full potential of Aspose.Tasks for Java. Get ready to optimize your projects, streamline workflows, and elevate your Java development skills!
 
 These are links to some useful resources:
 
@@ -195,10 +189,3 @@ A: Enable the “Risk Analysis” view in the PDF options; the API will render t
 **Last updated:** 2026-11-06  
 **Tested with:** Aspose.Tasks 24.11 (all supported platforms)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
