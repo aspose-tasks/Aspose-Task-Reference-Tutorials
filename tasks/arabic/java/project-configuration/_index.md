@@ -163,27 +163,17 @@ weight: 26
 
 ## الأسئلة المتكررة
 
-**Can I use Aspose.Tasks to modify existing MPP files?**
-
 **هل يمكنني استخدام Aspose.Tasks لتعديل ملفات MPP الموجودة؟**  
 نعم، تتيح لك الواجهة فتح الملفات الحالية، تعديلها، وإعادة حفظها.
-
-**How do I configure Gantt chart colors and styles?**
 
 **كيف يمكنني تكوين ألوان وأنماط مخطط جانت؟**  
 استخدم الصنف `GanttChartView` لتعيين ألوان الأشرطة، الخطوط، والخصائص البصرية الأخرى.
 
-**What formats can I export a project to besides MPP?**
-
 **ما الصيغ التي يمكنني تصدير المشروع إليها بخلاف MPP؟**  
 يمكنك التصدير إلى PDF وHTML وXML والعديد من الصيغ الأخرى مباشرةً من الواجهة.
 
-**Is it possible to save a project to a byte array for web APIs?**
-
 **هل يمكن حفظ المشروع إلى مصفوفة بايت لاستخدامها في واجهات برمجة التطبيقات الويب؟**  
 بالتأكيد – احفظ المشروع إلى `MemoryStream` ثم استخرج مصفوفة البايت الأساسية.
-
-**Do I need a special license for stream export?**
 
 **هل أحتاج إلى ترخيص خاص لتصدير المشروع إلى تدفق؟**  
 يغطي الترخيص القياسي لـ Aspose.Tasks جميع وظائف التصدير، بما في ذلك عمليات التدفق.

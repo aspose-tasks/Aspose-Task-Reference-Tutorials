@@ -177,42 +177,22 @@ else
 | `project.Save` menghasilkan pengecualian | File terkunci atau Anda tidak memiliki izin menulis. | Tutup semua instance file yang terbuka dan pastikan folder target dapat ditulisi. |
 | Byte konten tampak rusak | Anda membaca seluruh array byte sebagai teks. | Gunakan `Get10Bytes` atau tulis byte ke file untuk memeriksanya dengan penampil yang tepat. |
 
-## Frequently Asked Questions
-
-**Q: Can Aspose.Tasks handle various OLE object formats?**  
+## Pertanyaan yang Sering Diajukan
 
 **T: Bisakah Aspose.Tasks menangani berbagai format objek OLE?**  
-A: Yes, it supports images, Office documents, PDFs, and many other OLE formats.  
-
-**J: Ya, ia mendukung gambar, dokumen Office, PDF, dan banyak format OLE lainnya.**
-
-**Q: Is the API compatible with older Microsoft Project versions?**  
+J: Ya, ia mendukung gambar, dokumen Office, PDF, dan banyak format OLE lainnya.
 
 **T: Apakah API kompatibel dengan versi Microsoft Project yang lebih lama?**  
-A: Absolutely – Aspose.Tasks works with Project files from 2007 through the latest 2023 releases.  
-
-**J: Tentu – Aspose.Tasks bekerja dengan file Project dari 2007 hingga rilis terbaru 2023.**
-
-**Q: How do I remove only specific OLE objects instead of clearing all?**  
+J: Tentu – Aspose.Tasks bekerja dengan file Project dari 2007 hingga rilis terbaru 2023.
 
 **T: Bagaimana cara menghapus hanya objek OLE tertentu saja, bukan menghapus semua?**  
-A: Locate the desired `OleObject` by its `Id` or `Name` and call `project.OleObjects.Remove(oleObject)` before saving.  
-
-**J: Temukan `OleObject` yang diinginkan berdasarkan `Id` atau `Name`-nya dan panggil `project.OleObjects.Remove(oleObject)` sebelum menyimpan.**
-
-**Q: Does clearing OLE objects affect task dependencies or schedules?**  
+J: Temukan `OleObject` yang diinginkan berdasarkan `Id` atau `Name`-nya dan panggil `project.OleObjects.Remove(oleObject)` sebelum menyimpan.
 
 **T: Apakah menghapus objek OLE memengaruhi ketergantungan tugas atau jadwal?**  
-A: No. OLE objects are independent visual elements; removing them does not modify task relationships.  
-
-**J: Tidak. Objek OLE adalah elemen visual yang independen; menghapusnya tidak mengubah hubungan tugas.**
-
-**Q: Where can I find more examples on OLE manipulation?**  
+J: Tidak. Objek OLE adalah elemen visual yang independen; menghapusnya tidak mengubah hubungan tugas.
 
 **T: Di mana saya dapat menemukan contoh lebih lanjut tentang manipulasi OLE?**  
-A: Check the official Aspose.Tasks documentation and the API reference for the `OleObject` and `VisualObjectsPlacements` classes.  
-
-**J: Lihat dokumentasi resmi Aspose.Tasks dan referensi API untuk kelas `OleObject` dan `VisualObjectsPlacements`.**
+J: Lihat dokumentasi resmi Aspose.Tasks dan referensi API untuk kelas `OleObject` dan `VisualObjectsPlacements`.
 
 ## Conclusion
 
