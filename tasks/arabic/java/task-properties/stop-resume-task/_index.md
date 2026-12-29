@@ -9,20 +9,6 @@ url: /ar/java/task-properties/stop-resume-task/
 weight: 30
 ---
 
- Task and Stop Task in Aspose.Tasks" translate to Arabic: "# كيفية استئناف المهمة وإيقاف المهمة في Aspose.Tasks"
-
-Similarly subheadings.
-
-Proceed.
-
-Translate bullet points.
-
-In tables, translate each cell.
-
-Make sure not to translate URLs.
-
-Proceed.
-
 # كيفية استئناف المهمة وإيقاف المهمة في Aspose.Tasks
 
 ## مقدمة
