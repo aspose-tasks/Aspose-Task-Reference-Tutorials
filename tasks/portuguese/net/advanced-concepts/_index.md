@@ -108,6 +108,7 @@ A: O processo de exportação é abortado e a exceção é propagada para o cód
 **Testado com:** Aspose.Tasks 24.11 for .NET  
 **Autor:** Aspose
 
+## Tutoriais de conceitos avançados
 ### [Manipulando o Salvamento de Imagens no Aspose.Tasks](./image-saving/)
 Aprenda a arte de manipular o salvamento de imagens no Aspose.Tasks para .NET usando diretrizes passo a passo. Integre perfeitamente a funcionalidade de salvamento de imagens em suas aplicações .NET.
 
