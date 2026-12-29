@@ -93,10 +93,8 @@ Voordat je aan de tutorial begint, zorg ervoor dat je de volgende voorvereisten 
 Om te beginnen, importeer je de benodigde pakketten in je Java‑project. Dit is cruciaal voor toegang tot de functionaliteiten van Aspose.Tasks.
 
 De `Project`‑klasse is het toegangspunt van Aspose.Tasks dat een volledig projectbestand in het geheugen vertegenwoordigt.  
-```text
 ```java
 import com.aspose.tasks.*;
-```
 ```
 
 ## Hoe taakkoppelingen maken met Aspose.Tasks voor Java?
@@ -106,44 +104,36 @@ Laad of maak een `Project`‑instantie, voeg de benodigde taken toe, en roep ver
 Definieer de map waarin je documenten zijn opgeslagen om ervoor te zorgen dat Aspose.Tasks bestanden correct vindt en verwerkt.
 
 De `java.nio.file.Paths`‑utility helpt je platformonafhankelijke bestands‑paden op te bouwen.  
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Document Directory";
-```
 ```
 
 ### Stap 2: Project en taken initialiseren
 Maak een nieuw project aan en initialiseert taken erin. In dit voorbeeld worden "Task 1" en "Task 2" toegevoegd aan de hoofdtaak.
 
 De `Task`‑klasse vertegenwoordigt een individueel werkitem; elke taak kan een eigen ID, naam en planning hebben.  
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
 Task pred = project.getRootTask().getChildren().add("Task 1");
 Task succ = project.getRootTask().getChildren().add("Task 2");
-```
 ```
 
 ### Stap 3: Taakkoppeling tot stand brengen
 Gebruik de `getTaskLinks()`‑methode om een koppeling tussen twee taken toe te voegen. Dit voorbeeld toont het koppelen van "Task 1" als voorafgaande taak aan "Task 2."
 
 Het `TaskLink`‑object definieert het type afhankelijkheid (Finish‑to‑Start, Start‑to‑Start, enz.) en een optionele vertraging.  
-```text
 ```java
 TaskLink link = project.getTaskLinks().add(pred, succ);
-```
 ```
 
 ### Stap 4: Resultaat weergeven
 Print een bericht dat de succesvolle voltooiing van het proces voor het maken van taakkoppelingen aangeeft. Deze stap is cruciaal voor debugging en verificatie.
 
 Een eenvoudige `System.out.println`‑aanroep bevestigt dat de koppeling zonder fouten is toegevoegd.  
-```text
 ```java
 // Display the result of the conversion.
 System.out.println("Task Link Creation Process Completed Successfully");
-```
 ```
 
 Herhaal deze stappen voor complexere taakkoppelingsscenario's, pas taaknamen aan en stel afhankelijkheden in volgens de vereisten van je project.

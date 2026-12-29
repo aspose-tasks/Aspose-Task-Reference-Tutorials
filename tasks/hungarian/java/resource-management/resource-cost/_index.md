@@ -87,49 +87,40 @@ Töltse be a projektet a `new Project("yourFile.mpp")` paranccsal, majd iterálj
 A `Project` és `Resource` osztályok a belépési pontok a projektadatok kezeléséhez.
 
 A `Project` osztály az Aspose.Tasks felső szintű objektuma, amely egyetlen Microsoft Project fájlt képvisel memóriában.  
-```text
 ```java
 import com.aspose.tasks.Project;
 import com.aspose.tasks.Resource;
 import com.aspose.tasks.Rsc;
-```
 ```
 
 ## 1. lépés: Az adatkönyvtár meghatározása
 
 Először adja meg azt a mappát, amelyik a `.mpp` fájlt tartalmazza. Ez az útvonal lehet abszolút vagy relatív az alkalmazás munkakönyvtárához képest.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 ## 2. lépés: Az MS Project fájl betöltése
 
 A `Project` betölti a fájlt és felépít egy objektummodellt, amelyet lekérdezhet. Az API a fájlt a Microsoft Project telepítése nélkül elemzi, több mint 30 bemeneti formátumot támogatva.
 
-```text
 ```java
 Project prj = new Project(dataDir + "ResourceCosts.mpp");
-```
 ```
 
 ## 3. lépés: Erőforrások bejárása
 
 A `Resource` objektumok személyeket, berendezéseket vagy anyagokat jelölnek, amelyek költségvetést fogyasztanak. A `project.getResources()` gyűjteményen keresztül ciklizálhat, hogy minden egyes erőforráshoz hozzáférjen.
 
-```text
 ```java
 for (Resource res : prj.getResources()) {
-```
 ```
 
 ## 4. lépés: Erőforrás neve és költségeinek ellenőrzése
 
 Minden erőforrás esetén ellenőrizze, hogy a név definiálva van-e, majd olvassa ki a költségmezőket. A `getActualCost()` metódus visszaadja a **tényleges költségmunkát** (ACWP), míg a `getBudgetedCost()` a **költségvetési költség ütemezést** (BCWS/BCWP) adja.
 
-```text
 ```java
 if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.COST));
@@ -137,7 +128,6 @@ if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.BCWS));
     System.out.println(res.get(Rsc.BCWP));
 }
-```
 ```
 
 ## Miért használjuk az Aspose.Tasks for Java-t MPP fájl betöltéséhez?

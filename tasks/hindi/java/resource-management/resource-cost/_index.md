@@ -87,49 +87,40 @@ weight: 18
 `Project` और `Resource` क्लासेज़ प्रोजेक्ट डेटा के साथ काम करने के एंट्री पॉइंट हैं।
 
 `Project` क्लास Aspose.Tasks का टॉप‑लेवल ऑब्जेक्ट है जो मेमोरी में एकल Microsoft Project फ़ाइल का प्रतिनिधित्व करता है।  
-```text
 ```java
 import com.aspose.tasks.Project;
 import com.aspose.tasks.Resource;
 import com.aspose.tasks.Rsc;
-```
 ```
 
 ## चरण 1: डेटा डायरेक्टरी निर्धारित करें
 
 पहले, उस फ़ोल्डर को निर्दिष्ट करें जिसमें आपकी `.mpp` फ़ाइल है। यह पाथ पूर्ण (absolute) या आपके एप्लिकेशन की कार्यशील डायरेक्टरी के सापेक्ष (relative) हो सकता है।
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 ## चरण 2: MS Project फ़ाइल लोड करें
 
 `Project` फ़ाइल को लोड करता है और एक ऑब्जेक्ट मॉडल बनाता है जिसे आप क्वेरी कर सकते हैं। API फ़ाइल को बिना Microsoft Project स्थापित किए पार्स करता है, और 30 से अधिक इनपुट फ़ॉर्मेट का समर्थन करता है।
 
-```text
 ```java
 Project prj = new Project(dataDir + "ResourceCosts.mpp");
-```
 ```
 
 ## चरण 3: संसाधनों के माध्यम से पुनरावृत्ति करें
 
 `Resource` ऑब्जेक्ट्स लोगों, उपकरणों या सामग्री का प्रतिनिधित्व करते हैं जो बजट का उपभोग करते हैं। आप `project.getResources()` कलेक्शन के माध्यम से लूप करके प्रत्येक को एक्सेस कर सकते हैं।
 
-```text
 ```java
 for (Resource res : prj.getResources()) {
-```
 ```
 
 ## चरण 4: संसाधन नाम और लागत जांचें
 
 प्रत्येक संसाधन के लिए, सुनिश्चित करें कि नाम परिभाषित है, फिर लागत फ़ील्ड पढ़ें। `getActualCost()` मेथड **वास्तविक लागत कार्य** (ACWP) लौटाता है, जबकि `getBudgetedCost()` आपको **बजटेड लागत शेड्यूल** (BCWS/BCWP) देता है।
 
-```text
 ```java
 if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.COST));
@@ -137,7 +128,6 @@ if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.BCWS));
     System.out.println(res.get(Rsc.BCWP));
 }
-```
 ```
 
 ## MPP फ़ाइल लोड करने के लिए Aspose.Tasks for Java का उपयोग क्यों करें?

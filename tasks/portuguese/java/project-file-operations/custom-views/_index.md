@@ -75,7 +75,6 @@ As classes `GanttChartView`, `MPPSaveOptions` e relacionadas vivem no namespace 
 `Project` é a classe principal que representa um arquivo MS Project.  
 `View` é a classe base para todos os tipos de visualização.  
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -86,12 +85,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## Etapa 1: Configurar o Projeto
 Crie uma nova instância `Project` ou carregue um arquivo existente. Esse objeto contém todos os dados do projeto, incluindo tarefas, recursos e visualizações. `Prj` fornece chaves constantes para propriedades do projeto, como o nome do projeto.
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -99,27 +96,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## Etapa 2: Criar Visualização
 `GanttChartView` é a representação da Aspose.Tasks de um diagrama de Gantt clássico. Ela permite controlar colunas, estilos de barra, escalas de tempo e muito mais.
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## Etapa 3: Personalizar Propriedades da Visualização *(definir propriedades da visualização)*
 Aqui você pode ajustar finamente a aparência da visualização: definir a primeira coluna visível, definir cores de barra e ajustar a granularidade da escala de tempo. `setShowInMenu(boolean)` determina se a visualização aparecerá no menu do MS Project. `setHighlightFilter(boolean)` indica se o filtro será destacado para a visualização.
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### Como Mostrar o Menu de Visualização
@@ -128,34 +120,28 @@ Chamar `view.setShowInMenu(true)` garante que a visualização recém‑criada a
 ## Etapa 4: Ajustar Configurações da Visualização
 Configurações avançadas, como layout de página, opções de impressão e larguras de coluna, são definidas nesta etapa. O ajuste adequado garante que os relatórios impressos correspondam à visualização na tela.
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## Etapa 5: Adicionar Visualização ao Projeto *(adicionar visualização personalizada java)*
 Depois de configurar a visualização, adicione‑a à coleção `Views` do projeto. `getViews()` retorna a coleção de visualizações no projeto. Esta etapa realmente **adiciona visualização ao projeto**, tornando‑a parte da estrutura interna do arquivo.
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## Etapa 6: Salvar Projeto *(salvar visualização do projeto)*
 Ao persistir o projeto, você deve instruir o Aspose.Tasks a gravar os dados da visualização. A classe `MPPSaveOptions` controla esse comportamento. `setWriteViewData(boolean)` indica ao gravador que deve incorporar as definições de visualização.
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### Por que Salvar a Visualização do Projeto é Importante
@@ -164,14 +150,12 @@ Definir `options.setWriteViewData(true)` instrui o Aspose.Tasks a incorporar a d
 ## Etapa 7: Verificar Propriedades da Visualização
 Após salvar, você pode recarregar o projeto e verificar se a visualização aparece corretamente na UI e se todas as propriedades (colunas, estilos de barra, etc.) foram mantidas.
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## Casos de Uso Comuns

@@ -89,12 +89,10 @@ Sebelum kita mulai, pastikan Anda memiliki hal‑hal berikut:
 `com.aspose.tasks` menyediakan API inti untuk menangani file Project, sementara `java.io` menyediakan utilitas sistem file.  
 Kelas `Project` adalah objek tingkat atas Aspose.Tasks yang mewakili satu file Microsoft Project dalam memori. Kelas `Project` mewakili file Microsoft Project yang dimuat ke memori. Impor namespace yang diperlukan sebelum Anda mulai bekerja dengan API.
 
-```text
 ```java
 import java.io.IOException;
 import com.aspose.tasks.Project;
 import com.aspose.tasks.SaveFileFormat;
-```
 ```
 
 ## Panduan Langkah‑per‑Langkah
@@ -105,28 +103,22 @@ Muat file `.mpp` Anda dengan `new Project("yourfile.mpp")` dan segera panggil `p
 #### Langkah 1: Tentukan Jalur Direktori Data
 Tetapkan folder tempat file `.mpp` Anda berada. Ganti placeholder dengan jalur aktual Anda. String `dataDir` memberi tahu API di mana menemukan file sumber dan di mana menulis buku kerja Excel yang dihasilkan.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 #### Langkah 2: Muat File Proyek
 Buat instance `Project` dengan memuat file `.mpp` yang ingin Anda konversi. Kelas `Project` mewakili file Microsoft Project dalam memori, memungkinkan manipulasi lebih lanjut atau ekspor langsung.
 
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
-```
 ```
 
 #### Langkah 3: Simpan Proyek sebagai XLSX
 Akhirnya, ekspor proyek yang dimuat ke buku kerja Excel. Enum `SaveFileFormat` menentukan format file output; `SaveFileFormat.Xlsx` memberi tahu Aspose.Tasks untuk menghasilkan file `.xlsx` modern, secara efektif **mengonversi file MPP ke XLSX**. Anda juga dapat menentukan `SaveOptions` untuk menyesuaikan lebar kolom atau menyertakan hanya tabel tertentu.
 
-```text
 ```java
 project.save(dataDir + "project1.xlsx", SaveFileFormat.Xlsx);
-```
 ```
 
 ## Kasus Penggunaan Umum

@@ -87,49 +87,40 @@ weight: 18
 Οι κλάσεις `Project` και `Resource` είναι τα σημεία εισόδου για εργασία με δεδομένα έργου.
 
 Η κλάση `Project` είναι το κορυφαίο αντικείμενο του Aspose.Tasks που αντιπροσωπεύει ένα μόνο αρχείο Microsoft Project στη μνήμη.  
-```text
 ```java
 import com.aspose.tasks.Project;
 import com.aspose.tasks.Resource;
 import com.aspose.tasks.Rsc;
-```
 ```
 
 ## Βήμα 1: Ορισμός του Καταλόγου Δεδομένων
 
 Πρώτα, καθορίστε το φάκελο που περιέχει το αρχείο `.mpp`. Αυτή η διαδρομή μπορεί να είναι απόλυτη ή σχετική με τον τρέχοντα φάκελο εργασίας της εφαρμογής σας.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 ## Βήμα 2: Φόρτωση του Αρχείου MS Project
 
 Η κλάση `Project` φορτώνει το αρχείο και δημιουργεί ένα μοντέλο αντικειμένων που μπορείτε να ερωτήσετε. Το API αναλύει το αρχείο χωρίς να χρειάζεται εγκατεστημένο Microsoft Project, υποστηρίζοντας πάνω από 30 μορφές εισόδου.
 
-```text
 ```java
 Project prj = new Project(dataDir + "ResourceCosts.mpp");
-```
 ```
 
 ## Βήμα 3: Επανάληψη Μέσω Πόρων
 
 Τα αντικείμενα `Resource` αντιπροσωπεύουν άτομα, εξοπλισμό ή υλικά που καταναλώνουν προϋπολογισμό. Μπορείτε να διασχίσετε τη συλλογή `project.getResources()` για να έχετε πρόσβαση σε κάθε πόρο.
 
-```text
 ```java
 for (Resource res : prj.getResources()) {
-```
 ```
 
 ## Βήμα 4: Έλεγχος Ονόματος Πόρου και Κόστους
 
 Για κάθε πόρο, ελέγξτε ότι το όνομα είναι ορισμένο, στη συνέχεια διαβάστε τα πεδία κόστους. Η μέθοδος `getActualCost()` επιστρέφει το **actual cost work** (ACWP), ενώ η `getBudgetedCost()` παρέχει το **budgeted cost schedule** (BCWS/BCWP).
 
-```text
 ```java
 if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.COST));
@@ -137,7 +128,6 @@ if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.BCWS));
     System.out.println(res.get(Rsc.BCWP));
 }
-```
 ```
 
 ## Γιατί να Χρησιμοποιήσετε το Aspose.Tasks για Java για τη Φόρτωση Αρχείου MPP;

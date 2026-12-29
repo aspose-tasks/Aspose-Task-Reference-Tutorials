@@ -75,7 +75,6 @@ weight: 24
 `Project` είναι η κύρια κλάση που αντιπροσωπεύει ένα αρχείο MS Project.  
 `View` είναι η βασική κλάση για όλους τους τύπους προβολών.  
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -86,12 +85,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## Βήμα 1: Ρύθμιση Έργου
 Δημιουργήστε ένα νέο αντικείμενο `Project` ή φορτώστε ένα υπάρχον αρχείο. Αυτό το αντικείμενο περιέχει όλα τα δεδομένα του έργου, συμπεριλαμβανομένων των εργασιών, των πόρων και των προβολών. Η `Prj` παρέχει σταθερά κλειδιά για ιδιότητες του έργου όπως το όνομα του έργου.
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -99,27 +96,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## Βήμα 2: Δημιουργία Προβολής
 `GanttChartView` είναι η αναπαράσταση του Aspose.Tasks για ένα κλασικό διάγραμμα Gantt. Σας επιτρέπει να ελέγχετε στήλες, στυλ ράβδων, χρονολογίες κ.ά.
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## Βήμα 3: Προσαρμογή Ιδιοτήτων Προβολής *(set view properties)*
 Εδώ μπορείτε να ρυθμίσετε λεπτομερώς την εμφάνιση της προβολής: ορίστε την πρώτη ορατή στήλη, καθορίστε χρώματα ράβδων και προσαρμόστε την λεπτομέρεια της χρονολογίας. `setShowInMenu(boolean)` καθορίζει αν η προβολή εμφανίζεται στο μενού του MS Project. `setHighlightFilter(boolean)` υποδεικνύει αν το φίλτρο είναι επισημασμένο για την προβολή.
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### Πώς να Εμφανίσετε το Μενού Προβολής
@@ -128,34 +120,28 @@ view.setHighlightFilter(true); // Indicate whether to highlight the filter for t
 ## Βήμα 4: Ρύθμιση Ρυθμίσεων Προβολής
 Προηγμένες ρυθμίσεις όπως διάταξη σελίδας, επιλογές εκτύπωσης και πλάτη στηλών διαμορφώνονται σε αυτό το βήμα. Η σωστή ρύθμιση εγγυάται ότι οι εκτυπωμένες αναφορές ταιριάζουν με την προβολή στην οθόνη.
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## Βήμα 5: Προσθήκη Προβολής στο Έργο *(add custom view java)*
 Αφού διαμορφώσετε την προβολή, προσθέστε την στη συλλογή `Views` του έργου. Η `getViews()` επιστρέφει τη συλλογή των προβολών στο έργο. Αυτό το βήμα στην πραγματικότητα **προσθέτει προβολή σε έργο** ώστε να γίνει μέρος της εσωτερικής δομής του αρχείου.
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## Βήμα 6: Αποθήκευση Έργου *(save project view)*
 Κατά την αποθήκευση του έργου, πρέπει να ενημερώσετε το Aspose.Tasks να γράψει τα δεδομένα προβολής. Η κλάση `MPPSaveOptions` ελέγχει αυτή τη συμπεριφορά. Η `setWriteViewData(boolean)` λέει στον αποθηκευτή να ενσωματώσει τους ορισμούς προβολής.
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### Γιατί η Αποθήκευση της Προβολής του Έργου Είναι Σημαντική
@@ -164,14 +150,12 @@ project.save(dataDir + "workWithView_output.mpp", options);
 ## Βήμα 7: Έλεγχος Ιδιοτήτων Προβολής
 Μετά την αποθήκευση, μπορείτε να φορτώσετε ξανά το έργο και να επαληθεύσετε ότι η προβολή εμφανίζεται σωστά στη διεπαφή χρήστη και ότι όλες οι ιδιότητες (στήλες, στυλ ράβδων κ.ά.) διατηρούνται.
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## Κοινές Περιπτώσεις Χρήσης

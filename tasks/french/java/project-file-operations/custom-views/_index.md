@@ -75,7 +75,6 @@ Les classes `GanttChartView`, `MPPSaveOptions` et les classes associées se trou
 `Project` est la classe principale représentant un fichier MS Project.  
 `View` est la classe de base pour tous les types de vues.  
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -86,12 +85,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## Étape 1 : Configurer le projet
 Créez une nouvelle instance `Project` ou chargez un fichier existant. Cet objet contient toutes les données du projet, y compris les tâches, les ressources et les vues. `Prj` fournit des clés constantes pour les propriétés du projet telles que le nom du projet.
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -99,27 +96,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## Étape 2 : Créer une vue
 `GanttChartView` est la représentation Aspose.Tasks d'un diagramme de Gantt classique. Elle vous permet de contrôler les colonnes, les styles de barres, les échelles de temps, et plus encore.
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## Étape 3 : Personnaliser les propriétés de la vue *(définir les propriétés de la vue)*
 Ici, vous pouvez affiner l'apparence de la vue : définir la première colonne visible, spécifier les couleurs des barres et ajuster la granularité de l'échelle de temps. `setShowInMenu(boolean)` détermine si la vue apparaît dans le menu de MS Project. `setHighlightFilter(boolean)` indique si le filtre est mis en évidence pour la vue.
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### Comment afficher le menu de la vue
@@ -128,34 +120,28 @@ Appeler `view.setShowInMenu(true)` garantit que la vue nouvellement créée appa
 ## Étape 4 : Ajuster les paramètres de la vue
 Les paramètres avancés tels que la mise en page, les options d'impression et les largeurs de colonnes sont configurés à cette étape. Un réglage approprié garantit que les rapports imprimés correspondent à la vue à l'écran.
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## Étape 5 : Ajouter la vue au projet *(ajouter une vue personnalisée java)*
 Après avoir configuré la vue, ajoutez‑la à la collection `Views` du projet. `getViews()` renvoie la collection des vues du projet. Cette étape **ajoute réellement la vue au projet** afin qu'elle devienne partie intégrante de la structure interne du fichier.
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## Étape 6 : Enregistrer le projet *(enregistrer la vue du projet)*
 Lors de la persistance du projet, vous devez indiquer à Aspose.Tasks d'écrire les données de la vue. La classe `MPPSaveOptions` contrôle ce comportement. `setWriteViewData(boolean)` indique au sauvegardeur d'intégrer les définitions de vue.
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### Pourquoi l'enregistrement de la vue du projet est important
@@ -164,14 +150,12 @@ Définir `options.setWriteViewData(true)` indique à Aspose.Tasks d'intégrer la
 ## Étape 7 : Vérifier les propriétés de la vue
 Après l'enregistrement, vous pouvez recharger le projet et vérifier que la vue apparaît correctement dans l'interface et que toutes les propriétés (colonnes, styles de barres, etc.) sont conservées.
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## Cas d'utilisation courants

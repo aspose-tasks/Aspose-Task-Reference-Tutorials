@@ -92,10 +92,8 @@ Before diving into the tutorial, ensure that you have the following prerequisite
 To get started, import the necessary packages into your Java project. This is crucial for accessing Aspose.Tasks functionalities.
 
 The `Project` class is Aspose.Tasks' entry point that represents an entire project file in memory.  
-```text
 ```java
 import com.aspose.tasks.*;
-```
 ```
 
 ## How to create task links using Aspose.Tasks for Java?
@@ -105,44 +103,36 @@ Load or create a `Project` instance, add the required tasks, and then call `getT
 Define the directory where your documents are stored to ensure Aspose.Tasks locates and processes files correctly.
 
 The `java.nio.file.Paths` utility helps you build platform‑independent file paths.  
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Document Directory";
-```
 ```
 
 ### Step 2: Initialize Project and Tasks
 Create a new project and initialize tasks within it. In this example, "Task 1" and "Task 2" are added to the root task.
 
 The `Task` class represents an individual work item; each task can have its own ID, name, and schedule.  
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
 Task pred = project.getRootTask().getChildren().add("Task 1");
 Task succ = project.getRootTask().getChildren().add("Task 2");
-```
 ```
 
 ### Step 3: Establish Task Link
 Utilize the `getTaskLinks()` method to add a link between two tasks. This example demonstrates linking "Task 1" as a predecessor to "Task 2."
 
 The `TaskLink` object defines the type of dependency (Finish‑to‑Start, Start‑to‑Start, etc.) and optional lag.  
-```text
 ```java
 TaskLink link = project.getTaskLinks().add(pred, succ);
-```
 ```
 
 ### Step 4: Display Result
 Print a message indicating the successful completion of the task link creation process. This step is crucial for debugging and verification.
 
 A simple `System.out.println` call confirms that the link was added without errors.  
-```text
 ```java
 // Display the result of the conversion.
 System.out.println("Task Link Creation Process Completed Successfully");
-```
 ```
 
 Repeat these steps for more intricate task linking scenarios, customize task names, and establish dependencies according to your project requirements.

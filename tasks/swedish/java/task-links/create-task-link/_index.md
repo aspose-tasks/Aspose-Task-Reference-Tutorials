@@ -92,10 +92,8 @@ Aspose.Tasks stöder **50+ in- och utdataformat** (inklusive MPP, XML och CSV) o
 För att komma igång, importera de nödvändiga paketen i ditt Java‑projekt. Detta är avgörande för att få åtkomst till Aspose.Tasks‑funktioner.
 
 `Project`‑klassen är Aspose.Tasks startpunkt som representerar en hel projektfil i minnet.  
-```text
 ```java
 import com.aspose.tasks.*;
-```
 ```
 
 ## Hur skapar man uppgiftslänkar med Aspose.Tasks för Java?
@@ -105,44 +103,36 @@ Läs in eller skapa en `Project`‑instans, lägg till de nödvändiga uppgifter
 Definiera katalogen där dina dokument lagras för att säkerställa att Aspose.Tasks hittar och bearbetar filer korrekt.
 
 `java.nio.file.Paths`‑verktyget hjälper dig att bygga plattformsoberoende filsökvägar.  
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Document Directory";
-```
 ```
 
 ### Steg 2: Initiera projekt och uppgifter
 Skapa ett nytt projekt och initiera uppgifter i det. I detta exempel läggs "Task 1" och "Task 2" till i rotuppgiften.
 
 `Task`‑klassen representerar ett enskilt arbetsobjekt; varje uppgift kan ha sitt eget ID, namn och schema.  
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
 Task pred = project.getRootTask().getChildren().add("Task 1");
 Task succ = project.getRootTask().getChildren().add("Task 2");
-```
 ```
 
 ### Steg 3: Skapa uppgiftslänk
 Använd `getTaskLinks()`‑metoden för att lägga till en länk mellan två uppgifter. Detta exempel visar hur du länkar "Task 1" som föregångare till "Task 2".
 
 `TaskLink`‑objektet definierar beroendetypen (Finish‑to‑Start, Start‑to‑Start, etc.) och valfri fördröjning.  
-```text
 ```java
 TaskLink link = project.getTaskLinks().add(pred, succ);
-```
 ```
 
 ### Steg 4: Visa resultat
 Skriv ut ett meddelande som indikerar att processen för att skapa uppgiftslänken har slutförts framgångsrikt. Detta steg är avgörande för felsökning och verifiering.
 
 Ett enkelt `System.out.println`‑anrop bekräftar att länken lades till utan fel.  
-```text
 ```java
 // Display the result of the conversion.
 System.out.println("Task Link Creation Process Completed Successfully");
-```
 ```
 
 Upprepa dessa steg för mer komplexa uppgiftslänkscenarier, anpassa uppgiftsnamn och etablera beroenden enligt dina projektkrav.

@@ -69,7 +69,6 @@ Aspose.Tasks **50+ view‑related properties** का समर्थन कर�
 ## पैकेज इम्पोर्ट करें
 `GanttChartView`, `MPPSaveOptions`, और संबंधित क्लासेज `com.aspose.tasks` नेमस्पेस में स्थित हैं। इन्हें अपने स्रोत फ़ाइल के शीर्ष पर इम्पोर्ट करें:
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -80,7 +79,6 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 `GanttChartView` एक Gantt चार्ट व्यू परिभाषा का प्रतिनिधित्व करता है।  
 `MPPSaveOptions` नियंत्रित करता है कि प्रोजेक्ट कैसे सहेजा जाता है, जिसमें व्यू डेटा भी शामिल है।  
@@ -90,7 +88,6 @@ import com.aspose.tasks.View;
 ## चरण 1: प्रोजेक्ट सेट अप करें
 एक नया `Project` इंस्टेंस बनाएँ या मौजूदा फ़ाइल लोड करें। यह ऑब्जेक्ट सभी प्रोजेक्ट डेटा को रखता है, जिसमें टास्क, रिसोर्सेज, और व्यूज़ शामिल हैं। `Prj` प्रोजेक्ट प्रॉपर्टीज़ जैसे प्रोजेक्ट नाम के लिए कॉन्स्टेंट कीज़ प्रदान करता है।
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -98,27 +95,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## चरण 2: व्यू बनाएं
 `GanttChartView` Aspose.Tasks का क्लासिक Gantt चार्ट प्रतिनिधित्व है। यह आपको कॉलम, बार स्टाइल, टाइमस्केल और अधिक को नियंत्रित करने की अनुमति देता है।
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## चरण 3: व्यू प्रॉपर्टीज़ को कस्टमाइज़ करें *(व्यू प्रॉपर्टीज़ सेट करें)*
 यहाँ आप व्यू की उपस्थिति को बारीकी से समायोजित कर सकते हैं: पहली दिखाई देने वाली कॉलम सेट करें, बार के रंग निर्धारित करें, और टाइमस्केल की ग्रैन्युलैरिटी को एडजस्ट करें। `setShowInMenu(boolean)` निर्धारित करता है कि व्यू MS Project मेन्यू में दिखाई दे या नहीं। `setHighlightFilter(boolean)` दर्शाता है कि व्यू के लिए फ़िल्टर हाइलाइट किया गया है या नहीं।
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### व्यू मेन्यू कैसे दिखाएँ
@@ -127,34 +119,28 @@ view.setHighlightFilter(true); // Indicate whether to highlight the filter for t
 ## चरण 4: व्यू सेटिंग्स को ट्यून करें
 इस चरण में पेज लेआउट, प्रिंट विकल्प, और कॉलम चौड़ाई जैसी उन्नत सेटिंग्स को कॉन्फ़िगर किया जाता है। उचित ट्यूनिंग सुनिश्चित करती है कि प्रिंटेड रिपोर्ट स्क्रीन पर दिखाए गए व्यू से मेल खाती है।
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## चरण 5: प्रोजेक्ट में व्यू जोड़ें *(कस्टम व्यू जावा जोड़ें)*
 व्यू को कॉन्फ़िगर करने के बाद, इसे प्रोजेक्ट के `Views` कलेक्शन में जोड़ें। `getViews()` प्रोजेक्ट में व्यूज़ का कलेक्शन लौटाता है। यह चरण वास्तव में **प्रोजेक्ट में व्यू जोड़ता है** ताकि यह फ़ाइल की आंतरिक संरचना का हिस्सा बन जाए।
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## चरण 6: प्रोजेक्ट सहेजें *(प्रोजेक्ट व्यू सहेजें)*
 प्रोजेक्ट को स्थायी रूप से सहेजते समय, आपको Aspose.Tasks को व्यू डेटा लिखने के लिए निर्देशित करना होगा। `MPPSaveOptions` क्लास इस व्यवहार को नियंत्रित करती है। `setWriteViewData(boolean)` सहेजने वाले को व्यू परिभाषाओं को एम्बेड करने के लिए बताता है।
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### प्रोजेक्ट व्यू सहेजना क्यों महत्वपूर्ण है
@@ -163,14 +149,12 @@ project.save(dataDir + "workWithView_output.mpp", options);
 ## चरण 7: व्यू प्रॉपर्टीज़ जांचें
 सहेजने के बाद, आप प्रोजेक्ट को पुनः लोड कर सकते हैं और सत्यापित कर सकते हैं कि व्यू UI में सही ढंग से दिखाई देता है और सभी प्रॉपर्टीज़ (कॉलम, बार स्टाइल आदि) बरकरार हैं।
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## सामान्य उपयोग केस

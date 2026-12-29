@@ -86,45 +86,36 @@ weight: 18
 คลาส `Project` และ `Resource` เป็นจุดเริ่มต้นสำหรับการทำงานกับข้อมูลโครงการ.
 
 คลาส `Project` เป็นอ็อบเจกต์ระดับบนของ Aspose.Tasks ที่แสดงไฟล์ Microsoft Project เดียวในหน่วยความจำ.  
-```text
 ```java
 import com.aspose.tasks.Project;
 import com.aspose.tasks.Resource;
 import com.aspose.tasks.Rsc;
 ```
-```
 
 ## ขั้นตอนที่ 1: กำหนดไดเรกทอรีข้อมูล
 
 แรกสุด, ระบุโฟลเดอร์ที่บรรจุไฟล์ `.mpp` ของคุณ. เส้นทางนี้สามารถเป็นแบบเต็มหรือแบบสัมพันธ์กับไดเรกทอรีทำงานของแอปพลิเคชันของคุณ.  
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 ## ขั้นตอนที่ 2: โหลดไฟล์ MS Project
 
 `Project` โหลดไฟล์และสร้างโมเดลอ็อบเจกต์ที่คุณสามารถสอบถามได้. API จะทำการแยกไฟล์โดยไม่ต้องติดตั้ง Microsoft Project, รองรับรูปแบบอินพุตกว่า 30 แบบ.  
-```text
 ```java
 Project prj = new Project(dataDir + "ResourceCosts.mpp");
-```
 ```
 
 ## ขั้นตอนที่ 3: วนลูปผ่านทรัพยากร
 
 อ็อบเจกต์ `Resource` แทนคน, อุปกรณ์, หรือวัสดุที่ใช้จ่ายงบประมาณ. คุณสามารถวนลูปผ่านคอลเลกชัน `project.getResources()` เพื่อเข้าถึงแต่ละรายการ.  
-```text
 ```java
 for (Resource res : prj.getResources()) {
-```
 ```
 
 ## ขั้นตอนที่ 4: ตรวจสอบชื่อทรัพยากรและต้นทุน
 
 สำหรับแต่ละทรัพยากร, ตรวจสอบว่าชื่อถูกกำหนดแล้ว, จากนั้นอ่านฟิลด์ต้นทุน. เมธอด `getActualCost()` คืนค่า **actual cost work** (ACWP), ส่วน `getBudgetedCost()` ให้คุณ **budgeted cost schedule** (BCWS/BCWP).  
-```text
 ```java
 if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.COST));
@@ -132,7 +123,6 @@ if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.BCWS));
     System.out.println(res.get(Rsc.BCWP));
 }
-```
 ```
 
 ## ทำไมต้องใช้ Aspose.Tasks for Java เพื่อโหลดไฟล์ MPP?

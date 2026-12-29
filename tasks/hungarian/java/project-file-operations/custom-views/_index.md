@@ -75,7 +75,6 @@ Az Aspose.Tasks **50+ nézet‑kapcsolt tulajdonságot** támogat, és képes **
 `Project` a fő osztály, amely egy MS Project fájlt képvisel.  
 `View` az összes nézettípus alaposztálya.  
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -86,12 +85,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## 1. lépés: Projekt beállítása
 Hozzon létre egy új `Project` példányt, vagy töltsön be egy meglévő fájlt. Ez az objektum tartalmazza a projekt összes adatát, beleértve a feladatokat, erőforrásokat és nézeteket. A `Prj` állandó kulcsokat biztosít a projekt tulajdonságaihoz, például a projekt nevéhez.
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -99,27 +96,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## 2. lépés: Nézet létrehozása
 `GanttChartView` az Aspose.Tasks klasszikus Gantt-diagram ábrázolása. Lehetővé teszi az oszlopok, sávstílusok, időskálák és egyéb elemek vezérlését.
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## 3. lépés: Nézet tulajdonságainak testreszabása *(nézet tulajdonságok beállítása)*
 Itt finomhangolhatja a nézet megjelenését: beállíthatja az első látható oszlopot, meghatározhatja a sávok színét, és módosíthatja az időskála részletességét. A `setShowInMenu(boolean)` határozza meg, hogy a nézet megjelenik-e a MS Project menüben. A `setHighlightFilter(boolean)` jelzi, hogy a szűrő ki legyen-e emelve a nézethez.
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### Hogyan jelenjen meg a nézet menü
@@ -128,34 +120,28 @@ A `view.setShowInMenu(true)` hívása biztosítja, hogy az újonnan létrehozott
 ## 4. lépés: Nézet beállításainak finomhangolása
 Az ilyen fejlett beállítások, mint az oldalelrendezés, nyomtatási opciók és az oszlopszélességek, ebben a lépésben kerülnek konfigurálásra. A megfelelő finomhangolás garantálja, hogy a nyomtatott jelentések megegyezzenek a képernyőn látható nézettel.
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## 5. lépés: Nézet hozzáadása a projekthez *(egyedi nézet hozzáadása Java-ban)*
 A nézet konfigurálása után adja hozzá a projekt `Views` gyűjteményéhez. A `getViews()` visszaadja a projektben lévő nézetek gyűjteményét. Ez a lépés ténylegesen **hozzáad egy nézetet a projekthez**, így az a fájl belső struktúrájának részévé válik.
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## 6. lépés: Projekt mentése *(projekt nézet mentése)*
 A projekt mentésekor meg kell mondani az Aspose.Tasks-nek, hogy írja ki a nézet adatokat. Az `MPPSaveOptions` osztály szabályozza ezt a viselkedést. A `setWriteViewData(boolean)` beállítja, hogy a mentő beágyazza a nézet definíciókat.
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### Miért fontos a projekt nézet mentése
@@ -164,14 +150,12 @@ A `options.setWriteViewData(true)` beállítása azt utasítja az Aspose.Tasks-t
 ## 7. lépés: Nézet tulajdonságainak ellenőrzése
 Mentés után újra betöltheti a projektet, és ellenőrizheti, hogy a nézet helyesen jelenik-e meg a felhasználói felületen, valamint hogy az összes tulajdonság (oszlopok, sávstílusok stb.) megmaradt-e.
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## Általános felhasználási esetek

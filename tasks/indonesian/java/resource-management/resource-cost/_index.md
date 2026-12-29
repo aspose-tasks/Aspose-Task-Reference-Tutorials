@@ -87,49 +87,40 @@ Muat proyek Anda dengan `new Project("yourFile.mpp")`, kemudian iterasi melalui 
 Kelas `Project` dan `Resource` adalah titik masuk untuk bekerja dengan data proyek.
 
 Kelas `Project` adalah objek tingkat atas Aspose.Tasks yang mewakili satu file Microsoft Project dalam memori.  
-```text
 ```java
 import com.aspose.tasks.Project;
 import com.aspose.tasks.Resource;
 import com.aspose.tasks.Rsc;
-```
 ```
 
 ## Langkah 1: Tentukan Direktori Data
 
 Pertama, tentukan folder yang berisi file `.mpp` Anda. Jalur ini dapat berupa absolut atau relatif terhadap direktori kerja aplikasi Anda.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 ## Langkah 2: Muat File MS Project
 
 `Project` memuat file dan membangun model objek yang dapat Anda query. API mem-parsing file tanpa memerlukan Microsoft Project terinstal, mendukung lebih dari 30 format input.
 
-```text
 ```java
 Project prj = new Project(dataDir + "ResourceCosts.mpp");
-```
 ```
 
 ## Langkah 3: Iterasi Melalui Sumber Daya
 
 Objek `Resource` mewakili orang, peralatan, atau material yang mengonsumsi anggaran. Anda dapat melakukan loop melalui koleksi `project.getResources()` untuk mengakses masing‑masing.
 
-```text
 ```java
 for (Resource res : prj.getResources()) {
-```
 ```
 
 ## Langkah 4: Periksa Nama dan Biaya Sumber Daya
 
 Untuk setiap sumber daya, pastikan bahwa nama telah didefinisikan, kemudian baca bidang biaya. Metode `getActualCost()` mengembalikan **actual cost work** (ACWP), sementara `getBudgetedCost()` memberikan Anda **budgeted cost schedule** (BCWS/BCWP).
 
-```text
 ```java
 if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.COST));
@@ -137,7 +128,6 @@ if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.BCWS));
     System.out.println(res.get(Rsc.BCWP));
 }
-```
 ```
 
 ## Mengapa Menggunakan Aspose.Tasks untuk Java untuk Memuat File MPP?

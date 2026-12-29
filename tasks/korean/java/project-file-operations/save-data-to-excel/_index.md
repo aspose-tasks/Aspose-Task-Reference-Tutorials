@@ -89,12 +89,10 @@ MPP를 Excel로 내보내면 프로젝트 정보를 보편적으로 사용할 �
 `com.aspose.tasks`는 Project 파일을 처리하기 위한 핵심 API를 제공하고, `java.io`는 파일 시스템 유틸리티를 제공합니다.  
 `Project` 클래스는 Aspose.Tasks의 최상위 객체로, 메모리 내에서 단일 Microsoft Project 파일을 나타냅니다. API를 사용하기 전에 필요한 네임스페이스를 가져오세요.
 
-```text
 ```java
 import java.io.IOException;
 import com.aspose.tasks.Project;
 import com.aspose.tasks.SaveFileFormat;
-```
 ```
 
 ## 단계별 가이드
@@ -105,28 +103,22 @@ import com.aspose.tasks.SaveFileFormat;
 #### 단계 1: 데이터 디렉터리 경로 정의
 `.mpp` 파일이 위치한 폴더를 설정합니다. 자리표시자를 실제 경로로 교체하십시오. `dataDir` 문자열은 API에 소스 파일 위치와 결과 Excel 워크북을 쓸 위치를 알려줍니다.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 #### 단계 2: 프로젝트 파일 로드
 변환하려는 `.mpp` 파일을 로드하여 `Project` 인스턴스를 생성합니다. `Project` 클래스는 메모리 내 Microsoft Project 파일을 나타내며, 추가 조작이나 직접 내보내기를 할 수 있습니다.
 
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
-```
 ```
 
 #### 단계 3: 프로젝트를 XLSX로 저장
 마지막으로, 로드된 프로젝트를 Excel 워크북으로 내보냅니다. `SaveFileFormat` 열거형은 출력 파일 형식을 지정하며, `SaveFileFormat.Xlsx`는 Aspose.Tasks에게 최신 `.xlsx` 파일을 생성하도록 지시합니다. 이는 사실상 **MPP 파일을 XLSX로 변환**하는 것입니다. `SaveOptions`를 지정하여 열 너비를 미세 조정하거나 선택된 테이블만 포함할 수도 있습니다.
 
-```text
 ```java
 project.save(dataDir + "project1.xlsx", SaveFileFormat.Xlsx);
-```
 ```
 
 ## 일반적인 사용 사례

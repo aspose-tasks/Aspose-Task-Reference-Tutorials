@@ -93,10 +93,8 @@ Aspose.Tasks **50+ इनपुट और आउटपुट फ़ॉर्म�
 शुरू करने के लिए आवश्यक पैकेजों को अपने Java प्रोजेक्ट में इम्पोर्ट करें। यह Aspose.Tasks की कार्यक्षमताओं तक पहुँचने के लिए आवश्यक है।
 
 `Project` क्लास Aspose.Tasks का एंट्री पॉइंट है जो मेमोरी में पूरी प्रोजेक्ट फ़ाइल का प्रतिनिधित्व करता है।  
-```text
 ```java
 import com.aspose.tasks.*;
-```
 ```
 
 ## Aspose.Tasks for Java का उपयोग करके टास्क लिंक कैसे बनाएं?
@@ -106,44 +104,36 @@ import com.aspose.tasks.*;
 अपने दस्तावेज़ जहाँ संग्रहीत हैं, उस डायरेक्टरी को परिभाषित करें ताकि Aspose.Tasks फ़ाइलों को सही ढंग से लोकेट और प्रोसेस कर सके।
 
 `java.nio.file.Paths` यूटिलिटी आपको प्लेटफ़ॉर्म‑इंडिपेंडेंट फ़ाइल पाथ बनाने में मदद करती है।  
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Document Directory";
-```
 ```
 
 ### चरण 2: प्रोजेक्ट और टास्क प्रारंभ करें
 एक नया प्रोजेक्ट बनाएं और उसके भीतर टास्क को इनिशियलाइज़ करें। इस उदाहरण में, "Task 1" और "Task 2" को रूट टास्क में जोड़ा गया है।
 
 `Task` क्लास एक व्यक्तिगत कार्य आइटम का प्रतिनिधित्व करती है; प्रत्येक टास्क का अपना ID, नाम, और शेड्यूल हो सकता है।  
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
 Task pred = project.getRootTask().getChildren().add("Task 1");
 Task succ = project.getRootTask().getChildren().add("Task 2");
-```
 ```
 
 ### चरण 3: टास्क लिंक स्थापित करें
 `getTaskLinks()` मेथड का उपयोग करके दो टास्क के बीच लिंक जोड़ें। यह उदाहरण "Task 1" को "Task 2" का प्री‑डेसिसर बनाकर लिंक दिखाता है।
 
 `TaskLink` ऑब्जेक्ट डिपेंडेंसी का प्रकार (Finish‑to‑Start, Start‑to‑Start, आदि) और वैकल्पिक लैग को परिभाषित करता है।  
-```text
 ```java
 TaskLink link = project.getTaskLinks().add(pred, succ);
-```
 ```
 
 ### चरण 4: परिणाम प्रदर्शित करें
 टास्क लिंक निर्माण प्रक्रिया की सफल पूर्णता को दर्शाने वाला संदेश प्रिंट करें। यह चरण डिबगिंग और वैरिफिकेशन के लिए महत्वपूर्ण है।
 
 एक सरल `System.out.println` कॉल यह पुष्टि करता है कि लिंक बिना त्रुटियों के जोड़ा गया है।  
-```text
 ```java
 // Display the result of the conversion.
 System.out.println("Task Link Creation Process Completed Successfully");
-```
 ```
 
 इन चरणों को अधिक जटिल टास्क लिंकिंग परिदृश्यों के लिए दोहराएँ, टास्क नाम कस्टमाइज़ करें, और अपने प्रोजेक्ट की आवश्यकताओं के अनुसार डिपेंडेंसी स्थापित करें।

@@ -89,12 +89,10 @@ Innan vi börjar, se till att du har följande:
 `com.aspose.tasks` tillhandahåller kärn‑API:et för att hantera Project‑filer, medan `java.io` levererar filsystem‑verktyg.  
 `Project`‑klassen är Aspose.Tasks översta objekt som representerar en enskild Microsoft Project‑fil i minnet. `Project`‑klassen representerar en Microsoft Project‑fil som laddats in i minnet. Importera de nödvändiga namnutrymmena innan du börjar arbeta med API:et.
 
-```text
 ```java
 import java.io.IOException;
 import com.aspose.tasks.Project;
 import com.aspose.tasks.SaveFileFormat;
-```
 ```
 
 ## Steg‑för‑steg guide
@@ -105,28 +103,22 @@ Ladda din `.mpp`‑fil med `new Project("yourfile.mpp")` och anropa omedelbart `
 #### Steg 1: Definiera sökvägen till datakatalogen
 Ange mappen där din `.mpp`‑fil finns. Ersätt platshållaren med din faktiska sökväg. Strängen `dataDir` talar om för API:et var källfilen finns och var den resulterande Excel‑arbetsboken ska skrivas.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 #### Steg 2: Ladda projektfilen
 Skapa en `Project`‑instans genom att ladda den `.mpp`‑fil du vill konvertera. `Project`‑klassen representerar en Microsoft Project‑fil i minnet, vilket möjliggör vidare manipulation eller direkt export.
 
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
-```
 ```
 
 #### Steg 3: Spara projektet som XLSX
 Slutligen exporterar du det laddade projektet till en Excel‑arbetsbok. `SaveFileFormat`‑enumet specificerar utdatafilformatet; `SaveFileFormat.Xlsx` instruerar Aspose.Tasks att generera en modern `.xlsx`‑fil, vilket effektivt **konverterar MPP‑fil till XLSX**. Du kan också ange `SaveOptions` för att finjustera kolumnbredder eller inkludera endast utvalda tabeller.
 
-```text
 ```java
 project.save(dataDir + "project1.xlsx", SaveFileFormat.Xlsx);
-```
 ```
 
 ## Vanliga användningsfall

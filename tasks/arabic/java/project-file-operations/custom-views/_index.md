@@ -74,7 +74,6 @@ weight: 24
 `Project` هي الفئة الرئيسية التي تمثل ملف MS Project.  
 `View` هي الفئة الأساسية لجميع أنواع العروض.  
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -85,12 +84,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## الخطوة 1: إعداد المشروع
 أنشئ كائن `Project` جديد أو حمّل ملفًا موجودًا. هذا الكائن يحتوي على جميع بيانات المشروع، بما في ذلك المهام والموارد والعروض. توفر `Prj` مفاتيح ثابتة لخصائص المشروع مثل اسم المشروع.
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -98,27 +95,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## الخطوة 2: إنشاء عرض
 `GanttChartView` هو تمثيل Aspose.Tasks لمخطط جانت الكلاسيكي. يتيح لك التحكم في الأعمدة، وأنماط الأشرطة، ومقاييس الوقت، وأكثر.
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## الخطوة 3: تخصيص خصائص العرض *(set view properties)*
 هنا يمكنك ضبط مظهر العرض بدقة: تعيين العمود الأول المرئي، تعريف ألوان الأشرطة، وضبط دقة مقياس الوقت. `setShowInMenu(boolean)` يحدد ما إذا كان العرض سيظهر في قائمة MS Project. `setHighlightFilter(boolean)` يشير إلى ما إذا كان الفلتر مميزًا للعرض.
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### كيفية إظهار قائمة العرض
@@ -127,34 +119,28 @@ view.setHighlightFilter(true); // Indicate whether to highlight the filter for t
 ## الخطوة 4: ضبط إعدادات العرض
 يتم تكوين الإعدادات المتقدمة مثل تخطيط الصفحة، خيارات الطباعة، وعرض الأعمدة في هذه الخطوة. يضمن الضبط السليم أن تتطابق التقارير المطبوعة مع العرض على الشاشة.
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## الخطوة 5: إضافة عرض إلى المشروع *(add custom view java)*
 بعد تكوين العرض، أضفه إلى مجموعة `Views` في المشروع. `getViews()` تُعيد مجموعة العروض في المشروع. هذه الخطوة فعليًا **تضيف عرضًا إلى المشروع** بحيث يصبح جزءًا من البنية الداخلية للملف.
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## الخطوة 6: حفظ المشروع *(save project view)*
 عند حفظ المشروع، يجب إبلاغ Aspose.Tasks بكتابة بيانات العرض. تتحكم فئة `MPPSaveOptions` في هذا السلوك. `setWriteViewData(boolean)` تخبر أداة الحفظ بتضمين تعريفات العرض.
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### لماذا حفظ عرض المشروع مهم
@@ -163,14 +149,12 @@ project.save(dataDir + "workWithView_output.mpp", options);
 ## الخطوة 7: فحص خصائص العرض
 بعد الحفظ، يمكنك إعادة تحميل المشروع والتحقق من أن العرض يظهر بشكل صحيح في واجهة المستخدم وأن جميع الخصائص (الأعمدة، أنماط الأشرطة، إلخ) محفوظة.
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## حالات الاستخدام الشائعة

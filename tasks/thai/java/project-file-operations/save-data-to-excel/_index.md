@@ -88,12 +88,10 @@ Aspose.Tasks for Java เป็นไลบรารีที่ทรงพล�
 ## นำเข้าแพ็กเกจ
 `com.aspose.tasks` ให้ API หลักสำหรับจัดการไฟล์ Project, ส่วน `java.io` ให้ยูทิลิตี้ระบบไฟล์. คลาส `Project` เป็นอ็อบเจ็กต์ระดับบนสุดของ Aspose.Tasks ที่แทนไฟล์ Microsoft Project หนึ่งไฟล์ในหน่วยความจำ. คลาส `Project` แทนไฟล์ Microsoft Project ที่โหลดเข้าสู่หน่วยความจำ. นำเข้า namespace ที่จำเป็นก่อนเริ่มทำงานกับ API.
 
-```text
 ```java
 import java.io.IOException;
 import com.aspose.tasks.Project;
 import com.aspose.tasks.SaveFileFormat;
-```
 ```
 
 ## คู่มือขั้นตอนโดยละเอียด
@@ -104,28 +102,22 @@ import com.aspose.tasks.SaveFileFormat;
 #### ขั้นตอนที่ 1: กำหนดเส้นทางไดเรกทอรีข้อมูล
 กำหนดโฟลเดอร์ที่ไฟล์ `.mpp` ของคุณอยู่. แทนที่ตัวแปร placeholder ด้วยเส้นทางจริงของคุณ. สตริง `dataDir` บอก API ว่าจะค้นหาไฟล์ต้นทางที่ไหนและจะเขียนเวิร์กบุ๊ก Excel ที่ได้ที่ไหน.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 #### ขั้นตอนที่ 2: โหลดไฟล์ Project
 สร้างอินสแตนซ์ `Project` โดยโหลดไฟล์ `.mpp` ที่ต้องการแปลง. คลาส `Project` แทนไฟล์ Microsoft Project ในหน่วยความจำ, ให้คุณสามารถทำการจัดการต่อหรือส่งออกโดยตรง.
 
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
-```
 ```
 
 #### ขั้นตอนที่ 3: บันทึก Project เป็น XLSX
 สุดท้าย, ส่งออก Project ที่โหลดแล้วเป็นเวิร์กบุ๊ก Excel. enum `SaveFileFormat` ระบุรูปแบบไฟล์ผลลัพธ์; `SaveFileFormat.Xlsx` บอก Aspose.Tasks ให้สร้างไฟล์ `.xlsx` สมัยใหม่, ซึ่งทำให้ **แปลงไฟล์ MPP เป็น XLSX** อย่างมีประสิทธิภาพ. คุณยังสามารถระบุ `SaveOptions` เพื่อปรับความกว้างของคอลัมน์หรือรวมเฉพาะตารางที่เลือก.
 
-```text
 ```java
 project.save(dataDir + "project1.xlsx", SaveFileFormat.Xlsx);
-```
 ```
 
 ## กรณีการใช้งานทั่วไป

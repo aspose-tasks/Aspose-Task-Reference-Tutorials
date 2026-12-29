@@ -82,7 +82,6 @@ Aspose.Tasks는 이미지, PDF 및 HTML 저장 작업에 대해 `setReduceFooter
 ## 패키지 가져오기  
 코딩을 시작하기 전에 필요한 패키지를 가져옵니다:
 
-```
 ```java
 import com.aspose.tasks.HtmlSaveOptions;
 import com.aspose.tasks.ImageSaveOptions;
@@ -94,27 +93,21 @@ import com.aspose.tasks.SaveOptions;
 import com.aspose.tasks.Timescale;
 import java.io.IOException;
 ```
-```
 
 ## 1단계: 데이터 디렉터리 경로 제공  
-```
 ```java
 String dataDir = "Your Data Directory";
 ```
-```  
 `"Your Data Directory"`를 실제 Microsoft Project 파일(`HomeMovePlan.mpp`가 위치한 디렉터리) 경로로 교체하세요.
 
 ## 2단계: MPP 파일 읽기  
-```
 ```java
 Project project = new Project(dataDir + "HomeMovePlan.mpp");
 ```
-```  
 위 코드는 `HomeMovePlan.mpp` 파일을 읽어옵니다.
 
 ## 3단계: ImageSaveOptions 설정 (프로젝트를 이미지로 저장)  
 `ImageSaveOptions`는 프로젝트를 이미지 파일로 렌더링하는 방식을 구성합니다.  
-```
 ```java
 ImageSaveOptions imageSaveOptions = new ImageSaveOptions(SaveFileFormat.Png);
 imageSaveOptions.setReduceFooterGap(true);
@@ -122,20 +115,16 @@ imageSaveOptions.setRenderToSinglePage(false);
 imageSaveOptions.setPageSize(PageSize.A0);
 imageSaveOptions.setTimescale(Timescale.Days);
 ```
-```  
 이미지 저장 옵션을 구성하고 `ReduceFooterGap`을 `true`로 설정해 작업 목록과 바닥글 사이의 간격을 줄입니다.
 
 ## 4단계: 이미지로 저장  
-```
 ```java
 project.save(dataDir + "ReducingGapBetweenTasksListAndFooter_out.png", (SaveOptions) imageSaveOptions);
 ```
-```  
 구성된 옵션으로 프로젝트를 이미지로 저장합니다.
 
 ## 5단계: PdfSaveOptions 설정 (프로젝트를 PDF로 내보내기)  
 `PdfSaveOptions`는 프로젝트를 PDF 형식으로 내보내는 설정을 지정합니다.  
-```
 ```java
 PdfSaveOptions pdfSaveOptions = new PdfSaveOptions();
 pdfSaveOptions.setReduceFooterGap(true);
@@ -143,20 +132,16 @@ pdfSaveOptions.setSaveToSeparateFiles(true);
 pdfSaveOptions.setPageSize(PageSize.A0);
 pdfSaveOptions.setTimescale(Timescale.Days);
 ```
-```  
 `ReduceFooterGap`을 `true`로 설정해 간격을 줄입니다.
 
 ## 6단계: PDF로 저장  
-```
 ```java
 project.save(dataDir + "ReducingGapBetweenTasksListAndFooter_out.pdf", (SaveOptions) pdfSaveOptions);
 ```
-```  
 구성된 옵션으로 프로젝트를 PDF로 저장합니다.
 
 ## 7단계: HtmlSaveOptions 설정  
 `HtmlSaveOptions`는 프로젝트를 HTML로 변환할 때 스타일 및 레이아웃 옵션을 제어합니다.  
-```
 ```java
 HtmlSaveOptions htmlSaveOptions = new HtmlSaveOptions();
 htmlSaveOptions.setReduceFooterGap(true); // set to true
@@ -165,15 +150,12 @@ htmlSaveOptions.setIncludeProjectNameInTitle(false);
 htmlSaveOptions.setPageSize(PageSize.A0);
 htmlSaveOptions.setTimescale(Timescale.Days);
 ```
-```  
 `ReduceFooterGap`을 `true`로 설정합니다.
 
 ## 8단계: HTML로 저장  
-```
 ```java
 project.save(dataDir + "ReducingGapBetweenTasksListAndFooter_out.html", htmlSaveOptions);
 ```
-```  
 구성된 옵션으로 프로젝트를 HTML 파일로 저장합니다.
 
 ## 일반 사용 사례 및 팁  

@@ -74,7 +74,6 @@ Aspose.Tasks **50+ görünüm‑ile‑ilgili özellik** destekler ve dosyanın t
 `Project` MS Project dosyasını temsil eden ana sınıftır.  
 `View` tüm görünüm tiplerinin temel sınıfıdır.  
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -85,12 +84,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## Adım 1: Projeyi Kurma
 Yeni bir `Project` örneği oluşturun ya da mevcut bir dosyayı yükleyin. Bu nesne, görevler, kaynaklar ve görünümler dahil tüm proje verilerini tutar. `Prj`, proje adı gibi proje özellikleri için sabit anahtarlar sağlar.
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -98,27 +95,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## Adım 2: Görünüm Oluşturma
 `GanttChartView`, Aspose.Tasks’in klasik bir Gantt şeması temsilcisidir. Sütunları, çubuk stillerini, zaman ölçeklerini ve daha fazlasını kontrol etmenizi sağlar.
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## Adım 3: Görünüm Özelliklerini Özelleştirme *(set view properties)*
 Burada görünümün görünümünü ince ayar yapabilirsiniz: ilk görünen sütunu ayarlama, çubuk renklerini tanımlama ve zaman ölçeği inceliğini düzenleme. `setShowInMenu(boolean)` görünümün MS Project menüsünde görünüp görünmeyeceğini belirler. `setHighlightFilter(boolean)` ise filtrein görünüm için vurgulanıp vurgulanmayacağını gösterir.
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### Görünüm Menüsünü Nasıl Gösterilir
@@ -127,34 +119,28 @@ view.setHighlightFilter(true); // Indicate whether to highlight the filter for t
 ## Adım 4: Görünüm Ayarlarını Ayarlama
 Sayfa düzeni, yazdırma seçenekleri ve sütun genişlikleri gibi gelişmiş ayarlar bu adımda yapılandırılır. Doğru ayarlama, yazdırılan raporların ekrandaki görünümle aynı olmasını garantiler.
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## Adım 5: Görünümü Projeye Ekleme *(add custom view java)*
 Görünümü yapılandırdıktan sonra, projenin `Views` koleksiyonuna ekleyin. `getViews()` proje içindeki görünüm koleksiyonunu döndürür. Bu adım aslında **projeye görünüm ekleme** işlemini gerçekleştirir ve görünüm dosyanın iç yapısının bir parçası hâline gelir.
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## Adım 6: Projeyi Kaydetme *(save project view)*
 Projeyi kalıcı hâle getirirken, Aspose.Tasks’e görünüm verilerini yazmasını söylemelisiniz. `MPPSaveOptions` sınıfı bu davranışı kontrol eder. `setWriteViewData(boolean)` kaydedicinin görünüm tanımlarını gömmesini sağlar.
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### Proje Görünümünü Kaydetmenin Önemi
@@ -163,14 +149,12 @@ project.save(dataDir + "workWithView_output.mpp", options);
 ## Adım 7: Görünüm Özelliklerini Kontrol Etme
 Kaydetme işleminden sonra projeyi yeniden yükleyebilir ve görünümün UI’da doğru şekilde göründüğünden, tüm özelliklerin (sütunlar, çubuk stilleri vb.) korunduğundan emin olabilirsiniz.
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## Yaygın Kullanım Durumları

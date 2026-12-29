@@ -73,7 +73,6 @@ The `GanttChartView`, `MPPSaveOptions`, and related classes live in the `com.asp
 `Project` is the main class representing an MS Project file.  
 `View` is the base class for all view types.  
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -84,12 +83,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## Step 1: Set Up Project
 Create a new `Project` instance or load an existing file. This object holds all project data, including tasks, resources, and views. `Prj` provides constant keys for project properties such as the project name.
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -97,27 +94,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## Step 2: Create View
 `GanttChartView` is Aspose.Tasks’ representation of a classic Gantt chart. It lets you control columns, bar styles, timescales, and more.
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## Step 3: Customize View Properties *(set view properties)*
 Here you can fine‑tune the view’s appearance: set the first visible column, define bar colors, and adjust timescale granularity. `setShowInMenu(boolean)` determines whether the view appears in the MS Project menu. `setHighlightFilter(boolean)` indicates whether the filter is highlighted for the view.
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### How to Show View Menu
@@ -126,34 +118,28 @@ Calling `view.setShowInMenu(true)` ensures the newly created view appears in the
 ## Step 4: Tune View Settings
 Advanced settings such as page layout, print options, and column widths are configured in this step. Proper tuning guarantees that printed reports match the on‑screen view.
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## Step 5: Add View to Project *(add custom view java)*
 After configuring the view, add it to the project's `Views` collection. `getViews()` returns the collection of views in the project. This step actually **adds view to project** so that it becomes part of the file’s internal structure.
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## Step 6: Save Project *(save project view)*
 When persisting the project, you must tell Aspose.Tasks to write view data. The `MPPSaveOptions` class controls this behavior. `setWriteViewData(boolean)` tells the saver to embed view definitions.
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### Why Saving the Project View Matters
@@ -162,14 +148,12 @@ Setting `options.setWriteViewData(true)` instructs Aspose.Tasks to embed the cus
 ## Step 7: Check View Properties
 After saving, you can reload the project and verify that the view appears correctly in the UI and that all properties (columns, bar styles, etc.) are retained.
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## Common Use Cases

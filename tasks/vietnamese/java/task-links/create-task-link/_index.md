@@ -93,10 +93,8 @@ Trước khi bắt đầu hướng dẫn, hãy đảm bảo rằng bạn đã ch
 Để bắt đầu, nhập các gói cần thiết vào dự án Java của bạn. Điều này rất quan trọng để truy cập các chức năng của Aspose.Tasks.
 
 Lớp `Project` là điểm vào của Aspose.Tasks, đại diện cho toàn bộ tệp dự án trong bộ nhớ.  
-```text
 ```java
 import com.aspose.tasks.*;
-```
 ```
 
 ## Cách tạo liên kết nhiệm vụ bằng Aspose.Tasks cho Java?
@@ -106,44 +104,36 @@ Tải hoặc tạo một thể hiện `Project`, thêm các nhiệm vụ cần t
 Xác định thư mục nơi lưu trữ tài liệu của bạn để Aspose.Tasks có thể định vị và xử lý các tệp một cách chính xác.
 
 Tiện ích `java.nio.file.Paths` giúp bạn xây dựng các đường dẫn tệp không phụ thuộc vào nền tảng.  
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Document Directory";
-```
 ```
 
 ### Bước 2: Khởi tạo dự án và nhiệm vụ
 Tạo một dự án mới và khởi tạo các nhiệm vụ bên trong. Trong ví dụ này, "Task 1" và "Task 2" được thêm vào nhiệm vụ gốc.
 
 Lớp `Task` đại diện cho một mục công việc riêng lẻ; mỗi nhiệm vụ có thể có ID, tên và lịch trình riêng.  
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
 Task pred = project.getRootTask().getChildren().add("Task 1");
 Task succ = project.getRootTask().getChildren().add("Task 2");
-```
 ```
 
 ### Bước 3: Thiết lập liên kết nhiệm vụ
 Sử dụng phương thức `getTaskLinks()` để thêm một liên kết giữa hai nhiệm vụ. Ví dụ này minh họa việc liên kết "Task 1" làm nhiệm vụ tiền nhiệm cho "Task 2".
 
 Đối tượng `TaskLink` xác định loại phụ thuộc (Finish‑to‑Start, Start‑to‑Start, v.v.) và thời gian trễ tùy chọn.  
-```text
 ```java
 TaskLink link = project.getTaskLinks().add(pred, succ);
-```
 ```
 
 ### Bước 4: Hiển thị kết quả
 In ra một thông báo cho biết quá trình tạo liên kết nhiệm vụ đã hoàn thành thành công. Bước này rất quan trọng để gỡ lỗi và xác minh.
 
 Một lời gọi `System.out.println` đơn giản xác nhận rằng liên kết đã được thêm mà không có lỗi.  
-```text
 ```java
 // Display the result of the conversion.
 System.out.println("Task Link Creation Process Completed Successfully");
-```
 ```
 
 Lặp lại các bước này cho các kịch bản liên kết nhiệm vụ phức tạp hơn, tùy chỉnh tên nhiệm vụ và thiết lập các phụ thuộc theo yêu cầu dự án của bạn.

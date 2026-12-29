@@ -87,49 +87,40 @@ Načtěte svůj projekt pomocí `new Project("yourFile.mpp")` a poté iterujte p
 Třídy `Project` a `Resource` jsou vstupními body pro práci s daty projektu.
 
 Třída `Project` je nejvyšší objekt Aspose.Tasks, který v paměti představuje jediný soubor Microsoft Project.  
-```text
 ```java
 import com.aspose.tasks.Project;
 import com.aspose.tasks.Resource;
 import com.aspose.tasks.Rsc;
-```
 ```
 
 ## Krok 1: Definovat adresář s daty
 
 Nejprve určete složku, která obsahuje váš soubor `.mpp`. Tato cesta může být absolutní nebo relativní k pracovnímu adresáři vaší aplikace.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 ## Krok 2: Načíst soubor MS Project
 
 `Project` načte soubor a vytvoří objektový model, který můžete dotazovat. API soubor parsuje bez potřeby nainstalovaného Microsoft Project, podporuje více než 30 vstupních formátů.
 
-```text
 ```java
 Project prj = new Project(dataDir + "ResourceCosts.mpp");
-```
 ```
 
 ## Krok 3: Procházet zdroje
 
 Objekty `Resource` představují lidi, vybavení nebo materiál, který spotřebovává rozpočet. Můžete projít kolekci `project.getResources()` a získat tak každý z nich.
 
-```text
 ```java
 for (Resource res : prj.getResources()) {
-```
 ```
 
 ## Krok 4: Zkontrolovat název zdroje a náklady
 
 Pro každý zdroj ověřte, že je definován název, a poté přečtěte pole nákladů. Metoda `getActualCost()` vrací **actual cost work** (ACWP), zatímco `getBudgetedCost()` poskytuje **budgeted cost schedule** (BCWS/BCWP).
 
-```text
 ```java
 if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.COST));
@@ -137,7 +128,6 @@ if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.BCWS));
     System.out.println(res.get(Rsc.BCWP));
 }
-```
 ```
 
 ## Proč použít Aspose.Tasks pro Java k načtení souboru MPP?

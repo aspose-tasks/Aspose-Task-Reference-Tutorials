@@ -74,7 +74,6 @@ Aspose.Tasks は **50 以上のビュー関連プロパティ** をサポート�
 `Project` は MS Project ファイルを表すメインクラスです。  
 `View` はすべてのビュータイプの基底クラスです。  
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -85,12 +84,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## 手順 1: プロジェクトの設定
 新しい `Project` インスタンスを作成するか、既存のファイルをロードします。このオブジェクトはタスク、リソース、ビューなど、プロジェクトのすべてのデータを保持します。`Prj` はプロジェクト名などのプロパティの定数キーを提供します。
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -98,27 +95,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## 手順 2: ビューの作成
 `GanttChartView` は Aspose.Tasks が提供する標準的なガントチャートの表現です。列、バーのスタイル、タイムスケールなどを制御できます。
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## 手順 3: ビュー プロパティのカスタマイズ *(set view properties)*
 ここではビューの外観を細かく調整できます。最初に表示する列を設定したり、バーの色を定義したり、タイムスケールの粒度を調整したりします。`setShowInMenu(boolean)` はビューが MS Project のメニューに表示されるかどうかを決定し、`setHighlightFilter(boolean)` はビューに対してフィルターがハイライトされるかを示します。
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### ビュー メニューの表示方法
@@ -127,34 +119,28 @@ view.setHighlightFilter(true); // Indicate whether to highlight the filter for t
 ## 手順 4: ビュー設定の調整
 ページレイアウト、印刷オプション、列幅などの高度な設定はこのステップで構成します。適切に調整することで、印刷されたレポートが画面上のビューと一致します。
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## 手順 5: ビューをプロジェクトに追加 *(add custom view java)*
 ビューの設定が完了したら、プロジェクトの `Views` コレクションに追加します。`getViews()` はプロジェクト内のビューコレクションを返します。このステップで実際に **ビューをプロジェクトに追加** し、ファイルの内部構造の一部となります。
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## 手順 6: プロジェクトの保存 *(save project view)*
 プロジェクトを永続化する際、Aspose.Tasks にビュー データを書き込むよう指示する必要があります。`MPPSaveOptions` クラスがこの動作を制御します。`setWriteViewData(boolean)` はビュー定義を埋め込むようセーバーに指示します。
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### プロジェクトビューを保存する重要性
@@ -163,14 +149,12 @@ project.save(dataDir + "workWithView_output.mpp", options);
 ## 手順 7: ビュー プロパティの確認
 保存後、プロジェクトを再読み込みして、ビューが UI に正しく表示され、すべてのプロパティ（列、バー スタイル等）が保持されていることを確認できます。
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## 一般的な使用例

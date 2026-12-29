@@ -86,49 +86,40 @@ weight: 18
 `Project` 與 `Resource` 類別是操作專案資料的入口點。
 
 `Project` 類別是 Aspose.Tasks 的最高層物件，代表記憶體中的單一 Microsoft Project 檔案。  
-```text
 ```java
 import com.aspose.tasks.Project;
 import com.aspose.tasks.Resource;
 import com.aspose.tasks.Rsc;
-```
 ```
 
 ## 步驟 1：定義資料目錄
 
 首先，指定包含 `.mpp` 檔案的資料夾。此路徑可以是絕對路徑或相對於應用程式工作目錄的路徑。
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 ## 步驟 2：載入 MS Project 檔案
 
 `Project` 會載入檔案並建立可供查詢的物件模型。API 在不需要安裝 Microsoft Project 的情況下解析檔案，支援超過 30 種輸入格式。
 
-```text
 ```java
 Project prj = new Project(dataDir + "ResourceCosts.mpp");
-```
 ```
 
 ## 步驟 3：遍歷資源
 
 `Resource` 物件代表消耗預算的人員、設備或材料。您可以遍歷 `project.getResources()` 集合以存取每一個資源。
 
-```text
 ```java
 for (Resource res : prj.getResources()) {
-```
 ```
 
 ## 步驟 4：檢查資源名稱與成本
 
 對於每個資源，先確認名稱已定義，然後讀取成本欄位。`getActualCost()` 方法回傳 **實際成本工作** (ACWP)，而 `getBudgetedCost()` 則提供 **預算成本排程** (BCWS/BCWP)。
 
-```text
 ```java
 if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.COST));
@@ -136,7 +127,6 @@ if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.BCWS));
     System.out.println(res.get(Rsc.BCWP));
 }
-```
 ```
 
 ## 為何使用 Aspose.Tasks for Java 載入 MPP 檔案？

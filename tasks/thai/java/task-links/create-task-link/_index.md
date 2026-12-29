@@ -93,10 +93,8 @@ Aspose.Tasks รองรับ **รูปแบบไฟล์เข้าแ�
 เพื่อเริ่มต้น ให้นำเข้าแพ็กเกจที่จำเป็นเข้าสู่โครงการ Java ของคุณ ซึ่งเป็นขั้นตอนสำคัญสำหรับการเข้าถึงฟังก์ชันของ Aspose.Tasks
 
 คลาส `Project` เป็นจุดเริ่มต้นของ Aspose.Tasks ที่แสดงไฟล์โครงการทั้งหมดในหน่วยความจำ.  
-```text
 ```java
 import com.aspose.tasks.*;
-```
 ```
 
 ## วิธีสร้างการเชื่อมโยงงานด้วย Aspose.Tasks สำหรับ Java?
@@ -106,44 +104,36 @@ import com.aspose.tasks.*;
 กำหนดไดเรกทอรีที่เก็บเอกสารของคุณเพื่อให้ Aspose.Tasks สามารถค้นหาและประมวลผลไฟล์ได้อย่างถูกต้อง
 
 ยูทิลิตี้ `java.nio.file.Paths` ช่วยคุณสร้างเส้นทางไฟล์ที่เป็นอิสระต่อแพลตฟอร์ม.  
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Document Directory";
-```
 ```
 
 ### ขั้นตอนที่ 2: เริ่มต้นโครงการและงาน
 สร้างโครงการใหม่และกำหนดงานภายใน ในตัวอย่างนี้ "Task 1" และ "Task 2" ถูกเพิ่มเข้าไปในงานราก
 
 คลาส `Task` แสดงรายการงานแต่ละรายการ; งานแต่ละงานสามารถมี ID, ชื่อ, และกำหนดการของตนเอง.  
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
 Task pred = project.getRootTask().getChildren().add("Task 1");
 Task succ = project.getRootTask().getChildren().add("Task 2");
-```
 ```
 
 ### ขั้นตอนที่ 3: สร้างการเชื่อมโยงงาน
 ใช้เมธอด `getTaskLinks()` เพื่อเพิ่มลิงก์ระหว่างสองงาน ตัวอย่างนี้แสดงการเชื่อม "Task 1" เป็นผู้ก่อนหน้าให้กับ "Task 2"
 
 อ็อบเจกต์ `TaskLink` กำหนดประเภทของความสัมพันธ์ (Finish‑to‑Start, Start‑to‑Start, ฯลฯ) และเวลาแฝง (lag) ที่เป็นตัวเลือก.  
-```text
 ```java
 TaskLink link = project.getTaskLinks().add(pred, succ);
-```
 ```
 
 ### ขั้นตอนที่ 4: แสดงผลลัพธ์
 พิมพ์ข้อความเพื่อบ่งบอกว่ากระบวนการสร้างการเชื่อมโยงงานสำเร็จ ขั้นตอนนี้สำคัญสำหรับการดีบักและตรวจสอบ
 
 การเรียก `System.out.println` อย่างง่ายจะยืนยันว่าลิงก์ถูกเพิ่มโดยไม่มีข้อผิดพลาด.  
-```text
 ```java
 // Display the result of the conversion.
 System.out.println("Task Link Creation Process Completed Successfully");
-```
 ```
 
 ทำซ้ำขั้นตอนเหล่านี้สำหรับสถานการณ์การเชื่อมโยงงานที่ซับซ้อนมากขึ้น ปรับแต่งชื่องาน และสร้างความสัมพันธ์ตามความต้องการของโครงการของคุณ

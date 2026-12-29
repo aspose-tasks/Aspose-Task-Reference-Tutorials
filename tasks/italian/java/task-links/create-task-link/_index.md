@@ -93,10 +93,8 @@ Prima di immergerti nel tutorial, assicurati di avere i seguenti prerequisiti:
 Per iniziare, importa i pacchetti necessari nel tuo progetto Java. Questo è fondamentale per accedere alle funzionalità di Aspose.Tasks.
 
 La classe `Project` è il punto di ingresso di Aspose.Tasks che rappresenta un intero file di progetto in memoria.  
-```text
 ```java
 import com.aspose.tasks.*;
-```
 ```
 
 ## Come creare collegamenti tra attività usando Aspose.Tasks per Java?
@@ -106,44 +104,36 @@ Carica o crea un'istanza `Project`, aggiungi le attività necessarie, quindi chi
 Definisci la directory in cui sono archiviati i tuoi documenti per garantire che Aspose.Tasks trovi ed elabori i file correttamente.
 
 L'utilità `java.nio.file.Paths` ti aiuta a costruire percorsi di file indipendenti dalla piattaforma.  
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Document Directory";
-```
 ```
 
 ### Passo 2: Inizializza progetto e attività
 Crea un nuovo progetto e inizializza le attività al suo interno. In questo esempio, "Task 1" e "Task 2" vengono aggiunti all'attività radice.
 
 La classe `Task` rappresenta un singolo elemento di lavoro; ogni attività può avere il proprio ID, nome e programma.  
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
 Task pred = project.getRootTask().getChildren().add("Task 1");
 Task succ = project.getRootTask().getChildren().add("Task 2");
-```
 ```
 
 ### Passo 3: Stabilire il collegamento tra attività
 Utilizza il metodo `getTaskLinks()` per aggiungere un collegamento tra due attività. Questo esempio dimostra come collegare "Task 1" come predecessore di "Task 2".
 
 L'oggetto `TaskLink` definisce il tipo di dipendenza (Finish‑to‑Start, Start‑to‑Start, ecc.) e il ritardo opzionale.  
-```text
 ```java
 TaskLink link = project.getTaskLinks().add(pred, succ);
-```
 ```
 
 ### Passo 4: Visualizza il risultato
 Stampa un messaggio che indica il completamento con successo del processo di creazione del collegamento tra attività. Questo passaggio è fondamentale per il debug e la verifica.
 
 Una semplice chiamata `System.out.println` conferma che il collegamento è stato aggiunto senza errori.  
-```text
 ```java
 // Display the result of the conversion.
 System.out.println("Task Link Creation Process Completed Successfully");
-```
 ```
 
 Ripeti questi passaggi per scenari di collegamento delle attività più complessi, personalizza i nomi delle attività e stabilisci le dipendenze secondo i requisiti del tuo progetto.

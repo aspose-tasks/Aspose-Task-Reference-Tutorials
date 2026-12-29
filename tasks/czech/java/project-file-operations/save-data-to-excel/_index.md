@@ -89,12 +89,10 @@ Než začneme, ujistěte se, že máte následující:
 `com.aspose.tasks` poskytuje hlavní API pro práci se soubory Project, zatímco `java.io` poskytuje nástroje pro souborový systém.  
 Třída `Project` je hlavní objekt Aspose.Tasks, který představuje jeden soubor Microsoft Project v paměti. Třída `Project` představuje soubor Microsoft Project načtený do paměti. Načtěte požadované jmenné prostory, než začnete pracovat s API.
 
-```text
 ```java
 import java.io.IOException;
 import com.aspose.tasks.Project;
 import com.aspose.tasks.SaveFileFormat;
-```
 ```
 
 ## Průvodce krok za krokem
@@ -105,28 +103,22 @@ Načtěte svůj soubor `.mpp` pomocí `new Project("yourfile.mpp")` a okamžitě
 #### Krok 1: Definujte cestu k datovému adresáři
 Nastavte složku, kde se nachází váš soubor `.mpp`. Nahraďte zástupný text skutečnou cestou. Řetězec `dataDir` říká API, kde najít zdrojový soubor a kam zapsat výsledný sešit Excel.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 #### Krok 2: Načtěte soubor projektu
 Vytvořte instanci `Project` načtením souboru `.mpp`, který chcete převést. Třída `Project` představuje soubor Microsoft Project v paměti, což umožňuje další manipulaci nebo přímý export.
 
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
-```
 ```
 
 #### Krok 3: Uložte projekt jako XLSX
 Nakonec exportujte načtený projekt do sešitu Excel. Výčtový typ `SaveFileFormat` určuje výstupní formát souboru; `SaveFileFormat.Xlsx` říká Aspose.Tasks, aby vygeneroval moderní soubor `.xlsx`, čímž efektivně **převádí soubor MPP na XLSX**. Můžete také zadat `SaveOptions` pro jemné nastavení šířek sloupců nebo zahrnutí pouze vybraných tabulek.
 
-```text
 ```java
 project.save(dataDir + "project1.xlsx", SaveFileFormat.Xlsx);
-```
 ```
 
 ## Běžné případy použití

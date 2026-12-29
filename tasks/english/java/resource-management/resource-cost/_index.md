@@ -85,49 +85,40 @@ Load your project with `new Project("yourFile.mpp")`, then iterate through each 
 The `Project` and `Resource` classes are the entry points for working with project data.
 
 The `Project` class is Aspose.Tasks' top‑level object that represents a single Microsoft Project file in memory.  
-```text
 ```java
 import com.aspose.tasks.Project;
 import com.aspose.tasks.Resource;
 import com.aspose.tasks.Rsc;
-```
 ```
 
 ## Step 1: Define the Data Directory
 
 First, specify the folder that contains your `.mpp` file. This path can be absolute or relative to your application’s working directory.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 ## Step 2: Load the MS Project File
 
 `Project` loads the file and builds an object model that you can query. The API parses the file without needing Microsoft Project installed, supporting over 30 input formats.
 
-```text
 ```java
 Project prj = new Project(dataDir + "ResourceCosts.mpp");
-```
 ```
 
 ## Step 3: Iterate Through Resources
 
 `Resource` objects represent people, equipment, or material that consume budget. You can loop through the `project.getResources()` collection to access each one.
 
-```text
 ```java
 for (Resource res : prj.getResources()) {
-```
 ```
 
 ## Step 4: Check Resource Name and Costs
 
 For every resource, verify that the name is defined, then read the cost fields. The `getActualCost()` method returns the **actual cost work** (ACWP), while `getBudgetedCost()` gives you the **budgeted cost schedule** (BCWS/BCWP).
 
-```text
 ```java
 if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.COST));
@@ -135,7 +126,6 @@ if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.BCWS));
     System.out.println(res.get(Rsc.BCWP));
 }
-```
 ```
 
 ## Why Use Aspose.Tasks for Java to Load an MPP File?

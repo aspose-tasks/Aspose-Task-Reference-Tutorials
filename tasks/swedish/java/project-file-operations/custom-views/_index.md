@@ -74,7 +74,6 @@ The `GanttChartView`, `MPPSaveOptions`, and related classes live in the `com.asp
 `Project` är huvudklassen som representerar en MS Project‑fil.  
 `View` är basklassen för alla vytyper.  
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -85,12 +84,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## Steg 1: Ställ in projekt
 Skapa en ny `Project`‑instans eller ladda en befintlig fil. Detta objekt innehåller all projektdata, inklusive uppgifter, resurser och vyer. `Prj` tillhandahåller konstanta nycklar för projektegenskaper såsom projektnamnet.
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -98,27 +95,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## Steg 2: Skapa vy
 `GanttChartView` är Aspose.Tasks representation av ett klassiskt Gantt‑diagram. Den låter dig styra kolumner, stapelstilar, tidslinjer och mer.
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## Steg 3: Anpassa vyegenskaper *(set view properties)*
 Här kan du finjustera vyns utseende: ange den första synliga kolumnen, definiera stapelfärger och justera tidslinjens granularitet. `setShowInMenu(boolean)` bestämmer om vyn visas i MS Project‑menyn. `setHighlightFilter(boolean)` anger om filtret markeras för vyn.
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### Hur man visar vy‑menyn
@@ -127,34 +119,28 @@ Genom att anropa `view.setShowInMenu(true)` säkerställs att den nyskapade vyn 
 ## Steg 4: Justera vyinställningar
 Avancerade inställningar såsom sidlayout, utskriftsalternativ och kolumnbredder konfigureras i detta steg. Rätt justering garanterar att utskrivna rapporter matchar vyn på skärmen.
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## Steg 5: Lägg till vy i projekt *(add custom view java)*
 Efter att ha konfigurerat vyn, lägg till den i projektets `Views`‑samling. `getViews()` returnerar samlingen av vyer i projektet. Detta steg **lägger faktiskt till vy i projekt** så att den blir en del av filens interna struktur.
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## Steg 6: Spara projekt *(save project view)*
 När du sparar projektet måste du instruera Aspose.Tasks att skriva vydata. Klassen `MPPSaveOptions` styr detta beteende. `setWriteViewData(boolean)` talar om för spararen att bädda in vydefinitioner.
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### Varför det är viktigt att spara projektvyn
@@ -163,14 +149,12 @@ Genom att sätta `options.setWriteViewData(true)` instrueras Aspose.Tasks att b�
 ## Steg 7: Kontrollera vyegenskaper
 Efter sparning kan du ladda om projektet och verifiera att vyn visas korrekt i UI och att alla egenskaper (kolumner, stapelstilar osv.) har behållits.
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## Vanliga användningsområden

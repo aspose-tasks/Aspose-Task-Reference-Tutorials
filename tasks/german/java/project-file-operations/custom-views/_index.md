@@ -70,7 +70,6 @@ Aspose.Tasks unterstützt **50+ view‑related properties** und kann Projekte mi
 ## Pakete importieren
 Die Klassen `GanttChartView`, `MPPSaveOptions` und verwandte Klassen befinden sich im Namespace `com.aspose.tasks`. Importieren Sie sie am Anfang Ihrer Quelldatei:
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -81,12 +80,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## Schritt 1: Projekt einrichten
 Erstellen Sie eine neue `Project`‑Instanz oder laden Sie eine vorhandene Datei. Dieses Objekt enthält alle Projektdaten, einschließlich Aufgaben, Ressourcen und Ansichten. `Prj` stellt konstante Schlüssel für Projekteigenschaften wie den Projektnamen bereit.
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -94,27 +91,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## Schritt 2: Ansicht erstellen
 `GanttChartView` ist Aspose.Tasks’ Darstellung eines klassischen Gantt‑Diagramms. Sie ermöglicht die Steuerung von Spalten, Balkenstilen, Zeitskalen und mehr.
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## Schritt 3: Ansichtseigenschaften anpassen *(Ansichtseigenschaften festlegen)*
 Hier können Sie das Aussehen der Ansicht feinjustieren: die erste sichtbare Spalte festlegen, Balkenfarben definieren und die Granularität der Zeitskala anpassen. `setShowInMenu(boolean)` bestimmt, ob die Ansicht im MS Project‑Menü erscheint. `setHighlightFilter(boolean)` gibt an, ob der Filter für die Ansicht hervorgehoben wird.
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### Wie man das Ansichtsmenü anzeigt
@@ -123,34 +115,28 @@ Durch Aufruf von `view.setShowInMenu(true)` wird sichergestellt, dass die neu er
 ## Schritt 4: Ansichtseinstellungen anpassen
 Erweiterte Einstellungen wie Seitenlayout, Druckoptionen und Spaltenbreiten werden in diesem Schritt konfiguriert. Eine korrekte Feinabstimmung garantiert, dass gedruckte Berichte mit der Ansicht auf dem Bildschirm übereinstimmen.
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## Schritt 5: Ansicht zum Projekt hinzufügen *(benutzerdefinierte Ansicht hinzufügen java)*
 Nach der Konfiguration der Ansicht fügen Sie sie der `Views`‑Sammlung des Projekts hinzu. `getViews()` gibt die Sammlung der Ansichten im Projekt zurück. Dieser Schritt fügt die **view to project** tatsächlich hinzu, sodass sie Teil der internen Dateistruktur wird.
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## Schritt 6: Projekt speichern *(Projektansicht speichern)*
 Beim Persistieren des Projekts müssen Sie Aspose.Tasks anweisen, Ansichtsdaten zu schreiben. Die Klasse `MPPSaveOptions` steuert dieses Verhalten. `setWriteViewData(boolean)` teilt dem Saver mit, Ansichtdefinitionen einzubetten.
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### Warum das Speichern der Projektansicht wichtig ist
@@ -159,14 +145,12 @@ Durch Setzen von `options.setWriteViewData(true)` wird Aspose.Tasks angewiesen, 
 ## Schritt 7: Ansichtseigenschaften prüfen
 Nach dem Speichern können Sie das Projekt neu laden und überprüfen, ob die Ansicht korrekt in der UI erscheint und alle Eigenschaften (Spalten, Balkenstile usw.) erhalten bleiben.
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## Häufige Anwendungsfälle

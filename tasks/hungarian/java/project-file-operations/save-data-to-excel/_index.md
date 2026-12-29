@@ -90,12 +90,10 @@ Az indulás előtt győződjön meg arról, hogy a következőkkel rendelkezik:
 `com.aspose.tasks` biztosítja a projektfájlok kezeléséhez szükséges alap API-t, míg a `java.io` fájlrendszer‑segédprogramokat kínál.  
 A `Project` osztály az Aspose.Tasks felső szintű objektuma, amely egyetlen Microsoft Project fájlt reprezentál a memóriában. A `Project` osztály egy betöltött Microsoft Project fájlt jelöl a memóriában. Importálja a szükséges névtereket, mielőtt elkezdené használni az API-t.
 
-```text
 ```java
 import java.io.IOException;
 import com.aspose.tasks.Project;
 import com.aspose.tasks.SaveFileFormat;
-```
 ```
 
 ## Lépésről‑lépésre útmutató
@@ -106,28 +104,22 @@ Töltse be a `.mpp` fájlt a `new Project("yourfile.mpp")` paranccsal, és azonn
 #### 1. lépés: Adja meg az adatkönyvtár útvonalát
 Állítsa be azt a mappát, ahol a `.mpp` fájlja található. Cserélje le a helyőrzőt a tényleges útvonalra. A `dataDir` karakterlánc megmondja az API-nak, hol keresse a forrásfájlt, és hová írja a létrejövő Excel munkafüzetet.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 #### 2. lépés: Töltse be a projektfájlt
 Hozzon létre egy `Project` példányt a konvertálni kívánt `.mpp` fájl betöltésével. A `Project` osztály egy Microsoft Project fájlt reprezentál a memóriában, lehetővé téve a további módosításokat vagy a közvetlen exportálást.
 
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
-```
 ```
 
 #### 3. lépés: Mentse a projektet XLSX formátumban
 Végül exportálja a betöltött projektet egy Excel munkafüzetbe. A `SaveFileFormat` enum határozza meg a kimeneti fájlformátumot; a `SaveFileFormat.Xlsx` azt mondja az Aspose.Tasks-nek, hogy modern `.xlsx` fájlt generáljon, ezzel hatékonyan **az MPP fájlt XLSX-re konvertálja**. Emellett megadhatja a `SaveOptions`-t az oszlopszélességek finomhangolásához vagy csak a kiválasztott táblák belefoglalásához.
 
-```text
 ```java
 project.save(dataDir + "project1.xlsx", SaveFileFormat.Xlsx);
-```
 ```
 
 ## Gyakori felhasználási esetek

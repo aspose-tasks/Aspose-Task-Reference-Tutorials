@@ -89,12 +89,10 @@ Voordat we beginnen, zorg ervoor dat je het volgende hebt:
 `com.aspose.tasks` biedt de kern‑API voor het verwerken van Project‑bestanden, terwijl `java.io` bestands‑systeem‑hulpmiddelen levert.  
 De `Project`‑klasse is het top‑level object van Aspose.Tasks dat een enkel Microsoft Project‑bestand in het geheugen vertegenwoordigt. De `Project`‑klasse vertegenwoordigt een Microsoft Project‑bestand dat in het geheugen is geladen. Importeer de benodigde namespaces voordat je met de API gaat werken.
 
-```text
 ```java
 import java.io.IOException;
 import com.aspose.tasks.Project;
 import com.aspose.tasks.SaveFileFormat;
-```
 ```
 
 ## Stapsgewijze handleiding
@@ -105,28 +103,22 @@ Laad je `.mpp`‑bestand met `new Project("yourfile.mpp")` en roep direct `proje
 #### Stap 1: Definieer het pad van de gegevensdirectory
 Stel de map in waar je `.mpp`‑bestand zich bevindt. Vervang de tijdelijke aanduiding door je daadwerkelijke pad. De `dataDir`‑string vertelt de API waar het bronbestand te vinden is en waar het resulterende Excel‑werkboek moet worden weggeschreven.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 #### Stap 2: Laad het projectbestand
 Maak een `Project`‑instantie aan door het `.mpp`‑bestand te laden dat je wilt converteren. De `Project`‑klasse vertegenwoordigt een Microsoft Project‑bestand in het geheugen, waardoor verdere manipulatie of directe export mogelijk is.
 
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
-```
 ```
 
 #### Stap 3: Sla het project op als XLSX
 Exporteer tenslotte het geladen project naar een Excel‑werkboek. De `SaveFileFormat`‑enum geeft het uitvoerformaat aan; `SaveFileFormat.Xlsx` vertelt Aspose.Tasks om een modern `.xlsx`‑bestand te genereren, waardoor je effectief **convert MPP file to XLSX**. Je kunt ook `SaveOptions` opgeven om kolombreedtes fijn af te stemmen of alleen geselecteerde tabellen op te nemen.
 
-```text
 ```java
 project.save(dataDir + "project1.xlsx", SaveFileFormat.Xlsx);
-```
 ```
 
 ## Veelvoorkomende gebruikssituaties

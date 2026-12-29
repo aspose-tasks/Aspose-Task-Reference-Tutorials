@@ -74,7 +74,6 @@ Aspose.Tasks는 **50개 이상의 보기 관련 속성**을 지원하며 **수�
 `Project`는 MS Project 파일을 나타내는 주요 클래스입니다.  
 `View`는 모든 보기 유형의 기본 클래스입니다.
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -85,12 +84,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## 1단계: 프로젝트 설정
 `Project` 인스턴스를 새로 만들거나 기존 파일을 로드합니다. 이 객체는 작업, 리소스 및 보기 등 모든 프로젝트 데이터를 보유합니다. `Prj`는 프로젝트 이름과 같은 프로젝트 속성에 대한 상수 키를 제공합니다.
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -98,27 +95,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## 2단계: 보기 생성
 `GanttChartView`는 Aspose.Tasks가 제공하는 클래식 Gantt 차트의 표현입니다. 열, 막대 스타일, 시간 눈금 등을 제어할 수 있습니다.
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## 3단계: 보기 속성 사용자 정의 *(set view properties)*
 여기에서 보기의 외관을 세밀하게 조정할 수 있습니다: 첫 번째 표시 열을 설정하고, 막대 색상을 정의하며, 시간 눈금 세분성을 조정합니다. `setShowInMenu(boolean)`은 보기가 MS Project 메뉴에 표시되는지를 결정합니다. `setHighlightFilter(boolean)`은 보기에서 필터가 강조 표시되는지를 나타냅니다.
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### 보기 메뉴 표시 방법
@@ -127,34 +119,28 @@ view.setHighlightFilter(true); // Indicate whether to highlight the filter for t
 ## 4단계: 보기 설정 조정
 페이지 레이아웃, 인쇄 옵션, 열 너비와 같은 고급 설정은 이 단계에서 구성됩니다. 적절한 조정으로 인쇄된 보고서가 화면 보기와 일치하도록 보장합니다.
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## 5단계: 프로젝트에 보기 추가 *(add custom view java)*
 보기를 구성한 후, 프로젝트의 `Views` 컬렉션에 추가합니다. `getViews()`는 프로젝트 내 보기 컬렉션을 반환합니다. 이 단계는 실제로 **프로젝트에 보기 추가**를 수행하여 파일 내부 구조의 일부가 되게 합니다.
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## 6단계: 프로젝트 저장 *(save project view)*
 프로젝트를 지속할 때 Aspose.Tasks에 보기 데이터를 기록하도록 알려야 합니다. `MPPSaveOptions` 클래스가 이 동작을 제어합니다. `setWriteViewData(boolean)`은 저장기에 보기 정의를 삽입하도록 지시합니다.
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### 프로젝트 보기 저장이 중요한 이유
@@ -163,14 +149,12 @@ project.save(dataDir + "workWithView_output.mpp", options);
 ## 7단계: 보기 속성 확인
 저장 후 프로젝트를 다시 로드하여 UI에 보기가 올바르게 표시되고 모든 속성(열, 막대 스타일 등)이 유지되는지 확인할 수 있습니다.
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## 일반적인 사용 사례

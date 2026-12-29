@@ -75,7 +75,6 @@ De `GanttChartView`, `MPPSaveOptions` en gerelateerde klassen bevinden zich in d
 `Project` is de hoofdklasse die een MS Project‑bestand vertegenwoordigt.  
 `View` is de basisklasse voor alle weergavetype.  
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -86,12 +85,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## Stap 1: Project instellen
 Maak een nieuw `Project`‑object aan of laad een bestaand bestand. Dit object bevat alle projectgegevens, inclusief taken, resources en weergaven. `Prj` levert constante sleutels voor projecteigenschappen zoals de projectnaam.
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -99,27 +96,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## Stap 2: Weergave maken
 `GanttChartView` is de weergave van Aspose.Tasks voor een klassiek Gantt‑diagram. Het stelt je in staat kolommen, balkstijlen, tijdschalen en meer te beheren.
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## Stap 3: Weergave‑eigenschappen aanpassen *(set view properties)*
 Hier kun je het uiterlijk van de weergave fijn afstellen: de eerste zichtbare kolom instellen, balkkleuren definiëren en de granulariteit van de tijdschaal aanpassen. `setShowInMenu(boolean)` bepaalt of de weergave verschijnt in het MS Project‑menu. `setHighlightFilter(boolean)` geeft aan of het filter voor de weergave wordt gemarkeerd.
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### Hoe weergavemenu weergeven
@@ -128,34 +120,28 @@ Het aanroepen van `view.setShowInMenu(true)` zorgt ervoor dat de nieuw gemaakte 
 ## Stap 4: Weergave‑instellingen afstemmen
 Geavanceerde instellingen zoals paginalay-out, afdrukopties en kolombreedtes worden in deze stap geconfigureerd. Een juiste afstemming garandeert dat afgedrukte rapporten overeenkomen met de weergave op het scherm.
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## Stap 5: Weergave toevoegen aan project *(add custom view java)*
 Na het configureren van de weergave, voeg je deze toe aan de `Views`‑collectie van het project. `getViews()` retourneert de collectie weergaven in het project. Deze stap **voegt weergave toe aan project** zodat deze deel wordt van de interne structuur van het bestand.
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## Stap 6: Project opslaan *(save project view)*
 Bij het opslaan van het project moet je Aspose.Tasks instrueren om weergave‑gegevens te schrijven. De `MPPSaveOptions`‑klasse regelt dit gedrag. `setWriteViewData(boolean)` vertelt de saver om weergave‑definities in te sluiten.
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### Waarom het opslaan van de project‑weergave belangrijk is
@@ -164,14 +150,12 @@ Het instellen van `options.setWriteViewData(true)` instrueert Aspose.Tasks om de
 ## Stap 7: Weergave‑eigenschappen controleren
 Na het opslaan kun je het project opnieuw laden en controleren of de weergave correct verschijnt in de UI en of alle eigenschappen (kolommen, balkstijlen, enz.) behouden blijven.
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## Veelvoorkomende gebruikssituaties

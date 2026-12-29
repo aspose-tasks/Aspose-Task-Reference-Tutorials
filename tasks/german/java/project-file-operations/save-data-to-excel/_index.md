@@ -89,12 +89,10 @@ Bevor wir beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 `com.aspose.tasks` stellt die Kern‑API zum Umgang mit Projektdateien bereit, während `java.io` Dateisystem‑Hilfsfunktionen liefert.  
 Die `Project`‑Klasse ist das oberste Objekt von Aspose.Tasks, das eine einzelne Microsoft Project‑Datei im Speicher repräsentiert. Die `Project`‑Klasse stellt eine Microsoft Project‑Datei dar, die in den Speicher geladen wurde. Importieren Sie die erforderlichen Namespaces, bevor Sie mit der API arbeiten.
 
-```text
 ```java
 import java.io.IOException;
 import com.aspose.tasks.Project;
 import com.aspose.tasks.SaveFileFormat;
-```
 ```
 
 ## Schritt‑für‑Schritt‑Anleitung
@@ -105,28 +103,22 @@ Laden Sie Ihre `.mpp`‑Datei mit `new Project("yourfile.mpp")` und rufen Sie so
 #### Schritt 1: Definieren Sie den Datenverzeichnis‑Pfad
 Legen Sie den Ordner fest, in dem sich Ihre `.mpp`‑Datei befindet. Ersetzen Sie den Platzhalter durch Ihren tatsächlichen Pfad. Der String `dataDir` teilt der API mit, wo die Quelldatei zu finden ist und wohin die resultierende Excel‑Arbeitsmappe geschrieben werden soll.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 #### Schritt 2: Laden Sie die Projektdatei
 Erstellen Sie eine `Project`‑Instanz, indem Sie die `.mpp`‑Datei laden, die Sie konvertieren möchten. Die `Project`‑Klasse repräsentiert eine Microsoft Project‑Datei im Speicher und ermöglicht weitere Manipulationen oder den direkten Export.
 
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
-```
 ```
 
 #### Schritt 3: Speichern Sie das Projekt als XLSX
 Exportieren Sie schließlich das geladene Projekt in eine Excel‑Arbeitsmappe. Das Enum `SaveFileFormat` gibt das Ausgabeformat an; `SaveFileFormat.Xlsx` weist Aspose.Tasks an, eine moderne `.xlsx`‑Datei zu erzeugen, wodurch das **MPP‑Datei in XLSX konvertiert** wird. Sie können außerdem `SaveOptions` angeben, um Spaltenbreiten fein abzustimmen oder nur ausgewählte Tabellen einzuschließen.
 
-```text
 ```java
 project.save(dataDir + "project1.xlsx", SaveFileFormat.Xlsx);
-```
 ```
 
 ## Häufige Anwendungsfälle

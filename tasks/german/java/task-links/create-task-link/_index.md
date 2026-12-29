@@ -93,10 +93,8 @@ Bevor Sie in das Tutorial einsteigen, stellen Sie sicher, dass Sie die folgenden
 Um zu beginnen, importieren Sie die erforderlichen Pakete in Ihr Java‑Projekt. Dies ist entscheidend, um auf die Funktionen von Aspose.Tasks zugreifen zu können.
 
 Die Klasse `Project` ist der Einstiegspunkt von Aspose.Tasks, der eine gesamte Projektdatei im Speicher repräsentiert.
-```text
 ```java
 import com.aspose.tasks.*;
-```
 ```
 
 ## Wie erstellt man Aufgabenverknüpfungen mit Aspose.Tasks für Java?
@@ -106,44 +104,36 @@ Laden oder erstellen Sie eine `Project`‑Instanz, fügen Sie die erforderlichen
 Definieren Sie das Verzeichnis, in dem Ihre Dokumente gespeichert sind, um sicherzustellen, dass Aspose.Tasks Dateien korrekt findet und verarbeitet.
 
 Das Hilfsprogramm `java.nio.file.Paths` unterstützt Sie beim Erstellen plattformunabhängiger Dateipfade.
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Document Directory";
-```
 ```
 
 ### Schritt 2: Projekt und Aufgaben initialisieren
 Erstellen Sie ein neues Projekt und initialisieren Sie Aufgaben darin. In diesem Beispiel werden „Task 1“ und „Task 2“ zum Stamm‑Task hinzugefügt.
 
 Die Klasse `Task` repräsentiert ein einzelnes Arbeitselement; jede Aufgabe kann ihre eigene ID, ihren Namen und ihren Zeitplan haben.
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
 Task pred = project.getRootTask().getChildren().add("Task 1");
 Task succ = project.getRootTask().getChildren().add("Task 2");
-```
 ```
 
 ### Schritt 3: Aufgabenverknüpfung herstellen
 Verwenden Sie die Methode `getTaskLinks()`, um eine Verknüpfung zwischen zwei Aufgaben hinzuzufügen. Dieses Beispiel zeigt, wie „Task 1“ als Vorgänger zu „Task 2“ verknüpft wird.
 
 Das Objekt `TaskLink` definiert den Abhängigkeitstyp (Finish‑to‑Start, Start‑to‑Start usw.) und optional eine Pufferzeit.
-```text
 ```java
 TaskLink link = project.getTaskLinks().add(pred, succ);
-```
 ```
 
 ### Schritt 4: Ergebnis anzeigen
 Geben Sie eine Meldung aus, die den erfolgreichen Abschluss des Prozesses zur Erstellung der Aufgabenverknüpfung anzeigt. Dieser Schritt ist wichtig für Debugging und Verifikation.
 
 Ein einfacher Aufruf von `System.out.println` bestätigt, dass die Verknüpfung ohne Fehler hinzugefügt wurde.
-```text
 ```java
 // Display the result of the conversion.
 System.out.println("Task Link Creation Process Completed Successfully");
-```
 ```
 
 Wiederholen Sie diese Schritte für komplexere Aufgabenverknüpfungsszenarien, passen Sie Aufgabennamen an und stellen Sie Abhängigkeiten gemäß Ihren Projektanforderungen her.

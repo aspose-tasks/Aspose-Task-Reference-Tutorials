@@ -93,10 +93,8 @@ Aspose.Tasks는 **50개 이상의 입력 및 출력 형식**(MPP, XML, CSV 포�
 시작하려면 Java 프로젝트에 필요한 패키지를 가져오세요. 이는 Aspose.Tasks 기능에 접근하기 위해 중요합니다.
 
 `Project` 클래스는 Aspose.Tasks의 진입점으로, 전체 프로젝트 파일을 메모리에 나타냅니다.  
-```text
 ```java
 import com.aspose.tasks.*;
-```
 ```
 
 ## Aspose.Tasks for Java를 사용하여 작업 링크를 만드는 방법?
@@ -106,44 +104,36 @@ import com.aspose.tasks.*;
 Aspose.Tasks가 파일을 올바르게 찾고 처리하도록 문서가 저장된 디렉터리를 정의합니다.
 
 `java.nio.file.Paths` 유틸리티는 플랫폼에 독립적인 파일 경로를 구축하는 데 도움이 됩니다.  
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Document Directory";
-```
 ```
 
 ### 단계 2: 프로젝트 및 작업 초기화
 새 프로젝트를 생성하고 그 안에 작업을 초기화합니다. 이 예제에서는 "Task 1"과 "Task 2"가 루트 작업에 추가됩니다.
 
 `Task` 클래스는 개별 작업 항목을 나타내며, 각 작업은 고유한 ID, 이름 및 일정을 가질 수 있습니다.  
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
 Task pred = project.getRootTask().getChildren().add("Task 1");
 Task succ = project.getRootTask().getChildren().add("Task 2");
-```
 ```
 
 ### 단계 3: 작업 링크 설정
 `getTaskLinks()` 메서드를 사용하여 두 작업 사이에 링크를 추가합니다. 이 예제는 "Task 1"을 "Task 2"의 선행 작업으로 연결하는 방법을 보여줍니다.
 
 `TaskLink` 객체는 종속성 유형(Finish‑to‑Start, Start‑to‑Start 등)과 선택적 지연을 정의합니다.  
-```text
 ```java
 TaskLink link = project.getTaskLinks().add(pred, succ);
-```
 ```
 
 ### 단계 4: 결과 표시
 작업 링크 생성 프로세스가 성공적으로 완료되었음을 나타내는 메시지를 출력합니다. 이 단계는 디버깅 및 검증에 중요합니다.
 
 간단한 `System.out.println` 호출로 링크가 오류 없이 추가되었음을 확인할 수 있습니다.  
-```text
 ```java
 // Display the result of the conversion.
 System.out.println("Task Link Creation Process Completed Successfully");
-```
 ```
 
 보다 복잡한 작업 연결 시나리오에 대해 이 단계를 반복하고, 작업 이름을 사용자 정의하며, 프로젝트 요구 사항에 따라 종속성을 설정하십시오.

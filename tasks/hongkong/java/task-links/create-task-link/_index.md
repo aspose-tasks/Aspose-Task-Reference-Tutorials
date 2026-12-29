@@ -92,10 +92,8 @@ Aspose.Tasks 支援 **50+ 輸入與輸出格式**（包括 MPP、XML、CSV），
 要開始使用，請在 Java 專案中匯入必要的套件。這對存取 Aspose.Tasks 功能至關重要。
 
 `Project` 類別是 Aspose.Tasks 的入口點，代表記憶體中的整個專案檔案。  
-```text
 ```java
 import com.aspose.tasks.*;
-```
 ```
 
 ## 如何使用 Aspose.Tasks for Java 建立任務連結？
@@ -105,42 +103,34 @@ import com.aspose.tasks.*;
 定義儲存文件的目錄，以確保 Aspose.Tasks 能正確找到並處理檔案。
 
 `java.nio.file.Paths` 工具可協助您建立跨平台的檔案路徑。  
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Document Directory";
-```
 ```
 
 ### 步驟 2：初始化專案與任務
 建立新專案並於其中初始化任務。本例在根任務下加入「Task 1」與「Task 2」。
 
 `Task` 類別代表單一工作項目；每個任務都有自己的 ID、名稱與排程。  
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
 Task pred = project.getRootTask().getChildren().add("Task 1");
 Task succ = project.getRootTask().getChildren().add("Task 2");
-```
 ```
 
 ### 步驟 3：建立任務連結
 利用 `getTaskLinks()` 方法在兩個任務之間加入連結。本例示範將「Task 1」作為「Task 2」的前置任務。
 
 `TaskLink` 物件定義相依類型（如 Finish‑to‑Start、Start‑to‑Start 等）以及可選的延遲時間。  
-```text
 ```java
 TaskLink link = project.getTaskLinks().add(pred, succ);
-```
 ```
 
 ### 步驟 4：顯示結果
 簡單的 `System.out.println` 呼叫可確認連結已成功加入且無錯誤。  
-```text
 ```java
 // Display the result of the conversion.
 System.out.println("Task Link Creation Process Completed Successfully");
-```
 ```
 
 對於更複雜的任務連結情境，請重複這些步驟、客製化任務名稱，並依據專案需求建立相依性。

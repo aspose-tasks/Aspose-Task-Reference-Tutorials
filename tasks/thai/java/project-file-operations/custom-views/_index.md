@@ -74,7 +74,6 @@ Aspose.Tasks รองรับ **คุณสมบัติเกี่ยว�
 `Project` เป็นคลาสหลักที่แทนไฟล์ MS Project.  
 `View` เป็นคลาสฐานสำหรับประเภทมุมมองทั้งหมด.  
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -85,12 +84,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## ขั้นตอนที่ 1: ตั้งค่าโครงการ
 สร้างอินสแตนซ์ `Project` ใหม่หรือโหลดไฟล์ที่มีอยู่แล้ว วัตถุนี้เก็บข้อมูลโครงการทั้งหมด รวมถึงงาน, ทรัพยากร, และมุมมอง `Prj` ให้คีย์คงที่สำหรับคุณสมบัติโครงการ เช่น ชื่อโครงการ.
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -98,27 +95,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## ขั้นตอนที่ 2: สร้างมุมมอง
 `GanttChartView` คือการแสดงผลของ Aspose.Tasks สำหรับแผนภูมิ Gantt คลาสสไตล์คลาสสิก ซึ่งให้คุณควบคุมคอลัมน์, รูปแบบแถบ, ช่วงเวลา, และอื่น ๆ
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## ขั้นตอนที่ 3: ปรับแต่งคุณสมบัติมุมมอง *(ตั้งค่าคุณสมบัติมุมมอง)*
 ที่นี่คุณสามารถปรับแต่งลักษณะของมุมมองได้ละเอียด: ตั้งค่าคอลัมน์ที่มองเห็นเป็นอันดับแรก, กำหนดสีแถบ, และปรับความละเอียดของช่วงเวลา `setShowInMenu(boolean)` กำหนดว่ามุมมองจะแสดงในเมนูของ MS Project หรือไม่ `setHighlightFilter(boolean)` ระบุว่าตัวกรองจะถูกไฮไลต์สำหรับมุมมองหรือไม่
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### วิธีแสดงเมนุมุมมอง
@@ -127,34 +119,28 @@ view.setHighlightFilter(true); // Indicate whether to highlight the filter for t
 ## ขั้นตอนที่ 4: ปรับตั้งค่ามุมมอง
 การตั้งค่าขั้นสูง เช่น การจัดหน้า, ตัวเลือกการพิมพ์, และความกว้างของคอลัมน์ จะกำหนดในขั้นตอนนี้ การปรับอย่างเหมาะสมรับประกันว่ารายงานที่พิมพ์จะตรงกับมุมมองบนหน้าจอ
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## ขั้นตอนที่ 5: เพิ่มมุมมองลงในโครงการ *(add custom view java)*
 หลังจากกำหนดค่ามุมมองแล้ว ให้เพิ่มลงในคอลเลกชัน `Views` ของโครงการ `getViews()` จะคืนคอลเลกชันของมุมมองในโครงการ ขั้นตอนนี้เป็นการ **adds view to project** จริง ๆ ทำให้มุมมองเป็นส่วนหนึ่งของโครงสร้างภายในไฟล์
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## ขั้นตอนที่ 6: บันทึกโครงการ *(save project view)*
 เมื่อทำการบันทึกโครงการ คุณต้องบอก Aspose.Tasks ให้เขียนข้อมูลมุมมอง `MPPSaveOptions` ควบคุมพฤติกรรมนี้ `setWriteViewData(boolean)` บอกให้ตัวบันทึกฝังคำนิยามของมุมมอง
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### ทำไมการบันทึกมุมมองโครงการจึงสำคัญ
@@ -163,14 +149,12 @@ project.save(dataDir + "workWithView_output.mpp", options);
 ## ขั้นตอนที่ 7: ตรวจสอบคุณสมบัติมุมมอง
 หลังจากบันทึกแล้ว คุณสามารถโหลดโครงการใหม่และตรวจสอบว่ามุมมองปรากฏอย่างถูกต้องใน UI และคุณสมบัติต่าง ๆ (คอลัมน์, รูปแบบแถบ ฯลฯ) ถูกเก็บไว้ครบถ้วน
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## กรณีการใช้งานทั่วไป

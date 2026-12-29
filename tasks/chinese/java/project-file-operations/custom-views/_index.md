@@ -74,7 +74,6 @@ Aspose.Tasks 支持 **50+ 与视图相关的属性**，并且能够在不将整�
 `Project` 是表示 MS Project 文件的主类。  
 `View` 是所有视图类型的基类。  
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -85,12 +84,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## 第一步：设置项目
 创建一个新的 `Project` 实例或加载已有文件。该对象保存所有项目数据，包括任务、资源和视图。`Prj` 提供项目属性（如项目名称）的常量键。
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -98,27 +95,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## 第二步：创建视图
 `GanttChartView` 是 Aspose.Tasks 对经典甘特图的表示。它允许您控制列、条形样式、时间刻度等。
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## 第三步：自定义视图属性 *(set view properties)*
 在此您可以细致调节视图的外观：设置首个可见列、定义条形颜色以及调整时间刻度粒度。`setShowInMenu(boolean)` 决定视图是否出现在 MS Project 菜单中。`setHighlightFilter(boolean)` 表示是否为视图突出显示过滤器。
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### 如何显示视图菜单
@@ -127,34 +119,28 @@ view.setHighlightFilter(true); // Indicate whether to highlight the filter for t
 ## 第四步：调优视图设置
 此步骤配置页面布局、打印选项和列宽等高级设置。适当的调优可确保打印报告与屏幕视图保持一致。
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## 第五步：将视图添加到项目 *(add custom view java)*
 在配置完视图后，将其添加到项目的 `Views` 集合中。`getViews()` 返回项目中的视图集合。此步骤实际上 **adds view to project**，使其成为文件内部结构的一部分。
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## 第六步：保存项目 *(save project view)*
 在持久化项目时，必须告知 Aspose.Tasks 写入视图数据。`MPPSaveOptions` 类控制此行为。`setWriteViewData(boolean)` 指示保存器嵌入视图定义。
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### 为什么保存项目视图很重要
@@ -163,14 +149,12 @@ project.save(dataDir + "workWithView_output.mpp", options);
 ## 第七步：检查视图属性
 保存后，您可以重新加载项目，验证视图在 UI 中正确显示，并且所有属性（列、条形样式等）均已保留。
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## 常见使用场景

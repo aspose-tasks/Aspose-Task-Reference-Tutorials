@@ -69,7 +69,6 @@ Aspose.Tasks 支援 **超過 50 個與檢視相關的屬性**，且能處理 **�
 ## 匯入套件
 `GanttChartView`、`MPPSaveOptions` 以及相關類別位於 `com.aspose.tasks` 命名空間。請在原始檔案的最上方匯入它們：
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -80,7 +79,6 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 `GanttChartView` 代表甘特圖檢視的定義。  
 `MPPSaveOptions` 控制專案保存方式，包含是否寫入檢視資料。  
@@ -90,7 +88,6 @@ import com.aspose.tasks.View;
 ## 步驟 1：設定專案
 建立新的 `Project` 實例或載入既有檔案。此物件包含所有專案資料，包括工作、資源與檢視。`Prj` 提供專案屬性（如專案名稱）的常數鍵。
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -98,27 +95,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## 步驟 2：建立檢視
 `GanttChartView` 是 Aspose.Tasks 對傳統甘特圖的表示，可讓您控制欄位、條形樣式、時間尺度等。
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## 步驟 3：自訂檢視屬性 *(設定檢視屬性)*
 在此您可以微調檢視的外觀：設定第一個可見欄位、條形顏色、時間尺度粒度等。`setShowInMenu(boolean)` 決定檢視是否出現在 MS Project 功能表中。`setHighlightFilter(boolean)` 表示是否為該檢視突出顯示過濾條件。
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### 如何顯示檢視功能表
@@ -127,34 +119,28 @@ view.setHighlightFilter(true); // Indicate whether to highlight the filter for t
 ## 步驟 4：調整檢視設定
 此步驟設定進階屬性，如頁面佈局、列印選項與欄寬。適當的調校可確保列印報告與螢幕檢視保持一致。
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## 步驟 5：將檢視加入專案 *(新增自訂檢視 java)*
 完成檢視設定後，將其加入專案的 `Views` 集合。`getViews()` 會回傳專案內的檢視集合。此步驟實際 **向專案新增檢視**，使其成為檔案內部結構的一部份。
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## 步驟 6：儲存專案 *(儲存專案檢視)*
 保存專案時，必須告訴 Aspose.Tasks 寫入檢視資料。`MPPSaveOptions` 類別負責此行為。`setWriteViewData(boolean)` 會指示儲存程式將檢視定義嵌入檔案。
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### 為什麼儲存專案檢視很重要
@@ -163,14 +149,12 @@ project.save(dataDir + "workWithView_output.mpp", options);
 ## 步驟 7：檢查檢視屬性
 保存後，您可以重新載入專案，驗證檢視是否正確顯示於 UI，且所有屬性（欄位、條形樣式等）均已保留。
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## 常見使用情境

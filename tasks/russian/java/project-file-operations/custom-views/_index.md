@@ -75,7 +75,6 @@ Aspose.Tasks поддерживает **более 50 свойств, связа
 `Project` — основной класс, представляющий файл MS Project.  
 `View` — базовый класс для всех типов представлений.  
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -86,12 +85,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## Шаг 1: Настройка проекта
 Создайте новый экземпляр `Project` или загрузите существующий файл. Этот объект хранит все данные проекта, включая задачи, ресурсы и представления. `Prj` предоставляет константные ключи для свойств проекта, таких как имя проекта.
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -99,27 +96,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## Шаг 2: Создание представления
 `GanttChartView` — представление Aspose.Tasks классической диаграммы Ганта. Он позволяет управлять столбцами, стилями баров, шкалами времени и многим другим.
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## Шаг 3: Настройка свойств представления *(set view properties)*
 Здесь вы можете точно настроить внешний вид представления: установить первый видимый столбец, задать цвета баров и отрегулировать гранулярность шкалы времени. `setShowInMenu(boolean)` определяет, будет ли представление отображаться в меню MS Project. `setHighlightFilter(boolean)` указывает, будет ли фильтр выделен для представления.
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### Как отобразить меню представления
@@ -128,34 +120,28 @@ view.setHighlightFilter(true); // Indicate whether to highlight the filter for t
 ## Шаг 4: Настройка параметров представления
 Продвинутые настройки, такие как макет страницы, параметры печати и ширина столбцов, конфигурируются на этом этапе. Правильная настройка гарантирует, что печатные отчёты соответствуют отображаемому на экране представлению.
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## Шаг 5: Добавление представления в проект *(add custom view java)*
 После настройки представления добавьте его в коллекцию `Views` проекта. `getViews()` возвращает коллекцию представлений в проекте. Этот шаг фактически **adds view to project**, делая его частью внутренней структуры файла.
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## Шаг 6: Сохранение проекта *(save project view)*
 При сохранении проекта необходимо указать Aspose.Tasks записывать данные представления. Класс `MPPSaveOptions` управляет этим поведением. `setWriteViewData(boolean)` сообщает сохраняющему модулю внедрять определения представлений.
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### Почему важно сохранять представление проекта
@@ -164,14 +150,12 @@ project.save(dataDir + "workWithView_output.mpp", options);
 ## Шаг 7: Проверка свойств представления
 После сохранения вы можете перезагрузить проект и убедиться, что представление корректно отображается в пользовательском интерфейсе и что все свойства (столбцы, стили баров и т.д.) сохранены.
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## Распространённые сценарии использования

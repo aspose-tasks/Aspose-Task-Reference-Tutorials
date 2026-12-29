@@ -89,12 +89,10 @@ Aspose.Tasks for Java 是一個功能強大的函式庫，可讓您 **匯出 MPP
 `com.aspose.tasks` 提供處理 Project 檔案的核心 API，`java.io` 則提供檔案系統工具。  
 `Project` 類別是 Aspose.Tasks 的頂層物件，代表記憶體中的單一 Microsoft Project 檔案。請在使用 API 前先匯入所需的命名空間。
 
-```text
 ```java
 import java.io.IOException;
 import com.aspose.tasks.Project;
 import com.aspose.tasks.SaveFileFormat;
-```
 ```
 
 ## 步驟指南
@@ -105,28 +103,22 @@ import com.aspose.tasks.SaveFileFormat;
 #### 步驟 1：定義資料目錄路徑
 設定 `.mpp` 檔案所在的資料夾。將佔位字串替換為實際路徑。`dataDir` 變數告訴 API 從哪裡取得來源檔案以及寫入產生的 Excel 活頁簿的位置。
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 #### 步驟 2：載入專案檔案
 建立 `Project` 實例，載入欲轉換的 `.mpp` 檔案。`Project` 類別代表記憶體中的 Microsoft Project 檔案，允許進一步操作或直接匯出。
 
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
-```
 ```
 
 #### 步驟 3：將專案儲存為 XLSX
 最後，將載入的專案匯出為 Excel 活頁簿。`SaveFileFormat` 列舉指定輸出檔案格式；`SaveFileFormat.Xlsx` 告訴 Aspose.Tasks 產生現代的 `.xlsx` 檔案，實際上 **將 MPP 檔案轉換為 XLSX**。您亦可使用 `SaveOptions` 微調欄寬或僅匯出選定的表格。
 
-```text
 ```java
 project.save(dataDir + "project1.xlsx", SaveFileFormat.Xlsx);
-```
 ```
 
 ## 常見使用情境

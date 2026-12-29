@@ -89,12 +89,10 @@ Trước khi bắt đầu, hãy đảm bảo bạn có những thứ sau:
 `com.aspose.tasks` cung cấp API cốt lõi để xử lý các tệp Project, trong khi `java.io` cung cấp các tiện ích hệ thống tệp.  
 Lớp `Project` là đối tượng cấp cao nhất của Aspose.Tasks đại diện cho một tệp Microsoft Project duy nhất trong bộ nhớ. Lớp `Project` đại diện cho một tệp Microsoft Project được tải vào bộ nhớ. Nhập các namespace cần thiết trước khi bắt đầu làm việc với API.
 
-```text
 ```java
 import java.io.IOException;
 import com.aspose.tasks.Project;
 import com.aspose.tasks.SaveFileFormat;
-```
 ```
 
 ## Hướng dẫn từng bước
@@ -105,28 +103,22 @@ Tải tệp `.mpp` của bạn bằng `new Project("yourfile.mpp")` và ngay l�
 #### Bước 1: Xác định Đường dẫn Thư mục Dữ liệu
 Đặt thư mục chứa tệp `.mpp` của bạn. Thay thế placeholder bằng đường dẫn thực tế của bạn. Chuỗi `dataDir` cho API biết nơi tìm tệp nguồn và nơi ghi sổ làm việc Excel kết quả.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 #### Bước 2: Tải tệp Project
 Tạo một thể hiện `Project` bằng cách tải tệp `.mpp` mà bạn muốn chuyển đổi. Lớp `Project` đại diện cho một tệp Microsoft Project trong bộ nhớ, cho phép thực hiện các thao tác tiếp theo hoặc xuất trực tiếp.
 
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
-```
 ```
 
 #### Bước 3: Lưu Project dưới dạng XLSX
 Cuối cùng, xuất project đã tải sang một sổ làm việc Excel. Enum `SaveFileFormat` chỉ định định dạng tệp đầu ra; `SaveFileFormat.Xlsx` cho Aspose.Tasks tạo một tệp `.xlsx` hiện đại, thực tế **chuyển đổi tệp MPP sang XLSX**. Bạn cũng có thể chỉ định `SaveOptions` để tinh chỉnh độ rộng cột hoặc chỉ bao gồm các bảng đã chọn.
 
-```text
 ```java
 project.save(dataDir + "project1.xlsx", SaveFileFormat.Xlsx);
-```
 ```
 
 ## Các trường hợp sử dụng phổ biến

@@ -75,7 +75,6 @@ Kelas `GanttChartView`, `MPPSaveOptions`, dan kelas terkait berada di namespace 
 `Project` adalah kelas utama yang merepresentasikan file MS Project.  
 `View` adalah kelas dasar untuk semua jenis tampilan.  
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -86,12 +85,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## Langkah 1: Siapkan Proyek
 Buat instance `Project` baru atau muat file yang sudah ada. Objek ini menyimpan semua data proyek, termasuk tugas, sumber daya, dan tampilan. `Prj` menyediakan kunci konstan untuk properti proyek seperti nama proyek.
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -99,27 +96,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## Langkah 2: Buat Tampilan
 `GanttChartView` adalah representasi Aspose.Tasks dari diagram Gantt klasik. Ini memungkinkan Anda mengontrol kolom, gaya batang, skala waktu, dan lainnya.
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## Langkah 3: Sesuaikan Properti Tampilan *(set view properties)*
 Di sini Anda dapat menyetel tampilan secara detail: mengatur kolom pertama yang terlihat, mendefinisikan warna batang, dan menyesuaikan granularitas skala waktu. `setShowInMenu(boolean)` menentukan apakah tampilan muncul di menu MS Project. `setHighlightFilter(boolean)` menunjukkan apakah filter disorot untuk tampilan tersebut.
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### Cara Menampilkan Menu Tampilan
@@ -128,34 +120,28 @@ Memanggil `view.setShowInMenu(true)` memastikan tampilan yang baru dibuat muncul
 ## Langkah 4: Sesuaikan Pengaturan Tampilan
 Pengaturan lanjutan seperti tata letak halaman, opsi cetak, dan lebar kolom dikonfigurasi pada langkah ini. Penyesuaian yang tepat menjamin laporan cetak sesuai dengan tampilan di layar.
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## Langkah 5: Tambahkan Tampilan ke Proyek *(add custom view java)*
 Setelah mengkonfigurasi tampilan, tambahkan ke koleksi `Views` proyek. `getViews()` mengembalikan koleksi tampilan dalam proyek. Langkah ini sebenarnya **adds view to project** sehingga menjadi bagian dari struktur internal file.
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## Langkah 6: Simpan Proyek *(save project view)*
 Saat menyimpan proyek, Anda harus memberi tahu Aspose.Tasks untuk menulis data tampilan. Kelas `MPPSaveOptions` mengontrol perilaku ini. `setWriteViewData(boolean)` memberi tahu penyimpan untuk menyematkan definisi tampilan.
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### Mengapa Menyimpan Tampilan Proyek Penting
@@ -164,14 +150,12 @@ Menetapkan `options.setWriteViewData(true)` memberi instruksi kepada Aspose.Task
 ## Langkah 7: Periksa Properti Tampilan
 Setelah menyimpan, Anda dapat memuat ulang proyek dan memverifikasi bahwa tampilan muncul dengan benar di UI serta semua properti (kolom, gaya batang, dll.) tetap terjaga.
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## Kasus Penggunaan Umum

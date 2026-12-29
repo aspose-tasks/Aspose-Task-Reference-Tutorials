@@ -87,49 +87,40 @@ Projenizi `new Project("yourFile.mpp")` ile yükleyin, ardından her `Resource` 
 `Project` ve `Resource` sınıfları, proje verileriyle çalışmak için giriş noktalarıdır.
 
 `Project` sınıfı, Aspose.Tasks'in bellek içinde tek bir Microsoft Project dosyasını temsil eden üst‑seviye nesnesidir.  
-```text
 ```java
 import com.aspose.tasks.Project;
 import com.aspose.tasks.Resource;
 import com.aspose.tasks.Rsc;
-```
 ```
 
 ## Adım 1: Veri Dizinini Tanımlama
 
 İlk olarak, `.mpp` dosyanızın bulunduğu klasörü belirtin. Bu yol, uygulamanızın çalışma dizinine göre mutlak ya da göreli olabilir.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 ## Adım 2: MS Project Dosyasını Yükleme
 
 `Project` dosyayı yükler ve sorgulayabileceğiniz bir nesne modeli oluşturur. API, Microsoft Project yüklü olmadan dosyayı ayrıştırır ve 30'dan fazla giriş formatını destekler.
 
-```text
 ```java
 Project prj = new Project(dataDir + "ResourceCosts.mpp");
-```
 ```
 
 ## Adım 3: Kaynaklar Üzerinde Döngü
 
 `Resource` nesneleri, bütçeyi tüketen kişi, ekipman veya malzemeyi temsil eder. Her birine erişmek için `project.getResources()` koleksiyonu üzerinde döngü yapabilirsiniz.
 
-```text
 ```java
 for (Resource res : prj.getResources()) {
-```
 ```
 
 ## Adım 4: Kaynak Adını ve Maliyetlerini Kontrol Et
 
 Her kaynak için, adının tanımlı olduğunu doğrulayın, ardından maliyet alanlarını okuyun. `getActualCost()` metodu **actual cost work** (ACWP) döndürür, `getBudgetedCost()` ise size **budgeted cost schedule** (BCWS/BCWP) verir.
 
-```text
 ```java
 if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.COST));
@@ -137,7 +128,6 @@ if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.BCWS));
     System.out.println(res.get(Rsc.BCWP));
 }
-```
 ```
 
 ## Neden Aspose.Tasks for Java ile bir MPP Dosyası Yüklenir?

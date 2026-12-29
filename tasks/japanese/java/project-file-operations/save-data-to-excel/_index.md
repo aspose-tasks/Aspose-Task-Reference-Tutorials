@@ -89,12 +89,10 @@ MPP を Excel にエクスポートすると、プロジェクト情報を普遍
 `com.aspose.tasks` は Project ファイルを処理するためのコア API を提供し、`java.io` はファイルシステムユーティリティを提供します。  
 `Project` クラスは Aspose.Tasks のトップレベルオブジェクトで、メモリ内の単一の Microsoft Project ファイルを表します。API を使用し始める前に、必要な名前空間をインポートしてください。
 
-```text
 ```java
 import java.io.IOException;
 import com.aspose.tasks.Project;
 import com.aspose.tasks.SaveFileFormat;
-```
 ```
 
 ## ステップバイステップ ガイド
@@ -105,28 +103,22 @@ import com.aspose.tasks.SaveFileFormat;
 #### 手順 1: データ ディレクトリ パスの定義
 `.mpp` ファイルが格納されているフォルダーを設定します。プレースホルダーを実際のパスに置き換えてください。`dataDir` 文字列は、API に対してソース ファイルの場所と生成された Excel ワークブックの出力先を指示します。
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 #### 手順 2: プロジェクト ファイルの読み込み
 変換したい `.mpp` ファイルを読み込んで `Project` インスタンスを作成します。`Project` クラスはメモリ内の Microsoft Project ファイルを表し、さらなる操作や直接エクスポートが可能です。
 
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
-```
 ```
 
 #### 手順 3: プロジェクトを XLSX として保存
 最後に、読み込んだプロジェクトを Excel ワークブックにエクスポートします。`SaveFileFormat` 列挙型は出力ファイル形式を指定し、`SaveFileFormat.Xlsx` は Aspose.Tasks に最新の `.xlsx` ファイルを生成させ、実質的に **convert MPP file to XLSX** を実行します。また、`SaveOptions` を指定して列幅を微調整したり、特定のテーブルだけを含めることもできます。
 
-```text
 ```java
 project.save(dataDir + "project1.xlsx", SaveFileFormat.Xlsx);
-```
 ```
 
 ## 一般的なユースケース

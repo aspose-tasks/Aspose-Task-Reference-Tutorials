@@ -87,49 +87,40 @@ Wczytaj projekt przy pomocy `new Project("yourFile.mpp")`, a następnie iteruj p
 Klasy `Project` i `Resource` są punktami wejścia do pracy z danymi projektu.
 
 Klasa `Project` jest obiektem najwyższego poziomu Aspose.Tasks, który reprezentuje pojedynczy plik Microsoft Project w pamięci.  
-```text
 ```java
 import com.aspose.tasks.Project;
 import com.aspose.tasks.Resource;
 import com.aspose.tasks.Rsc;
-```
 ```
 
 ## Krok 1: Definiowanie katalogu danych
 
 Najpierw określ folder zawierający plik `.mpp`. Ścieżka może być bezwzględna lub względna względem katalogu roboczego aplikacji.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 ## Krok 2: Wczytanie pliku MS Project
 
 `Project` wczytuje plik i buduje model obiektowy, który można przeszukiwać. API analizuje plik bez potrzeby instalacji Microsoft Project, obsługując ponad 30 formatów wejściowych.
 
-```text
 ```java
 Project prj = new Project(dataDir + "ResourceCosts.mpp");
-```
 ```
 
 ## Krok 3: Iteracja po zasobach
 
 Obiekty `Resource` reprezentują osoby, sprzęt lub materiały zużywające budżet. Możesz przejść przez kolekcję `project.getResources()`, aby uzyskać dostęp do każdego z nich.
 
-```text
 ```java
 for (Resource res : prj.getResources()) {
-```
 ```
 
 ## Krok 4: Sprawdzenie nazwy zasobu i kosztów
 
 Dla każdego zasobu sprawdź, czy nazwa jest zdefiniowana, a następnie odczytaj pola kosztowe. Metoda `getActualCost()` zwraca **actual cost work** (ACWP), natomiast `getBudgetedCost()` podaje **budgeted cost schedule** (BCWS/BCWP).
 
-```text
 ```java
 if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.COST));
@@ -137,7 +128,6 @@ if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.BCWS));
     System.out.println(res.get(Rsc.BCWP));
 }
-```
 ```
 
 ## Dlaczego warto używać Aspose.Tasks dla Javy do wczytywania pliku MPP?

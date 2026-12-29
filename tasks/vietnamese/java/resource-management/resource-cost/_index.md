@@ -86,45 +86,36 @@ Tải dự án của bạn bằng `new Project("yourFile.mpp")`, sau đó lặp 
 Các lớp `Project` và `Resource` là điểm vào để làm việc với dữ liệu dự án.
 
 Lớp `Project` là đối tượng cấp cao nhất của Aspose.Tasks, đại diện cho một tệp Microsoft Project duy nhất trong bộ nhớ.  
-```text
 ```java
 import com.aspose.tasks.Project;
 import com.aspose.tasks.Resource;
 import com.aspose.tasks.Rsc;
 ```
-```
 
 ## Bước 1: Xác định thư mục dữ liệu
 
 Đầu tiên, chỉ định thư mục chứa tệp `.mpp` của bạn. Đường dẫn này có thể là tuyệt đối hoặc tương đối so với thư mục làm việc của ứng dụng.  
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 ## Bước 2: Tải tệp MS Project
 
 `Project` tải tệp và xây dựng mô hình đối tượng mà bạn có thể truy vấn. API phân tích tệp mà không cần cài đặt Microsoft Project, hỗ trợ hơn 30 định dạng đầu vào.  
-```text
 ```java
 Project prj = new Project(dataDir + "ResourceCosts.mpp");
-```
 ```
 
 ## Bước 3: Lặp qua các nguồn lực
 
 Các đối tượng `Resource` đại diện cho con người, thiết bị hoặc vật liệu tiêu tốn ngân sách. Bạn có thể lặp qua bộ sưu tập `project.getResources()` để truy cập từng đối tượng.  
-```text
 ```java
 for (Resource res : prj.getResources()) {
-```
 ```
 
 ## Bước 4: Kiểm tra tên và chi phí của nguồn lực
 
 Đối với mỗi nguồn lực, xác minh rằng tên đã được xác định, sau đó đọc các trường chi phí. Phương thức `getActualCost()` trả về **chi phí thực tế** (ACWP), trong khi `getBudgetedCost()` cung cấp cho bạn **lịch trình chi phí dự toán** (BCWS/BCWP).  
-```text
 ```java
 if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.COST));
@@ -132,7 +123,6 @@ if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.BCWS));
     System.out.println(res.get(Rsc.BCWP));
 }
-```
 ```
 
 ## Tại sao nên sử dụng Aspose.Tasks cho Java để tải tệp MPP?

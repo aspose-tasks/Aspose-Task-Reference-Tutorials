@@ -93,10 +93,8 @@ weight: 11
 لبدء العمل، استورد الحزم الضرورية إلى مشروع Java الخاص بك. هذا أمر حاسم للوصول إلى وظائف Aspose.Tasks.
 
 فئة `Project` هي نقطة الدخول في Aspose.Tasks التي تمثل ملف مشروع كامل في الذاكرة.  
-```text
 ```java
 import com.aspose.tasks.*;
-```
 ```
 
 ## كيفية إنشاء روابط المهام باستخدام Aspose.Tasks للغة Java؟
@@ -106,44 +104,36 @@ import com.aspose.tasks.*;
 حدد الدليل الذي تُخزن فيه مستنداتك لضمان أن Aspose.Tasks يجد الملفات ويعالجها بشكل صحيح.
 
 تساعد أداة `java.nio.file.Paths` في بناء مسارات ملفات مستقلة عن النظام.  
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Document Directory";
-```
 ```
 
 ### الخطوة 2: تهيئة المشروع والمهام
 أنشئ مشروعًا جديدًا وتهيئ المهام داخله. في هذا المثال، يتم إضافة "Task 1" و"Task 2" إلى المهمة الجذرية.
 
 فئة `Task` تمثل عنصر عمل فردي؛ كل مهمة يمكن أن يكون لها معرفها، اسمها، وجدولها الزمني.  
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
 Task pred = project.getRootTask().getChildren().add("Task 1");
 Task succ = project.getRootTask().getChildren().add("Task 2");
-```
 ```
 
 ### الخطوة 3: إنشاء رابط المهمة
 استخدم طريقة `getTaskLinks()` لإضافة رابط بين مهمتين. يوضح هذا المثال ربط "Task 1" كمهمة سلفية لـ "Task 2".
 
 كائن `TaskLink` يحدد نوع التبعية (Finish‑to‑Start، Start‑to‑Start، إلخ) وفترة التأخير الاختيارية.  
-```text
 ```java
 TaskLink link = project.getTaskLinks().add(pred, succ);
-```
 ```
 
 ### الخطوة 4: عرض النتيجة
 اطبع رسالة تشير إلى إكمال عملية إنشاء رابط المهمة بنجاح. هذه الخطوة حاسمة للتصحيح والتحقق.
 
 استدعاء `System.out.println` بسيط يؤكد أن الرابط أُضيف دون أخطاء.  
-```text
 ```java
 // Display the result of the conversion.
 System.out.println("Task Link Creation Process Completed Successfully");
-```
 ```
 
 كرر هذه الخطوات لسيناريوهات ربط مهام أكثر تعقيدًا، خصّص أسماء المهام، وأنشئ التبعيات وفقًا لمتطلبات مشروعك.

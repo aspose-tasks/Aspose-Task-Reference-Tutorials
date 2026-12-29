@@ -92,10 +92,8 @@ Aspose.Tasks は **50 以上の入力および出力フォーマット**（MPP�
 ## パッケージのインポート
 まず、Java プロジェクトに必要なパッケージをインポートします。これは Aspose.Tasks の機能にアクセスするために重要です。
 `Project` クラスは Aspose.Tasks のエントリーポイントで、メモリ内のプロジェクトファイル全体を表します。  
-```text
 ```java
 import com.aspose.tasks.*;
-```
 ```
 
 ## Aspose.Tasks for Java を使用してタスクリンクを作成する方法
@@ -104,41 +102,33 @@ import com.aspose.tasks.*;
 ### 手順 1: ドキュメントディレクトリの設定
 Aspose.Tasks がファイルを正しく検出・処理できるように、ドキュメントが保存されているディレクトリを定義します。
 `java.nio.file.Paths` ユーティリティは、プラットフォームに依存しないファイルパスの構築に役立ちます。  
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Document Directory";
-```
 ```
 
 ### 手順 2: プロジェクトとタスクの初期化
 新しいプロジェクトを作成し、その中でタスクを初期化します。この例では、"Task 1" と "Task 2" がルートタスクに追加されます。
 `Task` クラスは個々の作業項目を表し、各タスクは独自の ID、名前、スケジュールを持つことができます。  
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
 Task pred = project.getRootTask().getChildren().add("Task 1");
 Task succ = project.getRootTask().getChildren().add("Task 2");
 ```
-```
 
 ### 手順 3: タスクリンクの確立
 `getTaskLinks()` メソッドを使用して 2 つのタスク間にリンクを追加します。この例では、"Task 1" を前任タスクとして "Task 2" にリンクしています。
 `TaskLink` オブジェクトは、依存関係のタイプ（Finish‑to‑Start、Start‑to‑Start など）とオプションの遅延を定義します。  
-```text
 ```java
 TaskLink link = project.getTaskLinks().add(pred, succ);
-```
 ```
 
 ### 手順 4: 結果の表示
 タスクリンク作成プロセスが正常に完了したことを示すメッセージを出力します。このステップはデバッグと検証に重要です。
 シンプルな `System.out.println` 呼び出しで、エラーなくリンクが追加されたことを確認できます。  
-```text
 ```java
 // Display the result of the conversion.
 System.out.println("Task Link Creation Process Completed Successfully");
-```
 ```
 
 これらの手順を繰り返すことで、より複雑なタスクリンクシナリオに対応し、タスク名をカスタマイズし、プロジェクト要件に合わせて依存関係を確立できます。

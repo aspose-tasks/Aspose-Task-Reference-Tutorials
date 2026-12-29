@@ -86,49 +86,40 @@ weight: 18
 `Project` 和 `Resource` 类是处理项目数据的入口点。
 
 `Project` 类是 Aspose.Tasks 的顶层对象，表示内存中的单个 Microsoft Project 文件。  
-```text
 ```java
 import com.aspose.tasks.Project;
 import com.aspose.tasks.Resource;
 import com.aspose.tasks.Rsc;
-```
 ```
 
 ## 步骤 1：定义数据目录
 
 首先，指定包含 `.mpp` 文件的文件夹。此路径可以是绝对路径，也可以是相对于应用程序工作目录的相对路径。
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 ## 步骤 2：加载 MS Project 文件
 
 `Project` 加载文件并构建可查询的对象模型。API 在无需安装 Microsoft Project 的情况下解析文件，支持超过 30 种输入格式。
 
-```text
 ```java
 Project prj = new Project(dataDir + "ResourceCosts.mpp");
-```
 ```
 
 ## 步骤 3：遍历资源
 
 `Resource` 对象代表消耗预算的人员、设备或材料。您可以遍历 `project.getResources()` 集合来访问每个资源。
 
-```text
 ```java
 for (Resource res : prj.getResources()) {
-```
 ```
 
 ## 步骤 4：检查资源名称和成本
 
 对于每个资源，先确认名称已定义，然后读取成本字段。`getActualCost()` 方法返回 **实际成本工作** (ACWP)，而 `getBudgetedCost()` 则提供 **预算成本计划** (BCWS/BCWP)。
 
-```text
 ```java
 if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.COST));
@@ -136,7 +127,6 @@ if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.BCWS));
     System.out.println(res.get(Rsc.BCWP));
 }
-```
 ```
 
 ## 为什么使用 Aspose.Tasks for Java 加载 MPP 文件？

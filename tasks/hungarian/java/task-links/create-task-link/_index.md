@@ -94,10 +94,8 @@ Mielőtt belemerülne az útmutatóba, győződjön meg arról, hogy a következ
 A kezdéshez importálja a szükséges csomagokat a Java projektjébe. Ez elengedhetetlen az Aspose.Tasks funkciók eléréséhez.
 
 `Project` osztály az Aspose.Tasks belépési pontja, amely egy teljes projektfájlt reprezentál a memóriában.  
-```text
 ```java
 import com.aspose.tasks.*;
-```
 ```
 
 ## Hogyan hozhat létre feladatkapcsolatokat az Aspose.Tasks for Java használatával?
@@ -107,44 +105,36 @@ Töltsön be vagy hozzon létre egy `Project` példányt, adja hozzá a szüksé
 Határozza meg a könyvtárat, ahol a dokumentumok tárolva vannak, hogy az Aspose.Tasks helyesen megtalálja és feldolgozza a fájlokat.
 
 A `java.nio.file.Paths` segédeszköz segít platform‑független fájlutakat építeni.  
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Document Directory";
-```
 ```
 
 ### 2. lépés: Projekt és feladatok inicializálása
 Hozzon létre egy új projektet, és inicializálja a feladatokat benne. Ebben a példában a "Task 1" és a "Task 2" a gyökérfeladathoz kerül hozzáadásra.
 
 A `Task` osztály egy egyedi munkatételt képvisel; minden feladatnak saját azonosítója, neve és ütemezése lehet.  
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
 Task pred = project.getRootTask().getChildren().add("Task 1");
 Task succ = project.getRootTask().getChildren().add("Task 2");
-```
 ```
 
 ### 3. lépés: Feladatkapcsolat létrehozása
 Használja a `getTaskLinks()` metódust két feladat közötti link hozzáadásához. Ez a példa bemutatja, hogyan kapcsolja a "Task 1"-et elődként a "Task 2"-hez.
 
 A `TaskLink` objektum meghatározza a függőség típusát (Finish‑to‑Start, Start‑to‑Start, stb.) és opcionális késleltetést.  
-```text
 ```java
 TaskLink link = project.getTaskLinks().add(pred, succ);
-```
 ```
 
 ### 4. lépés: Eredmény megjelenítése
 Írjon ki egy üzenetet, amely jelzi a feladatkapcsolat létrehozási folyamatának sikeres befejezését. Ez a lépés fontos a hibakereséshez és az ellenőrzéshez.
 
 Egy egyszerű `System.out.println` hívás megerősíti, hogy a link hibamentesen hozzá lett adva.  
-```text
 ```java
 // Display the result of the conversion.
 System.out.println("Task Link Creation Process Completed Successfully");
-```
 ```
 
 Ismételje meg ezeket a lépéseket összetettebb feladatkapcsolati forgatókönyvekhez, testreszabja a feladatneveket, és hozza létre a függőségeket a projekt követelményei szerint.

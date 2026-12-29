@@ -93,10 +93,8 @@ Avant de vous lancer dans le tutoriel, assurez‑vous de disposer des prérequis
 Pour commencer, importez les packages nécessaires dans votre projet Java. Cela est essentiel pour accéder aux fonctionnalités d’Aspose.Tasks.
 
 La classe `Project` est le point d’entrée d’Aspose.Tasks qui représente un fichier de projet complet en mémoire.  
-```text
 ```java
 import com.aspose.tasks.*;
-```
 ```
 
 ## Comment créer des liens de tâches avec Aspose.Tasks pour Java ?
@@ -106,44 +104,36 @@ Chargez ou créez une instance `Project`, ajoutez les tâches requises, puis app
 Définissez le répertoire où vos documents sont stockés afin qu’Aspose.Tasks localise et traite correctement les fichiers.
 
 L’utilitaire `java.nio.file.Paths` vous aide à construire des chemins de fichiers indépendants de la plateforme.  
-```text
 ```java
 // Le chemin du répertoire des documents.
 String dataDir = "Your Document Directory";
-```
 ```
 
 ### Étape 2 : Initialiser le projet et les tâches
 Créez un nouveau projet et initialisez les tâches à l’intérieur. Dans cet exemple, « Task 1 » et « Task 2 » sont ajoutées à la tâche racine.
 
 La classe `Task` représente un élément de travail individuel ; chaque tâche peut avoir son propre ID, nom et planning.  
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
 Task pred = project.getRootTask().getChildren().add("Task 1");
 Task succ = project.getRootTask().getChildren().add("Task 2");
-```
 ```
 
 ### Étape 3 : Établir le lien de tâche
 Utilisez la méthode `getTaskLinks()` pour ajouter un lien entre deux tâches. Cet exemple montre comment lier « Task 1 » en tant que prédécesseur de « Task 2 ».
 
 L’objet `TaskLink` définit le type de dépendance (Fin‑à‑Début, Début‑à‑Début, etc.) et le retard éventuel.  
-```text
 ```java
 TaskLink link = project.getTaskLinks().add(pred, succ);
-```
 ```
 
 ### Étape 4 : Afficher le résultat
 Affichez un message indiquant la réussite du processus de création du lien de tâche. Cette étape est cruciale pour le débogage et la vérification.
 
 Un simple appel `System.out.println` confirme que le lien a été ajouté sans erreur.  
-```text
 ```java
 // Afficher le résultat de la conversion.
 System.out.println("Task Link Creation Process Completed Successfully");
-```
 ```
 
 Répétez ces étapes pour des scénarios de liaison de tâches plus complexes, personnalisez les noms des tâches et établissez des dépendances selon les exigences de votre projet.

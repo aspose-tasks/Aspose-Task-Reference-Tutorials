@@ -87,49 +87,40 @@ weight: 18
 Классы `Project` и `Resource` являются точками входа для работы с данными проекта.
 
 Класс `Project` — это объект верхнего уровня Aspose.Tasks, представляющий один файл Microsoft Project в памяти.  
-```text
 ```java
 import com.aspose.tasks.Project;
 import com.aspose.tasks.Resource;
 import com.aspose.tasks.Rsc;
-```
 ```
 
 ## Шаг 1: Определите каталог данных
 
 Сначала укажите папку, содержащую ваш файл `.mpp`. Этот путь может быть абсолютным или относительным к рабочему каталогу вашего приложения.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 ## Шаг 2: Загрузите файл MS Project
 
 `Project` загружает файл и строит объектную модель, которую вы можете запросить. API разбирает файл без необходимости установки Microsoft Project, поддерживая более 30 форматов ввода.
 
-```text
 ```java
 Project prj = new Project(dataDir + "ResourceCosts.mpp");
-```
 ```
 
 ## Шаг 3: Переберите ресурсы
 
 Объекты `Resource` представляют людей, оборудование или материалы, потребляющие бюджет. Вы можете пройтись по коллекции `project.getResources()` для доступа к каждому из них.
 
-```text
 ```java
 for (Resource res : prj.getResources()) {
-```
 ```
 
 ## Шаг 4: Проверьте имя ресурса и затраты
 
 Для каждого ресурса проверьте, определено ли имя, затем прочитайте поля затрат. Метод `getActualCost()` возвращает **actual cost work** (ACWP), в то время как `getBudgetedCost()` предоставляет **budgeted cost schedule** (BCWS/BCWP).
 
-```text
 ```java
 if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.COST));
@@ -137,7 +128,6 @@ if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.BCWS));
     System.out.println(res.get(Rsc.BCWP));
 }
-```
 ```
 
 ## Почему использовать Aspose.Tasks for Java для загрузки файла MPP?

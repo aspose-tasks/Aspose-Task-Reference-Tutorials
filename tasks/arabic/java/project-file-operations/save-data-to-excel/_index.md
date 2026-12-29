@@ -89,12 +89,10 @@ Aspose.Tasks for Java هي مكتبة قوية تتيح لك **تصدير MPP إ
 `com.aspose.tasks` توفر API الأساسية لمعالجة ملفات Project، بينما `java.io` توفر أدوات نظام الملفات.  
 فئة `Project` هي الكائن الأعلى مستوى في Aspose.Tasks الذي يمثل ملف Microsoft Project واحد في الذاكرة. فئة `Project` تمثل ملف Microsoft Project محملاً في الذاكرة. استورد المساحات الاسمية المطلوبة قبل البدء في العمل مع API.
 
-```text
 ```java
 import java.io.IOException;
 import com.aspose.tasks.Project;
 import com.aspose.tasks.SaveFileFormat;
-```
 ```
 
 ## دليل خطوة بخطوة
@@ -105,28 +103,22 @@ import com.aspose.tasks.SaveFileFormat;
 #### الخطوة 1: تحديد مسار دليل البيانات
 حدد المجلد الذي يوجد فيه ملف `.mpp` الخاص بك. استبدل العنصر النائب بالمسار الفعلي الخاص بك. سلسلة `dataDir` تخبر API بمكان العثور على ملف المصدر وأين كتابة مصنف Excel الناتج.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 #### الخطوة 2: تحميل ملف المشروع
 أنشئ كائن `Project` بتحميل ملف `.mpp` الذي تريد تحويله. فئة `Project` تمثل ملف Microsoft Project في الذاكرة، مما يسمح بمزيد من التلاعب أو التصدير المباشر.
 
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
-```
 ```
 
 #### الخطوة 3: حفظ المشروع كملف XLSX
 أخيرًا، صدّر المشروع المحمّل إلى مصنف Excel. يحدد تعداد `SaveFileFormat` تنسيق ملف الإخراج؛ `SaveFileFormat.Xlsx` يخبر Aspose.Tasks بإنشاء ملف `.xlsx` حديث، وبالتالي **تحويل ملف MPP إلى XLSX**. يمكنك أيضًا تحديد `SaveOptions` لضبط عرض الأعمدة بدقة أو تضمين جداول مختارة فقط.
 
-```text
 ```java
 project.save(dataDir + "project1.xlsx", SaveFileFormat.Xlsx);
-```
 ```
 
 ## حالات الاستخدام الشائعة

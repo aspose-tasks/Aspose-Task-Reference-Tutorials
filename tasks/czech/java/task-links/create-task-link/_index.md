@@ -93,10 +93,8 @@ Před zahájením tutoriálu se ujistěte, že máte připravené následující
 Pro zahájení importujte potřebné balíčky do vašeho Java projektu. To je nezbytné pro přístup k funkcím Aspose.Tasks.
 
 Třída `Project` je vstupním bodem Aspose.Tasks, který představuje celý soubor projektu v paměti.  
-```text
 ```java
 import com.aspose.tasks.*;
-```
 ```
 
 ## Jak vytvořit odkazy na úkoly pomocí Aspose.Tasks pro Java?
@@ -106,44 +104,36 @@ Načtěte nebo vytvořte instanci `Project`, přidejte požadované úkoly a pot
 Definujte adresář, kde jsou uloženy vaše dokumenty, aby Aspose.Tasks mohl soubory správně najít a zpracovat.
 
 Utility `java.nio.file.Paths` vám pomáhá vytvářet platformově nezávislé cesty k souborům.  
-```text
 ```java
 // Cesta k adresáři s dokumenty.
 String dataDir = "Your Document Directory";
-```
 ```
 
 ### Krok 2: Inicializujte projekt a úkoly
 Vytvořte nový projekt a inicializujte v něm úkoly. V tomto příkladu jsou do kořenového úkolu přidány „Task 1“ a „Task 2“.
 
 Třída `Task` představuje jednotlivou pracovní položku; každý úkol může mít své ID, název a plán.  
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
 Task pred = project.getRootTask().getChildren().add("Task 1");
 Task succ = project.getRootTask().getChildren().add("Task 2");
-```
 ```
 
 ### Krok 3: Vytvořte odkaz na úkol
 Využijte metodu `getTaskLinks()` k přidání odkazu mezi dvěma úkoly. Tento příklad ukazuje, jak propojit „Task 1“ jako předchůdce k „Task 2“.
 
 Objekt `TaskLink` definuje typ závislosti (Finish‑to‑Start, Start‑to‑Start, atd.) a volitelné zpoždění.  
-```text
 ```java
 TaskLink link = project.getTaskLinks().add(pred, succ);
-```
 ```
 
 ### Krok 4: Zobrazte výsledek
 Vytiskněte zprávu, která indikuje úspěšné dokončení procesu vytvoření odkazu na úkol. Tento krok je důležitý pro ladění a ověření.
 
 Jednoduché volání `System.out.println` potvrdí, že odkaz byl přidán bez chyb.  
-```text
 ```java
 // Zobrazí výsledek konverze.
 System.out.println("Task Link Creation Process Completed Successfully");
-```
 ```
 
 Opakujte tyto kroky pro složitější scénáře propojení úkolů, přizpůsobte názvy úkolů a vytvořte závislosti podle požadavků vašeho projektu.

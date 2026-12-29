@@ -86,49 +86,40 @@ weight: 18
 `Project`와 `Resource` 클래스는 프로젝트 데이터를 작업하기 위한 진입점입니다.
 
 `Project` 클래스는 메모리 내에서 단일 Microsoft Project 파일을 나타내는 Aspose.Tasks의 최상위 객체입니다.  
-```text
 ```java
 import com.aspose.tasks.Project;
 import com.aspose.tasks.Resource;
 import com.aspose.tasks.Rsc;
-```
 ```
 
 ## 단계 1: 데이터 디렉터리 정의
 
 먼저 `.mpp` 파일이 포함된 폴더를 지정합니다. 이 경로는 절대 경로나 애플리케이션 작업 디렉터리에 대한 상대 경로일 수 있습니다.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 ## 단계 2: MS Project 파일 로드
 
 `Project`는 파일을 로드하고 쿼리할 수 있는 객체 모델을 구축합니다. API는 Microsoft Project를 설치하지 않아도 파일을 파싱하며, 30개 이상의 입력 형식을 지원합니다.
 
-```text
 ```java
 Project prj = new Project(dataDir + "ResourceCosts.mpp");
-```
 ```
 
 ## 단계 3: 리소스 반복
 
 `Resource` 객체는 예산을 소비하는 사람, 장비 또는 자재를 나타냅니다. `project.getResources()` 컬렉션을 순회하여 각 리소스에 접근할 수 있습니다.
 
-```text
 ```java
 for (Resource res : prj.getResources()) {
-```
 ```
 
 ## 단계 4: 리소스 이름 및 비용 확인
 
 각 리소스에 대해 이름이 정의되어 있는지 확인한 후 비용 필드를 읽습니다. `getActualCost()` 메서드는 **실제 비용 작업**(ACWP)을 반환하고, `getBudgetedCost()`는 **예산 비용 일정**(BCWS/BCWP)을 제공합니다.
 
-```text
 ```java
 if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.COST));
@@ -136,7 +127,6 @@ if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.BCWS));
     System.out.println(res.get(Rsc.BCWP));
 }
-```
 ```
 
 ## 왜 Aspose.Tasks for Java를 사용하여 MPP 파일을 로드합니까?

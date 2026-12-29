@@ -87,49 +87,40 @@ Laad je project met `new Project("yourFile.mpp")`, en loop vervolgens door elk `
 De `Project`‑ en `Resource`‑klassen zijn de toegangspunten voor het werken met projectgegevens.
 
 De `Project`‑klasse is het top‑level object van Aspose.Tasks dat een enkel Microsoft Project‑bestand in het geheugen vertegenwoordigt.  
-```text
 ```java
 import com.aspose.tasks.Project;
 import com.aspose.tasks.Resource;
 import com.aspose.tasks.Rsc;
-```
 ```
 
 ## Stap 1: Definieer de gegevensmap
 
 Geef eerst de map op die je `.mpp`‑bestand bevat. Dit pad kan absoluut of relatief zijn ten opzichte van de werkdirectory van je applicatie.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 ## Stap 2: Laad het MS Project‑bestand
 
 `Project` laadt het bestand en bouwt een objectmodel dat je kunt bevragen. De API parseert het bestand zonder dat Microsoft Project geïnstalleerd hoeft te zijn, en ondersteunt meer dan 30 invoerformaten.
 
-```text
 ```java
 Project prj = new Project(dataDir + "ResourceCosts.mpp");
-```
 ```
 
 ## Stap 3: Doorloop resources
 
 `Resource`‑objecten vertegenwoordigen personen, apparatuur of materiaal dat budget verbruikt. Je kunt door de `project.getResources()`‑collectie itereren om elk object te benaderen.
 
-```text
 ```java
 for (Resource res : prj.getResources()) {
-```
 ```
 
 ## Stap 4: Controleer resource‑naam en kosten
 
 Voor elke resource controleer je of de naam is gedefinieerd, en lees je vervolgens de kostvelden. De `getActualCost()`‑methode retourneert de **actual cost work** (ACWP), terwijl `getBudgetedCost()` je de **budgeted cost schedule** (BCWS/BCWP) geeft.
 
-```text
 ```java
 if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.COST));
@@ -137,7 +128,6 @@ if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.BCWS));
     System.out.println(res.get(Rsc.BCWP));
 }
-```
 ```
 
 ## Waarom Aspose.Tasks voor Java gebruiken om een MPP‑bestand te laden?

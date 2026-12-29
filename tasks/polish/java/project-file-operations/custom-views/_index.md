@@ -75,7 +75,6 @@ Aspose.Tasks obsługuje **ponad 50 właściwości związanych z widokami** i mo�
 `Project` jest główną klasą reprezentującą plik MS Project.  
 `View` jest klasą bazową dla wszystkich typów widoków.  
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -86,12 +85,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## Krok 1: Konfiguracja projektu
 Utwórz nową instancję `Project` lub wczytaj istniejący plik. Ten obiekt przechowuje wszystkie dane projektu, w tym zadania, zasoby i widoki. `Prj` udostępnia stałe klucze dla właściwości projektu, takich jak nazwa projektu.
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -99,27 +96,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## Krok 2: Utworzenie widoku
 `GanttChartView` jest reprezentacją klasycznego wykresu Gantta w Aspose.Tasks. Pozwala kontrolować kolumny, style pasków, skale czasu i wiele innych.
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## Krok 3: Dostosowanie właściwości widoku *(ustaw właściwości widoku)*
 Tutaj możesz precyzyjnie dostroić wygląd widoku: ustawić pierwszą widoczną kolumnę, zdefiniować kolory pasków i dostosować szczegółowość skali czasu. `setShowInMenu(boolean)` określa, czy widok pojawi się w menu MS Project. `setHighlightFilter(boolean)` wskazuje, czy filtr jest podświetlony dla widoku.
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### Jak wyświetlić menu widoku
@@ -128,34 +120,28 @@ Wywołanie `view.setShowInMenu(true)` zapewnia, że nowo utworzony widok pojawi 
 ## Krok 4: Dostosowanie ustawień widoku
 Zaawansowane ustawienia, takie jak układ strony, opcje drukowania i szerokości kolumn, są konfigurowane w tym kroku. Odpowiednie dostrojenie zapewnia, że wydrukowane raporty będą zgodne z widokiem na ekranie.
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## Krok 5: Dodanie widoku do projektu *(dodaj własny widok java)*
 Po skonfigurowaniu widoku dodaj go do kolekcji `Views` projektu. `getViews()` zwraca kolekcję widoków w projekcie. Ten krok faktycznie **dodaje widok do projektu**, dzięki czemu staje się częścią wewnętrznej struktury pliku.
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## Krok 6: Zapisz projekt *(zapisz widok projektu)*
 Podczas zapisywania projektu musisz poinstruować Aspose.Tasks, aby zapisał dane widoku. Klasa `MPPSaveOptions` kontroluje to zachowanie. `setWriteViewData(boolean)` informuje zapisywacz, aby osadził definicje widoku.
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### Dlaczego zapisywanie widoku projektu ma znaczenie
@@ -164,14 +150,12 @@ Ustawienie `options.setWriteViewData(true)` instruuje Aspose.Tasks, aby osadził
 ## Krok 7: Sprawdzenie właściwości widoku
 Po zapisaniu możesz ponownie wczytać projekt i sprawdzić, czy widok pojawia się poprawnie w interfejsie oraz czy wszystkie właściwości (kolumny, style pasków itp.) zostały zachowane.
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## Typowe przypadki użycia

@@ -89,12 +89,10 @@ Başlamadan önce aşağıdakilerin kurulu olduğundan emin olun:
 `com.aspose.tasks` Project dosyalarını işlemek için temel API'yi sağlar, `java.io` ise dosya‑sistemi yardımcılarını sunar.  
 `Project` sınıfı, Aspose.Tasks'in tek bir Microsoft Project dosyasını bellekte temsil eden üst‑seviye nesnesidir. API ile çalışmaya başlamadan önce gerekli paketleri içe aktarın.
 
-```text
 ```java
 import java.io.IOException;
 import com.aspose.tasks.Project;
 import com.aspose.tasks.SaveFileFormat;
-```
 ```
 
 ## Adım Adım Kılavuz
@@ -105,28 +103,22 @@ import com.aspose.tasks.SaveFileFormat;
 #### Adım 1: Veri Dizini Yolunu Tanımlayın
 `.mpp` dosyanızın bulunduğu klasörü ayarlayın. Yer tutucuyu gerçek yolunuzla değiştirin. `dataDir` dizesi, API'nin kaynak dosyayı nerede bulacağını ve oluşturulan Excel çalışma kitabını nereye yazacağını belirtir.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 #### Adım 2: Proje Dosyasını Yükleyin
 Dönüştürmek istediğiniz `.mpp` dosyasını yükleyerek bir `Project` örneği oluşturun. `Project` sınıfı, bellekte bir Microsoft Project dosyasını temsil eder ve daha ileri manipülasyon ya da doğrudan dışa aktarma için kullanılabilir.
 
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
-```
 ```
 
 #### Adım 3: Projeyi XLSX Olarak Kaydedin
 Yüklenen projeyi bir Excel çalışma kitabına dışa aktarın. `SaveFileFormat` enum'u çıktı dosya formatını belirler; `SaveFileFormat.Xlsx` Aspose.Tasks'in modern bir `.xlsx` dosyası üretmesini sağlar ve **MPP dosyasını XLSX'e dönüştürür**. Ayrıca `SaveOptions` kullanarak sütun genişliklerini ayarlayabilir veya yalnızca seçili tabloları dahil edebilirsiniz.
 
-```text
 ```java
 project.save(dataDir + "project1.xlsx", SaveFileFormat.Xlsx);
-```
 ```
 
 ## Yaygın Kullanım Senaryoları

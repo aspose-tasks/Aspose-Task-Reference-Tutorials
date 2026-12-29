@@ -86,49 +86,40 @@ weight: 18
 فئات `Project` و `Resource` هي نقاط الدخول للعمل مع بيانات المشروع.
 
 فئة `Project` هي الكائن الأعلى مستوى في Aspose.Tasks الذي يمثل ملف Microsoft Project واحد في الذاكرة.  
-```text
 ```java
 import com.aspose.tasks.Project;
 import com.aspose.tasks.Resource;
 import com.aspose.tasks.Rsc;
-```
 ```
 
 ## الخطوة 1: تحديد دليل البيانات
 
 أولاً، حدد المجلد الذي يحتوي على ملف `.mpp` الخاص بك. يمكن أن يكون هذا المسار مطلقًا أو نسبيًا إلى دليل العمل لتطبيقك.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 ## الخطوة 2: تحميل ملف MS Project
 
 `Project` يقوم بتحميل الملف ويبني نموذج كائن يمكنك الاستعلام عنه. تقوم الواجهة البرمجية بتحليل الملف دون الحاجة إلى تثبيت Microsoft Project، وتدعم أكثر من 30 تنسيق إدخال.
 
-```text
 ```java
 Project prj = new Project(dataDir + "ResourceCosts.mpp");
-```
 ```
 
 ## الخطوة 3: التكرار عبر الموارد
 
 كائنات `Resource` تمثل الأشخاص أو المعدات أو المواد التي تستهلك الميزانية. يمكنك التكرار عبر مجموعة `project.getResources()` للوصول إلى كل منها.
 
-```text
 ```java
 for (Resource res : prj.getResources()) {
-```
 ```
 
 ## الخطوة 4: التحقق من اسم المورد والتكاليف
 
 لكل مورد، تحقق من أن الاسم معرف، ثم اقرأ حقول التكلفة. تُعيد طريقة `getActualCost()` **تكلفة العمل الفعلية** (ACWP)، بينما تُعطيك `getBudgetedCost()` **جدول تكلفة الميزانية** (BCWS/BCWP).
 
-```text
 ```java
 if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.COST));
@@ -136,7 +127,6 @@ if (res.get(Rsc.NAME) != null) {
     System.out.println(res.get(Rsc.BCWS));
     System.out.println(res.get(Rsc.BCWP));
 }
-```
 ```
 
 ## لماذا تستخدم Aspose.Tasks للغة Java لتحميل ملف MPP؟

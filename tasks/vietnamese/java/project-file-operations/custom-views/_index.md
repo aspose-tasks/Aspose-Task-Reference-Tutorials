@@ -75,7 +75,6 @@ Các lớp `GanttChartView`, `MPPSaveOptions` và các lớp liên quan nằm tr
 `Project` là lớp chính đại diện cho tệp MS Project.  
 `View` là lớp cơ sở cho tất cả các loại view.  
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -86,12 +85,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## Bước 1: Thiết lập Dự án
 Tạo một thể hiện `Project` mới hoặc tải một tệp hiện có. Đối tượng này chứa tất cả dữ liệu dự án, bao gồm công việc, nguồn lực và các view. `Prj` cung cấp các khóa hằng cho các thuộc tính dự án như tên dự án.
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -99,27 +96,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## Bước 2: Tạo View
 `GanttChartView` là biểu diễn của Aspose.Tasks cho biểu đồ Gantt cổ điển. Nó cho phép bạn kiểm soát các cột, kiểu thanh, thang thời gian và nhiều hơn nữa.
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## Bước 3: Tùy chỉnh Thuộc tính View *(set view properties)*
 Ở đây bạn có thể tinh chỉnh giao diện của view: đặt cột hiển thị đầu tiên, xác định màu thanh, và điều chỉnh độ chi tiết của thang thời gian. `setShowInMenu(boolean)` xác định view có xuất hiện trong menu của MS Project hay không. `setHighlightFilter(boolean)` cho biết bộ lọc có được làm nổi bật cho view hay không.
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### Cách hiển thị menu View
@@ -128,34 +120,28 @@ Gọi `view.setShowInMenu(true)` đảm bảo view mới tạo xuất hiện tro
 ## Bước 4: Điều chỉnh Cài đặt View
 Các cài đặt nâng cao như bố cục trang, tùy chọn in và độ rộng cột được cấu hình trong bước này. Việc điều chỉnh đúng cách đảm bảo các báo cáo đã in khớp với view trên màn hình.
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## Bước 5: Thêm View vào Dự án *(add custom view java)*
 Sau khi cấu hình view, thêm nó vào bộ sưu tập `Views` của dự án. `getViews()` trả về bộ sưu tập các view trong dự án. Bước này thực sự **thêm view vào dự án** để nó trở thành một phần của cấu trúc nội bộ của tệp.
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## Bước 6: Lưu Dự án *(save project view)*
 Khi lưu dự án, bạn phải yêu cầu Aspose.Tasks ghi dữ liệu view. Lớp `MPPSaveOptions` điều khiển hành vi này. `setWriteViewData(boolean)` chỉ định bộ lưu phải nhúng định nghĩa view.
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### Tại sao việc lưu View của Dự án lại quan trọng
@@ -164,14 +150,12 @@ Cài đặt `options.setWriteViewData(true)` yêu cầu Aspose.Tasks nhúng đ�
 ## Bước 7: Kiểm tra Thuộc tính View
 Sau khi lưu, bạn có thể tải lại dự án và xác minh rằng view hiển thị đúng trong giao diện người dùng và tất cả các thuộc tính (cột, kiểu thanh, v.v.) được giữ nguyên.
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## Các trường hợp sử dụng phổ biến

@@ -89,12 +89,10 @@ Zanim zaczniemy, upewnij się, że masz następujące elementy:
 `com.aspose.tasks` zapewnia podstawowe API do obsługi plików Project, natomiast `java.io` dostarcza narzędzia systemu plików.  
 Klasa `Project` jest obiektem najwyższego poziomu Aspose.Tasks, który reprezentuje pojedynczy plik Microsoft Project w pamięci. Klasa `Project` reprezentuje plik Microsoft Project załadowany do pamięci. Zaimportuj wymagane przestrzenie nazw przed rozpoczęciem pracy z API.
 
-```text
 ```java
 import java.io.IOException;
 import com.aspose.tasks.Project;
 import com.aspose.tasks.SaveFileFormat;
-```
 ```
 
 ## Przewodnik krok po kroku
@@ -105,28 +103,22 @@ Załaduj swój plik `.mpp` przy pomocy `new Project("yourfile.mpp")` i od razu w
 #### Krok 1: Zdefiniuj ścieżkę katalogu danych
 Ustaw folder, w którym znajduje się Twój plik `.mpp`. Zastąp placeholder rzeczywistą ścieżką. Ciąg `dataDir` informuje API, gdzie znajduje się plik źródłowy i gdzie zapisać wynikowy skoroszyt Excel.
 
-```text
 ```java
 String dataDir = "Your Data Directory";
-```
 ```
 
 #### Krok 2: Załaduj plik projektu
 Utwórz instancję `Project`, ładując plik `.mpp`, który chcesz przekonwertować. Klasa `Project` reprezentuje plik Microsoft Project w pamięci, umożliwiając dalszą manipulację lub bezpośredni eksport.
 
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
-```
 ```
 
 #### Krok 3: Zapisz projekt jako XLSX
 Na koniec wyeksportuj załadowany projekt do skoroszytu Excel. Enum `SaveFileFormat` określa format wyjściowy; `SaveFileFormat.Xlsx` instruuje Aspose.Tasks, aby wygenerował nowoczesny plik `.xlsx`, skutecznie **przekonwertować plik MPP na XLSX**. Możesz także określić `SaveOptions`, aby dopasować szerokości kolumn lub uwzględnić tylko wybrane tabele.
 
-```text
 ```java
 project.save(dataDir + "project1.xlsx", SaveFileFormat.Xlsx);
-```
 ```
 
 ## Typowe przypadki użycia

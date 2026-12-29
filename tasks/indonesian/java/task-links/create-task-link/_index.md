@@ -93,10 +93,8 @@ Sebelum memulai tutorial, pastikan Anda memiliki prasyarat berikut:
 Untuk memulai, impor paket yang diperlukan ke dalam proyek Java Anda. Ini penting untuk mengakses fungsionalitas Aspose.Tasks.
 
 Kelas `Project` adalah titik masuk Aspose.Tasks yang mewakili seluruh file proyek dalam memori.  
-```text
 ```java
 import com.aspose.tasks.*;
-```
 ```
 
 ## Cara membuat tautan tugas menggunakan Aspose.Tasks untuk Java?
@@ -106,44 +104,36 @@ Muat atau buat sebuah instance `Project`, tambahkan tugas yang diperlukan, lalu 
 Tentukan direktori tempat dokumen Anda disimpan untuk memastikan Aspose.Tasks menemukan dan memproses file dengan benar.
 
 Utilitas `java.nio.file.Paths` membantu Anda membangun jalur file yang independen platform.  
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Document Directory";
-```
 ```
 
 ### Langkah 2: Inisialisasi Proyek dan Tugas
 Buat proyek baru dan inisialisasi tugas di dalamnya. Pada contoh ini, "Task 1" dan "Task 2" ditambahkan ke tugas root.
 
 Kelas `Task` mewakili item kerja individu; setiap tugas dapat memiliki ID, nama, dan jadwalnya masing‑masing.  
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
 Task pred = project.getRootTask().getChildren().add("Task 1");
 Task succ = project.getRootTask().getChildren().add("Task 2");
-```
 ```
 
 ### Langkah 3: Membuat Tautan Tugas
 Manfaatkan metode `getTaskLinks()` untuk menambahkan tautan antara dua tugas. Contoh ini menunjukkan penautan "Task 1" sebagai pendahulu ke "Task 2."
 
 Objek `TaskLink` menentukan jenis ketergantungan (Finish‑to‑Start, Start‑to‑Start, dll.) dan jeda opsional.  
-```text
 ```java
 TaskLink link = project.getTaskLinks().add(pred, succ);
-```
 ```
 
 ### Langkah 4: Tampilkan Hasil
 Cetak pesan yang menunjukkan keberhasilan proses pembuatan tautan tugas. Langkah ini penting untuk debugging dan verifikasi.
 
 Pemanggilan `System.out.println` sederhana mengonfirmasi bahwa tautan telah ditambahkan tanpa error.  
-```text
 ```java
 // Display the result of the conversion.
 System.out.println("Task Link Creation Process Completed Successfully");
-```
 ```
 
 Ulangi langkah‑langkah ini untuk skenario penautan tugas yang lebih rumit, sesuaikan nama tugas, dan tetapkan ketergantungan sesuai kebutuhan proyek Anda.

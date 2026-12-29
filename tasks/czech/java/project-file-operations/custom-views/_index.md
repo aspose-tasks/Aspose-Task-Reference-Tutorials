@@ -75,7 +75,6 @@ Třídy `GanttChartView`, `MPPSaveOptions` a související třídy se nacházej�
 `Project` je hlavní třída představující soubor MS Project.  
 `View` je základní třída pro všechny typy pohledů.
 
-```text
 ```java
 import com.aspose.tasks.Field;
 import com.aspose.tasks.GanttChartView;
@@ -86,12 +85,10 @@ import com.aspose.tasks.Project;
 import com.aspose.tasks.TableField;
 import com.aspose.tasks.View;
 ```
-```
 
 ## Krok 1: Nastavení projektu
 Vytvořte novou instanci `Project` nebo načtěte existující soubor. Tento objekt obsahuje všechna data projektu, včetně úkolů, zdrojů a pohledů. `Prj` poskytuje konstantní klíče pro vlastnosti projektu, jako je název projektu.
 
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Data Directory";
@@ -99,27 +96,22 @@ String dataDir = "Your Data Directory";
 Project project = new Project();
 project.set(Prj.NAME, "Test View Project");
 ```
-```
 
 ## Krok 2: Vytvoření pohledu
 `GanttChartView` je reprezentací klasického Ganttova diagramu v Aspose.Tasks. Umožňuje vám řídit sloupce, styly pruhů, časové měřítka a další.
 
-```text
 ```java
 // Create a standard Gantt chart view
 View view = new GanttChartView();
-```
 ```
 
 ## Krok 3: Přizpůsobení vlastností pohledu *(nastavit vlastnosti pohledu)*
 Zde můžete jemně doladit vzhled pohledu: nastavit první viditelný sloupec, definovat barvy pruhů a upravit granularitu časového měřítka. `setShowInMenu(boolean)` určuje, zda se pohled zobrazí v nabídce MS Project. `setHighlightFilter(boolean)` udává, zda je filtr pro pohled zvýrazněn.
 
-```text
 ```java
 // Set some view properties
 view.setShowInMenu(true); // Indicate whether to show the view in the menu
 view.setHighlightFilter(true); // Indicate whether to highlight the filter for the view
-```
 ```
 
 ### Jak zobrazit nabídku pohledu
@@ -128,34 +120,28 @@ Volání `view.setShowInMenu(true)` zajistí, že nově vytvořený pohled se ob
 ## Krok 4: Ladění nastavení pohledu
 V tomto kroku se nastavují pokročilé možnosti, jako je rozvržení stránky, tiskové volby a šířky sloupců. Správné ladění zajišťuje, že tištěné zprávy odpovídají zobrazení na obrazovce.
 
-```text
 ```java
 // Tune some view settings
 view.getPageInfo().getPageViewSettings().setFirstColumnsCount(4); // Set the number of first columns to print on all pages
 view.getPageInfo().getPageViewSettings().setPrintFirstColumnsCountOnAllPages(true); // Indicate whether to print specified number of first columns on all pages
 ```
-```
 
 ## Krok 5: Přidání pohledu do projektu *(přidat vlastní pohled java)*
 Po nakonfigurování pohledu jej přidejte do kolekce `Views` projektu. `getViews()` vrací kolekci pohledů v projektu. Tento krok skutečně **přidává pohled do projektu**, aby se stal součástí vnitřní struktury souboru.
 
-```text
 ```java
 // Add the view to our project
 project.getViews().add(view);
-```
 ```
 
 ## Krok 6: Uložení projektu *(uložit pohled projektu)*
 Při ukládání projektu musíte Aspose.Tasks sdělit, aby zapsal data pohledu. Třída `MPPSaveOptions` řídí toto chování. `setWriteViewData(boolean)` instruuje ukladač, aby vložil definice pohledu.
 
-```text
 ```java
 // Save the project with the created view
 MPPSaveOptions options = new MPPSaveOptions();
 options.setWriteViewData(true); // Use WriteViewData flag to persist modifications of project.Views
 project.save(dataDir + "workWithView_output.mpp", options);
-```
 ```
 
 ### Proč je důležité uložit pohled projektu
@@ -164,14 +150,12 @@ Nastavení `options.setWriteViewData(true)` instruuje Aspose.Tasks, aby vložil 
 ## Krok 7: Kontrola vlastností pohledu
 Po uložení můžete projekt znovu načíst a ověřit, že se pohled správně zobrazuje v uživatelském rozhraní a že všechny vlastnosti (sloupce, styly pruhů atd.) jsou zachovány.
 
-```text
 ```java
 // Check properties of the newly added view
 System.out.println("View Uid: " + view.getUid()); // Print the unique identifier of the view
 System.out.println("View Screen: " + view.getScreen()); // Print the screen type for the view
 System.out.println("View Type: " + view.getType()); // Print the type of the view
 System.out.println("Parent Project of the view: " + view.getParentProject().get(Prj.NAME)); // Print the parent project of the view
-```
 ```
 
 ## Běžné případy použití

@@ -93,10 +93,8 @@ Aspose.Tasks **50+ giriş ve çıkış formatını** (MPP, XML, CSV vb.) destekl
 Başlamak için gerekli paketleri Java projenize dahil edin. Bu, Aspose.Tasks işlevlerine erişim için kritiktir.
 
 `Project` sınıfı, Aspose.Tasks'in bellekte bir proje dosyasını temsil eden giriş noktasıdır.  
-```text
 ```java
 import com.aspose.tasks.*;
-```
 ```
 
 ## Aspose.Tasks for Java ile görev bağlantıları nasıl oluşturulur?
@@ -106,44 +104,36 @@ Bir `Project` örneği yükleyin veya oluşturun, gerekli görevleri ekleyin ve 
 Belgelerinizin depolandığı dizini tanımlayın; böylece Aspose.Tasks dosyaları doğru şekilde bulur ve işler.
 
 `java.nio.file.Paths` yardımcı sınıfı, platform bağımsız dosya yolları oluşturmanıza yardımcı olur.  
-```text
 ```java
 // The path to the documents directory.
 String dataDir = "Your Document Directory";
-```
 ```
 
 ### Adım 2: Projeyi ve Görevleri Başlat
 Yeni bir proje oluşturun ve içinde görevleri başlatın. Bu örnekte, kök göreve "Task 1" ve "Task 2" eklenir.
 
 `Task` sınıfı, bireysel bir iş öğesini temsil eder; her görev kendi kimliği, adı ve takvimi olabilir.  
-```text
 ```java
 Project project = new Project(dataDir + "project5.mpp");
 Task pred = project.getRootTask().getChildren().add("Task 1");
 Task succ = project.getRootTask().getChildren().add("Task 2");
-```
 ```
 
 ### Adım 3: Görev Bağlantısı Kur
 `getTaskLinks()` metodunu kullanarak iki görev arasında bir bağlantı ekleyin. Bu örnek, "Task 1"i "Task 2"nin öncülü olarak bağlamayı gösterir.
 
 `TaskLink` nesnesi, bağımlılık türünü (Finish‑to‑Start, Start‑to‑Start vb.) ve isteğe bağlı gecikmeyi tanımlar.  
-```text
 ```java
 TaskLink link = project.getTaskLinks().add(pred, succ);
-```
 ```
 
 ### Adım 4: Sonucu Görüntüle
 Görev bağlantısı oluşturma sürecinin başarılı bir şekilde tamamlandığını belirten bir mesaj yazdırın. Bu adım, hata ayıklama ve doğrulama için kritiktir.
 
 Basit bir `System.out.println` çağrısı, bağlantının hatasız eklendiğini onaylar.  
-```text
 ```java
 // Display the result of the conversion.
 System.out.println("Task Link Creation Process Completed Successfully");
-```
 ```
 
 Bu adımları daha karmaşık görev bağlama senaryoları için tekrarlayın, görev adlarını özelleştirin ve projenizin gereksinimlerine göre bağımlılıkları kurun.
