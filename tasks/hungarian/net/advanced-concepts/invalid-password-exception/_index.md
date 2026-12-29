@@ -115,15 +115,13 @@ A4: Látogassa meg az [Aspose.Tasks fórumot](https://forum.aspose.com/c/tasks/1
 
 A5: Igen, az Aspose.Tasks-et ingyenes próbaverzió letöltésével is kipróbálhatja [innen](https://releases.aspose.com/).
 
-**További kérdések és válaszok**
-
-**Q: Hogyan adhatom meg a helyes jelszót programból?**  
+### Q6: Hogyan adhatom meg a helyes jelszót programból?
 A: Használja a `Project(string fileName, string password)` konstruktort a jelszó közvetlen átadásához.
 
-**Q: Naplózzam a teljes kivétel stack trace-et?**  
+### Q7: Naplózzam a teljes kivétel stack trace-et?
 A: Fejlesztés során naplózza az üzenetet és a stack trace-et, de termelésben korlátozza a részleteket, hogy ne fedje fel a bizalmas információkat.
 
-**Q: Működik ez a megközelítés .NET Core-on és .NET 5/6-on?**  
+### Q8: Működik ez a megközelítés .NET Core-on és .NET 5/6-on?
 A: Igen, ugyanaz a `try/catch` minta működik minden támogatott .NET futtatókörnyezetben.
 
 ---  

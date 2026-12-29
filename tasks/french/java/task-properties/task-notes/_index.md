@@ -84,14 +84,14 @@ Oui, vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.co
 Vous pouvez acheter le produit [ici](https://purchase.aspose.com/buy).
 
 #### Questions supplémentaires
-**Q : Puis-je stocker les notes en texte brut au lieu du RTF ?**  
-R : Oui, vous pouvez utiliser le champ `Tsk.NOTES` pour des notes en texte brut, mais le RTF préserve le formatage.
+### Puis-je stocker les notes en texte brut au lieu du RTF ?
+Oui, vous pouvez utiliser le champ `Tsk.NOTES` pour des notes en texte brut, mais le RTF préserve le formatage.
 
-**Q : Est‑il possible de mettre à jour les notes après l'enregistrement de la tâche ?**  
-R : Absolument. Appelez `task.set(Tsk.NOTES_RTF, newRtf)` puis enregistrez le projet.
+### Est‑il possible de mettre à jour les notes après l'enregistrement de la tâche ?
+Absolument. Appelez `task.set(Tsk.NOTES_RTF, newRtf)` puis enregistrez le projet.
 
-**Q : Aspose.Tasks prend‑il en charge les notes multilingues ?**  
-R : Oui, tant que la chaîne RTF est correctement encodée (UTF‑8) et que les polices appropriées sont disponibles.
+### Aspose.Tasks prend‑il en charge les notes multilingues ?
+Oui, tant que la chaîne RTF est correctement encodée (UTF‑8) et que les polices appropriées sont disponibles.
 
 ## Conclusion
 La gestion des notes de tâche dans Aspose.Tasks for Java est un processus simple une fois que vous savez **how to create project task java** des objets et attacher des notes RTF. Vous disposez maintenant des extraits de code essentiels pour ajouter, récupérer et résoudre les problèmes de notes de tâche dans vos applications Java.

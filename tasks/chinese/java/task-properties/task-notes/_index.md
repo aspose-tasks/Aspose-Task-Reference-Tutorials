@@ -81,14 +81,14 @@ System.out.println("Notes RTF: " + task.get(Tsk.NOTES_RTF));
 您可以在[此处](https://purchase.aspose.com/buy)购买产品。
 
 #### 附加问答
-**Q: 我可以将备注存储为纯文本而不是 RTF 吗？**  
-**A: 是的，您可以使用 `Tsk.NOTES` 字段存储纯文本备注，但 RTF 能保留格式。**
+### 我可以将备注存储为纯文本而不是 RTF 吗？
+### 是的，您可以使用 `Tsk.NOTES` 字段存储纯文本备注，但 RTF 能保留格式。
 
-**Q: 保存任务后可以更新备注吗？**  
-**A: 当然可以。调用 `task.set(Tsk.NOTES_RTF, newRtf)` 然后保存项目。**
+### 保存任务后可以更新备注吗？
+### 当然可以。调用 `task.set(Tsk.NOTES_RTF, newRtf)` 然后保存项目。
 
-**Q: Aspose.Tasks 支持多语言备注吗？**  
-**A: 是的，只要 RTF 字符串正确编码（UTF‑8）并且系统中有相应的字体即可。**
+### Aspose.Tasks 支持多语言备注吗？
+### 是的，只要 RTF 字符串正确编码（UTF‑8）并且系统中有相应的字体即可。
 
 ## 结论
 一旦您了解 **how to create project task java** 对象并附加 RTF 备注，使用 Aspose.Tasks for Java 管理任务备注就是一个简单的过程。现在您已经拥有了在 Java 应用程序中添加、检索和排查任务备注的关键代码片段。

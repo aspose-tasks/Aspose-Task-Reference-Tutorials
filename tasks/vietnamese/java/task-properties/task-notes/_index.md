@@ -83,14 +83,14 @@ Có, bạn có thể lấy giấy phép tạm thời [đây](https://purchase.as
 Bạn có thể mua sản phẩm [đây](https://purchase.aspose.com/buy).
 
 #### Câu hỏi & trả lời bổ sung
-**Q: Tôi có thể lưu ghi chú dưới dạng văn bản thuần thay vì RTF không?**  
-A: Có, bạn có thể sử dụng trường `Tsk.NOTES` cho ghi chú dạng plain‑text, nhưng RTF giữ nguyên định dạng.
+### Tôi có thể lưu ghi chú dưới dạng văn bản thuần thay vì RTF không?
+Có, bạn có thể sử dụng trường `Tsk.NOTES` cho ghi chú dạng plain‑text, nhưng RTF giữ nguyên định dạng.
 
-**Q: Có thể cập nhật ghi chú sau khi task đã được lưu không?**  
-A: Chắc chắn. Gọi `task.set(Tsk.NOTES_RTF, newRtf)` rồi lưu dự án.
+### Có thể cập nhật ghi chú sau khi task đã được lưu không?
+Chắc chắn. Gọi `task.set(Tsk.NOTES_RTF, newRtf)` rồi lưu dự án.
 
-**Q: Aspose.Tasks có hỗ trợ ghi chú đa ngôn ngữ không?**  
-A: Có, miễn là chuỗi RTF được mã hóa đúng (UTF‑8) và các phông chữ phù hợp có sẵn.
+### Aspose.Tasks có hỗ trợ ghi chú đa ngôn ngữ không?
+Có, miễn là chuỗi RTF được mã hóa đúng (UTF‑8) và các phông chữ phù hợp có sẵn.
 
 ## Kết luận
 Quản lý ghi chú nhiệm vụ trong Aspose.Tasks for Java là một quy trình đơn giản một khi bạn biết **how to create project task java** objects và đính kèm ghi chú RTF. Bây giờ bạn đã có các đoạn mã cần thiết để thêm, lấy và khắc phục sự cố ghi chú nhiệm vụ trong các ứng dụng Java của mình.

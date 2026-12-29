@@ -115,15 +115,13 @@ R4: Você pode visitar o [fórum Aspose.Tasks](https://forum.aspose.com/c/tasks/
 
 R5: Sim, você pode explorar o Aspose.Tasks baixando uma avaliação gratuita [aqui](https://releases.aspose.com/).
 
-**Perguntas e Respostas Adicionais**
-
-**P: Como forneço a senha correta programaticamente?**  
+### Q6: Como forneço a senha correta programaticamente?
 **R:** Use o construtor `Project(string fileName, string password)` para passar a senha diretamente.
 
-**P: Devo registrar o stack trace completo da exceção?**  
+### Q7: Devo registrar o stack trace completo da exceção?
 **R:** Registre a mensagem e o stack trace em desenvolvimento, mas em produção limite os detalhes para evitar expor informações sensíveis.
 
-**P: Essa abordagem funciona no .NET Core e .NET 5/6?**  
+### Q8: Essa abordagem funciona no .NET Core e .NET 5/6?
 **R:** Sim, o mesmo padrão `try/catch` funciona em todos os runtimes .NET suportados.
 
 ---  

@@ -113,10 +113,10 @@ A4：可以，根据您的数据库结构为 `MspDbSettings` 对象指定相应�
 ### Q5：在哪里可以找到关于 Aspose.Tasks 的更详细文档？
 A5：请访问 [here](https://reference.aspose.com/tasks/net/) 查看完整文档，获取 Aspose.Tasks 功能的深入说明。
 
-**问：此方法能在 Azure SQL 数据库上使用吗？**  
+### Q6: 此方法能在 Azure SQL 数据库上使用吗？
 答：完全可以。只需将 `DataSource` 调整为 Azure 服务器名称，并确保启用 TLS/SSL 设置。
 
-**问：如何处理大型 Project 数据库而不超时？**  
+### Q7: 如何处理大型 Project 数据库而不超时？
 答：在连接字符串中增加 `ConnectTimeout` 的值，必要时考虑分批加载项目。
 
 ---

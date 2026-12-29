@@ -93,13 +93,11 @@ Sí, puedes acceder a una prueba gratuita [aquí](https://releases.aspose.com/).
 ### ¿Puedo comprar una licencia para Aspose.Tasks?
 Sí, puedes adquirir una licencia [aquí](https://purchase.aspose.com/buy).
 
-**Preguntas y respuestas adicionales**
+### ¿Puedo usar Aspose.Tasks para leer archivos existentes de Microsoft Project?
+Absolutamente. La clase `Project` puede cargar archivos `.mpp` y `.xml` directamente.
 
-**P: ¿Puedo usar Aspose.Tasks para leer archivos existentes de Microsoft Project?**  
-R: Absolutamente. La clase `Project` puede cargar archivos `.mpp` y `.xml` directamente.
-
-**P: ¿La biblioteca admite varios calendarios por proyecto?**  
-R: Sí. Puedes crear tantos objetos `Calendar` como necesites y asignar cada uno a diferentes tareas.
+### ¿La biblioteca admite varios calendarios por proyecto?
+Sí. Puedes crear tantos objetos `Calendar` como necesites y asignar cada uno a diferentes tareas.
 
 ## Conclusión
 ¡Felicidades! Has aprendido con éxito cómo **añadir una tarea al proyecto**, crear un calendario personalizado y enlazarlos usando Aspose.Tasks para Java. Esta poderosa combinación te permite construir aplicaciones robustas y conscientes de la programación rápidamente.

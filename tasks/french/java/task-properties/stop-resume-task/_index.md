@@ -112,16 +112,14 @@ Oui, vous pouvez accéder à l’[essai gratuit](https://releases.aspose.com/) p
 ### Comment obtenir une licence temporaire pour Aspose.Tasks for Java ?
 Vous pouvez acquérir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/) à des fins de test.
 
-**Questions / Réponses supplémentaires**
+### Comment définir réellement une nouvelle date d’arrêt pour une tâche ?
+Utilisez `tsk.set(Tsk.STOP, new Date(...));` puis enregistrez le projet.
 
-**Q : Comment définir réellement une nouvelle date d’arrêt pour une tâche ?**  
-A : Utilisez `tsk.set(Tsk.STOP, new Date(...));` puis enregistrez le projet.
+### Puis‑je filtrer les tâches par une plage spécifique au lieu d’une simple date minimale ?
+Oui—comparez à la fois `before` et `after` avec vos dates de début et de fin.
 
-**Q : Puis‑je filtrer les tâches par une plage spécifique au lieu d’une simple date minimale ?**  
-A : Oui—comparez à la fois `before` et `after` avec vos dates de début et de fin.
-
-**Q : L’API recalcule‑t‑elle automatiquement le planning après modification des dates d’arrêt/reprise ?**  
-A : Après modification des dates, appelez `project.calculateCriticalPath();` pour rafraîchir le planning.
+### L’API recalcule‑t‑elle automatiquement le planning après modification des dates d’arrêt/reprise ?
+Après modification des dates, appelez `project.calculateCriticalPath();` pour rafraîchir le planning.
 
 ## Conclusion
 Dans ce guide, nous avons couvert **how to resume task** et **how to stop task** en utilisant Aspose.Tasks for Java, ainsi qu’une méthode pratique pour **filter tasks by date**. En intégrant ces extraits dans votre application, vous obtenez un contrôle granulaire sur les échéances du projet et pouvez automatiser les ajustements du planning en toute confiance.

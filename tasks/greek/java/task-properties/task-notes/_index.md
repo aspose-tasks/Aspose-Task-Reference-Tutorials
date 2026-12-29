@@ -83,14 +83,14 @@ System.out.println("Notes RTF: " + task.get(Tsk.NOTES_RTF));
 Μπορείτε να αγοράσετε το προϊόν [εδώ](https://purchase.aspose.com/buy).
 
 #### Πρόσθετες Ε&Α
-**Q: Μπορώ να αποθηκεύσω σημειώσεις σε απλό κείμενο αντί για RTF;**  
-A: Yes, you can use the `Tsk.NOTES` field for plain‑text notes, but RTF preserves formatting.
+### Μπορώ να αποθηκεύσω σημειώσεις σε απλό κείμενο αντί για RTF;
+Yes, you can use the `Tsk.NOTES` field for plain‑text notes, but RTF preserves formatting.
 
-**Q: Είναι δυνατόν να ενημερώσετε τις σημειώσεις μετά την αποθήκευση της εργασίας;**  
-A: Absolutely. Call `task.set(Tsk.NOTES_RTF, newRtf)` and then save the project.
+### Είναι δυνατόν να ενημερώσετε τις σημειώσεις μετά την αποθήκευση της εργασίας;
+Absolutely. Call `task.set(Tsk.NOTES_RTF, newRtf)` and then save the project.
 
-**Q: Υποστηρίζει το Aspose.Tasks σημειώσεις πολλαπλών γλωσσών;**  
-A: Yes, as long as the RTF string is encoded correctly (UTF‑8) and the appropriate fonts are available.
+### Υποστηρίζει το Aspose.Tasks σημειώσεις πολλαπλών γλωσσών;
+Yes, as long as the RTF string is encoded correctly (UTF‑8) and the appropriate fonts are available.
 
 ## Συμπέρασμα
 Η διαχείριση σημειώσεων εργασίας στο Aspose.Tasks for Java είναι μια απλή διαδικασία μόλις γνωρίζετε **how to create project task java** αντικείμενα και προσθέτετε σημειώσεις RTF. Τώρα έχετε τα βασικά αποσπάσματα κώδικα για να προσθέσετε, να ανακτήσετε και να αντιμετωπίσετε προβλήματα με τις σημειώσεις εργασίας στις εφαρμογές Java σας.

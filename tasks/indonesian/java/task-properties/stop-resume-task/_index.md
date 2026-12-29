@@ -110,16 +110,14 @@ Ya, Anda dapat mengakses [free trial](https://releases.aspose.com/) untuk menjel
 ### Bagaimana saya dapat memperoleh lisensi sementara untuk Aspose.Tasks for Java?
 Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/temporary-license/) untuk keperluan pengujian.
 
-**Additional Q&A**
+### Bagaimana cara saya benar‑benar menetapkan tanggal stop baru untuk sebuah tugas?
+Gunakan `tsk.set(Tsk.STOP, new Date(...));` lalu simpan proyek.
 
-**Q: Bagaimana cara saya benar‑benar menetapkan tanggal stop baru untuk sebuah tugas?**  
-A: Gunakan `tsk.set(Tsk.STOP, new Date(...));` lalu simpan proyek.
+### Bisakah saya menyaring tugas berdasarkan rentang tertentu selain hanya tanggal minimum?
+Ya—bandingkan baik `before` maupun `after` terhadap tanggal mulai dan akhir Anda.
 
-**Q: Bisakah saya menyaring tugas berdasarkan rentang tertentu selain hanya tanggal minimum?**  
-A: Ya—bandingkan baik `before` maupun `after` terhadap tanggal mulai dan akhir Anda.
-
-**Q: Apakah API secara otomatis menghitung ulang jadwal setelah mengubah tanggal stop/resume?**  
-A: Setelah mengubah tanggal, panggil `project.calculateCriticalPath();` untuk memperbarui jadwal.
+### Apakah API secara otomatis menghitung ulang jadwal setelah mengubah tanggal stop/resume?
+Setelah mengubah tanggal, panggil `project.calculateCriticalPath();` untuk memperbarui jadwal.
 
 ## Kesimpulan
 Dalam panduan ini kami membahas **cara melanjutkan tugas** dan **cara menghentikan tugas** menggunakan Aspose.Tasks for Java, serta metode praktis untuk **menyaring tugas berdasarkan tanggal**. Dengan mengintegrasikan potongan kode ini ke dalam aplikasi Anda, Anda memperoleh kontrol yang sangat detail atas garis waktu proyek dan dapat mengotomatiskan penyesuaian jadwal dengan percaya diri.

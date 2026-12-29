@@ -113,10 +113,10 @@ A4: Yes, you can specify the schema for the `MspDbSettings` object according to 
 ### Q5: Where can I find more detailed documentation on using Aspose.Tasks?
 A5: You can explore the comprehensive documentation [here](https://reference.aspose.com/tasks/net/) for detailed insights into Aspose.Tasks functionalities.
 
-**Q: Does this approach work with Azure SQL databases?**  
+### Q6: Does this approach work with Azure SQL databases?
 A: Absolutely. Just adjust the `DataSource` to your Azure server name and ensure TLS/SSL settings are enabled.
 
-**Q: How do I handle large Project databases without timing out?**  
+### Q7: How do I handle large Project databases without timing out?
 A: Increase the `ConnectTimeout` value in the connection string and consider loading projects in batches if needed.
 
 ---

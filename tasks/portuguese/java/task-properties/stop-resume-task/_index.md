@@ -111,16 +111,14 @@ Sim, você pode acessar o [teste gratuito](https://releases.aspose.com/) para ex
 ### Como posso obter uma licença temporária para o Aspose.Tasks para Java?
 Você pode adquirir uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/) para fins de teste.
 
-**Perguntas Adicionais**
+### Como realmente definir uma nova data de parada para uma tarefa?
+Use `tsk.set(Tsk.STOP, new Date(...));` e depois salve o projeto.
 
-**P: Como realmente definir uma nova data de parada para uma tarefa?**  
-R: Use `tsk.set(Tsk.STOP, new Date(...));` e depois salve o projeto.
+### Posso filtrar tarefas por um intervalo específico em vez de apenas uma data mínima?
+Sim—compare tanto `before` quanto `after` com suas datas de início e fim.
 
-**P: Posso filtrar tarefas por um intervalo específico em vez de apenas uma data mínima?**  
-R: Sim—compare tanto `before` quanto `after` com suas datas de início e fim.
-
-**P: A API recalcula automaticamente o cronograma após alterar as datas de parada/retomada?**  
-R: Após modificar as datas, chame `project.calculateCriticalPath();` para atualizar o cronograma.
+### A API recalcula automaticamente o cronograma após alterar as datas de parada/retomada?
+Após modificar as datas, chame `project.calculateCriticalPath();` para atualizar o cronograma.
 
 ## Conclusão
 Neste guia abordamos **como retomar tarefa** e **como parar tarefa** usando o Aspose.Tasks para Java, juntamente com um método prático para **filtrar tarefas por data**. Ao integrar esses trechos ao seu aplicativo, você obtém controle granular sobre os cronogramas do projeto e pode automatizar ajustes de agenda com confiança.

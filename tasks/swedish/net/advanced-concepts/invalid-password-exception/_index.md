@@ -114,15 +114,13 @@ A4: Du kan besöka [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) fö
 
 A5: Ja, du kan utforska Aspose.Tasks genom att ladda ner en gratis provversion från [här](https://releases.aspose.com/).
 
-**Ytterligare Q&A**
-
-**Q: Hur levererar jag rätt lösenord programmässigt?**  
+### Q6: Hur levererar jag rätt lösenord programmässigt?
 A: Använd `Project(string fileName, string password)`‑konstruktorn för att skicka lösenordet direkt.
 
-**Q: Bör jag logga hela undantagsstackspåret?**  
+### Q7: Bör jag logga hela undantagsstackspåret?
 A: Logga meddelandet och stackspåret i utvecklingsmiljö, men i produktion begränsa detaljerna för att undvika exponering av känslig information.
 
-**Q: Fungerar detta tillvägagångssätt på .NET Core och .NET 5/6?**  
+### Q8: Fungerar detta tillvägagångssätt på .NET Core och .NET 5/6?
 A: Ja, samma `try/catch`‑mönster fungerar på alla stödda .NET‑runtime‑miljöer.
 
 ---  

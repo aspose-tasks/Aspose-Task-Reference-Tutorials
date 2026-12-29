@@ -177,15 +177,13 @@ A4: Sie können die [Dokumentation](https://reference.aspose.com/tasks/net/) fü
 
 A5: Ja, Sie können Unterstützung von der Aspose.Tasks‑Community über das [Forum](https://forum.aspose.com/c/tasks/15) erhalten.
 
-**Zusätzliche Fragen**
-
-**Q: Wie wirkt sich die Anpassung von CSS auf die Größe des exportierten HTML aus?**  
+### Q6: Wie wirkt sich die Anpassung von CSS auf die Größe des exportierten HTML aus?
 A: Durch die Verwendung von benutzerdefiniertem CSS kann die Gesamtabmessung um bis zu 15 % reduziert werden, da Sie ungenutzte Standardstile entfernen können.
 
-**Q: Kann ich dieselben Callbacks für mehrere Projekte verwenden?**  
+### Q7: Kann ich dieselben Callbacks für mehrere Projekte verwenden?
 A: Absolut. Implementieren Sie die Callbacks einmal und verwenden Sie sie bei beliebig vielen Projekt‑Exporten erneut.
 
-**Q: Ist es möglich, CSS direkt in das HTML einzubetten anstatt separate Dateien zu verwenden?**  
+### Q8: Ist es möglich, CSS direkt in das HTML einzubetten anstatt separate Dateien zu verwenden?
 A: Ja, setzen Sie `HtmlSaveOptions.EmbeddedCss = true`, um das Stylesheet inline einzubetten, was die Verteilung vereinfacht.
 
 ---

@@ -111,16 +111,14 @@ Tak, możesz uzyskać dostęp do [darmowej wersji próbnej](https://releases.asp
 ### Jak mogę uzyskać tymczasową licencję dla Aspose.Tasks for Java?
 Możesz uzyskać tymczasową licencję [tutaj](https://purchase.aspose.com/temporary-license/) do celów testowych.
 
-**Dodatkowe Pytania i Odpowiedzi**
+### Jak faktycznie ustawić nową datę zatrzymania dla zadania?
+Użyj `tsk.set(Tsk.STOP, new Date(...));` i następnie zapisz projekt.
 
-**Q: Jak faktycznie ustawić nową datę zatrzymania dla zadania?**  
-A: Użyj `tsk.set(Tsk.STOP, new Date(...));` i następnie zapisz projekt.
+### Czy mogę filtrować zadania według określonego zakresu zamiast tylko minimalnej daty?
+Tak — porównaj zarówno `before`, jak i `after` względem dat początkowej i końcowej.
 
-**Q: Czy mogę filtrować zadania według określonego zakresu zamiast tylko minimalnej daty?**  
-A: Tak — porównaj zarówno `before`, jak i `after` względem dat początkowej i końcowej.
-
-**Q: Czy API automatycznie przelicza harmonogram po zmianie dat zatrzymania/wznowienia?**  
-A: Po modyfikacji dat wywołaj `project.calculateCriticalPath();`, aby odświeżyć harmonogram.
+### Czy API automatycznie przelicza harmonogram po zmianie dat zatrzymania/wznowienia?
+Po modyfikacji dat wywołaj `project.calculateCriticalPath();`, aby odświeżyć harmonogram.
 
 ## Podsumowanie
 W tym przewodniku omówiliśmy **jak wznowić zadanie** i **jak zatrzymać zadanie** przy użyciu Aspose.Tasks for Java, wraz z praktyczną metodą **filtrowania zadań po dacie**. Integrując te fragmenty kodu w swojej aplikacji, zyskujesz precyzyjną kontrolę nad harmonogramem projektu i możesz automatycznie dostosowywać plan z pewnością.

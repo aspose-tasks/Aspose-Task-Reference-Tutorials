@@ -92,13 +92,11 @@ Připojte se ke komunitě na [Aspose.Tasks Forum](https://forum.aspose.com/c/tas
 ### Can I purchase a license for Aspose.Tasks?
 Ano, licenci můžete zakoupit [here](https://purchase.aspose.com/buy).
 
-**Additional Q&A**
+### Can I use Aspose.Tasks to read existing Microsoft Project files?
+Absolutely. The `Project` class can load `.mpp` and `.xml` files directly.
 
-**Q: Can I use Aspose.Tasks to read existing Microsoft Project files?**  
-A: Absolutely. The `Project` class can load `.mpp` and `.xml` files directly.
-
-**Q: Does the library support multiple calendars per project?**  
-A: Yes. You can create as many `Calendar` objects as needed and assign each to different tasks.
+### Does the library support multiple calendars per project?
+Yes. You can create as many `Calendar` objects as needed and assign each to different tasks.
 
 ## Conclusion
 Gratulujeme! Úspěšně jste se naučili, jak **přidat úkol do projektu**, vytvořit vlastní kalendář a propojit je pomocí Aspose.Tasks pro Java. Toto výkonné spojení vám umožní rychle vytvářet robustní aplikace s vědomím časového rozvrhu.

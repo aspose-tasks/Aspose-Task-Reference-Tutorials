@@ -115,15 +115,13 @@ R4 : Vous pouvez visiter le [forum Aspose.Tasks](https://forum.aspose.com/c/ta
 
 R5 : Oui, vous pouvez explorer Aspose.Tasks en téléchargeant une version d’essai gratuite [ici](https://releases.aspose.com/).
 
-**Questions supplémentaires**
-
-**Q : Comment fournir le bon mot de passe programmatiquement ?**  
+### Q6: Comment fournir le bon mot de passe programmatiquement ?
 R : Utilisez le constructeur `Project(string fileName, string password)` pour passer directement le mot de passe.
 
-**Q : Dois‑je enregistrer la trace complète de l’exception ?**  
+### Q7: Dois‑je enregistrer la trace complète de l’exception ?
 R : Enregistrez le message et la trace de pile en développement, mais limitez les détails en production afin d’éviter d’exposer des informations sensibles.
 
-**Q : Cette approche fonctionne‑t‑elle sur .NET Core et .NET 5/6 ?**  
+### Q8: Cette approche fonctionne‑t‑elle sur .NET Core et .NET 5/6 ?
 R : Oui, le même modèle `try/catch` fonctionne sur tous les runtimes .NET pris en charge.
 
 ---  

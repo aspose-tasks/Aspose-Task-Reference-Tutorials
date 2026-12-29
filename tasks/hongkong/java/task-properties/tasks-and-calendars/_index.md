@@ -91,13 +91,11 @@ tsk.set(Tsk.CALENDAR, cal);
 ### 是否可以購買 Aspose.Tasks 授權？
 是的，您可於[此處](https://purchase.aspose.com/buy)購買授權。
 
-**其他問答**
+### 我可以使用 Aspose.Tasks 讀取現有的 Microsoft Project 檔案嗎？
+當然可以。`Project` 類別可直接載入 `.mpp` 與 `.xml` 檔案。
 
-**Q: 我可以使用 Aspose.Tasks 讀取現有的 Microsoft Project 檔案嗎？**  
-A: 當然可以。`Project` 類別可直接載入 `.mpp` 與 `.xml` 檔案。
-
-**Q: 此函式庫是否支援每個專案多個行事曆？**  
-A: 支援。您可以依需求建立任意數量的 `Calendar` 物件，並將其指派給不同的任務。
+### 此函式庫是否支援每個專案多個行事曆？
+支援。您可以依需求建立任意數量的 `Calendar` 物件，並將其指派給不同的任務。
 
 ## 結論
 恭喜！您已成功學會如何 **add task to project**、建立自訂行事曆，並透過 Aspose.Tasks for Java 將兩者連結。這個強大的組合讓您能快速打造穩健且具排程感知的應用程式。

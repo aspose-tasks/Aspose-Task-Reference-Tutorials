@@ -139,16 +139,14 @@ proj.save(dataDir + "ProjectJava.mpp", SaveFileFormat.Mpp);
 ### ฉันจะหาเอกสารประกอบที่ครอบคลุมสำหรับ Aspose.Tasks for Java ได้จากที่ไหน?
 เอกสารพร้อมใช้งาน [here](https://reference.aspose.com/tasks/java/).
 
-**Additional Q&A**
+### ฉันจะรับใบอนุญาตชั่วคราวโดยโปรแกรมได้อย่างไร?
+โหลดไฟล์ใบอนุญาตชั่วคราวด้วย `License license = new License(); license.setLicense("Aspose.Tasks.lic");`.
 
-**Q: ฉันจะรับใบอนุญาตชั่วคราวโดยโปรแกรมได้อย่างไร?**  
-A: โหลดไฟล์ใบอนุญาตชั่วคราวด้วย `License license = new License(); license.setLicense("Aspose.Tasks.lic");`.
+### ฉันสามารถเปลี่ยนหน่วยระยะเวลางานเริ่มต้นได้หรือไม่?
+ได้ – แก้ไขอาร์กิวเมนต์ `TimeUnitType` ใน `proj.getDuration(value, TimeUnitType.YourChoice)`.
 
-**Q: ฉันสามารถเปลี่ยนหน่วยระยะเวลางานเริ่มต้นได้หรือไม่?**  
-A: ได้ – แก้ไขอาร์กิวเมนต์ `TimeUnitType` ใน `proj.getDuration(value, TimeUnitType.YourChoice)`.
-
-**Q: เวอร์ชันของ Aspose.Tasks ที่ต้องการเพื่อใช้ `SaveFileFormat.Mpp` คืออะไร?**  
-A: ทุกเวอร์ชันล่าสุด (2022‑2026) รองรับการบันทึกเป็น MPP; ตรวจสอบบันทึกการปล่อยเวอร์ชันสำหรับการเปลี่ยนแปลงที่อาจทำให้แตกหัก.
+### เวอร์ชันของ Aspose.Tasks ที่ต้องการเพื่อใช้ `SaveFileFormat.Mpp` คืออะไร?
+ทุกเวอร์ชันล่าสุด (2022‑2026) รองรับการบันทึกเป็น MPP; ตรวจสอบบันทึกการปล่อยเวอร์ชันสำหรับการเปลี่ยนแปลงที่อาจทำให้แตกหัก.
 
 ---
 

@@ -114,10 +114,10 @@ A4: Igen, a `MspDbSettings` objektum `Schema` tulajdonságával megadhatja a saj
 ### Q5: Hol találok részletesebb dokumentációt az Aspose.Tasks használatáról?
 A5: A részletes dokumentációt felfedezheti [itt](https://reference.aspose.com/tasks/net/), ahol alapos betekintést nyerhet az Aspose.Tasks funkcióiba.
 
-**K: Működik ez a megközelítés Azure SQL adatbázisokkal?**  
+### Q6: Működik ez a megközelítés Azure SQL adatbázisokkal?
 A: Teljes mértékben. Csak állítsa be a `DataSource`‑t az Azure szerver nevére, és győződjön meg róla, hogy a TLS/SSL beállítások engedélyezve vannak.
 
-**K: Hogyan kezeljem a nagy méretű Project adatbázisokat időkorlát túllépés nélkül?**  
+### Q7: Hogyan kezeljem a nagy méretű Project adatbázisokat időkorlát túllépés nélkül?
 A: Növelje a `ConnectTimeout` értékét a kapcsolati karakterláncban, és szükség esetén töltse be a projekteket kötegekben.
 
 ---

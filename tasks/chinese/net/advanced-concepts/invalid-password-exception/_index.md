@@ -113,15 +113,13 @@ A4：您可以访问 [Aspose.Tasks 论坛](https://forum.aspose.com/c/tasks/15) 
 
 A5：可以，您可以从 [此处](https://releases.aspose.com/) 下载免费试用版。
 
-**附加问答**
-
-**Q：如何以编程方式提供正确的密码？**  
+### Q6: 如何以编程方式提供正确的密码？
 A：使用 `Project(string fileName, string password)` 构造函数直接传入密码。
 
-**Q：我应该记录完整的异常堆栈跟踪吗？**  
+### Q7: 我应该记录完整的异常堆栈跟踪吗？
 A：在开发阶段记录消息和堆栈跟踪，但在生产环境中应限制细节，以免泄露敏感信息。
 
-**Q：此方法在 .NET Core 和 .NET 5/6 上是否有效？**  
+### Q8: 此方法在 .NET Core 和 .NET 5/6 上是否有效？
 A：是的，相同的 `try/catch` 模式在所有受支持的 .NET 运行时上均可使用。
 
 ---  

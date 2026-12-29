@@ -110,16 +110,14 @@ for (Task tsk : collector.getTasks()) {
 ### 如何取得 Aspose.Tasks for Java 的臨時授權？
 您可在此處取得臨時授權 [here](https://purchase.aspose.com/temporary-license/) 以供測試使用。
 
-**其他問答**
+### 如何為任務設定新的停止日期？
+使用 `tsk.set(Tsk.STOP, new Date(...));`，之後儲存專案。
 
-**Q: 如何為任務設定新的停止日期？**  
-A: 使用 `tsk.set(Tsk.STOP, new Date(...));`，之後儲存專案。
+### 能否以特定範圍而非僅最小日期來篩選任務？
+可以——同時比較 `before` 與 `after` 以符合您的起始與結束日期。
 
-**Q: 能否以特定範圍而非僅最小日期來篩選任務？**  
-A: 可以——同時比較 `before` 與 `after` 以符合您的起始與結束日期。
-
-**Q: 更改停止/恢復日期後 API 會自動重新計算排程嗎？**  
-A: 更改日期後，呼叫 `project.calculateCriticalPath();` 以重新整理排程。
+### 更改停止/恢復日期後 API 會自動重新計算排程嗎？
+更改日期後，呼叫 `project.calculateCriticalPath();` 以重新整理排程。
 
 ## 結論
 本指南說明了如何使用 Aspose.Tasks for Java **恢復任務** 與 **停止任務**，並提供了 **依日期篩選任務** 的實用方法。將這些程式碼片段整合到您的應用程式，即可精細掌控專案時間線，並自動化排程調整，提升開發效率與可靠性。

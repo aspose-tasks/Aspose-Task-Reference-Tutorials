@@ -113,10 +113,10 @@ A4：可以，您可依據資料庫結構為 `MspDbSettings` 物件指定綱要�
 ### Q5：在哪裡可以找到更詳細的 Aspose.Tasks 使用文件？
 A5：您可在 [here](https://reference.aspose.com/tasks/net/) 瀏覽完整文件，深入了解 Aspose.Tasks 功能。
 
-**Q：此方法能在 Azure SQL 資料庫上使用嗎？**  
+### Q6: 此方法能在 Azure SQL 資料庫上使用嗎？
 A：絕對可以。只需將 `DataSource` 調整為您的 Azure 伺服器名稱，並確保已啟用 TLS/SSL 設定。
 
-**Q：如何處理大型 Project 資料庫而不會逾時？**  
+### Q7: 如何處理大型 Project 資料庫而不會逾時？
 A：可在連線字串中提升 `ConnectTimeout` 的數值，必要時考慮分批載入專案。
 
 **最後更新：** 2026-03-14  

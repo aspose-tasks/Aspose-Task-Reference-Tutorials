@@ -115,15 +115,13 @@ Trả lời: Bạn có thể truy cập [diễn đàn Aspose.Tasks](https://foru
 
 Trả lời: Có, bạn có thể tải về bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
 
-**Câu hỏi & Trả lời bổ sung**
-
-**Hỏi: Làm sao để cung cấp mật khẩu đúng một cách lập trình?**  
+### Làm sao để cung cấp mật khẩu đúng một cách lập trình?
 Trả lời: Sử dụng constructor `Project(string fileName, string password)` để truyền trực tiếp mật khẩu.
 
-**Hỏi: Tôi có nên ghi lại toàn bộ stack trace của ngoại lệ không?**  
+### Tôi có nên ghi lại toàn bộ stack trace của ngoại lệ không?
 Trả lời: Ghi lại thông báo và stack trace trong môi trường phát triển, nhưng trong production nên hạn chế chi tiết để tránh lộ thông tin nhạy cảm.
 
-**Hỏi: Cách tiếp cận này có hoạt động trên .NET Core và .NET 5/6 không?**  
+### Cách tiếp cận này có hoạt động trên .NET Core và .NET 5/6 không?
 Trả lời: Có, mẫu `try/catch` giống nhau áp dụng cho tất cả các runtime .NET được hỗ trợ.
 
 ---  

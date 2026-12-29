@@ -132,12 +132,10 @@ A dokumentációt **[itt](https://reference.aspose.com/tasks/net/)** találja.
 
 Támogatást kaphat az Aspose.Tasks közösségi fórumon **[itt](https://forum.aspose.com/c/tasks/15)**.
 
-**Kiegészítő Q&A**
-
-**K: Hogyan szűrhetem a feladatokat egyéni mezőértékek alapján?**  
+### Q6: Hogyan szűrhetem a feladatokat egyéni mezőértékek alapján?
 V: Hozzon létre egy `CustomFieldCondition` (vagy valósítsa meg az `ICondition<Task>` interfészt), és adja hozzá a `And<T>` lánchoz.
 
-**K: Ugyanezt a megközelítést használhatom erőforrások szűrésére?**  
+### Q7: Ugyanezt a megközelítést használhatom erőforrások szűrésére?
 V: Igen – cserélje a `Task`-ot `Resource`-ra, és használja a megfelelő feltétel osztályokat.
 
 ## Összegzés

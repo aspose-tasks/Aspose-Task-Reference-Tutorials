@@ -175,15 +175,13 @@ A4: Du kan hänvisa till [dokumentationen](https://reference.aspose.com/tasks/ne
 
 A5: Ja, du kan få support från Aspose.Tasks‑communityn via [forumet](https://forum.aspose.com/c/tasks/15).
 
-**Ytterligare frågor**
-
-**Q: Hur påverkar anpassning av CSS storleken på den exporterade HTML‑filen?**  
+### Q6: Hur påverkar anpassning av CSS storleken på den exporterade HTML‑filen?
 A: Genom att använda anpassad CSS kan den totala storleken minskas med upp till 15 % eftersom du kan eliminera oanvända standardstilar.
 
-**Q: Kan jag använda samma callbacks för flera projekt?**  
+### Q7: Kan jag använda samma callbacks för flera projekt?
 A: Absolut. Implementera callbacks en gång och återanvänd dem för hur många projektexporter som helst.
 
-**Q: Är det möjligt att bädda in CSS direkt i HTML‑filen istället för separata filer?**  
+### Q8: Är det möjligt att bädda in CSS direkt i HTML‑filen istället för separata filer?
 A: Ja, sätt `HtmlSaveOptions.EmbeddedCss = true` för att infoga stilmallen inline, vilket förenklar distributionen.
 
 ---

@@ -114,10 +114,10 @@ A4: Ja, je kunt het schema voor het `MspDbSettings`‑object opgeven volgens de 
 ### Q5: Waar kan ik meer gedetailleerde documentatie vinden over het gebruik van Aspose.Tasks?
 A5: Je kunt de uitgebreide documentatie bekijken [hier](https://reference.aspose.com/tasks/net/) voor gedetailleerd inzicht in de functionaliteiten van Aspose.Tasks.
 
-**Q: Werkt deze aanpak met Azure SQL-databases?**  
+### Q6: Werkt deze aanpak met Azure SQL-databases?
 A: Absoluut. Pas gewoon de `DataSource` aan naar de naam van je Azure‑server en zorg ervoor dat TLS/SSL‑instellingen zijn ingeschakeld.
 
-**Q: Hoe ga ik om met grote Project-databases zonder time‑out?**  
+### Q7: Hoe ga ik om met grote Project-databases zonder time‑out?
 A: Verhoog de `ConnectTimeout`‑waarde in de verbindingstring en overweeg om projecten in batches te laden indien nodig.
 
 ---

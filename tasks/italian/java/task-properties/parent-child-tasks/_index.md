@@ -140,16 +140,14 @@ Puoi ottenere una licenza temporanea [qui](https://purchase.aspose.com/temporary
 ### Dove posso trovare la documentazione completa per Aspose.Tasks per Java?
 La documentazione è disponibile [qui](https://reference.aspose.com/tasks/java/).
 
-**Additional Q&A**
+### Come ottengo programmaticamente una licenza temporanea?
+Carica il file di licenza temporanea usando `License license = new License(); license.setLicense("Aspose.Tasks.lic");`.
 
-**Q: Come ottengo programmaticamente una licenza temporanea?**  
-A: Carica il file di licenza temporanea usando `License license = new License(); license.setLicense("Aspose.Tasks.lic");`.
+### Posso cambiare l'unità di durata predefinita dell'attività?
+Sì – modifica l'argomento `TimeUnitType` in `proj.getDuration(value, TimeUnitType.YourChoice)`.
 
-**Q: Posso cambiare l'unità di durata predefinita dell'attività?**  
-A: Sì – modifica l'argomento `TimeUnitType` in `proj.getDuration(value, TimeUnitType.YourChoice)`.
-
-**Q: Quale versione di Aspose.Tasks è necessaria per usare `SaveFileFormat.Mpp`?**  
-A: Tutte le versioni recenti (2022‑2026) supportano il salvataggio come MPP; controlla le note di rilascio per eventuali modifiche breaking.
+### Quale versione di Aspose.Tasks è necessaria per usare `SaveFileFormat.Mpp`?
+Tutte le versioni recenti (2022‑2026) supportano il salvataggio come MPP; controlla le note di rilascio per eventuali modifiche breaking.
 
 **Ultimo aggiornamento:** 2026-02-23  
 **Testato con:** Aspose.Tasks per Java 24.11  

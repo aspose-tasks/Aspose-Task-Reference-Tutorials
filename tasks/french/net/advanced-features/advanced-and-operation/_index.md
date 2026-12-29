@@ -132,12 +132,10 @@ R : Vous pouvez consulter la documentation **[ici](https://reference.aspose.co
 
 R : Vous pouvez obtenir du support sur le forum communautaire Aspose.Tasks **[ici](https://forum.aspose.com/c/tasks/15)**.
 
-**Questions‑réponses supplémentaires**
-
-**Q : Comment filtrer les tâches par valeurs de champs personnalisés ?**  
+### Q6: Comment filtrer les tâches par valeurs de champs personnalisés ?
 R : Créez une `CustomFieldCondition` (ou implémentez `ICondition<Task>`) et ajoutez‑la à la chaîne `And<T>`.
 
-**Q : Puis‑je utiliser la même approche pour filtrer les ressources ?**  
+### Q7: Puis‑je utiliser la même approche pour filtrer les ressources ?
 R : Oui—remplacez `Task` par `Resource` et utilisez les classes de condition correspondantes.
 
 ## Conclusion

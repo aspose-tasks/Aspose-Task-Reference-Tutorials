@@ -94,13 +94,11 @@ Csatlakozz a közösséghez a [Aspose.Tasks Fórumon](https://forum.aspose.com/c
 ### Vásárolhatok licencet az Aspose.Tasks-hez?
 Igen, licencet vásárolhatsz [itt](https://purchase.aspose.com/buy).
 
-**További kérdések és válaszok**
+### Használhatom az Aspose.Tasks-et meglévő Microsoft Project fájlok olvasására?
+Természetesen. A `Project` osztály közvetlenül be tud tölteni `.mpp` és `.xml` fájlokat.
 
-**Q: Használhatom az Aspose.Tasks-et meglévő Microsoft Project fájlok olvasására?**  
-A: Természetesen. A `Project` osztály közvetlenül be tud tölteni `.mpp` és `.xml` fájlokat.
-
-**Q: Támogatja a könyvtár, hogy egy projekthez több naptár legyen?**  
-A: Igen. Tetszőleges számú `Calendar` objektumot létrehozhatsz, és mindegyiket különböző feladatokhoz rendelheted.
+### Támogatja a könyvtár, hogy egy projekthez több naptár legyen?
+Igen. Tetszőleges számú `Calendar` objektumot létrehozhatsz, és mindegyiket különböző feladatokhoz rendelheted.
 
 ## Következtetés
 Gratulálunk! Sikeresen megtanultad, hogyan **adj feladatot projekthez**, hozz létre egy egyedi naptárat, és kössük össze őket az Aspose.Tasks for Java segítségével. Ez a hatékony kombináció lehetővé teszi, hogy gyorsan robusztus, ütemezés‑tudatos alkalmazásokat építs.

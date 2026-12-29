@@ -132,12 +132,10 @@ R: La documentazione è disponibile **[qui](https://reference.aspose.com/tasks/n
 
 R: Puoi ottenere supporto dal forum della community di Aspose.Tasks **[qui](https://forum.aspose.com/c/tasks/15)**.
 
-**Domande e risposte aggiuntive**
-
-**D: Come filtro le attività per valori di campo personalizzato?**  
+### Q6: Come filtro le attività per valori di campo personalizzato?
 R: Crea una `CustomFieldCondition` (o implementa `ICondition<Task>`) e aggiungila alla catena `And<T>`.
 
-**D: Posso usare lo stesso approccio per filtrare le risorse?**  
+### Q7: Posso usare lo stesso approccio per filtrare le risorse?
 R: Sì—sostituisci `Task` con `Resource` e utilizza le classi di condizione corrispondenti.
 
 ## Conclusione

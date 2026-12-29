@@ -132,12 +132,10 @@ A: 문서는 **[여기](https://reference.aspose.com/tasks/net/)**에서 확인�
 
 A: Aspose.Tasks 커뮤니티 포럼 **[여기](https://forum.aspose.com/c/tasks/15)**에서 지원을 받을 수 있습니다.
 
-**추가 Q&A**
-
-**Q: 사용자 정의 필드 값으로 작업을 필터링하려면?**  
+### Q6: 사용자 정의 필드 값으로 작업을 필터링하려면?
 A: `CustomFieldCondition`을 만들거나 `ICondition<Task>`를 구현한 뒤 `And<T>` 체인에 추가하면 됩니다.
 
-**Q: 동일한 방법으로 리소스를 필터링할 수 있나요?**  
+### Q7: 동일한 방법으로 리소스를 필터링할 수 있나요?
 A: 예—`Task` 대신 `Resource`를 사용하고 해당 조건 클래스를 이용하면 됩니다.
 
 ## 결론

@@ -140,16 +140,14 @@ proj.save(dataDir + "ProjectJava.mpp", SaveFileFormat.Mpp);
 ### Aspose.Tasks for Java की व्यापक डॉक्यूमेंटेशन कहाँ मिल सकती है?
 डॉक्यूमेंटेशन उपलब्ध है [यहाँ](https://reference.aspose.com/tasks/java/)।
 
-**Additional Q&A**
+### मैं प्रोग्रामेटिकली अस्थायी लाइसेंस कैसे प्राप्त करूँ?
+अस्थायी लाइसेंस फ़ाइल को इस प्रकार लोड करें: `License license = new License(); license.setLicense("Aspose.Tasks.lic");`।
 
-**Q: मैं प्रोग्रामेटिकली अस्थायी लाइसेंस कैसे प्राप्त करूँ?**  
-A: अस्थायी लाइसेंस फ़ाइल को इस प्रकार लोड करें: `License license = new License(); license.setLicense("Aspose.Tasks.lic");`।
+### क्या मैं डिफ़ॉल्ट टास्क ड्यूरेशन यूनिट बदल सकता हूँ?
+हाँ – `proj.getDuration(value, TimeUnitType.YourChoice)` में `TimeUnitType` आर्ग्यूमेंट को संशोधित करें।
 
-**Q: क्या मैं डिफ़ॉल्ट टास्क ड्यूरेशन यूनिट बदल सकता हूँ?**  
-A: हाँ – `proj.getDuration(value, TimeUnitType.YourChoice)` में `TimeUnitType` आर्ग्यूमेंट को संशोधित करें।
-
-**Q: `SaveFileFormat.Mpp` उपयोग करने के लिए Aspose.Tasks का कौन सा संस्करण आवश्यक है?**  
-A: सभी हालिया संस्करण (2022‑2026) MPP के रूप में सहेजने का समर्थन करते हैं; किसी भी ब्रेकिंग चेंज के लिए रिलीज़ नोट्स देखें।
+### `SaveFileFormat.Mpp` उपयोग करने के लिए Aspose.Tasks का कौन सा संस्करण आवश्यक है?
+सभी हालिया संस्करण (2022‑2026) MPP के रूप में सहेजने का समर्थन करते हैं; किसी भी ब्रेकिंग चेंज के लिए रिलीज़ नोट्स देखें।
 
 ---
 

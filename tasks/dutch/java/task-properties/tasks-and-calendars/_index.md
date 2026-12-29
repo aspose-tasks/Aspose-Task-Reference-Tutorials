@@ -92,13 +92,11 @@ Word lid van de community op [Aspose.Tasks Forum](https://forum.aspose.com/c/tas
 ### Kan ik een licentie voor Aspose.Tasks aanschaffen?
 Ja, u kunt een licentie kopen [hier](https://purchase.aspose.com/buy).
 
-**Aanvullende Q&A**
+### Kan ik Aspose.Tasks gebruiken om bestaande Microsoft Project‑bestanden te lezen?
+Absoluut. De `Project`‑klasse kan `.mpp`‑ en `.xml`‑bestanden direct laden.
 
-**V: Kan ik Aspose.Tasks gebruiken om bestaande Microsoft Project‑bestanden te lezen?**  
-A: Absoluut. De `Project`‑klasse kan `.mpp`‑ en `.xml`‑bestanden direct laden.
-
-**V: Ondersteunt de bibliotheek meerdere agenda's per project?**  
-A: Ja. U kunt zoveel `Calendar`‑objecten maken als nodig en elk toewijzen aan verschillende taken.
+### Ondersteunt de bibliotheek meerdere agenda's per project?
+Ja. U kunt zoveel `Calendar`‑objecten maken als nodig en elk toewijzen aan verschillende taken.
 
 ## Conclusie
 Gefeliciteerd! U heeft met succes geleerd hoe u **taak kunt toevoegen aan project**, een aangepaste agenda kunt maken en deze samen kunt koppelen met Aspose.Tasks voor Java. Deze krachtige combinatie stelt u in staat om snel robuuste, planning‑bewuste applicaties te bouwen.

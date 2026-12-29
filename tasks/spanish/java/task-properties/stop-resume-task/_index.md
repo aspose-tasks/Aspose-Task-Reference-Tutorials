@@ -111,16 +111,14 @@ Sí, puedes acceder a la [prueba gratuita](https://releases.aspose.com/) para ex
 ### ¿Cómo puedo obtener una licencia temporal para Aspose.Tasks for Java?
 Puedes adquirir una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/) para propósitos de prueba.
 
-**Preguntas y respuestas adicionales**
+### ¿Cómo establezco realmente una nueva fecha de detención para una tarea?
+Usa `tsk.set(Tsk.STOP, new Date(...));` y luego guarda el proyecto.
 
-**P: ¿Cómo establezco realmente una nueva fecha de detención para una tarea?**  
-R: Usa `tsk.set(Tsk.STOP, new Date(...));` y luego guarda el proyecto.
+### ¿Puedo filtrar tareas por un rango específico en lugar de solo una fecha mínima?
+Sí—compara tanto `before` como `after` con tus fechas de inicio y fin.
 
-**P: ¿Puedo filtrar tareas por un rango específico en lugar de solo una fecha mínima?**  
-R: Sí—compara tanto `before` como `after` con tus fechas de inicio y fin.
-
-**P: ¿La API recalcula automáticamente el cronograma después de cambiar las fechas de detención/reanudación?**  
-R: Después de modificar las fechas, llama a `project.calculateCriticalPath();` para actualizar el cronograma.
+### ¿La API recalcula automáticamente el cronograma después de cambiar las fechas de detención/reanudación?
+Después de modificar las fechas, llama a `project.calculateCriticalPath();` para actualizar el cronograma.
 
 ## Conclusión
 En esta guía cubrimos **cómo reanudar una tarea** y **cómo detener una tarea** usando Aspose.Tasks for Java, junto con un método práctico para **filtrar tareas por fecha**. Al integrar estos fragmentos en tu aplicación, obtienes un control granular sobre los cronogramas del proyecto y puedes automatizar ajustes del cronograma con confianza.

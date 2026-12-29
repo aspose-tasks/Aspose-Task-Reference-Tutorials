@@ -115,15 +115,13 @@ A4: Odwiedź [forum Aspose.Tasks](https://forum.aspose.com/c/tasks/15) po wsparc
 
 A5: Tak, możesz pobrać bezpłatną wersję próbną z [tutaj](https://releases.aspose.com/).
 
-**Dodatkowe pytania i odpowiedzi**
-
-**P: Jak programowo przekazać prawidłowe hasło?**  
+### Q6: Jak programowo przekazać prawidłowe hasło?
 O: Użyj konstruktora `Project(string fileName, string password)`, aby bezpośrednio przekazać hasło.
 
-**P: Czy powinienem logować pełny stos wywołań wyjątku?**  
+### Q7: Czy powinienem logować pełny stos wywołań wyjątku?
 O: Loguj komunikat i stos w środowisku deweloperskim, ale w produkcji ogranicz szczegóły, aby nie ujawniać wrażliwych informacji.
 
-**P: Czy to podejście działa w .NET Core i .NET 5/6?**  
+### Q8: Czy to podejście działa w .NET Core i .NET 5/6?
 O: Tak, ten sam wzorzec `try/catch` działa we wszystkich obsługiwanych środowiskach .NET.
 
 ---  

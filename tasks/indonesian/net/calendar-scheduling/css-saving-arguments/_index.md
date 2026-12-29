@@ -175,15 +175,13 @@ A4: Anda dapat merujuk ke [dokumentasi](https://reference.aspose.com/tasks/net/)
 
 A5: Ya, Anda dapat mendapatkan dukungan dari komunitas Aspose.Tasks melalui [forum](https://forum.aspose.com/c/tasks/15).
 
-**Pertanyaan Tambahan**
-
-**Q: Bagaimana penyesuaian CSS memengaruhi ukuran HTML yang diekspor?**  
+### Q6: Bagaimana penyesuaian CSS memengaruhi ukuran HTML yang diekspor?
 A: Menggunakan CSS khusus dapat mengurangi ukuran total hingga 15 % karena Anda dapat menghilangkan gaya default yang tidak terpakai.
 
-**Q: Bisakah saya menggunakan callback yang sama untuk beberapa proyek?**  
+### Q7: Bisakah saya menggunakan callback yang sama untuk beberapa proyek?
 A: Tentu saja. Implementasikan callback sekali dan gunakan kembali pada ekspor proyek berapa pun.
 
-**Q: Apakah memungkinkan untuk menyematkan CSS langsung ke dalam HTML alih-alih file terpisah?**  
+### Q8: Apakah memungkinkan untuk menyematkan CSS langsung ke dalam HTML alih-alih file terpisah?
 A: Ya, atur `HtmlSaveOptions.EmbeddedCss = true` untuk menyisipkan stylesheet secara inline, yang menyederhanakan distribusi.
 
 ---

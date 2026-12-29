@@ -130,12 +130,10 @@ Du kan hitta dokumentationen **[här](https://reference.aspose.com/tasks/net/)**
 
 Du kan få support via Aspose.Tasks‑community‑forumet **[här](https://forum.aspose.com/c/tasks/15)**.
 
-**Additional Q&A**
-
-**Q: Hur filtrerar jag uppgifter efter anpassade fältvärden?**  
+### Q6: Hur filtrerar jag uppgifter efter anpassade fältvärden?
 A: Skapa ett `CustomFieldCondition` (eller implementera `ICondition<Task>`) och lägg till det i `And<T>`‑kedjan.
 
-**Q: Kan jag använda samma tillvägagångssätt för att filtrera resurser?**  
+### Q7: Kan jag använda samma tillvägagångssätt för att filtrera resurser?
 A: Ja—byt ut `Task` mot `Resource` och använd motsvarande villkorsklasser.
 
 ## Slutsats

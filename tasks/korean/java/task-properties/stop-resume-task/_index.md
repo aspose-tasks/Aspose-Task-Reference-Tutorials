@@ -111,16 +111,14 @@ for (Task tsk : collector.getTasks()) {
 ### How can I obtain a temporary license for Aspose.Tasks for Java?
 테스트 목적이라면 [여기](https://purchase.aspose.com/temporary-license/)에서 임시 라이선스를 발급받을 수 있습니다.
 
-**Additional Q&A**
+### How do I actually set a new stop date for a task?
+`tsk.set(Tsk.STOP, new Date(...));`를 사용한 뒤 프로젝트를 저장하면 됩니다.
 
-**Q: How do I actually set a new stop date for a task?**  
-A: `tsk.set(Tsk.STOP, new Date(...));`를 사용한 뒤 프로젝트를 저장하면 됩니다.
+### Can I filter tasks by a specific range instead of just a minimum date?
+예—시작 날짜와 종료 날짜를 모두 비교하여 원하는 범위 내의 작업을 필터링할 수 있습니다.
 
-**Q: Can I filter tasks by a specific range instead of just a minimum date?**  
-A: 예—시작 날짜와 종료 날짜를 모두 비교하여 원하는 범위 내의 작업을 필터링할 수 있습니다.
-
-**Q: Does the API automatically recalculate the schedule after changing stop/resume dates?**  
-A: 날짜를 변경한 뒤 `project.calculateCriticalPath();`를 호출해 일정을 새로 고쳐야 합니다.
+### Does the API automatically recalculate the schedule after changing stop/resume dates?
+날짜를 변경한 뒤 `project.calculateCriticalPath();`를 호출해 일정을 새로 고쳐야 합니다.
 
 ## Conclusion
 이 가이드에서는 Aspose.Tasks for Java를 사용해 **작업 재개**와 **작업 중지**를 수행하는 방법과 **날짜별 작업 필터링** 기법을 살펴보았습니다. 이러한 코드를 애플리케이션에 통합하면 프로젝트 일정에 대한 세밀한 제어가 가능해지고, 일정 조정을 자동화할 수 있습니다.

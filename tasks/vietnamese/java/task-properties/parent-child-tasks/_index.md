@@ -139,16 +139,14 @@ Bạn có thể lấy giấy phép tạm thời [tại đây](https://purchase.a
 ### Tôi có thể tìm tài liệu chi tiết cho Aspose.Tasks cho Java ở đâu?
 Tài liệu có sẵn [tại đây](https://reference.aspose.com/tasks/java/).
 
-**Câu hỏi & Trả lời bổ sung**
+### Làm thế nào để lập trình lấy giấy phép tạm thời?
+Tải file giấy phép tạm thời bằng cách sử dụng `License license = new License(); license.setLicense("Aspose.Tasks.lic");`.
 
-**H: Làm thế nào để lập trình lấy giấy phép tạm thời?**  
-Đ: Tải file giấy phép tạm thời bằng cách sử dụng `License license = new License(); license.setLicense("Aspose.Tasks.lic");`.
+### Tôi có thể thay đổi đơn vị thời lượng mặc định của nhiệm vụ không?
+Có – sửa đối số `TimeUnitType` trong `proj.getDuration(value, TimeUnitType.YourChoice)`.
 
-**H: Tôi có thể thay đổi đơn vị thời lượng mặc định của nhiệm vụ không?**  
-Đ: Có – sửa đối số `TimeUnitType` trong `proj.getDuration(value, TimeUnitType.YourChoice)`.
-
-**H: Phiên bản Aspose.Tasks nào cần thiết để sử dụng `SaveFileFormat.Mpp`?**  
-Đ: Tất cả các phiên bản gần đây (2022‑2026) đều hỗ trợ lưu dưới dạng MPP; hãy kiểm tra ghi chú phát hành để biết thay đổi quan trọng.
+### Phiên bản Aspose.Tasks nào cần thiết để sử dụng `SaveFileFormat.Mpp`?
+Tất cả các phiên bản gần đây (2022‑2026) đều hỗ trợ lưu dưới dạng MPP; hãy kiểm tra ghi chú phát hành để biết thay đổi quan trọng.
 
 ---
 

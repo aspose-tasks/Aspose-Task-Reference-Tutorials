@@ -115,10 +115,10 @@ A4: Evet, veritabanı yapınıza göre `MspDbSettings` nesnesi için şemayı be
 ### Q5: Aspose.Tasks kullanımına ilişkin daha ayrıntılı belgeleri nereden bulabilirim?
 A5: Aspose.Tasks işlevselliği hakkında ayrıntılı bilgiler için kapsamlı belgeleri [burada](https://reference.aspose.com/tasks/net/) inceleyebilirsiniz.
 
-**S: Bu yaklaşım Azure SQL veritabanlarıyla çalışır mı?**  
+### Q6: Bu yaklaşım Azure SQL veritabanlarıyla çalışır mı?
 C: Kesinlikle. `DataSource` değerini Azure sunucu adınıza göre ayarlayın ve TLS/SSL ayarlarının etkin olduğundan emin olun.
 
-**S: Büyük Project veritabanlarını zaman aşımına uğramadan nasıl yönetirim?**  
+### Q7: Büyük Project veritabanlarını zaman aşımına uğramadan nasıl yönetirim?
 C: Bağlantı dizesindeki `ConnectTimeout` değerini artırın ve gerekirse projeleri partiler halinde yüklemeyi düşünün.
 
 ---

@@ -114,15 +114,13 @@ A4: Topluluk desteği için [Aspose.Tasks forum](https://forum.aspose.com/c/task
 ### S5: Aspose.Tasks'i satın almadan önce deneyebilir miyim?
 A5: Evet, [buradan](https://releases.aspose.com/) ücretsiz deneme sürümünü indirerek Aspose.Tasks'i keşfedebilirsiniz.
 
-**Ek Soru&Cevap**
-
-**S: Doğru şifreyi programatik olarak nasıl sağlarım?**  
+### Q6: Doğru şifreyi programatik olarak nasıl sağlarım?
 C: Şifreyi doğrudan geçirmek için `Project(string fileName, string password)` yapıcısını kullanın.
 
-**S: Tam istisna yığın izini kaydetmeli miyim?**  
+### Q7: Tam istisna yığın izini kaydetmeli miyim?
 C: Geliştirme aşamasında mesaj ve yığın izini kaydedin, ancak üretimde hassas bilgileri ifşa etmemek için ayrıntıları sınırlayın.
 
-**S: Bu yaklaşım .NET Core ve .NET 5/6'da çalışır mı?**  
+### Q8: Bu yaklaşım .NET Core ve .NET 5/6'da çalışır mı?
 C: Evet, aynı `try/catch` deseni desteklenen tüm .NET çalışma zamanlarında geçerlidir.
 
 ---  

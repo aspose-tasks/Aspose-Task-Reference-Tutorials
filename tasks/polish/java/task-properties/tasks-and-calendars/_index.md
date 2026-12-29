@@ -93,13 +93,11 @@ Dołącz do społeczności na [forum Aspose.Tasks](https://forum.aspose.com/c/ta
 ### Czy mogę kupić licencję na Aspose.Tasks?
 Tak, licencję możesz nabyć [tutaj](https://purchase.aspose.com/buy).
 
-**Dodatkowe Pytania i Odpowiedzi**
+### Czy mogę używać Aspose.Tasks do odczytu istniejących plików Microsoft Project?
+Oczywiście. Klasa `Project` może bezpośrednio wczytywać pliki `.mpp` i `.xml`.
 
-**P: Czy mogę używać Aspose.Tasks do odczytu istniejących plików Microsoft Project?**  
-O: Oczywiście. Klasa `Project` może bezpośrednio wczytywać pliki `.mpp` i `.xml`.
-
-**P: Czy biblioteka obsługuje wiele kalendarzy w jednym projekcie?**  
-O: Tak. Możesz utworzyć dowolną liczbę obiektów `Calendar` i przypisać je do różnych zadań.
+### Czy biblioteka obsługuje wiele kalendarzy w jednym projekcie?
+Tak. Możesz utworzyć dowolną liczbę obiektów `Calendar` i przypisać je do różnych zadań.
 
 ## Zakończenie
 Gratulacje! Pomyślnie nauczyłeś się **dodawać zadanie do projektu**, tworzyć własny kalendarz i łączyć je ze sobą przy użyciu Aspose.Tasks dla Javy. To potężne połączenie pozwala szybko budować solidne aplikacje świadome harmonogramu.

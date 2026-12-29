@@ -111,16 +111,14 @@ Ja, du kan komma åt [free trial](https://releases.aspose.com/) för att utforsk
 ### Hur kan jag skaffa en tillfällig licens för Aspose.Tasks for Java?
 Du kan skaffa en tillfällig licens [here](https://purchase.aspose.com/temporary-license/) för teständamål.
 
-**Ytterligare Q&A**
+### Hur sätter jag faktiskt ett nytt stoppdatum för en uppgift?
+Använd `tsk.set(Tsk.STOP, new Date(...));` och spara sedan projektet.
 
-**Q: Hur sätter jag faktiskt ett nytt stoppdatum för en uppgift?**  
-A: Använd `tsk.set(Tsk.STOP, new Date(...));` och spara sedan projektet.
+### Kan jag filtrera uppgifter efter ett specifikt intervall istället för bara ett minimidatum?
+Ja—jämför både `before` och `after` mot dina start- och slutdatum.
 
-**Q: Kan jag filtrera uppgifter efter ett specifikt intervall istället för bara ett minimidatum?**  
-A: Ja—jämför både `before` och `after` mot dina start- och slutdatum.
-
-**Q: Uppdaterar API:t automatiskt schemat efter att stopp-/återupptagningsdatum har ändrats?**  
-A: Efter att ha ändrat datum, anropa `project.calculateCriticalPath();` för att uppdatera schemat.
+### Uppdaterar API:t automatiskt schemat efter att stopp-/återupptagningsdatum har ändrats?
+Efter att ha ändrat datum, anropa `project.calculateCriticalPath();` för att uppdatera schemat.
 
 ## Slutsats
 I den här guiden gick vi igenom **how to resume task** och **how to stop task** med Aspose.Tasks for Java, samt en praktisk metod för att **filter tasks by date**. Genom att integrera dessa kodsnuttar i din applikation får du finjusterad kontroll över projektets tidslinjer och kan automatisera schemajusteringar med förtroende.

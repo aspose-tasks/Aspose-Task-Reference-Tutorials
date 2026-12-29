@@ -111,16 +111,14 @@ Ja, Sie können die [kostenlose Testversion](https://releases.aspose.com/) nutze
 ### Wie kann ich eine temporäre Lizenz für Aspose.Tasks for Java erhalten?
 Sie können eine temporäre Lizenz [hier](https://purchase.aspose.com/temporary-license/) für Testzwecke erhalten.
 
-**Zusätzliche Fragen & Antworten**
+### Wie setze ich tatsächlich ein neues Stopp‑Datum für eine Aufgabe?
+Verwenden Sie `tsk.set(Tsk.STOP, new Date(...));` und speichern Sie anschließend das Projekt.
 
-**F: Wie setze ich tatsächlich ein neues Stopp‑Datum für eine Aufgabe?**  
-A: Verwenden Sie `tsk.set(Tsk.STOP, new Date(...));` und speichern Sie anschließend das Projekt.
+### Kann ich Aufgaben nach einem bestimmten Bereich statt nur nach einem Mindestdatum filtern?
+Ja – vergleichen Sie sowohl `before` als auch `after` mit Ihren Start‑ und Enddaten.
 
-**F: Kann ich Aufgaben nach einem bestimmten Bereich statt nur nach einem Mindestdatum filtern?**  
-A: Ja – vergleichen Sie sowohl `before` als auch `after` mit Ihren Start‑ und Enddaten.
-
-**F: Berechnet die API den Zeitplan automatisch neu, nachdem Stopp‑/Wiederaufnahme‑Daten geändert wurden?**  
-A: Nach dem Ändern der Daten rufen Sie `project.calculateCriticalPath();` auf, um den Zeitplan zu aktualisieren.
+### Berechnet die API den Zeitplan automatisch neu, nachdem Stopp‑/Wiederaufnahme‑Daten geändert wurden?
+Nach dem Ändern der Daten rufen Sie `project.calculateCriticalPath();` auf, um den Zeitplan zu aktualisieren.
 
 ## Fazit
 In diesem Leitfaden haben wir **how to resume task** und **how to stop task** mit Aspose.Tasks for Java behandelt, zusammen mit einer praktischen Methode zum **filter tasks by date**. Durch die Integration dieser Snippets in Ihre Anwendung erhalten Sie eine feinkörnige Kontrolle über Projektzeitpläne und können Zeitplananpassungen selbstbewusst automatisieren.

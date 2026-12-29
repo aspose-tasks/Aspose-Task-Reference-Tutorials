@@ -115,15 +115,13 @@ A4: You can visit the [Aspose.Tasks-forum](https://forum.aspose.com/c/tasks/15) 
 
 A5: Yes, you can explore Aspose.Tasks by downloading a free trial from [hier](https://releases.aspose.com/).
 
-**Additional Q&A**
-
-**Q: How do I supply the correct password programmatically?**  
+### Q6: How do I supply the correct password programmatically?
 A: Use the `Project(string fileName, string password)` constructor to pass the password directly.
 
-**Q: Should I log the full exception stack trace?**  
+### Q7: Should I log the full exception stack trace?
 A: Log the message and stack trace in development, but in production limit details to avoid exposing sensitive information.
 
-**Q: Does this approach work on .NET Core and .NET 5/6?**  
+### Q8: Does this approach work on .NET Core and .NET 5/6?
 A: Yes, the same `try/catch` pattern works across all supported .NET runtimes.
 
 ---  

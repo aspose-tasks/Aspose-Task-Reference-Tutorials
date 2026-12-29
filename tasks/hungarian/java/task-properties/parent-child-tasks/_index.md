@@ -139,16 +139,14 @@ Ideiglenes licencet szerezhet [innen](https://purchase.aspose.com/temporary-lice
 ### Hol találhatom meg az Aspose.Tasks for Java átfogó dokumentációját?
 A dokumentáció elérhető [innen](https://reference.aspose.com/tasks/java/).
 
-**További kérdések és válaszok**
+### Hogyan szerezhetem meg programozottan az ideiglenes licencet?
+Töltse be az ideiglenes licencfájlt a következő kóddal: `License license = new License(); license.setLicense("Aspose.Tasks.lic");`.
 
-**K: Hogyan szerezhetem meg programozottan az ideiglenes licencet?**  
-A: Töltse be az ideiglenes licencfájlt a következő kóddal: `License license = new License(); license.setLicense("Aspose.Tasks.lic");`.
+### Megváltoztathatom az alapértelmezett feladat időtartam egységet?
+Igen – módosítsa a `TimeUnitType` argumentumot a `proj.getDuration(value, TimeUnitType.YourChoice)` hívásban.
 
-**K: Megváltoztathatom az alapértelmezett feladat időtartam egységet?**  
-A: Igen – módosítsa a `TimeUnitType` argumentumot a `proj.getDuration(value, TimeUnitType.YourChoice)` hívásban.
-
-**K: Melyik Aspose.Tasks verzió szükséges a `SaveFileFormat.Mpp` használatához?**  
-A: Minden legújabb verzió (2022‑2026) támogatja a mentést MPP‑ként; ellenőrizze a kiadási megjegyzéseket az esetleges változásokért.
+### Melyik Aspose.Tasks verzió szükséges a `SaveFileFormat.Mpp` használatához?
+Minden legújabb verzió (2022‑2026) támogatja a mentést MPP‑ként; ellenőrizze a kiadási megjegyzéseket az esetleges változásokért.
 
 **Utoljára frissítve:** 2026-02-23  
 **Tesztelve:** Aspose.Tasks for Java 24.11  

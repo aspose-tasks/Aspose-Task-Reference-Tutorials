@@ -112,16 +112,14 @@ Igen, elérhető a [free trial](https://releases.aspose.com/) a funkciók kipró
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Tasks for Java‑hoz?
 Ideiglenes licencet vásárolhatsz [itt](https://purchase.aspose.com/temporary-license/) tesztelési célokra.
 
-**További Q&A**
+### Hogyan állíthatok be új stop dátumot egy feladatra?
+Használd a `tsk.set(Tsk.STOP, new Date(...));`‑t, majd mentsd a projektet.
 
-**K: Hogyan állíthatok be új stop dátumot egy feladatra?**  
-V: Használd a `tsk.set(Tsk.STOP, new Date(...));`‑t, majd mentsd a projektet.
+### Szűrhetem a feladatokat egy konkrét tartományra a csak minimum dátum helyett?
+Igen – hasonlítsd össze a `before` és `after` feltételeket a kezdő és befejező dátumaiddal.
 
-**K: Szűrhetem a feladatokat egy konkrét tartományra a csak minimum dátum helyett?**  
-V: Igen – hasonlítsd össze a `before` és `after` feltételeket a kezdő és befejező dátumaiddal.
-
-**K: Az API automatikusan újraszámolja a menetrendet a stop/resume dátumok módosítása után?**  
-V: A dátumok módosítása után hívd meg a `project.calculateCriticalPath();`‑t a menetrend frissítéséhez.
+### Az API automatikusan újraszámolja a menetrendet a stop/resume dátumok módosítása után?
+A dátumok módosítása után hívd meg a `project.calculateCriticalPath();`‑t a menetrend frissítéséhez.
 
 ## Összegzés
 Ebben az útmutatóban bemutattuk, **hogyan folytassuk a feladatot** és **hogyan állítsuk le a feladatot** az Aspose.Tasks for Java segítségével, valamint egy gyakorlati módszert a **feladatok dátum szerinti szűrésére**. Ezeket a kódrészleteket beépítve alkalmazásodba finomhangolt vezérlést kapsz a projekt idővonalak felett, és magabiztosan automatizálhatod a menetrend módosításait.

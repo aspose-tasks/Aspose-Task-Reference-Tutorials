@@ -140,16 +140,14 @@ proj.save(dataDir + "ProjectJava.mpp", SaveFileFormat.Mpp);
 ### Где найти полную документацию по Aspose.Tasks for Java?
 Документация доступна [здесь](https://reference.aspose.com/tasks/java/).
 
-**Дополнительные вопросы и ответы**
+### Как программно получить временную лицензию?
+Загрузите файл временной лицензии с помощью `License license = new License(); license.setLicense("Aspose.Tasks.lic");`.
 
-**В: Как программно получить временную лицензию?**  
-О: Загрузите файл временной лицензии с помощью `License license = new License(); license.setLicense("Aspose.Tasks.lic");`.
+### Можно ли изменить единицу измерения длительности задачи по умолчанию?
+Да — измените аргумент `TimeUnitType` в вызове `proj.getDuration(value, TimeUnitType.YourChoice)`.
 
-**В: Можно ли изменить единицу измерения длительности задачи по умолчанию?**  
-О: Да — измените аргумент `TimeUnitType` в вызове `proj.getDuration(value, TimeUnitType.YourChoice)`.
-
-**В: Какая версия Aspose.Tasks требуется для использования `SaveFileFormat.Mpp`?**  
-О: Все последние версии (2022‑2026) поддерживают сохранение в формате MPP; уточняйте в примечаниях к выпуску.
+### Какая версия Aspose.Tasks требуется для использования `SaveFileFormat.Mpp`?
+Все последние версии (2022‑2026) поддерживают сохранение в формате MPP; уточняйте в примечаниях к выпуску.
 
 ---
 

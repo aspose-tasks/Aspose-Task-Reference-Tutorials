@@ -170,15 +170,13 @@ A4: Je kunt de [documentatie](https://reference.aspose.com/tasks/net/) raadplege
 ### Q5: Biedt Aspose.Tasks voor .NET ondersteuning voor ontwikkelaars?
 A5: Ja, je kunt ondersteuning krijgen van de Aspose.Tasks‑community via het [forum](https://forum.aspose.com/c/tasks/15).
 
-**Aanvullende vragen**
-
-**Q: Hoe beïnvloedt het aanpassen van CSS de grootte van de geëxporteerde HTML?**  
+### Q6: Hoe beïnvloedt het aanpassen van CSS de grootte van de geëxporteerde HTML?
 A: Het gebruik van aangepaste CSS kan de totale grootte met tot 15 % verminderen omdat je ongebruikte standaardstijlen kunt elimineren.
 
-**Q: Kan ik dezelfde callbacks gebruiken voor meerdere projecten?**  
+### Q7: Kan ik dezelfde callbacks gebruiken voor meerdere projecten?
 A: Absoluut. Implementeer de callbacks één keer en hergebruik ze voor een willekeurig aantal project‑exports.
 
-**Q: Is het mogelijk om CSS direct in de HTML in te sluiten in plaats van aparte bestanden?**  
+### Q8: Is het mogelijk om CSS direct in de HTML in te sluiten in plaats van aparte bestanden?
 A: Ja, stel `HtmlSaveOptions.EmbeddedCss = true` in om het stylesheet inline te plaatsen, wat distributie vereenvoudigt.
 
 ---

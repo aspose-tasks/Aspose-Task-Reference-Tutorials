@@ -114,10 +114,10 @@ A4: Tak, możesz określić schemat dla obiektu `MspDbSettings` zgodnie ze struk
 ### Q5: Gdzie znajdę bardziej szczegółową dokumentację dotyczącą używania Aspose.Tasks?
 A5: Kompleksową dokumentację możesz przeglądać [tutaj](https://reference.aspose.com/tasks/net/) – znajdziesz tam szczegółowe informacje o funkcjonalnościach Aspose.Tasks.
 
-**P: Czy to podejście działa z bazami danych Azure SQL?**  
+### Q6: Czy to podejście działa z bazami danych Azure SQL?
 O: Zdecydowanie. Wystarczy dostosować `DataSource` do nazwy Twojego serwera Azure i upewnić się, że ustawienia TLS/SSL są włączone.
 
-**P: Jak radzić sobie z dużymi bazami danych Project, które mogą przekroczyć limit czasu?**  
+### Q7: Jak radzić sobie z dużymi bazami danych Project, które mogą przekroczyć limit czasu?
 O: Zwiększ wartość `ConnectTimeout` w ciągu połączenia i rozważ ładowanie projektów partiami, jeśli to konieczne.
 
 ---

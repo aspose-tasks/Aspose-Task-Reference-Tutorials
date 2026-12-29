@@ -81,14 +81,14 @@ Yes, you can obtain a temporary license [temporary license page](https://purchas
 You can buy the product [Aspose.Tasks purchase page](https://purchase.aspose.com/buy).
 
 #### Additional Q&A
-**Q: Can I store notes in plain text instead of RTF?**  
-A: Yes, you can use the `Tsk.NOTES` field for plain‑text notes, but RTF preserves formatting.
+### Can I store notes in plain text instead of RTF?
+Yes, you can use the `Tsk.NOTES` field for plain‑text notes, but RTF preserves formatting.
 
-**Q: Is it possible to update notes after the task is saved?**  
-A: Absolutely. Call `task.set(Tsk.NOTES_RTF, newRtf)` and then save the project.
+### Is it possible to update notes after the task is saved?
+Absolutely. Call `task.set(Tsk.NOTES_RTF, newRtf)` and then save the project.
 
-**Q: Does Aspose.Tasks support multilingual notes?**  
-A: Yes, as long as the RTF string is encoded correctly (UTF‑8) and the appropriate fonts are available.
+### Does Aspose.Tasks support multilingual notes?
+Yes, as long as the RTF string is encoded correctly (UTF‑8) and the appropriate fonts are available.
 
 ## Conclusion
 Managing task notes in Aspose.Tasks for Java is a straightforward process once you know **how to create project task java** objects and attach RTF notes. You now have the essential code snippets to add, retrieve, and troubleshoot task notes in your Java applications.

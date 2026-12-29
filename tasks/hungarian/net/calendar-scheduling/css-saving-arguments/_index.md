@@ -171,15 +171,13 @@ A4: Részletes információkért és példákért tekintse meg a [dokumentáció
 ### Q5: Az Aspose.Tasks for .NET nyújt támogatást a fejlesztőknek?
 A5: Igen, támogatást kaphat az Aspose.Tasks közösségtől a [fórumon](https://forum.aspose.com/c/tasks/15).
 
-**További kérdések**
-
-**Q: Hogyan befolyásolja a CSS testreszabása az exportált HTML méretét?**  
+### Q6: Hogyan befolyásolja a CSS testreszabása az exportált HTML méretét?
 A: Egyedi CSS használatával a teljes méret akár 15 %-kal is csökkenthető, mivel eltávolíthatók a nem használt alapértelmezett stílusok.
 
-**Q: Használhatom ugyanazokat a visszahívásokat több projektnél?**  
+### Q7: Használhatom ugyanazokat a visszahívásokat több projektnél?
 A: Természetesen. A visszahívásokat egyszer implementálja, és újra felhasználhatja bármennyi projekt exportálásához.
 
-**Q: Lehetséges a CSS közvetlenül az HTML-be ágyazni a különálló fájlok helyett?**  
+### Q8: Lehetséges a CSS közvetlenül az HTML-be ágyazni a különálló fájlok helyett?
 A: Igen, állítsa be a `HtmlSaveOptions.EmbeddedCss = true` értéket, hogy a stíluslap be legyen ágyazva, ami egyszerűsíti a terjesztést.
 
 ---

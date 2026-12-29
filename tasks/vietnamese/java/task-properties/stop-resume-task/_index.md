@@ -111,16 +111,14 @@ Có, bạn có thể truy cập [free trial](https://releases.aspose.com/) để
 ### Làm sao tôi có thể lấy giấy phép tạm thời cho Aspose.Tasks for Java?
 Bạn có thể mua giấy phép tạm thời [here](https://purchase.aspose.com/temporary-license/) để dùng cho mục đích thử nghiệm.
 
-**Câu hỏi & Trả lời bổ sung**
+### Làm sao tôi thực sự đặt ngày dừng mới cho một công việc?
+Sử dụng `tsk.set(Tsk.STOP, new Date(...));` và sau đó lưu dự án.
 
-**H: Làm sao tôi thực sự đặt ngày dừng mới cho một công việc?**  
-Đ: Sử dụng `tsk.set(Tsk.STOP, new Date(...));` và sau đó lưu dự án.
+### Tôi có thể lọc công việc theo một khoảng cụ thể thay vì chỉ ngày tối thiểu không?
+Có—so sánh cả `before` và `after` với ngày bắt đầu và ngày kết thúc của bạn.
 
-**H: Tôi có thể lọc công việc theo một khoảng cụ thể thay vì chỉ ngày tối thiểu không?**  
-Đ: Có—so sánh cả `before` và `after` với ngày bắt đầu và ngày kết thúc của bạn.
-
-**H: API có tự động tính lại lịch trình sau khi thay đổi ngày dừng/tiếp tục không?**  
-Đ: Sau khi sửa đổi ngày, gọi `project.calculateCriticalPath();` để làm mới lịch trình.
+### API có tự động tính lại lịch trình sau khi thay đổi ngày dừng/tiếp tục không?
+Sau khi sửa đổi ngày, gọi `project.calculateCriticalPath();` để làm mới lịch trình.
 
 ## Kết luận
 Trong hướng dẫn này, chúng tôi đã trình bày **cách tiếp tục công việc** và **cách dừng công việc** bằng Aspose.Tasks for Java, cùng với phương pháp thực tế để **lọc công việc theo ngày**. Khi tích hợp các đoạn mã này vào ứng dụng của bạn, bạn sẽ có khả năng kiểm soát chi tiết thời gian dự án và tự động hoá việc điều chỉnh lịch trình một cách tự tin.

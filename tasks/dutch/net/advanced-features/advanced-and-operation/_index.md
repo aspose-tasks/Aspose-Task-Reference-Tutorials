@@ -132,12 +132,10 @@ A: Je kunt de documentatie vinden **[hier](https://reference.aspose.com/tasks/ne
 
 A: Je kunt ondersteuning krijgen via het Aspose.Tasks community‑forum **[hier](https://forum.aspose.com/c/tasks/15)**.
 
-**Aanvullende Q&A**
-
-**Q: Hoe filter ik taken op aangepaste veldwaarden?**  
+### Q6: Hoe filter ik taken op aangepaste veldwaarden?
 A: Maak een `CustomFieldCondition` (of implementeer `ICondition<Task>`) en voeg deze toe aan de `And<T>`-keten.
 
-**Q: Kan ik dezelfde aanpak gebruiken om resources te filteren?**  
+### Q7: Kan ik dezelfde aanpak gebruiken om resources te filteren?
 A: Ja—vervang `Task` door `Resource` en gebruik de bijbehorende voorwaardeklassen.
 
 ## Conclusie

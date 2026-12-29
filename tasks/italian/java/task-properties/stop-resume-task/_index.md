@@ -116,16 +116,14 @@ Sì, puoi accedere alla [prova gratuita](https://releases.aspose.com/) per esplo
 ### Come posso ottenere una licenza temporanea per Aspose.Tasks per Java?
 Puoi acquisire una licenza temporanea [qui](https://purchase.aspose.com/temporary-license/) per scopi di test.
 
-**Domande e risposte aggiuntive**
+### Come imposto effettivamente una nuova data di stop per un'attività?
+Usa `tsk.set(Tsk.STOP, new Date(...));` e poi salva il progetto.
 
-**D: Come imposto effettivamente una nuova data di stop per un'attività?**  
-R: Usa `tsk.set(Tsk.STOP, new Date(...));` e poi salva il progetto.
+### Posso filtrare le attività per un intervallo specifico invece di una sola data minima?
+Sì—confronta sia `before` che `after` con le tue date di inizio e fine.
 
-**D: Posso filtrare le attività per un intervallo specifico invece di una sola data minima?**  
-R: Sì—confronta sia `before` che `after` con le tue date di inizio e fine.
-
-**D: L'API ricalcola automaticamente il calendario dopo aver modificato le date di stop/resume?**  
-R: Dopo aver modificato le date, chiama `project.calculateCriticalPath();` per aggiornare il calendario.
+### L'API ricalcola automaticamente il calendario dopo aver modificato le date di stop/resume?
+Dopo aver modificato le date, chiama `project.calculateCriticalPath();` per aggiornare il calendario.
 
 ## Conclusione
 In questa guida abbiamo coperto **come riprendere un'attività** e **come fermare un'attività** usando Aspose.Tasks per Java, insieme a un metodo pratico per **filtrare le attività per data**. Integrando questi snippet nella tua applicazione, otterrai un controllo granulare sui tempi del progetto e potrai automatizzare le regolazioni del calendario con sicurezza.

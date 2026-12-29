@@ -131,12 +131,10 @@ A：文件可於 **[here](https://reference.aspose.com/tasks/net/)** 取得。
 
 A：您可在 Aspose.Tasks 社群論壇 **[here](https://forum.aspose.com/c/tasks/15)** 獲得支援。
 
-**其他問答**
-
-**Q：如何依自訂欄位值篩選任務？**  
+### Q6: 如何依自訂欄位值篩選任務？
 A：建立 `CustomFieldCondition`（或實作 `ICondition<Task>`），並將其加入 `And<T>` 鏈中。
 
-**Q：可以用相同方式篩選資源嗎？**  
+### Q7: 可以用相同方式篩選資源嗎？
 A：可以——將 `Task` 替換為 `Resource`，並使用相對應的條件類別。
 
 ## 結論

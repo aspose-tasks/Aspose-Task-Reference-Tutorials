@@ -175,15 +175,13 @@ A4：您可參考[文件](https://reference.aspose.com/tasks/net/)以取得詳�
 
 A5：是的，您可透過[論壇](https://forum.aspose.com/c/tasks/15)向 Aspose.Tasks 社群取得支援。
 
-**其他問題**
-
-**Q：自訂 CSS 會如何影響匯出 HTML 的大小？**  
+### Q6: 自訂 CSS 會如何影響匯出 HTML 的大小？
 A：使用自訂 CSS 可將總大小減少最多 15%，因為您可以移除未使用的預設樣式。
 
-**Q：我可以將相同的回呼用於多個專案嗎？**  
+### Q7: 我可以將相同的回呼用於多個專案嗎？
 A：當然可以。只需實作一次回呼，即可在任意數量的專案匯出中重複使用。
 
-**Q：是否可以將 CSS 直接嵌入 HTML，而非使用獨立檔案？**  
+### Q8: 是否可以將 CSS 直接嵌入 HTML，而非使用獨立檔案？
 A：可以，將 `HtmlSaveOptions.EmbeddedCss = true` 設為 true，即可將樣式表內嵌於 HTML，簡化分發。
 
 ---

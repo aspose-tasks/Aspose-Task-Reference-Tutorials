@@ -116,8 +116,6 @@ A: Besuchen Sie das Support‑Forum [here](https://forum.aspose.com/c/tasks/15).
 **F: Wie erhalte ich eine temporäre Lizenz?**  
 A: Sie können eine temporäre Lizenz [here](https://purchase.aspose.com/temporary-license/) erwerben.
 
-### Zusätzliche Fragen & Antworten
-
 **F: Kann ich den Aufgabenerfüllungsprozentsatz ohne Aspose.Tasks berechnen?**  
 A: Sie könnten das .mpp‑Binärformat selbst parsen, aber Aspose.Tasks bietet eine zuverlässige, vollständig unterstützte API, die alle Randfälle abdeckt.
 

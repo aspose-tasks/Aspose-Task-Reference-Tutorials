@@ -83,14 +83,14 @@ Ja, u kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com
 U kunt het product kopen [hier](https://purchase.aspose.com/buy).
 
 #### Aanvullende Q&A
-**Q: Kan ik notities opslaan in platte tekst in plaats van RTF?**  
-A: Ja, u kunt het `Tsk.NOTES` veld gebruiken voor platte‑tekst notities, maar RTF behoudt de opmaak.
+### Kan ik notities opslaan in platte tekst in plaats van RTF?
+Ja, u kunt het `Tsk.NOTES` veld gebruiken voor platte‑tekst notities, maar RTF behoudt de opmaak.
 
-**Q: Is het mogelijk om notities bij te werken nadat de taak is opgeslagen?**  
-A: Absoluut. Roep `task.set(Tsk.NOTES_RTF, newRtf)` aan en sla vervolgens het project op.
+### Is het mogelijk om notities bij te werken nadat de taak is opgeslagen?
+Absoluut. Roep `task.set(Tsk.NOTES_RTF, newRtf)` aan en sla vervolgens het project op.
 
-**Q: Ondersteunt Aspose.Tasks meertalige notities?**  
-A: Ja, zolang de RTF‑string correct is gecodeerd (UTF‑8) en de juiste lettertypen beschikbaar zijn.
+### Ondersteunt Aspose.Tasks meertalige notities?
+Ja, zolang de RTF‑string correct is gecodeerd (UTF‑8) en de juiste lettertypen beschikbaar zijn.
 
 ## Conclusie
 Het beheren van taaknotities in Aspose.Tasks for Java is een eenvoudig proces zodra u weet hoe u **how to create project task java** objecten maakt en RTF‑notities toevoegt. U heeft nu de essentiële code‑fragmenten om taaknotities toe te voegen, op te halen en problemen op te lossen in uw Java‑applicaties.

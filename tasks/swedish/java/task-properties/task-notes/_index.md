@@ -83,14 +83,14 @@ Ja, du kan skaffa en tillfällig licens [här](https://purchase.aspose.com/tempo
 Du kan köpa produkten [här](https://purchase.aspose.com/buy).
 
 #### Additional Q&A
-**Q: Kan jag lagra anteckningar i vanlig text istället för RTF?**  
-**A: Ja, du kan använda fältet `Tsk.NOTES` för vanlig‑textanteckningar, men RTF bevarar formatering.**
+### Kan jag lagra anteckningar i vanlig text istället för RTF?
+### Ja, du kan använda fältet `Tsk.NOTES` för vanlig‑textanteckningar, men RTF bevarar formatering.
 
-**Q: Är det möjligt att uppdatera anteckningar efter att uppgiften har sparats?**  
-**A: Absolut. Anropa `task.set(Tsk.NOTES_RTF, newRtf)` och spara sedan projektet.**
+### Är det möjligt att uppdatera anteckningar efter att uppgiften har sparats?
+### Absolut. Anropa `task.set(Tsk.NOTES_RTF, newRtf)` och spara sedan projektet.
 
-**Q: Stöder Aspose.Tasks flerspråkiga anteckningar?**  
-**A: Ja, så länge RTF‑strängen är korrekt kodad (UTF‑8) och lämpliga typsnitt finns tillgängliga.**
+### Stöder Aspose.Tasks flerspråkiga anteckningar?
+### Ja, så länge RTF‑strängen är korrekt kodad (UTF‑8) och lämpliga typsnitt finns tillgängliga.
 
 ## Slutsats
 Att hantera uppgiftsanteckningar i Aspose.Tasks for Java är en enkel process när du vet **how to create project task java** objekt och kan bifoga RTF‑anteckningar. Du har nu de viktigaste kodsnuttarna för att lägga till, hämta och felsöka uppgiftsanteckningar i dina Java‑applikationer.

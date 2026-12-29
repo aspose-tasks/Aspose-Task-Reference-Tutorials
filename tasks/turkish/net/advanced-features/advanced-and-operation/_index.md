@@ -132,12 +132,10 @@ A: Belgeleri **[burada](https://reference.aspose.com/tasks/net/)** bulabilirsini
 
 A: Destek alabilirsiniz Aspose.Tasks topluluk forumundan **[burada](https://forum.aspose.com/c/tasks/15)**.
 
-**Ekstra Soru & Cevap**
-
-**S: Özel alan değerlerine göre görevleri nasıl filtrelerim?**  
+### Q6: Özel alan değerlerine göre görevleri nasıl filtrelerim?
 A: Bir `CustomFieldCondition` oluşturun (veya `ICondition<Task>` uygulayın) ve bunu `And<T>` zincirine ekleyin.
 
-**S: Aynı yaklaşımı kaynakları filtrelemek için kullanabilir miyim?**  
+### Q7: Aynı yaklaşımı kaynakları filtrelemek için kullanabilir miyim?
 A: Evet—`Task` yerine `Resource` kullanın ve ilgili koşul sınıflarını kullanın.
 
 ## Sonuç

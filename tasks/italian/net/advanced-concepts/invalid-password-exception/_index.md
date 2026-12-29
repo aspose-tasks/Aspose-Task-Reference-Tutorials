@@ -110,15 +110,13 @@ R4: Puoi visitare il [forum di Aspose.Tasks](https://forum.aspose.com/c/tasks/15
 ### Q5: Posso provare Aspose.Tasks prima di acquistarlo?
 R5: Sì, puoi esplorare Aspose.Tasks scaricando una prova gratuita da [qui](https://releases.aspose.com/).
 
-**Domande aggiuntive**
-
-**Q: Come fornisco la password corretta programmaticamente?**  
+### Q6: Come fornisco la password corretta programmaticamente?
 A: Usa il costruttore `Project(string fileName, string password)` per passare direttamente la password.
 
-**Q: Devo registrare l'intero stack trace dell'eccezione?**  
+### Q7: Devo registrare l'intero stack trace dell'eccezione?
 A: Registra il messaggio e lo stack trace in sviluppo, ma in produzione limita i dettagli per evitare di esporre informazioni sensibili.
 
-**Q: Questo approccio funziona su .NET Core e .NET 5/6?**  
+### Q8: Questo approccio funziona su .NET Core e .NET 5/6?
 A: Sì, lo stesso modello `try/catch` funziona su tutti i runtime .NET supportati.
 
 ---  

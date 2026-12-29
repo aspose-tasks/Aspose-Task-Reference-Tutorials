@@ -176,15 +176,13 @@ A4: Możesz odwołać się do [dokumentacji](https://reference.aspose.com/tasks/
 
 A5: Tak, możesz uzyskać wsparcie od społeczności Aspose.Tasks poprzez [forum](https://forum.aspose.com/c/tasks/15).
 
-**Dodatkowe pytania**
-
-**Q: Jak dostosowanie CSS wpływa na rozmiar eksportowanego HTML?**  
+### Q6: Jak dostosowanie CSS wpływa na rozmiar eksportowanego HTML?
 A: Użycie własnego CSS może zmniejszyć całkowity rozmiar nawet o 15 %, ponieważ możesz usunąć nieużywane domyślne style.
 
-**Q: Czy mogę używać tych samych callbacków dla wielu projektów?**  
+### Q7: Czy mogę używać tych samych callbacków dla wielu projektów?
 A: Oczywiście. Zaimplementuj callbacki raz i używaj ich ponownie przy dowolnej liczbie eksportów projektów.
 
-**Q: Czy istnieje możliwość osadzenia CSS bezpośrednio w HTML zamiast osobnych plików?**  
+### Q8: Czy istnieje możliwość osadzenia CSS bezpośrednio w HTML zamiast osobnych plików?
 A: Tak, ustaw `HtmlSaveOptions.EmbeddedCss = true`, aby wstawić arkusz stylów inline, co upraszcza dystrybucję.
 
 ---

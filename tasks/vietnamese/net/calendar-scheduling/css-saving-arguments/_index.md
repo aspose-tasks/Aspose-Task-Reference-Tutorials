@@ -175,15 +175,13 @@ A4: Bạn có thể tham khảo [tài liệu](https://reference.aspose.com/tasks
 
 A5: Có, bạn có thể nhận hỗ trợ từ cộng đồng Aspose.Tasks thông qua [diễn đàn](https://forum.aspose.com/c/tasks/15).
 
-**Các Câu Hỏi Bổ Sung**
-
-**Q: Việc tùy chỉnh CSS ảnh hưởng như thế nào đến kích thước của HTML được xuất?**  
+### Q6: Việc tùy chỉnh CSS ảnh hưởng như thế nào đến kích thước của HTML được xuất?
 A: Sử dụng CSS tùy chỉnh có thể giảm tổng kích thước lên tới 15 % vì bạn có thể loại bỏ các kiểu mặc định không dùng.
 
-**Q: Tôi có thể sử dụng cùng một callback cho nhiều dự án không?**  
+### Q7: Tôi có thể sử dụng cùng một callback cho nhiều dự án không?
 A: Chắc chắn. Triển khai các callback một lần và tái sử dụng chúng cho bất kỳ số lượng xuất dự án nào.
 
-**Q: Có thể nhúng CSS trực tiếp vào HTML thay vì các tệp riêng biệt không?**  
+### Q8: Có thể nhúng CSS trực tiếp vào HTML thay vì các tệp riêng biệt không?
 A: Có, đặt `HtmlSaveOptions.EmbeddedCss = true` để nhúng stylesheet vào trong HTML, giúp việc phân phối đơn giản hơn.
 
 ---

@@ -143,16 +143,14 @@ Hoe kan ik een tijdelijke licentie verkrijgen voor Aspose.Tasks voor Java?
 Waar kan ik uitgebreide documentatie vinden voor Aspose.Tasks voor Java?  
 **Antwoord:** De documentatie is beschikbaar [hier](https://reference.aspose.com/tasks/java/).
 
-**Additional Q&A**
+### Hoe verkrijg ik programmatically een tijdelijke licentie?
+Laad het tijdelijke licentiebestand met `License license = new License(); license.setLicense("Aspose.Tasks.lic");`.
 
-**Q: Hoe verkrijg ik programmatically een tijdelijke licentie?**  
-A: Laad het tijdelijke licentiebestand met `License license = new License(); license.setLicense("Aspose.Tasks.lic");`.
+### Kan ik de standaard eenheid voor taakduur wijzigen?
+Ja – wijzig het `TimeUnitType` argument in `proj.getDuration(value, TimeUnitType.YourChoice)`.
 
-**Q: Kan ik de standaard eenheid voor taakduur wijzigen?**  
-A: Ja – wijzig het `TimeUnitType` argument in `proj.getDuration(value, TimeUnitType.YourChoice)`.
-
-**Q: Welke versie van Aspose.Tasks is vereist om `SaveFileFormat.Mpp` te gebruiken?**  
-A: Alle recente versies (2022‑2026) ondersteunen het opslaan als MPP; controleer de release‑notes voor eventuele breaking changes.
+### Welke versie van Aspose.Tasks is vereist om `SaveFileFormat.Mpp` te gebruiken?
+Alle recente versies (2022‑2026) ondersteunen het opslaan als MPP; controleer de release‑notes voor eventuele breaking changes.
 
 **Laatst bijgewerkt:** 2026-02-23  
 **Getest met:** Aspose.Tasks for Java 24.11  

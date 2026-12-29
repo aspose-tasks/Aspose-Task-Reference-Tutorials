@@ -133,12 +133,10 @@ A: Die Dokumentation finden Sie **[hier](https://reference.aspose.com/tasks/net/
 
 A: Support erhalten Sie im Aspose.Tasks‑Community‑Forum **[hier](https://forum.aspose.com/c/tasks/15)**.
 
-**Zusätzliche Fragen & Antworten**
-
-**F: Wie filtere ich Aufgaben nach benutzerdefinierten Feldwerten?**  
+### Q6: Wie filtere ich Aufgaben nach benutzerdefinierten Feldwerten?
 A: Erstellen Sie eine `CustomFieldCondition` (oder implementieren Sie `ICondition<Task>`) und fügen Sie sie zur `And<T>`‑Kette hinzu.
 
-**F: Kann ich denselben Ansatz zum Filtern von Ressourcen verwenden?**  
+### Q7: Kann ich denselben Ansatz zum Filtern von Ressourcen verwenden?
 A: Ja – ersetzen Sie `Task` durch `Resource` und nutzen Sie die entsprechenden Bedingungsklassen.
 
 ## Fazit

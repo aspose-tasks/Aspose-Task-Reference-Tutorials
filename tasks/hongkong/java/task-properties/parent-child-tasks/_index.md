@@ -137,16 +137,14 @@ proj.save(dataDir + "ProjectJava.mpp", SaveFileFormat.Mpp);
 ### 哪裡可以找到 Aspose.Tasks for Java 的完整文件？
 文件可於此取得 [here](https://reference.aspose.com/tasks/java/)。  
 
-**其他問答**
+### 如何以程式方式取得臨時授權？
+載入臨時授權檔案，例如 `License license = new License(); license.setLicense("Aspose.Tasks.lic");`。
 
-**問：如何以程式方式取得臨時授權？**  
-答：載入臨時授權檔案，例如 `License license = new License(); license.setLicense("Aspose.Tasks.lic");`。
+### 可以變更預設的任務工期單位嗎？
+可以 – 在 `proj.getDuration(value, TimeUnitType.YourChoice)` 中修改 `TimeUnitType` 參數。
 
-**問：可以變更預設的任務工期單位嗎？**  
-答：可以 – 在 `proj.getDuration(value, TimeUnitType.YourChoice)` 中修改 `TimeUnitType` 參數。
-
-**問：使用 `SaveFileFormat.Mpp` 需要哪個版本的 Aspose.Tasks？**  
-答：所有近期版本（2022‑2026）皆支援儲存為 MPP；請參考發行說明以確認是否有相容性變更。
+### 使用 `SaveFileFormat.Mpp` 需要哪個版本的 Aspose.Tasks？
+所有近期版本（2022‑2026）皆支援儲存為 MPP；請參考發行說明以確認是否有相容性變更。
 
 ---
 

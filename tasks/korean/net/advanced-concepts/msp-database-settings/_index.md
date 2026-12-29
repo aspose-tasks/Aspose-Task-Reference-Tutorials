@@ -114,10 +114,10 @@ A4: 예, `MspDbSettings` 객체의 스키마를 데이터베이스 구조에 맞
 ### Q5: Aspose.Tasks 사용에 대한 자세한 문서는 어디에서 찾을 수 있나요?
 A5: Aspose.Tasks 기능에 대한 자세한 정보를 제공하는 포괄적인 문서는 [here](https://reference.aspose.com/tasks/net/)에서 확인할 수 있습니다.
 
-**Q: 이 방법이 Azure SQL 데이터베이스에서도 작동하나요?**  
+### Q6: 이 방법이 Azure SQL 데이터베이스에서도 작동하나요?
 A: 물론입니다. `DataSource`를 Azure 서버 이름으로 조정하고 TLS/SSL 설정이 활성화되어 있는지 확인하면 됩니다.
 
-**Q: 대용량 Project 데이터베이스를 타임아웃 없이 처리하려면 어떻게 해야 하나요?**  
+### Q7: 대용량 Project 데이터베이스를 타임아웃 없이 처리하려면 어떻게 해야 하나요?
 A: 연결 문자열에서 `ConnectTimeout` 값을 늘리고 필요에 따라 프로젝트를 배치로 로드하는 방식을 고려하십시오.
 
 ---

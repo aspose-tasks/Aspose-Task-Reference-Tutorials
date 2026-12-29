@@ -139,16 +139,14 @@ Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/te
 ### Di mana saya dapat menemukan dokumentasi lengkap untuk Aspose.Tasks untuk Java?
 Dokumentasi tersedia [di sini](https://reference.aspose.com/tasks/java/).
 
-**Pertanyaan Tambahan**
+### Bagaimana cara saya secara programatis memperoleh lisensi sementara?
+Muat file lisensi sementara menggunakan `License license = new License(); license.setLicense("Aspose.Tasks.lic");`.
 
-**Q: Bagaimana cara saya secara programatis memperoleh lisensi sementara?**  
-A: Muat file lisensi sementara menggunakan `License license = new License(); license.setLicense("Aspose.Tasks.lic");`.
+### Bisakah saya mengubah satuan durasi tugas default?
+Ya – ubah argumen `TimeUnitType` dalam `proj.getDuration(value, TimeUnitType.YourChoice)`.
 
-**Q: Bisakah saya mengubah satuan durasi tugas default?**  
-A: Ya – ubah argumen `TimeUnitType` dalam `proj.getDuration(value, TimeUnitType.YourChoice)`.
-
-**Q: Versi Aspose.Tasks apa yang diperlukan untuk menggunakan `SaveFileFormat.Mpp`?**  
-A: Semua versi terbaru (2022‑2026) mendukung penyimpanan sebagai MPP; periksa catatan rilis untuk perubahan yang dapat memengaruhi.
+### Versi Aspose.Tasks apa yang diperlukan untuk menggunakan `SaveFileFormat.Mpp`?
+Semua versi terbaru (2022‑2026) mendukung penyimpanan sebagai MPP; periksa catatan rilis untuk perubahan yang dapat memengaruhi.
 
 ---
 

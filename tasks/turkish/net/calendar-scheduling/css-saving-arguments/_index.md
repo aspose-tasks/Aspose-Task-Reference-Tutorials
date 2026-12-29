@@ -171,15 +171,13 @@ A4: Ayrıntılı bilgi ve örnekler için [belgelere](https://reference.aspose.c
 ### S5: Aspose.Tasks for .NET geliştiricilere destek sunuyor mu?
 A5: Evet, Aspose.Tasks topluluğundan [forum](https://forum.aspose.com/c/tasks/15) aracılığıyla destek alabilirsiniz.
 
-**Ek Sorular**
-
-**S: CSS özelleştirme, dışa aktarılan HTML'in boyutunu nasıl etkiler?**  
+### Q6: CSS özelleştirme, dışa aktarılan HTML'in boyutunu nasıl etkiler?
 C: Özel CSS kullanmak, kullanılmayan varsayılan stilleri ortadan kaldırarak toplam boyutu %15'e kadar azaltabilir.
 
-**S: Aynı geri aramaları birden fazla proje için kullanabilir miyim?**  
+### Q7: Aynı geri aramaları birden fazla proje için kullanabilir miyim?
 C: Kesinlikle. Geri aramaları bir kez uygulayın ve istediğiniz sayıda proje dışa aktarımında yeniden kullanın.
 
-**S: CSS'i ayrı dosyalar yerine doğrudan HTML'e gömmek mümkün mü?**  
+### Q8: CSS'i ayrı dosyalar yerine doğrudan HTML'e gömmek mümkün mü?
 C: Evet, stil sayfasını satır içi yapmak için `HtmlSaveOptions.EmbeddedCss = true` ayarlayın; bu dağıtımı basitleştirir.
 
 ---

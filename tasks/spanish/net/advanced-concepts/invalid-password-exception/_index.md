@@ -115,15 +115,13 @@ R4: Puedes visitar el [foro de Aspose.Tasks](https://forum.aspose.com/c/tasks/15
 
 R5: Sí, puedes explorar Aspose.Tasks descargando una prueba gratuita [aquí](https://releases.aspose.com/).
 
-**Preguntas y respuestas adicionales**
-
-**P: ¿Cómo suministro la contraseña correcta programáticamente?**  
+### Q6: ¿Cómo suministro la contraseña correcta programáticamente?
 R: Utiliza el constructor `Project(string fileName, string password)` para pasar la contraseña directamente.
 
-**P: ¿Debo registrar todo el rastreo de la pila de la excepción?**  
+### Q7: ¿Debo registrar todo el rastreo de la pila de la excepción?
 R: Registra el mensaje y el rastreo de la pila en desarrollo, pero en producción limita los detalles para evitar exponer información sensible.
 
-**P: ¿Este enfoque funciona en .NET Core y .NET 5/6?**  
+### Q8: ¿Este enfoque funciona en .NET Core y .NET 5/6?
 R: Sí, el mismo patrón `try/catch` funciona en todos los runtimes .NET compatibles.
 
 ---  

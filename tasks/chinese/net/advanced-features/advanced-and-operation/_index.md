@@ -131,12 +131,10 @@ A: 文档位于 **[此处](https://reference.aspose.com/tasks/net/)**。
 
 A: 您可以在 Aspose.Tasks 社区论坛 **[此处](https://forum.aspose.com/c/tasks/15)** 获得支持。
 
-**其他问答**
-
-**问：如何按自定义字段值过滤任务？**  
+### Q6: 如何按自定义字段值过滤任务？
 答：创建 `CustomFieldCondition`（或实现 `ICondition<Task>`），并将其加入 `And<T>` 链中。
 
-**问：可以用相同方法过滤资源吗？**  
+### Q7: 可以用相同方法过滤资源吗？
 答：可以——将 `Task` 替换为 `Resource`，并使用相应的条件类。
 
 ## 结论

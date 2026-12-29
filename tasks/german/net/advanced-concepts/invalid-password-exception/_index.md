@@ -115,15 +115,13 @@ A4: Sie können das [Aspose.Tasks‑Forum](https://forum.aspose.com/c/tasks/15) 
 
 A5: Ja, Sie können Aspose.Tasks durch Herunterladen einer kostenlosen Testversion [hier](https://releases.aspose.com/) ausprobieren.
 
-**Weitere Fragen & Antworten**
-
-**F: Wie übergebe ich das korrekte Passwort programmgesteuert?**  
+### Q6: Wie übergebe ich das korrekte Passwort programmgesteuert?
 A: Verwenden Sie den Konstruktor `Project(string fileName, string password)`, um das Passwort direkt zu übergeben.
 
-**F: Sollte ich den kompletten Ausnahme‑Stacktrace protokollieren?**  
+### Q7: Sollte ich den kompletten Ausnahme‑Stacktrace protokollieren?
 A: Protokollieren Sie Meldung und Stacktrace in der Entwicklung, aber beschränken Sie die Details in der Produktion, um keine sensiblen Informationen preiszugeben.
 
-**F: Funktioniert dieser Ansatz unter .NET Core und .NET 5/6?**  
+### Q8: Funktioniert dieser Ansatz unter .NET Core und .NET 5/6?
 A: Ja, das gleiche `try/catch`‑Muster funktioniert in allen unterstützten .NET‑Laufzeiten.
 
 ---  

@@ -83,14 +83,14 @@ Igen, ideiglenes licencet szerezhet [itt](https://purchase.aspose.com/temporary-
 Megvásárolhatja a terméket [itt](https://purchase.aspose.com/buy).
 
 #### Additional Q&A
-**K: Tárolhatok feljegyzéseket egyszerű szövegként az RTF helyett?**  
-I: Igen, használhatja a `Tsk.NOTES` mezőt egyszerű szöveges feljegyzésekhez, de az RTF megőrzi a formázást.
+### Tárolhatok feljegyzéseket egyszerű szövegként az RTF helyett?
+Igen, használhatja a `Tsk.NOTES` mezőt egyszerű szöveges feljegyzésekhez, de az RTF megőrzi a formázást.
 
-**K: Lehetséges a feljegyzéseket frissíteni a feladat mentése után?**  
-I: Teljesen. Hívja a `task.set(Tsk.NOTES_RTF, newRtf)` metódust, majd mentse a projektet.
+### Lehetséges a feljegyzéseket frissíteni a feladat mentése után?
+Teljesen. Hívja a `task.set(Tsk.NOTES_RTF, newRtf)` metódust, majd mentse a projektet.
 
-**K: Támogatja az Aspose.Tasks a többnyelvű feljegyzéseket?**  
-I: Igen, amíg az RTF karakterlánc helyesen van kódolva (UTF‑8), és a megfelelő betűtípusok elérhetők.
+### Támogatja az Aspose.Tasks a többnyelvű feljegyzéseket?
+Igen, amíg az RTF karakterlánc helyesen van kódolva (UTF‑8), és a megfelelő betűtípusok elérhetők.
 
 ## Következtetés
 A feladatfegyjegyzések kezelése az Aspose.Tasks for Java-ban egyszerű folyamat, ha már tudja, **hogyan hozzunk létre projektfeladat Java** objektumokat és csatoljunk RTF feljegyzéseket. Most már rendelkezik a szükséges kódrészletekkel a feljegyzések hozzáadásához, lekérdezéséhez és hibakereséséhez Java alkalmazásaiban.

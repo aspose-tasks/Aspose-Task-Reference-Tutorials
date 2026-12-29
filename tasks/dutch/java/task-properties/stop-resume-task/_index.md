@@ -111,16 +111,14 @@ Ja, je kunt de [gratis proefversie](https://releases.aspose.com/) gebruiken om d
 ### Hoe kan ik een tijdelijke licentie verkrijgen voor Aspose.Tasks for Java?
 Je kunt een tijdelijke licentie [hier](https://purchase.aspose.com/temporary-license/) verkrijgen voor testdoeleinden.
 
-**Aanvullende Q&A**
+### Hoe stel ik eigenlijk een nieuwe stopdatum voor een taak in?
+Gebruik `tsk.set(Tsk.STOP, new Date(...));` en sla vervolgens het project op.
 
-**Q: Hoe stel ik eigenlijk een nieuwe stopdatum voor een taak in?**  
-A: Gebruik `tsk.set(Tsk.STOP, new Date(...));` en sla vervolgens het project op.
+### Kan ik taken filteren op een specifiek bereik in plaats van alleen een minimumdatum?
+Ja—vergelijk zowel `before` als `after` met je start‑ en einddatums.
 
-**Q: Kan ik taken filteren op een specifiek bereik in plaats van alleen een minimumdatum?**  
-A: Ja—vergelijk zowel `before` als `after` met je start‑ en einddatums.
-
-**Q: Rekent de API automatisch het schema opnieuw na het wijzigen van stop‑/hervattingsdatums?**  
-A: Na het aanpassen van datums, roep `project.calculateCriticalPath();` aan om het schema te vernieuwen.
+### Rekent de API automatisch het schema opnieuw na het wijzigen van stop‑/hervattingsdatums?
+Na het aanpassen van datums, roep `project.calculateCriticalPath();` aan om het schema te vernieuwen.
 
 ## Conclusie
 In deze gids hebben we **hoe een taak te hervatten** en **hoe een taak te stoppen** behandeld met Aspose.Tasks for Java, samen met een praktische methode om **taken te filteren op datum**. Door deze fragmenten in je applicatie te integreren, krijg je fijnmazige controle over projecttijdlijnen en kun je schema‑aanpassingen met vertrouwen automatiseren.

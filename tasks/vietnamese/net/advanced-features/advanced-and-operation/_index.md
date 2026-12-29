@@ -132,12 +132,10 @@ A: Bạn có thể tìm tài liệu **[tại đây](https://reference.aspose.com
 
 A: Bạn có thể nhận hỗ trợ từ diễn đàn cộng đồng Aspose.Tasks **[tại đây](https://forum.aspose.com/c/tasks/15)**.
 
-**Câu hỏi & Trả lời bổ sung**
-
-**Hỏi: Làm sao để lọc task theo giá trị trường tùy chỉnh?**  
+### Q6: Làm sao để lọc task theo giá trị trường tùy chỉnh?
 Đáp: Tạo một `CustomFieldCondition` (hoặc triển khai `ICondition<Task>`) và thêm nó vào chuỗi `And<T>`.
 
-**Hỏi: Tôi có thể dùng cùng cách tiếp cận này để lọc tài nguyên không?**  
+### Q7: Tôi có thể dùng cùng cách tiếp cận này để lọc tài nguyên không?
 Đáp: Có—thay `Task` bằng `Resource` và sử dụng các lớp điều kiện tương ứng.
 
 ## Kết luận

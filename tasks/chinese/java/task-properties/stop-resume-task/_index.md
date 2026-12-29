@@ -110,16 +110,14 @@ for (Task tsk : collector.getTasks()) {
 ### 如何获取 Aspose.Tasks for Java 的临时许可证？
 您可以在 [here](https://purchase.aspose.com/temporary-license/) 获取临时许可证用于测试。
 
-**其他问答**
+### 如何为任务实际设置新的停止日期？
+使用 `tsk.set(Tsk.STOP, new Date(...));` 然后保存项目。
 
-**问：如何为任务实际设置新的停止日期？**  
-答：使用 `tsk.set(Tsk.STOP, new Date(...));` 然后保存项目。
+### 我可以按特定范围而不是仅仅最小日期来过滤任务吗？
+可以——将任务日期同时与 `before` 和 `after` 进行比较，以匹配您的起止日期。
 
-**问：我可以按特定范围而不是仅仅最小日期来过滤任务吗？**  
-答：可以——将任务日期同时与 `before` 和 `after` 进行比较，以匹配您的起止日期。
-
-**问：在更改停止/恢复日期后 API 会自动重新计算进度表吗？**  
-答：更改日期后，调用 `project.calculateCriticalPath();` 以刷新进度表。
+### 在更改停止/恢复日期后 API 会自动重新计算进度表吗？
+更改日期后，调用 `project.calculateCriticalPath();` 以刷新进度表。
 
 ## 结论
 本指南介绍了使用 Aspose.Tasks for Java **如何恢复任务** 和 **如何停止任务**，并提供了实用的 **按日期过滤任务** 方法。将这些代码片段集成到您的应用程序中，您即可对项目时间线进行细粒度控制，并自信地实现进度表的自动化调整。

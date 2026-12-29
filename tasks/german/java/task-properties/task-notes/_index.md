@@ -83,14 +83,14 @@ Ja, Sie können eine temporäre Lizenz [hier](https://purchase.aspose.com/tempor
 Sie können das Produkt [hier](https://purchase.aspose.com/buy) erwerben.
 
 #### Zusätzliche Fragen & Antworten
-**F: Kann ich Notizen als Klartext statt RTF speichern?**  
-A: Ja, Sie können das Feld `Tsk.NOTES` für Klartext‑Notizen verwenden, aber RTF bewahrt die Formatierung.
+### Kann ich Notizen als Klartext statt RTF speichern?
+Ja, Sie können das Feld `Tsk.NOTES` für Klartext‑Notizen verwenden, aber RTF bewahrt die Formatierung.
 
-**F: Ist es möglich, Notizen zu aktualisieren, nachdem die Aufgabe gespeichert wurde?**  
-A: Absolut. Rufen Sie `task.set(Tsk.NOTES_RTF, newRtf)` auf und speichern Sie anschließend das Projekt.
+### Ist es möglich, Notizen zu aktualisieren, nachdem die Aufgabe gespeichert wurde?
+Absolut. Rufen Sie `task.set(Tsk.NOTES_RTF, newRtf)` auf und speichern Sie anschließend das Projekt.
 
-**F: Unterstützt Aspose.Tasks mehrsprachige Notizen?**  
-A: Ja, solange die RTF‑Zeichenkette korrekt (UTF‑8) kodiert ist und die entsprechenden Schriftarten verfügbar sind.
+### Unterstützt Aspose.Tasks mehrsprachige Notizen?
+Ja, solange die RTF‑Zeichenkette korrekt (UTF‑8) kodiert ist und die entsprechenden Schriftarten verfügbar sind.
 
 ## Fazit
 Die Verwaltung von Aufgaben‑Notizen in Aspose.Tasks für Java ist ein unkomplizierter Prozess, sobald Sie wissen, **how to create project task java** Objekte zu erstellen und RTF‑Notizen anzuhängen. Sie haben nun die wesentlichen Code‑Snippets, um Aufgaben‑Notizen in Ihren Java‑Anwendungen hinzuzufügen, abzurufen und zu problematisieren.

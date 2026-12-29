@@ -132,12 +132,10 @@ A: Anda dapat menemukan dokumentasi **[di sini](https://reference.aspose.com/tas
 
 A: Anda dapat mendapatkan dukungan dari forum komunitas Aspose.Tasks **[di sini](https://forum.aspose.com/c/tasks/15)**.
 
-**Additional Q&A**
-
-**Q: Bagaimana cara saya menyaring tugas berdasarkan nilai bidang khusus?**  
+### Q6: Bagaimana cara saya menyaring tugas berdasarkan nilai bidang khusus?
 A: Buat `CustomFieldCondition` (atau implementasikan `ICondition<Task>`) dan tambahkan ke rantai `And<T>`.
 
-**Q: Bisakah saya menggunakan pendekatan yang sama untuk menyaring sumber daya?**  
+### Q7: Bisakah saya menggunakan pendekatan yang sama untuk menyaring sumber daya?
 A: Ya—ganti `Task` dengan `Resource` dan gunakan kelas kondisi yang sesuai.
 
 ## Kesimpulan

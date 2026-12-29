@@ -83,14 +83,14 @@ Sì, puoi ottenere una licenza temporanea [qui](https://purchase.aspose.com/temp
 Puoi acquistare il prodotto [qui](https://purchase.aspose.com/buy).
 
 #### Domande Aggiuntive
-**Q: Posso memorizzare le note in testo semplice invece di RTF?**  
-A: Sì, puoi usare il campo `Tsk.NOTES` per note in testo semplice, ma l'RTF conserva la formattazione.
+### Posso memorizzare le note in testo semplice invece di RTF?
+Sì, puoi usare il campo `Tsk.NOTES` per note in testo semplice, ma l'RTF conserva la formattazione.
 
-**Q: È possibile aggiornare le note dopo aver salvato l'attività?**  
-A: Assolutamente. Chiama `task.set(Tsk.NOTES_RTF, newRtf)` e poi salva il progetto.
+### È possibile aggiornare le note dopo aver salvato l'attività?
+Assolutamente. Chiama `task.set(Tsk.NOTES_RTF, newRtf)` e poi salva il progetto.
 
-**Q: Aspose.Tasks supporta note multilingue?**  
-A: Sì, purché la stringa RTF sia codificata correttamente (UTF‑8) e i font appropriati siano disponibili.
+### Aspose.Tasks supporta note multilingue?
+Sì, purché la stringa RTF sia codificata correttamente (UTF‑8) e i font appropriati siano disponibili.
 
 ## Conclusione
 Gestire le note di attività in Aspose.Tasks per Java è un processo semplice una volta che sai **how to create project task java** oggetti e allegare note RTF. Ora disponi dei frammenti di codice essenziali per aggiungere, recuperare e risolvere i problemi delle note di attività nelle tue applicazioni Java.

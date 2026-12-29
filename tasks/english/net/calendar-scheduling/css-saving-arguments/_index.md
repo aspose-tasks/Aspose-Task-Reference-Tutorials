@@ -175,15 +175,13 @@ A4: You can refer to the [documentation](https://reference.aspose.com/tasks/net/
 
 A5: Yes, you can get support from the Aspose.Tasks community through the [forum](https://forum.aspose.com/c/tasks/15).
 
-**Additional Questions**
-
-**Q: How does customizing CSS affect the size of the exported HTML?**  
+### Q6: How does customizing CSS affect the size of the exported HTML?
 A: Using custom CSS can reduce the total size by up to 15 % because you can eliminate unused default styles.
 
-**Q: Can I use the same callbacks for multiple projects?**  
+### Q7: Can I use the same callbacks for multiple projects?
 A: Absolutely. Implement the callbacks once and reuse them across any number of project exports.
 
-**Q: Is it possible to embed CSS directly into the HTML instead of separate files?**  
+### Q8: Is it possible to embed CSS directly into the HTML instead of separate files?
 A: Yes, set `HtmlSaveOptions.EmbeddedCss = true` to inline the stylesheet, which simplifies distribution.
 
 ---

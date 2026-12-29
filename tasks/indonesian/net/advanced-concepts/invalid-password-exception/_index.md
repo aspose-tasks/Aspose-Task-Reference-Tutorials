@@ -115,15 +115,13 @@ A4: Anda dapat mengunjungi [forum Aspose.Tasks](https://forum.aspose.com/c/tasks
 
 A5: Ya, Anda dapat menjelajahi Aspose.Tasks dengan mengunduh versi percobaan gratis dari [sini](https://releases.aspose.com/).
 
-**Tanya Jawab Tambahan**
-
-**Q: Bagaimana cara menyediakan password yang benar secara programatis?**  
+### Q6: Bagaimana cara menyediakan password yang benar secara programatis?
 A: Gunakan konstruktor `Project(string fileName, string password)` untuk mengirimkan password secara langsung.
 
-**Q: Haruskah saya mencatat jejak stack pengecualian secara lengkap?**  
+### Q7: Haruskah saya mencatat jejak stack pengecualian secara lengkap?
 A: Catat pesan dan jejak stack dalam pengembangan, tetapi di produksi batasi detail untuk menghindari mengungkapkan informasi sensitif.
 
-**Q: Apakah pendekatan ini bekerja di .NET Core dan .NET 5/6?**  
+### Q8: Apakah pendekatan ini bekerja di .NET Core dan .NET 5/6?
 A: Ya, pola `try/catch` yang sama bekerja di semua runtime .NET yang didukung.
 
 ---  

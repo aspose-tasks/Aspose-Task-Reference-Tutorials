@@ -132,12 +132,10 @@ Dokumentację znajdziesz **[tutaj](https://reference.aspose.com/tasks/net/)**.
 
 Wsparcie możesz uzyskać na forum społeczności Aspose.Tasks **[tutaj](https://forum.aspose.com/c/tasks/15)**.
 
-**Additional Q&A**
-
-**Q: Jak filtrować zadania według wartości pól niestandardowych?**  
+### Q6: Jak filtrować zadania według wartości pól niestandardowych?
 A: Utwórz `CustomFieldCondition` (lub zaimplementuj `ICondition<Task>`) i dodaj go do łańcucha `And<T>`.
 
-**Q: Czy mogę użyć tego samego podejścia do filtrowania zasobów?**  
+### Q7: Czy mogę użyć tego samego podejścia do filtrowania zasobów?
 A: Tak — zamień `Task` na `Resource` i użyj odpowiednich klas warunków.
 
 ## Podsumowanie

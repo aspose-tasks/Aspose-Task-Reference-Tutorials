@@ -81,14 +81,14 @@ System.out.println("Notes RTF: " + task.get(Tsk.NOTES_RTF));
 製品の購入は[ここ](https://purchase.aspose.com/buy)から可能です。
 
 #### Additional Q&A
-**Q: Can I store notes in plain text instead of RTF?**  
-A: はい、プレーンテキストノートには `Tsk.NOTES` フィールドを使用できますが、RTF は書式情報を保持します。
+### Can I store notes in plain text instead of RTF?
+はい、プレーンテキストノートには `Tsk.NOTES` フィールドを使用できますが、RTF は書式情報を保持します。
 
-**Q: Is it possible to update notes after the task is saved?**  
-A: もちろん可能です。`task.set(Tsk.NOTES_RTF, newRtf)` を呼び出し、その後プロジェクトを保存してください。
+### Is it possible to update notes after the task is saved?
+もちろん可能です。`task.set(Tsk.NOTES_RTF, newRtf)` を呼び出し、その後プロジェクトを保存してください。
 
-**Q: Does Aspose.Tasks support multilingual notes?**  
-A: はい、RTF 文字列が正しくエンコード (UTF‑8) され、適切なフォントが利用可能であれば多言語ノートをサポートします。
+### Does Aspose.Tasks support multilingual notes?
+はい、RTF 文字列が正しくエンコード (UTF‑8) され、適切なフォントが利用可能であれば多言語ノートをサポートします。
 
 ## Conclusion
 Aspose.Tasks for Java でタスクノートを管理する手順は、**how to create project task java** オブジェクトを作成し、RTF ノートを添付する方法さえ分かればシンプルです。これで、Java アプリケーションにタスクノートを追加、取得、トラブルシューティングするための基本的なコードスニペットが揃いました。

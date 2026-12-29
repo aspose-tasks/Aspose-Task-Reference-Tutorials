@@ -113,15 +113,13 @@ A4：您可以前往 [Aspose.Tasks forum](https://forum.aspose.com/c/tasks/15) �
 
 A5：可以，您可從 [here](https://releases.aspose.com/) 下載免費試用版。
 
-**其他問答**
-
-**Q：如何以程式方式提供正確的密碼？**  
+### Q6: 如何以程式方式提供正確的密碼？
 A：使用 `Project(string fileName, string password)` 建構函式直接傳入密碼。
 
-**Q：我應該記錄完整的例外堆疊追蹤嗎？**  
+### Q7: 我應該記錄完整的例外堆疊追蹤嗎？
 A：在開發階段可記錄訊息與堆疊追蹤，但在正式環境應限制細節，以免洩漏敏感資訊。
 
-**Q：此做法在 .NET Core 與 .NET 5/6 上也適用嗎？**  
+### Q8: 此做法在 .NET Core 與 .NET 5/6 上也適用嗎？
 A：是的，同樣的 `try/catch` 模式在所有受支援的 .NET 執行環境皆可使用。
 
 ---  

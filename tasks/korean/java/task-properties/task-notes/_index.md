@@ -82,14 +82,14 @@ System.out.println("Notes RTF: " + task.get(Tsk.NOTES_RTF));
 제품 구매는 [여기](https://purchase.aspose.com/buy)에서 가능합니다.
 
 #### 추가 Q&A
-**Q: RTF 대신 일반 텍스트로 메모를 저장할 수 있나요?**  
-A: 네, 일반 텍스트 메모는 `Tsk.NOTES` 필드를 사용하면 되지만, RTF는 서식을 유지합니다.
+### RTF 대신 일반 텍스트로 메모를 저장할 수 있나요?
+네, 일반 텍스트 메모는 `Tsk.NOTES` 필드를 사용하면 되지만, RTF는 서식을 유지합니다.
 
-**Q: 작업을 저장한 후 메모를 업데이트할 수 있나요?**  
-A: 물론 가능합니다. `task.set(Tsk.NOTES_RTF, newRtf)`를 호출한 뒤 프로젝트를 저장하면 됩니다.
+### 작업을 저장한 후 메모를 업데이트할 수 있나요?
+물론 가능합니다. `task.set(Tsk.NOTES_RTF, newRtf)`를 호출한 뒤 프로젝트를 저장하면 됩니다.
 
-**Q: Aspose.Tasks가 다국어 메모를 지원하나요?**  
-A: 네, RTF 문자열이 올바르게 UTF‑8로 인코딩되고 적절한 폰트가 설치되어 있으면 다국어 메모를 지원합니다.
+### Aspose.Tasks가 다국어 메모를 지원하나요?
+네, RTF 문자열이 올바르게 UTF‑8로 인코딩되고 적절한 폰트가 설치되어 있으면 다국어 메모를 지원합니다.
 
 ## 결론
 Aspose.Tasks for Java에서 작업 메모를 관리하는 과정은 **how to create project task java** 객체를 만들고 RTF 메모를 첨부하는 방법을 알면 매우 간단합니다. 이제 Java 애플리케이션에서 작업 메모를 추가, 조회 및 문제 해결할 수 있는 핵심 코드 스니펫을 보유하게 되었습니다.

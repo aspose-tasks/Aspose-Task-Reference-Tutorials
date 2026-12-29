@@ -176,15 +176,13 @@ A4: Puedes consultar la [documentación](https://reference.aspose.com/tasks/net/
 
 A5: Sí, puedes obtener soporte de la comunidad de Aspose.Tasks a través del [foro](https://forum.aspose.com/c/tasks/15).
 
-**Preguntas adicionales**
-
-**P: ¿Cómo afecta la personalización de CSS al tamaño del HTML exportado?**  
+### Q6: ¿Cómo afecta la personalización de CSS al tamaño del HTML exportado?
 R: Usar CSS personalizado puede reducir el tamaño total hasta en 15 % porque puedes eliminar estilos predeterminados no utilizados.
 
-**P: ¿Puedo usar los mismos callbacks para varios proyectos?**  
+### Q7: ¿Puedo usar los mismos callbacks para varios proyectos?
 R: Absolutamente. Implementa los callbacks una vez y reutilízalos en cualquier número de exportaciones de proyectos.
 
-**P: ¿Es posible incrustar CSS directamente en el HTML en lugar de archivos separados?**  
+### Q8: ¿Es posible incrustar CSS directamente en el HTML en lugar de archivos separados?
 R: Sí, establece `HtmlSaveOptions.EmbeddedCss = true` para incrustar la hoja de estilo, lo que simplifica la distribución.
 
 ---

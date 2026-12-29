@@ -83,14 +83,14 @@ Tak, tymczasową licencję możesz uzyskać [here](https://purchase.aspose.com/t
 Produkt można nabyć [here](https://purchase.aspose.com/buy).
 
 #### Additional Q&A
-**Q: Czy mogę przechowywać notatki jako zwykły tekst zamiast RTF?**  
-A: Tak, możesz użyć pola `Tsk.NOTES` dla notatek w formacie plain‑text, ale RTF zachowuje formatowanie.
+### Czy mogę przechowywać notatki jako zwykły tekst zamiast RTF?
+Tak, możesz użyć pola `Tsk.NOTES` dla notatek w formacie plain‑text, ale RTF zachowuje formatowanie.
 
-**Q: Czy istnieje możliwość aktualizacji notatek po zapisaniu zadania?**  
-A: Oczywiście. Wywołaj `task.set(Tsk.NOTES_RTF, newRtf)` i następnie zapisz projekt.
+### Czy istnieje możliwość aktualizacji notatek po zapisaniu zadania?
+Oczywiście. Wywołaj `task.set(Tsk.NOTES_RTF, newRtf)` i następnie zapisz projekt.
 
-**Q: Czy Aspose.Tasks obsługuje notatki wielojęzyczne?**  
-A: Tak, pod warunkiem że ciąg RTF jest poprawnie zakodowany (UTF‑8) i dostępne są odpowiednie czcionki.
+### Czy Aspose.Tasks obsługuje notatki wielojęzyczne?
+Tak, pod warunkiem że ciąg RTF jest poprawnie zakodowany (UTF‑8) i dostępne są odpowiednie czcionki.
 
 ## Conclusion
 Zarządzanie notatkami zadań w Aspose.Tasks for Java jest prostym procesem, gdy już wiesz, **how to create project task java** obiekty i dołączasz notatki RTF. Masz teraz niezbędne fragmenty kodu, aby dodawać, pobierać i rozwiązywać problemy z notatkami zadań w swoich aplikacjach Java.

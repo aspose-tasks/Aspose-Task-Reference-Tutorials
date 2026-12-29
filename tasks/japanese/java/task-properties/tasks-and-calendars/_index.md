@@ -92,13 +92,11 @@ tsk.set(Tsk.CALENDAR, cal);
 ### Can I purchase a license for Aspose.Tasks?
 はい、ライセンスは [here](https://purchase.aspose.com/buy) から購入できます。
 
-**Additional Q&A**
+### 既存の Microsoft Project ファイルを Aspose.Tasks で読み取れますか？
+もちろんです。`Project` クラスは `.mpp` および `.xml` ファイルを直接ロードできます。
 
-**Q: 既存の Microsoft Project ファイルを Aspose.Tasks で読み取れますか？**  
-A: もちろんです。`Project` クラスは `.mpp` および `.xml` ファイルを直接ロードできます。
-
-**Q: ライブラリはプロジェクトごとに複数のカレンダーをサポートしていますか？**  
-A: はい。必要に応じて任意の数の `Calendar` オブジェクトを作成し、各タスクに割り当てることができます。
+### ライブラリはプロジェクトごとに複数のカレンダーをサポートしていますか？
+はい。必要に応じて任意の数の `Calendar` オブジェクトを作成し、各タスクに割り当てることができます。
 
 ## Conclusion
 おめでとうございます！**プロジェクトにタスクを追加**し、カスタムカレンダーを作成し、Aspose.Tasks for Java を使ってそれらを連携させる方法を習得できました。この強力な組み合わせにより、堅牢でスケジュール対応のアプリケーションを迅速に構築できます。

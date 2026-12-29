@@ -113,8 +113,6 @@ A: 지원 포럼은 [here](https://forum.aspose.com/c/tasks/15) 에서 확인하
 **Q: 임시 라이선스는 어떻게 얻나요?**  
 A: 임시 라이선스는 [here](https://purchase.aspose.com/temporary-license/) 에서 획득할 수 있습니다.
 
-### 추가 Q&A
-
 **Q: Aspose.Tasks 없이 작업 비율을 계산할 수 있나요?**  
 A: .mpp 바이너리를 직접 파싱할 수는 하지만, Aspose.Tasks는 모든 예외 상황을 처리하는 신뢰할 수 있고 완전 지원되는 API를 제공합니다.
 

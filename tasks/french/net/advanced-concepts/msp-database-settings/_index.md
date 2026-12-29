@@ -123,10 +123,10 @@ Dans ce tutoriel, vous avez appris comment **spécifier le schéma de la base de
 ### Q5 : Où puis‑je trouver une documentation plus détaillée sur l'utilisation d'Aspose.Tasks ?
 **R5 :** Vous pouvez explorer la documentation complète [here](https://reference.aspose.com/tasks/net/) pour des informations détaillées sur les fonctionnalités d'Aspose.Tasks.
 
-**Q : Cette approche fonctionne‑t‑elle avec les bases de données Azure SQL ?**  
+### Q6: Cette approche fonctionne‑t‑elle avec les bases de données Azure SQL ?
 **R :** Absolument. Il suffit d’ajuster le `DataSource` à votre nom de serveur Azure et de vous assurer que les paramètres TLS/SSL sont activés.
 
-**Q : Comment gérer de grandes bases de données Project sans dépasser le délai d’attente ?**  
+### Q7: Comment gérer de grandes bases de données Project sans dépasser le délai d’attente ?
 **R :** Augmentez la valeur `ConnectTimeout` dans la chaîne de connexion et envisagez de charger les projets par lots si nécessaire.
 
 ---

@@ -83,14 +83,14 @@ Ya, Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.co
 Anda dapat membeli produk [di sini](https://purchase.aspose.com/buy).
 
 #### Tambahan Q&A
-**T: Bisakah saya menyimpan catatan dalam teks biasa alih‑alih RTF?**  
-J: Ya, Anda dapat menggunakan bidang `Tsk.NOTES` untuk catatan teks biasa, tetapi RTF mempertahankan pemformatan.
+### Bisakah saya menyimpan catatan dalam teks biasa alih‑alih RTF?
+Ya, Anda dapat menggunakan bidang `Tsk.NOTES` untuk catatan teks biasa, tetapi RTF mempertahankan pemformatan.
 
-**T: Apakah memungkinkan memperbarui catatan setelah tugas disimpan?**  
-J: Tentu saja. Panggil `task.set(Tsk.NOTES_RTF, newRtf)` lalu simpan proyek.
+### Apakah memungkinkan memperbarui catatan setelah tugas disimpan?
+Tentu saja. Panggil `task.set(Tsk.NOTES_RTF, newRtf)` lalu simpan proyek.
 
-**T: Apakah Aspose.Tasks mendukung catatan multibahasa?**  
-J: Ya, selama string RTF dienkode dengan benar (UTF‑8) dan font yang sesuai tersedia.
+### Apakah Aspose.Tasks mendukung catatan multibahasa?
+Ya, selama string RTF dienkode dengan benar (UTF‑8) dan font yang sesuai tersedia.
 
 ## Kesimpulan
 Mengelola catatan tugas dalam Aspose.Tasks untuk Java adalah proses yang sederhana setelah Anda mengetahui **cara membuat project task java** objek dan melampirkan catatan RTF. Anda kini memiliki potongan kode penting untuk menambahkan, mengambil, dan memecahkan masalah catatan tugas dalam aplikasi Java Anda.

@@ -92,12 +92,10 @@ Join the community at [Aspose.Tasks Forum](https://forum.aspose.com/c/tasks/15) 
 ### Can I purchase a license for Aspose.Tasks?
 Yes, you can buy a license [here](https://purchase.aspose.com/buy).
 
-**Additional Q&A**
-
-**Q: ฉันสามารถใช้ Aspose.Tasks เพื่ออ่านไฟล์ Microsoft Project ที่มีอยู่ได้หรือไม่?**  
+### ฉันสามารถใช้ Aspose.Tasks เพื่ออ่านไฟล์ Microsoft Project ที่มีอยู่ได้หรือไม่?
 **A:** แน่นอน. คลาส `Project` สามารถโหลดไฟล์ `.mpp` และ `.xml` ได้โดยตรง.
 
-**Q: ไลบรารีรองรับหลายปฏิทินต่อโครงการหรือไม่?**  
+### ไลบรารีรองรับหลายปฏิทินต่อโครงการหรือไม่?
 **A:** ใช่. คุณสามารถสร้างอ็อบเจ็กต์ `Calendar` ได้ตามต้องการและกำหนดให้แต่ละงานต่างกัน.
 
 ## Conclusion

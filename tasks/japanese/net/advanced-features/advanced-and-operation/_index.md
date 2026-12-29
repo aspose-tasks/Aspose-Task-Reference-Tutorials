@@ -139,12 +139,10 @@ A: You can find the documentation **[here](https://reference.aspose.com/tasks/ne
 
 A: You can get support from the Aspose.Tasks community forum **[here](https://forum.aspose.com/c/tasks/15)**.
 
-**Additional Q&A**
-
-**Q: How do I filter tasks by custom field values?**  
+### Q6: How do I filter tasks by custom field values?
 A: Create a `CustomFieldCondition` (or implement `ICondition<Task>`) and add it to the `And<T>` chain.
 
-**Q: Can I use the same approach to filter resources?**  
+### Q7: Can I use the same approach to filter resources?
 A: Yes—replace `Task` with `Resource` and use the corresponding condition classes.
 
 ## Conclusion

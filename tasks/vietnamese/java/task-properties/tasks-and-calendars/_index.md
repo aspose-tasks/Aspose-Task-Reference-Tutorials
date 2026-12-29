@@ -92,13 +92,11 @@ Tham gia cộng đồng tại [Diễn đàn Aspose.Tasks](https://forum.aspose.c
 ### Tôi có thể mua giấy phép cho Aspose.Tasks không?
 Có, bạn có thể mua giấy phép [tại đây](https://purchase.aspose.com/buy).
 
-**Câu hỏi & Trả lời bổ sung**
+### Tôi có thể dùng Aspose.Tasks để đọc các tệp Microsoft Project hiện có không?
+Hoàn toàn có thể. Lớp `Project` có thể tải trực tiếp các tệp `.mpp` và `.xml`.
 
-**H: Tôi có thể dùng Aspose.Tasks để đọc các tệp Microsoft Project hiện có không?**  
-Đ: Hoàn toàn có thể. Lớp `Project` có thể tải trực tiếp các tệp `.mpp` và `.xml`.
-
-**H: Thư viện có hỗ trợ nhiều lịch cho một dự án không?**  
-Đ: Có. Bạn có thể tạo bao nhiêu đối tượng `Calendar` tùy ý và gán mỗi lịch cho các nhiệm vụ khác nhau.
+### Thư viện có hỗ trợ nhiều lịch cho một dự án không?
+Có. Bạn có thể tạo bao nhiêu đối tượng `Calendar` tùy ý và gán mỗi lịch cho các nhiệm vụ khác nhau.
 
 ## Kết luận
 Chúc mừng! Bạn đã học cách **thêm nhiệm vụ vào dự án**, tạo một lịch tùy chỉnh, và liên kết chúng lại với nhau bằng Aspose.Tasks cho Java. Sự kết hợp mạnh mẽ này cho phép bạn nhanh chóng xây dựng các ứng dụng nhận thức lịch trình, ổn định và hiệu quả.

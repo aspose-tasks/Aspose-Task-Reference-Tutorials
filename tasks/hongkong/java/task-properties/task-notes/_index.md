@@ -81,14 +81,14 @@ Yes, you can obtain a temporary license [here](https://purchase.aspose.com/tempo
 You can buy the product [here](https://purchase.aspose.com/buy).
 
 #### Additional Q&A
-**Q: 我可以將備註儲存為純文字而非 RTF 嗎？**  
-A: Yes, you can use the `Tsk.NOTES` field for plain‑text notes, but RTF preserves formatting.
+### 我可以將備註儲存為純文字而非 RTF 嗎？
+Yes, you can use the `Tsk.NOTES` field for plain‑text notes, but RTF preserves formatting.
 
-**Q: 任務儲存後可以更新備註嗎？**  
-A: Absolutely. Call `task.set(Tsk.NOTES_RTF, newRtf)` and then save the project.
+### 任務儲存後可以更新備註嗎？
+Absolutely. Call `task.set(Tsk.NOTES_RTF, newRtf)` and then save the project.
 
-**Q: Aspose.Tasks 支援多語言備註嗎？**  
-A: Yes, as long as the RTF string is encoded correctly (UTF‑8) and the appropriate fonts are available.
+### Aspose.Tasks 支援多語言備註嗎？
+Yes, as long as the RTF string is encoded correctly (UTF‑8) and the appropriate fonts are available.
 
 ## 結論
 在 Aspose.Tasks for Java 中管理任務備註相當簡單，只要您了解 **how to create project task java** 物件並附加 RTF 備註。現在您已掌握必要的程式碼片段，可在 Java 應用程式中新增、取得與排除任務備註的問題。
