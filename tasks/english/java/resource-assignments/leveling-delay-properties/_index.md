@@ -166,6 +166,6 @@ A: Request a temporary license from the [temporary license page](https://purchas
 
 ## Related Tutorials
 
-- [Create Resource Assignments in Aspose.Tasks](../create-resource-assignments/_index.md)
-- [Manage Assignment Budget Java using Aspose.Tasks](../assignment-budget/_index.md)
-- [How to Stop Assignment and Resume Resource Assignments in Aspose.Tasks](../stop-resume-assignment/_index.md)
+- [Create Resource Assignments in Aspose.Tasks](/tasks/java/resource-assignments/create-resource-assignments/)
+- [Manage Assignment Budget Java using Aspose.Tasks](/tasks/java/resource-assignments/assignment-budget/)
+- [How to Stop Assignment and Resume Resource Assignments in Aspose.Tasks](/tasks/java/resource-assignments/stop-resume-assignment/)
