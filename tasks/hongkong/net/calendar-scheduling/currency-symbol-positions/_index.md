@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: 了解如何在 .NET 專案中輕鬆使用 Aspose.Tasks 控制貨幣符號顯示於金額之後。
 keywords:

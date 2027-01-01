@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Leer hoe u aangepaste veldtypen toevoegt in Aspose.Tasks voor .NET met
   stapsgewijze code, vereisten en veelgestelde vragen.

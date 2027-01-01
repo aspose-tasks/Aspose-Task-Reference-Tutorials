@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Zjistěte, jak snadno řídit symbol měny za částkou v .NET projektech pomocí
   Aspose.Tasks.

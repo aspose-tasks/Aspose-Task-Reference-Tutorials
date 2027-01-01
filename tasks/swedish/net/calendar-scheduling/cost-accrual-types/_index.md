@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-05
 description: Lär dig hur du spårar projektbudget och hanterar projektkostnader med
   Aspose.Tasks för .NET. Definiera cost accrual types för exakt kostnadsspårning.

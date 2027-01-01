@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-04-30
 description: Erfahren Sie, wie Sie Baselines festlegen und Projektbaselines effizient
   mit Aspose.Tasks für .NET manipulieren.

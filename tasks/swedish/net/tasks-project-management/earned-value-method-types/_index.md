@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Master Earned Value MS-projektmetoder med Aspose.Tasks
 linktitle: Intjänade värdemetoder i Aspose.Tasks
 second_title: Aspose.Tasks .NET API

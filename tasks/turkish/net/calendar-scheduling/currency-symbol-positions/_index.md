@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Aspose.Tasks ile .NET projelerinde amount sonrasındaki currency symbol'ü
   sorunsuz bir şekilde nasıl kontrol edeceğinizi öğrenin.

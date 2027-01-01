@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-04-30
 description: Aspose.Tasks for .NET kullanarak temel çizgiyi nasıl ayarlayacağınızı
   ve proje temel çizgilerini verimli bir şekilde nasıl yöneteceğinizi öğrenin.

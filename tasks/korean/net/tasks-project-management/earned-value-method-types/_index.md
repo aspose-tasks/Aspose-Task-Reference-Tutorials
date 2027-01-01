@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Aspose.Tasks를 사용한 마스터 획득 가치 MS 프로젝트 방법
 linktitle: Aspose.Tasks의 진척 상황 분석 유형
 second_title: Aspose.태스크 .NET API

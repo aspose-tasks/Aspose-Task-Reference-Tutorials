@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-05
 description: Erfahren Sie, wie Sie das Projektbudget verfolgen und Projektkosten mit
   Aspose.Tasks für .NET verwalten. Definieren Sie Cost Accrual Types für eine genaue

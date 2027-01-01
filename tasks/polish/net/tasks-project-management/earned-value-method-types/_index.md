@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Opanuj metody projektów MS o wartości wypracowanej za pomocą Aspose.Tasks
 linktitle: Typy metod wartości wypracowanej w Aspose.Tasks
 second_title: Aspose.Tasks .NET API

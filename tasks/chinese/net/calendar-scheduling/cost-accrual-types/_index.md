@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-05
 description: 了解如何使用 Aspose.Tasks for .NET 跟踪项目预算并管理项目成本。定义成本累计类型以实现精确的成本跟踪。
 keywords:

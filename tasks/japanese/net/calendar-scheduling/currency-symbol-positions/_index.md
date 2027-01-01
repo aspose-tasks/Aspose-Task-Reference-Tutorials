@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Aspose.Tasksを使用して、.NETプロジェクトで金額の後に通貨記号を簡単に制御する方法を学びましょう。
 keywords:

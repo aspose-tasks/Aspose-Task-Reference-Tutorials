@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Aprenda a controlar o símbolo da moeda após o valor em projetos .NET
   de forma fácil com o Aspose.Tasks.

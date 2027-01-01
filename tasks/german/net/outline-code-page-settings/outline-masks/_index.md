@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Beherrschen von Microsoft Project-Gliederungsmasken in Aspose.Tasks
 linktitle: Arbeiten mit Umrissmasken in Aspose.Tasks
 second_title: Aspose.Tasks .NET-API

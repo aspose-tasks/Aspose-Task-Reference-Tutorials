@@ -1,4 +1,5 @@
 ---
+draft: true
 title: การเรียนรู้ Microsoft Project Outline Masks ใน Aspose.Tasks
 linktitle: การทำงานกับ Outline Masks ใน Aspose.Tasks
 second_title: Aspose.Tasks .NET API

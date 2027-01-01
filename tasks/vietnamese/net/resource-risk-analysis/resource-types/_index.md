@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Các loại tài nguyên trong Aspose.Tasks
 linktitle: Các loại tài nguyên trong Aspose.Tasks
 second_title: Aspose.Tasks .NET API

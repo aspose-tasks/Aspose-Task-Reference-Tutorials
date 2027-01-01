@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Beherrschen Sie die Methoden des Earned Value-MS-Projekts mit Aspose.Tasks
 linktitle: Earned-Value-Methodentypen in Aspose.Tasks
 second_title: Aspose.Tasks .NET-API

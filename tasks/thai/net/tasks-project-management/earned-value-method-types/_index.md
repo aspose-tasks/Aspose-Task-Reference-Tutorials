@@ -1,4 +1,5 @@
 ---
+draft: true
 title: วิธีการทำโครงการ MS มูลค่าหลักที่ได้รับด้วย Aspose.Tasks
 linktitle: ประเภทวิธีมูลค่าที่ได้รับใน Aspose.Tasks
 second_title: Aspose.Tasks .NET API

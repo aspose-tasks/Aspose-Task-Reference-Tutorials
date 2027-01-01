@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Rodzaje zasobów w Aspose.Tasks
 linktitle: Rodzaje zasobów w Aspose.Tasks
 second_title: Aspose.Tasks .NET API

@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Erfahren Sie, wie Sie das Währungssymbol nach dem Betrag in .NET‑Projekten
   mühelos mit Aspose.Tasks steuern können.

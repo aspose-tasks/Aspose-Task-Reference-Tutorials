@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-05
 description: Pelajari cara melacak anggaran proyek dan mengelola biaya proyek menggunakan
   Aspose.Tasks untuk .NET. Tentukan Cost Accrual Types untuk pelacakan biaya yang

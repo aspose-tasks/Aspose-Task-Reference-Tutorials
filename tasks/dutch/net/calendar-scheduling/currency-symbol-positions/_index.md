@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Leer hoe u het valutasymbool na het bedrag in .NET-projecten moeiteloos
   kunt regelen met Aspose.Tasks.

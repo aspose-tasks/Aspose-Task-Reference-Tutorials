@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Aspose.Tasks में Microsoft प्रोजेक्ट आउटलाइन मास्क में महारत हासिल करना
 linktitle: Aspose.Tasks में आउटलाइन मास्क के साथ कार्य करना
 second_title: Aspose.Tasks .NET API

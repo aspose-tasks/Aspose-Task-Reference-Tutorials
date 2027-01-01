@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Освоение масок контуров Microsoft Project в Aspose.Tasks
 linktitle: Работа с контурными масками в Aspose.Tasks
 second_title: Aspose.Tasks .NET API

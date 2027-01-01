@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-04-30
 description: Tìm hiểu cách thiết lập baseline và thao tác với các baseline dự án một
   cách hiệu quả bằng cách sử dụng Aspose.Tasks cho .NET.

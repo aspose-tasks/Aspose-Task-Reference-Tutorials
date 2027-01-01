@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Aspose.Tasks for .NET'te özel alan türlerini eklemeyi, adım adım kod,
   ön koşullar ve SSS ile öğrenin.

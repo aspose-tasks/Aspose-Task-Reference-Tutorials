@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Lär dig hur du lägger till anpassade fälttyper i Aspose.Tasks för .NET
   med steg‑för‑steg‑kod, förutsättningar och vanliga frågor.

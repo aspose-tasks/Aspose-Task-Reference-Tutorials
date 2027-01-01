@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-04-30
 description: เรียนรู้วิธีตั้งค่า baseline และจัดการ baseline ของโครงการอย่างมีประสิทธิภาพด้วย
   Aspose.Tasks สำหรับ .NET.

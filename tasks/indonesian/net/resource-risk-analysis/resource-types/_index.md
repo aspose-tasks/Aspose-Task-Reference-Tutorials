@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Jenis Sumber Daya di Aspose.Tugas
 linktitle: Jenis Sumber Daya di Aspose.Tugas
 second_title: Aspose.Tugas .NET API

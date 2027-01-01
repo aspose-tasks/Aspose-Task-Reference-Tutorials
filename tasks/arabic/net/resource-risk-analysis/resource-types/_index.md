@@ -1,4 +1,5 @@
 ---
+draft: true
 title: أنواع الموارد في Aspose.Tasks
 linktitle: أنواع الموارد في Aspose.Tasks
 second_title: Aspose.Tasks .NET API

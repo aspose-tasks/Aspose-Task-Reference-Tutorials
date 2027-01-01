@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Types de ressources dans Aspose.Tasks
 linktitle: Types de ressources dans Aspose.Tasks
 second_title: API Aspose.Tasks .NET

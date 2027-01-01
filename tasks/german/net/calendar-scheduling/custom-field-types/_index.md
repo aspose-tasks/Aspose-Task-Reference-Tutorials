@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Erfahren Sie, wie Sie benutzerdefinierte Feldtypen in Aspose.Tasks für
   .NET mit Schritt‑für‑Schritt‑Code, Voraussetzungen und FAQs hinzufügen.

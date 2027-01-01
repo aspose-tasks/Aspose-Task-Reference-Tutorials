@@ -1,4 +1,5 @@
 ---
+draft: true
 title: 使用 Aspose.Tasks 掌握掙值 MS 專案方法
 linktitle: Aspose.Tasks 中的掙值方法型別
 second_title: Aspose.Tasks .NET API

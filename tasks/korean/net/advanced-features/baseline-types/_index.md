@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-04-30
 description: Aspose.Tasks for .NET를 사용하여 기준선을 설정하고 프로젝트 기준선을 효율적으로 조작하는 방법을 배우세요.
 keywords:

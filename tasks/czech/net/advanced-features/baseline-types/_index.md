@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-04-30
 description: Naučte se, jak nastavit základní linii a efektivně manipulovat s projektovými
   základními liniemi pomocí Aspose.Tasks pro .NET.

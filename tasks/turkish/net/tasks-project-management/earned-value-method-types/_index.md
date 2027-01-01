@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Aspose.Tasks ile Kazanılan Değerde Uzmanlaşın MS Proje Yöntemleri
 linktitle: Aspose.Tasks'ta Kazanılan Değer Yöntemi Türleri
 second_title: Aspose.Tasks .NET API'si

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Κύρια κερδισμένη αξία MS Project Methods with Aspose.Tasks
 linktitle: Τύποι μεθόδων κερδισμένης αξίας στο Aspose.Tasks
 second_title: Aspose.Tasks .NET API

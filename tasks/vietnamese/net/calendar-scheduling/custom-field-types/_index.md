@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Tìm hiểu cách thêm loại trường tùy chỉnh trong Aspose.Tasks cho .NET
   với mã hướng dẫn từng bước, các điều kiện tiên quyết và câu hỏi thường gặp.

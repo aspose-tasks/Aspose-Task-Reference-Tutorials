@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Naučte se, jak přidat vlastní typy polí v Aspose.Tasks pro .NET pomocí
   krok‑za‑krokem kódu, předpokladů a častých otázek.

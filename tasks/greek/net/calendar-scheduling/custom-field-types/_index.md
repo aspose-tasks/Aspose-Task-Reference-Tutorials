@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Μάθετε πώς να προσθέσετε custom field types στο Aspose.Tasks για .NET
   με κώδικα step‑by‑step, prerequisites και FAQs.

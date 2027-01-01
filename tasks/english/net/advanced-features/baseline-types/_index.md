@@ -1,4 +1,5 @@
 ---
+draft: true
 title: How to Set Baseline in Aspose.Tasks – Different Baseline Types
 linktitle: Different Types of Baselines in Aspose.Tasks
 second_title: Aspose.Tasks .NET API

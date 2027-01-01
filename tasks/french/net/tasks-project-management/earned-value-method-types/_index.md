@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Maîtrisez les méthodes MS Project à valeur acquise avec Aspose.Tasks
 linktitle: Types de méthodes de valeur acquise dans Aspose.Tasks
 second_title: API Aspose.Tasks .NET

@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: تعلم كيفية التحكم في رمز العملة بعد المبلغ في مشاريع .NET بسهولة مع Aspose.Tasks.
 keywords:

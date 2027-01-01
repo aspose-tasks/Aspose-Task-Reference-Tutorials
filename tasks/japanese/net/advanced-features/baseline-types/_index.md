@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-04-30
 description: Aspose.Tasks for .NET を使用して、ベースラインの設定とプロジェクトベースラインの効率的な操作方法を学びましょう。
 keywords:

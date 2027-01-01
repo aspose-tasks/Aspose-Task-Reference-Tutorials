@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Aspose.Tasks for .NET에서 사용자 정의 필드 유형을 추가하는 방법을 단계별 코드, 전제 조건 및 FAQ와 함께
   배웁니다.

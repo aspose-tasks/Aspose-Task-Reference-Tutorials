@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Τύποι πόρων στο Aspose.Tasks
 linktitle: Τύποι πόρων στο Aspose.Tasks
 second_title: Aspose.Tasks .NET API

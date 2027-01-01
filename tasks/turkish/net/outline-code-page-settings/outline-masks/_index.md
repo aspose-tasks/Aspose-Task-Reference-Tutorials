@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Aspose.Tasks'ta Microsoft Project Outline Maskelerinde Uzmanlaşma
 linktitle: Aspose.Tasks'ta Anahat Maskeleriyle Çalışmak
 second_title: Aspose.Tasks .NET API'si

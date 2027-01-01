@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Domine métodos de projeto MS de valor agregado com Aspose.Tasks
 linktitle: Tipos de método de valor agregado em Aspose.Tasks
 second_title: API Aspose.Tasks .NET

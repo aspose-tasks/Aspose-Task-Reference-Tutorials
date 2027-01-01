@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Master Earned Value MS Project Methods with Aspose.Tasks
 linktitle: Earned Value Method Types in Aspose.Tasks
 second_title: Aspose.Tasks .NET API

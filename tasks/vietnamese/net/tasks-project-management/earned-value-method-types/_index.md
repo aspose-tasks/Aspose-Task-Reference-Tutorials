@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Làm chủ các phương pháp dự án MS có giá trị kiếm được với Aspose.Tasks
 linktitle: Các loại phương thức giá trị kiếm được trong Aspose.Tasks
 second_title: Aspose.Tasks .NET API
