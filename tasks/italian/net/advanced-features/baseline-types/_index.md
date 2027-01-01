@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-04-30
 description: Scopri come impostare la baseline e manipolare le baseline di progetto
   in modo efficiente utilizzando Aspose.Tasks per .NET.

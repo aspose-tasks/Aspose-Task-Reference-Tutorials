@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Aspose.Tasks에서 Microsoft 프로젝트 개요 마스크 마스터하기
 linktitle: Aspose.Tasks에서 윤곽선 마스크 작업
 second_title: Aspose.태스크 .NET API

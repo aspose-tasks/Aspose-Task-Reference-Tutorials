@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Domine los métodos de MS Project de valor ganado con Aspose.Tasks
 linktitle: Tipos de métodos de valor ganado en Aspose.Tasks
 second_title: API Aspose.Tasks .NET

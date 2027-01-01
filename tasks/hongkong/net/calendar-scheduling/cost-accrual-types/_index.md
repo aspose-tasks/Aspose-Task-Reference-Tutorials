@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-05
 description: 了解如何使用 Aspose.Tasks for .NET 追蹤專案預算與管理專案成本。定義 Cost Accrual Types 以實現精確的成本追蹤。
 keywords:

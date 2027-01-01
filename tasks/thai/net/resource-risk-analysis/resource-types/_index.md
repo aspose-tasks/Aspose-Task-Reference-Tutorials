@@ -1,4 +1,5 @@
 ---
+draft: true
 title: ประเภทของทรัพยากรใน Aspose.Tasks
 linktitle: ประเภทของทรัพยากรใน Aspose.Tasks
 second_title: Aspose.Tasks .NET API

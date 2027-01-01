@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Aprenda a controlar el símbolo de moneda después del importe en proyectos
   .NET sin esfuerzo con Aspose.Tasks.

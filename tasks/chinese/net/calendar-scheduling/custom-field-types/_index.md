@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: 了解如何在 Aspose.Tasks for .NET 中添加自定义字段类型，包括逐步代码、前置条件和常见问题解答。
 keywords:

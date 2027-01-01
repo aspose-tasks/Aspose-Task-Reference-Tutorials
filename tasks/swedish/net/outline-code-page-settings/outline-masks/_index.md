@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Bemästra Microsoft Project Outline Masks i Aspose.Tasks
 linktitle: Arbeta med konturmasker i Aspose.Tasks
 second_title: Aspose.Tasks .NET API

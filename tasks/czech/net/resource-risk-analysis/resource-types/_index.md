@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Typy zdrojů v Aspose.Tasks
 linktitle: Typy zdrojů v Aspose.Tasks
 second_title: Aspose.Tasks .NET API

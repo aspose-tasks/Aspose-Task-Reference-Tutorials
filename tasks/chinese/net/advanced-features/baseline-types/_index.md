@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-04-30
 description: 学习如何使用 Aspose.Tasks for .NET 设置基准并高效地操作项目基准。
 keywords:

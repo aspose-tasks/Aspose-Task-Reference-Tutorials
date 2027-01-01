@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-05
 description: تعلم كيفية تتبع ميزانية المشروع وإدارة تكاليف المشروع باستخدام Aspose.Tasks
   for .NET. حدد Cost Accrual Types لتتبع التكاليف بدقة.

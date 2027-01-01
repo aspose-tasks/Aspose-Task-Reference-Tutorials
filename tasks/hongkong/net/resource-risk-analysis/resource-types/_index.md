@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Aspose.Tasks 中的資源類型
 linktitle: Aspose.Tasks 中的資源類型
 second_title: Aspose.Tasks .NET API

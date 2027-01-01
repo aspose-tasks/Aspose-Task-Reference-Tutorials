@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-05
 description: Zjistěte, jak sledovat rozpočet projektu a spravovat náklady projektu
   pomocí Aspose.Tasks pro .NET. Definujte cost accrual types pro přesné sledování

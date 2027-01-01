@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Aspose.Tasks के साथ अर्जित मूल्य एमएस प्रोजेक्ट विधियों में महारत हासिल करें
 linktitle: Aspose.Tasks में अर्जित मूल्य विधि प्रकार
 second_title: Aspose.Tasks .NET API

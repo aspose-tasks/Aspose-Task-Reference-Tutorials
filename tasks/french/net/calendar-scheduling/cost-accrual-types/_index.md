@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-05
 description: Apprenez comment suivre le budget du projet et gérer les coûts du projet
   en utilisant Aspose.Tasks pour .NET. Définissez les Cost Accrual Types pour un suivi

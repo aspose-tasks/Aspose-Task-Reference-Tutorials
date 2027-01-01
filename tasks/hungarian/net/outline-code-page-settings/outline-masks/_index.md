@@ -1,4 +1,5 @@
 ---
+draft: true
 title: A Microsoft Project Outline Maszkok elsajátítása az Aspose.Tasks programban
 linktitle: Munkavégzés körvonalmaszkokkal az Aspose.Tasks programban
 second_title: Aspose.Tasks .NET API

@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: ステップバイステップのコード、前提条件、FAQ とともに、Aspose.Tasks for .NET でカスタム フィールド タイプを追加する方法を学びましょう。
 keywords:

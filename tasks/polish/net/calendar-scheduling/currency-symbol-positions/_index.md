@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Dowiedz się, jak łatwo kontrolować umieszczanie symbolu waluty po kwocie
   w projektach .NET przy użyciu Aspose.Tasks.

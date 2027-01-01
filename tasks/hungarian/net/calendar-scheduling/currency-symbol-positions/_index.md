@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Ismerje meg, hogyan szabályozhatja a pénznem szimbólumot az összeg után
   .NET projektekben egyszerűen az Aspose.Tasks segítségével.

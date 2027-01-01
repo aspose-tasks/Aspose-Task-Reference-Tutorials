@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Opanowanie masek konturowych projektu Microsoft w Aspose.Tasks
 linktitle: Praca z maskami konturowymi w Aspose.Tasks
 second_title: Aspose.Tasks .NET API

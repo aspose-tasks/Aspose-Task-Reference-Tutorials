@@ -1,4 +1,5 @@
 ---
+draft: true
 title: إتقان أقنعة Microsoft Project Outline في Aspose.Tasks
 linktitle: العمل مع أقنعة المخطط التفصيلي في Aspose.Tasks
 second_title: Aspose.Tasks .NET API

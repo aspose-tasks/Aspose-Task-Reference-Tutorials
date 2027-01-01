@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Aspose.Tasks의 리소스 유형
 linktitle: Aspose.Tasks의 리소스 유형
 second_title: Aspose.태스크 .NET API

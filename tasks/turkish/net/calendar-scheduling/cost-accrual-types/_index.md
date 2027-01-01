@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-05
 description: Aspose.Tasks for .NET kullanarak proje bütçesini nasıl izleyebileceğinizi
   ve proje maliyetlerini nasıl yöneteceğinizi öğrenin. Doğru maliyet takibi için cost

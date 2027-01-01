@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: 了解如何在 Aspose.Tasks for .NET 中新增自訂欄位類型，包含逐步程式碼、先決條件與常見問題。
 keywords:

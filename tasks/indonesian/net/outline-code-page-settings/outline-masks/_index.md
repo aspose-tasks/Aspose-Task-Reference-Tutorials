@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Menguasai Masker Garis Besar Proyek Microsoft di Aspose.Tasks
 linktitle: Bekerja dengan Outline Mask di Aspose.Tasks
 second_title: Aspose.Tugas .NET API

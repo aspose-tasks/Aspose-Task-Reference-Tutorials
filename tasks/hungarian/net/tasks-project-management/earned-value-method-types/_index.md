@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Az Aspose.Tasks segítségével szerzett MS projektmódszerek elsajátítása
 linktitle: Megszerzett érték módszertípusok az Aspose.Tasks-ban
 second_title: Aspose.Tasks .NET API

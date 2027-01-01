@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Aspose.Tasks のリソースの種類
 linktitle: Aspose.Tasks のリソースの種類
 second_title: Aspose.Tasks .NET API

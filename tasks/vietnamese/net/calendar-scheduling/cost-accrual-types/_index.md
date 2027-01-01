@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-05
 description: Tìm hiểu cách theo dõi ngân sách dự án và quản lý chi phí dự án bằng
   Aspose.Tasks cho .NET. Xác định các loại tích lũy chi phí để theo dõi chi phí một

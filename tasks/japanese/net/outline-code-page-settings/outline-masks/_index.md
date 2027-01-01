@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Aspose.Tasks で Microsoft Project アウトライン マスクをマスターする
 linktitle: Aspose.Tasks でのアウトライン マスクの操作
 second_title: Aspose.Tasks .NET API

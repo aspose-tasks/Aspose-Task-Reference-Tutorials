@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Lär dig hur du kontrollerar Currency Symbol efter belopp i .NET-projekt
   enkelt med Aspose.Tasks.

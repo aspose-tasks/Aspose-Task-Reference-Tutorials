@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Dowiedz się, jak dodać niestandardowe typy pól w Aspose.Tasks dla .NET,
   korzystając z kodu step‑by‑step, wymagań wstępnych i FAQ.

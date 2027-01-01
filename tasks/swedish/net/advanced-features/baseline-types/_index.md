@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-04-30
 description: Lär dig hur du sätter en baslinje och manipulerar projektbaslinjer effektivt
   med Aspose.Tasks för .NET.

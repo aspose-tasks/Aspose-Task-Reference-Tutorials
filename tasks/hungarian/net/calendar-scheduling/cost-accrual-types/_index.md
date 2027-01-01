@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-05
 description: Ismerje meg, hogyan követheti nyomon a projekt költségvetését és kezelheti
   a projekt költségeit az Aspose.Tasks for .NET használatával. Határozza meg a költségfelhalmozási

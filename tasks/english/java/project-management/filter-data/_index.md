@@ -111,11 +111,11 @@ Filtering runs entirely in memory and typically processes a 1,000‑task project
 
 ## Related Tutorials
 
-[Load MPP File Java – Manage Project Properties with Aspose.Tasks](tasks/java/project-management/default-properties/_index.md)
+[Load MPP File Java – Manage Project Properties with Aspose.Tasks](/tasks/java/project-management/default-properties/)
 
-[Aspose.Tasks Java – Effortless MS Project Online Data Reading](tasks/java/project-data-reading/read-project-online/_index.md)
+[Aspose.Tasks Java – Effortless MS Project Online Data Reading](/tasks/java/project-data-reading/read-project-online/)
 
-[Set Project Start Date in MS Project using Aspose.Tasks for Java](tasks/java/project-properties/write-project-info/_index.md)
+[Set Project Start Date in MS Project using Aspose.Tasks for Java](/tasks/java/project-properties/write-project-info/)
 
 ```java
 import com.aspose.tasks.Filter;

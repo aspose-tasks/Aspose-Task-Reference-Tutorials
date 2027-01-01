@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Pelajari cara mengontrol simbol mata uang setelah jumlah dalam proyek
   .NET dengan mudah menggunakan Aspose.Tasks.

@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Aprenda a adicionar tipos de campo personalizados no Aspose.Tasks para
   .NET com código passo a passo, pré‑requisitos e perguntas frequentes.

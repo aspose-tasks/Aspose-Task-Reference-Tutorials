@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Scopri come gestire il simbolo della valuta dopo l'importo nei progetti
   .NET in modo semplice con Aspose.Tasks.

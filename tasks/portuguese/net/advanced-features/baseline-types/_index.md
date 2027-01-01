@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-04-30
 description: Aprenda a definir a linha de base e manipular linhas de base de projetos
   de forma eficiente usando Aspose.Tasks para .NET.

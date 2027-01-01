@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Padroneggia i metodi di progetto MS Earned Value con Aspose.Tasks
 linktitle: Tipi di metodi del valore realizzato in Aspose.Tasks
 second_title: Aspose.Tasks API .NET

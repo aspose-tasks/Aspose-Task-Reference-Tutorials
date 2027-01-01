@@ -1,4 +1,5 @@
 ---
+draft: true
 title: 在 Aspose.Tasks 中掌握 Microsoft Project Outline Masks
 linktitle: 在 Aspose.Tasks 中使用輪廓遮罩
 second_title: Aspose.Tasks .NET API

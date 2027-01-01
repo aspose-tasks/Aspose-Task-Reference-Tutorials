@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: Tìm hiểu cách kiểm soát ký hiệu tiền tệ sau số tiền trong các dự án .NET
   một cách dễ dàng với Aspose.Tasks.

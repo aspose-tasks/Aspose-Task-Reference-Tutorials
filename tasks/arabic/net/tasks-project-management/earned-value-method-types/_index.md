@@ -1,4 +1,5 @@
 ---
+draft: true
 title: إتقان أساليب مشروع MS ذات القيمة المكتسبة باستخدام Aspose.Tasks
 linktitle: أنواع أساليب القيمة المكتسبة في Aspose.Tasks
 second_title: Aspose.Tasks .NET API

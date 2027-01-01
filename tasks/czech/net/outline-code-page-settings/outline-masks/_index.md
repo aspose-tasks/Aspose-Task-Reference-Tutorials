@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Zvládnutí masky osnovy Microsoft Project v Aspose.Tasks
 linktitle: Práce s obrysovými maskami v Aspose.Tasks
 second_title: Aspose.Tasks .NET API

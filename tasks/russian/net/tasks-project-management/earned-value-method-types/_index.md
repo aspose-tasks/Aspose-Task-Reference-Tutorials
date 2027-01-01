@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Освойте методы MS Project прибавки освоенного объема с помощью Aspose.Tasks
 linktitle: Типы методов освоенного объема в Aspose.Tasks
 second_title: Aspose.Tasks .NET API

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Kuasai Metode Proyek MS Nilai yang Diperoleh dengan Aspose.Tasks
 linktitle: Jenis Metode Nilai yang Diperoleh di Aspose.Tasks
 second_title: Aspose.Tugas .NET API

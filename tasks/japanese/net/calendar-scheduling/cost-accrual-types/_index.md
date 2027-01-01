@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-05
 description: Aspose.Tasks for .NET を使用してプロジェクト予算を追跡し、プロジェクトコストを管理する方法を学びます。正確なコスト追跡のために
   cost accrual types を定義します。

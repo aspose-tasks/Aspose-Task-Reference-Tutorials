@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Beheers de verdiende waarde MS-projectmethoden met Aspose.Tasks
 linktitle: Typen verdiende waardemethoden in Aspose.Tasks
 second_title: Aspose.Tasks .NET API

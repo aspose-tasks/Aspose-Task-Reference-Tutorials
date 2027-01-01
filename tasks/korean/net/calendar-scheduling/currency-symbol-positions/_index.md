@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-07-19
 description: .NET 프로젝트에서 금액 뒤의 통화 기호를 Aspose.Tasks를 사용해 손쉽게 제어하는 방법을 배웁니다.
 keywords:

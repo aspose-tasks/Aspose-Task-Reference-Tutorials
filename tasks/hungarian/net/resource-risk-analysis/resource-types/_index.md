@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Az Aspose.Tasks erőforrásainak típusai
 linktitle: Az Aspose.Tasks erőforrásainak típusai
 second_title: Aspose.Tasks .NET API

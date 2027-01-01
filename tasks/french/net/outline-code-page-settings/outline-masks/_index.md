@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Maîtriser les masques de plan Microsoft Project dans Aspose.Tasks
 linktitle: Travailler avec des masques de contour dans Aspose.Tasks
 second_title: API Aspose.Tasks .NET

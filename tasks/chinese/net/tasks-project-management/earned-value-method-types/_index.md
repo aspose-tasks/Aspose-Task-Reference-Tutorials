@@ -1,4 +1,5 @@
 ---
+draft: true
 title: 使用 Aspose.Tasks 掌握挣值 MS 项目方法
 linktitle: Aspose.Tasks 中的挣值方法类型
 second_title: Aspose.Tasks .NET API

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Dominando as máscaras de contorno do Microsoft Project em Aspose.Tasks
 linktitle: Trabalhando com máscaras de contorno em Aspose.Tasks
 second_title: API Aspose.Tasks .NET

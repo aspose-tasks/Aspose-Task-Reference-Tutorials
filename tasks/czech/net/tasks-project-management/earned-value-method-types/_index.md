@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Master Earned Value MS Project metody s Aspose.Tasks
 linktitle: Typy metod získaných hodnot v Aspose.Tasks
 second_title: Aspose.Tasks .NET API

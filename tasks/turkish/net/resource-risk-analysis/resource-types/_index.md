@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Aspose.Tasks'taki Kaynak Türleri
 linktitle: Aspose.Tasks'taki Kaynak Türleri
 second_title: Aspose.Tasks .NET API'si

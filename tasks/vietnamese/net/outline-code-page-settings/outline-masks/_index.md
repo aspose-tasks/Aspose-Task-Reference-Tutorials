@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Làm chủ các mặt nạ phác thảo của Microsoft Project trong Aspose.Tasks
 linktitle: Làm việc với Mặt nạ phác thảo trong Aspose.Tasks
 second_title: Aspose.Tasks .NET API

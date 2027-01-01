@@ -1,4 +1,5 @@
 ---
+draft: true
 date: 2026-04-30
 description: Tanulja meg, hogyan állíthat be alapvonalat, és hogyan kezelheti hatékonyan
   a projekt alapvonalakat az Aspose.Tasks for .NET segítségével.
